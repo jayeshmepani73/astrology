@@ -1,0 +1,83 @@
+{
+  "nakshatra_placements": {
+    "Uttara Phalguni": [
+      "Sun",
+      "Mercury"
+    ],
+    "Revati": [
+      "Moon",
+      "Rahu"
+    ],
+    "Krittika": [
+      "Mars"
+    ],
+    "Chitra": [
+      "Jupiter"
+    ],
+    "Swati": [
+      "Venus"
+    ],
+    "Pushya": [
+      "Saturn"
+    ],
+    "Hasta": [
+      "Ketu"
+    ]
+  },
+  "vedhas": {
+    "Sun": {
+      "source_nakshatra": "Uttara Phalguni",
+      "across_vedha_target": "Purva Bhadrapada",
+      "fore_vedha_target": "Mula",
+      "hind_vedha_target": "Mrigashirsha"
+    },
+    "Moon": {
+      "source_nakshatra": "Revati",
+      "across_vedha_target": "Chitra",
+      "fore_vedha_target": "Punarvasu",
+      "hind_vedha_target": "Uttarashadha"
+    },
+    "Mars": {
+      "source_nakshatra": "Krittika",
+      "across_vedha_target": "Anuradha",
+      "fore_vedha_target": "Magha",
+      "hind_vedha_target": "Dhanishta"
+    },
+    "Mercury": {
+      "source_nakshatra": "Uttara Phalguni",
+      "across_vedha_target": "Purva Bhadrapada",
+      "fore_vedha_target": "Mula",
+      "hind_vedha_target": "Mrigashirsha"
+    },
+    "Jupiter": {
+      "source_nakshatra": "Chitra",
+      "across_vedha_target": "Revati",
+      "fore_vedha_target": "Uttarashadha",
+      "hind_vedha_target": "Punarvasu"
+    },
+    "Venus": {
+      "source_nakshatra": "Swati",
+      "across_vedha_target": "Ashwini",
+      "fore_vedha_target": "Abhijit",
+      "hind_vedha_target": "Pushya"
+    },
+    "Saturn": {
+      "source_nakshatra": "Pushya",
+      "across_vedha_target": "Abhijit",
+      "fore_vedha_target": "Swati",
+      "hind_vedha_target": "Ashwini"
+    },
+    "Rahu": {
+      "source_nakshatra": "Revati",
+      "across_vedha_target": "Chitra",
+      "fore_vedha_target": "Punarvasu",
+      "hind_vedha_target": "Uttarashadha"
+    },
+    "Ketu": {
+      "source_nakshatra": "Hasta",
+      "across_vedha_target": "Uttara Bhadrapada",
+      "fore_vedha_target": "Purvashadha",
+      "hind_vedha_target": "Ardra"
+    }
+  }
+}

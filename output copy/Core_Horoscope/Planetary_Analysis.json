@@ -1,0 +1,195 @@
+{
+  "Sun": {
+    "sign": "Virgo",
+    "house": 8,
+    "dignity": "Friend",
+    "strength_dignity": "Friend",
+    "sign_relationship": "friend",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Capricorn",
+    "functional_nature": "Neutral",
+    "house_classifications": [
+      "Panapara",
+      "Dusthana"
+    ],
+    "purushartha": "Moksha",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Moon": {
+    "sign": "Pisces",
+    "house": 2,
+    "dignity": "Friend",
+    "strength_dignity": "Friend",
+    "sign_relationship": "friend",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Capricorn",
+    "functional_nature": "Malefic",
+    "house_classifications": [
+      "Panapara",
+      "Maraka"
+    ],
+    "purushartha": "Artha",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Mars": {
+    "sign": "Aries",
+    "house": 3,
+    "dignity": "Own",
+    "strength_dignity": "Own",
+    "sign_relationship": "own",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": true,
+    "navamsa_sign": "Sagittarius",
+    "functional_nature": "Malefic",
+    "house_classifications": [
+      "Apoklima",
+      "Upachaya",
+      "Trishadaya"
+    ],
+    "purushartha": "Kama",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Mercury": {
+    "sign": "Virgo",
+    "house": 8,
+    "dignity": "Exalted",
+    "strength_dignity": "Exalted",
+    "sign_relationship": "own",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": true,
+    "is_debilitated": false,
+    "is_own_sign": true,
+    "navamsa_sign": "Aquarius",
+    "functional_nature": "Neutral",
+    "house_classifications": [
+      "Panapara",
+      "Dusthana"
+    ],
+    "purushartha": "Moksha",
+    "is_retrograde": false,
+    "is_combust": true
+  },
+  "Jupiter": {
+    "sign": "Virgo",
+    "house": 8,
+    "dignity": "Neutral",
+    "strength_dignity": "Neutral",
+    "sign_relationship": "neutral",
+    "is_moolatrikona": false,
+    "is_vargottama": true,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Virgo",
+    "functional_nature": "Malefic",
+    "house_classifications": [
+      "Panapara",
+      "Dusthana"
+    ],
+    "purushartha": "Moksha",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Venus": {
+    "sign": "Libra",
+    "house": 9,
+    "dignity": "Own",
+    "strength_dignity": "Own",
+    "sign_relationship": "own",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": true,
+    "navamsa_sign": "Aquarius",
+    "functional_nature": "Yogakaraka (Benefic)",
+    "house_classifications": [
+      "Trikona",
+      "Apoklima",
+      "Badhaka"
+    ],
+    "purushartha": "Dharma",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Saturn": {
+    "sign": "Cancer",
+    "house": 6,
+    "dignity": "Neutral",
+    "strength_dignity": "Neutral",
+    "sign_relationship": "neutral",
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Scorpio",
+    "functional_nature": "Neutral",
+    "house_classifications": [
+      "Apoklima",
+      "Dusthana",
+      "Upachaya",
+      "Trishadaya"
+    ],
+    "purushartha": "Artha",
+    "is_retrograde": false,
+    "is_combust": false
+  },
+  "Rahu": {
+    "sign": "Pisces",
+    "house": 2,
+    "dignity": "Neutral/Unspecified",
+    "strength_dignity": "Neutral/Unspecified",
+    "sign_relationship": null,
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Capricorn",
+    "functional_nature": "Neutral",
+    "house_classifications": [
+      "Panapara",
+      "Maraka"
+    ],
+    "purushartha": "Artha",
+    "is_retrograde": true,
+    "is_combust": false
+  },
+  "Ketu": {
+    "sign": "Virgo",
+    "house": 8,
+    "dignity": "Neutral/Unspecified",
+    "strength_dignity": "Neutral/Unspecified",
+    "sign_relationship": null,
+    "is_moolatrikona": false,
+    "is_vargottama": false,
+    "is_exalted": false,
+    "is_debilitated": false,
+    "is_own_sign": false,
+    "navamsa_sign": "Cancer",
+    "functional_nature": "Neutral",
+    "house_classifications": [
+      "Panapara",
+      "Dusthana"
+    ],
+    "purushartha": "Moksha",
+    "is_retrograde": true,
+    "is_combust": false
+  }
+}

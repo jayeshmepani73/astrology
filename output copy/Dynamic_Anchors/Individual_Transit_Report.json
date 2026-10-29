@@ -1,0 +1,433 @@
+{
+  "Bhrigu_Nandi_Nadi_Transits": {
+    "Sun": {
+      "transit_sign": "Libra",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Sun is supported by/leaving Natal Sun."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Sun aspects Natal Mars."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Sun is supported by/leaving Natal Mercury."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Sun is supported by/leaving Natal Jupiter."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Sun is with Natal Venus."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Sun is supported by/leaving Natal Ketu."
+        }
+      ]
+    },
+    "Moon": {
+      "transit_sign": "Taurus",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Sun."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Moon is supported by/leaving Natal Mars."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Mercury."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Jupiter."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Moon connects to Natal Ketu."
+        }
+      ]
+    },
+    "Mars": {
+      "transit_sign": "Cancer",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Moon",
+          "sign": "Pisces",
+          "desc": "Transit Mars connects to Natal Moon."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Saturn",
+          "sign": "Cancer",
+          "desc": "Transit Mars is with Natal Saturn."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Rahu",
+          "sign": "Pisces",
+          "desc": "Transit Mars connects to Natal Rahu."
+        }
+      ]
+    },
+    "Mercury": {
+      "transit_sign": "Libra",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Mercury is supported by/leaving Natal Sun."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Mercury aspects Natal Mars."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Mercury is supported by/leaving Natal Mercury."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Mercury is supported by/leaving Natal Jupiter."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Mercury is with Natal Venus."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Mercury is supported by/leaving Natal Ketu."
+        }
+      ]
+    },
+    "Jupiter": {
+      "transit_sign": "Cancer",
+      "transit_type": "slow",
+      "links": [
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Moon",
+          "sign": "Pisces",
+          "desc": "Transit Jupiter connects to Natal Moon."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Saturn",
+          "sign": "Cancer",
+          "desc": "Transit Jupiter is with Natal Saturn."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Rahu",
+          "sign": "Pisces",
+          "desc": "Transit Jupiter connects to Natal Rahu."
+        }
+      ]
+    },
+    "Venus": {
+      "transit_sign": "Libra",
+      "transit_type": "fast",
+      "links": [
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Venus is supported by/leaving Natal Sun."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Venus aspects Natal Mars."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Venus is supported by/leaving Natal Mercury."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Venus is supported by/leaving Natal Jupiter."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Venus is with Natal Venus."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Venus is supported by/leaving Natal Ketu."
+        }
+      ]
+    },
+    "Saturn": {
+      "transit_sign": "Pisces",
+      "transit_type": "slow",
+      "links": [
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Saturn aspects Natal Sun."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Moon",
+          "sign": "Pisces",
+          "desc": "Transit Saturn is with Natal Moon."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Saturn is moving towards Natal Mars."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Saturn aspects Natal Mercury."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Saturn aspects Natal Jupiter."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Saturn",
+          "sign": "Cancer",
+          "desc": "Transit Saturn connects to Natal Saturn."
+        },
+        {
+          "type": "Conjunction (1)",
+          "natal_planet": "Rahu",
+          "sign": "Pisces",
+          "desc": "Transit Saturn is with Natal Rahu."
+        },
+        {
+          "type": "Opposition (7)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Saturn aspects Natal Ketu."
+        }
+      ]
+    },
+    "Rahu": {
+      "transit_sign": "Aquarius",
+      "transit_type": "slow",
+      "links": [
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Moon",
+          "sign": "Pisces",
+          "desc": "Transit Rahu is moving towards Natal Moon."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Venus",
+          "sign": "Libra",
+          "desc": "Transit Rahu connects to Natal Venus."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Rahu",
+          "sign": "Pisces",
+          "desc": "Transit Rahu is moving towards Natal Rahu."
+        }
+      ]
+    },
+    "Ketu": {
+      "transit_sign": "Leo",
+      "transit_type": "slow",
+      "links": [
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Sun",
+          "sign": "Virgo",
+          "desc": "Transit Ketu is moving towards Natal Sun."
+        },
+        {
+          "type": "Trine (5/9)",
+          "natal_planet": "Mars",
+          "sign": "Aries",
+          "desc": "Transit Ketu connects to Natal Mars."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Mercury",
+          "sign": "Virgo",
+          "desc": "Transit Ketu is moving towards Natal Mercury."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Jupiter",
+          "sign": "Virgo",
+          "desc": "Transit Ketu is moving towards Natal Jupiter."
+        },
+        {
+          "type": "12th House (Prev)",
+          "natal_planet": "Saturn",
+          "sign": "Cancer",
+          "desc": "Transit Ketu is supported by/leaving Natal Saturn."
+        },
+        {
+          "type": "2nd House (Next)",
+          "natal_planet": "Ketu",
+          "sign": "Virgo",
+          "desc": "Transit Ketu is moving towards Natal Ketu."
+        }
+      ]
+    }
+  },
+  "Kota_Chakra_Analysis": {
+    "janma_nakshatra": "Revati",
+    "transits": {
+      "Sun": {
+        "nakshatra": "Swati",
+        "region": "Prakaara (Boundary)",
+        "path": "Ingress",
+        "danger_level": "Low"
+      },
+      "Moon": {
+        "nakshatra": "Mrigashirsha",
+        "region": "Prakaara (Boundary)",
+        "path": "Egress",
+        "danger_level": "Low"
+      },
+      "Mars": {
+        "nakshatra": "Ashlesha",
+        "region": "Madhya (Inner-Middle)",
+        "path": "Ingress",
+        "danger_level": "Low"
+      },
+      "Mercury": {
+        "nakshatra": "Vishakha",
+        "region": "Madhya (Inner-Middle)",
+        "path": "Ingress",
+        "danger_level": "Low"
+      },
+      "Jupiter": {
+        "nakshatra": "Ashlesha",
+        "region": "Madhya (Inner-Middle)",
+        "path": "Ingress",
+        "danger_level": "Low"
+      },
+      "Venus": {
+        "nakshatra": "Chitra",
+        "region": "Bahya (Exterior)",
+        "path": "Ingress",
+        "danger_level": "Low"
+      },
+      "Saturn": {
+        "nakshatra": "Uttara Bhadrapada",
+        "region": "Bahya (Exterior)",
+        "path": "Egress",
+        "danger_level": "Low"
+      },
+      "Rahu": {
+        "nakshatra": "Dhanishta",
+        "region": "Stambha (Innermost)",
+        "path": "Egress",
+        "danger_level": "High"
+      },
+      "Ketu": {
+        "nakshatra": "Magha",
+        "region": "Stambha (Innermost)",
+        "path": "Egress",
+        "danger_level": "High"
+      }
+    }
+  },
+  "Tarabala": {
+    "source": "Muh\u016brta Chint\u0101ma\u1e47i / N\u0101rada Sa\u1e41hit\u0101",
+    "birth_nakshatra_idx": 27,
+    "transit_nakshatra_idx": 5,
+    "count": 6,
+    "tara_number": 6,
+    "tara_name": "Sadhana",
+    "tara_english": "Achievement Star",
+    "tara_nature": "Auspicious",
+    "is_tarabala_good": true,
+    "paryaya": 1,
+    "paryaya_rejected": false,
+    "rejection_reason": ""
+  },
+  "Chandrabala": {
+    "source": "Muh\u016brta Chint\u0101ma\u1e47i / K\u0101laprak\u0101\u015bik\u0101",
+    "birth_moon_sign_idx": 11,
+    "transit_moon_sign_idx": 1,
+    "house_from_moon": 3,
+    "nature": "Auspicious",
+    "effect": "Courage & victory",
+    "is_chandrabala_good": true,
+    "is_ashtama_chandra": false,
+    "auspicious_houses": [
+      1,
+      3,
+      6,
+      7,
+      10,
+      11
+    ],
+    "inauspicious_houses": [
+      2,
+      4,
+      5,
+      8,
+      9,
+      12
+    ]
+  }
+}

@@ -1,0 +1,242 @@
+[
+  {
+    "Planet": "Jupiter",
+    "Type": "Quincunx",
+    "Target": "Mars",
+    "Orb": 0.09874528142927375
+  },
+  {
+    "Planet": "Jupiter",
+    "Type": "Semi Sextile",
+    "Target": "Mercury",
+    "Orb": 5.649442328891979
+  },
+  {
+    "Planet": "Jupiter",
+    "Type": "Quintile",
+    "Target": "Saturn",
+    "Orb": 2.333259317887965
+  },
+  {
+    "Planet": "Jupiter",
+    "Type": "Semi Sextile",
+    "Target": "Sun",
+    "Orb": 4.469543866093687
+  },
+  {
+    "Planet": "Ketu",
+    "Type": "Biquintile",
+    "Target": "Mars",
+    "Orb": 1.784488207737411
+  },
+  {
+    "Planet": "Ketu",
+    "Type": "Opposition",
+    "Target": "Moon",
+    "Orb": 1.2804183431010756
+  },
+  {
+    "Planet": "Ketu",
+    "Type": "Opposition",
+    "Target": "Rahu",
+    "Orb": 5.684341886080802e-14
+  },
+  {
+    "Planet": "Ketu",
+    "Type": "Quintile",
+    "Target": "Saturn",
+    "Orb": 5.352483608420172
+  },
+  {
+    "Planet": "Ketu",
+    "Type": "Semi Sextile",
+    "Target": "Venus",
+    "Orb": 5.462414628461261
+  },
+  {
+    "Planet": "Mars",
+    "Type": "Quincunx",
+    "Target": "Jupiter",
+    "Orb": 0.09874528142927375
+  },
+  {
+    "Planet": "Mars",
+    "Type": "Biquintile",
+    "Target": "Ketu",
+    "Orb": 1.784488207737411
+  },
+  {
+    "Planet": "Mars",
+    "Type": "Trine",
+    "Target": "Mercury",
+    "Orb": 5.550697047462705
+  },
+  {
+    "Planet": "Mars",
+    "Type": "Quintile",
+    "Target": "Saturn",
+    "Orb": 3.5679954006827757
+  },
+  {
+    "Planet": "Mars",
+    "Type": "Trine",
+    "Target": "Sun",
+    "Orb": 4.3707985846644135
+  },
+  {
+    "Planet": "Mercury",
+    "Type": "Semi Sextile",
+    "Target": "Jupiter",
+    "Orb": 5.649442328891979
+  },
+  {
+    "Planet": "Mercury",
+    "Type": "Trine",
+    "Target": "Mars",
+    "Orb": 5.550697047462705
+  },
+  {
+    "Planet": "Mercury",
+    "Type": "Semi Square",
+    "Target": "Saturn",
+    "Orb": 4.982701646779944
+  },
+  {
+    "Planet": "Mercury",
+    "Type": "Conjunction",
+    "Target": "Sun",
+    "Orb": 1.1798984627982918
+  },
+  {
+    "Planet": "Mercury",
+    "Type": "Semi Square",
+    "Target": "Venus",
+    "Orb": 3.797599883661377
+  },
+  {
+    "Planet": "Moon",
+    "Type": "Opposition",
+    "Target": "Ketu",
+    "Orb": 1.2804183431010756
+  },
+  {
+    "Planet": "Moon",
+    "Type": "Conjunction",
+    "Target": "Rahu",
+    "Orb": 1.2804183431011325
+  },
+  {
+    "Planet": "Rahu",
+    "Type": "Opposition",
+    "Target": "Ketu",
+    "Orb": 5.684341886080802e-14
+  },
+  {
+    "Planet": "Rahu",
+    "Type": "Conjunction",
+    "Target": "Moon",
+    "Orb": 1.2804183431011325
+  },
+  {
+    "Planet": "Rahu",
+    "Type": "Quincunx",
+    "Target": "Venus",
+    "Orb": 5.462414628461204
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Quintile",
+    "Target": "Jupiter",
+    "Orb": 2.333259317887965
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Quintile",
+    "Target": "Ketu",
+    "Orb": 5.352483608420172
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Quintile",
+    "Target": "Mars",
+    "Orb": 3.5679954006827757
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Semi Square",
+    "Target": "Mercury",
+    "Orb": 4.982701646779944
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Semi Square",
+    "Target": "Sun",
+    "Orb": 3.802803183981652
+  },
+  {
+    "Planet": "Saturn",
+    "Type": "Square",
+    "Target": "Venus",
+    "Orb": 1.185101763118567
+  },
+  {
+    "Planet": "Sun",
+    "Type": "Semi Sextile",
+    "Target": "Jupiter",
+    "Orb": 4.469543866093687
+  },
+  {
+    "Planet": "Sun",
+    "Type": "Trine",
+    "Target": "Mars",
+    "Orb": 4.3707985846644135
+  },
+  {
+    "Planet": "Sun",
+    "Type": "Conjunction",
+    "Target": "Mercury",
+    "Orb": 1.1798984627982918
+  },
+  {
+    "Planet": "Sun",
+    "Type": "Semi Square",
+    "Target": "Saturn",
+    "Orb": 3.802803183981652
+  },
+  {
+    "Planet": "Sun",
+    "Type": "Semi Square",
+    "Target": "Venus",
+    "Orb": 2.617701420863085
+  },
+  {
+    "Planet": "Venus",
+    "Type": "Semi Sextile",
+    "Target": "Ketu",
+    "Orb": 5.462414628461261
+  },
+  {
+    "Planet": "Venus",
+    "Type": "Semi Square",
+    "Target": "Mercury",
+    "Orb": 3.797599883661377
+  },
+  {
+    "Planet": "Venus",
+    "Type": "Quincunx",
+    "Target": "Rahu",
+    "Orb": 5.462414628461204
+  },
+  {
+    "Planet": "Venus",
+    "Type": "Square",
+    "Target": "Saturn",
+    "Orb": 1.185101763118567
+  },
+  {
+    "Planet": "Venus",
+    "Type": "Semi Square",
+    "Target": "Sun",
+    "Orb": 2.617701420863085
+  }
+]

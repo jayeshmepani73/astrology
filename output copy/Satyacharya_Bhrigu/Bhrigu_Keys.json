@@ -1,0 +1,16 @@
+{
+  "Permutation_Keys": {
+    "house_key_full": "Sun8-Moon2-Mars3-Mercury8-Jupiter8-Venus9-Saturn6-Rahu2-Ketu8",
+    "house_key_7": "Sun8-Moon2-Mars3-Mercury8-Jupiter8-Venus9-Saturn6",
+    "sign_key_full": "SunVir-MoonPis-MarsAri-MercuryVir-JupiterVir-VenusLib-SaturnCan-RahuPis-KetuVir",
+    "bhrigu_nandi_key": "Ari:Mars|Can:Saturn|Vir:Jupiter,Ketu,Mercury,Sun|Lib:Venus|Pis:Moon,Rahu",
+    "ascendant_sign": "Aquarius"
+  },
+  "Bhrigu_Chakra_Paddhati": {
+    "current_age": 21.10879889099041,
+    "active_house_number": 10,
+    "active_sign_name": "Scorpio",
+    "active_sign_id": 7,
+    "cycle_number": 2
+  }
+}

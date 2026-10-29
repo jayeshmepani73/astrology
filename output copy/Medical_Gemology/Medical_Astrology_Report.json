@@ -1,0 +1,273 @@
+{
+  "constitutional_dosha": {
+    "lagna_lord": "Saturn",
+    "moon_lord": "Jupiter",
+    "strongest_planet": "Moon",
+    "primary_dosha_makeup": "Primary: Kapha (Water/Phlegm) (Strongest Planet), Secondary: Vata (Air/Wind) (Lagna Lord)",
+    "dosha_breakdown_by_planet": {
+      "Sun": "Pitta (Fire/Bile)",
+      "Moon": "Kapha (Water/Phlegm)",
+      "Mars": "Pitta (Fire/Bile)",
+      "Mercury": "Tridosha (Mixed)",
+      "Jupiter": "Kapha (Phlegm/Ether)",
+      "Venus": "Kapha (Water/Phlegm)",
+      "Saturn": "Vata (Air/Wind)",
+      "Rahu": "Vata (Air/Wind)",
+      "Ketu": "Vata (Air/Wind)"
+    }
+  },
+  "vitality_and_immunity": {
+    "status": "Compromised immunity detected.",
+    "lagna_lord_afflictions": [
+      "Placed in Dusthana (6th house)",
+      "Aspected by Malefics (Mars)"
+    ],
+    "moon_afflictions": [
+      "Aspected by Malefics (Sun)"
+    ]
+  },
+  "bphs_critical_health_points": {
+    "khara_drekkana_22nd": {
+      "kharesh_lord": "Mercury",
+      "highly_susceptible_body_part": "Left Jaw",
+      "description": "The 22nd Drekkana from Lagna. Its lord (Kharesh) and the body part it signifies are highly vulnerable to disease, surgery, or crisis during its periods."
+    },
+    "64th_navamsa_from_moon": {
+      "lord": "Mars",
+      "description": "The 64th Navamsa lord indicates sudden health crises, psychological trauma, or severe illness when activated by malefic transits or dashas."
+    }
+  },
+  "kala_purusha_anatomy": {
+    "description": "Planets placed in Dusthana houses (6th, 8th, 12th) activate disease in the body region ruled by their sign in the Kala Purusha (Cosmic Man) framework.",
+    "vulnerable_regions": [
+      {
+        "planet": "Sun",
+        "sign_placement": "Virgo",
+        "house": 8,
+        "vulnerable_body_region": "Intestines, Lower Abdomen, Digestive Tract, Navel",
+        "interpretation": "Sun in Virgo (8th house) creates vulnerability in the Intestines, Lower Abdomen, Digestive Tract, Navel region."
+      },
+      {
+        "planet": "Mercury",
+        "sign_placement": "Virgo",
+        "house": 8,
+        "vulnerable_body_region": "Intestines, Lower Abdomen, Digestive Tract, Navel",
+        "interpretation": "Mercury in Virgo (8th house) creates vulnerability in the Intestines, Lower Abdomen, Digestive Tract, Navel region."
+      },
+      {
+        "planet": "Jupiter",
+        "sign_placement": "Virgo",
+        "house": 8,
+        "vulnerable_body_region": "Intestines, Lower Abdomen, Digestive Tract, Navel",
+        "interpretation": "Jupiter in Virgo (8th house) creates vulnerability in the Intestines, Lower Abdomen, Digestive Tract, Navel region."
+      },
+      {
+        "planet": "Saturn",
+        "sign_placement": "Cancer",
+        "house": 6,
+        "vulnerable_body_region": "Chest, Breast, Stomach, Ribs",
+        "interpretation": "Saturn in Cancer (6th house) creates vulnerability in the Chest, Breast, Stomach, Ribs region."
+      },
+      {
+        "planet": "Ketu",
+        "sign_placement": "Virgo",
+        "house": 8,
+        "vulnerable_body_region": "Intestines, Lower Abdomen, Digestive Tract, Navel",
+        "interpretation": "Ketu in Virgo (8th house) creates vulnerability in the Intestines, Lower Abdomen, Digestive Tract, Navel region."
+      }
+    ]
+  },
+  "sapta_dhatu_tissue_analysis": {
+    "description": "Each planet governs a specific bodily tissue (Dhatu). When a planet is severely afflicted (Dusthana, Debilitation, Combustion, or heavy malefic aspects), its corresponding tissue weakens.",
+    "weakened_tissues": [
+      {
+        "planet": "Sun",
+        "dhatu": "Asthi (Bones)",
+        "tissue_function": "Structural framework, skeletal strength, calcium metabolism",
+        "affliction_reasons": [
+          "placed in Dusthana (8th house)"
+        ],
+        "interpretation": "Sun is afflicted (placed in Dusthana (8th house)), weakening the Asthi (Bones) tissue. This may cause issues related to: Structural framework, skeletal strength, calcium metabolism."
+      },
+      {
+        "planet": "Mercury",
+        "dhatu": "Rasa (Plasma/Lymph)",
+        "tissue_function": "Nutrient transport, skin sensitivity, hydration, intellectual processing",
+        "affliction_reasons": [
+          "placed in Dusthana (8th house)",
+          "combust"
+        ],
+        "interpretation": "Mercury is afflicted (placed in Dusthana (8th house), combust), weakening the Rasa (Plasma/Lymph) tissue. This may cause issues related to: Nutrient transport, skin sensitivity, hydration, intellectual processing."
+      },
+      {
+        "planet": "Jupiter",
+        "dhatu": "Meda (Fat/Adipose)",
+        "tissue_function": "Energy storage, hormonal cushioning, organ protection, liver function",
+        "affliction_reasons": [
+          "placed in Dusthana (8th house)"
+        ],
+        "interpretation": "Jupiter is afflicted (placed in Dusthana (8th house)), weakening the Meda (Fat/Adipose) tissue. This may cause issues related to: Energy storage, hormonal cushioning, organ protection, liver function."
+      },
+      {
+        "planet": "Saturn",
+        "dhatu": "Mamsa (Muscle Tissue)",
+        "tissue_function": "Muscular strength, body stability, joint support, physical endurance",
+        "affliction_reasons": [
+          "placed in Dusthana (6th house)"
+        ],
+        "interpretation": "Saturn is afflicted (placed in Dusthana (6th house)), weakening the Mamsa (Muscle Tissue) tissue. This may cause issues related to: Muscular strength, body stability, joint support, physical endurance."
+      }
+    ]
+  },
+  "pathological_susceptibilities": {
+    "description": "Based on classical texts (BPHS, Phaladeepika, Saravali), planets placed in Dusthana houses or suffering from debilitation/combustion indicate susceptibility to specific diseases.",
+    "active_pathologies": [
+      {
+        "planet": "Sun",
+        "placement": "Virgo (8th house)",
+        "dignity": "Friend",
+        "is_combust": false,
+        "body_rulership": "Hridaya (Heart), Netra (Eyes), Shira (Head), Asthi (Bones), Udara (Stomach)",
+        "susceptible_diseases": [
+          "Hridaya Roga (heart diseases & cardiac weakness)",
+          "Netra Roga (eye diseases, especially right eye)",
+          "Asthi Bhagna & Asthi Kshaya (bone fractures & bone degeneration)",
+          "Raktachapa Vriddhi (high blood pressure)",
+          "Shirahshula (headaches & migraines)",
+          "Jwara & Ushna Vikara (fevers & heat-related disorders, Pitta imbalance)",
+          "Pittaja Vikara (bile disorders & liver inflammation)",
+          "Khalitya (hair thinning & baldness)",
+          "Amlapitta & Parinama Shula (gastric ulcers & acid disorders)"
+        ],
+        "malefic_aspects": [
+          "Saturn"
+        ]
+      },
+      {
+        "planet": "Mercury",
+        "placement": "Virgo (8th house)",
+        "dignity": "Exalted",
+        "is_combust": true,
+        "body_rulership": "Naadi (Nervous System), Tvak (Skin), Phupphusa (Lungs), Antra (Intestines), Jihva (Tongue), Hasta (Hands)",
+        "susceptible_diseases": [
+          "Vataja Naadi Vikara (nervous disorders \u2014 tremors, tics, nerve pain)",
+          "Vakya Dosha & Minmina (speech impediments & stammering)",
+          "Kushtha Roga (skin diseases \u2014 Vicharchika/eczema, Kitibha/psoriasis, Shvitra/vitiligo)",
+          "Shvasa & Tamaka Shvasa (asthma & respiratory spasms)",
+          "Grahani Roga & Adhmana (intestinal disorders, flatulence & bloating)",
+          "Chittodvega & Anavasthita Chitta (mental restlessness & inability to concentrate)",
+          "Galaganda (goitre/thyroid swelling)",
+          "Smriti Bhramsha (memory loss & cognitive impairment)",
+          "Nasaroga & Pratishyaya (nasal & sinus afflictions)"
+        ],
+        "malefic_aspects": [
+          "Saturn"
+        ]
+      },
+      {
+        "planet": "Jupiter",
+        "placement": "Virgo (8th house)",
+        "dignity": "Neutral",
+        "is_combust": false,
+        "body_rulership": "Yakrit (Liver), Meda (Fat), Pliha (Spleen), Karna (Ears), Uru (Thighs), Agnyashaya (Pancreas)",
+        "susceptible_diseases": [
+          "Sthaulya & Medoroga (obesity & excessive fat accumulation)",
+          "Prameha & Madhumeha (urinary/sugar disorders including Madhumeha/diabetes)",
+          "Yakrit Vriddhi & Yakrit Roga (liver enlargement & liver diseases)",
+          "Kamala & Pittashaya Roga (jaundice & gallbladder problems)",
+          "Granthi & Arbuda (tumors & abnormal growths)",
+          "Karna Roga & Badhirya (ear diseases & hearing impairment)",
+          "Prameha Poorvarupa (early-stage sugar metabolism disorders)",
+          "Pliha Roga (spleen disorders)",
+          "Meda Dhatu Dushti (fat tissue vitiation & lipid disorders)"
+        ],
+        "malefic_aspects": [
+          "Saturn"
+        ]
+      },
+      {
+        "planet": "Saturn",
+        "placement": "Cancer (6th house)",
+        "dignity": "Neutral",
+        "is_combust": false,
+        "body_rulership": "Asthi (Bones), Danta (Teeth), Naadi (Nerves), Sandhi (Joints), Janu (Knees), Jangha (Legs), Kesha (Hair)",
+        "susceptible_diseases": [
+          "Chirakari Roga (chronic & long-term degenerative conditions)",
+          "Sandhigata Vata & Amavata (arthritis, rheumatism & joint pain)",
+          "Pakshavadha & Kampavata (paralysis, tremors & nerve degeneration)",
+          "Danta Roga & Dantavestha (dental problems & gum diseases)",
+          "Vishada & Dainya (depression, melancholia & chronic fatigue/Klaibyata)",
+          "Vibandha (constipation & bowel obstruction)",
+          "Siraja Granthi (varicose veins & venous disorders)",
+          "Asthi Kshaya & Majja Kshaya (bone & marrow depletion)",
+          "Arbuda \u2014 Chirakari (chronic, slow-developing tumors/malignancies)",
+          "Sheeta Vikara & Vataja Nanatmaja (cold extremities & Vata disorders)"
+        ],
+        "malefic_aspects": [
+          "Mars"
+        ]
+      },
+      {
+        "planet": "Ketu",
+        "placement": "Virgo (8th house)",
+        "dignity": "Neutral",
+        "is_combust": false,
+        "body_rulership": "Paada (Feet), Kati-Pradesha (lower spine), Naadi (Nerves), Sukshma Sharira (subtle/psychic body)",
+        "susceptible_diseases": [
+          "Agantuja Roga (sudden, unexplained illnesses)",
+          "Agni-Shastra Abhighata (injuries from fire or sharp instruments)",
+          "Manasa-Sharira Vikara & Karma Roga (psychosomatic & karmic diseases)",
+          "Mahamari (epidemics of unknown origin)",
+          "Krimi Roga \u2014 Purishaja (intestinal worms & parasites)",
+          "Vishama Jwara \u2014 Agantuja (sudden-onset fevers of external origin)",
+          "Bhutavidya Vikara (spiritual afflictions & possession symptoms)",
+          "Paada Roga & Adho-Anga Vikara (foot injuries & lower extremity diseases)",
+          "Oja Kshaya (depletion of vital essence / immunity collapse)",
+          "Naadi Kshata & Vata Nanatmaja (nerve damage & neuropathic conditions)"
+        ],
+        "malefic_aspects": [
+          "Saturn"
+        ]
+      }
+    ]
+  },
+  "dusthana_house_health_analysis": {
+    "description": "Detailed analysis of the 6th (Disease), 8th (Chronic/Death), and 12th (Hospitalization) houses \u2014 their lords, occupants, and health implications.",
+    "houses": {
+      "6th_house": {
+        "sign": "Cancer",
+        "signification": "Diseases, immunity, intestines, digestive disorders, enemies of health, wounds, debts",
+        "lord": "Moon",
+        "lord_placement": "Pisces (2th house)",
+        "lord_dignity": "Friend",
+        "occupying_planets": [
+          "Saturn"
+        ]
+      },
+      "8th_house": {
+        "sign": "Virgo",
+        "signification": "Chronic diseases, death, longevity crisis, genitals, rectum, pelvic region, hidden illnesses",
+        "lord": "Mercury",
+        "lord_placement": "Virgo (8th house)",
+        "lord_dignity": "Exalted",
+        "occupying_planets": [
+          "Sun",
+          "Mercury",
+          "Jupiter",
+          "Ketu"
+        ]
+      },
+      "12th_house": {
+        "sign": "Capricorn",
+        "signification": "Feet, left eye, hospitalization, confinement, sleep disorders, spiritual problems, bed pleasures",
+        "lord": "Saturn",
+        "lord_placement": "Cancer (6th house)",
+        "lord_dignity": "Neutral",
+        "occupying_planets": [
+          "Empty"
+        ]
+      }
+    }
+  },
+  "ayurvedic_advice": "Focus on pacifying the dominant Dosha through diet and lifestyle. Extra caution is advised during the planetary periods of the Kharesh, 64th Navamsa Lord, and any planet triggering active pathologies. Consult an Ayurvedic practitioner for personalized Dosha management."
+}

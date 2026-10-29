@@ -1,0 +1,969 @@
+{
+  "method": "Fixed sky at each second. A zone ends when the division lagna or a planet sign in that division changes. Houses are whole-sign houses from that division lagna.",
+  "decisive_divisions": [
+    "D1",
+    "D3",
+    "D4",
+    "D6",
+    "D9",
+    "D10",
+    "D12",
+    "D16",
+    "D20",
+    "D24",
+    "D27",
+    "D30"
+  ],
+  "not_used_to_choose_a_second": [
+    "D2",
+    "D5",
+    "D7",
+    "D8",
+    "D11",
+    "D40",
+    "D45",
+    "D60",
+    "D72",
+    "D81",
+    "D108",
+    "D144",
+    "D150",
+    "D300"
+  ],
+  "pass_intersection": [],
+  "summary": {
+    "D1": {
+      "zones": 2,
+      "pass": [
+        {
+          "start": "17:06:09",
+          "end": "17:30:00",
+          "seconds": 1431,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: 4th is soft or holds Moon, Venus, or Jupiter",
+            "pass: 2nd holds Moon, Venus, or Mercury",
+            "pass: 9th holds Venus or Jupiter",
+            "pass: 6th or 10th carries service or care"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": [
+        {
+          "start": "16:30:00",
+          "end": "17:06:09",
+          "seconds": 2169,
+          "lagna": "Capricorn",
+          "notes": [
+            "fail: 4th holds Mars, so the home is heated",
+            "partial: speech planets are in the 3rd, not the 2nd",
+            "fail: Ketu is in the 9th without Venus",
+            "pass: 6th or 10th carries service or care"
+          ]
+        }
+      ]
+    },
+    "D2": {
+      "zones": 1,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D3": {
+      "zones": 3,
+      "pass": [],
+      "partial": [
+        {
+          "start": "16:32:36",
+          "end": "17:30:00",
+          "seconds": 3444,
+          "lagna": "Virgo",
+          "notes": [
+            "pass: Moon, Venus, or Mercury is in the 1st, 2nd, or 3rd",
+            "partial: Mars is not on the initiative houses"
+          ]
+        }
+      ],
+      "fail": [
+        {
+          "start": "16:30:00",
+          "end": "16:32:36",
+          "seconds": 156,
+          "lagna": "Taurus",
+          "notes": [
+            "fail: speech planets are absent from the 1st, 2nd, and 3rd",
+            "partial: Mars is not on the initiative houses"
+          ]
+        }
+      ]
+    },
+    "D4": {
+      "zones": 3,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "16:41:09",
+          "seconds": 669,
+          "lagna": "Cancer",
+          "notes": [
+            "pass: 4th is soft or holds Moon, Venus, or Jupiter"
+          ]
+        },
+        {
+          "start": "17:06:09",
+          "end": "17:30:00",
+          "seconds": 1431,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: 4th is soft or holds Moon, Venus, or Jupiter"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": [
+        {
+          "start": "16:41:09",
+          "end": "17:06:09",
+          "seconds": 1500,
+          "lagna": "Libra",
+          "notes": [
+            "fail: 4th holds Mars"
+          ]
+        }
+      ]
+    },
+    "D5": {
+      "zones": 4,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "17:25:29",
+          "seconds": 3329,
+          "lagna": "Capricorn",
+          "notes": [
+            "pass: learning houses hold Mercury, Jupiter, or the Moon"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "17:25:29",
+          "end": "17:30:00",
+          "seconds": 271,
+          "lagna": "Aquarius",
+          "notes": [
+            "partial: learning houses do not hold the study planets"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D6": {
+      "zones": 5,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "17:22:18",
+          "seconds": 3138,
+          "lagna": "Capricorn",
+          "notes": [
+            "pass: illness or service houses hold Saturn, Moon, or Jupiter"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "17:22:18",
+          "end": "17:30:00",
+          "seconds": 462,
+          "lagna": "Taurus",
+          "notes": [
+            "partial: cold and illness are not on the 1st, 6th, or 12th"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D7": {
+      "zones": 6,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D8": {
+      "zones": 5,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D9": {
+      "zones": 7,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "16:32:36",
+          "seconds": 156,
+          "lagna": "Gemini",
+          "notes": [
+            "pass: Jupiter or Venus is in the 1st, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:55:09",
+          "end": "17:16:57",
+          "seconds": 1308,
+          "lagna": "Virgo",
+          "notes": [
+            "pass: Jupiter or Venus is in the 1st, 5th, or 9th"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": [
+        {
+          "start": "16:32:36",
+          "end": "16:55:09",
+          "seconds": 1353,
+          "lagna": "Cancer",
+          "notes": [
+            "fail: Ketu rises or occupies the 9th"
+          ]
+        },
+        {
+          "start": "17:16:57",
+          "end": "17:30:00",
+          "seconds": 783,
+          "lagna": "Scorpio",
+          "notes": [
+            "fail: Ketu rises or occupies the 9th"
+          ]
+        }
+      ]
+    },
+    "D10": {
+      "zones": 7,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "17:30:00",
+          "seconds": 3600,
+          "lagna": "Pisces",
+          "notes": [
+            "pass: care, skill, or Saturn is in the 1st, 6th, 10th, or 12th"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": []
+    },
+    "D11": {
+      "zones": 8,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D12": {
+      "zones": 8,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "16:32:36",
+          "seconds": 156,
+          "lagna": "Leo",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 2nd, or 4th"
+          ]
+        },
+        {
+          "start": "16:41:09",
+          "end": "16:57:55",
+          "seconds": 1006,
+          "lagna": "Libra",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 2nd, or 4th"
+          ]
+        },
+        {
+          "start": "17:14:16",
+          "end": "17:30:00",
+          "seconds": 944,
+          "lagna": "Pisces",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 2nd, or 4th"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": [
+        {
+          "start": "16:32:36",
+          "end": "16:41:09",
+          "seconds": 513,
+          "lagna": "Virgo",
+          "notes": [
+            "fail: family houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "16:57:55",
+          "end": "17:14:16",
+          "seconds": 981,
+          "lagna": "Sagittarius",
+          "notes": [
+            "fail: family houses lack Moon, Venus, and Jupiter"
+          ]
+        }
+      ]
+    },
+    "D16": {
+      "zones": 10,
+      "pass": [
+        {
+          "start": "17:06:09",
+          "end": "17:18:18",
+          "seconds": 729,
+          "lagna": "Leo",
+          "notes": [
+            "pass: Moon or Venus is in the 1st, 4th, or 5th"
+          ]
+        },
+        {
+          "start": "17:24:18",
+          "end": "17:30:00",
+          "seconds": 342,
+          "lagna": "Scorpio",
+          "notes": [
+            "pass: Moon or Venus is in the 1st, 4th, or 5th"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:30:00",
+          "end": "16:34:45",
+          "seconds": 285,
+          "lagna": "Aquarius",
+          "notes": [
+            "partial: 4th sign is soft, without Moon or Venus there"
+          ]
+        }
+      ],
+      "fail": [
+        {
+          "start": "16:34:45",
+          "end": "17:06:09",
+          "seconds": 1884,
+          "lagna": "Pisces",
+          "notes": [
+            "fail: comfort houses lack Moon and Venus"
+          ]
+        },
+        {
+          "start": "17:18:18",
+          "end": "17:24:18",
+          "seconds": 360,
+          "lagna": "Libra",
+          "notes": [
+            "fail: comfort houses lack Moon and Venus"
+          ]
+        }
+      ]
+    },
+    "D20": {
+      "zones": 13,
+      "pass": [
+        {
+          "start": "16:36:02",
+          "end": "16:41:09",
+          "seconds": 307,
+          "lagna": "Gemini",
+          "notes": [
+            "pass: Jupiter or Venus is in a worship house, or Jupiter is in the 12th"
+          ]
+        },
+        {
+          "start": "16:56:16",
+          "end": "17:01:13",
+          "seconds": 297,
+          "lagna": "Libra",
+          "notes": [
+            "pass: Jupiter or Venus is in a worship house, or Jupiter is in the 12th"
+          ]
+        },
+        {
+          "start": "17:15:53",
+          "end": "17:25:29",
+          "seconds": 576,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: Jupiter or Venus is in a worship house, or Jupiter is in the 12th"
+          ]
+        }
+      ],
+      "partial": [],
+      "fail": [
+        {
+          "start": "16:30:00",
+          "end": "16:36:02",
+          "seconds": 362,
+          "lagna": "Aries",
+          "notes": [
+            "fail: worship houses lack Jupiter and Venus"
+          ]
+        },
+        {
+          "start": "16:41:09",
+          "end": "16:56:16",
+          "seconds": 907,
+          "lagna": "Cancer",
+          "notes": [
+            "fail: worship houses lack Jupiter and Venus"
+          ]
+        },
+        {
+          "start": "17:01:13",
+          "end": "17:15:53",
+          "seconds": 880,
+          "lagna": "Scorpio",
+          "notes": [
+            "fail: worship houses lack Jupiter and Venus"
+          ]
+        },
+        {
+          "start": "17:25:29",
+          "end": "17:30:00",
+          "seconds": 271,
+          "lagna": "Aries",
+          "notes": [
+            "fail: worship houses lack Jupiter and Venus"
+          ]
+        }
+      ]
+    },
+    "D24": {
+      "zones": 15,
+      "pass": [
+        {
+          "start": "16:41:09",
+          "end": "16:45:23",
+          "seconds": 254,
+          "lagna": "Capricorn",
+          "notes": [
+            "pass: Mercury is in a study house and Moon, Venus, or Jupiter is in a care house"
+          ]
+        },
+        {
+          "start": "17:02:03",
+          "end": "17:06:09",
+          "seconds": 246,
+          "lagna": "Gemini",
+          "notes": [
+            "pass: Mercury is in a study house and Moon, Venus, or Jupiter is in a care house"
+          ]
+        },
+        {
+          "start": "17:10:13",
+          "end": "17:14:16",
+          "seconds": 243,
+          "lagna": "Virgo",
+          "notes": [
+            "pass: Mercury is in a study house and Moon, Venus, or Jupiter is in a care house"
+          ]
+        },
+        {
+          "start": "17:26:17",
+          "end": "17:30:00",
+          "seconds": 223,
+          "lagna": "Capricorn",
+          "notes": [
+            "pass: Mercury is in a study house and Moon, Venus, or Jupiter is in a care house"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:30:00",
+          "end": "16:41:09",
+          "seconds": 669,
+          "lagna": "Libra",
+          "notes": [
+            "partial: only one of commerce and care is present"
+          ]
+        },
+        {
+          "start": "16:45:23",
+          "end": "17:02:03",
+          "seconds": 1000,
+          "lagna": "Aquarius",
+          "notes": [
+            "partial: only one of commerce and care is present"
+          ]
+        },
+        {
+          "start": "17:06:09",
+          "end": "17:10:13",
+          "seconds": 244,
+          "lagna": "Leo",
+          "notes": [
+            "partial: only one of commerce and care is present"
+          ]
+        },
+        {
+          "start": "17:14:16",
+          "end": "17:26:17",
+          "seconds": 721,
+          "lagna": "Libra",
+          "notes": [
+            "partial: only one of commerce and care is present"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D27": {
+      "zones": 17,
+      "pass": [
+        {
+          "start": "16:43:59",
+          "end": "16:51:27",
+          "seconds": 448,
+          "lagna": "Aries",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, or 5th"
+          ]
+        },
+        {
+          "start": "16:55:09",
+          "end": "17:02:30",
+          "seconds": 441,
+          "lagna": "Cancer",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, or 5th"
+          ]
+        },
+        {
+          "start": "17:09:46",
+          "end": "17:13:22",
+          "seconds": 216,
+          "lagna": "Scorpio",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, or 5th"
+          ]
+        },
+        {
+          "start": "17:27:36",
+          "end": "17:30:00",
+          "seconds": 144,
+          "lagna": "Aries",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, or 5th"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:30:00",
+          "end": "16:32:36",
+          "seconds": 156,
+          "lagna": "Sagittarius",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        },
+        {
+          "start": "16:36:25",
+          "end": "16:43:59",
+          "seconds": 454,
+          "lagna": "Aquarius",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        },
+        {
+          "start": "16:51:27",
+          "end": "16:55:09",
+          "seconds": 222,
+          "lagna": "Gemini",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        },
+        {
+          "start": "17:02:30",
+          "end": "17:09:46",
+          "seconds": 436,
+          "lagna": "Virgo",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        },
+        {
+          "start": "17:13:22",
+          "end": "17:16:57",
+          "seconds": 215,
+          "lagna": "Sagittarius",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        },
+        {
+          "start": "17:20:31",
+          "end": "17:27:36",
+          "seconds": 425,
+          "lagna": "Aquarius",
+          "notes": [
+            "partial: strength houses are mixed"
+          ]
+        }
+      ],
+      "fail": [
+        {
+          "start": "16:32:36",
+          "end": "16:36:25",
+          "seconds": 229,
+          "lagna": "Capricorn",
+          "notes": [
+            "fail: Mars or Saturn rises and the mild planets are off the 1st, 4th, and 5th"
+          ]
+        },
+        {
+          "start": "17:16:57",
+          "end": "17:20:31",
+          "seconds": 214,
+          "lagna": "Capricorn",
+          "notes": [
+            "fail: Mars or Saturn rises and the mild planets are off the 1st, 4th, and 5th"
+          ]
+        }
+      ]
+    },
+    "D30": {
+      "zones": 5,
+      "pass": [
+        {
+          "start": "16:32:36",
+          "end": "16:49:35",
+          "seconds": 1019,
+          "lagna": "Capricorn",
+          "notes": [
+            "pass: a mild planet and Saturn or the Moon mark temper and cold"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:30:00",
+          "end": "16:32:36",
+          "seconds": 156,
+          "lagna": "Pisces",
+          "notes": [
+            "partial: only temper or only cold is shown"
+          ]
+        },
+        {
+          "start": "16:49:35",
+          "end": "17:30:00",
+          "seconds": 2425,
+          "lagna": "Scorpio",
+          "notes": [
+            "partial: only temper or only cold is shown"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D40": {
+      "zones": 26,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "16:33:28",
+          "seconds": 208,
+          "lagna": "Scorpio",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:36:02",
+          "end": "16:43:42",
+          "seconds": 460,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:46:14",
+          "end": "17:03:41",
+          "seconds": 1047,
+          "lagna": "Gemini",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "17:06:09",
+          "end": "17:08:35",
+          "seconds": 146,
+          "lagna": "Aries",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "17:13:28",
+          "end": "17:20:42",
+          "seconds": 434,
+          "lagna": "Cancer",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "17:23:06",
+          "end": "17:27:52",
+          "seconds": 286,
+          "lagna": "Scorpio",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:33:28",
+          "end": "16:36:02",
+          "seconds": 154,
+          "lagna": "Capricorn",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "16:43:42",
+          "end": "16:46:14",
+          "seconds": 152,
+          "lagna": "Taurus",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:03:41",
+          "end": "17:06:09",
+          "seconds": 148,
+          "lagna": "Capricorn",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:08:35",
+          "end": "17:13:28",
+          "seconds": 293,
+          "lagna": "Taurus",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:20:42",
+          "end": "17:23:06",
+          "seconds": 144,
+          "lagna": "Libra",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:27:52",
+          "end": "17:30:00",
+          "seconds": 128,
+          "lagna": "Capricorn",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D45": {
+      "zones": 30,
+      "pass": [
+        {
+          "start": "16:30:00",
+          "end": "16:30:18",
+          "seconds": 18,
+          "lagna": "Leo",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:32:36",
+          "end": "16:39:27",
+          "seconds": 411,
+          "lagna": "Libra",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:41:43",
+          "end": "16:52:56",
+          "seconds": 673,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:55:09",
+          "end": "16:57:22",
+          "seconds": 133,
+          "lagna": "Leo",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "16:59:34",
+          "end": "17:08:19",
+          "seconds": 525,
+          "lagna": "Libra",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "17:10:29",
+          "end": "17:16:57",
+          "seconds": 388,
+          "lagna": "Libra",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        },
+        {
+          "start": "17:19:06",
+          "end": "17:29:43",
+          "seconds": 637,
+          "lagna": "Aquarius",
+          "notes": [
+            "pass: Moon, Venus, or Jupiter is in the 1st, 4th, 5th, or 9th"
+          ]
+        }
+      ],
+      "partial": [
+        {
+          "start": "16:30:18",
+          "end": "16:32:36",
+          "seconds": 138,
+          "lagna": "Virgo",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "16:39:27",
+          "end": "16:41:43",
+          "seconds": 136,
+          "lagna": "Capricorn",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "16:52:56",
+          "end": "16:55:09",
+          "seconds": 133,
+          "lagna": "Cancer",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "16:57:22",
+          "end": "16:59:34",
+          "seconds": 132,
+          "lagna": "Virgo",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:08:19",
+          "end": "17:10:29",
+          "seconds": 130,
+          "lagna": "Virgo",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:16:57",
+          "end": "17:19:06",
+          "seconds": 129,
+          "lagna": "Capricorn",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        },
+        {
+          "start": "17:29:43",
+          "end": "17:30:00",
+          "seconds": 17,
+          "lagna": "Cancer",
+          "notes": [
+            "partial: those houses lack Moon, Venus, and Jupiter"
+          ]
+        }
+      ],
+      "fail": []
+    },
+    "D60": {
+      "zones": 39,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D72": {
+      "zones": 45,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D81": {
+      "zones": 53,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D108": {
+      "zones": 69,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D144": {
+      "zones": 92,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D150": {
+      "zones": 94,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    },
+    "D300": {
+      "zones": 191,
+      "pass": [],
+      "partial": [],
+      "fail": []
+    }
+  }
+}

@@ -1,0 +1,211 @@
+{
+  "Sun": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)"
+    ],
+    "Deeptadi": "Shanta (Peaceful)",
+    "Sayanaadi": {
+      "primary_id": 5,
+      "primary_name": "Gamana (Going)",
+      "sub_state": "Drishti (Sight)",
+      "description": "Giving medium results.",
+      "calc_details": {
+        "S": 12,
+        "P": 1,
+        "N": 1,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 77,
+        "Rem": 5
+      }
+    }
+  },
+  "Moon": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)"
+    ],
+    "Deeptadi": "Shanta (Peaceful)",
+    "Sayanaadi": {
+      "primary_id": 11,
+      "primary_name": "Kautuka (Eager/Curious)",
+      "sub_state": "Drishti (Sight)",
+      "description": "Giving medium results.",
+      "calc_details": {
+        "S": 27,
+        "P": 2,
+        "N": 7,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 443,
+        "Rem": 11
+      }
+    }
+  },
+  "Mars": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)"
+    ],
+    "Deeptadi": "Svastha (Content)",
+    "Sayanaadi": {
+      "primary_id": 2,
+      "primary_name": "Upavesana (Sitting)",
+      "sub_state": "Drishti (Sight)",
+      "description": "Giving medium results.",
+      "calc_details": {
+        "S": 3,
+        "P": 3,
+        "N": 9,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 146,
+        "Rem": 2
+      }
+    }
+  },
+  "Mercury": {
+    "Lajjitadi": [
+      "Garvita (Proud)",
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)",
+      "Kshobhita (Agitated)"
+    ],
+    "Deeptadi": "Deepta (Radiant)",
+    "Sayanaadi": {
+      "primary_id": 5,
+      "primary_name": "Gamana (Going)",
+      "sub_state": "Cheshta (Vigour)",
+      "description": "Giving full results. Extremely intense.",
+      "calc_details": {
+        "S": 12,
+        "P": 4,
+        "N": 2,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 161,
+        "Rem": 5
+      }
+    }
+  },
+  "Jupiter": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)",
+      "Kshobhita (Agitated)"
+    ],
+    "Deeptadi": "Dina (Depressed)",
+    "Sayanaadi": {
+      "primary_id": 11,
+      "primary_name": "Kautuka (Eager/Curious)",
+      "sub_state": "Drishti (Sight)",
+      "description": "Giving medium results.",
+      "calc_details": {
+        "S": 14,
+        "P": 5,
+        "N": 9,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 695,
+        "Rem": 11
+      }
+    }
+  },
+  "Venus": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)"
+    ],
+    "Deeptadi": "Svastha (Content)",
+    "Sayanaadi": {
+      "primary_id": 11,
+      "primary_name": "Kautuka (Eager/Curious)",
+      "sub_state": "Cheshta (Vigour)",
+      "description": "Giving full results. Extremely intense.",
+      "calc_details": {
+        "S": 15,
+        "P": 6,
+        "N": 5,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 515,
+        "Rem": 11
+      }
+    }
+  },
+  "Saturn": {
+    "Lajjitadi": [
+      "Trishita (Thirsty)"
+    ],
+    "Deeptadi": "Dina (Depressed)",
+    "Sayanaadi": {
+      "primary_id": 9,
+      "primary_name": "Bhojana (Eating)",
+      "sub_state": "Drishti (Sight)",
+      "description": "Giving medium results.",
+      "calc_details": {
+        "S": 8,
+        "P": 7,
+        "N": 5,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 345,
+        "Rem": 9
+      }
+    }
+  },
+  "Rahu": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)"
+    ],
+    "Deeptadi": "Dina (Depressed)",
+    "Sayanaadi": {
+      "primary_id": 5,
+      "primary_name": "Gamana (Going)",
+      "sub_state": "Vicheshta (Deprived)",
+      "description": "Giving negligible results.",
+      "calc_details": {
+        "S": 27,
+        "P": 8,
+        "N": 7,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 1577,
+        "Rem": 5
+      }
+    }
+  },
+  "Ketu": {
+    "Lajjitadi": [
+      "Kshudhita (Starved)",
+      "Mudita (Delighted)",
+      "Kshobhita (Agitated)"
+    ],
+    "Deeptadi": "Dina (Depressed)",
+    "Sayanaadi": {
+      "primary_id": 8,
+      "primary_name": "Agama (Acquiring)",
+      "sub_state": "Vicheshta (Deprived)",
+      "description": "Giving negligible results.",
+      "calc_details": {
+        "S": 13,
+        "P": 9,
+        "N": 7,
+        "A": 27,
+        "G": 27,
+        "R": 11,
+        "Total": 884,
+        "Rem": 8
+      }
+    }
+  }
+}

@@ -1,0 +1,363 @@
+{
+  "Birth_Star_Determination": {
+    "method": "Satyacharya Strength Comparison",
+    "winner": "Moon",
+    "description": "Moon (509.39) > Lagna Lord Saturn (231.02)",
+    "seed_nakshatra": "Revati",
+    "seed_pada": 2,
+    "seed_lord": "Mercury",
+    "seed_longitude": 351.8370124608908,
+    "moon_shadbala": 509.3908551114404,
+    "lagna_lord": "Saturn",
+    "lagna_lord_shadbala": 231.02051568762624
+  },
+  "Planetary_Rays": {
+    "rays": {
+      "Sun": 1.0357810858280123,
+      "Moon": 3.4709253115222696,
+      "Mars": 2.4905254909575802,
+      "Mercury": 14.074314947749151,
+      "Jupiter": 1.5051192015362558,
+      "Venus": 0.804185755081264,
+      "Saturn": 0.9323230858467764
+    },
+    "total_rays": 24.31317487852131,
+    "interpretation": "Healthy, powerful, well connected, and rich.",
+    "systems": {
+      "parashara": {
+        "source": "Brihat Parashara Hora Shastra",
+        "rays": {
+          "Sun": 1.0357810858280123,
+          "Moon": 3.4709253115222696,
+          "Mars": 2.4905254909575802,
+          "Mercury": 14.074314947749151,
+          "Jupiter": 1.5051192015362558,
+          "Venus": 0.804185755081264,
+          "Saturn": 0.9323230858467764
+        },
+        "planets": {
+          "Sun": {
+            "base_rays": 2.0715621716560246,
+            "place": "enemy",
+            "factor": 0.5,
+            "rays": 1.0357810858280123,
+            "degree_in_sign": 2.7118809101915247,
+            "retrograde": false
+          },
+          "Moon": {
+            "base_rays": 6.941850623044539,
+            "place": "enemy",
+            "factor": 0.5,
+            "rays": 3.4709253115222696,
+            "degree_in_sign": 21.837012460890776,
+            "retrograde": false
+          },
+          "Mars": {
+            "base_rays": 2.4905254909575802,
+            "place": "own sign",
+            "factor": 1.0,
+            "rays": 2.4905254909575802,
+            "degree_in_sign": 28.341082325527104,
+            "retrograde": false
+          },
+          "Mercury": {
+            "base_rays": 4.6914383159163835,
+            "place": "exaltation sign",
+            "factor": 3.0,
+            "rays": 14.074314947749151,
+            "degree_in_sign": 3.8917793729898165,
+            "retrograde": false
+          },
+          "Jupiter": {
+            "base_rays": 3.7627980038406394,
+            "place": "bitter enemy",
+            "factor": 0.4,
+            "rays": 1.5051192015362558,
+            "degree_in_sign": 28.242337044097837,
+            "retrograde": false
+          },
+          "Venus": {
+            "base_rays": 0.804185755081264,
+            "place": "own sign",
+            "factor": 1.0,
+            "rays": 0.804185755081264,
+            "degree_in_sign": 15.09417948932844,
+            "retrograde": false
+          },
+          "Saturn": {
+            "base_rays": 2.330807714616941,
+            "place": "bitter enemy",
+            "factor": 0.4,
+            "rays": 0.9323230858467764,
+            "degree_in_sign": 13.909077726209873,
+            "retrograde": false
+          }
+        },
+        "total_rays": 24.31317487852131,
+        "reading": "Healthy, powerful, well connected, and rich."
+      },
+      "mansagari": {
+        "source": "Mansagari of Janardan Harji",
+        "rays": {
+          "Sun": 2.0715621716560246,
+          "Moon": 6.941850623044539,
+          "Mars": 4.9810509819151605,
+          "Mercury": 14.074314947749151,
+          "Jupiter": 3.7627980038406394,
+          "Venus": 1.608371510162528,
+          "Saturn": 2.330807714616941
+        },
+        "planets": {
+          "Sun": {
+            "rays": 2.0715621716560246,
+            "rule": "pro-rata only",
+            "retrograde": false
+          },
+          "Moon": {
+            "rays": 6.941850623044539,
+            "rule": "pro-rata only",
+            "retrograde": false
+          },
+          "Mars": {
+            "rays": 4.9810509819151605,
+            "rule": "own sign, own dwadasamsa, or intimate friend, doubled",
+            "retrograde": false
+          },
+          "Mercury": {
+            "rays": 14.074314947749151,
+            "rule": "exaltation sign, trebled",
+            "retrograde": false
+          },
+          "Jupiter": {
+            "rays": 3.7627980038406394,
+            "rule": "pro-rata only",
+            "retrograde": false
+          },
+          "Venus": {
+            "rays": 1.608371510162528,
+            "rule": "own sign, own dwadasamsa, or intimate friend, doubled",
+            "retrograde": false
+          },
+          "Saturn": {
+            "rays": 2.330807714616941,
+            "rule": "pro-rata only",
+            "retrograde": false
+          }
+        },
+        "total_rays": 35.770755952984985,
+        "reading": "Wealthy, in a commanding position, or a ruler."
+      },
+      "phaladeepika": {
+        "source": "Phaladeepika of Mantreshwara",
+        "rays": {
+          "Sun": 2.0715621716560246,
+          "Moon": 6.941850623044539,
+          "Mars": 2.4905254909575802,
+          "Mercury": 4.6914383159163835,
+          "Jupiter": 3.7627980038406394,
+          "Venus": 0.804185755081264,
+          "Saturn": 2.330807714616941
+        },
+        "planets": {
+          "Sun": {
+            "rays": 2.0715621716560246,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Moon": {
+            "rays": 6.941850623044539,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Mars": {
+            "rays": 2.4905254909575802,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Mercury": {
+            "rays": 4.6914383159163835,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Jupiter": {
+            "rays": 3.7627980038406394,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Venus": {
+            "rays": 0.804185755081264,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          },
+          "Saturn": {
+            "rays": 2.330807714616941,
+            "avastha": "ordinary",
+            "rule": "pro-rata rays"
+          }
+        },
+        "total_rays": 23.093168075113372,
+        "reading": "A retrograde planet is in Shakta avastha and casts three-fold rays. A direct planet keeps the rays earned from its degree."
+      },
+      "uttara_kalamrita": {
+        "source": "Uttara Kalamrita of Kalidasa",
+        "rays": {
+          "Sun": 2.0715621716560246,
+          "Moon": 6.941850623044539,
+          "Mars": 2.4905254909575802,
+          "Mercury": 4.6914383159163835,
+          "Jupiter": 3.7627980038406394,
+          "Venus": 0.804185755081264,
+          "Saturn": 2.330807714616941
+        },
+        "planets": {
+          "Sun": {
+            "rays": 2.0715621716560246,
+            "rule": "pro-rata rays",
+            "sign_relation": "Enemy",
+            "retrograde_in_enemy_sign": false
+          },
+          "Moon": {
+            "rays": 6.941850623044539,
+            "rule": "pro-rata rays",
+            "sign_relation": "Enemy",
+            "retrograde_in_enemy_sign": false
+          },
+          "Mars": {
+            "rays": 2.4905254909575802,
+            "rule": "pro-rata rays",
+            "sign_relation": "own",
+            "retrograde_in_enemy_sign": false
+          },
+          "Mercury": {
+            "rays": 4.6914383159163835,
+            "rule": "pro-rata rays",
+            "sign_relation": "own",
+            "retrograde_in_enemy_sign": false
+          },
+          "Jupiter": {
+            "rays": 3.7627980038406394,
+            "rule": "pro-rata rays",
+            "sign_relation": "GreatEnemy",
+            "retrograde_in_enemy_sign": false
+          },
+          "Venus": {
+            "rays": 0.804185755081264,
+            "rule": "pro-rata rays",
+            "sign_relation": "own",
+            "retrograde_in_enemy_sign": false
+          },
+          "Saturn": {
+            "rays": 2.330807714616941,
+            "rule": "pro-rata rays",
+            "sign_relation": "GreatEnemy",
+            "retrograde_in_enemy_sign": false
+          }
+        },
+        "total_rays": 23.093168075113372,
+        "reading": "A retrograde planet is given the ray strength of its deep exaltation. When that planet also occupies an enemy sign, the text notes the paradox but does not publish a further fraction, so the sign relation is kept beside the rays."
+      },
+      "saravali": {
+        "source": "Saravali of Kalyanavarma",
+        "planets": {
+          "Sun": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Moon": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Mars": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Mercury": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Jupiter": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Venus": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          },
+          "Saturn": {
+            "retrograde": false,
+            "reading": "Direct. Saravali gives this planet no extra ray count."
+          }
+        },
+        "reading": "Saravali does not publish a ray total. It says a retrograde planet is strong: a benefic intensifies good results, and a malefic intensifies harsh results."
+      },
+      "brihat_samhita": {
+        "source": "Brihat Samhita of Varahamihira",
+        "name": "Rasmi Ketu",
+        "kind": "comet",
+        "reading": "Varahamihira names an ashy-crested comet, Rasmi Ketu. It is not one of the seven planets and it is not a birth-chart ray total."
+      }
+    }
+  },
+  "Satyacharya_Longevity_Gross": {
+    "contributions": {
+      "Sun": {
+        "longitude": 152.71188091019152,
+        "base_years": 45.81356427305745,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 45.81356427305745
+      },
+      "Moon": {
+        "longitude": 351.8370124608908,
+        "base_years": 105.55110373826723,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 105.55110373826723
+      },
+      "Mars": {
+        "longitude": 28.341082325527104,
+        "base_years": 8.502324697658132,
+        "multiplier": 2,
+        "details": "Own Sign (x2)",
+        "final_years": 17.004649395316264
+      },
+      "Mercury": {
+        "longitude": 153.89177937298982,
+        "base_years": 46.167533811896945,
+        "multiplier": 3,
+        "details": "Exalted (x3)",
+        "final_years": 138.50260143569085
+      },
+      "Jupiter": {
+        "longitude": 178.24233704409784,
+        "base_years": 53.47270111322935,
+        "multiplier": 2,
+        "details": "Vargottama (x2)",
+        "final_years": 106.9454022264587
+      },
+      "Venus": {
+        "longitude": 195.09417948932844,
+        "base_years": 58.528253846798535,
+        "multiplier": 2,
+        "details": "Own Sign (x2)",
+        "final_years": 117.05650769359707
+      },
+      "Saturn": {
+        "longitude": 103.90907772620987,
+        "base_years": 31.17272331786296,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 31.17272331786296
+      },
+      "Ascendant": {
+        "longitude": 301.54605331176526,
+        "base_years": 90.46381599352956,
+        "multiplier": 1,
+        "details": "Normal",
+        "final_years": 90.46381599352956
+      }
+    },
+    "total_gross_years": 652.5103680737801,
+    "note": "Gross years before Harana (Reductions). Satyacharya Method (Lon/200)."
+  }
+}

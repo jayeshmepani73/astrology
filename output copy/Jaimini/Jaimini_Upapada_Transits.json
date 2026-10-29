@@ -1,0 +1,13 @@
+{
+  "Upapada_Lagna_Sign": "Libra",
+  "Darakaraka": "Sun",
+  "Transits": {
+    "Sun": {
+      "House_From_UL": 1,
+      "Effects": [
+        "Darakaraka Connection (Transit in 1H from UL): DK activating the UL, strong marriage indicator."
+      ],
+      "Is_Marriage_Trigger": true
+    }
+  }
+}

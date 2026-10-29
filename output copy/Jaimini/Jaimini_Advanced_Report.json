@@ -1,0 +1,46 @@
+{
+  "Brahma": {
+    "planet": "Mars",
+    "reasoning": "Mars won the Brahma calculation: The strongest eligible lord of the 6th/8th/12th house evaluated from the stronger of either the Ascendant or the 7th house."
+  },
+  "Rudra": {
+    "planet": "Jupiter",
+    "reasoning": "Jupiter is the lord of the 2nd house and is mathematically stronger than the 8th lord Mercury by structural sign strength rules. Thus it functions as Prani Rudra (Stronger Destroyer)."
+  },
+  "Maheshwara": {
+    "planet": "Mars",
+    "reasoning": "Mars is Maheshwara because it is the lord of the 8th house from the Atmakaraka (Mars)."
+  },
+  "Longevity_3Pairs": {
+    "indications": {
+      "LL_8L": "Short",
+      "Moon_Saturn": "Short",
+      "Lagna_HL": "Middle"
+    },
+    "final_longevity": "Short"
+  },
+  "Karakamsha_Info": {
+    "Atmakaraka": "Mars",
+    "Swamsha_Sign": "Sagittarius",
+    "Karakamsha_Sign": "Sagittarius",
+    "Swamsha_Sign_ID": 9
+  },
+  "Yogada": [
+    {
+      "planet": "Mars",
+      "type": "Lagna + GL"
+    },
+    {
+      "planet": "Venus",
+      "type": "Lagna(D1) + Lagna (D9)"
+    },
+    {
+      "planet": "Venus",
+      "type": "Lagna(D1) + Lagna (D3)"
+    },
+    {
+      "planet": "Saturn",
+      "type": "Lagna + HL + GL (Maha Yogada)"
+    }
+  ]
+}

@@ -1,0 +1,2692 @@
+[
+  {
+    "time_local_IST": "17:00:00.000000",
+    "file": "full_chart_snapshots/snapshot_17_00_00_000000.json",
+    "is_change_point": false
+  },
+  {
+    "time_local_IST": "17:00:03.913283",
+    "file": "full_chart_snapshots/snapshot_17_00_03_913283.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:07.085183",
+    "file": "full_chart_snapshots/snapshot_17_00_07_085183.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:14.176394",
+    "file": "full_chart_snapshots/snapshot_17_00_14_176394.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:18.332477",
+    "file": "full_chart_snapshots/snapshot_17_00_18_332477.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:33.962044",
+    "file": "full_chart_snapshots/snapshot_17_00_33_962044.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:40.555088",
+    "file": "full_chart_snapshots/snapshot_17_00_40_555088.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:48.003167",
+    "file": "full_chart_snapshots/snapshot_17_00_48_003167.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:00:53.737877",
+    "file": "full_chart_snapshots/snapshot_17_00_53_737877.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:04.693038",
+    "file": "full_chart_snapshots/snapshot_17_01_04_693038.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:13.503893",
+    "file": "full_chart_snapshots/snapshot_17_01_13_503893.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:17.163177",
+    "file": "full_chart_snapshots/snapshot_17_01_17_163177.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:21.736800",
+    "file": "full_chart_snapshots/snapshot_17_01_21_736800.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:33.260093",
+    "file": "full_chart_snapshots/snapshot_17_01_33_260093.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:35.454609",
+    "file": "full_chart_snapshots/snapshot_17_01_35_454609.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:46.425461",
+    "file": "full_chart_snapshots/snapshot_17_01_46_425461.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:53.006516",
+    "file": "full_chart_snapshots/snapshot_17_01_53_006516.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:01:54.763134",
+    "file": "full_chart_snapshots/snapshot_17_01_54_763134.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:02.876066",
+    "file": "full_chart_snapshots/snapshot_17_02_02_876066.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:12.743202",
+    "file": "full_chart_snapshots/snapshot_17_02_12_743202.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:28.143641",
+    "file": "full_chart_snapshots/snapshot_17_02_28_143641.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:30.278774",
+    "file": "full_chart_snapshots/snapshot_17_02_30_278774.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:32.470152",
+    "file": "full_chart_snapshots/snapshot_17_02_32_470152.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:43.973047",
+    "file": "full_chart_snapshots/snapshot_17_02_43_973047.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:02:52.187406",
+    "file": "full_chart_snapshots/snapshot_17_02_52_187406.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:01.524470",
+    "file": "full_chart_snapshots/snapshot_17_03_01_524470.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:11.894963",
+    "file": "full_chart_snapshots/snapshot_17_03_11_894963.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:23.778504",
+    "file": "full_chart_snapshots/snapshot_17_03_23_778504.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:25.027984",
+    "file": "full_chart_snapshots/snapshot_17_03_25_027984.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:31.592865",
+    "file": "full_chart_snapshots/snapshot_17_03_31_592865.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:41.438235",
+    "file": "full_chart_snapshots/snapshot_17_03_41_438235.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:43.261158",
+    "file": "full_chart_snapshots/snapshot_17_03_43_261158.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:51.281151",
+    "file": "full_chart_snapshots/snapshot_17_03_51_281151.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:03:57.841767",
+    "file": "full_chart_snapshots/snapshot_17_03_57_841767.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:06.041038",
+    "file": "full_chart_snapshots/snapshot_17_04_06_041038.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:08.287093",
+    "file": "full_chart_snapshots/snapshot_17_04_08_287093.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:10.959821",
+    "file": "full_chart_snapshots/snapshot_17_04_10_959821.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:19.702803",
+    "file": "full_chart_snapshots/snapshot_17_04_19_702803.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:25.596112",
+    "file": "full_chart_snapshots/snapshot_17_04_25_596112.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:30.628875",
+    "file": "full_chart_snapshots/snapshot_17_04_30_628875.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:32.807258",
+    "file": "full_chart_snapshots/snapshot_17_04_32_807258.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:47.012452",
+    "file": "full_chart_snapshots/snapshot_17_04_47_012452.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:50.288354",
+    "file": "full_chart_snapshots/snapshot_17_04_50_288354.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:04:56.111537",
+    "file": "full_chart_snapshots/snapshot_17_04_56_111537.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:09.938298",
+    "file": "full_chart_snapshots/snapshot_17_05_09_938298.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:14.303674",
+    "file": "full_chart_snapshots/snapshot_17_05_14_303674.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:15.051004",
+    "file": "full_chart_snapshots/snapshot_17_05_15_051004.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:27.942385",
+    "file": "full_chart_snapshots/snapshot_17_05_27_942385.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:29.578706",
+    "file": "full_chart_snapshots/snapshot_17_05_29_578706.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:42.869723",
+    "file": "full_chart_snapshots/snapshot_17_05_42_869723.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:49.209620",
+    "file": "full_chart_snapshots/snapshot_17_05_49_209620.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:05:57.088595",
+    "file": "full_chart_snapshots/snapshot_17_05_57_088595.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:08.831078",
+    "file": "full_chart_snapshots/snapshot_17_06_08_831078.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:21.816283",
+    "file": "full_chart_snapshots/snapshot_17_06_21_816283.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:28.443042",
+    "file": "full_chart_snapshots/snapshot_17_06_28_443042.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:29.234709",
+    "file": "full_chart_snapshots/snapshot_17_06_29_234709.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:48.045591",
+    "file": "full_chart_snapshots/snapshot_17_06_48_045591.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:06:49.678735",
+    "file": "full_chart_snapshots/snapshot_17_06_49_678735.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:03.285541",
+    "file": "full_chart_snapshots/snapshot_17_07_03_285541.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:07.638766",
+    "file": "full_chart_snapshots/snapshot_17_07_07_638766.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:21.420908",
+    "file": "full_chart_snapshots/snapshot_17_07_21_420908.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:27.222486",
+    "file": "full_chart_snapshots/snapshot_17_07_27_222486.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:28.582889",
+    "file": "full_chart_snapshots/snapshot_17_07_28_582889.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:30.485554",
+    "file": "full_chart_snapshots/snapshot_17_07_30_485554.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:46.796912",
+    "file": "full_chart_snapshots/snapshot_17_07_46_796912.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:07:57.667543",
+    "file": "full_chart_snapshots/snapshot_17_07_57_667543.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:01.966655",
+    "file": "full_chart_snapshots/snapshot_17_08_01_966655.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:06.361964",
+    "file": "full_chart_snapshots/snapshot_17_08_06_361964.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:11.251738",
+    "file": "full_chart_snapshots/snapshot_17_08_11_251738.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:19.400155",
+    "file": "full_chart_snapshots/snapshot_17_08_19_400155.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:25.917682",
+    "file": "full_chart_snapshots/snapshot_17_08_25_917682.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:32.877853",
+    "file": "full_chart_snapshots/snapshot_17_08_32_877853.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:33.882152",
+    "file": "full_chart_snapshots/snapshot_17_08_33_882152.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:35.350783",
+    "file": "full_chart_snapshots/snapshot_17_08_35_350783.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:36.000001",
+    "file": "full_chart_snapshots/snapshot_17_08_36_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:45.464146",
+    "file": "full_chart_snapshots/snapshot_17_08_45_464146.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:51.977528",
+    "file": "full_chart_snapshots/snapshot_17_08_51_977528.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:08:53.938089",
+    "file": "full_chart_snapshots/snapshot_17_08_53_938089.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:05.001316",
+    "file": "full_chart_snapshots/snapshot_17_09_05_001316.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:11.563219",
+    "file": "full_chart_snapshots/snapshot_17_09_11_563219.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:17.840152",
+    "file": "full_chart_snapshots/snapshot_17_09_17_840152.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:24.529232",
+    "file": "full_chart_snapshots/snapshot_17_09_24_529232.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:32.663125",
+    "file": "full_chart_snapshots/snapshot_17_09_32_663125.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:34.701135",
+    "file": "full_chart_snapshots/snapshot_17_09_34_701135.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:42.120004",
+    "file": "full_chart_snapshots/snapshot_17_09_42_120004.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:44.047936",
+    "file": "full_chart_snapshots/snapshot_17_09_44_047936.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:09:46.216099",
+    "file": "full_chart_snapshots/snapshot_17_09_46_216099.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:02.883520",
+    "file": "full_chart_snapshots/snapshot_17_10_02_883520.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:03.557425",
+    "file": "full_chart_snapshots/snapshot_17_10_03_557425.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:13.308730",
+    "file": "full_chart_snapshots/snapshot_17_10_13_308730.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:21.069340",
+    "file": "full_chart_snapshots/snapshot_17_10_21_069340.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:23.057742",
+    "file": "full_chart_snapshots/snapshot_17_10_23_057742.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:29.555796",
+    "file": "full_chart_snapshots/snapshot_17_10_29_555796.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:40.383659",
+    "file": "full_chart_snapshots/snapshot_17_10_40_383659.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:42.548926",
+    "file": "full_chart_snapshots/snapshot_17_10_42_548926.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:48.890553",
+    "file": "full_chart_snapshots/snapshot_17_10_48_890553.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:53.914545",
+    "file": "full_chart_snapshots/snapshot_17_10_53_914545.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:10:58.423835",
+    "file": "full_chart_snapshots/snapshot_17_10_58_423835.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:11:02.030937",
+    "file": "full_chart_snapshots/snapshot_17_11_02_030937.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:11:21.503895",
+    "file": "full_chart_snapshots/snapshot_17_11_21_503895.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:11:34.480771",
+    "file": "full_chart_snapshots/snapshot_17_11_34_480771.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:11:40.967720",
+    "file": "full_chart_snapshots/snapshot_17_11_40_967720.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:11:55.662430",
+    "file": "full_chart_snapshots/snapshot_17_11_55_662430.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:00.422533",
+    "file": "full_chart_snapshots/snapshot_17_12_00_422533.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:10.506606",
+    "file": "full_chart_snapshots/snapshot_17_12_10_506606.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:15.007688",
+    "file": "full_chart_snapshots/snapshot_17_12_15_007688.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:19.868253",
+    "file": "full_chart_snapshots/snapshot_17_12_19_868253.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:28.507917",
+    "file": "full_chart_snapshots/snapshot_17_12_28_507917.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:39.305002",
+    "file": "full_chart_snapshots/snapshot_17_12_39_305002.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:40.177739",
+    "file": "full_chart_snapshots/snapshot_17_12_40_177739.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:55.495419",
+    "file": "full_chart_snapshots/snapshot_17_12_55_495419.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:12:58.732738",
+    "file": "full_chart_snapshots/snapshot_17_12_58_732738.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:02.435634",
+    "file": "full_chart_snapshots/snapshot_17_13_02_435634.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:18.151542",
+    "file": "full_chart_snapshots/snapshot_17_13_18_151542.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:22.465620",
+    "file": "full_chart_snapshots/snapshot_17_13_22_465620.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:27.857585",
+    "file": "full_chart_snapshots/snapshot_17_13_27_857585.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:35.944244",
+    "file": "full_chart_snapshots/snapshot_17_13_35_944244.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:37.561374",
+    "file": "full_chart_snapshots/snapshot_17_13_37_561374.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:13:56.962315",
+    "file": "full_chart_snapshots/snapshot_17_13_56_962315.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:09.210126",
+    "file": "full_chart_snapshots/snapshot_17_14_09_210126.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:16.354324",
+    "file": "full_chart_snapshots/snapshot_17_14_16_354324.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:34.302004",
+    "file": "full_chart_snapshots/snapshot_17_14_34_302004.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:35.737482",
+    "file": "full_chart_snapshots/snapshot_17_14_35_737482.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:48.654692",
+    "file": "full_chart_snapshots/snapshot_17_14_48_654692.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:55.111829",
+    "file": "full_chart_snapshots/snapshot_17_14_55_111829.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:56.725942",
+    "file": "full_chart_snapshots/snapshot_17_14_56_725942.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:14:59.291891",
+    "file": "full_chart_snapshots/snapshot_17_14_59_291891.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:00.394198",
+    "file": "full_chart_snapshots/snapshot_17_15_00_394198.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:10.174632",
+    "file": "full_chart_snapshots/snapshot_17_15_10_174632.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:14.477324",
+    "file": "full_chart_snapshots/snapshot_17_15_14_477324.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:15.985986",
+    "file": "full_chart_snapshots/snapshot_17_15_15_985986.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:33.834009",
+    "file": "full_chart_snapshots/snapshot_17_15_33_834009.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:37.059258",
+    "file": "full_chart_snapshots/snapshot_17_15_37_059258.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:45.664562",
+    "file": "full_chart_snapshots/snapshot_17_15_45_664562.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:46.017045",
+    "file": "full_chart_snapshots/snapshot_17_15_46_017045.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:15:53.181922",
+    "file": "full_chart_snapshots/snapshot_17_15_53_181922.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:03.926986",
+    "file": "full_chart_snapshots/snapshot_17_16_03_926986.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:12.521065",
+    "file": "full_chart_snapshots/snapshot_17_16_12_521065.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:17.354513",
+    "file": "full_chart_snapshots/snapshot_17_16_17_354513.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:22.763134",
+    "file": "full_chart_snapshots/snapshot_17_16_22_763134.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:31.851517",
+    "file": "full_chart_snapshots/snapshot_17_16_31_851517.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:47.242381",
+    "file": "full_chart_snapshots/snapshot_17_16_47_242381.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:48.000001",
+    "file": "full_chart_snapshots/snapshot_17_16_48_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:51.173279",
+    "file": "full_chart_snapshots/snapshot_17_16_51_173279.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:16:57.611909",
+    "file": "full_chart_snapshots/snapshot_17_16_57_611909.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:10.486311",
+    "file": "full_chart_snapshots/snapshot_17_17_10_486311.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:18.411796",
+    "file": "full_chart_snapshots/snapshot_17_17_18_411796.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:19.851217",
+    "file": "full_chart_snapshots/snapshot_17_17_19_851217.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:29.541609",
+    "file": "full_chart_snapshots/snapshot_17_17_29_541609.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:30.000001",
+    "file": "full_chart_snapshots/snapshot_17_17_30_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:37.831686",
+    "file": "full_chart_snapshots/snapshot_17_17_37_831686.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:40.818675",
+    "file": "full_chart_snapshots/snapshot_17_17_40_818675.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:49.086504",
+    "file": "full_chart_snapshots/snapshot_17_17_49_086504.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:51.229924",
+    "file": "full_chart_snapshots/snapshot_17_17_51_229924.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:17:58.161369",
+    "file": "full_chart_snapshots/snapshot_17_17_58_161369.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:08.373665",
+    "file": "full_chart_snapshots/snapshot_17_18_08_373665.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:09.087844",
+    "file": "full_chart_snapshots/snapshot_17_18_09_087844.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:18.014047",
+    "file": "full_chart_snapshots/snapshot_17_18_18_014047.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:27.652257",
+    "file": "full_chart_snapshots/snapshot_17_18_27_652257.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:29.079045",
+    "file": "full_chart_snapshots/snapshot_17_18_29_079045.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:36.321452",
+    "file": "full_chart_snapshots/snapshot_17_18_36_321452.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:44.781595",
+    "file": "full_chart_snapshots/snapshot_17_18_44_781595.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:46.922279",
+    "file": "full_chart_snapshots/snapshot_17_18_46_922279.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:51.161564",
+    "file": "full_chart_snapshots/snapshot_17_18_51_161564.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:18:58.159193",
+    "file": "full_chart_snapshots/snapshot_17_18_58_159193.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:06.183772",
+    "file": "full_chart_snapshots/snapshot_17_19_06_183772.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:09.711856",
+    "file": "full_chart_snapshots/snapshot_17_19_09_711856.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:20.446056",
+    "file": "full_chart_snapshots/snapshot_17_19_20_446056.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:25.436776",
+    "file": "full_chart_snapshots/snapshot_17_19_25_436776.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:37.537414",
+    "file": "full_chart_snapshots/snapshot_17_19_37_537414.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:38.267364",
+    "file": "full_chart_snapshots/snapshot_17_19_38_267364.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:43.102582",
+    "file": "full_chart_snapshots/snapshot_17_19_43_102582.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:19:44.681250",
+    "file": "full_chart_snapshots/snapshot_17_19_44_681250.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:01.169795",
+    "file": "full_chart_snapshots/snapshot_17_20_01_169795.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:03.917315",
+    "file": "full_chart_snapshots/snapshot_17_20_03_917315.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:05.363254",
+    "file": "full_chart_snapshots/snapshot_17_20_05_363254.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:18.338802",
+    "file": "full_chart_snapshots/snapshot_17_20_18_338802.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:23.144892",
+    "file": "full_chart_snapshots/snapshot_17_20_23_144892.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:31.687794",
+    "file": "full_chart_snapshots/snapshot_17_20_31_687794.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:42.364099",
+    "file": "full_chart_snapshots/snapshot_17_20_42_364099.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:49.885040",
+    "file": "full_chart_snapshots/snapshot_17_20_49_885040.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:54.831946",
+    "file": "full_chart_snapshots/snapshot_17_20_54_831946.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:20:58.373669",
+    "file": "full_chart_snapshots/snapshot_17_20_58_373669.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:01.574898",
+    "file": "full_chart_snapshots/snapshot_17_21_01_574898.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:14.377444",
+    "file": "full_chart_snapshots/snapshot_17_21_14_377444.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:20.777329",
+    "file": "full_chart_snapshots/snapshot_17_21_20_777329.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:25.043409",
+    "file": "full_chart_snapshots/snapshot_17_21_25_043409.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:38.372245",
+    "file": "full_chart_snapshots/snapshot_17_21_38_372245.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:39.971431",
+    "file": "full_chart_snapshots/snapshot_17_21_39_971431.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:42.814305",
+    "file": "full_chart_snapshots/snapshot_17_21_42_814305.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:56.668826",
+    "file": "full_chart_snapshots/snapshot_17_21_56_668826.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:21:59.157205",
+    "file": "full_chart_snapshots/snapshot_17_21_59_157205.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:05.892111",
+    "file": "full_chart_snapshots/snapshot_17_22_05_892111.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:18.334691",
+    "file": "full_chart_snapshots/snapshot_17_22_18_334691.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:37.503929",
+    "file": "full_chart_snapshots/snapshot_17_22_37_503929.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:53.826794",
+    "file": "full_chart_snapshots/snapshot_17_22_53_826794.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:56.664920",
+    "file": "full_chart_snapshots/snapshot_17_22_56_664920.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:22:58.261290",
+    "file": "full_chart_snapshots/snapshot_17_22_58_261290.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:03.453940",
+    "file": "full_chart_snapshots/snapshot_17_23_03_453940.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:06.242337",
+    "file": "full_chart_snapshots/snapshot_17_23_06_242337.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:11.562244",
+    "file": "full_chart_snapshots/snapshot_17_23_11_562244.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:15.817703",
+    "file": "full_chart_snapshots/snapshot_17_23_15_817703.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:22.200126",
+    "file": "full_chart_snapshots/snapshot_17_23_22_200126.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:34.962278",
+    "file": "full_chart_snapshots/snapshot_17_23_34_962278.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:38.152243",
+    "file": "full_chart_snapshots/snapshot_17_23_38_152243.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:45.401328",
+    "file": "full_chart_snapshots/snapshot_17_23_45_401328.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:23:54.098686",
+    "file": "full_chart_snapshots/snapshot_17_23_54_098686.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:04.726510",
+    "file": "full_chart_snapshots/snapshot_17_24_04_726510.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:10.240381",
+    "file": "full_chart_snapshots/snapshot_17_24_10_240381.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:13.226967",
+    "file": "full_chart_snapshots/snapshot_17_24_13_226967.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:15.805951",
+    "file": "full_chart_snapshots/snapshot_17_24_15_805951.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:18.007750",
+    "file": "full_chart_snapshots/snapshot_17_24_18_007750.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:32.347121",
+    "file": "full_chart_snapshots/snapshot_17_24_32_347121.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:51.459188",
+    "file": "full_chart_snapshots/snapshot_17_24_51_459188.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:24:57.828093",
+    "file": "full_chart_snapshots/snapshot_17_24_57_828093.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:02.186267",
+    "file": "full_chart_snapshots/snapshot_17_25_02_186267.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:09.664802",
+    "file": "full_chart_snapshots/snapshot_17_25_09_664802.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:10.563168",
+    "file": "full_chart_snapshots/snapshot_17_25_10_563168.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:15.514740",
+    "file": "full_chart_snapshots/snapshot_17_25_15_514740.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:17.028109",
+    "file": "full_chart_snapshots/snapshot_17_25_17_028109.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:29.659141",
+    "file": "full_chart_snapshots/snapshot_17_25_29_659141.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:37.613393",
+    "file": "full_chart_snapshots/snapshot_17_25_37_613393.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:48.747068",
+    "file": "full_chart_snapshots/snapshot_17_25_48_747068.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:50.867435",
+    "file": "full_chart_snapshots/snapshot_17_25_50_867435.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:25:57.382910",
+    "file": "full_chart_snapshots/snapshot_17_25_57_382910.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:07.826989",
+    "file": "full_chart_snapshots/snapshot_17_26_07_826989.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:17.363972",
+    "file": "full_chart_snapshots/snapshot_17_26_17_363972.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:23.817206",
+    "file": "full_chart_snapshots/snapshot_17_26_23_817206.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:26.059037",
+    "file": "full_chart_snapshots/snapshot_17_26_26_059037.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:27.000001",
+    "file": "full_chart_snapshots/snapshot_17_26_27_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:28.000001",
+    "file": "full_chart_snapshots/snapshot_17_26_28_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:34.948870",
+    "file": "full_chart_snapshots/snapshot_17_26_34_948870.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:43.845140",
+    "file": "full_chart_snapshots/snapshot_17_26_43_845140.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:45.962972",
+    "file": "full_chart_snapshots/snapshot_17_26_45_962972.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:26:57.079991",
+    "file": "full_chart_snapshots/snapshot_17_26_57_079991.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:05.019075",
+    "file": "full_chart_snapshots/snapshot_17_27_05_019075.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:11.637345",
+    "file": "full_chart_snapshots/snapshot_17_27_11_637345.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:24.067292",
+    "file": "full_chart_snapshots/snapshot_17_27_24_067292.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:30.607630",
+    "file": "full_chart_snapshots/snapshot_17_27_30_607630.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:36.761731",
+    "file": "full_chart_snapshots/snapshot_17_27_36_761731.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:43.107623",
+    "file": "full_chart_snapshots/snapshot_17_27_43_107623.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:27:52.624852",
+    "file": "full_chart_snapshots/snapshot_17_27_52_624852.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:02.140149",
+    "file": "full_chart_snapshots/snapshot_17_28_02_140149.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:07.713967",
+    "file": "full_chart_snapshots/snapshot_17_28_07_713967.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:16.409394",
+    "file": "full_chart_snapshots/snapshot_17_28_16_409394.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:21.164829",
+    "file": "full_chart_snapshots/snapshot_17_28_21_164829.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:29.617731",
+    "file": "full_chart_snapshots/snapshot_17_28_29_617731.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:37.399342",
+    "file": "full_chart_snapshots/snapshot_17_28_37_399342.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:40.181705",
+    "file": "full_chart_snapshots/snapshot_17_28_40_181705.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:47.223027",
+    "file": "full_chart_snapshots/snapshot_17_28_47_223027.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:54.097501",
+    "file": "full_chart_snapshots/snapshot_17_28_54_097501.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:56.023180",
+    "file": "full_chart_snapshots/snapshot_17_28_56_023180.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:28:59.190815",
+    "file": "full_chart_snapshots/snapshot_17_28_59_190815.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:09.558814",
+    "file": "full_chart_snapshots/snapshot_17_29_09_558814.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:18.192160",
+    "file": "full_chart_snapshots/snapshot_17_29_18_192160.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:22.413662",
+    "file": "full_chart_snapshots/snapshot_17_29_22_413662.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:35.603331",
+    "file": "full_chart_snapshots/snapshot_17_29_35_603331.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:37.185821",
+    "file": "full_chart_snapshots/snapshot_17_29_37_185821.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:43.515338",
+    "file": "full_chart_snapshots/snapshot_17_29_43_515338.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:44.192422",
+    "file": "full_chart_snapshots/snapshot_17_29_44_192422.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:56.171798",
+    "file": "full_chart_snapshots/snapshot_17_29_56_171798.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:29:57.577865",
+    "file": "full_chart_snapshots/snapshot_17_29_57_577865.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:15.150089",
+    "file": "full_chart_snapshots/snapshot_17_30_15_150089.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:34.120697",
+    "file": "full_chart_snapshots/snapshot_17_30_34_120697.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:50.986829",
+    "file": "full_chart_snapshots/snapshot_17_30_50_986829.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:51.191656",
+    "file": "full_chart_snapshots/snapshot_17_30_51_191656.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:53.083740",
+    "file": "full_chart_snapshots/snapshot_17_30_53_083740.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:30:54.663655",
+    "file": "full_chart_snapshots/snapshot_17_30_54_663655.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:07.827494",
+    "file": "full_chart_snapshots/snapshot_17_31_07_827494.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:12.039179",
+    "file": "full_chart_snapshots/snapshot_17_31_12_039179.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:13.251927",
+    "file": "full_chart_snapshots/snapshot_17_31_13_251927.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:30.987015",
+    "file": "full_chart_snapshots/snapshot_17_31_30_987015.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:34.144270",
+    "file": "full_chart_snapshots/snapshot_17_31_34_144270.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:49.927366",
+    "file": "full_chart_snapshots/snapshot_17_31_49_927366.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:31:57.782524",
+    "file": "full_chart_snapshots/snapshot_17_31_57_782524.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:00.446481",
+    "file": "full_chart_snapshots/snapshot_17_32_00_446481.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:08.860155",
+    "file": "full_chart_snapshots/snapshot_17_32_08_860155.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:13.592175",
+    "file": "full_chart_snapshots/snapshot_17_32_13_592175.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:17.973281",
+    "file": "full_chart_snapshots/snapshot_17_32_17_973281.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:24.345043",
+    "file": "full_chart_snapshots/snapshot_17_32_24_345043.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:25.362298",
+    "file": "full_chart_snapshots/snapshot_17_32_25_362298.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:27.785459",
+    "file": "full_chart_snapshots/snapshot_17_32_27_785459.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:37.245315",
+    "file": "full_chart_snapshots/snapshot_17_32_37_245315.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:46.703281",
+    "file": "full_chart_snapshots/snapshot_17_32_46_703281.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:32:53.007571",
+    "file": "full_chart_snapshots/snapshot_17_32_53_007571.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:04.579587",
+    "file": "full_chart_snapshots/snapshot_17_33_04_579587.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:05.613699",
+    "file": "full_chart_snapshots/snapshot_17_33_05_613699.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:16.949546",
+    "file": "full_chart_snapshots/snapshot_17_33_16_949546.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:17.563866",
+    "file": "full_chart_snapshots/snapshot_17_33_17_563866.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:24.516674",
+    "file": "full_chart_snapshots/snapshot_17_33_24_516674.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:28.016434",
+    "file": "full_chart_snapshots/snapshot_17_33_28_016434.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:32.390741",
+    "file": "full_chart_snapshots/snapshot_17_33_32_390741.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:33.000001",
+    "file": "full_chart_snapshots/snapshot_17_33_33_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:38.014288",
+    "file": "full_chart_snapshots/snapshot_17_33_38_014288.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:43.412287",
+    "file": "full_chart_snapshots/snapshot_17_33_43_412287.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:45.511330",
+    "file": "full_chart_snapshots/snapshot_17_33_45_511330.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:52.954862",
+    "file": "full_chart_snapshots/snapshot_17_33_52_954862.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:33:56.005258",
+    "file": "full_chart_snapshots/snapshot_17_33_56_005258.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:02.300497",
+    "file": "full_chart_snapshots/snapshot_17_34_02_300497.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:11.377937",
+    "file": "full_chart_snapshots/snapshot_17_34_11_377937.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:12.000001",
+    "file": "full_chart_snapshots/snapshot_17_34_12_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:18.800065",
+    "file": "full_chart_snapshots/snapshot_17_34_18_800065.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:21.181384",
+    "file": "full_chart_snapshots/snapshot_17_34_21_181384.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:37.958239",
+    "file": "full_chart_snapshots/snapshot_17_34_37_958239.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:40.054949",
+    "file": "full_chart_snapshots/snapshot_17_34_40_054949.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:51.061166",
+    "file": "full_chart_snapshots/snapshot_17_34_51_061166.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:55.910948",
+    "file": "full_chart_snapshots/snapshot_17_34_55_910948.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:34:58.921232",
+    "file": "full_chart_snapshots/snapshot_17_34_58_921232.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:14.663170",
+    "file": "full_chart_snapshots/snapshot_17_35_14_663170.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:17.780232",
+    "file": "full_chart_snapshots/snapshot_17_35_17_780232.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:18.177655",
+    "file": "full_chart_snapshots/snapshot_17_35_18_177655.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:30.348903",
+    "file": "full_chart_snapshots/snapshot_17_35_30_348903.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:36.632031",
+    "file": "full_chart_snapshots/snapshot_17_35_36_632031.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:47.800025",
+    "file": "full_chart_snapshots/snapshot_17_35_47_800025.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:51.577997",
+    "file": "full_chart_snapshots/snapshot_17_35_51_577997.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:35:55.476588",
+    "file": "full_chart_snapshots/snapshot_17_35_55_476588.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:01.756497",
+    "file": "full_chart_snapshots/snapshot_17_36_01_756497.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:09.605298",
+    "file": "full_chart_snapshots/snapshot_17_36_09_605298.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:14.313943",
+    "file": "full_chart_snapshots/snapshot_17_36_14_313943.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:22.683843",
+    "file": "full_chart_snapshots/snapshot_17_36_22_683843.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:24.978701",
+    "file": "full_chart_snapshots/snapshot_17_36_24_978701.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:33.144177",
+    "file": "full_chart_snapshots/snapshot_17_36_33_144177.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:48.830553",
+    "file": "full_chart_snapshots/snapshot_17_36_48_830553.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:51.967249",
+    "file": "full_chart_snapshots/snapshot_17_36_51_967249.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:36:57.543079",
+    "file": "full_chart_snapshots/snapshot_17_36_57_543079.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:10.783200",
+    "file": "full_chart_snapshots/snapshot_17_37_10_783200.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:14.963584",
+    "file": "full_chart_snapshots/snapshot_17_37_14_963584.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:20.188540",
+    "file": "full_chart_snapshots/snapshot_17_37_20_188540.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:24.358504",
+    "file": "full_chart_snapshots/snapshot_17_37_24_358504.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:28.024949",
+    "file": "full_chart_snapshots/snapshot_17_37_28_024949.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:29.592110",
+    "file": "full_chart_snapshots/snapshot_17_37_29_592110.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:31.781034",
+    "file": "full_chart_snapshots/snapshot_17_37_31_781034.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:37:48.393899",
+    "file": "full_chart_snapshots/snapshot_17_37_48_393899.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:07.188688",
+    "file": "full_chart_snapshots/snapshot_17_38_07_188688.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:10.314682",
+    "file": "full_chart_snapshots/snapshot_17_38_10_314682.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:11.000001",
+    "file": "full_chart_snapshots/snapshot_17_38_11_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:13.816976",
+    "file": "full_chart_snapshots/snapshot_17_38_13_816976.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:25.976476",
+    "file": "full_chart_snapshots/snapshot_17_38_25_976476.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:38.584695",
+    "file": "full_chart_snapshots/snapshot_17_38_38_584695.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:44.757263",
+    "file": "full_chart_snapshots/snapshot_17_38_44_757263.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:46.322010",
+    "file": "full_chart_snapshots/snapshot_17_38_46_322010.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:38:59.359759",
+    "file": "full_chart_snapshots/snapshot_17_38_59_359759.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:03.531090",
+    "file": "full_chart_snapshots/snapshot_17_39_03_531090.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:04.000001",
+    "file": "full_chart_snapshots/snapshot_17_39_04_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:16.738180",
+    "file": "full_chart_snapshots/snapshot_17_39_16_738180.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:22.297997",
+    "file": "full_chart_snapshots/snapshot_17_39_22_297997.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:24.308768",
+    "file": "full_chart_snapshots/snapshot_17_39_24_308768.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:25.425157",
+    "file": "full_chart_snapshots/snapshot_17_39_25_425157.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:39.316492",
+    "file": "full_chart_snapshots/snapshot_17_39_39_316492.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:41.058024",
+    "file": "full_chart_snapshots/snapshot_17_39_41_058024.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:45.389724",
+    "file": "full_chart_snapshots/snapshot_17_39_45_389724.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:51.477279",
+    "file": "full_chart_snapshots/snapshot_17_39_51_477279.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:39:59.811131",
+    "file": "full_chart_snapshots/snapshot_17_39_59_811131.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:04.498331",
+    "file": "full_chart_snapshots/snapshot_17_40_04_498331.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:05.367005",
+    "file": "full_chart_snapshots/snapshot_17_40_05_367005.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:12.309393",
+    "file": "full_chart_snapshots/snapshot_17_40_12_309393.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:18.557398",
+    "file": "full_chart_snapshots/snapshot_17_40_18_557398.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:26.192802",
+    "file": "full_chart_snapshots/snapshot_17_40_26_192802.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:29.927121",
+    "file": "full_chart_snapshots/snapshot_17_40_29_927121.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:36.501859",
+    "file": "full_chart_snapshots/snapshot_17_40_36_501859.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:37.296825",
+    "file": "full_chart_snapshots/snapshot_17_40_37_296825.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:43.541813",
+    "file": "full_chart_snapshots/snapshot_17_40_43_541813.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:52.196081",
+    "file": "full_chart_snapshots/snapshot_17_40_52_196081.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:56.029454",
+    "file": "full_chart_snapshots/snapshot_17_40_56_029454.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:40:57.732080",
+    "file": "full_chart_snapshots/snapshot_17_40_57_732080.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:14.755323",
+    "file": "full_chart_snapshots/snapshot_17_41_14_755323.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:22.555763",
+    "file": "full_chart_snapshots/snapshot_17_41_22_555763.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:31.785647",
+    "file": "full_chart_snapshots/snapshot_17_41_31_785647.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:33.474433",
+    "file": "full_chart_snapshots/snapshot_17_41_33_474433.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:35.553922",
+    "file": "full_chart_snapshots/snapshot_17_41_35_553922.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:52.186783",
+    "file": "full_chart_snapshots/snapshot_17_41_52_186783.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:53.000001",
+    "file": "full_chart_snapshots/snapshot_17_41_53_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:41:59.003725",
+    "file": "full_chart_snapshots/snapshot_17_41_59_003725.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:01.540464",
+    "file": "full_chart_snapshots/snapshot_17_42_01_540464.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:10.892496",
+    "file": "full_chart_snapshots/snapshot_17_42_10_892496.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:17.126218",
+    "file": "full_chart_snapshots/snapshot_17_42_17_126218.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:21.273248",
+    "file": "full_chart_snapshots/snapshot_17_42_21_273248.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:27.514131",
+    "file": "full_chart_snapshots/snapshot_17_42_27_514131.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:29.591489",
+    "file": "full_chart_snapshots/snapshot_17_42_29_591489.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:40.496157",
+    "file": "full_chart_snapshots/snapshot_17_42_40_496157.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:44.822788",
+    "file": "full_chart_snapshots/snapshot_17_42_44_822788.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:48.283844",
+    "file": "full_chart_snapshots/snapshot_17_42_48_283844.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:49.110353",
+    "file": "full_chart_snapshots/snapshot_17_42_49_110353.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:42:50.000001",
+    "file": "full_chart_snapshots/snapshot_17_42_50_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:05.812737",
+    "file": "full_chart_snapshots/snapshot_17_43_05_812737.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:06.969600",
+    "file": "full_chart_snapshots/snapshot_17_43_06_969600.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:19.423083",
+    "file": "full_chart_snapshots/snapshot_17_43_19_423083.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:25.648719",
+    "file": "full_chart_snapshots/snapshot_17_43_25_648719.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:35.506078",
+    "file": "full_chart_snapshots/snapshot_17_43_35_506078.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:44.321279",
+    "file": "full_chart_snapshots/snapshot_17_43_44_321279.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:54.000768",
+    "file": "full_chart_snapshots/snapshot_17_43_54_000768.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:43:58.321404",
+    "file": "full_chart_snapshots/snapshot_17_43_58_321404.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:01.626999",
+    "file": "full_chart_snapshots/snapshot_17_44_01_626999.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:02.987321",
+    "file": "full_chart_snapshots/snapshot_17_44_02_987321.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:11.281221",
+    "file": "full_chart_snapshots/snapshot_17_44_11_281221.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:12.623076",
+    "file": "full_chart_snapshots/snapshot_17_44_12_623076.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:21.646805",
+    "file": "full_chart_snapshots/snapshot_17_44_21_646805.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:37.191441",
+    "file": "full_chart_snapshots/snapshot_17_44_37_191441.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:40.299853",
+    "file": "full_chart_snapshots/snapshot_17_44_40_299853.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:44:58.946382",
+    "file": "full_chart_snapshots/snapshot_17_44_58_946382.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:03.089188",
+    "file": "full_chart_snapshots/snapshot_17_45_03_089188.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:08.299379",
+    "file": "full_chart_snapshots/snapshot_17_45_08_299379.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:16.033394",
+    "file": "full_chart_snapshots/snapshot_17_45_16_033394.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:17.586514",
+    "file": "full_chart_snapshots/snapshot_17_45_17_586514.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:19.434744",
+    "file": "full_chart_snapshots/snapshot_17_45_19_434744.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:29.457019",
+    "file": "full_chart_snapshots/snapshot_17_45_29_457019.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:36.220209",
+    "file": "full_chart_snapshots/snapshot_17_45_36_220209.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:39.231056",
+    "file": "full_chart_snapshots/snapshot_17_45_39_231056.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:45:54.847507",
+    "file": "full_chart_snapshots/snapshot_17_45_54_847507.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:12.089337",
+    "file": "full_chart_snapshots/snapshot_17_46_12_089337.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:13.468448",
+    "file": "full_chart_snapshots/snapshot_17_46_13_468448.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:21.656977",
+    "file": "full_chart_snapshots/snapshot_17_46_21_656977.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:25.878882",
+    "file": "full_chart_snapshots/snapshot_17_46_25_878882.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:26.247739",
+    "file": "full_chart_snapshots/snapshot_17_46_26_247739.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:32.083072",
+    "file": "full_chart_snapshots/snapshot_17_46_32_083072.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:33.633979",
+    "file": "full_chart_snapshots/snapshot_17_46_33_633979.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:41.095254",
+    "file": "full_chart_snapshots/snapshot_17_46_41_095254.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:42.000001",
+    "file": "full_chart_snapshots/snapshot_17_46_42_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:46.556701",
+    "file": "full_chart_snapshots/snapshot_17_46_46_556701.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:46:50.691340",
+    "file": "full_chart_snapshots/snapshot_17_46_50_691340.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:01.321860",
+    "file": "full_chart_snapshots/snapshot_17_47_01_321860.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:09.293371",
+    "file": "full_chart_snapshots/snapshot_17_47_09_293371.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:12.393093",
+    "file": "full_chart_snapshots/snapshot_17_47_12_393093.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:21.002542",
+    "file": "full_chart_snapshots/snapshot_17_47_21_002542.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:27.494158",
+    "file": "full_chart_snapshots/snapshot_17_47_27_494158.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:28.000001",
+    "file": "full_chart_snapshots/snapshot_17_47_28_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:33.062062",
+    "file": "full_chart_snapshots/snapshot_17_47_33_062062.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:34.000001",
+    "file": "full_chart_snapshots/snapshot_17_47_34_000001.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:38.217415",
+    "file": "full_chart_snapshots/snapshot_17_47_38_217415.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:46.478646",
+    "file": "full_chart_snapshots/snapshot_17_47_46_478646.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:51.125050",
+    "file": "full_chart_snapshots/snapshot_17_47_51_125050.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:47:54.579306",
+    "file": "full_chart_snapshots/snapshot_17_47_54_579306.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:05.061969",
+    "file": "full_chart_snapshots/snapshot_17_48_05_061969.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:23.639096",
+    "file": "full_chart_snapshots/snapshot_17_48_23_639096.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:29.830130",
+    "file": "full_chart_snapshots/snapshot_17_48_29_830130.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:39.877752",
+    "file": "full_chart_snapshots/snapshot_17_48_39_877752.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:42.210107",
+    "file": "full_chart_snapshots/snapshot_17_48_42_210107.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:48:49.073559",
+    "file": "full_chart_snapshots/snapshot_17_48_49_073559.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:00.774964",
+    "file": "full_chart_snapshots/snapshot_17_49_00_774964.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:08.508496",
+    "file": "full_chart_snapshots/snapshot_17_49_08_508496.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:19.333704",
+    "file": "full_chart_snapshots/snapshot_17_49_19_333704.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:21.395411",
+    "file": "full_chart_snapshots/snapshot_17_49_21_395411.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:26.080841",
+    "file": "full_chart_snapshots/snapshot_17_49_26_080841.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:37.886410",
+    "file": "full_chart_snapshots/snapshot_17_49_37_886410.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:38.573431",
+    "file": "full_chart_snapshots/snapshot_17_49_38_573431.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:46.694731",
+    "file": "full_chart_snapshots/snapshot_17_49_46_694731.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:47.160469",
+    "file": "full_chart_snapshots/snapshot_17_49_47_160469.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:49:56.433040",
+    "file": "full_chart_snapshots/snapshot_17_49_56_433040.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:12.913860",
+    "file": "full_chart_snapshots/snapshot_17_50_12_913860.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:14.973636",
+    "file": "full_chart_snapshots/snapshot_17_50_14_973636.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:25.786251",
+    "file": "full_chart_snapshots/snapshot_17_50_25_786251.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:33.508277",
+    "file": "full_chart_snapshots/snapshot_17_50_33_508277.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:47.233771",
+    "file": "full_chart_snapshots/snapshot_17_50_47_233771.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:52.036923",
+    "file": "full_chart_snapshots/snapshot_17_50_52_036923.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:50:53.513077",
+    "file": "full_chart_snapshots/snapshot_17_50_53_513077.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:04.386041",
+    "file": "full_chart_snapshots/snapshot_17_51_04_386041.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:10.559615",
+    "file": "full_chart_snapshots/snapshot_17_51_10_559615.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:19.818748",
+    "file": "full_chart_snapshots/snapshot_17_51_19_818748.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:29.076432",
+    "file": "full_chart_snapshots/snapshot_17_51_29_076432.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:42.960123",
+    "file": "full_chart_snapshots/snapshot_17_51_42_960123.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:47.587296",
+    "file": "full_chart_snapshots/snapshot_17_51_47_587296.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:51:55.812477",
+    "file": "full_chart_snapshots/snapshot_17_51_55_812477.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:00.332710",
+    "file": "full_chart_snapshots/snapshot_17_52_00_332710.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:05.901097",
+    "file": "full_chart_snapshots/snapshot_17_52_05_901097.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:06.092365",
+    "file": "full_chart_snapshots/snapshot_17_52_06_092365.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:21.508737",
+    "file": "full_chart_snapshots/snapshot_17_52_21_508737.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:24.591561",
+    "file": "full_chart_snapshots/snapshot_17_52_24_591561.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:33.743030",
+    "file": "full_chart_snapshots/snapshot_17_52_33_743030.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:36.921126",
+    "file": "full_chart_snapshots/snapshot_17_52_36_921126.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:43.084922",
+    "file": "full_chart_snapshots/snapshot_17_52_43_084922.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:47.193772",
+    "file": "full_chart_snapshots/snapshot_17_52_47_193772.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:48.618628",
+    "file": "full_chart_snapshots/snapshot_17_52_48_618628.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:52:52.304506",
+    "file": "full_chart_snapshots/snapshot_17_52_52_304506.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:00.032125",
+    "file": "full_chart_snapshots/snapshot_17_53_00_032125.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:01.572531",
+    "file": "full_chart_snapshots/snapshot_17_53_01_572531.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:04.310919",
+    "file": "full_chart_snapshots/snapshot_17_53_04_310919.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:07.153712",
+    "file": "full_chart_snapshots/snapshot_17_53_07_153712.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:20.054346",
+    "file": "full_chart_snapshots/snapshot_17_53_20_054346.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:38.530488",
+    "file": "full_chart_snapshots/snapshot_17_53_38_530488.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:44.670467",
+    "file": "full_chart_snapshots/snapshot_17_53_44_670467.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:54.176671",
+    "file": "full_chart_snapshots/snapshot_17_53_54_176671.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:53:57.000876",
+    "file": "full_chart_snapshots/snapshot_17_53_57_000876.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:00.568349",
+    "file": "full_chart_snapshots/snapshot_17_54_00_568349.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:12.730423",
+    "file": "full_chart_snapshots/snapshot_17_54_12_730423.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:13.976041",
+    "file": "full_chart_snapshots/snapshot_17_54_13_976041.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:15.465592",
+    "file": "full_chart_snapshots/snapshot_17_54_15_465592.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:17.004067",
+    "file": "full_chart_snapshots/snapshot_17_54_17_004067.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:25.113216",
+    "file": "full_chart_snapshots/snapshot_17_54_25_113216.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:29.823149",
+    "file": "full_chart_snapshots/snapshot_17_54_29_823149.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:33.924675",
+    "file": "full_chart_snapshots/snapshot_17_54_33_924675.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:40.076442",
+    "file": "full_chart_snapshots/snapshot_17_54_40_076442.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:52.378086",
+    "file": "full_chart_snapshots/snapshot_17_54_52_378086.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:54:55.453144",
+    "file": "full_chart_snapshots/snapshot_17_54_55_453144.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:10.825944",
+    "file": "full_chart_snapshots/snapshot_17_55_10_825944.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:20.799698",
+    "file": "full_chart_snapshots/snapshot_17_55_20_799698.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:21.072317",
+    "file": "full_chart_snapshots/snapshot_17_55_21_072317.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:29.268209",
+    "file": "full_chart_snapshots/snapshot_17_55_29_268209.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:33.877881",
+    "file": "full_chart_snapshots/snapshot_17_55_33_877881.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:47.704923",
+    "file": "full_chart_snapshots/snapshot_17_55_47_704923.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:56.921208",
+    "file": "full_chart_snapshots/snapshot_17_55_56_921208.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:55:57.924501",
+    "file": "full_chart_snapshots/snapshot_17_55_57_924501.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:06.136124",
+    "file": "full_chart_snapshots/snapshot_17_56_06_136124.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:12.278638",
+    "file": "full_chart_snapshots/snapshot_17_56_12_278638.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:24.561814",
+    "file": "full_chart_snapshots/snapshot_17_56_24_561814.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:27.624682",
+    "file": "full_chart_snapshots/snapshot_17_56_27_624682.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:29.337970",
+    "file": "full_chart_snapshots/snapshot_17_56_29_337970.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:42.982032",
+    "file": "full_chart_snapshots/snapshot_17_56_42_982032.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:44.331130",
+    "file": "full_chart_snapshots/snapshot_17_56_44_331130.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:56:50.655537",
+    "file": "full_chart_snapshots/snapshot_17_56_50_655537.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:01.396859",
+    "file": "full_chart_snapshots/snapshot_17_57_01_396859.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:03.442593",
+    "file": "full_chart_snapshots/snapshot_17_57_03_442593.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:12.175396",
+    "file": "full_chart_snapshots/snapshot_17_57_12_175396.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:19.806214",
+    "file": "full_chart_snapshots/snapshot_17_57_19_806214.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:29.008900",
+    "file": "full_chart_snapshots/snapshot_17_57_29_008900.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:34.450994",
+    "file": "full_chart_snapshots/snapshot_17_57_34_450994.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:37.528668",
+    "file": "full_chart_snapshots/snapshot_17_57_37_528668.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:38.210218",
+    "file": "full_chart_snapshots/snapshot_17_57_38_210218.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:41.403763",
+    "file": "full_chart_snapshots/snapshot_17_57_41_403763.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:49.919026",
+    "file": "full_chart_snapshots/snapshot_17_57_49_919026.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:54.564786",
+    "file": "full_chart_snapshots/snapshot_17_57_54_564786.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:57:56.608830",
+    "file": "full_chart_snapshots/snapshot_17_57_56_608830.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:01.676918",
+    "file": "full_chart_snapshots/snapshot_17_58_01_676918.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:07.338887",
+    "file": "full_chart_snapshots/snapshot_17_58_07_338887.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:15.002132",
+    "file": "full_chart_snapshots/snapshot_17_58_15_002132.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:33.390083",
+    "file": "full_chart_snapshots/snapshot_17_58_33_390083.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:41.278675",
+    "file": "full_chart_snapshots/snapshot_17_58_41_278675.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:45.645821",
+    "file": "full_chart_snapshots/snapshot_17_58_45_645821.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:58:51.772804",
+    "file": "full_chart_snapshots/snapshot_17_58_51_772804.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:03.554836",
+    "file": "full_chart_snapshots/snapshot_17_59_03_554836.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:10.150254",
+    "file": "full_chart_snapshots/snapshot_17_59_10_150254.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:12.390596",
+    "file": "full_chart_snapshots/snapshot_17_59_12_390596.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:23.929902",
+    "file": "full_chart_snapshots/snapshot_17_59_23_929902.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:28.522434",
+    "file": "full_chart_snapshots/snapshot_17_59_28_522434.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:36.686220",
+    "file": "full_chart_snapshots/snapshot_17_59_36_686220.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:46.889463",
+    "file": "full_chart_snapshots/snapshot_17_59_46_889463.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:48.107642",
+    "file": "full_chart_snapshots/snapshot_17_59_48_107642.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "17:59:53.690754",
+    "file": "full_chart_snapshots/snapshot_17_59_53_690754.json",
+    "is_change_point": true
+  },
+  {
+    "time_local_IST": "18:00:00.000000",
+    "file": "full_chart_snapshots/snapshot_18_00_00_000000.json",
+    "is_change_point": false
+  }
+]

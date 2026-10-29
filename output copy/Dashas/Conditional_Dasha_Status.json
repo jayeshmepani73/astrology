@@ -1,0 +1,18 @@
+{
+  "Shodashottari": {
+    "applicable": true,
+    "reason": "Birth is Krishna Paksha, Lagna in Sun Hora. (Krishna+SunHora)"
+  },
+  "Dwisaptati_Sama": {
+    "applicable": false,
+    "reason": "LagnaLord in 7th or 7thLord in Lagna"
+  },
+  "Dwadashottari": {
+    "applicable": true,
+    "reason": "Lagna Navamsa is Libra. (Venus Owned)"
+  },
+  "Shat_Trimshat_Sama": {
+    "applicable": true,
+    "reason": "Birth is Day, Lagna in Sun Hora. (Day+SunHora)"
+  }
+}

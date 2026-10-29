@@ -1,0 +1,566 @@
+[
+  {
+    "start_local_ist": "16:30:00",
+    "end_local_ist": "16:30:18",
+    "duration_seconds": 18,
+    "opened_by": "START"
+  },
+  {
+    "start_local_ist": "16:30:18",
+    "end_local_ist": "16:30:52",
+    "duration_seconds": 34,
+    "opened_by": "D45 Asc sign: Leo -> Virgo; D45 Jupiter house: 11 -> 10; D45 Ketu house: 11 -> 10; D45 Mars house: 3 -> 2; D45 Mercury house: 10 -> 9; D45 Moon house: 1 -> 12; D45 Rahu house: 11 -> 10; D45 Saturn house: 5 -> 4; D45 Sun house: 9 -> 8; D45 Venus house: 7 -> 6; D7 Moon house: 3 -> 4; D7 Moon sign: Capricorn -> Aquarius"
+  },
+  {
+    "start_local_ist": "16:30:52",
+    "end_local_ist": "16:32:36",
+    "duration_seconds": 104,
+    "opened_by": "D20 Asc sign: Aries -> Taurus; D20 Jupiter house: 11 -> 10; D20 Ketu house: 6 -> 5; D20 Mars house: 7 -> 6; D20 Mercury house: 7 -> 6; D20 Moon house: 7 -> 6; D20 Rahu house: 6 -> 5; D20 Saturn house: 10 -> 9; D20 Sun house: 6 -> 5; D20 Venus house: 11 -> 10; D40 Asc sign: Scorpio -> Sagittarius; D40 Jupiter house: 1 -> 12; D40 Ketu house: 3 -> 2; D40 Mars house: 7 -> 6; D40 Mercury house: 5 -> 4; D40 Moon house: 4 -> 3; D40 Rahu house: 3 -> 2; D40 Saturn house: 6 -> 5; D40 Sun house: 3 -> 2; D40 Venus house: 2 -> 1; D60 Asc sign: Gemini -> Cancer; D60 Jupiter house: 7 -> 6; D60 Ketu house: 4 -> 3; D60 Mars house: 7 -> 6; D60 Mercury house: 6 -> 5; D60 Moon house: 5 -> 4; D60 Rahu house: 4 -> 3; D60 Saturn house: 2 -> 1; D60 Sun house: 4 -> 3; D60 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "16:32:36",
+    "end_local_ist": "16:33:28",
+    "duration_seconds": 52,
+    "opened_by": "D1 Asc pada: 3 -> 4; D24 Asc sign: Libra -> Scorpio; D24 Jupiter house: 8 -> 7; D24 Ketu house: 2 -> 1; D24 Mars house: 9 -> 8; D24 Mercury house: 1 -> 12; D24 Moon house: 3 -> 2; D24 Rahu house: 2 -> 1; D24 Saturn house: 9 -> 8; D24 Sun house: 12 -> 11; D24 Venus house: 11 -> 10; D9 Asc sign: Gemini -> Cancer; D9 Jupiter house: 4 -> 3; D9 Ketu house: 2 -> 1; D9 Mars house: 7 -> 6; D9 Mercury house: 9 -> 8; D9 Moon house: 8 -> 7; D9 Rahu house: 8 -> 7; D9 Saturn house: 6 -> 5; D9 Sun house: 8 -> 7; D9 Venus house: 9 -> 8; D12 Asc sign: Leo -> Virgo; D12 Jupiter house: 1 -> 12; D12 Ketu house: 10 -> 9; D12 Mars house: 8 -> 7; D12 Mercury house: 3 -> 2; D12 Moon house: 4 -> 3; D12 Rahu house: 4 -> 3; D12 Saturn house: 5 -> 4; D12 Sun house: 3 -> 2; D12 Venus house: 9 -> 8; D27 Asc sign: Sagittarius -> Capricorn; D27 Jupiter house: 9 -> 8; D27 Ketu house: 2 -> 1; D27 Mars house: 6 -> 5; D27 Mercury house: 11 -> 10; D27 Moon house: 9 -> 8; D27 Rahu house: 8 -> 7; D27 Saturn house: 2 -> 1; D27 Sun house: 10 -> 9; D27 Venus house: 12 -> 11; D3 Asc sign: Taurus -> Virgo; D3 Jupiter house: 1 -> 9; D3 Ketu house: 1 -> 9; D3 Mars house: 8 -> 4; D3 Mercury house: 5 -> 1; D3 Moon house: 7 -> 3; D3 Rahu house: 7 -> 3; D3 Saturn house: 7 -> 3; D3 Sun house: 5 -> 1; D3 Venus house: 10 -> 6; D30 Asc sign: Pisces -> Capricorn; D30 Jupiter house: 9 -> 11; D30 Ketu house: 11 -> 1; D30 Mars house: 8 -> 10; D30 Mercury house: 3 -> 5; D30 Moon house: 11 -> 1; D30 Rahu house: 11 -> 1; D30 Saturn house: 1 -> 3; D30 Sun house: 3 -> 5; D30 Venus house: 10 -> 12; D45 Asc sign: Virgo -> Libra; D45 Jupiter house: 10 -> 9; D45 Ketu house: 10 -> 9; D45 Mars house: 2 -> 1; D45 Mercury house: 9 -> 8; D45 Moon house: 12 -> 11; D45 Rahu house: 10 -> 9; D45 Saturn house: 4 -> 3; D45 Sun house: 8 -> 7; D45 Venus house: 6 -> 5; D60 Asc sign: Cancer -> Leo; D60 Jupiter house: 6 -> 5; D60 Ketu house: 3 -> 2; D60 Mars house: 6 -> 5; D60 Mercury house: 5 -> 4; D60 Moon house: 4 -> 3; D60 Rahu house: 3 -> 2; D60 Saturn house: 1 -> 12; D60 Sun house: 3 -> 2; D60 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "16:33:28",
+    "end_local_ist": "16:34:19",
+    "duration_seconds": 51,
+    "opened_by": "D40 Asc sign: Sagittarius -> Capricorn; D40 Jupiter house: 12 -> 11; D40 Ketu house: 2 -> 1; D40 Mars house: 6 -> 5; D40 Mercury house: 4 -> 3; D40 Moon house: 3 -> 2; D40 Rahu house: 2 -> 1; D40 Saturn house: 5 -> 4; D40 Sun house: 2 -> 1; D40 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "16:34:19",
+    "end_local_ist": "16:34:45",
+    "duration_seconds": 26,
+    "opened_by": "D60 Asc sign: Leo -> Virgo; D60 Jupiter house: 5 -> 4; D60 Ketu house: 2 -> 1; D60 Mars house: 5 -> 4; D60 Mercury house: 4 -> 3; D60 Moon house: 3 -> 2; D60 Rahu house: 2 -> 1; D60 Saturn house: 12 -> 11; D60 Sun house: 2 -> 1; D60 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "16:34:45",
+    "end_local_ist": "16:34:53",
+    "duration_seconds": 8,
+    "opened_by": "D16 Asc sign: Aquarius -> Pisces; D16 Jupiter house: 2 -> 1; D16 Ketu house: 9 -> 8; D16 Mars house: 6 -> 5; D16 Mercury house: 1 -> 12; D16 Moon house: 10 -> 9; D16 Rahu house: 9 -> 8; D16 Saturn house: 10 -> 9; D16 Sun house: 12 -> 11; D16 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "16:34:53",
+    "end_local_ist": "16:36:02",
+    "duration_seconds": 69,
+    "opened_by": "D45 Asc sign: Libra -> Scorpio; D45 Jupiter house: 9 -> 8; D45 Ketu house: 9 -> 8; D45 Mars house: 1 -> 12; D45 Mercury house: 8 -> 7; D45 Moon house: 11 -> 10; D45 Rahu house: 9 -> 8; D45 Saturn house: 3 -> 2; D45 Sun house: 7 -> 6; D45 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "16:36:02",
+    "end_local_ist": "16:36:25",
+    "duration_seconds": 23,
+    "opened_by": "D10 Asc sign: Pisces -> Aries; D10 Jupiter house: 12 -> 11; D10 Ketu house: 9 -> 8; D10 Mars house: 11 -> 10; D10 Mercury house: 4 -> 3; D10 Moon house: 4 -> 3; D10 Rahu house: 3 -> 2; D10 Saturn house: 5 -> 4; D10 Sun house: 3 -> 2; D10 Venus house: 1 -> 12; D20 Asc sign: Taurus -> Gemini; D20 Jupiter house: 10 -> 9; D20 Ketu house: 5 -> 4; D20 Mars house: 6 -> 5; D20 Mercury house: 6 -> 5; D20 Moon house: 6 -> 5; D20 Rahu house: 5 -> 4; D20 Saturn house: 9 -> 8; D20 Sun house: 5 -> 4; D20 Venus house: 10 -> 9; D40 Asc sign: Capricorn -> Aquarius; D40 Jupiter house: 11 -> 10; D40 Ketu house: 1 -> 12; D40 Mars house: 5 -> 4; D40 Mercury house: 3 -> 2; D40 Moon house: 2 -> 1; D40 Rahu house: 1 -> 12; D40 Saturn house: 4 -> 3; D40 Sun house: 1 -> 12; D40 Venus house: 12 -> 11; D60 Asc sign: Virgo -> Libra; D60 Jupiter house: 4 -> 3; D60 Ketu house: 1 -> 12; D60 Mars house: 4 -> 3; D60 Mercury house: 3 -> 2; D60 Moon house: 2 -> 1; D60 Rahu house: 1 -> 12; D60 Saturn house: 11 -> 10; D60 Sun house: 1 -> 12; D60 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "16:36:25",
+    "end_local_ist": "16:36:53",
+    "duration_seconds": 28,
+    "opened_by": "D27 Asc sign: Capricorn -> Aquarius; D27 Jupiter house: 8 -> 7; D27 Ketu house: 1 -> 12; D27 Mars house: 5 -> 4; D27 Mercury house: 10 -> 9; D27 Moon house: 8 -> 7; D27 Rahu house: 7 -> 6; D27 Saturn house: 1 -> 12; D27 Sun house: 9 -> 8; D27 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "16:36:53",
+    "end_local_ist": "16:37:11",
+    "duration_seconds": 18,
+    "opened_by": "D24 Asc sign: Scorpio -> Sagittarius; D24 Jupiter house: 7 -> 6; D24 Ketu house: 1 -> 12; D24 Mars house: 8 -> 7; D24 Mercury house: 12 -> 11; D24 Moon house: 2 -> 1; D24 Rahu house: 1 -> 12; D24 Saturn house: 8 -> 7; D24 Sun house: 11 -> 10; D24 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "16:37:11",
+    "end_local_ist": "16:37:27",
+    "duration_seconds": 16,
+    "opened_by": "D45 Asc sign: Scorpio -> Sagittarius; D45 Jupiter house: 8 -> 7; D45 Ketu house: 8 -> 7; D45 Mars house: 12 -> 11; D45 Mercury house: 7 -> 6; D45 Moon house: 10 -> 9; D45 Rahu house: 8 -> 7; D45 Saturn house: 2 -> 1; D45 Sun house: 6 -> 5; D45 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "16:37:27",
+    "end_local_ist": "16:37:30",
+    "duration_seconds": 3,
+    "opened_by": "D60 Moon house: 1 -> 2; D60 Moon sign: Libra -> Scorpio"
+  },
+  {
+    "start_local_ist": "16:37:30",
+    "end_local_ist": "16:37:45",
+    "duration_seconds": 15,
+    "opened_by": "D7 Asc sign: Scorpio -> Sagittarius; D7 Jupiter house: 11 -> 10; D7 Ketu house: 9 -> 8; D7 Mars house: 12 -> 11; D7 Mercury house: 5 -> 4; D7 Moon house: 4 -> 3; D7 Rahu house: 3 -> 2; D7 Saturn house: 6 -> 5; D7 Sun house: 5 -> 4; D7 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "16:37:45",
+    "end_local_ist": "16:38:36",
+    "duration_seconds": 51,
+    "opened_by": "D60 Asc sign: Libra -> Scorpio; D60 Jupiter house: 3 -> 2; D60 Ketu house: 12 -> 11; D60 Mars house: 3 -> 2; D60 Mercury house: 2 -> 1; D60 Moon house: 2 -> 1; D60 Rahu house: 12 -> 11; D60 Saturn house: 10 -> 9; D60 Sun house: 12 -> 11; D60 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "16:38:36",
+    "end_local_ist": "16:39:27",
+    "duration_seconds": 51,
+    "opened_by": "D40 Asc sign: Aquarius -> Pisces; D40 Jupiter house: 10 -> 9; D40 Ketu house: 12 -> 11; D40 Mars house: 4 -> 3; D40 Mercury house: 2 -> 1; D40 Moon house: 1 -> 12; D40 Rahu house: 12 -> 11; D40 Saturn house: 3 -> 2; D40 Sun house: 12 -> 11; D40 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "16:39:27",
+    "end_local_ist": "16:40:12",
+    "duration_seconds": 45,
+    "opened_by": "D45 Asc sign: Sagittarius -> Capricorn; D45 Jupiter house: 7 -> 6; D45 Ketu house: 7 -> 6; D45 Mars house: 11 -> 10; D45 Mercury house: 6 -> 5; D45 Moon house: 9 -> 8; D45 Rahu house: 7 -> 6; D45 Saturn house: 1 -> 12; D45 Sun house: 5 -> 4; D45 Venus house: 3 -> 2; D60 Asc sign: Scorpio -> Sagittarius; D60 Jupiter house: 2 -> 1; D60 Ketu house: 11 -> 10; D60 Mars house: 2 -> 1; D60 Mercury house: 1 -> 12; D60 Moon house: 1 -> 12; D60 Rahu house: 11 -> 10; D60 Saturn house: 9 -> 8; D60 Sun house: 11 -> 10; D60 Venus house: 12 -> 11"
+  },
+  {
+    "start_local_ist": "16:40:12",
+    "end_local_ist": "16:41:09",
+    "duration_seconds": 57,
+    "opened_by": "D27 Asc sign: Aquarius -> Pisces; D27 Jupiter house: 7 -> 6; D27 Ketu house: 12 -> 11; D27 Mars house: 4 -> 3; D27 Mercury house: 9 -> 8; D27 Moon house: 7 -> 6; D27 Rahu house: 6 -> 5; D27 Saturn house: 12 -> 11; D27 Sun house: 8 -> 7; D27 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "16:41:09",
+    "end_local_ist": "16:41:43",
+    "duration_seconds": 34,
+    "opened_by": "D24 Asc sign: Sagittarius -> Capricorn; D24 Jupiter house: 6 -> 5; D24 Ketu house: 12 -> 11; D24 Mars house: 7 -> 6; D24 Mercury house: 11 -> 10; D24 Moon house: 1 -> 12; D24 Rahu house: 12 -> 11; D24 Saturn house: 7 -> 6; D24 Sun house: 10 -> 9; D24 Venus house: 9 -> 8; D12 Asc sign: Virgo -> Libra; D12 Jupiter house: 12 -> 11; D12 Ketu house: 9 -> 8; D12 Mars house: 7 -> 6; D12 Mercury house: 2 -> 1; D12 Moon house: 3 -> 2; D12 Rahu house: 3 -> 2; D12 Saturn house: 4 -> 3; D12 Sun house: 2 -> 1; D12 Venus house: 8 -> 7; D16 Asc sign: Pisces -> Aries; D16 Jupiter house: 1 -> 12; D16 Ketu house: 8 -> 7; D16 Mars house: 5 -> 4; D16 Mercury house: 12 -> 11; D16 Moon house: 9 -> 8; D16 Rahu house: 8 -> 7; D16 Saturn house: 9 -> 8; D16 Sun house: 11 -> 10; D16 Venus house: 10 -> 9; D20 Asc sign: Gemini -> Cancer; D20 Jupiter house: 9 -> 8; D20 Ketu house: 4 -> 3; D20 Mars house: 5 -> 4; D20 Mercury house: 5 -> 4; D20 Moon house: 5 -> 4; D20 Rahu house: 4 -> 3; D20 Saturn house: 8 -> 7; D20 Sun house: 4 -> 3; D20 Venus house: 9 -> 8; D4 Asc sign: Cancer -> Libra; D4 Jupiter house: 12 -> 9; D4 Ketu house: 9 -> 6; D4 Mars house: 7 -> 4; D4 Mercury house: 3 -> 12; D4 Moon house: 3 -> 12; D4 Rahu house: 3 -> 12; D4 Saturn house: 4 -> 1; D4 Sun house: 3 -> 12; D4 Venus house: 10 -> 7; D40 Asc sign: Pisces -> Aries; D40 Jupiter house: 9 -> 8; D40 Ketu house: 11 -> 10; D40 Mars house: 3 -> 2; D40 Mercury house: 1 -> 12; D40 Moon house: 12 -> 11; D40 Rahu house: 11 -> 10; D40 Saturn house: 2 -> 1; D40 Sun house: 11 -> 10; D40 Venus house: 10 -> 9; D60 Asc sign: Sagittarius -> Capricorn; D60 Jupiter house: 1 -> 12; D60 Ketu house: 10 -> 9; D60 Mars house: 1 -> 12; D60 Mercury house: 12 -> 11; D60 Moon house: 12 -> 11; D60 Rahu house: 10 -> 9; D60 Saturn house: 8 -> 7; D60 Sun house: 10 -> 9; D60 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "16:41:43",
+    "end_local_ist": "16:42:51",
+    "duration_seconds": 68,
+    "opened_by": "D45 Asc sign: Capricorn -> Aquarius; D45 Jupiter house: 6 -> 5; D45 Ketu house: 6 -> 5; D45 Mars house: 10 -> 9; D45 Mercury house: 5 -> 4; D45 Moon house: 8 -> 7; D45 Rahu house: 6 -> 5; D45 Saturn house: 12 -> 11; D45 Sun house: 4 -> 3; D45 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "16:42:51",
+    "end_local_ist": "16:43:42",
+    "duration_seconds": 51,
+    "opened_by": "D60 Asc sign: Capricorn -> Aquarius; D60 Jupiter house: 12 -> 11; D60 Ketu house: 9 -> 8; D60 Mars house: 12 -> 11; D60 Mercury house: 11 -> 10; D60 Moon house: 11 -> 10; D60 Rahu house: 9 -> 8; D60 Saturn house: 7 -> 6; D60 Sun house: 9 -> 8; D60 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "16:43:42",
+    "end_local_ist": "16:43:59",
+    "duration_seconds": 17,
+    "opened_by": "D40 Asc sign: Aries -> Taurus; D40 Jupiter house: 8 -> 7; D40 Ketu house: 10 -> 9; D40 Mars house: 2 -> 1; D40 Mercury house: 12 -> 11; D40 Moon house: 11 -> 10; D40 Rahu house: 10 -> 9; D40 Saturn house: 1 -> 12; D40 Sun house: 10 -> 9; D40 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "16:43:59",
+    "end_local_ist": "16:44:32",
+    "duration_seconds": 33,
+    "opened_by": "D1 Asc nakshatra: Shravana -> Dhanishta; D1 Asc pada: 4 -> 1; D9 Asc sign: Cancer -> Leo; D9 Jupiter house: 3 -> 2; D9 Ketu house: 1 -> 12; D9 Mars house: 6 -> 5; D9 Mercury house: 8 -> 7; D9 Moon house: 7 -> 6; D9 Rahu house: 7 -> 6; D9 Saturn house: 5 -> 4; D9 Sun house: 7 -> 6; D9 Venus house: 8 -> 7; D27 Asc sign: Pisces -> Aries; D27 Jupiter house: 6 -> 5; D27 Ketu house: 11 -> 10; D27 Mars house: 3 -> 2; D27 Mercury house: 8 -> 7; D27 Moon house: 6 -> 5; D27 Rahu house: 5 -> 4; D27 Saturn house: 11 -> 10; D27 Sun house: 7 -> 6; D27 Venus house: 9 -> 8; D45 Asc sign: Aquarius -> Pisces; D45 Jupiter house: 5 -> 4; D45 Ketu house: 5 -> 4; D45 Mars house: 9 -> 8; D45 Mercury house: 4 -> 3; D45 Moon house: 7 -> 6; D45 Rahu house: 5 -> 4; D45 Saturn house: 11 -> 10; D45 Sun house: 3 -> 2; D45 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "16:44:32",
+    "end_local_ist": "16:45:23",
+    "duration_seconds": 51,
+    "opened_by": "D60 Asc sign: Aquarius -> Pisces; D60 Jupiter house: 11 -> 10; D60 Ketu house: 8 -> 7; D60 Mars house: 11 -> 10; D60 Mercury house: 10 -> 9; D60 Moon house: 10 -> 9; D60 Rahu house: 8 -> 7; D60 Saturn house: 6 -> 5; D60 Sun house: 8 -> 7; D60 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "16:45:23",
+    "end_local_ist": "16:46:14",
+    "duration_seconds": 51,
+    "opened_by": "D24 Asc sign: Capricorn -> Aquarius; D24 Jupiter house: 5 -> 4; D24 Ketu house: 11 -> 10; D24 Mars house: 6 -> 5; D24 Mercury house: 10 -> 9; D24 Moon house: 12 -> 11; D24 Rahu house: 11 -> 10; D24 Saturn house: 6 -> 5; D24 Sun house: 9 -> 8; D24 Venus house: 8 -> 7"
+  },
+  {
+    "start_local_ist": "16:46:14",
+    "end_local_ist": "16:47:29",
+    "duration_seconds": 75,
+    "opened_by": "D10 Asc sign: Aries -> Taurus; D10 Jupiter house: 11 -> 10; D10 Ketu house: 8 -> 7; D10 Mars house: 10 -> 9; D10 Mercury house: 3 -> 2; D10 Moon house: 3 -> 2; D10 Rahu house: 2 -> 1; D10 Saturn house: 4 -> 3; D10 Sun house: 2 -> 1; D10 Venus house: 12 -> 11; D20 Asc sign: Cancer -> Leo; D20 Jupiter house: 8 -> 7; D20 Ketu house: 3 -> 2; D20 Mars house: 4 -> 3; D20 Mercury house: 4 -> 3; D20 Moon house: 4 -> 3; D20 Rahu house: 3 -> 2; D20 Saturn house: 7 -> 6; D20 Sun house: 3 -> 2; D20 Venus house: 8 -> 7; D40 Asc sign: Taurus -> Gemini; D40 Jupiter house: 7 -> 6; D40 Ketu house: 9 -> 8; D40 Mars house: 1 -> 12; D40 Mercury house: 11 -> 10; D40 Moon house: 10 -> 9; D40 Rahu house: 9 -> 8; D40 Saturn house: 12 -> 11; D40 Sun house: 9 -> 8; D40 Venus house: 8 -> 7; D45 Asc sign: Pisces -> Aries; D45 Jupiter house: 4 -> 3; D45 Ketu house: 4 -> 3; D45 Mars house: 8 -> 7; D45 Mercury house: 3 -> 2; D45 Moon house: 6 -> 5; D45 Rahu house: 4 -> 3; D45 Saturn house: 10 -> 9; D45 Sun house: 2 -> 1; D45 Venus house: 12 -> 11; D60 Asc sign: Pisces -> Aries; D60 Jupiter house: 10 -> 9; D60 Ketu house: 7 -> 6; D60 Mars house: 10 -> 9; D60 Mercury house: 9 -> 8; D60 Moon house: 9 -> 8; D60 Rahu house: 7 -> 6; D60 Saturn house: 5 -> 4; D60 Sun house: 7 -> 6; D60 Venus house: 8 -> 7"
+  },
+  {
+    "start_local_ist": "16:47:29",
+    "end_local_ist": "16:47:43",
+    "duration_seconds": 14,
+    "opened_by": "D16 Asc sign: Aries -> Taurus; D16 Jupiter house: 12 -> 11; D16 Ketu house: 7 -> 6; D16 Mars house: 4 -> 3; D16 Mercury house: 11 -> 10; D16 Moon house: 8 -> 7; D16 Rahu house: 7 -> 6; D16 Saturn house: 8 -> 7; D16 Sun house: 10 -> 9; D16 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "16:47:43",
+    "end_local_ist": "16:47:55",
+    "duration_seconds": 12,
+    "opened_by": "D27 Asc sign: Aries -> Taurus; D27 Jupiter house: 5 -> 4; D27 Ketu house: 10 -> 9; D27 Mars house: 2 -> 1; D27 Mercury house: 7 -> 6; D27 Moon house: 5 -> 4; D27 Rahu house: 4 -> 3; D27 Saturn house: 10 -> 9; D27 Sun house: 6 -> 5; D27 Venus house: 8 -> 7"
+  },
+  {
+    "start_local_ist": "16:47:55",
+    "end_local_ist": "16:48:28",
+    "duration_seconds": 33,
+    "opened_by": "D60 Asc sign: Aries -> Taurus; D60 Jupiter house: 9 -> 8; D60 Ketu house: 6 -> 5; D60 Mars house: 9 -> 8; D60 Mercury house: 8 -> 7; D60 Moon house: 8 -> 7; D60 Rahu house: 6 -> 5; D60 Saturn house: 4 -> 3; D60 Sun house: 6 -> 5; D60 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "16:48:28",
+    "end_local_ist": "16:48:45",
+    "duration_seconds": 17,
+    "opened_by": "D45 Asc sign: Aries -> Taurus; D45 Jupiter house: 3 -> 2; D45 Ketu house: 3 -> 2; D45 Mars house: 7 -> 6; D45 Mercury house: 2 -> 1; D45 Moon house: 5 -> 4; D45 Rahu house: 3 -> 2; D45 Saturn house: 9 -> 8; D45 Sun house: 1 -> 12; D45 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "16:48:45",
+    "end_local_ist": "16:49:35",
+    "duration_seconds": 50,
+    "opened_by": "D40 Asc sign: Gemini -> Cancer; D40 Jupiter house: 6 -> 5; D40 Ketu house: 8 -> 7; D40 Mars house: 12 -> 11; D40 Mercury house: 10 -> 9; D40 Moon house: 9 -> 8; D40 Rahu house: 8 -> 7; D40 Saturn house: 11 -> 10; D40 Sun house: 8 -> 7; D40 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "16:49:35",
+    "end_local_ist": "16:50:42",
+    "duration_seconds": 67,
+    "opened_by": "D24 Asc sign: Aquarius -> Pisces; D24 Jupiter house: 4 -> 3; D24 Ketu house: 10 -> 9; D24 Mars house: 5 -> 4; D24 Mercury house: 9 -> 8; D24 Moon house: 11 -> 10; D24 Rahu house: 10 -> 9; D24 Saturn house: 5 -> 4; D24 Sun house: 8 -> 7; D24 Venus house: 7 -> 6; D12 Asc sign: Libra -> Scorpio; D12 Jupiter house: 11 -> 10; D12 Ketu house: 8 -> 7; D12 Mars house: 6 -> 5; D12 Mercury house: 1 -> 12; D12 Moon house: 2 -> 1; D12 Rahu house: 2 -> 1; D12 Saturn house: 3 -> 2; D12 Sun house: 1 -> 12; D12 Venus house: 7 -> 6; D30 Asc sign: Capricorn -> Scorpio; D30 Jupiter house: 11 -> 1; D30 Ketu house: 1 -> 3; D30 Mars house: 10 -> 12; D30 Mercury house: 5 -> 7; D30 Moon house: 1 -> 3; D30 Rahu house: 1 -> 3; D30 Saturn house: 3 -> 5; D30 Sun house: 5 -> 7; D30 Venus house: 12 -> 2; D60 Asc sign: Taurus -> Gemini; D60 Jupiter house: 8 -> 7; D60 Ketu house: 5 -> 4; D60 Mars house: 8 -> 7; D60 Mercury house: 7 -> 6; D60 Moon house: 7 -> 6; D60 Rahu house: 5 -> 4; D60 Saturn house: 3 -> 2; D60 Sun house: 5 -> 4; D60 Venus house: 6 -> 5"
+  },
+  {
+    "start_local_ist": "16:50:42",
+    "end_local_ist": "16:51:16",
+    "duration_seconds": 34,
+    "opened_by": "D45 Asc sign: Taurus -> Gemini; D45 Jupiter house: 2 -> 1; D45 Ketu house: 2 -> 1; D45 Mars house: 6 -> 5; D45 Mercury house: 1 -> 12; D45 Moon house: 4 -> 3; D45 Rahu house: 2 -> 1; D45 Saturn house: 8 -> 7; D45 Sun house: 12 -> 11; D45 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "16:51:16",
+    "end_local_ist": "16:51:27",
+    "duration_seconds": 11,
+    "opened_by": "D20 Asc sign: Leo -> Virgo; D20 Jupiter house: 7 -> 6; D20 Ketu house: 2 -> 1; D20 Mars house: 3 -> 2; D20 Mercury house: 3 -> 2; D20 Moon house: 3 -> 2; D20 Rahu house: 2 -> 1; D20 Saturn house: 6 -> 5; D20 Sun house: 2 -> 1; D20 Venus house: 7 -> 6; D40 Asc sign: Cancer -> Leo; D40 Jupiter house: 5 -> 4; D40 Ketu house: 7 -> 6; D40 Mars house: 11 -> 10; D40 Mercury house: 9 -> 8; D40 Moon house: 8 -> 7; D40 Rahu house: 7 -> 6; D40 Saturn house: 10 -> 9; D40 Sun house: 7 -> 6; D40 Venus house: 6 -> 5; D60 Asc sign: Gemini -> Cancer; D60 Jupiter house: 7 -> 6; D60 Ketu house: 4 -> 3; D60 Mars house: 7 -> 6; D60 Mercury house: 6 -> 5; D60 Moon house: 6 -> 5; D60 Rahu house: 4 -> 3; D60 Saturn house: 2 -> 1; D60 Sun house: 4 -> 3; D60 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "16:51:27",
+    "end_local_ist": "16:51:59",
+    "duration_seconds": 32,
+    "opened_by": "D27 Asc sign: Taurus -> Gemini; D27 Jupiter house: 4 -> 3; D27 Ketu house: 9 -> 8; D27 Mars house: 1 -> 12; D27 Mercury house: 6 -> 5; D27 Moon house: 4 -> 3; D27 Rahu house: 3 -> 2; D27 Saturn house: 9 -> 8; D27 Sun house: 5 -> 4; D27 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "16:51:59",
+    "end_local_ist": "16:52:56",
+    "duration_seconds": 57,
+    "opened_by": "D7 Asc sign: Sagittarius -> Capricorn; D7 Jupiter house: 10 -> 9; D7 Ketu house: 8 -> 7; D7 Mars house: 11 -> 10; D7 Mercury house: 4 -> 3; D7 Moon house: 3 -> 2; D7 Rahu house: 2 -> 1; D7 Saturn house: 5 -> 4; D7 Sun house: 4 -> 3; D7 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "16:52:56",
+    "end_local_ist": "16:53:46",
+    "duration_seconds": 50,
+    "opened_by": "D45 Asc sign: Gemini -> Cancer; D45 Jupiter house: 1 -> 12; D45 Ketu house: 1 -> 12; D45 Mars house: 5 -> 4; D45 Mercury house: 12 -> 11; D45 Moon house: 3 -> 2; D45 Rahu house: 1 -> 12; D45 Saturn house: 7 -> 6; D45 Sun house: 11 -> 10; D45 Venus house: 9 -> 8; D60 Asc sign: Cancer -> Leo; D60 Jupiter house: 6 -> 5; D60 Ketu house: 3 -> 2; D60 Mars house: 6 -> 5; D60 Mercury house: 5 -> 4; D60 Moon house: 5 -> 4; D60 Rahu house: 3 -> 2; D60 Saturn house: 1 -> 12; D60 Sun house: 3 -> 2; D60 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "16:53:46",
+    "end_local_ist": "16:54:36",
+    "duration_seconds": 50,
+    "opened_by": "D24 Asc sign: Pisces -> Aries; D24 Jupiter house: 3 -> 2; D24 Ketu house: 9 -> 8; D24 Mars house: 4 -> 3; D24 Mercury house: 8 -> 7; D24 Moon house: 10 -> 9; D24 Rahu house: 9 -> 8; D24 Saturn house: 4 -> 3; D24 Sun house: 7 -> 6; D24 Venus house: 6 -> 5; D16 Asc sign: Taurus -> Gemini; D16 Jupiter house: 11 -> 10; D16 Ketu house: 6 -> 5; D16 Mars house: 3 -> 2; D16 Mercury house: 10 -> 9; D16 Moon house: 7 -> 6; D16 Rahu house: 6 -> 5; D16 Saturn house: 7 -> 6; D16 Sun house: 9 -> 8; D16 Venus house: 8 -> 7; D40 Asc sign: Leo -> Virgo; D40 Jupiter house: 4 -> 3; D40 Ketu house: 6 -> 5; D40 Mars house: 10 -> 9; D40 Mercury house: 8 -> 7; D40 Moon house: 7 -> 6; D40 Rahu house: 6 -> 5; D40 Saturn house: 9 -> 8; D40 Sun house: 6 -> 5; D40 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "16:54:36",
+    "end_local_ist": "16:55:09",
+    "duration_seconds": 33,
+    "opened_by": "D60 Asc sign: Leo -> Virgo; D60 Jupiter house: 5 -> 4; D60 Ketu house: 2 -> 1; D60 Mars house: 5 -> 4; D60 Mercury house: 4 -> 3; D60 Moon house: 4 -> 3; D60 Rahu house: 2 -> 1; D60 Saturn house: 12 -> 11; D60 Sun house: 2 -> 1; D60 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "16:55:09",
+    "end_local_ist": "16:56:16",
+    "duration_seconds": 67,
+    "opened_by": "D1 Asc pada: 1 -> 2; D9 Asc sign: Leo -> Virgo; D9 Jupiter house: 2 -> 1; D9 Ketu house: 12 -> 11; D9 Mars house: 5 -> 4; D9 Mercury house: 7 -> 6; D9 Moon house: 6 -> 5; D9 Rahu house: 6 -> 5; D9 Saturn house: 4 -> 3; D9 Sun house: 6 -> 5; D9 Venus house: 7 -> 6; D27 Asc sign: Gemini -> Cancer; D27 Jupiter house: 3 -> 2; D27 Ketu house: 8 -> 7; D27 Mars house: 12 -> 11; D27 Mercury house: 5 -> 4; D27 Moon house: 3 -> 2; D27 Rahu house: 2 -> 1; D27 Saturn house: 8 -> 7; D27 Sun house: 4 -> 3; D27 Venus house: 6 -> 5; D45 Asc sign: Cancer -> Leo; D45 Jupiter house: 12 -> 11; D45 Ketu house: 12 -> 11; D45 Mars house: 4 -> 3; D45 Mercury house: 11 -> 10; D45 Moon house: 2 -> 1; D45 Rahu house: 12 -> 11; D45 Saturn house: 6 -> 5; D45 Sun house: 10 -> 9; D45 Venus house: 8 -> 7"
+  },
+  {
+    "start_local_ist": "16:56:16",
+    "end_local_ist": "16:57:22",
+    "duration_seconds": 66,
+    "opened_by": "D10 Asc sign: Taurus -> Gemini; D10 Jupiter house: 10 -> 9; D10 Ketu house: 7 -> 6; D10 Mars house: 9 -> 8; D10 Mercury house: 2 -> 1; D10 Moon house: 2 -> 1; D10 Rahu house: 1 -> 12; D10 Saturn house: 3 -> 2; D10 Sun house: 1 -> 12; D10 Venus house: 11 -> 10; D20 Asc sign: Virgo -> Libra; D20 Jupiter house: 6 -> 5; D20 Ketu house: 1 -> 12; D20 Mars house: 2 -> 1; D20 Mercury house: 2 -> 1; D20 Moon house: 2 -> 1; D20 Rahu house: 1 -> 12; D20 Saturn house: 5 -> 4; D20 Sun house: 1 -> 12; D20 Venus house: 6 -> 5; D40 Asc sign: Virgo -> Libra; D40 Jupiter house: 3 -> 2; D40 Ketu house: 5 -> 4; D40 Mars house: 9 -> 8; D40 Mercury house: 7 -> 6; D40 Moon house: 6 -> 5; D40 Rahu house: 5 -> 4; D40 Saturn house: 8 -> 7; D40 Sun house: 5 -> 4; D40 Venus house: 4 -> 3; D60 Asc sign: Virgo -> Libra; D60 Jupiter house: 4 -> 3; D60 Ketu house: 1 -> 12; D60 Mars house: 4 -> 3; D60 Mercury house: 3 -> 2; D60 Moon house: 3 -> 2; D60 Rahu house: 1 -> 12; D60 Saturn house: 11 -> 10; D60 Sun house: 1 -> 12; D60 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "16:57:22",
+    "end_local_ist": "16:57:55",
+    "duration_seconds": 33,
+    "opened_by": "D45 Asc sign: Leo -> Virgo; D45 Jupiter house: 11 -> 10; D45 Ketu house: 11 -> 10; D45 Mars house: 3 -> 2; D45 Mercury house: 10 -> 9; D45 Moon house: 1 -> 12; D45 Rahu house: 11 -> 10; D45 Saturn house: 5 -> 4; D45 Sun house: 9 -> 8; D45 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "16:57:55",
+    "end_local_ist": "16:58:45",
+    "duration_seconds": 50,
+    "opened_by": "D24 Asc sign: Aries -> Taurus; D24 Jupiter house: 2 -> 1; D24 Ketu house: 8 -> 7; D24 Mars house: 3 -> 2; D24 Mercury house: 7 -> 6; D24 Moon house: 9 -> 8; D24 Rahu house: 8 -> 7; D24 Saturn house: 3 -> 2; D24 Sun house: 6 -> 5; D24 Venus house: 5 -> 4; D12 Asc sign: Scorpio -> Sagittarius; D12 Jupiter house: 10 -> 9; D12 Ketu house: 7 -> 6; D12 Mars house: 5 -> 4; D12 Mercury house: 12 -> 11; D12 Moon house: 1 -> 12; D12 Rahu house: 1 -> 12; D12 Saturn house: 2 -> 1; D12 Sun house: 12 -> 11; D12 Venus house: 6 -> 5; D60 Asc sign: Libra -> Scorpio; D60 Jupiter house: 3 -> 2; D60 Ketu house: 12 -> 11; D60 Mars house: 3 -> 2; D60 Mercury house: 2 -> 1; D60 Moon house: 2 -> 1; D60 Rahu house: 12 -> 11; D60 Saturn house: 10 -> 9; D60 Sun house: 12 -> 11; D60 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "16:58:45",
+    "end_local_ist": "16:58:50",
+    "duration_seconds": 5,
+    "opened_by": "D40 Asc sign: Libra -> Scorpio; D40 Jupiter house: 2 -> 1; D40 Ketu house: 4 -> 3; D40 Mars house: 8 -> 7; D40 Mercury house: 6 -> 5; D40 Moon house: 5 -> 4; D40 Rahu house: 4 -> 3; D40 Saturn house: 7 -> 6; D40 Sun house: 4 -> 3; D40 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "16:58:50",
+    "end_local_ist": "16:59:34",
+    "duration_seconds": 44,
+    "opened_by": "D27 Asc sign: Cancer -> Leo; D27 Jupiter house: 2 -> 1; D27 Ketu house: 7 -> 6; D27 Mars house: 11 -> 10; D27 Mercury house: 4 -> 3; D27 Moon house: 2 -> 1; D27 Rahu house: 1 -> 12; D27 Saturn house: 7 -> 6; D27 Sun house: 3 -> 2; D27 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "16:59:34",
+    "end_local_ist": "16:59:59",
+    "duration_seconds": 25,
+    "opened_by": "D45 Asc sign: Virgo -> Libra; D45 Jupiter house: 10 -> 9; D45 Ketu house: 10 -> 9; D45 Mars house: 2 -> 1; D45 Mercury house: 9 -> 8; D45 Moon house: 12 -> 11; D45 Rahu house: 10 -> 9; D45 Saturn house: 4 -> 3; D45 Sun house: 8 -> 7; D45 Venus house: 6 -> 5; D60 Asc sign: Scorpio -> Sagittarius; D60 Jupiter house: 2 -> 1; D60 Ketu house: 11 -> 10; D60 Mars house: 2 -> 1; D60 Mercury house: 1 -> 12; D60 Moon house: 1 -> 12; D60 Rahu house: 11 -> 10; D60 Saturn house: 9 -> 8; D60 Sun house: 11 -> 10; D60 Venus house: 12 -> 11"
+  },
+  {
+    "start_local_ist": "16:59:59",
+    "end_local_ist": "17:01:13",
+    "duration_seconds": 74,
+    "opened_by": "D16 Asc sign: Gemini -> Cancer; D16 Jupiter house: 10 -> 9; D16 Ketu house: 5 -> 4; D16 Mars house: 2 -> 1; D16 Mercury house: 9 -> 8; D16 Moon house: 6 -> 5; D16 Rahu house: 5 -> 4; D16 Saturn house: 6 -> 5; D16 Sun house: 8 -> 7; D16 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "17:01:13",
+    "end_local_ist": "17:01:46",
+    "duration_seconds": 33,
+    "opened_by": "D20 Asc sign: Libra -> Scorpio; D20 Jupiter house: 5 -> 4; D20 Ketu house: 12 -> 11; D20 Mars house: 1 -> 12; D20 Mercury house: 1 -> 12; D20 Moon house: 1 -> 12; D20 Rahu house: 12 -> 11; D20 Saturn house: 4 -> 3; D20 Sun house: 12 -> 11; D20 Venus house: 5 -> 4; D40 Asc sign: Scorpio -> Sagittarius; D40 Jupiter house: 1 -> 12; D40 Ketu house: 3 -> 2; D40 Mars house: 7 -> 6; D40 Mercury house: 5 -> 4; D40 Moon house: 4 -> 3; D40 Rahu house: 3 -> 2; D40 Saturn house: 6 -> 5; D40 Sun house: 3 -> 2; D40 Venus house: 2 -> 1; D60 Asc sign: Sagittarius -> Capricorn; D60 Jupiter house: 1 -> 12; D60 Ketu house: 10 -> 9; D60 Mars house: 1 -> 12; D60 Mercury house: 12 -> 11; D60 Moon house: 12 -> 11; D60 Rahu house: 10 -> 9; D60 Saturn house: 8 -> 7; D60 Sun house: 10 -> 9; D60 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "17:01:46",
+    "end_local_ist": "17:02:03",
+    "duration_seconds": 17,
+    "opened_by": "D45 Asc sign: Libra -> Scorpio; D45 Jupiter house: 9 -> 8; D45 Ketu house: 9 -> 8; D45 Mars house: 1 -> 12; D45 Mercury house: 8 -> 7; D45 Moon house: 11 -> 10; D45 Rahu house: 9 -> 8; D45 Saturn house: 3 -> 2; D45 Sun house: 7 -> 6; D45 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "17:02:03",
+    "end_local_ist": "17:02:29",
+    "duration_seconds": 26,
+    "opened_by": "D24 Asc sign: Taurus -> Gemini; D24 Jupiter house: 1 -> 12; D24 Ketu house: 7 -> 6; D24 Mars house: 2 -> 1; D24 Mercury house: 6 -> 5; D24 Moon house: 8 -> 7; D24 Rahu house: 7 -> 6; D24 Saturn house: 2 -> 1; D24 Sun house: 5 -> 4; D24 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "17:02:29",
+    "end_local_ist": "17:02:30",
+    "duration_seconds": 1,
+    "opened_by": "D40 Moon house: 3 -> 4; D40 Moon sign: Aquarius -> Pisces"
+  },
+  {
+    "start_local_ist": "17:02:30",
+    "end_local_ist": "17:02:52",
+    "duration_seconds": 22,
+    "opened_by": "D27 Asc sign: Leo -> Virgo; D27 Jupiter house: 1 -> 12; D27 Ketu house: 6 -> 5; D27 Mars house: 10 -> 9; D27 Mercury house: 3 -> 2; D27 Moon house: 1 -> 12; D27 Rahu house: 12 -> 11; D27 Saturn house: 6 -> 5; D27 Sun house: 2 -> 1; D27 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "17:02:52",
+    "end_local_ist": "17:03:41",
+    "duration_seconds": 49,
+    "opened_by": "D60 Asc sign: Capricorn -> Aquarius; D60 Jupiter house: 12 -> 11; D60 Ketu house: 9 -> 8; D60 Mars house: 12 -> 11; D60 Mercury house: 11 -> 10; D60 Moon house: 11 -> 10; D60 Rahu house: 9 -> 8; D60 Saturn house: 7 -> 6; D60 Sun house: 9 -> 8; D60 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "17:03:41",
+    "end_local_ist": "17:03:58",
+    "duration_seconds": 17,
+    "opened_by": "D40 Asc sign: Sagittarius -> Capricorn; D40 Jupiter house: 12 -> 11; D40 Ketu house: 2 -> 1; D40 Mars house: 6 -> 5; D40 Mercury house: 4 -> 3; D40 Moon house: 4 -> 3; D40 Rahu house: 2 -> 1; D40 Saturn house: 5 -> 4; D40 Sun house: 2 -> 1; D40 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:03:58",
+    "end_local_ist": "17:04:30",
+    "duration_seconds": 32,
+    "opened_by": "D45 Asc sign: Scorpio -> Sagittarius; D45 Jupiter house: 8 -> 7; D45 Ketu house: 8 -> 7; D45 Mars house: 12 -> 11; D45 Mercury house: 7 -> 6; D45 Moon house: 10 -> 9; D45 Rahu house: 8 -> 7; D45 Saturn house: 2 -> 1; D45 Sun house: 6 -> 5; D45 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "17:04:30",
+    "end_local_ist": "17:06:09",
+    "duration_seconds": 99,
+    "opened_by": "D60 Asc sign: Aquarius -> Pisces; D60 Jupiter house: 11 -> 10; D60 Ketu house: 8 -> 7; D60 Mars house: 11 -> 10; D60 Mercury house: 10 -> 9; D60 Moon house: 10 -> 9; D60 Rahu house: 8 -> 7; D60 Saturn house: 6 -> 5; D60 Sun house: 8 -> 7; D60 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "17:06:09",
+    "end_local_ist": "17:07:46",
+    "duration_seconds": 97,
+    "opened_by": "Arudha A7: Scorpio -> Libra; Arudha AL: Libra -> Sagittarius; Arudha UL: Pisces -> Libra; D1 Asc pada: 2 -> 3; D1 Asc sign: Capricorn -> Aquarius; D1 Jupiter whole_sign_house: 9 -> 8; D1 Ketu whole_sign_house: 9 -> 8; D1 Mars whole_sign_house: 4 -> 3; D1 Mercury whole_sign_house: 9 -> 8; D1 Moon whole_sign_house: 3 -> 2; D1 Rahu whole_sign_house: 3 -> 2; D1 Saturn whole_sign_house: 7 -> 6; D1 Sun whole_sign_house: 9 -> 8; D1 Venus whole_sign_house: 10 -> 9; D10 Asc sign: Gemini -> Aquarius; D10 Jupiter house: 9 -> 1; D10 Ketu house: 6 -> 10; D10 Mars house: 8 -> 12; D10 Mercury house: 1 -> 5; D10 Moon house: 1 -> 5; D10 Rahu house: 12 -> 4; D10 Saturn house: 2 -> 6; D10 Sun house: 12 -> 4; D10 Venus house: 10 -> 2; D24 Asc sign: Gemini -> Leo; D24 Jupiter house: 12 -> 10; D24 Ketu house: 6 -> 4; D24 Mars house: 1 -> 11; D24 Mercury house: 5 -> 3; D24 Moon house: 7 -> 5; D24 Rahu house: 6 -> 4; D24 Saturn house: 1 -> 11; D24 Sun house: 4 -> 2; D24 Venus house: 3 -> 1; D9 Asc sign: Virgo -> Libra; D9 Jupiter house: 1 -> 12; D9 Ketu house: 11 -> 10; D9 Mars house: 4 -> 3; D9 Mercury house: 6 -> 5; D9 Moon house: 5 -> 4; D9 Rahu house: 5 -> 4; D9 Saturn house: 3 -> 2; D9 Sun house: 5 -> 4; D9 Venus house: 6 -> 5; D12 Asc sign: Sagittarius -> Aquarius; D12 Jupiter house: 9 -> 7; D12 Ketu house: 6 -> 4; D12 Mars house: 4 -> 2; D12 Mercury house: 11 -> 9; D12 Moon house: 12 -> 10; D12 Rahu house: 12 -> 10; D12 Saturn house: 1 -> 11; D12 Sun house: 11 -> 9; D12 Venus house: 5 -> 3; D16 Asc sign: Cancer -> Leo; D16 Jupiter house: 9 -> 8; D16 Ketu house: 4 -> 3; D16 Mars house: 1 -> 12; D16 Mercury house: 8 -> 7; D16 Moon house: 5 -> 4; D16 Rahu house: 4 -> 3; D16 Saturn house: 5 -> 4; D16 Sun house: 7 -> 6; D16 Venus house: 6 -> 5; D20 Asc sign: Scorpio -> Sagittarius; D20 Jupiter house: 4 -> 3; D20 Ketu house: 11 -> 10; D20 Mars house: 12 -> 11; D20 Mercury house: 12 -> 11; D20 Moon house: 12 -> 11; D20 Rahu house: 11 -> 10; D20 Saturn house: 3 -> 2; D20 Sun house: 11 -> 10; D20 Venus house: 4 -> 3; D27 Asc sign: Virgo -> Libra; D27 Jupiter house: 12 -> 11; D27 Ketu house: 5 -> 4; D27 Mars house: 9 -> 8; D27 Mercury house: 2 -> 1; D27 Moon house: 12 -> 11; D27 Rahu house: 11 -> 10; D27 Saturn house: 5 -> 4; D27 Sun house: 1 -> 12; D27 Venus house: 3 -> 2; D3 Asc sign: Virgo -> Aquarius; D3 Jupiter house: 9 -> 4; D3 Ketu house: 9 -> 4; D3 Mars house: 4 -> 11; D3 Mercury house: 1 -> 8; D3 Moon house: 3 -> 10; D3 Rahu house: 3 -> 10; D3 Saturn house: 3 -> 10; D3 Sun house: 1 -> 8; D3 Venus house: 6 -> 1; D30 Asc sign: Scorpio -> Aries; D30 Jupiter house: 1 -> 8; D30 Ketu house: 3 -> 10; D30 Mars house: 12 -> 7; D30 Mercury house: 7 -> 2; D30 Moon house: 3 -> 10; D30 Rahu house: 3 -> 10; D30 Saturn house: 5 -> 12; D30 Sun house: 7 -> 2; D30 Venus house: 2 -> 9; D4 Asc sign: Libra -> Aquarius; D4 Jupiter house: 9 -> 5; D4 Ketu house: 6 -> 2; D4 Mars house: 4 -> 12; D4 Mercury house: 12 -> 8; D4 Moon house: 12 -> 8; D4 Rahu house: 12 -> 8; D4 Saturn house: 1 -> 9; D4 Sun house: 12 -> 8; D4 Venus house: 7 -> 3; D40 Asc sign: Capricorn -> Aries; D40 Jupiter house: 11 -> 8; D40 Ketu house: 1 -> 10; D40 Mars house: 5 -> 2; D40 Mercury house: 3 -> 12; D40 Moon house: 3 -> 12; D40 Rahu house: 1 -> 10; D40 Saturn house: 4 -> 1; D40 Sun house: 1 -> 10; D40 Venus house: 12 -> 9; D45 Asc sign: Sagittarius -> Leo; D45 Jupiter house: 7 -> 11; D45 Ketu house: 7 -> 11; D45 Mars house: 11 -> 3; D45 Mercury house: 6 -> 10; D45 Moon house: 9 -> 1; D45 Rahu house: 7 -> 11; D45 Saturn house: 1 -> 5; D45 Sun house: 5 -> 9; D45 Venus house: 3 -> 7; D60 Asc sign: Pisces -> Aries; D60 Jupiter house: 10 -> 9; D60 Ketu house: 7 -> 6; D60 Mars house: 10 -> 9; D60 Mercury house: 9 -> 8; D60 Moon house: 9 -> 8; D60 Rahu house: 7 -> 6; D60 Saturn house: 5 -> 4; D60 Sun house: 7 -> 6; D60 Venus house: 8 -> 7; D7 Asc sign: Capricorn -> Aquarius; D7 Jupiter house: 9 -> 8; D7 Ketu house: 7 -> 6; D7 Mars house: 10 -> 9; D7 Mercury house: 3 -> 2; D7 Moon house: 2 -> 1; D7 Rahu house: 1 -> 12; D7 Saturn house: 4 -> 3; D7 Sun house: 3 -> 2; D7 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:07:46",
+    "end_local_ist": "17:08:19",
+    "duration_seconds": 33,
+    "opened_by": "D60 Asc sign: Aries -> Taurus; D60 Jupiter house: 9 -> 8; D60 Ketu house: 6 -> 5; D60 Mars house: 9 -> 8; D60 Mercury house: 8 -> 7; D60 Moon house: 8 -> 7; D60 Rahu house: 6 -> 5; D60 Saturn house: 4 -> 3; D60 Sun house: 6 -> 5; D60 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "17:08:19",
+    "end_local_ist": "17:08:35",
+    "duration_seconds": 16,
+    "opened_by": "D45 Asc sign: Leo -> Virgo; D45 Jupiter house: 11 -> 10; D45 Ketu house: 11 -> 10; D45 Mars house: 3 -> 2; D45 Mercury house: 10 -> 9; D45 Moon house: 1 -> 12; D45 Rahu house: 11 -> 10; D45 Saturn house: 5 -> 4; D45 Sun house: 9 -> 8; D45 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "17:08:35",
+    "end_local_ist": "17:09:24",
+    "duration_seconds": 49,
+    "opened_by": "D40 Asc sign: Aries -> Taurus; D40 Jupiter house: 8 -> 7; D40 Ketu house: 10 -> 9; D40 Mars house: 2 -> 1; D40 Mercury house: 12 -> 11; D40 Moon house: 12 -> 11; D40 Rahu house: 10 -> 9; D40 Saturn house: 1 -> 12; D40 Sun house: 10 -> 9; D40 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "17:09:24",
+    "end_local_ist": "17:09:46",
+    "duration_seconds": 22,
+    "opened_by": "D60 Asc sign: Taurus -> Gemini; D60 Jupiter house: 8 -> 7; D60 Ketu house: 5 -> 4; D60 Mars house: 8 -> 7; D60 Mercury house: 7 -> 6; D60 Moon house: 7 -> 6; D60 Rahu house: 5 -> 4; D60 Saturn house: 3 -> 2; D60 Sun house: 5 -> 4; D60 Venus house: 6 -> 5"
+  },
+  {
+    "start_local_ist": "17:09:46",
+    "end_local_ist": "17:10:13",
+    "duration_seconds": 27,
+    "opened_by": "D27 Asc sign: Libra -> Scorpio; D27 Jupiter house: 11 -> 10; D27 Ketu house: 4 -> 3; D27 Mars house: 8 -> 7; D27 Mercury house: 1 -> 12; D27 Moon house: 11 -> 10; D27 Rahu house: 10 -> 9; D27 Saturn house: 4 -> 3; D27 Sun house: 12 -> 11; D27 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "17:10:13",
+    "end_local_ist": "17:10:29",
+    "duration_seconds": 16,
+    "opened_by": "D24 Asc sign: Leo -> Virgo; D24 Jupiter house: 10 -> 9; D24 Ketu house: 4 -> 3; D24 Mars house: 11 -> 10; D24 Mercury house: 3 -> 2; D24 Moon house: 5 -> 4; D24 Rahu house: 4 -> 3; D24 Saturn house: 11 -> 10; D24 Sun house: 2 -> 1; D24 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:10:29",
+    "end_local_ist": "17:11:02",
+    "duration_seconds": 33,
+    "opened_by": "D45 Asc sign: Virgo -> Libra; D45 Jupiter house: 10 -> 9; D45 Ketu house: 10 -> 9; D45 Mars house: 2 -> 1; D45 Mercury house: 9 -> 8; D45 Moon house: 12 -> 11; D45 Rahu house: 10 -> 9; D45 Saturn house: 4 -> 3; D45 Sun house: 8 -> 7; D45 Venus house: 6 -> 5"
+  },
+  {
+    "start_local_ist": "17:11:02",
+    "end_local_ist": "17:12:15",
+    "duration_seconds": 73,
+    "opened_by": "D20 Asc sign: Sagittarius -> Capricorn; D20 Jupiter house: 3 -> 2; D20 Ketu house: 10 -> 9; D20 Mars house: 11 -> 10; D20 Mercury house: 11 -> 10; D20 Moon house: 11 -> 10; D20 Rahu house: 10 -> 9; D20 Saturn house: 2 -> 1; D20 Sun house: 10 -> 9; D20 Venus house: 3 -> 2; D40 Asc sign: Taurus -> Gemini; D40 Jupiter house: 7 -> 6; D40 Ketu house: 9 -> 8; D40 Mars house: 1 -> 12; D40 Mercury house: 11 -> 10; D40 Moon house: 11 -> 10; D40 Rahu house: 9 -> 8; D40 Saturn house: 12 -> 11; D40 Sun house: 9 -> 8; D40 Venus house: 8 -> 7; D60 Asc sign: Gemini -> Cancer; D60 Jupiter house: 7 -> 6; D60 Ketu house: 4 -> 3; D60 Mars house: 7 -> 6; D60 Mercury house: 6 -> 5; D60 Moon house: 6 -> 5; D60 Rahu house: 4 -> 3; D60 Saturn house: 2 -> 1; D60 Sun house: 4 -> 3; D60 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "17:12:15",
+    "end_local_ist": "17:12:39",
+    "duration_seconds": 24,
+    "opened_by": "D16 Asc sign: Leo -> Virgo; D16 Jupiter house: 8 -> 7; D16 Ketu house: 3 -> 2; D16 Mars house: 12 -> 11; D16 Mercury house: 7 -> 6; D16 Moon house: 4 -> 3; D16 Rahu house: 3 -> 2; D16 Saturn house: 4 -> 3; D16 Sun house: 6 -> 5; D16 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "17:12:39",
+    "end_local_ist": "17:13:22",
+    "duration_seconds": 43,
+    "opened_by": "D45 Asc sign: Libra -> Scorpio; D45 Jupiter house: 9 -> 8; D45 Ketu house: 9 -> 8; D45 Mars house: 1 -> 12; D45 Mercury house: 8 -> 7; D45 Moon house: 11 -> 10; D45 Rahu house: 9 -> 8; D45 Saturn house: 3 -> 2; D45 Sun house: 7 -> 6; D45 Venus house: 5 -> 4; D60 Asc sign: Cancer -> Leo; D60 Jupiter house: 6 -> 5; D60 Ketu house: 3 -> 2; D60 Mars house: 6 -> 5; D60 Mercury house: 5 -> 4; D60 Moon house: 5 -> 4; D60 Rahu house: 3 -> 2; D60 Saturn house: 1 -> 12; D60 Sun house: 3 -> 2; D60 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "17:13:22",
+    "end_local_ist": "17:13:28",
+    "duration_seconds": 6,
+    "opened_by": "D27 Asc sign: Scorpio -> Sagittarius; D27 Jupiter house: 10 -> 9; D27 Ketu house: 3 -> 2; D27 Mars house: 7 -> 6; D27 Mercury house: 12 -> 11; D27 Moon house: 10 -> 9; D27 Rahu house: 9 -> 8; D27 Saturn house: 3 -> 2; D27 Sun house: 11 -> 10; D27 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:13:28",
+    "end_local_ist": "17:14:16",
+    "duration_seconds": 48,
+    "opened_by": "D40 Asc sign: Gemini -> Cancer; D40 Jupiter house: 6 -> 5; D40 Ketu house: 8 -> 7; D40 Mars house: 12 -> 11; D40 Mercury house: 10 -> 9; D40 Moon house: 10 -> 9; D40 Rahu house: 8 -> 7; D40 Saturn house: 11 -> 10; D40 Sun house: 8 -> 7; D40 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "17:14:16",
+    "end_local_ist": "17:14:48",
+    "duration_seconds": 32,
+    "opened_by": "D24 Asc sign: Virgo -> Libra; D24 Jupiter house: 9 -> 8; D24 Ketu house: 3 -> 2; D24 Mars house: 10 -> 9; D24 Mercury house: 2 -> 1; D24 Moon house: 4 -> 3; D24 Rahu house: 3 -> 2; D24 Saturn house: 10 -> 9; D24 Sun house: 1 -> 12; D24 Venus house: 12 -> 11; D12 Asc sign: Aquarius -> Pisces; D12 Jupiter house: 7 -> 6; D12 Ketu house: 4 -> 3; D12 Mars house: 2 -> 1; D12 Mercury house: 9 -> 8; D12 Moon house: 10 -> 9; D12 Rahu house: 10 -> 9; D12 Saturn house: 11 -> 10; D12 Sun house: 9 -> 8; D12 Venus house: 3 -> 2; D60 Asc sign: Leo -> Virgo; D60 Jupiter house: 5 -> 4; D60 Ketu house: 2 -> 1; D60 Mars house: 5 -> 4; D60 Mercury house: 4 -> 3; D60 Moon house: 4 -> 3; D60 Rahu house: 2 -> 1; D60 Saturn house: 12 -> 11; D60 Sun house: 2 -> 1; D60 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "17:14:48",
+    "end_local_ist": "17:15:53",
+    "duration_seconds": 65,
+    "opened_by": "D45 Asc sign: Scorpio -> Sagittarius; D45 Jupiter house: 8 -> 7; D45 Ketu house: 8 -> 7; D45 Mars house: 12 -> 11; D45 Mercury house: 7 -> 6; D45 Moon house: 10 -> 9; D45 Rahu house: 8 -> 7; D45 Saturn house: 2 -> 1; D45 Sun house: 6 -> 5; D45 Venus house: 4 -> 3"
+  },
+  {
+    "start_local_ist": "17:15:53",
+    "end_local_ist": "17:16:57",
+    "duration_seconds": 64,
+    "opened_by": "D10 Asc sign: Aquarius -> Pisces; D10 Jupiter house: 1 -> 12; D10 Ketu house: 10 -> 9; D10 Mars house: 12 -> 11; D10 Mercury house: 5 -> 4; D10 Moon house: 5 -> 4; D10 Rahu house: 4 -> 3; D10 Saturn house: 6 -> 5; D10 Sun house: 4 -> 3; D10 Venus house: 2 -> 1; D20 Asc sign: Capricorn -> Aquarius; D20 Jupiter house: 2 -> 1; D20 Ketu house: 9 -> 8; D20 Mars house: 10 -> 9; D20 Mercury house: 10 -> 9; D20 Moon house: 10 -> 9; D20 Rahu house: 9 -> 8; D20 Saturn house: 1 -> 12; D20 Sun house: 9 -> 8; D20 Venus house: 2 -> 1; D40 Asc sign: Cancer -> Leo; D40 Jupiter house: 5 -> 4; D40 Ketu house: 7 -> 6; D40 Mars house: 11 -> 10; D40 Mercury house: 9 -> 8; D40 Moon house: 9 -> 8; D40 Rahu house: 7 -> 6; D40 Saturn house: 10 -> 9; D40 Sun house: 7 -> 6; D40 Venus house: 6 -> 5; D60 Asc sign: Virgo -> Libra; D60 Jupiter house: 4 -> 3; D60 Ketu house: 1 -> 12; D60 Mars house: 4 -> 3; D60 Mercury house: 3 -> 2; D60 Moon house: 3 -> 2; D60 Rahu house: 1 -> 12; D60 Saturn house: 11 -> 10; D60 Sun house: 1 -> 12; D60 Venus house: 2 -> 1"
+  },
+  {
+    "start_local_ist": "17:16:57",
+    "end_local_ist": "17:17:29",
+    "duration_seconds": 32,
+    "opened_by": "D1 Asc pada: 3 -> 4; D9 Asc sign: Libra -> Scorpio; D9 Jupiter house: 12 -> 11; D9 Ketu house: 10 -> 9; D9 Mars house: 3 -> 2; D9 Mercury house: 5 -> 4; D9 Moon house: 4 -> 3; D9 Rahu house: 4 -> 3; D9 Saturn house: 2 -> 1; D9 Sun house: 4 -> 3; D9 Venus house: 5 -> 4; D27 Asc sign: Sagittarius -> Capricorn; D27 Jupiter house: 9 -> 8; D27 Ketu house: 2 -> 1; D27 Mars house: 6 -> 5; D27 Mercury house: 11 -> 10; D27 Moon house: 9 -> 8; D27 Rahu house: 8 -> 7; D27 Saturn house: 2 -> 1; D27 Sun house: 10 -> 9; D27 Venus house: 12 -> 11; D45 Asc sign: Sagittarius -> Capricorn; D45 Jupiter house: 7 -> 6; D45 Ketu house: 7 -> 6; D45 Mars house: 11 -> 10; D45 Mercury house: 6 -> 5; D45 Moon house: 9 -> 8; D45 Rahu house: 7 -> 6; D45 Saturn house: 1 -> 12; D45 Sun house: 5 -> 4; D45 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "17:17:29",
+    "end_local_ist": "17:18:18",
+    "duration_seconds": 49,
+    "opened_by": "D60 Asc sign: Libra -> Scorpio; D60 Jupiter house: 3 -> 2; D60 Ketu house: 12 -> 11; D60 Mars house: 3 -> 2; D60 Mercury house: 2 -> 1; D60 Moon house: 2 -> 1; D60 Rahu house: 12 -> 11; D60 Saturn house: 10 -> 9; D60 Sun house: 12 -> 11; D60 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:18:18",
+    "end_local_ist": "17:19:06",
+    "duration_seconds": 48,
+    "opened_by": "D24 Asc sign: Libra -> Scorpio; D24 Jupiter house: 8 -> 7; D24 Ketu house: 2 -> 1; D24 Mars house: 9 -> 8; D24 Mercury house: 1 -> 12; D24 Moon house: 3 -> 2; D24 Rahu house: 2 -> 1; D24 Saturn house: 9 -> 8; D24 Sun house: 12 -> 11; D24 Venus house: 11 -> 10; D16 Asc sign: Virgo -> Libra; D16 Jupiter house: 7 -> 6; D16 Ketu house: 2 -> 1; D16 Mars house: 11 -> 10; D16 Mercury house: 6 -> 5; D16 Moon house: 3 -> 2; D16 Rahu house: 2 -> 1; D16 Saturn house: 3 -> 2; D16 Sun house: 5 -> 4; D16 Venus house: 4 -> 3; D40 Asc sign: Leo -> Virgo; D40 Jupiter house: 4 -> 3; D40 Ketu house: 6 -> 5; D40 Mars house: 10 -> 9; D40 Mercury house: 8 -> 7; D40 Moon house: 8 -> 7; D40 Rahu house: 6 -> 5; D40 Saturn house: 9 -> 8; D40 Sun house: 6 -> 5; D40 Venus house: 5 -> 4"
+  },
+  {
+    "start_local_ist": "17:19:06",
+    "end_local_ist": "17:20:01",
+    "duration_seconds": 55,
+    "opened_by": "D45 Asc sign: Capricorn -> Aquarius; D45 Jupiter house: 6 -> 5; D45 Ketu house: 6 -> 5; D45 Mars house: 10 -> 9; D45 Mercury house: 5 -> 4; D45 Moon house: 8 -> 7; D45 Rahu house: 6 -> 5; D45 Saturn house: 12 -> 11; D45 Sun house: 4 -> 3; D45 Venus house: 2 -> 1; D60 Asc sign: Scorpio -> Sagittarius; D60 Jupiter house: 2 -> 1; D60 Ketu house: 11 -> 10; D60 Mars house: 2 -> 1; D60 Mercury house: 1 -> 12; D60 Moon house: 1 -> 12; D60 Rahu house: 11 -> 10; D60 Saturn house: 9 -> 8; D60 Sun house: 11 -> 10; D60 Venus house: 12 -> 11"
+  },
+  {
+    "start_local_ist": "17:20:01",
+    "end_local_ist": "17:20:31",
+    "duration_seconds": 30,
+    "opened_by": "D7 Asc sign: Aquarius -> Pisces; D7 Jupiter house: 8 -> 7; D7 Ketu house: 6 -> 5; D7 Mars house: 9 -> 8; D7 Mercury house: 2 -> 1; D7 Moon house: 1 -> 12; D7 Rahu house: 12 -> 11; D7 Saturn house: 3 -> 2; D7 Sun house: 2 -> 1; D7 Venus house: 12 -> 11"
+  },
+  {
+    "start_local_ist": "17:20:31",
+    "end_local_ist": "17:20:42",
+    "duration_seconds": 11,
+    "opened_by": "D27 Asc sign: Capricorn -> Aquarius; D27 Jupiter house: 8 -> 7; D27 Ketu house: 1 -> 12; D27 Mars house: 5 -> 4; D27 Mercury house: 10 -> 9; D27 Moon house: 8 -> 7; D27 Rahu house: 7 -> 6; D27 Saturn house: 1 -> 12; D27 Sun house: 9 -> 8; D27 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "17:20:42",
+    "end_local_ist": "17:21:14",
+    "duration_seconds": 32,
+    "opened_by": "D20 Asc sign: Aquarius -> Pisces; D20 Jupiter house: 1 -> 12; D20 Ketu house: 8 -> 7; D20 Mars house: 9 -> 8; D20 Mercury house: 9 -> 8; D20 Moon house: 9 -> 8; D20 Rahu house: 8 -> 7; D20 Saturn house: 12 -> 11; D20 Sun house: 8 -> 7; D20 Venus house: 1 -> 12; D40 Asc sign: Virgo -> Libra; D40 Jupiter house: 3 -> 2; D40 Ketu house: 5 -> 4; D40 Mars house: 9 -> 8; D40 Mercury house: 7 -> 6; D40 Moon house: 7 -> 6; D40 Rahu house: 5 -> 4; D40 Saturn house: 8 -> 7; D40 Sun house: 5 -> 4; D40 Venus house: 4 -> 3; D60 Asc sign: Sagittarius -> Capricorn; D60 Jupiter house: 1 -> 12; D60 Ketu house: 10 -> 9; D60 Mars house: 1 -> 12; D60 Mercury house: 12 -> 11; D60 Moon house: 12 -> 11; D60 Rahu house: 10 -> 9; D60 Saturn house: 8 -> 7; D60 Sun house: 10 -> 9; D60 Venus house: 11 -> 10"
+  },
+  {
+    "start_local_ist": "17:21:14",
+    "end_local_ist": "17:22:18",
+    "duration_seconds": 64,
+    "opened_by": "D45 Asc sign: Aquarius -> Pisces; D45 Jupiter house: 5 -> 4; D45 Ketu house: 5 -> 4; D45 Mars house: 9 -> 8; D45 Mercury house: 4 -> 3; D45 Moon house: 7 -> 6; D45 Rahu house: 5 -> 4; D45 Saturn house: 11 -> 10; D45 Sun house: 3 -> 2; D45 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:22:18",
+    "end_local_ist": "17:23:06",
+    "duration_seconds": 48,
+    "opened_by": "D24 Asc sign: Scorpio -> Sagittarius; D24 Jupiter house: 7 -> 6; D24 Ketu house: 1 -> 12; D24 Mars house: 8 -> 7; D24 Mercury house: 12 -> 11; D24 Moon house: 2 -> 1; D24 Rahu house: 1 -> 12; D24 Saturn house: 8 -> 7; D24 Sun house: 11 -> 10; D24 Venus house: 10 -> 9; D12 Asc sign: Pisces -> Aries; D12 Jupiter house: 6 -> 5; D12 Ketu house: 3 -> 2; D12 Mars house: 1 -> 12; D12 Mercury house: 8 -> 7; D12 Moon house: 9 -> 8; D12 Rahu house: 9 -> 8; D12 Saturn house: 10 -> 9; D12 Sun house: 8 -> 7; D12 Venus house: 2 -> 1; D30 Asc sign: Aries -> Aquarius; D30 Jupiter house: 8 -> 10; D30 Ketu house: 10 -> 12; D30 Mars house: 7 -> 9; D30 Mercury house: 2 -> 4; D30 Moon house: 10 -> 12; D30 Rahu house: 10 -> 12; D30 Saturn house: 12 -> 2; D30 Sun house: 2 -> 4; D30 Venus house: 9 -> 11; D60 Asc sign: Capricorn -> Aquarius; D60 Jupiter house: 12 -> 11; D60 Ketu house: 9 -> 8; D60 Mars house: 12 -> 11; D60 Mercury house: 11 -> 10; D60 Moon house: 11 -> 10; D60 Rahu house: 9 -> 8; D60 Saturn house: 7 -> 6; D60 Sun house: 9 -> 8; D60 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "17:23:06",
+    "end_local_ist": "17:23:22",
+    "duration_seconds": 16,
+    "opened_by": "D40 Asc sign: Libra -> Scorpio; D40 Jupiter house: 2 -> 1; D40 Ketu house: 4 -> 3; D40 Mars house: 8 -> 7; D40 Mercury house: 6 -> 5; D40 Moon house: 6 -> 5; D40 Rahu house: 4 -> 3; D40 Saturn house: 7 -> 6; D40 Sun house: 4 -> 3; D40 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "17:23:22",
+    "end_local_ist": "17:23:54",
+    "duration_seconds": 32,
+    "opened_by": "D45 Asc sign: Pisces -> Aries; D45 Jupiter house: 4 -> 3; D45 Ketu house: 4 -> 3; D45 Mars house: 8 -> 7; D45 Mercury house: 3 -> 2; D45 Moon house: 6 -> 5; D45 Rahu house: 4 -> 3; D45 Saturn house: 10 -> 9; D45 Sun house: 2 -> 1; D45 Venus house: 12 -> 11"
+  },
+  {
+    "start_local_ist": "17:23:54",
+    "end_local_ist": "17:24:04",
+    "duration_seconds": 10,
+    "opened_by": "D60 Asc sign: Aquarius -> Pisces; D60 Jupiter house: 11 -> 10; D60 Ketu house: 8 -> 7; D60 Mars house: 11 -> 10; D60 Mercury house: 10 -> 9; D60 Moon house: 10 -> 9; D60 Rahu house: 8 -> 7; D60 Saturn house: 6 -> 5; D60 Sun house: 8 -> 7; D60 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "17:24:04",
+    "end_local_ist": "17:24:18",
+    "duration_seconds": 14,
+    "opened_by": "D27 Asc sign: Aquarius -> Pisces; D27 Jupiter house: 7 -> 6; D27 Ketu house: 12 -> 11; D27 Mars house: 4 -> 3; D27 Mercury house: 9 -> 8; D27 Moon house: 7 -> 6; D27 Rahu house: 6 -> 5; D27 Saturn house: 12 -> 11; D27 Sun house: 8 -> 7; D27 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "17:24:18",
+    "end_local_ist": "17:25:29",
+    "duration_seconds": 71,
+    "opened_by": "D16 Asc sign: Libra -> Scorpio; D16 Jupiter house: 6 -> 5; D16 Ketu house: 1 -> 12; D16 Mars house: 10 -> 9; D16 Mercury house: 5 -> 4; D16 Moon house: 2 -> 1; D16 Rahu house: 1 -> 12; D16 Saturn house: 2 -> 1; D16 Sun house: 4 -> 3; D16 Venus house: 3 -> 2"
+  },
+  {
+    "start_local_ist": "17:25:29",
+    "end_local_ist": "17:26:17",
+    "duration_seconds": 48,
+    "opened_by": "D10 Asc sign: Pisces -> Aries; D10 Jupiter house: 12 -> 11; D10 Ketu house: 9 -> 8; D10 Mars house: 11 -> 10; D10 Mercury house: 4 -> 3; D10 Moon house: 4 -> 3; D10 Rahu house: 3 -> 2; D10 Saturn house: 5 -> 4; D10 Sun house: 3 -> 2; D10 Venus house: 1 -> 12; D20 Asc sign: Pisces -> Aries; D20 Jupiter house: 12 -> 11; D20 Ketu house: 7 -> 6; D20 Mars house: 8 -> 7; D20 Mercury house: 8 -> 7; D20 Moon house: 8 -> 7; D20 Rahu house: 7 -> 6; D20 Saturn house: 11 -> 10; D20 Sun house: 7 -> 6; D20 Venus house: 12 -> 11; D40 Asc sign: Scorpio -> Sagittarius; D40 Jupiter house: 1 -> 12; D40 Ketu house: 3 -> 2; D40 Mars house: 7 -> 6; D40 Mercury house: 5 -> 4; D40 Moon house: 5 -> 4; D40 Rahu house: 3 -> 2; D40 Saturn house: 6 -> 5; D40 Sun house: 3 -> 2; D40 Venus house: 2 -> 1; D45 Asc sign: Aries -> Taurus; D45 Jupiter house: 3 -> 2; D45 Ketu house: 3 -> 2; D45 Mars house: 7 -> 6; D45 Mercury house: 2 -> 1; D45 Moon house: 5 -> 4; D45 Rahu house: 3 -> 2; D45 Saturn house: 9 -> 8; D45 Sun house: 1 -> 12; D45 Venus house: 11 -> 10; D60 Asc sign: Pisces -> Aries; D60 Jupiter house: 10 -> 9; D60 Ketu house: 7 -> 6; D60 Mars house: 10 -> 9; D60 Mercury house: 9 -> 8; D60 Moon house: 9 -> 8; D60 Rahu house: 7 -> 6; D60 Saturn house: 5 -> 4; D60 Sun house: 7 -> 6; D60 Venus house: 8 -> 7"
+  },
+  {
+    "start_local_ist": "17:26:17",
+    "end_local_ist": "17:27:05",
+    "duration_seconds": 48,
+    "opened_by": "D24 Asc sign: Sagittarius -> Capricorn; D24 Jupiter house: 6 -> 5; D24 Ketu house: 12 -> 11; D24 Mars house: 7 -> 6; D24 Mercury house: 11 -> 10; D24 Moon house: 1 -> 12; D24 Rahu house: 12 -> 11; D24 Saturn house: 7 -> 6; D24 Sun house: 10 -> 9; D24 Venus house: 9 -> 8"
+  },
+  {
+    "start_local_ist": "17:27:05",
+    "end_local_ist": "17:27:31",
+    "duration_seconds": 26,
+    "opened_by": "D60 Asc sign: Aries -> Taurus; D60 Jupiter house: 9 -> 8; D60 Ketu house: 6 -> 5; D60 Mars house: 9 -> 8; D60 Mercury house: 8 -> 7; D60 Moon house: 8 -> 7; D60 Rahu house: 6 -> 5; D60 Saturn house: 4 -> 3; D60 Sun house: 6 -> 5; D60 Venus house: 7 -> 6"
+  },
+  {
+    "start_local_ist": "17:27:31",
+    "end_local_ist": "17:27:36",
+    "duration_seconds": 5,
+    "opened_by": "D45 Moon house: 4 -> 5; D45 Moon sign: Leo -> Virgo; D60 Moon house: 7 -> 8; D60 Moon sign: Scorpio -> Sagittarius"
+  },
+  {
+    "start_local_ist": "17:27:36",
+    "end_local_ist": "17:27:52",
+    "duration_seconds": 16,
+    "opened_by": "D1 Asc nakshatra: Dhanishta -> Shatabhisha; D1 Asc pada: 4 -> 1; D9 Asc sign: Scorpio -> Sagittarius; D9 Jupiter house: 11 -> 10; D9 Ketu house: 9 -> 8; D9 Mars house: 2 -> 1; D9 Mercury house: 4 -> 3; D9 Moon house: 3 -> 2; D9 Rahu house: 3 -> 2; D9 Saturn house: 1 -> 12; D9 Sun house: 3 -> 2; D9 Venus house: 4 -> 3; D27 Asc sign: Pisces -> Aries; D27 Jupiter house: 6 -> 5; D27 Ketu house: 11 -> 10; D27 Mars house: 3 -> 2; D27 Mercury house: 8 -> 7; D27 Moon house: 6 -> 5; D27 Rahu house: 5 -> 4; D27 Saturn house: 11 -> 10; D27 Sun house: 7 -> 6; D27 Venus house: 9 -> 8; D45 Asc sign: Taurus -> Gemini; D45 Jupiter house: 2 -> 1; D45 Ketu house: 2 -> 1; D45 Mars house: 6 -> 5; D45 Mercury house: 1 -> 12; D45 Moon house: 5 -> 4; D45 Rahu house: 2 -> 1; D45 Saturn house: 8 -> 7; D45 Sun house: 12 -> 11; D45 Venus house: 10 -> 9"
+  },
+  {
+    "start_local_ist": "17:27:52",
+    "end_local_ist": "17:28:40",
+    "duration_seconds": 48,
+    "opened_by": "D40 Asc sign: Sagittarius -> Capricorn; D40 Jupiter house: 12 -> 11; D40 Ketu house: 2 -> 1; D40 Mars house: 6 -> 5; D40 Mercury house: 4 -> 3; D40 Moon house: 4 -> 3; D40 Rahu house: 2 -> 1; D40 Saturn house: 5 -> 4; D40 Sun house: 2 -> 1; D40 Venus house: 1 -> 12"
+  },
+  {
+    "start_local_ist": "17:28:40",
+    "end_local_ist": "17:29:43",
+    "duration_seconds": 63,
+    "opened_by": "D60 Asc sign: Taurus -> Gemini; D60 Jupiter house: 8 -> 7; D60 Ketu house: 5 -> 4; D60 Mars house: 8 -> 7; D60 Mercury house: 7 -> 6; D60 Moon house: 8 -> 7; D60 Rahu house: 5 -> 4; D60 Saturn house: 3 -> 2; D60 Sun house: 5 -> 4; D60 Venus house: 6 -> 5"
+  },
+  {
+    "start_local_ist": "17:29:43",
+    "end_local_ist": "17:30:00",
+    "duration_seconds": 17,
+    "opened_by": "D45 Asc sign: Gemini -> Cancer; D45 Jupiter house: 1 -> 12; D45 Ketu house: 1 -> 12; D45 Mars house: 5 -> 4; D45 Mercury house: 12 -> 11; D45 Moon house: 4 -> 3; D45 Rahu house: 1 -> 12; D45 Saturn house: 7 -> 6; D45 Sun house: 11 -> 10; D45 Venus house: 9 -> 8"
+  }
+]

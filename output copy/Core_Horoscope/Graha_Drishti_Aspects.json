@@ -1,0 +1,138 @@
+{
+  "Planet_Aspects": {
+    "Sun": {
+      "from_house": 8,
+      "aspects_houses": [
+        2
+      ],
+      "aspected_by": [
+        "Moon",
+        "Saturn"
+      ]
+    },
+    "Moon": {
+      "from_house": 2,
+      "aspects_houses": [
+        8
+      ],
+      "aspected_by": [
+        "Sun",
+        "Mercury",
+        "Jupiter"
+      ]
+    },
+    "Mars": {
+      "from_house": 3,
+      "aspects_houses": [
+        6,
+        9,
+        10
+      ],
+      "aspected_by": [
+        "Venus",
+        "Saturn"
+      ]
+    },
+    "Mercury": {
+      "from_house": 8,
+      "aspects_houses": [
+        2
+      ],
+      "aspected_by": [
+        "Moon",
+        "Saturn"
+      ]
+    },
+    "Jupiter": {
+      "from_house": 8,
+      "aspects_houses": [
+        12,
+        2,
+        4
+      ],
+      "aspected_by": [
+        "Moon",
+        "Saturn"
+      ]
+    },
+    "Venus": {
+      "from_house": 9,
+      "aspects_houses": [
+        3
+      ],
+      "aspected_by": [
+        "Mars"
+      ]
+    },
+    "Saturn": {
+      "from_house": 6,
+      "aspects_houses": [
+        8,
+        12,
+        3
+      ],
+      "aspected_by": [
+        "Mars"
+      ]
+    },
+    "Rahu": {
+      "from_house": 2,
+      "aspects_houses": [],
+      "aspected_by": [
+        "Sun",
+        "Mercury",
+        "Jupiter"
+      ]
+    },
+    "Ketu": {
+      "from_house": 8,
+      "aspects_houses": [],
+      "aspected_by": [
+        "Moon",
+        "Saturn"
+      ]
+    }
+  },
+  "Mutual_Aspects": [
+    "Sun <-> Moon",
+    "Moon <-> Mercury",
+    "Moon <-> Jupiter",
+    "Mars <-> Venus",
+    "Mars <-> Saturn"
+  ],
+  "Houses_Aspected_By": {
+    "House_1": [],
+    "House_2": [
+      "Sun",
+      "Mercury",
+      "Jupiter"
+    ],
+    "House_3": [
+      "Venus",
+      "Saturn"
+    ],
+    "House_4": [
+      "Jupiter"
+    ],
+    "House_5": [],
+    "House_6": [
+      "Mars"
+    ],
+    "House_7": [],
+    "House_8": [
+      "Moon",
+      "Saturn"
+    ],
+    "House_9": [
+      "Mars"
+    ],
+    "House_10": [
+      "Mars"
+    ],
+    "House_11": [],
+    "House_12": [
+      "Jupiter",
+      "Saturn"
+    ]
+  }
+}

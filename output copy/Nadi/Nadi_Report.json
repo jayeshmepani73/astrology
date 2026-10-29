@@ -1,0 +1,867 @@
+{
+  "Agastya_Nadi": {
+    "system": "Agastya Nadi",
+    "planetary_details": {
+      "Sun": {
+        "longitude": [
+          152,
+          42,
+          42.771276689488786
+        ],
+        "nakshatra_lord": "Sun",
+        "sub_lord": "Jupiter",
+        "strength_hierarchy": "Jupiter (Sub) > Sun (Nak) > Sun"
+      },
+      "Moon": {
+        "longitude": [
+          351,
+          50,
+          13.24485920679308
+        ],
+        "nakshatra_lord": "Mercury",
+        "sub_lord": "Sun",
+        "strength_hierarchy": "Sun (Sub) > Mercury (Nak) > Moon"
+      },
+      "Mars": {
+        "longitude": [
+          28,
+          20,
+          27.896371897574568
+        ],
+        "nakshatra_lord": "Sun",
+        "sub_lord": "Moon",
+        "strength_hierarchy": "Moon (Sub) > Sun (Nak) > Mars"
+      },
+      "Mercury": {
+        "longitude": [
+          153,
+          53,
+          30.405742763339276
+        ],
+        "nakshatra_lord": "Sun",
+        "sub_lord": "Saturn",
+        "strength_hierarchy": "Saturn (Sub) > Sun (Nak) > Mercury"
+      },
+      "Jupiter": {
+        "longitude": [
+          178,
+          14,
+          32.41335875221466
+        ],
+        "nakshatra_lord": "Mars",
+        "sub_lord": "Saturn",
+        "strength_hierarchy": "Saturn (Sub) > Mars (Nak) > Jupiter"
+      },
+      "Venus": {
+        "longitude": [
+          195,
+          5,
+          39.04616158238241
+        ],
+        "nakshatra_lord": "Rahu",
+        "sub_lord": "Ketu",
+        "strength_hierarchy": "Ketu (Sub) > Rahu (Nak) > Venus"
+      },
+      "Saturn": {
+        "longitude": [
+          103,
+          54,
+          32.67981435554134
+        ],
+        "nakshatra_lord": "Saturn",
+        "sub_lord": "Rahu",
+        "strength_hierarchy": "Rahu (Sub) > Saturn (Nak) > Saturn"
+      },
+      "Rahu": {
+        "longitude": [
+          350,
+          33,
+          23.73882404271626
+        ],
+        "nakshatra_lord": "Mercury",
+        "sub_lord": "Venus",
+        "strength_hierarchy": "Venus (Sub) > Mercury (Nak) > Rahu"
+      },
+      "Ketu": {
+        "longitude": [
+          170,
+          33,
+          23.738824042920896
+        ],
+        "nakshatra_lord": "Moon",
+        "sub_lord": "Venus",
+        "strength_hierarchy": "Venus (Sub) > Moon (Nak) > Ketu"
+      }
+    },
+    "note": "Sub-Lord is the strongest influencer."
+  },
+  "Bhrigu_Nandi_Nadi": {
+    "system": "Bhrigu Nandi Nadi",
+    "significant_combinations": [
+      "Passion/Relationship Intensity: Mars and Venus in Opposition (1-7).",
+      "Jeevatma Yoga (Soul & Self): Sun and Jupiter in Trines (1-5-9).",
+      "Gajakesari (Wealth/Wisdom): Moon and Jupiter in Opposition (1-7).",
+      "Guru-Chandala (Unconventional Wisdom): Rahu and Jupiter in Opposition (1-7)."
+    ],
+    "rule": "Planets in 1-5-9 and 1-7 relationships act as if conjoined."
+  },
+  "Saptarishi_Nadi": {
+    "system": "Saptarishi Nadi",
+    "navamsa_chart": {
+      "Sun": {
+        "sign": "Capricorn",
+        "navamsa_longitude": 294.40692819172375
+      },
+      "Moon": {
+        "sign": "Capricorn",
+        "navamsa_longitude": 286.533112148017
+      },
+      "Mars": {
+        "sign": "Sagittarius",
+        "navamsa_longitude": 255.06974092974394
+      },
+      "Mercury": {
+        "sign": "Aquarius",
+        "navamsa_longitude": 305.0260143569084
+      },
+      "Jupiter": {
+        "sign": "Virgo",
+        "navamsa_longitude": 164.18103339688054
+      },
+      "Venus": {
+        "sign": "Aquarius",
+        "navamsa_longitude": 315.84761540395596
+      },
+      "Saturn": {
+        "sign": "Scorpio",
+        "navamsa_longitude": 215.18169953588887
+      },
+      "Rahu": {
+        "sign": "Capricorn",
+        "navamsa_longitude": 275.0093470601068
+      },
+      "Ketu": {
+        "sign": "Cancer",
+        "navamsa_longitude": 95.0093470601073
+      }
+    },
+    "note": "Predictions based on D9 planetary dispositions."
+  },
+  "Dhruva_Nadi": {
+    "system": "Dhruva Nadi",
+    "basis": "Sayana (Tropical)",
+    "sayana_planets": {
+      "Sun": [
+        176,
+        37,
+        54.647842518220386
+      ],
+      "Moon": [
+        15,
+        45,
+        25.121425035422362
+      ],
+      "Mars": [
+        52,
+        15,
+        39.77293772628059
+      ],
+      "Mercury": [
+        177,
+        48,
+        42.282308592070876
+      ],
+      "Jupiter": [
+        202,
+        9,
+        44.28992458094626
+      ],
+      "Venus": [
+        219,
+        0,
+        50.92272741111401
+      ],
+      "Saturn": [
+        127,
+        49,
+        44.55638018422178
+      ],
+      "Rahu": [
+        14,
+        28,
+        35.61538987134554
+      ],
+      "Ketu": [
+        194,
+        28,
+        35.615389871652496
+      ]
+    },
+    "fixed_star_conjunctions": []
+  },
+  "Kaushika_Nadi": {
+    "system": "Kaushika Nadi",
+    "karmic_analysis": [
+      "Relationship: Planets in 12th from Venus (Sun, Mercury, Jupiter, Ketu) indicate past karma affecting relationships."
+    ],
+    "remedial_note": "Planets in 12th from Karakas often show areas needing 'Shanti' or Pariharam."
+  },
+  "Planetary_Nadis": {
+    "Surya": {
+      "system": "Sun Nadi",
+      "pivot_planet": "Sun",
+      "pivot_longitude": [
+        152,
+        42,
+        42.771276689488786
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 5,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 7,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 9,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 11,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "Leo",
+          "occupants": []
+        }
+      ],
+      "note": "Chart re-oriented with Sun as Lagna."
+    },
+    "Chandra": {
+      "system": "Moon Nadi",
+      "pivot_planet": "Moon",
+      "pivot_longitude": [
+        351,
+        50,
+        13.24485920679308
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 5,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 6,
+          "sign": "Leo",
+          "occupants": []
+        },
+        {
+          "house": 7,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 9,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 11,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 12,
+          "sign": "Aquarius",
+          "occupants": []
+        }
+      ],
+      "note": "Chart re-oriented with Moon as Lagna."
+    },
+    "Kuja": {
+      "system": "Mars Nadi",
+      "pivot_planet": "Mars",
+      "pivot_longitude": [
+        28,
+        20,
+        27.896371897574568
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 3,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "Leo",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 7,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 9,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 11,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 12,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        }
+      ],
+      "note": "Chart re-oriented with Mars as Lagna."
+    },
+    "Budha": {
+      "system": "Mercury Nadi",
+      "pivot_planet": "Mercury",
+      "pivot_longitude": [
+        153,
+        53,
+        30.405742763339276
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 5,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 7,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 9,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 11,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "Leo",
+          "occupants": []
+        }
+      ],
+      "note": "Chart re-oriented with Mercury as Lagna."
+    },
+    "Guru": {
+      "system": "Jupiter Nadi",
+      "pivot_planet": "Jupiter",
+      "pivot_longitude": [
+        178,
+        14,
+        32.41335875221466
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 3,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 5,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 7,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 9,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 11,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 12,
+          "sign": "Leo",
+          "occupants": []
+        }
+      ],
+      "note": "Chart re-oriented with Jupiter as Lagna."
+    },
+    "Shukra": {
+      "system": "Venus Nadi",
+      "pivot_planet": "Venus",
+      "pivot_longitude": [
+        195,
+        5,
+        39.04616158238241
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 3,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 4,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 5,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 7,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 8,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 9,
+          "sign": "Gemini",
+          "occupants": []
+        },
+        {
+          "house": 10,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 11,
+          "sign": "Leo",
+          "occupants": []
+        },
+        {
+          "house": 12,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        }
+      ],
+      "note": "Chart re-oriented with Venus as Lagna."
+    },
+    "Shani": {
+      "system": "Saturn Nadi",
+      "pivot_planet": "Saturn",
+      "pivot_longitude": [
+        103,
+        54,
+        32.67981435554134
+      ],
+      "rotated_chart": [
+        {
+          "house": 1,
+          "sign": "Cancer",
+          "occupants": [
+            "Saturn"
+          ]
+        },
+        {
+          "house": 2,
+          "sign": "Leo",
+          "occupants": []
+        },
+        {
+          "house": 3,
+          "sign": "Virgo",
+          "occupants": [
+            "Sun",
+            "Mercury",
+            "Jupiter",
+            "Ketu"
+          ]
+        },
+        {
+          "house": 4,
+          "sign": "Libra",
+          "occupants": [
+            "Venus"
+          ]
+        },
+        {
+          "house": 5,
+          "sign": "Scorpio",
+          "occupants": []
+        },
+        {
+          "house": 6,
+          "sign": "Sagittarius",
+          "occupants": []
+        },
+        {
+          "house": 7,
+          "sign": "Capricorn",
+          "occupants": []
+        },
+        {
+          "house": 8,
+          "sign": "Aquarius",
+          "occupants": []
+        },
+        {
+          "house": 9,
+          "sign": "Pisces",
+          "occupants": [
+            "Moon",
+            "Rahu"
+          ]
+        },
+        {
+          "house": 10,
+          "sign": "Aries",
+          "occupants": [
+            "Mars"
+          ]
+        },
+        {
+          "house": 11,
+          "sign": "Taurus",
+          "occupants": []
+        },
+        {
+          "house": 12,
+          "sign": "Gemini",
+          "occupants": []
+        }
+      ],
+      "note": "Chart re-oriented with Saturn as Lagna."
+    }
+  },
+  "Standard_Nadi_Systems": {
+    "description": "Systems using Nadi Amsa (D150) and Navamsa (D9) indexing.",
+    "systems_covered": [
+      "Angirasa Nadi",
+      "Arundhati Nadi",
+      "Atri Nadi",
+      "Bharadvaja Nadi",
+      "Bhargava Nadi",
+      "Bhogar Nadi",
+      "Brahma Nadi",
+      "Chandra Kala Nadi (Deva Keralam)",
+      "Durvasa Nadi",
+      "Ganesha Nadi",
+      "Garga Nadi",
+      "Gautama Nadi",
+      "Jamadagni Nadi",
+      "Jiva Nadi",
+      "Kakabhushundi Nadi",
+      "Kapila Nadi",
+      "Kasyapa Nadi",
+      "Kratu Nadi",
+      "Markandeya Nadi",
+      "Meenakshi Nadi",
+      "Nandi Nadi",
+      "Narada Nadi",
+      "Parasara Nadi",
+      "Pulastya Nadi",
+      "Shiva Nadi",
+      "Shuka Nadi",
+      "Skanda Nadi",
+      "Valmiki Nadi",
+      "Vasistha Nadi",
+      "Visvamitra Nadi",
+      "Vyasa Nadi"
+    ],
+    "nadi_amsa": {
+      "nadi_index": 143,
+      "d1_physical_sign_index": 10,
+      "d1_physical_degree_in_sign": 1.546053311765263,
+      "d1_sign_type": "Fixed",
+      "nadi_name": "Sangara"
+    },
+    "navamsa_positions": {
+      "Sun": "Capricorn",
+      "Moon": "Capricorn",
+      "Mars": "Sagittarius",
+      "Mercury": "Aquarius",
+      "Jupiter": "Virgo",
+      "Venus": "Aquarius",
+      "Saturn": "Scorpio",
+      "Rahu": "Capricorn",
+      "Ketu": "Cancer"
+    }
+  }
+}

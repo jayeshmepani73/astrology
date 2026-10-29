@@ -1,0 +1,938 @@
+[
+  {
+    "file": "d9_11_00_29.json",
+    "time": "11:00:29 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d10_11_00_29.json",
+    "time": "11:00:29 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d24_11_00_29.json",
+    "time": "11:00:29 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d60_11_00_29.json",
+    "time": "11:00:29 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d9_11_02_27.json",
+    "time": "11:02:27 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d10_11_02_27.json",
+    "time": "11:02:27 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d24_11_02_27.json",
+    "time": "11:02:27 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d60_11_02_27.json",
+    "time": "11:02:27 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d9_11_03_26.json",
+    "time": "11:03:26 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d10_11_03_26.json",
+    "time": "11:03:26 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d24_11_03_26.json",
+    "time": "11:03:26 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d60_11_03_26.json",
+    "time": "11:03:26 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d9_11_04_26.json",
+    "time": "11:04:26 PM",
+    "chart": "D9",
+    "trigger": "D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d10_11_04_26.json",
+    "time": "11:04:26 PM",
+    "chart": "D10",
+    "trigger": "D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d24_11_04_26.json",
+    "time": "11:04:26 PM",
+    "chart": "D24",
+    "trigger": "D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d60_11_04_26.json",
+    "time": "11:04:26 PM",
+    "chart": "D60",
+    "trigger": "D20 Asc: Libra -> Scorpio; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d9_11_05_05.json",
+    "time": "11:05:05 PM",
+    "chart": "D9",
+    "trigger": "D9 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d10_11_05_05.json",
+    "time": "11:05:05 PM",
+    "chart": "D10",
+    "trigger": "D9 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d24_11_05_05.json",
+    "time": "11:05:05 PM",
+    "chart": "D24",
+    "trigger": "D9 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d60_11_05_05.json",
+    "time": "11:05:05 PM",
+    "chart": "D60",
+    "trigger": "D9 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d9_11_06_25.json",
+    "time": "11:06:25 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d10_11_06_25.json",
+    "time": "11:06:25 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d24_11_06_25.json",
+    "time": "11:06:25 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d60_11_06_25.json",
+    "time": "11:06:25 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d9_11_08_24.json",
+    "time": "11:08:24 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d10_11_08_24.json",
+    "time": "11:08:24 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d24_11_08_24.json",
+    "time": "11:08:24 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d60_11_08_24.json",
+    "time": "11:08:24 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Leo -> Virgo; D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d9_11_10_24.json",
+    "time": "11:10:24 PM",
+    "chart": "D9",
+    "trigger": "D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d10_11_10_24.json",
+    "time": "11:10:24 PM",
+    "chart": "D10",
+    "trigger": "D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d24_11_10_24.json",
+    "time": "11:10:24 PM",
+    "chart": "D24",
+    "trigger": "D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d60_11_10_24.json",
+    "time": "11:10:24 PM",
+    "chart": "D60",
+    "trigger": "D10 Asc: Gemini -> Cancer; D20 Asc: Scorpio -> Sagittarius; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d9_11_12_24.json",
+    "time": "11:12:24 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d10_11_12_24.json",
+    "time": "11:12:24 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d24_11_12_24.json",
+    "time": "11:12:24 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d60_11_12_24.json",
+    "time": "11:12:24 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d9_11_12_36.json",
+    "time": "11:12:36 PM",
+    "chart": "D9",
+    "trigger": "D60 Moon: Aquarius -> Pisces"
+  },
+  {
+    "file": "d10_11_12_36.json",
+    "time": "11:12:36 PM",
+    "chart": "D10",
+    "trigger": "D60 Moon: Aquarius -> Pisces"
+  },
+  {
+    "file": "d24_11_12_36.json",
+    "time": "11:12:36 PM",
+    "chart": "D24",
+    "trigger": "D60 Moon: Aquarius -> Pisces"
+  },
+  {
+    "file": "d60_11_12_36.json",
+    "time": "11:12:36 PM",
+    "chart": "D60",
+    "trigger": "D60 Moon: Aquarius -> Pisces"
+  },
+  {
+    "file": "d9_11_13_25.json",
+    "time": "11:13:25 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d10_11_13_25.json",
+    "time": "11:13:25 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d24_11_13_25.json",
+    "time": "11:13:25 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d60_11_13_25.json",
+    "time": "11:13:25 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d9_11_14_25.json",
+    "time": "11:14:25 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d10_11_14_25.json",
+    "time": "11:14:25 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d24_11_14_25.json",
+    "time": "11:14:25 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d60_11_14_25.json",
+    "time": "11:14:25 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d9_11_16_26.json",
+    "time": "11:16:26 PM",
+    "chart": "D9",
+    "trigger": "D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d10_11_16_26.json",
+    "time": "11:16:26 PM",
+    "chart": "D10",
+    "trigger": "D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d24_11_16_26.json",
+    "time": "11:16:26 PM",
+    "chart": "D24",
+    "trigger": "D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d60_11_16_26.json",
+    "time": "11:16:26 PM",
+    "chart": "D60",
+    "trigger": "D20 Asc: Sagittarius -> Capricorn; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d9_11_18_27.json",
+    "time": "11:18:27 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d10_11_18_27.json",
+    "time": "11:18:27 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d24_11_18_27.json",
+    "time": "11:18:27 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d60_11_18_27.json",
+    "time": "11:18:27 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Libra -> Scorpio; D60 Asc: Cancer -> Leo; D9 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d9_11_20_28.json",
+    "time": "11:20:28 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d10_11_20_28.json",
+    "time": "11:20:28 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d24_11_20_28.json",
+    "time": "11:20:28 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d60_11_20_28.json",
+    "time": "11:20:28 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d9_11_22_30.json",
+    "time": "11:22:30 PM",
+    "chart": "D9",
+    "trigger": "D10 Asc: Cancer -> Leo; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d10_11_22_30.json",
+    "time": "11:22:30 PM",
+    "chart": "D10",
+    "trigger": "D10 Asc: Cancer -> Leo; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d24_11_22_30.json",
+    "time": "11:22:30 PM",
+    "chart": "D24",
+    "trigger": "D10 Asc: Cancer -> Leo; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d60_11_22_30.json",
+    "time": "11:22:30 PM",
+    "chart": "D60",
+    "trigger": "D10 Asc: Cancer -> Leo; D20 Asc: Capricorn -> Aquarius; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d9_11_23_31.json",
+    "time": "11:23:31 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d10_11_23_31.json",
+    "time": "11:23:31 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d24_11_23_31.json",
+    "time": "11:23:31 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d60_11_23_31.json",
+    "time": "11:23:31 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d9_11_24_32.json",
+    "time": "11:24:32 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d10_11_24_32.json",
+    "time": "11:24:32 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d24_11_24_32.json",
+    "time": "11:24:32 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d60_11_24_32.json",
+    "time": "11:24:32 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d9_11_26_34.json",
+    "time": "11:26:34 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d10_11_26_34.json",
+    "time": "11:26:34 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d24_11_26_34.json",
+    "time": "11:26:34 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d60_11_26_34.json",
+    "time": "11:26:34 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d9_11_28_37.json",
+    "time": "11:28:37 PM",
+    "chart": "D9",
+    "trigger": "D20 Asc: Aquarius -> Pisces; D24 Asc: Sagittarius -> Capricorn; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d10_11_28_37.json",
+    "time": "11:28:37 PM",
+    "chart": "D10",
+    "trigger": "D20 Asc: Aquarius -> Pisces; D24 Asc: Sagittarius -> Capricorn; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d24_11_28_37.json",
+    "time": "11:28:37 PM",
+    "chart": "D24",
+    "trigger": "D20 Asc: Aquarius -> Pisces; D24 Asc: Sagittarius -> Capricorn; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d60_11_28_37.json",
+    "time": "11:28:37 PM",
+    "chart": "D60",
+    "trigger": "D20 Asc: Aquarius -> Pisces; D24 Asc: Sagittarius -> Capricorn; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d9_11_30_40.json",
+    "time": "11:30:40 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d10_11_30_40.json",
+    "time": "11:30:40 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d24_11_30_40.json",
+    "time": "11:30:40 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d60_11_30_40.json",
+    "time": "11:30:40 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d9_11_32_02.json",
+    "time": "11:32:02 PM",
+    "chart": "D9",
+    "trigger": "D9 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d10_11_32_02.json",
+    "time": "11:32:02 PM",
+    "chart": "D10",
+    "trigger": "D9 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d24_11_32_02.json",
+    "time": "11:32:02 PM",
+    "chart": "D24",
+    "trigger": "D9 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d60_11_32_02.json",
+    "time": "11:32:02 PM",
+    "chart": "D60",
+    "trigger": "D9 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d9_11_32_43.json",
+    "time": "11:32:43 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d10_11_32_43.json",
+    "time": "11:32:43 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d24_11_32_43.json",
+    "time": "11:32:43 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d60_11_32_43.json",
+    "time": "11:32:43 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d9_11_33_45.json",
+    "time": "11:33:45 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d10_11_33_45.json",
+    "time": "11:33:45 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d24_11_33_45.json",
+    "time": "11:33:45 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d60_11_33_45.json",
+    "time": "11:33:45 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d9_11_34_47.json",
+    "time": "11:34:47 PM",
+    "chart": "D9",
+    "trigger": "D10 Asc: Leo -> Virgo; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d10_11_34_47.json",
+    "time": "11:34:47 PM",
+    "chart": "D10",
+    "trigger": "D10 Asc: Leo -> Virgo; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d24_11_34_47.json",
+    "time": "11:34:47 PM",
+    "chart": "D24",
+    "trigger": "D10 Asc: Leo -> Virgo; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d60_11_34_47.json",
+    "time": "11:34:47 PM",
+    "chart": "D60",
+    "trigger": "D10 Asc: Leo -> Virgo; D20 Asc: Pisces -> Aries; D60 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d9_11_36_51.json",
+    "time": "11:36:51 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d10_11_36_51.json",
+    "time": "11:36:51 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d24_11_36_51.json",
+    "time": "11:36:51 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d60_11_36_51.json",
+    "time": "11:36:51 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Aries -> Taurus"
+  },
+  {
+    "file": "d9_11_38_55.json",
+    "time": "11:38:55 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Aquarius -> Pisces; D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d10_11_38_55.json",
+    "time": "11:38:55 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Aquarius -> Pisces; D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d24_11_38_55.json",
+    "time": "11:38:55 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Aquarius -> Pisces; D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d60_11_38_55.json",
+    "time": "11:38:55 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Aquarius -> Pisces; D60 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d9_11_41_00.json",
+    "time": "11:41:00 PM",
+    "chart": "D9",
+    "trigger": "D20 Asc: Aries -> Taurus; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d10_11_41_00.json",
+    "time": "11:41:00 PM",
+    "chart": "D10",
+    "trigger": "D20 Asc: Aries -> Taurus; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d24_11_41_00.json",
+    "time": "11:41:00 PM",
+    "chart": "D24",
+    "trigger": "D20 Asc: Aries -> Taurus; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d60_11_41_00.json",
+    "time": "11:41:00 PM",
+    "chart": "D60",
+    "trigger": "D20 Asc: Aries -> Taurus; D60 Asc: Gemini -> Cancer"
+  },
+  {
+    "file": "d9_11_43_04.json",
+    "time": "11:43:04 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d10_11_43_04.json",
+    "time": "11:43:04 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d24_11_43_04.json",
+    "time": "11:43:04 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d60_11_43_04.json",
+    "time": "11:43:04 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Cancer -> Leo"
+  },
+  {
+    "file": "d9_11_44_07.json",
+    "time": "11:44:07 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d10_11_44_07.json",
+    "time": "11:44:07 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d24_11_44_07.json",
+    "time": "11:44:07 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d60_11_44_07.json",
+    "time": "11:44:07 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Pisces -> Aries"
+  },
+  {
+    "file": "d9_11_45_10.json",
+    "time": "11:45:10 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d10_11_45_10.json",
+    "time": "11:45:10 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d24_11_45_10.json",
+    "time": "11:45:10 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d60_11_45_10.json",
+    "time": "11:45:10 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d9_11_45_51.json",
+    "time": "11:45:51 PM",
+    "chart": "D9",
+    "trigger": "D9 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d10_11_45_51.json",
+    "time": "11:45:51 PM",
+    "chart": "D10",
+    "trigger": "D9 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d24_11_45_51.json",
+    "time": "11:45:51 PM",
+    "chart": "D24",
+    "trigger": "D9 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d60_11_45_51.json",
+    "time": "11:45:51 PM",
+    "chart": "D60",
+    "trigger": "D9 Asc: Leo -> Virgo"
+  },
+  {
+    "file": "d9_11_47_15.json",
+    "time": "11:47:15 PM",
+    "chart": "D9",
+    "trigger": "D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d10_11_47_15.json",
+    "time": "11:47:15 PM",
+    "chart": "D10",
+    "trigger": "D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d24_11_47_15.json",
+    "time": "11:47:15 PM",
+    "chart": "D24",
+    "trigger": "D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d60_11_47_15.json",
+    "time": "11:47:15 PM",
+    "chart": "D60",
+    "trigger": "D10 Asc: Virgo -> Libra; D20 Asc: Taurus -> Gemini; D60 Asc: Virgo -> Libra"
+  },
+  {
+    "file": "d9_11_49_21.json",
+    "time": "11:49:21 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Aries -> Taurus; D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d10_11_49_21.json",
+    "time": "11:49:21 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Aries -> Taurus; D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d24_11_49_21.json",
+    "time": "11:49:21 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Aries -> Taurus; D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d60_11_49_21.json",
+    "time": "11:49:21 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Aries -> Taurus; D60 Asc: Libra -> Scorpio"
+  },
+  {
+    "file": "d9_11_51_27.json",
+    "time": "11:51:27 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d10_11_51_27.json",
+    "time": "11:51:27 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d24_11_51_27.json",
+    "time": "11:51:27 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d60_11_51_27.json",
+    "time": "11:51:27 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Scorpio -> Sagittarius"
+  },
+  {
+    "file": "d9_11_53_33.json",
+    "time": "11:53:33 PM",
+    "chart": "D9",
+    "trigger": "D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d10_11_53_33.json",
+    "time": "11:53:33 PM",
+    "chart": "D10",
+    "trigger": "D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d24_11_53_33.json",
+    "time": "11:53:33 PM",
+    "chart": "D24",
+    "trigger": "D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d60_11_53_33.json",
+    "time": "11:53:33 PM",
+    "chart": "D60",
+    "trigger": "D20 Asc: Gemini -> Cancer; D60 Asc: Sagittarius -> Capricorn"
+  },
+  {
+    "file": "d9_11_54_36.json",
+    "time": "11:54:36 PM",
+    "chart": "D9",
+    "trigger": "D24 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d10_11_54_36.json",
+    "time": "11:54:36 PM",
+    "chart": "D10",
+    "trigger": "D24 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d24_11_54_36.json",
+    "time": "11:54:36 PM",
+    "chart": "D24",
+    "trigger": "D24 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d60_11_54_36.json",
+    "time": "11:54:36 PM",
+    "chart": "D60",
+    "trigger": "D24 Asc: Taurus -> Gemini"
+  },
+  {
+    "file": "d9_11_55_40.json",
+    "time": "11:55:40 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d10_11_55_40.json",
+    "time": "11:55:40 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d24_11_55_40.json",
+    "time": "11:55:40 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d60_11_55_40.json",
+    "time": "11:55:40 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Capricorn -> Aquarius"
+  },
+  {
+    "file": "d9_11_57_46.json",
+    "time": "11:57:46 PM",
+    "chart": "D9",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d10_11_57_46.json",
+    "time": "11:57:46 PM",
+    "chart": "D10",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d24_11_57_46.json",
+    "time": "11:57:46 PM",
+    "chart": "D24",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  },
+  {
+    "file": "d60_11_57_46.json",
+    "time": "11:57:46 PM",
+    "chart": "D60",
+    "trigger": "D60 Asc: Aquarius -> Pisces"
+  }
+]

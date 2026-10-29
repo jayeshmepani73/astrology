@@ -1,0 +1,33 @@
+{
+  "Arudha_Lagna_Sign": "Sagittarius",
+  "Transits": {
+    "Jupiter": {
+      "House_From_AL": 8,
+      "Effects": [
+        "Challenging Jupiter (Transit in 8H from AL): Potential loss of reputation or over-extension."
+      ],
+      "Is_Favorable": false
+    },
+    "Saturn": {
+      "House_From_AL": 4,
+      "Effects": [
+        "Kantaka Shani (Transit in 4H from AL): Obstacles, fall in status, or intense pressure."
+      ],
+      "Is_Favorable": false
+    },
+    "Rahu": {
+      "House_From_AL": 3,
+      "Effects": [
+        "Rahu Transit (in 3H from AL): Material gains, ambition, potentially volatile success."
+      ],
+      "Is_Favorable": true
+    },
+    "Ketu": {
+      "House_From_AL": 9,
+      "Effects": [
+        "Ketu in Trines (Transit in 9H from AL): Triggers spiritual pursuits, detachment, or loss of interest in material status."
+      ],
+      "Is_Favorable": false
+    }
+  }
+}

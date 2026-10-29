@@ -1,0 +1,624 @@
+{
+  "Age_0": {
+    "Progression_Age": 0,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_1": {
+    "Progression_Age": 1,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Libra",
+        "Effects": [
+          "Progressed Sun conjuncts natal Venus: Triggers Sun-Venus combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Aries",
+        "Effects": [
+          "Progressed Moon conjuncts natal Mars: Triggers Moon-Mars combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Libra",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Venus: Triggers Mercury-Venus combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Libra",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Libra. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Venus: Triggers Jupiter-Venus combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Leo",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Leo. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Aries",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Mars: Triggers Rahu-Mars combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Libra",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Venus: Triggers Ketu-Venus combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_12": {
+    "Progression_Age": 12,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_24": {
+    "Progression_Age": 24,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_36": {
+    "Progression_Age": 36,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_48": {
+    "Progression_Age": 48,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_60": {
+    "Progression_Age": 60,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_72": {
+    "Progression_Age": 72,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_84": {
+    "Progression_Age": 84,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  },
+  "Age_96": {
+    "Progression_Age": 96,
+    "Progressed_Positions": {
+      "Sun": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Sun conjuncts natal Mercury: Triggers Sun-Mercury combination results this year.",
+          "Progressed Sun conjuncts natal Jupiter: Triggers Sun-Jupiter combination results this year.",
+          "Progressed Sun conjuncts natal Ketu: Triggers Sun-Ketu combination results this year."
+        ]
+      },
+      "Moon": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Moon conjuncts natal Rahu: Triggers Moon-Rahu combination results this year."
+        ]
+      },
+      "Mercury": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Mercury conjuncts natal Sun: Triggers Mercury-Sun combination results this year.",
+          "Progressed Mercury conjuncts natal Jupiter: Triggers Mercury-Jupiter combination results this year.",
+          "Progressed Mercury conjuncts natal Ketu: Triggers Mercury-Ketu combination results this year."
+        ]
+      },
+      "Jupiter": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Jupiter (Jiva) is in Virgo. This activates the themes of this sign for the current year.",
+          "Progressed Jupiter conjuncts natal Sun: Triggers Jupiter-Sun combination results this year.",
+          "Progressed Jupiter conjuncts natal Mercury: Triggers Jupiter-Mercury combination results this year.",
+          "Progressed Jupiter conjuncts natal Ketu: Triggers Jupiter-Ketu combination results this year."
+        ]
+      },
+      "Saturn": {
+        "Natal_Sign": "Cancer",
+        "Progressed_Sign": "Cancer",
+        "Effects": [
+          "Progressed Saturn (Karma) is in Cancer. Work and responsibilities will focus on this sign's domain."
+        ]
+      },
+      "Rahu": {
+        "Natal_Sign": "Pisces",
+        "Progressed_Sign": "Pisces",
+        "Effects": [
+          "Progressed Rahu conjuncts natal Moon: Triggers Rahu-Moon combination results this year."
+        ]
+      },
+      "Ketu": {
+        "Natal_Sign": "Virgo",
+        "Progressed_Sign": "Virgo",
+        "Effects": [
+          "Progressed Ketu conjuncts natal Sun: Triggers Ketu-Sun combination results this year.",
+          "Progressed Ketu conjuncts natal Mercury: Triggers Ketu-Mercury combination results this year.",
+          "Progressed Ketu conjuncts natal Jupiter: Triggers Ketu-Jupiter combination results this year."
+        ]
+      }
+    }
+  }
+}

@@ -1,0 +1,86 @@
+{
+  "Pindayu_Years": 85.81117935591375,
+  "Amsayu_Years": 119.16200093918516,
+  "Nisargayu_Years": 77.55418445567727,
+  "Strength_Source": "Sun and Moon are shadbala virupas. Lagna is 1st-house bhava bala in virupas, not the lagna lord's shadbala.",
+  "Method_Selected": "Nisargayu",
+  "Selected_Years": 77.55418445567727,
+  "Tied_Methods": [
+    "Nisargayu"
+  ],
+  "Strengths_Virupas": {
+    "Lagna": 338.0671924737403,
+    "Sun": 373.3913260585458,
+    "Moon": 509.3908551114404
+  },
+  "Reason": "Lagna 338.07, Sun 373.39, Moon 509.39 virupas. The Moon is strongest, so Nisargayu. Unequal methods are not averaged.",
+  "Result": {
+    "Total_Years": 77.55418445567727,
+    "Contributions": {
+      "Sun": 12.071562171656026,
+      "Moon": 0.8856583679469188,
+      "Mars": 1.498105098191516,
+      "Mercury": 4.361147242162373,
+      "Jupiter": 12.454094833015596,
+      "Venus": 9.629578169620132,
+      "Saturn": 36.654038573084705
+    },
+    "Harana_Details": {
+      "Sun": {
+        "initial": 12.071562171656026,
+        "reductions": [],
+        "final": 12.071562171656026
+      },
+      "Moon": {
+        "initial": 0.8856583679469188,
+        "reductions": [],
+        "final": 0.8856583679469188
+      },
+      "Mars": {
+        "initial": 1.498105098191516,
+        "reductions": [],
+        "final": 1.498105098191516
+      },
+      "Mercury": {
+        "initial": 8.722294484324745,
+        "reductions": [
+          {
+            "type": "Astangata",
+            "orb": 1.1798984627982918,
+            "reduction": 4.361147242162373
+          }
+        ],
+        "final": 4.361147242162373
+      },
+      "Jupiter": {
+        "initial": 13.837883147795107,
+        "reductions": [
+          {
+            "type": "Chakrapata",
+            "house": 8,
+            "loss_fraction": 0.1,
+            "reduction": 1.383788314779511
+          }
+        ],
+        "final": 12.454094833015596
+      },
+      "Venus": {
+        "initial": 11.00523219385158,
+        "reductions": [
+          {
+            "type": "Chakrapata",
+            "house": 9,
+            "loss_fraction": 0.125,
+            "reduction": 1.3756540242314474
+          }
+        ],
+        "final": 9.629578169620132
+      },
+      "Saturn": {
+        "initial": 36.654038573084705,
+        "reductions": [],
+        "final": 36.654038573084705
+      }
+    }
+  }
+}

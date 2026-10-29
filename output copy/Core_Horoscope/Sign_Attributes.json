@@ -1,0 +1,72 @@
+{
+  "Sun": {
+    "sign": "Virgo",
+    "element": "Earth",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Mercury"
+  },
+  "Moon": {
+    "sign": "Pisces",
+    "element": "Water",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Jupiter"
+  },
+  "Mars": {
+    "sign": "Aries",
+    "element": "Fire",
+    "modality": "Movable (Chara)",
+    "polarity": "Odd (Masculine)",
+    "lord": "Mars"
+  },
+  "Mercury": {
+    "sign": "Virgo",
+    "element": "Earth",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Mercury"
+  },
+  "Jupiter": {
+    "sign": "Virgo",
+    "element": "Earth",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Mercury"
+  },
+  "Venus": {
+    "sign": "Libra",
+    "element": "Air",
+    "modality": "Movable (Chara)",
+    "polarity": "Odd (Masculine)",
+    "lord": "Venus"
+  },
+  "Saturn": {
+    "sign": "Cancer",
+    "element": "Water",
+    "modality": "Movable (Chara)",
+    "polarity": "Even (Feminine)",
+    "lord": "Moon"
+  },
+  "Rahu": {
+    "sign": "Pisces",
+    "element": "Water",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Jupiter"
+  },
+  "Ketu": {
+    "sign": "Virgo",
+    "element": "Earth",
+    "modality": "Dual (Dwiswabhava)",
+    "polarity": "Even (Feminine)",
+    "lord": "Mercury"
+  },
+  "Ascendant": {
+    "sign": "Aquarius",
+    "element": "Air",
+    "modality": "Fixed (Sthira)",
+    "polarity": "Odd (Masculine)",
+    "lord": "Saturn"
+  }
+}

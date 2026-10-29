@@ -1,0 +1,68 @@
+{
+  "Datetime_UTC": "2026-10-29 11:25:02",
+  "Julian_Day_UTC": 2461342.9757175925,
+  "Surya_Siddhanta_Ahargana": 1872877.6861805557,
+  "Vedanga_Jyotisha": {
+    "yuga_cycle": {
+      "yuga_year_name": "Idavatsara",
+      "yuga_year_index": 3,
+      "progress_within_year": 0.15214803430526613
+    },
+    "tithi": {
+      "elapsed_tithis_in_yuga": 800.5990687615589,
+      "lunar_month_in_yuga": 27,
+      "tithi_number_in_month": 21,
+      "paksha": "Krishna",
+      "paksha_tithi": 6,
+      "tithi_fraction_elapsed": 0.5990687615588968,
+      "is_kshaya_tithi": true,
+      "is_adhika_masa": false,
+      "tithi_duration_days": 0.9838709677419355,
+      "kshaya_interval_days": 61.0
+    },
+    "nakshatra": {
+      "elapsed_nakshatras_in_yuga": 778.6471588116452,
+      "nakshatra_index": 22,
+      "nakshatra_name": "Dhanishtha",
+      "nakshatra_fraction_elapsed": 0.6471588116452267,
+      "nakshatra_duration_days": 1.0116086235489221
+    },
+    "constants": {
+      "civil_days_per_yuga": 1830,
+      "tithis_per_yuga": 1860,
+      "lunar_months_per_yuga": 62,
+      "sidereal_months_per_yuga": 67,
+      "adhika_masa_per_yuga": 2
+    }
+  },
+  "Planets": {
+    "Sun": {
+      "Madhyama_Graha_Mean_Lon": 193.2192199302881,
+      "Spashta_Graha_True_Lon": 191.26272927044323
+    },
+    "Moon": {
+      "Madhyama_Graha_Mean_Lon": 55.92047460260801,
+      "Spashta_Graha_True_Lon": 60.66362360328073
+    },
+    "Mars": {
+      "Madhyama_Graha_Mean_Lon": 64.20164984976509,
+      "Spashta_Graha_True_Lon": 111.6085962452922
+    },
+    "Mercury": {
+      "Madhyama_Graha_Mean_Lon": 11.149986353411805,
+      "Spashta_Graha_True_Lon": 197.59825177466976
+    },
+    "Jupiter": {
+      "Madhyama_Graha_Mean_Lon": 109.2853482136502,
+      "Spashta_Graha_True_Lon": 124.20432291147081
+    },
+    "Venus": {
+      "Madhyama_Graha_Mean_Lon": 24.233502957358724,
+      "Spashta_Graha_True_Lon": 162.71182608442683
+    },
+    "Saturn": {
+      "Madhyama_Graha_Mean_Lon": 347.7334987561949,
+      "Spashta_Graha_True_Lon": 336.61262005102685
+    }
+  }
+}

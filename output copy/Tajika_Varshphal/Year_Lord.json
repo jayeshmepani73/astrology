@@ -1,0 +1,37 @@
+{
+  "Year": 2026,
+  "Varsha_Pravesh": "2026-09-20T02:10:19.518191+05:30",
+  "Muntha": 7,
+  "Year_Lord_Data": {
+    "year_lord": "Mars",
+    "candidates": {
+      "Munthesh": "Mars",
+      "Janma_Lagnesh": "Saturn",
+      "Varsha_Lagnesh": "Moon",
+      "Pati": "Jupiter",
+      "TriRashi": "Mars"
+    },
+    "valid": [
+      {
+        "planet": "Mars",
+        "strength": 0,
+        "role": "Munthesh"
+      },
+      {
+        "planet": "Saturn",
+        "strength": 0,
+        "role": "Janma_Lagnesh"
+      },
+      {
+        "planet": "Jupiter",
+        "strength": 0,
+        "role": "Pati"
+      },
+      {
+        "planet": "Mars",
+        "strength": 0,
+        "role": "TriRashi"
+      }
+    ]
+  }
+}
