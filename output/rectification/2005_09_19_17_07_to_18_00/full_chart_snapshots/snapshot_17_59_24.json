@@ -1,0 +1,1315 @@
+{
+  "timestamp_local_ist": "2005-09-19T17:59:24",
+  "timezone": "Asia/Kolkata",
+  "place": "Bhuj, Gujarat, India",
+  "latitude_deg": 23.25,
+  "longitude_deg": 69.67,
+  "altitude_m": 110.0,
+  "julian_day_ut": 2453633.0204166668,
+  "ayanamsa": "TRUE_LAHIRI / True Citra (Spica at 180 degrees on the true equinox of date)",
+  "ayanamsa_deg": 23.919965735409328,
+  "ephemeris": "JPL Moshier via jpl-moshier-ephemeris-python",
+  "ascendant_d1": {
+    "longitude_deg": 316.87972413952735,
+    "sign": "Aquarius",
+    "degree_in_sign": 16.879724139527355,
+    "nakshatra": "Shatabhisha",
+    "pada": 4,
+    "nakshatra_lord": "Rahu",
+    "longitude_within_nakshatra_deg": 10.213057472860669
+  },
+  "planets_d1": {
+    "Sun": {
+      "longitude_deg": 152.74457564749937,
+      "latitude_deg": -2.7974488847855008e-05,
+      "speed_deg_per_day": 0.9764440537583957,
+      "retrograde": false,
+      "sign": "Virgo",
+      "sign_index_0based": 5,
+      "degree_in_sign": 2.7445756474993743,
+      "dignity": "Friend",
+      "whole_sign_house": 8,
+      "nakshatra": "Uttara Phalguni",
+      "pada": 2,
+      "nakshatra_lord": "Sun",
+      "separation_from_sun_deg": 0.0
+    },
+    "Moon": {
+      "longitude_deg": 352.31821406669366,
+      "latitude_deg": 0.23977739296285355,
+      "speed_deg_per_day": 14.364982623189379,
+      "retrograde": false,
+      "sign": "Pisces",
+      "sign_index_0based": 11,
+      "degree_in_sign": 22.318214066693656,
+      "dignity": "Friend",
+      "whole_sign_house": 2,
+      "nakshatra": "Revati",
+      "pada": 2,
+      "nakshatra_lord": "Mercury",
+      "separation_from_sun_deg": 160.42636158080575
+    },
+    "Mars": {
+      "longitude_deg": 28.346894825286444,
+      "latitude_deg": -2.503212415848481,
+      "speed_deg_per_day": 0.17337967975639043,
+      "retrograde": false,
+      "sign": "Aries",
+      "sign_index_0based": 0,
+      "degree_in_sign": 28.346894825286444,
+      "dignity": "Own",
+      "whole_sign_house": 3,
+      "nakshatra": "Krittika",
+      "pada": 1,
+      "nakshatra_lord": "Sun",
+      "separation_from_sun_deg": 124.39768082221293
+    },
+    "Mercury": {
+      "longitude_deg": 153.95278029518008,
+      "latitude_deg": 1.4429235890985808,
+      "speed_deg_per_day": 1.821540671194256,
+      "retrograde": false,
+      "sign": "Virgo",
+      "sign_index_0based": 5,
+      "degree_in_sign": 3.9527802951800766,
+      "dignity": "Exalted",
+      "whole_sign_house": 8,
+      "nakshatra": "Uttara Phalguni",
+      "pada": 3,
+      "nakshatra_lord": "Sun",
+      "separation_from_sun_deg": 1.2082046476807022
+    },
+    "Jupiter": {
+      "longitude_deg": 178.24921551097478,
+      "latitude_deg": 1.0764393001826262,
+      "speed_deg_per_day": 0.20543867737698765,
+      "retrograde": false,
+      "sign": "Virgo",
+      "sign_index_0based": 5,
+      "degree_in_sign": 28.24921551097478,
+      "dignity": "Neutral",
+      "whole_sign_house": 8,
+      "nakshatra": "Chitra",
+      "pada": 2,
+      "nakshatra_lord": "Mars",
+      "separation_from_sun_deg": 25.504639863475404
+    },
+    "Venus": {
+      "longitude_deg": 195.13261638694718,
+      "latitude_deg": -1.2589439767860262,
+      "speed_deg_per_day": 1.1478980362101068,
+      "retrograde": false,
+      "sign": "Libra",
+      "sign_index_0based": 6,
+      "degree_in_sign": 15.132616386947177,
+      "dignity": "Own",
+      "whole_sign_house": 9,
+      "nakshatra": "Swati",
+      "pada": 3,
+      "nakshatra_lord": "Rahu",
+      "separation_from_sun_deg": 42.3880407394478
+    },
+    "Saturn": {
+      "longitude_deg": 103.9124094607477,
+      "latitude_deg": 0.3789948299909756,
+      "speed_deg_per_day": 0.09948556819737361,
+      "retrograde": false,
+      "sign": "Cancer",
+      "sign_index_0based": 3,
+      "degree_in_sign": 13.912409460747696,
+      "dignity": "Neutral",
+      "whole_sign_house": 6,
+      "nakshatra": "Pushya",
+      "pada": 4,
+      "nakshatra_lord": "Saturn",
+      "separation_from_sun_deg": 48.83216618675169
+    },
+    "Rahu": {
+      "longitude_deg": 350.5548197452833,
+      "latitude_deg": 0.0,
+      "speed_deg_per_day": -0.05299198107742989,
+      "retrograde": true,
+      "sign": "Pisces",
+      "sign_index_0based": 11,
+      "degree_in_sign": 20.554819745283282,
+      "dignity": "Neutral",
+      "whole_sign_house": 2,
+      "nakshatra": "Revati",
+      "pada": 2,
+      "nakshatra_lord": "Mercury",
+      "separation_from_sun_deg": 162.18975590221612
+    },
+    "Ketu": {
+      "longitude_deg": 170.55481974528334,
+      "latitude_deg": -0.0,
+      "speed_deg_per_day": -0.05299198107742989,
+      "retrograde": true,
+      "sign": "Virgo",
+      "sign_index_0based": 5,
+      "degree_in_sign": 20.55481974528334,
+      "dignity": "Neutral",
+      "whole_sign_house": 8,
+      "nakshatra": "Hasta",
+      "pada": 4,
+      "nakshatra_lord": "Moon",
+      "separation_from_sun_deg": 17.810244097783965
+    }
+  },
+  "house_lords_whole_sign": [
+    {
+      "house": 1,
+      "sign": "Aquarius",
+      "lord": "Saturn",
+      "lord_sign": "Cancer",
+      "lord_house": 6,
+      "occupants": []
+    },
+    {
+      "house": 2,
+      "sign": "Pisces",
+      "lord": "Jupiter",
+      "lord_sign": "Virgo",
+      "lord_house": 8,
+      "occupants": [
+        "Moon",
+        "Rahu"
+      ]
+    },
+    {
+      "house": 3,
+      "sign": "Aries",
+      "lord": "Mars",
+      "lord_sign": "Aries",
+      "lord_house": 3,
+      "occupants": [
+        "Mars"
+      ]
+    },
+    {
+      "house": 4,
+      "sign": "Taurus",
+      "lord": "Venus",
+      "lord_sign": "Libra",
+      "lord_house": 9,
+      "occupants": []
+    },
+    {
+      "house": 5,
+      "sign": "Gemini",
+      "lord": "Mercury",
+      "lord_sign": "Virgo",
+      "lord_house": 8,
+      "occupants": []
+    },
+    {
+      "house": 6,
+      "sign": "Cancer",
+      "lord": "Moon",
+      "lord_sign": "Pisces",
+      "lord_house": 2,
+      "occupants": [
+        "Saturn"
+      ]
+    },
+    {
+      "house": 7,
+      "sign": "Leo",
+      "lord": "Sun",
+      "lord_sign": "Virgo",
+      "lord_house": 8,
+      "occupants": []
+    },
+    {
+      "house": 8,
+      "sign": "Virgo",
+      "lord": "Mercury",
+      "lord_sign": "Virgo",
+      "lord_house": 8,
+      "occupants": [
+        "Sun",
+        "Mercury",
+        "Jupiter",
+        "Ketu"
+      ]
+    },
+    {
+      "house": 9,
+      "sign": "Libra",
+      "lord": "Venus",
+      "lord_sign": "Libra",
+      "lord_house": 9,
+      "occupants": [
+        "Venus"
+      ]
+    },
+    {
+      "house": 10,
+      "sign": "Scorpio",
+      "lord": "Mars",
+      "lord_sign": "Aries",
+      "lord_house": 3,
+      "occupants": []
+    },
+    {
+      "house": 11,
+      "sign": "Sagittarius",
+      "lord": "Jupiter",
+      "lord_sign": "Virgo",
+      "lord_house": 8,
+      "occupants": []
+    },
+    {
+      "house": 12,
+      "sign": "Capricorn",
+      "lord": "Saturn",
+      "lord_sign": "Cancer",
+      "lord_house": 6,
+      "occupants": []
+    }
+  ],
+  "conjunctions_same_sign": [
+    [
+      "Moon",
+      "Rahu"
+    ],
+    [
+      "Sun",
+      "Mercury",
+      "Jupiter",
+      "Ketu"
+    ]
+  ],
+  "graha_drishti_seven_planets_nodes_do_not_aspect": [
+    "Jupiter aspects Moon",
+    "Mars aspects Saturn",
+    "Mars aspects Venus",
+    "Mercury aspects Moon",
+    "Moon aspects Jupiter",
+    "Moon aspects Mercury",
+    "Moon aspects Sun",
+    "Saturn aspects Jupiter",
+    "Saturn aspects Mars",
+    "Saturn aspects Mercury",
+    "Saturn aspects Sun",
+    "Sun aspects Moon",
+    "Venus aspects Mars"
+  ],
+  "divisional_charts": {
+    "D1": {
+      "ascendant": {
+        "sign": "Aquarius",
+        "degree_in_sign": 16.879724139527355,
+        "longitude_in_varga_deg": 316.87972413952735
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 2.7445756474993743,
+          "whole_sign_house": 8
+        },
+        "Moon": {
+          "sign": "Pisces",
+          "degree_in_sign": 22.318214066693656,
+          "whole_sign_house": 2
+        },
+        "Mars": {
+          "sign": "Aries",
+          "degree_in_sign": 28.346894825286444,
+          "whole_sign_house": 3
+        },
+        "Mercury": {
+          "sign": "Virgo",
+          "degree_in_sign": 3.9527802951800766,
+          "whole_sign_house": 8
+        },
+        "Jupiter": {
+          "sign": "Virgo",
+          "degree_in_sign": 28.24921551097478,
+          "whole_sign_house": 8
+        },
+        "Venus": {
+          "sign": "Libra",
+          "degree_in_sign": 15.132616386947177,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Cancer",
+          "degree_in_sign": 13.912409460747696,
+          "whole_sign_house": 6
+        },
+        "Rahu": {
+          "sign": "Pisces",
+          "degree_in_sign": 20.554819745283282,
+          "whole_sign_house": 2
+        },
+        "Ketu": {
+          "sign": "Virgo",
+          "degree_in_sign": 20.55481974528334,
+          "whole_sign_house": 8
+        }
+      }
+    },
+    "D2": {
+      "ascendant": {
+        "sign": "Cancer",
+        "degree_in_sign": 3.759448279054709,
+        "longitude_in_varga_deg": 93.75944827905471
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Cancer",
+          "degree_in_sign": 5.489151294998749,
+          "whole_sign_house": 1
+        },
+        "Moon": {
+          "sign": "Leo",
+          "degree_in_sign": 14.636428133387312,
+          "whole_sign_house": 2
+        },
+        "Mars": {
+          "sign": "Cancer",
+          "degree_in_sign": 26.69378965057289,
+          "whole_sign_house": 1
+        },
+        "Mercury": {
+          "sign": "Cancer",
+          "degree_in_sign": 7.905560590360153,
+          "whole_sign_house": 1
+        },
+        "Jupiter": {
+          "sign": "Leo",
+          "degree_in_sign": 26.498431021949557,
+          "whole_sign_house": 2
+        },
+        "Venus": {
+          "sign": "Cancer",
+          "degree_in_sign": 0.26523277389435407,
+          "whole_sign_house": 1
+        },
+        "Saturn": {
+          "sign": "Cancer",
+          "degree_in_sign": 27.824818921495392,
+          "whole_sign_house": 1
+        },
+        "Rahu": {
+          "sign": "Leo",
+          "degree_in_sign": 11.109639490566565,
+          "whole_sign_house": 2
+        },
+        "Ketu": {
+          "sign": "Leo",
+          "degree_in_sign": 11.109639490566678,
+          "whole_sign_house": 2
+        }
+      }
+    },
+    "D3": {
+      "ascendant": {
+        "sign": "Gemini",
+        "degree_in_sign": 20.639172418582064,
+        "longitude_in_varga_deg": 80.63917241858206
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 8.233726942498123,
+          "whole_sign_house": 4
+        },
+        "Moon": {
+          "sign": "Scorpio",
+          "degree_in_sign": 6.9546422000809685,
+          "whole_sign_house": 6
+        },
+        "Mars": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 25.040684475859337,
+          "whole_sign_house": 7
+        },
+        "Mercury": {
+          "sign": "Virgo",
+          "degree_in_sign": 11.85834088554023,
+          "whole_sign_house": 4
+        },
+        "Jupiter": {
+          "sign": "Taurus",
+          "degree_in_sign": 24.747646532924335,
+          "whole_sign_house": 12
+        },
+        "Venus": {
+          "sign": "Aquarius",
+          "degree_in_sign": 15.397849160841531,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Scorpio",
+          "degree_in_sign": 11.737228382243089,
+          "whole_sign_house": 6
+        },
+        "Rahu": {
+          "sign": "Scorpio",
+          "degree_in_sign": 1.6644592358498471,
+          "whole_sign_house": 6
+        },
+        "Ketu": {
+          "sign": "Taurus",
+          "degree_in_sign": 1.6644592358500176,
+          "whole_sign_house": 12
+        }
+      }
+    },
+    "D4": {
+      "ascendant": {
+        "sign": "Leo",
+        "degree_in_sign": 7.518896558109418,
+        "longitude_in_varga_deg": 127.51889655810942
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 10.978302589997497,
+          "whole_sign_house": 2
+        },
+        "Moon": {
+          "sign": "Virgo",
+          "degree_in_sign": 29.272856266774625,
+          "whole_sign_house": 2
+        },
+        "Mars": {
+          "sign": "Capricorn",
+          "degree_in_sign": 23.387579301145777,
+          "whole_sign_house": 6
+        },
+        "Mercury": {
+          "sign": "Virgo",
+          "degree_in_sign": 15.811121180720306,
+          "whole_sign_house": 2
+        },
+        "Jupiter": {
+          "sign": "Gemini",
+          "degree_in_sign": 22.996862043899114,
+          "whole_sign_house": 11
+        },
+        "Venus": {
+          "sign": "Aries",
+          "degree_in_sign": 0.5304655477887081,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Libra",
+          "degree_in_sign": 25.649637842990785,
+          "whole_sign_house": 3
+        },
+        "Rahu": {
+          "sign": "Virgo",
+          "degree_in_sign": 22.21927898113313,
+          "whole_sign_house": 2
+        },
+        "Ketu": {
+          "sign": "Pisces",
+          "degree_in_sign": 22.219278981133357,
+          "whole_sign_house": 8
+        }
+      }
+    },
+    "D7": {
+      "ascendant": {
+        "sign": "Taurus",
+        "degree_in_sign": 28.15806897669148,
+        "longitude_in_varga_deg": 58.15806897669148
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Pisces",
+          "degree_in_sign": 19.21202953249562,
+          "whole_sign_house": 11
+        },
+        "Moon": {
+          "sign": "Aquarius",
+          "degree_in_sign": 6.227498466855593,
+          "whole_sign_house": 10
+        },
+        "Mars": {
+          "sign": "Libra",
+          "degree_in_sign": 18.4282637770051,
+          "whole_sign_house": 6
+        },
+        "Mercury": {
+          "sign": "Pisces",
+          "degree_in_sign": 27.669462066260536,
+          "whole_sign_house": 11
+        },
+        "Jupiter": {
+          "sign": "Virgo",
+          "degree_in_sign": 17.74450857682345,
+          "whole_sign_house": 5
+        },
+        "Venus": {
+          "sign": "Capricorn",
+          "degree_in_sign": 15.92831470863024,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Aries",
+          "degree_in_sign": 7.386866225233874,
+          "whole_sign_house": 12
+        },
+        "Rahu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 23.883738216982977,
+          "whole_sign_house": 9
+        },
+        "Ketu": {
+          "sign": "Cancer",
+          "degree_in_sign": 23.883738216983375,
+          "whole_sign_house": 3
+        }
+      }
+    },
+    "D9": {
+      "ascendant": {
+        "sign": "Pisces",
+        "degree_in_sign": 1.9175172557461906,
+        "longitude_in_varga_deg": 331.9175172557462
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Capricorn",
+          "degree_in_sign": 24.70118082749437,
+          "whole_sign_house": 11
+        },
+        "Moon": {
+          "sign": "Capricorn",
+          "degree_in_sign": 20.863926600242905,
+          "whole_sign_house": 11
+        },
+        "Mars": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 15.12205342757801,
+          "whole_sign_house": 10
+        },
+        "Mercury": {
+          "sign": "Aquarius",
+          "degree_in_sign": 5.575022656620689,
+          "whole_sign_house": 12
+        },
+        "Jupiter": {
+          "sign": "Virgo",
+          "degree_in_sign": 14.242939598773006,
+          "whole_sign_house": 7
+        },
+        "Venus": {
+          "sign": "Aquarius",
+          "degree_in_sign": 16.193547482524593,
+          "whole_sign_house": 12
+        },
+        "Saturn": {
+          "sign": "Scorpio",
+          "degree_in_sign": 5.211685146729266,
+          "whole_sign_house": 9
+        },
+        "Rahu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 4.993377707549541,
+          "whole_sign_house": 11
+        },
+        "Ketu": {
+          "sign": "Cancer",
+          "degree_in_sign": 4.993377707550053,
+          "whole_sign_house": 5
+        }
+      }
+    },
+    "D10": {
+      "ascendant": {
+        "sign": "Cancer",
+        "degree_in_sign": 18.797241395273545,
+        "longitude_in_varga_deg": 108.79724139527355
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Taurus",
+          "degree_in_sign": 27.445756474993743,
+          "whole_sign_house": 11
+        },
+        "Moon": {
+          "sign": "Gemini",
+          "degree_in_sign": 13.182140666936562,
+          "whole_sign_house": 12
+        },
+        "Mars": {
+          "sign": "Capricorn",
+          "degree_in_sign": 13.468948252864436,
+          "whole_sign_house": 7
+        },
+        "Mercury": {
+          "sign": "Gemini",
+          "degree_in_sign": 9.527802951800766,
+          "whole_sign_house": 12
+        },
+        "Jupiter": {
+          "sign": "Aquarius",
+          "degree_in_sign": 12.492155109747785,
+          "whole_sign_house": 8
+        },
+        "Venus": {
+          "sign": "Pisces",
+          "degree_in_sign": 1.3261638694717703,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Cancer",
+          "degree_in_sign": 19.124094607476962,
+          "whole_sign_house": 1
+        },
+        "Rahu": {
+          "sign": "Taurus",
+          "degree_in_sign": 25.548197452832824,
+          "whole_sign_house": 11
+        },
+        "Ketu": {
+          "sign": "Scorpio",
+          "degree_in_sign": 25.548197452833392,
+          "whole_sign_house": 5
+        }
+      }
+    },
+    "D12": {
+      "ascendant": {
+        "sign": "Leo",
+        "degree_in_sign": 22.556689674328254,
+        "longitude_in_varga_deg": 142.55668967432825
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Libra",
+          "degree_in_sign": 2.934907769992492,
+          "whole_sign_house": 3
+        },
+        "Moon": {
+          "sign": "Scorpio",
+          "degree_in_sign": 27.818568800323874,
+          "whole_sign_house": 4
+        },
+        "Mars": {
+          "sign": "Pisces",
+          "degree_in_sign": 10.162737903437346,
+          "whole_sign_house": 8
+        },
+        "Mercury": {
+          "sign": "Libra",
+          "degree_in_sign": 17.43336354216092,
+          "whole_sign_house": 3
+        },
+        "Jupiter": {
+          "sign": "Leo",
+          "degree_in_sign": 8.990586131697341,
+          "whole_sign_house": 1
+        },
+        "Venus": {
+          "sign": "Aries",
+          "degree_in_sign": 1.5913966433661244,
+          "whole_sign_house": 9
+        },
+        "Saturn": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 16.948913528972355,
+          "whole_sign_house": 5
+        },
+        "Rahu": {
+          "sign": "Scorpio",
+          "degree_in_sign": 6.6578369433993885,
+          "whole_sign_house": 4
+        },
+        "Ketu": {
+          "sign": "Taurus",
+          "degree_in_sign": 6.657836943400071,
+          "whole_sign_house": 10
+        }
+      }
+    },
+    "D16": {
+      "ascendant": {
+        "sign": "Taurus",
+        "degree_in_sign": 0.07558623243767215,
+        "longitude_in_varga_deg": 30.075586232437672
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Capricorn",
+          "degree_in_sign": 13.91321035998999,
+          "whole_sign_house": 9
+        },
+        "Moon": {
+          "sign": "Scorpio",
+          "degree_in_sign": 27.0914250670985,
+          "whole_sign_house": 7
+        },
+        "Mars": {
+          "sign": "Cancer",
+          "degree_in_sign": 3.5503172045831093,
+          "whole_sign_house": 3
+        },
+        "Mercury": {
+          "sign": "Aquarius",
+          "degree_in_sign": 3.244484722881225,
+          "whole_sign_house": 10
+        },
+        "Jupiter": {
+          "sign": "Pisces",
+          "degree_in_sign": 1.9874481755964553,
+          "whole_sign_house": 11
+        },
+        "Venus": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 2.1218621911548325,
+          "whole_sign_house": 8
+        },
+        "Saturn": {
+          "sign": "Scorpio",
+          "degree_in_sign": 12.59855137196314,
+          "whole_sign_house": 7
+        },
+        "Rahu": {
+          "sign": "Libra",
+          "degree_in_sign": 28.877115924532518,
+          "whole_sign_house": 6
+        },
+        "Ketu": {
+          "sign": "Libra",
+          "degree_in_sign": 28.877115924533427,
+          "whole_sign_house": 6
+        }
+      }
+    },
+    "D20": {
+      "ascendant": {
+        "sign": "Scorpio",
+        "degree_in_sign": 7.59448279054709,
+        "longitude_in_varga_deg": 217.5944827905471
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 24.891512949987487,
+          "whole_sign_house": 11
+        },
+        "Moon": {
+          "sign": "Libra",
+          "degree_in_sign": 26.364281333873123,
+          "whole_sign_house": 12
+        },
+        "Mars": {
+          "sign": "Libra",
+          "degree_in_sign": 26.937896505728872,
+          "whole_sign_house": 12
+        },
+        "Mercury": {
+          "sign": "Libra",
+          "degree_in_sign": 19.05560590360153,
+          "whole_sign_house": 12
+        },
+        "Jupiter": {
+          "sign": "Aquarius",
+          "degree_in_sign": 24.98431021949557,
+          "whole_sign_house": 4
+        },
+        "Venus": {
+          "sign": "Aquarius",
+          "degree_in_sign": 2.6523277389435407,
+          "whole_sign_house": 4
+        },
+        "Saturn": {
+          "sign": "Capricorn",
+          "degree_in_sign": 8.248189214953925,
+          "whole_sign_house": 3
+        },
+        "Rahu": {
+          "sign": "Virgo",
+          "degree_in_sign": 21.096394905665647,
+          "whole_sign_house": 11
+        },
+        "Ketu": {
+          "sign": "Virgo",
+          "degree_in_sign": 21.096394905666784,
+          "whole_sign_house": 11
+        }
+      }
+    },
+    "D24": {
+      "ascendant": {
+        "sign": "Virgo",
+        "degree_in_sign": 15.113379348656508,
+        "longitude_in_varga_deg": 165.1133793486565
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 5.869815539984984,
+          "whole_sign_house": 1
+        },
+        "Moon": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 25.637137600647748,
+          "whole_sign_house": 4
+        },
+        "Mars": {
+          "sign": "Gemini",
+          "degree_in_sign": 20.325475806874692,
+          "whole_sign_house": 10
+        },
+        "Mercury": {
+          "sign": "Libra",
+          "degree_in_sign": 4.8667270843218375,
+          "whole_sign_house": 2
+        },
+        "Jupiter": {
+          "sign": "Taurus",
+          "degree_in_sign": 17.981172263394683,
+          "whole_sign_house": 9
+        },
+        "Venus": {
+          "sign": "Leo",
+          "degree_in_sign": 3.182793286732249,
+          "whole_sign_house": 12
+        },
+        "Saturn": {
+          "sign": "Gemini",
+          "degree_in_sign": 3.89782705794471,
+          "whole_sign_house": 10
+        },
+        "Rahu": {
+          "sign": "Scorpio",
+          "degree_in_sign": 13.315673886798777,
+          "whole_sign_house": 3
+        },
+        "Ketu": {
+          "sign": "Scorpio",
+          "degree_in_sign": 13.315673886800141,
+          "whole_sign_house": 3
+        }
+      }
+    },
+    "D27": {
+      "ascendant": {
+        "sign": "Capricorn",
+        "degree_in_sign": 5.752551767238572,
+        "longitude_in_varga_deg": 275.7525517672386
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 14.103542482483107,
+          "whole_sign_house": 9
+        },
+        "Moon": {
+          "sign": "Virgo",
+          "degree_in_sign": 2.591779800728773,
+          "whole_sign_house": 9
+        },
+        "Mars": {
+          "sign": "Taurus",
+          "degree_in_sign": 15.366160282733972,
+          "whole_sign_house": 5
+        },
+        "Mercury": {
+          "sign": "Libra",
+          "degree_in_sign": 16.725067969862067,
+          "whole_sign_house": 10
+        },
+        "Jupiter": {
+          "sign": "Leo",
+          "degree_in_sign": 12.728818796319047,
+          "whole_sign_house": 8
+        },
+        "Venus": {
+          "sign": "Scorpio",
+          "degree_in_sign": 18.58064244757378,
+          "whole_sign_house": 11
+        },
+        "Saturn": {
+          "sign": "Capricorn",
+          "degree_in_sign": 15.635055440187784,
+          "whole_sign_house": 1
+        },
+        "Rahu": {
+          "sign": "Cancer",
+          "degree_in_sign": 14.980133122648567,
+          "whole_sign_house": 7
+        },
+        "Ketu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 14.980133122650159,
+          "whole_sign_house": 1
+        }
+      }
+    },
+    "D30": {
+      "ascendant": {
+        "sign": "Sagittarius",
+        "degree_in_sign": 0.0,
+        "longitude_in_varga_deg": 240.0
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Taurus",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 6
+        },
+        "Moon": {
+          "sign": "Capricorn",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 2
+        },
+        "Mars": {
+          "sign": "Libra",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 11
+        },
+        "Mercury": {
+          "sign": "Taurus",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 6
+        },
+        "Jupiter": {
+          "sign": "Scorpio",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 12
+        },
+        "Venus": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 1
+        },
+        "Saturn": {
+          "sign": "Pisces",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 4
+        },
+        "Rahu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 2
+        },
+        "Ketu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 0.0,
+          "whole_sign_house": 2
+        }
+      }
+    },
+    "D40": {
+      "ascendant": {
+        "sign": "Aquarius",
+        "degree_in_sign": 15.18896558109418,
+        "longitude_in_varga_deg": 315.1889655810942
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Capricorn",
+          "degree_in_sign": 19.783025899974973,
+          "whole_sign_house": 12
+        },
+        "Moon": {
+          "sign": "Pisces",
+          "degree_in_sign": 22.728562667746246,
+          "whole_sign_house": 2
+        },
+        "Mars": {
+          "sign": "Taurus",
+          "degree_in_sign": 23.875793011457745,
+          "whole_sign_house": 4
+        },
+        "Mercury": {
+          "sign": "Pisces",
+          "degree_in_sign": 8.111211807203063,
+          "whole_sign_house": 2
+        },
+        "Jupiter": {
+          "sign": "Scorpio",
+          "degree_in_sign": 19.968620438991138,
+          "whole_sign_house": 10
+        },
+        "Venus": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 5.304655477887081,
+          "whole_sign_house": 11
+        },
+        "Saturn": {
+          "sign": "Aries",
+          "degree_in_sign": 16.49637842990785,
+          "whole_sign_house": 3
+        },
+        "Rahu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 12.192789811331295,
+          "whole_sign_house": 12
+        },
+        "Ketu": {
+          "sign": "Capricorn",
+          "degree_in_sign": 12.192789811333569,
+          "whole_sign_house": 12
+        }
+      }
+    },
+    "D45": {
+      "ascendant": {
+        "sign": "Virgo",
+        "degree_in_sign": 9.587586278730896,
+        "longitude_in_varga_deg": 159.5875862787309
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Aries",
+          "degree_in_sign": 3.5059041374718447,
+          "whole_sign_house": 8
+        },
+        "Moon": {
+          "sign": "Virgo",
+          "degree_in_sign": 14.31963300121447,
+          "whole_sign_house": 1
+        },
+        "Mars": {
+          "sign": "Libra",
+          "degree_in_sign": 15.610267137890105,
+          "whole_sign_house": 2
+        },
+        "Mercury": {
+          "sign": "Taurus",
+          "degree_in_sign": 27.875113283103445,
+          "whole_sign_house": 9
+        },
+        "Jupiter": {
+          "sign": "Gemini",
+          "degree_in_sign": 11.214697993865002,
+          "whole_sign_house": 10
+        },
+        "Venus": {
+          "sign": "Aquarius",
+          "degree_in_sign": 20.96773741262291,
+          "whole_sign_house": 6
+        },
+        "Saturn": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 26.058425733646345,
+          "whole_sign_house": 4
+        },
+        "Rahu": {
+          "sign": "Gemini",
+          "degree_in_sign": 24.966888537747764,
+          "whole_sign_house": 10
+        },
+        "Ketu": {
+          "sign": "Gemini",
+          "degree_in_sign": 24.966888537750265,
+          "whole_sign_house": 10
+        }
+      }
+    },
+    "D60": {
+      "ascendant": {
+        "sign": "Capricorn",
+        "degree_in_sign": 22.78344837163968,
+        "longitude_in_varga_deg": 292.7834483716397
+      },
+      "planets": {
+        "Sun": {
+          "sign": "Virgo",
+          "degree_in_sign": 14.674538849962119,
+          "whole_sign_house": 9
+        },
+        "Moon": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 19.092844001617777,
+          "whole_sign_house": 12
+        },
+        "Mars": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 20.81368951718673,
+          "whole_sign_house": 12
+        },
+        "Mercury": {
+          "sign": "Scorpio",
+          "degree_in_sign": 27.166817710804025,
+          "whole_sign_house": 11
+        },
+        "Jupiter": {
+          "sign": "Sagittarius",
+          "degree_in_sign": 14.952930658486366,
+          "whole_sign_house": 12
+        },
+        "Venus": {
+          "sign": "Libra",
+          "degree_in_sign": 7.956983216830849,
+          "whole_sign_house": 10
+        },
+        "Saturn": {
+          "sign": "Cancer",
+          "degree_in_sign": 24.74456764486149,
+          "whole_sign_house": 7
+        },
+        "Rahu": {
+          "sign": "Virgo",
+          "degree_in_sign": 3.2891847169958055,
+          "whole_sign_house": 9
+        },
+        "Ketu": {
+          "sign": "Virgo",
+          "degree_in_sign": 3.2891847169994435,
+          "whole_sign_house": 9
+        }
+      }
+    }
+  },
+  "jaimini": {
+    "chara_karakas_7": {
+      "Atmakaraka": "Mars",
+      "Amatyakaraka": "Jupiter",
+      "Bhratrikaraka": "Moon",
+      "Matrikaraka": "Venus",
+      "Putrakaraka": "Saturn",
+      "Gnatikaraka": "Mercury",
+      "Darakaraka": "Sun"
+    },
+    "chara_karakas_8": {
+      "Atmakaraka": "Mars",
+      "Amatyakaraka": "Jupiter",
+      "Bhratrikaraka": "Moon",
+      "Matrikaraka": "Venus",
+      "Pitrikaraka": "Saturn",
+      "Putrakaraka": "Rahu",
+      "Gnatikaraka": "Mercury",
+      "Darakaraka": "Sun"
+    },
+    "ranked_7": [
+      {
+        "role": "Atmakaraka",
+        "planet": "Mars",
+        "degree_in_sign": 28.346894825286444,
+        "effective_degree": 28.346894825286444
+      },
+      {
+        "role": "Amatyakaraka",
+        "planet": "Jupiter",
+        "degree_in_sign": 28.24921551097478,
+        "effective_degree": 28.24921551097478
+      },
+      {
+        "role": "Bhratrikaraka",
+        "planet": "Moon",
+        "degree_in_sign": 22.318214066693656,
+        "effective_degree": 22.318214066693656
+      },
+      {
+        "role": "Matrikaraka",
+        "planet": "Venus",
+        "degree_in_sign": 15.132616386947177,
+        "effective_degree": 15.132616386947177
+      },
+      {
+        "role": "Putrakaraka",
+        "planet": "Saturn",
+        "degree_in_sign": 13.912409460747696,
+        "effective_degree": 13.912409460747696
+      },
+      {
+        "role": "Gnatikaraka",
+        "planet": "Mercury",
+        "degree_in_sign": 3.9527802951800766,
+        "effective_degree": 3.9527802951800766
+      },
+      {
+        "role": "Darakaraka",
+        "planet": "Sun",
+        "degree_in_sign": 2.7445756474993743,
+        "effective_degree": 2.7445756474993743
+      }
+    ],
+    "ranked_8": [
+      {
+        "role": "Atmakaraka",
+        "planet": "Mars",
+        "degree_in_sign": 28.346894825286444,
+        "effective_degree": 28.346894825286444
+      },
+      {
+        "role": "Amatyakaraka",
+        "planet": "Jupiter",
+        "degree_in_sign": 28.24921551097478,
+        "effective_degree": 28.24921551097478
+      },
+      {
+        "role": "Bhratrikaraka",
+        "planet": "Moon",
+        "degree_in_sign": 22.318214066693656,
+        "effective_degree": 22.318214066693656
+      },
+      {
+        "role": "Matrikaraka",
+        "planet": "Venus",
+        "degree_in_sign": 15.132616386947177,
+        "effective_degree": 15.132616386947177
+      },
+      {
+        "role": "Pitrikaraka",
+        "planet": "Saturn",
+        "degree_in_sign": 13.912409460747696,
+        "effective_degree": 13.912409460747696
+      },
+      {
+        "role": "Putrakaraka",
+        "planet": "Rahu",
+        "degree_in_sign": 20.554819745283282,
+        "effective_degree": 9.445180254716718
+      },
+      {
+        "role": "Gnatikaraka",
+        "planet": "Mercury",
+        "degree_in_sign": 3.9527802951800766,
+        "effective_degree": 3.9527802951800766
+      },
+      {
+        "role": "Darakaraka",
+        "planet": "Sun",
+        "degree_in_sign": 2.7445756474993743,
+        "effective_degree": 2.7445756474993743
+      }
+    ],
+    "karakamsha_7": "Sagittarius",
+    "karakamsha_8": "Sagittarius",
+    "swamsha_definition": "Swamsha is recorded as the navamsha sign of the Atmakaraka, the same sign as Karakamsha. Navamsha lagna is stored separately and is not labelled Swamsha.",
+    "swamsha_7": "Sagittarius",
+    "swamsha_8": "Sagittarius",
+    "navamsha_lagna": "Pisces",
+    "arudha_longitudes_deg": {
+      "AL": 256.87972413952735,
+      "A2": 256.87972413952735,
+      "A3": 286.87972413952735,
+      "A4": 346.87972413952735,
+      "A5": 166.87972413952735,
+      "A6": 226.87972413952735,
+      "A7": 196.87972413952735,
+      "A8": 76.87972413952735,
+      "A9": 106.87972413952735,
+      "A10": 166.87972413952735,
+      "A11": 346.87972413952735,
+      "A12": 196.87972413952735,
+      "UL": 196.87972413952735
+    },
+    "arudha_signs": {
+      "AL": "Sagittarius",
+      "A2": "Sagittarius",
+      "A3": "Capricorn",
+      "A4": "Pisces",
+      "A5": "Virgo",
+      "A6": "Scorpio",
+      "A7": "Libra",
+      "A8": "Gemini",
+      "A9": "Cancer",
+      "A10": "Virgo",
+      "A11": "Pisces",
+      "A12": "Libra",
+      "UL": "Libra"
+    },
+    "arudha_lord_rule": "Repository all_arudhas uses the single sign lord: Mars for Scorpio, Saturn for Aquarius. Rahu and Ketu are not co-lords in this calculation."
+  }
+}

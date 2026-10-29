@@ -1,0 +1,482 @@
+[
+  {
+    "time_local_ist": "16:30:00",
+    "file": "full_chart_snapshots/snapshot_16_30_00.json",
+    "kind": "endpoint_or_focus"
+  },
+  {
+    "time_local_ist": "16:30:18",
+    "file": "full_chart_snapshots/snapshot_16_30_18.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:30:52",
+    "file": "full_chart_snapshots/snapshot_16_30_52.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:32:36",
+    "file": "full_chart_snapshots/snapshot_16_32_36.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:33:28",
+    "file": "full_chart_snapshots/snapshot_16_33_28.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:34:19",
+    "file": "full_chart_snapshots/snapshot_16_34_19.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:34:45",
+    "file": "full_chart_snapshots/snapshot_16_34_45.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:34:53",
+    "file": "full_chart_snapshots/snapshot_16_34_53.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:36:02",
+    "file": "full_chart_snapshots/snapshot_16_36_02.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:36:25",
+    "file": "full_chart_snapshots/snapshot_16_36_25.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:36:53",
+    "file": "full_chart_snapshots/snapshot_16_36_53.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:37:11",
+    "file": "full_chart_snapshots/snapshot_16_37_11.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:37:27",
+    "file": "full_chart_snapshots/snapshot_16_37_27.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:37:30",
+    "file": "full_chart_snapshots/snapshot_16_37_30.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:37:45",
+    "file": "full_chart_snapshots/snapshot_16_37_45.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:38:36",
+    "file": "full_chart_snapshots/snapshot_16_38_36.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:39:27",
+    "file": "full_chart_snapshots/snapshot_16_39_27.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:40:12",
+    "file": "full_chart_snapshots/snapshot_16_40_12.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:41:09",
+    "file": "full_chart_snapshots/snapshot_16_41_09.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:41:43",
+    "file": "full_chart_snapshots/snapshot_16_41_43.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:42:51",
+    "file": "full_chart_snapshots/snapshot_16_42_51.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:43:42",
+    "file": "full_chart_snapshots/snapshot_16_43_42.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:43:59",
+    "file": "full_chart_snapshots/snapshot_16_43_59.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:44:32",
+    "file": "full_chart_snapshots/snapshot_16_44_32.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:45:23",
+    "file": "full_chart_snapshots/snapshot_16_45_23.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:46:14",
+    "file": "full_chart_snapshots/snapshot_16_46_14.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:47:29",
+    "file": "full_chart_snapshots/snapshot_16_47_29.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:47:43",
+    "file": "full_chart_snapshots/snapshot_16_47_43.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:47:55",
+    "file": "full_chart_snapshots/snapshot_16_47_55.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:48:28",
+    "file": "full_chart_snapshots/snapshot_16_48_28.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:48:45",
+    "file": "full_chart_snapshots/snapshot_16_48_45.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:49:35",
+    "file": "full_chart_snapshots/snapshot_16_49_35.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:50:42",
+    "file": "full_chart_snapshots/snapshot_16_50_42.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:51:16",
+    "file": "full_chart_snapshots/snapshot_16_51_16.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:51:27",
+    "file": "full_chart_snapshots/snapshot_16_51_27.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:51:59",
+    "file": "full_chart_snapshots/snapshot_16_51_59.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:52:56",
+    "file": "full_chart_snapshots/snapshot_16_52_56.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:53:46",
+    "file": "full_chart_snapshots/snapshot_16_53_46.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:54:36",
+    "file": "full_chart_snapshots/snapshot_16_54_36.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:55:09",
+    "file": "full_chart_snapshots/snapshot_16_55_09.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:56:16",
+    "file": "full_chart_snapshots/snapshot_16_56_16.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:57:22",
+    "file": "full_chart_snapshots/snapshot_16_57_22.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:57:55",
+    "file": "full_chart_snapshots/snapshot_16_57_55.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:58:45",
+    "file": "full_chart_snapshots/snapshot_16_58_45.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:58:50",
+    "file": "full_chart_snapshots/snapshot_16_58_50.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:59:34",
+    "file": "full_chart_snapshots/snapshot_16_59_34.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "16:59:59",
+    "file": "full_chart_snapshots/snapshot_16_59_59.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:00:00",
+    "file": "full_chart_snapshots/snapshot_17_00_00.json",
+    "kind": "endpoint_or_focus"
+  },
+  {
+    "time_local_ist": "17:01:13",
+    "file": "full_chart_snapshots/snapshot_17_01_13.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:01:46",
+    "file": "full_chart_snapshots/snapshot_17_01_46.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:02:03",
+    "file": "full_chart_snapshots/snapshot_17_02_03.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:02:29",
+    "file": "full_chart_snapshots/snapshot_17_02_29.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:02:30",
+    "file": "full_chart_snapshots/snapshot_17_02_30.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:02:52",
+    "file": "full_chart_snapshots/snapshot_17_02_52.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:03:41",
+    "file": "full_chart_snapshots/snapshot_17_03_41.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:03:58",
+    "file": "full_chart_snapshots/snapshot_17_03_58.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:04:30",
+    "file": "full_chart_snapshots/snapshot_17_04_30.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:06:09",
+    "file": "full_chart_snapshots/snapshot_17_06_09.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:07:46",
+    "file": "full_chart_snapshots/snapshot_17_07_46.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:08:19",
+    "file": "full_chart_snapshots/snapshot_17_08_19.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:08:35",
+    "file": "full_chart_snapshots/snapshot_17_08_35.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:09:24",
+    "file": "full_chart_snapshots/snapshot_17_09_24.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:09:46",
+    "file": "full_chart_snapshots/snapshot_17_09_46.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:10:13",
+    "file": "full_chart_snapshots/snapshot_17_10_13.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:10:29",
+    "file": "full_chart_snapshots/snapshot_17_10_29.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:11:02",
+    "file": "full_chart_snapshots/snapshot_17_11_02.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:12:15",
+    "file": "full_chart_snapshots/snapshot_17_12_15.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:12:39",
+    "file": "full_chart_snapshots/snapshot_17_12_39.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:13:22",
+    "file": "full_chart_snapshots/snapshot_17_13_22.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:13:28",
+    "file": "full_chart_snapshots/snapshot_17_13_28.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:14:16",
+    "file": "full_chart_snapshots/snapshot_17_14_16.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:14:48",
+    "file": "full_chart_snapshots/snapshot_17_14_48.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:15:53",
+    "file": "full_chart_snapshots/snapshot_17_15_53.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:16:57",
+    "file": "full_chart_snapshots/snapshot_17_16_57.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:17:29",
+    "file": "full_chart_snapshots/snapshot_17_17_29.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:18:18",
+    "file": "full_chart_snapshots/snapshot_17_18_18.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:19:06",
+    "file": "full_chart_snapshots/snapshot_17_19_06.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:20:01",
+    "file": "full_chart_snapshots/snapshot_17_20_01.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:20:31",
+    "file": "full_chart_snapshots/snapshot_17_20_31.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:20:42",
+    "file": "full_chart_snapshots/snapshot_17_20_42.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:21:14",
+    "file": "full_chart_snapshots/snapshot_17_21_14.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:22:18",
+    "file": "full_chart_snapshots/snapshot_17_22_18.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:23:06",
+    "file": "full_chart_snapshots/snapshot_17_23_06.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:23:22",
+    "file": "full_chart_snapshots/snapshot_17_23_22.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:23:54",
+    "file": "full_chart_snapshots/snapshot_17_23_54.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:24:04",
+    "file": "full_chart_snapshots/snapshot_17_24_04.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:24:18",
+    "file": "full_chart_snapshots/snapshot_17_24_18.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:25:29",
+    "file": "full_chart_snapshots/snapshot_17_25_29.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:26:17",
+    "file": "full_chart_snapshots/snapshot_17_26_17.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:27:05",
+    "file": "full_chart_snapshots/snapshot_17_27_05.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:27:31",
+    "file": "full_chart_snapshots/snapshot_17_27_31.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:27:36",
+    "file": "full_chart_snapshots/snapshot_17_27_36.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:27:52",
+    "file": "full_chart_snapshots/snapshot_17_27_52.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:28:40",
+    "file": "full_chart_snapshots/snapshot_17_28_40.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:29:43",
+    "file": "full_chart_snapshots/snapshot_17_29_43.json",
+    "kind": "transition"
+  },
+  {
+    "time_local_ist": "17:30:00",
+    "file": "full_chart_snapshots/snapshot_17_30_00.json",
+    "kind": "endpoint_or_focus"
+  }
+]
