@@ -256,7 +256,7 @@ The five-fold table (natural friendship combined with temporary friendship) sets
   * **Moon (from 2nd Pisces):** Aspects **8th** (Virgo, 7th aspect).
   * **Venus (from 9th Libra):** Aspects **3rd** (Aries, 7th aspect).
   * **Mutual Planetary Aspects:** Sun–Moon, Moon–Mercury, Moon–Jupiter, Mars–Venus, Mars–Saturn.
-  * **Houses Receiving Zero Graha Drishti:** Houses **1, 5, 7, and 11** (all four are also unoccupied).
+  * **Houses Receiving Zero Graha Drishti:** Houses **1, 5, 7, and 11** (all four are empty of the nine grahas). Upagrahas and mathematical lagnas occupy them.
 * **Jaimini Rashi Drishti on Aquarius Lagna:** Fixed Aquarius receives *Rashi Drishti* from the three cardinal signs other than its neighbor Capricorn: **Aries (Mars), Cancer (Saturn), and Libra (Venus)**—the exact three planets positioned outside the Virgo–Pisces axis.
 
 ---
@@ -890,8 +890,8 @@ In Nadi astrology, trines (1, 5, 9) and oppositions (7) operate as direct links:
   1. **Passion / Vitality Link:** Mars opposite Venus (also mutual Parashari *graha drishti*).
   2. **Jeevatma Yoga:** Sun conjoined/trine Jupiter in Virgo (links soul/husband significator Sun with wisdom/counselor Jupiter).
   3. **Gajakesari Yoga (Nadi Opposition Form):** Moon opposite Jupiter across Pisces–Virgo.
-  4. **Guru-Chandala Yoga (Nadi Opposition Form):** Rahu opposite Jupiter across the same Pisces–Virgo axis (because Rahu sits $1.28^\circ$ from the Moon).
-* **Kaushika Nadi:** Points to the **12th sign from Venus**—which is the entire **Virgo 8th-house cluster**—as the karmic workshop requiring calm nervous pacing and pacification.
+  4. **Guru-Chandala Yoga (Nadi Opposition Form):** Rahu opposite Jupiter across the same Pisces–Virgo axis (because Rahu sits $1.28^\circ$ from the Moon). The combination assigns unconventional counsel: wisdom that arrives through the node.
+* **Kaushika Nadi:** Points to the **12th sign from Venus**—which is the entire **Virgo 8th-house cluster**—as relationship karma seated in the 8th, asking for *shanti* and calm nervous pacing.
 * **Agastya Nadi Hierarchy:** Ranks the **Sub-Lord above the Star Lord**. For the Moon (in Revati, Star Lord Mercury, KP Sub-Lord Sun), the operational hierarchy is Sun -> Mercury -> Moon, matching the KP Moon sub-lord chain.
 * **Dhruva Nadi:** Shows no tropical fixed-star conjunctions; places 17:11:11 IST in **D150 Index 143 (*Sangara*, Aquarius Lagna)** and **D300 Sagittarius Lagna**.
 
@@ -955,18 +955,22 @@ Libra (9th)        19  █████████▋            (#12 — Lowest
 
 * **Sudarshana Chakra Alignment:** The Virgo 4-planet cluster falls in the **8th house from the Lagna**, the **7th house from the Moon**, and the **1st house from the Sun**.
 * **Tripataki Chakra Vedha:**
-  * **Vedha on the Ascendant (Aquarius):** Cast by **Sun, Mercury, and Jupiter** along the Tripataki lines (even though their Parashari *graha drishti* does not hit the 1st house).
-  * **Vedha on the Moon (Pisces):** Cast by **Ketu**.
-* **Sapta-Shalaka & Nakshatra Vedha Table:**
+  * **Point counts:** Rahu $8$, Venus $7$, Sun $6$, Mercury $6$, Jupiter $6$, Saturn $4$, Mars $3$, Moon $2$, Ketu $2$.
+  * **Vedha on the Ascendant (Aquarius):** Cast by **Sun, Mercury, and Jupiter** along the Tripataki lines (even though their Parashari *graha drishti* does not hit the 1st house). The Virgo cluster strikes the body-point of this chakra.
+  * **Vedha on the Moon (Pisces):** Cast by **Ketu**. The 8th-house node strikes the mind-point of this chakra.
+* **Sarvatobhadra Nakshatra Vedha:** The seven-pin chakra on Revati records an empty obstruction list. The vedha that follows is Sarvatobhadra.
 
 | Body | Occupied Nakshatra | Across Vedha | Forward Vedha | Backward Vedha |
 | :--- | :--- | :--- | :--- | :--- |
 | **Sun & Mercury** | Uttara Phalguni | Purva Bhadrapada | Mula | Mrigashira |
-| **Moon (& Rahu)** | Revati | **Chitra (Jupiter!)** | Punarvasu | Uttara Ashadha |
-| **Mars** | Krittika | Anuradha | Magha | **Dhanishta (Ascendant!)** |
-| **Jupiter** | Chitra | **Revati (Moon & Rahu!)** | None | None |
+| **Moon (& Rahu)** | Revati | **Chitra (Jupiter)** | Punarvasu | Uttara Ashadha |
+| **Mars** | Krittika | Anuradha | Magha | **Dhanishta (Ascendant)** |
+| **Jupiter** | Chitra | **Revati (Moon & Rahu)** | Uttara Ashadha | Punarvasu |
+| **Venus** | Swati | Ashwini | Abhijit | **Pushya (Saturn)** |
+| **Saturn** | Pushya | Abhijit | **Swati (Venus)** | Ashwini |
+| **Ketu** | Hasta | Uttara Bhadrapada | Purva Ashadha | Ardra |
 
-*(Note: **Mars's backward vedha hits her rising star Dhanishta**, explaining why her Martian reflexes wire directly into her physical demeanor; **Jupiter and the Moon exchange across-vedha** between Chitra and Revati).*
+Mind and family (Revati) and counsel (Chitra) block each other when either star is transited. Fortune (Swati) and the body (Pushya) check each other. Mars's backward vedha strikes the rising star Dhanishta, so his heat reaches the physique directly. Sun and Mercury share empty target stars (Purva Bhadrapada, Mula, Mrigashira); the obstruction appears when a transit occupies one of those three. Ketu in Hasta vedhas Uttara Bhadrapada across, Purva Ashadha forward, and Ardra backward.
 
 ---
 
@@ -1210,3 +1214,245 @@ These do not judge the birth:
 | **2026 Calendar Festivals, Vrats, & Eclipses** | General panchang calendar events, not specific to her natal promise. |
 | **Vastu Plot Mathematics & Surya Siddhanta Sky Tables** | Architectural plot formulas and historical astronomical tables, not natal judgment. |
 | **Catalogue of 28 Shaiva Agamas, Yoga Upanishads, Rasa, Vastu, & Muhurta Titles** | Bibliographic scripture lists that do not judge the personal nativity. |
+
+---
+
+## 16. Nakshatra Channels, Degree Aspects, Secondary Periods, the Body Map, and Dana
+
+### 16.1 What the Star, the Animal, the Channel, and the Sign Add
+
+A placement is the planet, the sign's element and mode, the house it works through, and the nakshatra's symbol, yoni, gana, and nadi. The house readings and the thirty-five yogas already give the structural result. The column below is the star's own voice.
+
+| Body | Sign temper and house | Star mark | What that assigns |
+| :--- | :--- | :--- | :--- |
+| **Lagna** | Aquarius, fixed air, 1st, empty | Dhanishta Pada 3: drum, lion, Madhya nadi, Rakshasa, lord Mars | The body holds one posture. The drum is rhythm; the lion is a proud stance. The 1st is empty, so the physique speaks through Saturn in the 6th and through Mars, the star lord, in the 3rd. |
+| **Moon** | Pisces, dual water, Rashi 2nd / Bhava 3rd | Revati Pada 2: drum or fish, elephant, Antya nadi, Deva, lord Mercury, syllable *Do* | The mind finishes a cycle and keeps the herd. Elephant yoni and the fish give a long memory and a pull toward quiet water. In the 2nd she feeds speech and family; in the 3rd bhava she feeds skill and short movement. |
+| **Rahu** | Pisces, dual water, 2nd in both counts | The same Revati Pada 2 mark as the Moon | Desire and nourishment share one star. The 2nd-house result waits until that house is awakened. |
+| **Mars** | Aries, movable fire, own sign, Rashi 3rd / Bhava 4th, Atmakaraka | Krittika Pada 1: razor, sheep, Antya nadi, Rakshasa, Pushkara Navamsha | Movable fire in the hands. The razor cuts cleanly; the sheep guards the flock. Pushkara Navamsha keeps a reserve of vitality inside that heat. By bhava the same Mars works through the home. |
+| **Sun** | Virgo, dual earth, friend's sign, 8th in both counts, 7th lord | Uttara Phalguni Pada 2: the back of a bed, cow, Adi nadi, Manushya | Dual earth sorts the bond into household duty. The bed is partnership. Cow yoni provisions steadily. Adi nadi opens the channel inside the 8th, so the marriage lord works through joint resources and crisis-care. |
+| **Mercury** | Virgo, dual earth, exalted and combust, 5th and 8th lord in the 8th | Uttara Phalguni Pada 3: the same bed and cow, Adi nadi, Aquarius Navamsha | The household star, one pada on, turned toward a network. Exaltation gives the diagnostic mind. Combustion, the *Dukha* state, tires that mind under scrutiny. He shares the cow and the star with the Sun. |
+| **Jupiter** | Virgo, dual earth, Vargottama, Rashi 8th / Bhava 9th | Chitra Pada 2: pearl, tiger, Madhya nadi, Rakshasa | The pearl is crafted form. Tiger yoni strikes once and precisely. The degree is Vargottama. Pushkara Navamsha belongs to Mars alone. Whole-sign, counsel sits in the 8th; by cusp he joins Venus in the 9th. |
+| **Venus** | Libra, movable air, own sign, 9th | Swati Pada 3: coral, buffalo, Antya nadi, Deva | Movable air carries fortune. Coral and the wind-star give grace that travels. Buffalo yoni is patient and loyal to one field. Antya nadi brings the fruit at the close of the effort. |
+| **Saturn** | Cancer, movable water, 6th in both counts, 1st lord | Pushya Pada 4: flower, sheep, Madhya nadi, Deva | Movable water in the 6th is a body that chills and a service that keeps moving. The flower is care. The sheep, shared with Mars, ties duty to the hands that aspect him. |
+| **Ketu** | Virgo, dual earth, 8th in both counts | Hasta Pada 4: a hand, buffalo, Adi nadi, Deva | The symbol is the hand itself. Skill, instruments, and sudden cuts live in the 8th. Buffalo yoni, shared with Venus, ties that hand to 9th-house fortune. |
+
+Shared animals lock planets into one reflex. The cow joins Sun and Mercury. The elephant joins Moon and Rahu. The sheep joins Mars and Saturn, the pair who already aspect each other. The buffalo joins Venus and Ketu. Adi nadi (Sun, Mercury, Ketu) and Antya nadi (Moon, Rahu, Mars, Venus) face each other along Virgo–Pisces, so the opening channel and the closing channel occupy one axis. Madhya nadi holds the lagna, Jupiter, and Saturn: body and counsel in the middle channel.
+
+### 16.2 Degree Aspects Within Five Degrees
+
+The conjunction of Sun and Mercury ($1.18^\circ$), the square of Venus and Saturn ($1.19^\circ$), and the Moon–Rahu conjunction ($1.28^\circ$) are already part of the planetary readings. The node opposition is the axis itself. The remaining tight links:
+
+| Pair | Aspect | Orb | What it assigns |
+| :--- | :--- | :---: | :--- |
+| **Jupiter–Mars** | Quincunx | $0.10^\circ$ | The closest degree link in the chart. Counsel and the Atmakaraka adjust to each other continuously. By Rashi the link joins the 8th and the 3rd; by Bhava it joins the 9th and the 4th. |
+| **Ketu–Mars** | Biquintile | $1.78^\circ$ | A fine harmonic between the hand in Hasta and the heat of the Atmakaraka. |
+| **Jupiter–Saturn** | Quintile | $2.33^\circ$ | A talent-link: exact judgment fitted to slow service. |
+| **Sun–Venus** | Semisquare | $2.62^\circ$ | A short strain between the 7th lord and the 9th lord. |
+| **Mars–Saturn** | Quintile | $3.57^\circ$ | The same sheep-yoni pair, at a creative fifth, beside their full Parashari mutual aspect. |
+| **Mercury–Venus** | Semisquare | $3.80^\circ$ | The diagnostic mind and the fortune lord rub at a short angle. |
+| **Saturn–Sun** | Semisquare | $3.80^\circ$ | A short strain between the 1st lord and the 7th lord. Saturn's special 3rd aspect from Cancer already covers all of Virgo, so this degree link sits inside that full glance. |
+| **Mars–Sun** | Trine | $4.37^\circ$ | The Atmakaraka supports the 7th lord. |
+| **Jupiter–Sun** | Semisextile | $4.47^\circ$ | A $30^\circ$ link inside the same Virgo sign. They remain one cluster. |
+| **Mercury–Saturn** | Semisquare | $4.98^\circ$ | The combust 8th lord and the 6th-house body share a short strain, inside the same special 3rd aspect that covers Virgo. |
+
+### 16.3 Secondary Periods Operating at Age 21
+
+Vimshottari Venus–Sun, Chara Aries–Virgo, Bhrigu Chakra on the 10th, and the Mars year-lord are the four clocks of the present chapter. The periods below are the other natal clocks open on 29 October 2026. Each one names the house or the planet it activates.
+
+| Clock | Open period | Window | What it activates |
+| :--- | :--- | :--- | :--- |
+| **Naisargika** | Venus | 19 Sep 2017 – 19 Sep 2037 (ages 12–32) | The natural span of the 9th lord. It agrees with the Venus mahadasha. |
+| **Ashtakavarga dasha** | Venus, $4$ years, bindu weight $4$ | 19 Sep 2025 – 19 Sep 2029 | Venus again. The $4$ is the length of this block. Libra's sarvashtakavarga is $19$. |
+| **Shastihayani** | Venus, $6$ years | 19 Sep 2022 – 19 Sep 2028 | Venus through the middle of the twenties. |
+| **Saptashiti** | Venus, $10.875$ years | 3 Aug 2016 – 18 Jun 2027 | Venus until the summer of 2027, closing as Venus–Sun ends. |
+| **Tara** | Rahu, $18$ years | 19 Sep 2015 – 19 Sep 2033 | The node in the 2nd, through the early thirties. The childhood Moon block and this Rahu block share one tara index, so the index is a shared marker of those two opening blocks. |
+| **Sandhya** | Rahu | 19 Sep 2017 – 19 Sep 2029 | The same 2nd-house node, beside the Venus mahadasha. |
+| **Panchasvara** | Svara *A* (अ) | 19 Sep 2017 – 19 Sep 2029 | The twelve-year sound-period that covers the rise of the Venus mahadasha. |
+| **Chakra** | House 3, Aries | 19 Sep 2025 – 19 Sep 2035 | Skill, courage, and the Atmakaraka's sign. |
+| **Karaka** | Gemini | 19 Sep 2025 – 19 Sep 2035 | The 5th: learning, accounts, and the Mercury department. |
+| **Kendra** | Aries | 19 Sep 2023 – 19 Sep 2032 | The 3rd, as an angle-count. |
+| **BPHS Trikona** | Virgo | 19 Sep 2023 – 19 Sep 2032 | The whole-sign 8th: the clinical cluster. |
+| **BPHS Sthira** | Gemini, $9$ years | 19 Sep 2020 – 19 Sep 2029 | The 5th again. |
+| **Yogardha** | Gemini, $8.5$ years | 19 Sep 2022 – 19 Mar 2031 | The 5th, through the spring of 2031. |
+| **Jaimini Sthira** | Scorpio, $8$ years | 19 Sep 2021 – 19 Sep 2029 | The 10th: adult work. |
+| **Jaimini Navamsha** | Sagittarius, ages 16–25 | Age 16 to age 25 | The 11th: gains and the circle of allies. |
+| **Jaimini Drig** | Leo, $11$ years, ages 17–28 | Age 17 to age 28 | The 7th: marriage and the public partner. The next block is Capricorn, ages 28–35, the 12th. |
+| **Narayana** | Aries, ages 13–25 | 2018–2030 | The 3rd, already the long chapter under the Venus mahadasha. |
+| **Kaala Chakra** | Scorpio, gati *Markati* | Ages $15.80$–$22.80$ | The 10th. *Markati* is the monkey jump: a backward leap of four signs, revisiting earlier lessons while the career house is open. Deha remains Capricorn, the 12th. Jeeva remains Libra, the 9th. |
+
+**Counted from birth, because these five lists give a length and no start date:**
+
+| Clock | Sign open at age 21 | Ages | House |
+| :--- | :--- | :--- | :--- |
+| **Drekkana** | Aries, $9$ years | 18–27 | 3rd |
+| **Moola** | Leo, $9$ years | 18–27 | 7th |
+| **Surya** | Libra, $12$ years | 12–24 | 9th |
+| **Jaimini Trikona** | Aries, $9$ years | 18–27 | 3rd |
+| **Chara Paryaya** | Aries, $7$ years | 17–24 | 3rd |
+
+Mandooka is inapplicable. The kendra count is zero, and the whole-sign kendras are empty. The childhood *Shishu* sequence closed on 21 January 2017, at the end of its Saturn block, as the Venus era opened.
+
+The Amsayu sequence and the Pindayu sequence belong to the two year-counts that lost the selection. Mercury's Amsayu block runs 30 January 2025 – 13 July 2052 ($27.45$ years). The Moon's Pindayu block runs 10 March 2017 – 1 May 2039 ($22.14$ years). The life span remains Nisargayu. The mahadasha remains Venus.
+
+### 16.4 Solar-Return Sub-Clocks, 20 September 2026
+
+The year lord is Mars and the Muntha is Scorpio, the 10th. Inside that year two further day-counts run.
+
+Patyayini counts days from the return. From 20 September 2026 the ascendant takes about $7$ days, the Sun about $11$ days, and the Moon about $54$ days. On 29 October 2026 the Patyayini lord is the **Moon**, from about 8 October to about 1 December: feeling, family, and the 2nd-house voice, while the Mudda sub-period of those same weeks remains Venus until 18 November.
+
+The annual yogini of the first $60$ days is **Ulka**, Saturn's yogini, from 20 September through about 19 November 2026. The opening of the solar year carries Saturn's cold and duty beside Mars as year lord. Siddha, Venus's yogini, follows Ulka.
+
+### 16.5 Body Map
+
+These lines are susceptibilities of the chart.
+
+* **22nd drekkana:** Lord Mercury (*Kharesh*). The part named for that drekkana is the **left jaw**. The sensitivity belongs to Mercury's periods.
+* **64th navamsha from the Moon:** Mars. **64th navamsha from the lagna:** Saturn.
+* **Kala Purusha regions:** The Virgo cluster (Sun, Mercury, Jupiter, Ketu) loads the intestines, the lower abdomen, the digestive tract, and the navel. Saturn in Cancer in the 6th loads the chest, the breast, the stomach, and the ribs. The 12th, Capricorn, is empty of grahas; feet, the left eye, hospital stays, and sleep travel with its lord Saturn in the 6th. Dhuma, Kaala, and Mandi sit in that same 12th and load its rest and its outflow.
+* **Tissues under strain:** Sun weakens bone (*Asthi*) from the 8th. Combust Mercury weakens plasma, lymph, skin, hydration, and the processing mind (*Rasa*). Jupiter weakens fat and the liver (*Meda*) from his whole-sign 8th; in the Sripati bhava he sits in the 9th with Venus, so that tissue line is the rashi reading. Saturn weakens muscle, joints, and endurance (*Mamsa*) from the 6th.
+* **Grouped tendencies:** Sun — heart, the right eye, bone, heat, bile, pressure, headache, hair, with Saturn's aspect. Mercury — nerves, speech, skin, breath, gut, restlessness, thyroid, memory, sinus, combust, with Saturn's aspect. Jupiter — fat, urinary and sugar metabolism, liver, gallbladder, ears, spleen, with Saturn's aspect, on the whole-sign seat. Saturn — a long course, joints, teeth, low mood, constipation, veins, cold, marrow, with Mars's aspect. Ketu — sudden illness, injury from fire or a sharp tool, feet, nerves, a sudden fever, worms.
+* **Care:** Pacify Kapha. Take extra care of warmth, rest, and digestion in the periods of Mercury, of Mars, and of any planet that carries one of these lines. An Ayurvedic practitioner sets the personal regimen.
+
+### 16.6 Dana for the Four Severe Planets
+
+Hemadri marks a planet severe when its shadbala is under the floor and its whole-sign house is 6, 8, or 12. **Sun, Mercury, Jupiter, and Saturn** meet both tests. **Moon, Mars, and Venus** are over their floors and outside those houses, so no remedy is required for them. Jupiter's severe seat is the whole-sign 8th.
+
+The gem named on a dana line is an offering. Wearing follows the gemstone table: diamond or white sapphire is conditional, set in silver or platinum on the middle or little finger on a Friday; amethyst, iolite, blue tourmaline, and lapis lazuli are the permitted Saturn substitutes; blue sapphire, ruby, pearl, red coral, emerald, yellow sapphire, hessonite, and cat's eye stay off the hand. Where a favourable-point list names blue sapphire or emerald, those names stay in this dana column.
+
+| Planet | Dana |
+| :--- | :--- |
+| **Sun** | Wheat, gold, red or copper cloth, a red-brown cow, ghee and jaggery, Surya, Sunday, $7000$ repetitions. Ruby is the named offering. |
+| **Mercury** | Moong, bronze, green cloth, a symbolic green parrot, green vegetables, Vishnu, Wednesday, $9000$ repetitions. Emerald is the named offering. |
+| **Jupiter** | Turmeric and chana, gold, yellow cloth, a tawny cow, banana and yellow sweets, Brihaspati, Thursday, $19000$ repetitions. Yellow sapphire is the named offering. |
+| **Saturn** | Black urad or sesame, iron, black or dark-blue cloth, a black cow, sesame oil and black sesame, Shani, Saturday, $23000$ repetitions. Blue sapphire is the named offering. |
+
+---
+
+## 17. Upagrahas, Special Lagnas, Karaka Offices, and the Modifiers
+
+### 17.1 How a Modifier Changes a Placement
+
+A graha gives the base result of its sign, house, and star. Four modifiers change that result.
+
+* **Conjunction (*yuti*):** planets in one sign share one department. A tight degree join fuses them. A wide join in the same sign still shares the house and keeps each planet's own degree.
+* **Aspect (*graha drishti*):** the glancing planet adds its nature to the target. The target stays in its sign, and own-sign dignity survives the glance. A mutual aspect means each one changes the other.
+* **Retrograde:** the result turns inward and ripens through a return. Among the nine, only Rahu and Ketu are retrograde. The Sun, Moon, Mars, Mercury, Jupiter, Venus, and Saturn are direct, so their periods open forward.
+* **Combustion:** only Mercury is combust, at $1.18^\circ$ from the Sun, inside a $14^\circ$ orb. The Moon stands $160.87^\circ$ from the Sun, Mars $124^\circ$, Jupiter $25.5^\circ$, Venus $42^\circ$, and Saturn $49^\circ$. Exaltation remains. Visibility passes to the Sun.
+
+The nodes cast no planetary aspect. Their contact is the conjunction: Rahu with the Moon, Ketu with the Virgo group.
+
+### 17.2 Conjunctions, and What Each Fusion Does
+
+| Join | Orb and place | What the fusion produces |
+| :--- | :--- | :--- |
+| **Moon and Rahu** | $1.28^\circ$, Pisces, Revati Pada 2, Rashi 2nd | One star, one animal, one syllable. Feeling and desire are a single voice. Speech and family carry the node's unusualness. Jupiter's aspect on both is wisdom watching a mind that regards Jupiter as an enemy, so the blessing lands as care and as pressure together. The pair sleeps until the 2nd is awakened. |
+| **Sun and Mercury** | $1.18^\circ$, Virgo, Uttara Phalguni, 8th | The 7th lord and the 5th-and-8th lord are one point. Spouse-duty and diagnostic skill cannot be separated. The Sun is the burner and Mercury is the burned. The pair's visible result follows the Sun: status, household duty, authority. The tax falls on Mercury: nerves, speech, skin, scrutiny. Exaltation still gives the grasp. In the selected longevity count, Mercury's years are halved by this burn. Childhood, under Mercury, was the burned intellect in charge. The Sun's own mahadasha, ages 37–43, is the burner in charge. Venus–Mercury, ages 33–36, returns the intellect under the yogakaraka. |
+| **Ketu with that pair** | About $17^\circ$ from Mercury, same Virgo, Hasta Pada 4 | A sign-conjunction, not a degree fusion. The hand joins the intellect and the spouse-office in the 8th. Instruments, diagnosis, and joint resources are one department, and Ketu's detachment keeps the fusion from becoming pure solar heat. Ketu is retrograde, so the hand's skill returns as an old capacity, in bursts. |
+| **Jupiter with the Virgo group** | $25.5^\circ$ from the Sun, end of Virgo, Chitra Pada 2 | Same-sign guest, not combust, not swallowed. Counsel sits in the workshop and keeps its own degree. By cusp he leaves the 8th and joins Venus in the 9th. The rashi fusion is clinical counsel. The bhava reading is dharma beside fortune. |
+| **Saturn and Indrachapa** | About $2.1^\circ$, Cancer, Pushya Pada 4, 6th | Duty and the rainbow occupy one pada. The 6th's work is real, cold, and Saturnine, and it wears a shine that fades. Hora Lagna sits one star later, in Ashlesha Pada 1, still in the 6th: the wealth-hora clings to the next star of the same service house. |
+| **Venus and Pranapada** | Within $2^\circ$, Libra, Swati, 9th | Breath and fortune share a star. Life-force and the yogakaraka are one department. |
+| **Gulika and Parivesha** | $0.43^\circ$, Sagittarius, Purva Ashadha Pada 1, 11th | Poison-delay and the halo are one degree. Gains are real, encircled, and uneasy. |
+| **Yamaghantaka and Ghatika Lagna** | Within $1^\circ$, Scorpio, Anuradha Pada 4 and Pada 3, 10th | Jupiter's auspicious son and the power-lagna stand across one pada line. Career authority and a benefic support are the same point. |
+| **Dhuma and Kaala** | About $4.3^\circ$, Capricorn, Shravana Pada 2 and Pada 4, 12th | Smoke and destructive time share the listening star. Mandi sits earlier in the same sign, on Uttara Ashadha Pada 3. The 12th has two clumps: Mandi at the opening, smoke and time in Shravana. |
+| **Vighati and Varnada** | About $1^\circ$, Taurus, Rohini Pada 2, 4th | The minute-lagna and the Jaimini status-lagna share the Moon's growth star in the empty home. |
+| **Indu, Part of Fortune, and Punya** | Leo, Purva Phalguni Pada 3, 7th | The Moon's wealth-point, the lot of fortune, and the lot of merit share the pleasure star of the marriage house. Upaketu stands at the opening of the same sign, on Magha Pada 1, and does not sit on these three. |
+
+Mrityu at Libra $2^\circ 53'$, Chitra Pada 3, and Ardhaprahara at Libra $23^\circ 18'$, Vishakha Pada 1, share Venus's sign at a wide gap from her degree. Chitra itself crosses the boundary: Jupiter holds Chitra Pada 2 at the end of Virgo, and Mrityu holds Chitra Pada 3 at the opening of Libra. The craftsman star runs out of the 8th and into the 9th as Mars's suffering-son, and Venus on the next star carries fortune past that point.
+
+### 17.3 What Each Aspect Changes
+
+| Glance | Target | The change |
+| :--- | :--- | :--- |
+| **Mars's 4th on the 6th** | Saturn, Indrachapa, Hora Lagna | Heat enters the cold service house. Illness can inflame on top of chill. The wealth-hora and the rainbow are driven, not left passive. Courage and duty lock together. |
+| **Mars's 7th on the 9th** | Venus, Pranapada, Mrityu, Ardhaprahara | Fortune must act. Own-sign Venus keeps her dignity. The breath, the suffering-point, and Mercury's auspicious son all receive the Atmakaraka's heat. Dharma becomes martial and personal. |
+| **Mars's 8th on the 10th** | Empty Scorpio, Yamaghantaka, Ghatika Lagna | The career lord occupies his own 10th by aspect. The strict stage of the 10th is pushed by the soul's planet and supported by Jupiter's son. |
+| **Saturn's 10th on the 3rd** | Mars | The soul's heat is supervised. Action becomes duty. Physical expenditure rises. The flare stays short because Mars is in his own sign. |
+| **Saturn's 3rd on the 8th** | Sun, Mercury, Jupiter, Ketu | Cold covers the whole workshop. Skill, counsel, the hand, and the spouse-office become chronic and careful. Mercury's burn is heat inside that cold. |
+| **Saturn's 7th on the 12th** | Dhuma, Kaala, Mandi, his own sign | The lord looks at every malefic upagraha in his 12th. Outflow, sleep, and institutions stay inside his department. |
+| **Jupiter's 5th on the 12th** | The same upagrahas | Counsel protects the house Saturn owns. The smoke is contained from both sides: lord and minister. |
+| **Jupiter's 7th on the 2nd** | Moon and Rahu | Wisdom aspects the fused mind. The Moon ranks Jupiter an enemy, so the aspect feeds her and presses her. |
+| **Jupiter's 9th on the 4th** | Empty Taurus, Vighati, Varnada | The home sign and the two Rohini lagnas receive the minister's blessing. |
+| **Sun's 7th and Mercury's 7th on the 2nd** | Moon and Rahu | Status and analysis both land on speech and feeling. The mind is seen by the entire burned pair. |
+| **Moon's 7th on the 8th** | The Virgo workshop | The strongest graha pours onto the crisis house. Protection and the watery agency of that house are this one aspect. |
+| **Venus's 7th on the 3rd** | Mars | Fortune softens the soul's planet. The mutual own-sign glance is the passion link: action stays fair, fortune stays alive. |
+| **Rashi drishti on the 1st** | Aquarius | Mars, Saturn, and Venus see the body by sign. No graha casts a planetary aspect on the 1st. The physique is quiet in planetary sight and fully connected in sign sight: soul, lord, and fortune all watch it. |
+
+Houses **5, 7, and 11** receive none of these glances. Their graha-results come from their lords. Their local color comes from the upagrahas and lagnas that sit in them unwatched.
+
+### 17.4 Retrograde and Combustion, Applied
+
+Rahu retrograde in Revati in the 2nd turns desire back into the family and the voice. The unusualness is old, repeated, and held in until the house wakes. Ketu retrograde in Hasta in the 8th turns the hand back toward an earlier skill. Release comes in a burst, then goes quiet. Neither node is stationary. Neither is combust.
+
+Mercury combust and exalted is a hidden expert. The dignity is the expert. The combustion is the hiding. People meet the Sun's authority first and Mercury's precision second. The *Dukha* state, the agitation beside the Sun, and the halved longevity share are this hiding. Jupiter at the end of the same sign escapes it. Venus, Mars, the Moon, and Saturn are clear of it.
+
+### 17.5 The Eleven Upagrahas
+
+Five are born from the Sun's longitude. Six are the weekday portions. Mandi and Gulika are separate points here. Yamaghantaka behaves as Jupiter's son and is auspicious. Ardhaprahara behaves as Mercury's son and is auspicious. The other nine are malefic. Gulika is easier in the 3rd, 6th, 10th, and 11th. Mandi is easier in the 6th and 11th. Mandi afflicts whatever house he actually occupies.
+
+The 1st, 2nd, 3rd, 4th, and 8th hold none of them. The body, the mind's house, the soul's sign, the home, and the graha-workshop are free of these points. The load sits in the 5th, 6th, 9th, 10th, 11th, and 12th.
+
+| Point | Place | What it does there |
+| :--- | :--- | :--- |
+| **Dhuma** | Capricorn $16^\circ 03'$, Shravana Pada 2, 12th | Smoke, heat, and a clouded result in sleep, expenses, and institutions. The listening star is muffled. Saturn owns the sign and aspects it. Jupiter aspects it. The smoke stays inside hospital work and outflow. |
+| **Vyatipata** | Gemini $13^\circ 57'$, Ardra Pada 3, 5th | A sudden fall on the storm star, in a house no graha aspects. Study, speculation, and the creative 5th take a sharp turn. The dispositor is combust Mercury in the 8th, so the shock runs into the clinical workshop. Sree Lagna later in the same sign, on Punarvasu, is the return of light after that storm. |
+| **Parivesha** | Sagittarius $13^\circ 57'$, Purva Ashadha Pada 1, 11th | Halo and encirclement on the gain house, fused with Gulika. Income is surrounded. The mist of this point colors gains with Kapha, fear, and obligation. The dispositor is Jupiter in the 8th, so the encircled gain passes through the workshop. |
+| **Indrachapa** | Cancer $16^\circ 03'$, Pushya Pada 4, 6th | A rainbow over Saturn's own pada: the service looks brighter than Saturn's strength can hold, and the shine fades. Stone and instruments belong to this point, and the 6th is the house of tools and illness. The lord of the sign is the Moon, the strongest graha, so the false shine is still a caring 6th, not an empty one. |
+| **Upaketu** | Leo $2^\circ 43'$, Magha Pada 1, 7th | A small Ketu on the ancestor star, in a 7th no graha occupies and no graha aspects. Marriage's house-marker is a lineage flag and a sudden, detached opening. The spouse himself is the Sun, who owns this sign and sits in the 8th. The bond is carried by the Sun and by Venus on the Upapada. Upaketu marks how the 7th opens. |
+| **Kaala** | Capricorn $20^\circ 19'$, Shravana Pada 4, 12th | Time's burning edge on the same listening star as Dhuma. Endings, nights, and institutions feel pressed by the clock. The same two aspects that hold Dhuma hold him. |
+| **Gulika** | Sagittarius $14^\circ 23'$, Purva Ashadha Pada 1, 11th | Saturn's son of sudden obstacles, sitting in a house where his maleficence turns toward gain. Gains come, with a jolt and with little ease. Fused with Parivesha, the gain is misted. His lord Jupiter is the 2nd lord in the 8th, so the obstacle-point of income and the savings lord are one dispositor. |
+| **Mandi** | Capricorn $4^\circ 14'$, Uttara Ashadha Pada 3, 12th | The heavier Saturn-son. He afflicts the house he occupies, and that house is the 12th, which is not one of his easier houses. Sleep, expenses, and stays away from ease take the hit. His lord is Saturn in the 6th, aspecting him, so the afflicted 12th is put to work as service. The victory star under him keeps the loss structured rather than scattered. |
+| **Mrityu** | Libra $2^\circ 53'$, Chitra Pada 3, 9th | Mars's son of suffering at the opening of the fortune sign, on the star Jupiter has just left. Elders, teachers, and dharma carry a hard edge. Venus owns the sign and sits in it, and she is aspected by Mars, so the suffering-point is held by the yogakaraka and heated by his father. Fortune remains. It is serious. |
+| **Ardhaprahara** | Libra $23^\circ 18'$, Vishakha Pada 1, 9th | Mercury's auspicious son at the end of Venus's sign, on Jupiter's star. The late 9th has a clean intellectual blessing beside Venus. He shares the sign with Mrityu and carries his own, separate blessing. |
+| **Yamaghantaka** | Scorpio $13^\circ 22'$, Anuradha Pada 4, 10th | Jupiter's auspicious son in the empty career house, within a degree of Ghatika Lagna, on the star of alliance. The profession is supported, disciplined, and allied. Mars, the 10th lord, aspects him and disposes him. The career's benefic point and the career lord are joined. |
+
+### 17.6 The Special Lagnas, by Star
+
+| Lagna | Place | What that star and house decide |
+| :--- | :--- | :--- |
+| **Bhava Lagna** | Aquarius $10^\circ 20'$, Shatabhisha Pada 2, 1st | The house-sensitive personal point sits on the hundred-physicians star, Rahu's star, inside the lagna. The ascendant degree itself is Dhanishta Pada 3, Mars's star. Reflex is Martian and rhythmic. The bhava-self is the healer's star and slightly nodal. No upagraha shares this sign. |
+| **Varnada, Jaimini count** | Taurus $15^\circ 00'$, Rohini Pada 2, 4th | Status and community sit on the Moon's growth star, conjunct the minute-lagna, in the home Jupiter aspects. Standing grows in private, through the mother-sign and through nourishment. |
+| **Varnada, the other count** | Aquarius $0^\circ$, Dhanishta Pada 3, 1st | On this count, status is the rising star itself. The two counts put standing either in the home or in the body. Both are lunar-or-Martian and quiet. Both are free of upagrahas. |
+| **Vighati Lagna** | Taurus $16^\circ 02'$, Rohini Pada 2, 4th | The short-time lagna of the chart is the cart and the growth star. Private timing is fertile and lunar. The 4th sign holds no graha, so this lagna and Varnada are the 4th's occupants. |
+| **Hora Lagna** | Cancer $18^\circ 22'$, Ashlesha Pada 1, 6th | Wealth clings. Ashlesha is Mercury's holding star, one star after Saturn's Pushya. Money sticks to service, accounts, and the 6th. Saturn, the maha yogada, connects this lagna to the ascendant and to the power lagna. Mars aspects the wealth-hora, so money is earned by heat and effort. |
+| **Ghatika Lagna** | Scorpio $12^\circ 31'$, Anuradha Pada 3, 10th | Power sits in the career house on the alliance star, conjunct Yamaghantaka. Authority is real, shared, and under Mars's aspect. |
+| **Pranapada** | Libra $13^\circ 12'$, Swati Pada 2, 9th | Breath is on Venus's star. The time-degree of the same point falls in Swati Pada 3, the pada Venus herself occupies. Either pada is her star. Life-force and fortune are one. |
+| **Sree Lagna** | Gemini $21^\circ 09'$, Punarvasu Pada 1, 5th | Lakshmi's point is on the return-of-light star, in the intelligence house, past Vyatipata's storm. Prosperity comes back through skill, study, and Jupiter's star, under a 5th lord who is exalted in the 8th. No graha aspects this point. It stands on its own, disposed by Mercury. |
+| **Indu Lagna** | Leo $21^\circ 50'$, Purva Phalguni Pada 3, 7th | The Moon's wealth-point is the pleasure star of the marriage house, with the Part of Fortune and Punya. Wealth of the Moon flows through partnership. The 7th lord is the Sun in the 8th, so that flow is household duty and shared resources, and the star of the point is still pleasure and union. |
+
+### 17.7 What a Karaka Office Means
+
+The office comes from the degree inside the sign, highest to lowest, among the seven grahas. The planet then describes that department by its own sign, house, and star. The nodes are outside this order.
+
+| Order | Office | Holder | What the office is, and what this holder makes of it |
+| :--- | :--- | :--- | :--- |
+| $28^\circ 20'$ | **Atmakaraka**, the soul | **Mars** | The soul is the highest degree. It is what the life is trying to become. Mars in his own Aries, in the 3rd by sign and the 4th by cusp, on Krittika's razor, means the soul wants skill, protection, and a clean cut, and it wants them in the hands and in the home. Pushkara Navamsha keeps that planet repairable. He also holds Brahma, the office that builds the life, and Maheshwara, because he owns Scorpio, the 8th from his own seat. Building, soul, and the soul's own house of transformation are one planet. |
+| $28^\circ 14'$ | **Amatyakaraka**, the minister | **Jupiter** | The minister is how the soul earns and advises. Jupiter, vargottama in Virgo, is a craftsman-counselor. He is tired in rashi strength and strong across the vargas. He also holds Rudra, the stronger of the 2nd and 8th lords, so the same planet advises, protects the 8th by sitting there in the rashi, and carries the transformative office. By cusp he moves beside Venus. Counsel is the method of the work. |
+| $21^\circ 50'$ | **Bhratrikaraka**, siblings and courage-support | **Moon** | This office is the planet that carries brothers, sisters, and the nerve to speak for them. The Moon in the 2nd with Rahu makes siblings a matter of feeling, food, and family, fused with the node. The fixed younger-sibling planet is Mars, alone in the 3rd and aspected by Saturn. The 3rd's verse of a life without a count of younger brothers belongs to that Mars. The chara office is emotional and familial. The fixed office is the martial 3rd. No number is fixed. |
+| $15^\circ 06'$ | **Matrikaraka**, mother | **Venus** | Mother, heart, and the 4th. The fixed mother is also Venus, the stronger of the Sun and Venus. Chara and fixed agree. The mother-office is own-sign Venus in the 9th, ruling the 4th: grace, dharma, and a home whose lord is fortunate. This is the cleanest office in the chart. |
+| $13^\circ 55'$ | **Putrakaraka**, children and the creative intelligence | **Saturn** | The chara office of children, students, and made things falls on the lagna lord in the 6th. Those matters take time, cold, and service. The fixed children-planet is Jupiter. Blessing and delay are two planets: Jupiter the counselor, Saturn the servant. The 5th is empty of grahas, holds Vyatipata and Sree, and is ruled by combust Mercury. Capacity is supported by the Kshetra in Libra and by the Moon on the progeny-chart lagna. No count is fixed. |
+| $3^\circ 54'$ | **Gnatikaraka**, rivals, cousins, and the obstacle | **Mercury** | Strife, relatives, and the illness-rival are the exalted combust planet in the 8th. The obstacle is intelligent, hidden, and burned. The same planet is the 8th lord, so the person who meets the crisis and the crisis-significator are one. Skill and the wound share a degree with the Sun. |
+| $2^\circ 43'$ | **Darakaraka**, spouse | **Sun** | The lowest degree receives the spouse. That is the whole meaning of the Sun as darakaraka: he is least advanced through his sign, so the spouse-office is his, and his Virgo nature describes the person. Practical, exact, dutiful, on Uttara Phalguni's household star, in the 8th, direct, and not himself combust. He sits in the burn of Mercury and is the burner. The husband-significator is therefore close to the intellect, responsible for a shared 8th-house life, and visible as duty rather than as display. The fixed spouse-planet is Venus, own sign on the Upapada. When the two offices split, the chara planet describes the person and the fixed planet describes the bond. The person is the Sun. The bond is Venus. He already rules the 7th, so the office and the house lordship land on one planet. The reading gives his nature. |
+
+The fixed father is Venus, the stronger of the Sun and Venus. The Sun remains the natural father and, here, the spouse. Those are different people read from one planet's nature: duty and exactness. In the lineage chart the Sun sits in the 9th with Mercury, so the father-signature in that chart is dharma and skill, while the birth chart has assigned the same Sun to the husband. The mother does not split. She remains Venus.
+
+**Karakamsha and Swamsha** are both Sagittarius, the navamsha of Mars, the birth 11th, and the sign of the public self and the family image. The soul's sign and the inner-life sign are one.
+
+From that sign: Mars sits in the 5th, so the soul works through intelligence and the hands. The Moon sits in the 4th, so the soul's home is the mind. Saturn sits in the 8th, so the soul's transformation is the cold 6th-house service of the birth chart. The Sun, Mercury, Jupiter, and Ketu sit in the 10th, so the soul's profession is the Virgo workshop, the same sign as the visible career. Venus sits in the 11th, so the soul's gain is the yogakaraka. The karakamsha sign itself holds Gulika and Parivesha and no graha. The public soul-face is a gain that is encircled.
+
+### 17.8 How the Other Charts Narrow the Birth Chart
+
+The birth chart is the wide picture. A division or a rotated chart keeps a theme and moves the occupants. Where the two agree, the theme is firm. Where they move, the narrower chart says which room of life holds the difference.
+
+| Theme | Birth chart | Narrower chart | The precise reading |
+| :--- | :--- | :--- | :--- |
+| **Body** | Empty Aquarius. Saturn, the lord, in the 6th. Bhava Lagna on Shatabhisha. | D9 rises Libra, empty. D27 rises with Venus. D60 rises Cancer with Saturn. D16 rises Leo, empty, with the Moon and Saturn in its 4th. | Manner is Venusian. Flesh, chill, and illness are Saturn. The inner comfort wants water. The social face is quiet in every one of these lagnas. |
+| **Mind** | Moon with Rahu in Revati, 2nd by sign, 3rd by cusp. | The Moon chart puts the Virgo workshop in its 7th and Venus in its 8th. D9 puts the Moon with the Sun and Rahu in the 4th. D16 puts her with Saturn in the 4th. D30 puts her with both nodes in the 10th. | She is never a Moon alone. From the mind, crisis and fortune are Venus, which is why grace protects feeling. In marriage the mind sits at home with the spouse-office. In comfort the mind sits in cold water. Under vulnerability the mind is on duty with the nodes. |
+| **Marriage** | The 7th is empty Leo. Upaketu opens it. The Sun is darakaraka in the 8th. Venus owns the Upapada. | D9 rises Libra. Its 7th, Aries, is empty of grahas and holds Upaketu, Ardhaprahara, and Sree. Venus and Mercury share the D9 5th with Vyatipata, Mandi, and Pranapada. | Both the birth 7th and the marriage 7th are empty of grahas and marked by Upaketu. The spouse is read from the Sun and from Venus. Both 7th houses stay empty of grahas. In the marriage chart, intellect and fortune join in the romance house, breath joins them, and Mandi with Vyatipata add delay and a sharp turn. Affection is real, and it comes with that delay. Mercury's company changes: in the birth chart he is fused with the Sun, and in the marriage chart he is fused with Venus. The intellect serves duty in the one and affection in the other. |
+| **Work and study** | The 10th is empty Scorpio, aspected by Mars. Saturn is in the 6th. The visible career is Virgo. | D10 rises Aquarius with Jupiter and Dhuma. Exalted Ketu is in the D10 10th. Exalted Mars is in the D10 12th. Saturn remains in the D10 6th. D6 puts Mars in its 6th. D24 puts the Sun on its lagna and Mercury in its 2nd. Yamaghantaka stays in the 10th of the career chart. | The daily floor is the 6th in both the birth chart and the career chart. The visible post is the healing hand, exalted. The vocational face is Jupiter, with smoke on it: counsel inside a heated, unclear setting. Study is Virgo skill plus Libra accounts. The two streams stay: accounts, and care of the sick. No single title is named. |
+| **Home and comfort** | The 4th sign is empty Taurus. Jupiter aspects it. Mars enters only by cusp. Vighati and Varnada share Rohini there. | D4 keeps an empty Taurus 4th, exalts Saturn in its 9th, and exalts Mars in its 12th. D16 puts the Moon, Saturn, Sree, and Pranapada in the 4th in Scorpio, and puts Gulika in its 12th. | The house is quiet and Venusian. Felt comfort is water, the Moon, Saturn, breath, and a prosperity point together. Heat sits in the background of the home chart, in its 12th, and in the birth cusp. Gulika in the comfort-chart 12th is the leak of ease through sleep and spending. Mandi in that chart's 11th sits where he is easier, so comfort can still arrive as a gain. |
+| **Wealth** | Sree is in the 5th. Hora Lagna is in the 6th. Indu is in the 7th. Libra has the fewest bindus. Cancer has the most. | D2 puts Sree in the 12th and puts the earning grahas in the lunar hora of the 12th, while the Moon and Jupiter rise in the solar hora. D10 also puts Sree in the 12th. D9 puts Sree in the 7th. D16 puts Sree in the 4th. | The seed of prosperity is intelligence. It matures through institutions and through partnership, and it is felt at home. The Moon chart puts gains on Saturn's sign, so income from the mind's view is service. The low bindus of Libra and the rainbow on Saturn say the shine of fortune follows the work. |
+| **Children** | The 5th holds Vyatipata and Sree and no graha. The chara significator is Saturn in the 6th. The fixed significator is Jupiter. | D7 rises with the Moon. Its 5th is empty. Saturn, the chara significator, falls in the D7 3rd. Venus falls in the D7 12th with Rahu. D9 gathers Venus, Mercury, Mandi, and Vyatipata into the 5th. | Nurture is strong. The 5th itself is empty in the birth chart and in the progeny chart. Delay belongs to Saturn. The fall-point repeats in the marriage chart's romance house. Capacity and blessing remain with the Moon, the Kshetra, Venus, and Jupiter. No count is fixed. |
+| **Health** | Saturn is in Cancer in the 6th, aspected by Mars. The Virgo cluster is the 8th. The Moon is strongest and Kapha. | D8 puts Saturn in its 8th in Cancer. D30 puts Saturn in its 12th in Pisces and Jupiter in its 8th. D6 puts own-sign Jupiter in its 12th and Mars in its 6th. | Three charts put Saturn in a watery dusthana. Chill, chronicity, and the chest are the repeated body. The illness chart's own-sign Jupiter in the 12th is the recovery. The birth 8th is the workshop. The mind's 8th is Venus. Hardship from the lagna is clinical. Hardship from the Moon is the same house as fortune. |
+| **Parents and lineage** | Mother is Venus on both offices, in the 9th, ruling the 4th. The fixed father is Venus. The Sun is natural father and darakaraka. | D12 keeps Jupiter aspecting its lagna on the working second, and places the Sun with Mercury in its 9th. | The mother is one planet and she is strong. The father is read through Venus in the 9th as the stronger fixed significator, and through the Sun in the lineage 9th as dharma and skill. The birth chart's Sun has the spouse-office. Lineage and marriage share a planetary nature and occupy different houses. |
+
+Upaketu repeats in the 7th of the birth chart and the 7th of the navamsha. Vyatipata repeats in the 5th of both. Yamaghantaka repeats in the 10th of the birth chart and the career chart. Gulika stays in the 11th in the birth chart and in the marriage chart, and moves to the 12th in the comfort chart. Those four repetitions are the firm ones. The moves are the rest of the precision: smoke on the career face, Mandi on the marriage 5th, Sree in the 12th of wealth and of career, Sree in the 4th of comfort, and Saturn in water whenever the chart is a body chart.
