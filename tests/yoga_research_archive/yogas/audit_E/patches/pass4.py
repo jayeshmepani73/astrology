@@ -1,20 +1,12 @@
 import re
-
-P = "/workspace/audit_E/repo/astrology/yogas/engine.py"
-s = open(P).read()
-
-
-def rep(a, b, n=1):
+P="/workspace/audit_E/repo/astrology/yogas/engine.py"
+s=open(P).read()
+def rep(a,b,n=1):
     global s
-    assert s.count(a) == n, (a[:60], s.count(a))
-    s = s.replace(a, b)
-
-
+    assert s.count(a)==n,(a[:60],s.count(a)); s=s.replace(a,b)
 # options
-rep(
-    """        "jaimini_daridra_mode": "db",
-    }""",
-    """        "jaimini_daridra_mode": "db",
+rep('''        "jaimini_daridra_mode": "db",
+    }''','''        "jaimini_daridra_mode": "db",
         # Paksha (BPHS 10.5) is PLUGGABLE: callable(ctx) -> "shukla"/"krishna"/None, or
         # ctx["paksha"]. Default fallback = Moon-Sun elongation < 180 deg -> shukla
         # (provisional; definition under research in /workspace/research/moon_paksha/).
@@ -32,21 +24,15 @@ rep(
         # (Jupiter, Mercury) can NEVER form: Mercury cannot aspect Venus by 7th
         # (max Mercury-Venus separation ~76 deg). Configurable, not a textual reading.
         "saravali_10_8_benefics": ("Jupiter", "Mercury"),
-    }""",
-)
-rep('"shashta_mode": "saravali_10_7",', '"shashta_mode": "saravali_10_8",')
-rep(
-    """Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched). "saravali_10_7"
-        # (default; = Jatakabharana 15.17)""",
-    """Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched). "saravali_10_8"
-        # (default; old alias "saravali_10_7" accepted; JB 15 parallel number unverified)""",
-)
-rep("Jataka Parijata 15.14 adds", "Jataka Parijata 15.15 adds")
-rep("pravrajya_kendra_trikona (JP 15.14)", "pravrajya_kendra_trikona (JP 15.15)")
+    }''')
+rep('"shashta_mode": "saravali_10_7",','"shashta_mode": "saravali_10_8",')
+rep('''Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched). "saravali_10_7"
+        # (default; = Jatakabharana 15.17)''','''Shashta-varsha (6-year) mrityu: no BPHS rule (BPHS 9 searched). "saravali_10_8"
+        # (default; old alias "saravali_10_7" accepted; JB 15 parallel number unverified)''')
+rep('Jataka Parijata 15.14 adds','Jataka Parijata 15.15 adds')
+rep('pravrajya_kendra_trikona (JP 15.14)','pravrajya_kendra_trikona (JP 15.15)')
 # paksha helper inserted before _opt
-rep(
-    """    def _opt(self, key):""",
-    '''    def _paksha(self, ctx):
+rep('''    def _opt(self, key):''','''    def _paksha(self, ctx):
         """Pluggable paksha: option paksha_fn(ctx), then ctx['paksha'], then the
         provisional elongation rule. Returns 'shukla', 'krishna' or None."""
         fn = self._opt("paksha_fn")
@@ -59,30 +45,21 @@ rep(
             return None
         return "shukla" if (pl["Moon"] - pl["Sun"]) % 360 < 180 else "krishna"
 
-    def _opt(self, key):''',
-)
+    def _opt(self, key):''')
 # arishta
-rep(
-    """        'Strong' is not defined in ch. 10; here = exalted/moolatrikona/own and not combust
-        (project convention). 10.5 (paksha + day/night) needs birth-time data not in ctx.""",
-    """        'Strong' = BPHS 27.32-33 shadbala minimum (_is_strong). 10.5: shukla+night with
+rep('''        'Strong' is not defined in ch. 10; here = exalted/moolatrikona/own and not combust
+        (project convention). 10.5 (paksha + day/night) needs birth-time data not in ctx.''','''        'Strong' = BPHS 27.32-33 shadbala minimum (_is_strong). 10.5: shukla+night with
         benefic aspect on lagna, or krishna+day; paksha via pluggable _paksha().
-        Option arishta_hora_sara adds Hora Sara 5.49/5.50/5.51 (Santhanam tr.).""",
-)
-rep(
-    """        if self._opt("arishta_bhanga_10_5") and "Sun" in planets and "Moon" in planets:
+        Option arishta_hora_sara adds Hora Sara 5.49/5.50/5.51 (Santhanam tr.).''')
+rep('''        if self._opt("arishta_bhanga_10_5") and "Sun" in planets and "Moon" in planets:
             elong = (planets["Moon"] - planets["Sun"]) % 360
             shukla = elong < 180
-            day""",
-    """        pk = self._paksha(ctx)
+            day''','''        pk = self._paksha(ctx)
         if self._opt("arishta_bhanga_10_5") and pk is not None and "Sun" in planets:
             shukla = pk == "shukla"
-            day""",
-)
-rep(
-    """                br.append("BPHS 10.5")
-        return {"is_formed": True, "branches": br} if br else False""",
-    """                br.append("BPHS 10.5")
+            day''')
+rep('''                br.append("BPHS 10.5")
+        return {"is_formed": True, "branches": br} if br else False''','''                br.append("BPHS 10.5")
         if self._opt("arishta_hora_sara"):
             if strong(l1) and self._house_of(l1, ctx) in (1, 4, 5, 7, 9, 10):
                 br.append("Hora Sara 5.49")
@@ -97,12 +74,9 @@ rep(
                 if strong(p) and self._house_of(p, ctx) in (1, 4, 10) and get_sign(planets[p]) != sun_s:
                     br.append("Hora Sara 5.51")
                     break
-        return {"is_formed": True, "branches": br} if br else False""",
-)
+        return {"is_formed": True, "branches": br} if br else False''')
 # pravrajya JT
-rep(
-    """            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,""",
-    """            if self._opt("pravrajya_jataka_tattva"):
+rep('''            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,''','''            if self._opt("pravrajya_jataka_tattva"):
                 ml = get_sign_lord(get_sign(planets["Moon"])) if "Moon" in planets else None
                 if ml and ml != "Saturn" and ml in planets and "Saturn" in planets:
                     ls = get_sign(planets[ml])
@@ -114,24 +88,14 @@ rep(
                 if "Moon" in planets and "Rahu" in planets and gk is not None and \\
                         get_sign(planets["Moon"]) == get_sign(planets["Rahu"]) == get_sign(gk):
                     return False  # JT: Moon+Rahu with Gulika -> relinquishes
-            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,""",
-)
+            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,''')
 # shashta
-rep(
-    """        saravali_10_7 (default; = Jatakabharana 15.17): Venus""",
-    """        saravali_10_8 (default; book verse 10.8 = vedicpupil page index 7; earlier cited
-          wrongly as 10.7; JB 15 parallel unverified): Venus""",
-)
-rep(
-    """        if mode in ("saravali_10_7", "any") and "Venus" in pl:""",
-    """        if mode == "saravali_10_7":
+rep('''        saravali_10_7 (default; = Jatakabharana 15.17): Venus''','''        saravali_10_8 (default; book verse 10.8 = vedicpupil page index 7; earlier cited
+          wrongly as 10.7; JB 15 parallel unverified): Venus''')
+rep('''        if mode in ("saravali_10_7", "any") and "Venus" in pl:''','''        if mode == "saravali_10_7":
             mode = "saravali_10_8"  # backwards-compatible alias
-        if mode in ("saravali_10_8", "any") and "Venus" in pl:""",
-)
-rep(
-    """                bens = ["Jupiter", "Mercury"]""",
-    """                bens = list(self._opt("saravali_10_8_benefics"))""",
-)
-rep("""br.append("Saravali 10.7")""", """br.append("Saravali 10.8")""")
-open(P, "w").write(s)
+        if mode in ("saravali_10_8", "any") and "Venus" in pl:''')
+rep('''                bens = ["Jupiter", "Mercury"]''','''                bens = list(self._opt("saravali_10_8_benefics"))''')
+rep('''br.append("Saravali 10.7")''','''br.append("Saravali 10.8")''')
+open(P,"w").write(s)
 print("ok")

@@ -1,32 +1,24 @@
-import re
-import sys
-
-P = "/workspace/audit_G/repo/astrology/yogas/engine.py"
-src = open(P).read()
-
-
+import re,sys
+P="/workspace/audit_G/repo/astrology/yogas/engine.py"
+src=open(P).read()
 def replace(name, body):
     global src
-    ms = list(re.finditer(rf"\n    def {name}\(self, ctx\):\n", src))
-    m = ms[-1] if ms else None
+    ms=list(re.finditer(r"\n    def %s\(self, ctx\):\n"%name, src)); m=ms[-1] if ms else None
     assert m, name
-    n = re.search(r"\n    def \w+\(", src[m.end() :])
-    end = m.end() + n.start() if n else len(src)
-    src = src[: m.start()] + "\n" + body.rstrip() + "\n" + src[end:]
+    n=re.search(r"\n    def \w+\(", src[m.end():])
+    end=m.end()+n.start() if n else len(src)
+    src=src[:m.start()]+"\n"+body.rstrip()+"\n"+src[end:]
 
-
-H = """
+H="""
 def _gh_house(ctx, p):
     v = ctx["planets"].get(p)
     if v is None:
         return None
     return get_house_num_from_lagna(get_sign(v), ctx["asc_sign"])
 """
-SEVEN = '["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]'
+SEVEN='["Sun", "Moon", "Mars", "Mercury", "Jupiter", "Venus", "Saturn"]'
 
-replace(
-    "_check_garga_arishta_rahu_moon",
-    '''    def _check_garga_arishta_rahu_moon(self, ctx):
+replace("_check_garga_arishta_rahu_moon", '''    def _check_garga_arishta_rahu_moon(self, ctx):
         """Arishta (Garga Hora, Santhanam ed., sutras 8, 9, 10, 18; 14 = disease).
 
         GH 8 : Rahu in lagna, Moon in 6th or 9th -> death within 20 days.
@@ -59,26 +51,20 @@ replace(
             "status": "Arishta",
             "rules": rules,
             "note": "Rahu-Moon arishta per Garga Hora; check bhanga (GH 20-25).",
-        }''',
-)
+        }''')
 
-replace(
-    "_check_chatra_garga",
-    f'''    def _check_chatra_garga(self, ctx):
+replace("_check_chatra_garga", '''    def _check_chatra_garga(self, ctx):
         """Chatra Yoga (Garga Hora sutra 32, Santhanam ed.): all (seven) planets
         only in the 1st, 2nd, 7th and 12th. Nodes not counted by default;
         ctx["chatra_include_nodes"]=True is the alternate reading."""
-        ps = {SEVEN} + (["Rahu", "Ketu"] if ctx.get("chatra_include_nodes") else [])
+        ps = %s + (["Rahu", "Ketu"] if ctx.get("chatra_include_nodes") else [])
         for p in ps:
             h = _gh_house(ctx, p)
             if h is None or h not in (1, 2, 7, 12):
                 return False
-        return True''',
-)
+        return True''' % SEVEN)
 
-replace(
-    "_check_garga_dhana_4planets",
-    '''    def _check_garga_dhana_4planets(self, ctx):
+replace("_check_garga_dhana_4planets", '''    def _check_garga_dhana_4planets(self, ctx):
         """Dhana Yoga (Garga Hora sutra 52): Saturn in Aquarius, Mars in
         Capricorn, Moon in Aries, Sun in the 2nd house."""
         pl = ctx["planets"]
@@ -87,10 +73,9 @@ replace(
         if not (get_sign(pl["Saturn"]) == 10 and get_sign(pl["Mars"]) == 9
                 and get_sign(pl["Moon"]) == 0 and _gh_house(ctx, "Sun") == 2):
             return False
-        return {"is_formed": True, "note": "GH 52: paternal or self-earned wealth."}''',
-)
+        return {"is_formed": True, "note": "GH 52: paternal or self-earned wealth."}''')
 
-ARC = '''
+ARC='''
 def _gh_between(ctx, start_p, end_p, others):
     """True if every planet in `others` lies on the zodiacal arc running
     forward from start_p to end_p (exclusive), by longitude."""
@@ -105,9 +90,7 @@ def _gh_between(ctx, start_p, end_p, others):
             return False
     return True
 '''
-replace(
-    "_check_garga_raja_jup_ven12",
-    '''    def _check_garga_raja_jup_ven12(self, ctx):
+replace("_check_garga_raja_jup_ven12", '''    def _check_garga_raja_jup_ven12(self, ctx):
         """Rajayoga (Garga Hora sutra 55): Jupiter in lagna, Venus in 12th, and
         the other planets (Sun, Moon, Mars, Mercury, Saturn) held between them,
         i.e. longitudinally after Venus and before Jupiter (Santhanam's note)."""
@@ -116,12 +99,9 @@ replace(
         if not _gh_between(ctx, "Venus", "Jupiter",
                            ["Sun", "Moon", "Mars", "Mercury", "Saturn"]):
             return False
-        return {"is_formed": True, "note": "GH 55 Rajayoga."}''',
-)
+        return {"is_formed": True, "note": "GH 55 Rajayoga."}''')
 
-replace(
-    "_check_garga_raja_jup8_ven3",
-    '''    def _check_garga_raja_jup8_ven3(self, ctx):
+replace("_check_garga_raja_jup8_ven3", '''    def _check_garga_raja_jup8_ven3(self, ctx):
         """Rajayoga (Garga Hora sutra 56): Jupiter in 8th, Venus in 3rd, all
         other planets between them (zodiacal arc Venus -> Jupiter)."""
         if _gh_house(ctx, "Jupiter") != 8 or _gh_house(ctx, "Venus") != 3:
@@ -129,12 +109,9 @@ replace(
         if not _gh_between(ctx, "Venus", "Jupiter",
                            ["Sun", "Moon", "Mars", "Mercury", "Saturn"]):
             return False
-        return {"is_formed": True, "note": "GH 56: becomes a king."}''',
-)
+        return {"is_formed": True, "note": "GH 56: becomes a king."}''')
 
-replace(
-    "_check_garga_raja_libra",
-    '''    def _check_garga_raja_libra(self, ctx):
+replace("_check_garga_raja_libra", '''    def _check_garga_raja_libra(self, ctx):
         """Rajayoga (Garga Hora sutras 57-58): Libra lagna, Saturn in Libra,
         Jupiter in Taurus, Moon in Gemini, Mars in Capricorn, Venus in Leo,
         Mercury and Sun in Virgo. GH 59: same chart carries Balarishta
@@ -149,12 +126,9 @@ replace(
                 return False
         return {"is_formed": True,
                 "balarishta": "GH 59: danger in 8th or 12th year",
-                "note": "GH 57-58 Rajayoga."}''',
-)
+                "note": "GH 57-58 Rajayoga."}''')
 
-replace(
-    "_check_garga_raja_moon_sat2_jup_ari",
-    '''    def _check_garga_raja_moon_sat2_jup_ari(self, ctx):
+replace("_check_garga_raja_moon_sat2_jup_ari", '''    def _check_garga_raja_moon_sat2_jup_ari(self, ctx):
         """Rajayoga (Garga Hora sutra 35): Moon and Saturn in 2nd, Jupiter in
         Aries, Rahu with Venus in the 10th. Lagna is not fixed by the text."""
         if _gh_house(ctx, "Moon") != 2 or _gh_house(ctx, "Saturn") != 2:
@@ -164,12 +138,9 @@ replace(
             return False
         if _gh_house(ctx, "Rahu") != 10 or _gh_house(ctx, "Venus") != 10:
             return False
-        return {"is_formed": True, "note": "GH 35 Rajayoga."}''',
-)
+        return {"is_formed": True, "note": "GH 35 Rajayoga."}''')
 
-replace(
-    "_check_garga_shubha_jiva_lagna",
-    '''    def _check_garga_shubha_jiva_lagna(self, ctx):
+replace("_check_garga_shubha_jiva_lagna", '''    def _check_garga_shubha_jiva_lagna(self, ctx):
         """Shubha Yoga (Garga Hora sutras 64-65): Jupiter in lagna while the
         sutra-63 short-life yoga (Mars 7th + Venus 8th + Sun 9th) is absent.
         No benefic conjunction is required by the text."""
@@ -178,12 +149,9 @@ replace(
         if (_gh_house(ctx, "Mars") == 7 and _gh_house(ctx, "Venus") == 8
                 and _gh_house(ctx, "Sun") == 9):
             return False
-        return {"is_formed": True, "note": "GH 64-65 auspicious yoga."}''',
-)
+        return {"is_formed": True, "note": "GH 64-65 auspicious yoga."}''')
 
-replace(
-    "_check_surya_vyaya_daridra_garga",
-    '''    def _check_surya_vyaya_daridra_garga(self, ctx):
+replace("_check_surya_vyaya_daridra_garga", '''    def _check_surya_vyaya_daridra_garga(self, ctx):
         """Surya-Vyaya Daridra (Garga Hora sutra 33, second clause): the
         Vishesha-raja configuration (Venus in lagna, Mercury in 12th, a malefic
         in 2nd) with the Sun in the 12th gives penury instead of Rajayoga.
@@ -192,12 +160,9 @@ replace(
             return False
         if _gh_house(ctx, "Sun") != 12:
             return False
-        return any(_gh_house(ctx, m) == 2 for m in ("Mars", "Saturn", "Rahu", "Ketu"))''',
-)
+        return any(_gh_house(ctx, m) == 2 for m in ("Mars", "Saturn", "Rahu", "Ketu"))''')
 
-replace(
-    "_check_kantaka_nadi",
-    '''    def _check_kantaka_nadi(self, ctx):
+replace("_check_kantaka_nadi", '''    def _check_kantaka_nadi(self, ctx):
         """Kantaka / Mullu Yoga (Nadi; per DB definition): Mars and Ketu in the
         same sign. Primary Nadi verse not verifiable."""
         m = ctx["planets"].get("Mars")
@@ -205,12 +170,9 @@ replace(
         if m is None or k is None or get_sign(m) != get_sign(k):
             return False
         return {"is_formed": True, "status": "Arishta",
-                "note": "Mars-Ketu conjunction (Mullu = thorn)."}''',
-)
+                "note": "Mars-Ketu conjunction (Mullu = thorn)."}''')
 
-replace(
-    "_check_dharma_karmadhipati_bhrigu",
-    '''    def _check_dharma_karmadhipati_bhrigu(self, ctx):
+replace("_check_dharma_karmadhipati_bhrigu", '''    def _check_dharma_karmadhipati_bhrigu(self, ctx):
         """Dharma-Karmadhipati (Bhrigu Nandi Nadi, per DB): Jupiter (dharma
         karaka) and Saturn (karma karaka) conjunct, in opposition, or in mutual
         aspect. Primary BNN text unverifiable (R.G. Rao digest only)."""
@@ -228,12 +190,9 @@ replace(
         else:
             return False
         return {"link": link, "is_formed": True,
-                "note": "Jupiter-Saturn link (BNN dharma-karma)."}''',
-)
+                "note": "Jupiter-Saturn link (BNN dharma-karma)."}''')
 
-replace(
-    "_check_vahan",
-    '''    def _check_vahan(self, ctx):
+replace("_check_vahan", '''    def _check_vahan(self, ctx):
         """Jaimini 4th-from-Karakamsa 'prasada' rule (JS Adh.1 Pada 2, approx.
         sutras 45-50; BPHS Karakamsa ch. vv.33-35): Moon and Venus occupying
         or aspecting (rashi drishti) the 4th from Karakamsa, or an exalted
@@ -259,16 +218,15 @@ replace(
         for p, v in pl.items():
             if v is not None and get_sign(v) == fourth and get_planet_dignity(p, v) == "Exalted":
                 return True
-        return False''',
-)
+        return False''')
 
-src = src.replace("\nclass YogaVerifier", H + ARC + "\n\nclass YogaVerifier", 1)
+src=src.replace("\nclass YogaVerifier", H+ARC+"\n\nclass YogaVerifier",1)
 assert "_gh_between" in src.split("class YogaVerifier")[0]
-open(P, "w").write(src)
+open(P,"w").write(src)
 
 # ---- Arishta-bhanga (GH 20, 21, 22, 24, 25) attached to Garga arishtas ----
-src = open(P).read()
-BH = '''
+src=open(P).read()
+BH='''
 _GH_DRISHTI = {"Sun": (7,), "Moon": (7,), "Mercury": (7,), "Venus": (7,),
                "Mars": (4, 7, 8), "Jupiter": (5, 7, 9), "Saturn": (3, 7, 10)}
 # BPHS 26 graha drishti (full aspects). Nodes: no drishti assigned (alternate:
@@ -310,24 +268,15 @@ def _gh_arishta_bhanga(ctx):
             out.append("GH 25")
     return out
 '''
-src = src.replace("\n\nclass YogaVerifier", BH + "\n\nclass YogaVerifier", 1)
+src=src.replace("\n\nclass YogaVerifier", BH+"\n\nclass YogaVerifier",1)
 # attach to rahu/moon (last def) and mars/jup
-src = src.replace(
-    """            "rules": rules,
-            "note": "Rahu-Moon arishta per Garga Hora; check bhanga (GH 20-25).",""",
-    """            "rules": rules,
+src=src.replace('''            "rules": rules,
+            "note": "Rahu-Moon arishta per Garga Hora; check bhanga (GH 20-25).",''','''            "rules": rules,
             "bhanga": _gh_arishta_bhanga(ctx),
             "mother_excepted": (hr == 4 and hm in (1, 7, 10)),
-            "note": "Rahu-Moon arishta per Garga Hora; bhanga lists GH 20-25 cancellers met.",""",
-)
-i = src.rfind("def _check_garga_arishta_mars_jup(")
-j = src.find('"note": "Mars-Jupiter exchange. Conflicting energies per Garga.",', i)
-assert j > 0
-src = (
-    src[:j]
-    + '"bhanga": _gh_arishta_bhanga(ctx),\n                "note": "GH 6: death at 12 (bhanga lists GH 20-25 cancellers met).",'
-    + src[
-        j + len('"note": "Mars-Jupiter exchange. Conflicting energies per Garga.",') :
-    ]
-)
-open(P, "w").write(src)
+            "note": "Rahu-Moon arishta per Garga Hora; bhanga lists GH 20-25 cancellers met.",''')
+i=src.rfind("def _check_garga_arishta_mars_jup(")
+j=src.find('"note": "Mars-Jupiter exchange. Conflicting energies per Garga.",',i)
+assert j>0
+src=src[:j]+'"bhanga": _gh_arishta_bhanga(ctx),\n                "note": "GH 6: death at 12 (bhanga lists GH 20-25 cancellers met).",'+src[j+len('"note": "Mars-Jupiter exchange. Conflicting energies per Garga.",'):]
+open(P,"w").write(src)

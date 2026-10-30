@@ -106,7 +106,6 @@ HELPERS = '''    @staticmethod
 
 '''
 
-
 def trimurti(name, ref_house, houses, doc):
     return f'''    def {name}(self, ctx, school="bphs"):
         """
@@ -138,7 +137,6 @@ def trimurti(name, ref_house, houses, doc):
                 return False
         return True
 '''
-
 
 ARGALA = '''    # ---------------- Argala family (JUS 1.1 argala sutras; Rangacharya) ----------------
     def _argala_ap_order(self, ctx, p):
@@ -353,11 +351,11 @@ AKPK = '''    def _check_jaimini_ak_pk(self, ctx, school="bphs_39_3"):
         return True
 '''
 
-PARIJ_OLD = """        cands = [get_sign_lord(get_sign(pl[d1]))]
+PARIJ_OLD = '''        cands = [get_sign_lord(get_sign(pl[d1]))]
         d9 = ctx.get("charts", {}).get("D9", {})
         nav = get_sign(d9[d1]) if d1 in d9 else int((pl[d1] % 360.0) * 9 // 30) % 12
-        cands.append(get_sign_lord(nav))"""
-PARIJ_NEW = """        d2 = get_sign_lord(get_sign(pl[d1]))
+        cands.append(get_sign_lord(nav))'''
+PARIJ_NEW = '''        d2 = get_sign_lord(get_sign(pl[d1]))
         cands = [d2]
         # JP 7.156 (Sastri Vol I): "the lord of the Navamsa occupied by the lord
         # of the secondly found Rasi" = navamsa lord of D2 (default).
@@ -366,40 +364,22 @@ PARIJ_NEW = """        d2 = get_sign_lord(get_sign(pl[d1]))
         if src in pl:
             d9 = ctx.get("charts", {}).get("D9", {})
             nav = get_sign(d9[src]) if src in d9 else self._vsign(pl[src], "D9")
-            cands.append(get_sign_lord(nav))"""
-
+            cands.append(get_sign_lord(nav))'''
 
 def f20(src, rm, s1):
     src = rm(src, "_check_neechabhanga", NEECH)
-    src = s1(
-        src,
-        "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,",
-        HELPERS
-        + "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,",
-    )
+    src = s1(src, "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,",
+             HELPERS + "    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False,")
     src = s1(src, "use_placement=True):", "use_placement=False):")
     return src
 
-
 def f21(src, rm, s1):
     src = src.replace("class YogaVerifier", "class YogaVerifier", 1)
-    src = rm(
-        src,
-        "_check_brahma_trimurti",
-        trimurti("_check_brahma_trimurti", 1, "(4, 10, 11)", "Brahma (Trimurti)."),
-    )
-    src = rm(
-        src,
-        "_check_hari_trimurti",
-        trimurti("_check_hari_trimurti", 2, "(2, 12, 8)", "Hari (Trimurti)."),
-    )
-    src = rm(
-        src, "_check_hara", trimurti("_check_hara", 7, "(4, 9, 8)", "Hara (Trimurti).")
-    )
-    src = s1(
-        src,
-        '    def _check_brahma_trimurti(self, ctx, school="bphs"):',
-        """    # JP 7.162: Hari = benefics 2/12/8 from L2; Hara = Jupiter, Moon, Mercury
+    src = rm(src, "_check_brahma_trimurti", trimurti("_check_brahma_trimurti", 1, "(4, 10, 11)", "Brahma (Trimurti)."))
+    src = rm(src, "_check_hari_trimurti", trimurti("_check_hari_trimurti", 2, "(2, 12, 8)", "Hari (Trimurti)."))
+    src = rm(src, "_check_hara", trimurti("_check_hara", 7, "(4, 9, 8)", "Hara (Trimurti)."))
+    src = s1(src, "    def _check_brahma_trimurti(self, ctx, school=\"bphs\"):",
+             '''    # JP 7.162: Hari = benefics 2/12/8 from L2; Hara = Jupiter, Moon, Mercury
     # in 4/9/8 from L7; Brahma = Sun, Venus, Mars in 4/10/11 from L1.
     _JP_TRIMURTI = {
         2: ((None, None, None), (2, 12, 8)),
@@ -407,54 +387,31 @@ def f21(src, rm, s1):
         1: (("Sun", "Venus", "Mars"), (4, 10, 11)),
     }
 
-    def _check_brahma_trimurti(self, ctx, school="bphs"):""",
-    )
+    def _check_brahma_trimurti(self, ctx, school="bphs"):''')
     return src
-
 
 def f22(src, rm, s1):
-    for n in (
-        "_check_subhargala",
-        "_check_poornargala",
-        "_check_tripadargala",
-        "_check_ardhargala",
-        "_check_padargala",
-    ):
+    for n in ("_check_subhargala", "_check_poornargala", "_check_tripadargala", "_check_ardhargala", "_check_padargala"):
         s, e = __import__("apply_helpers").span(src, n)
         src = src[:s] + src[e:]
-    src = s1(
-        src,
-        '    def _check_argala(self, ctx, from_point="Lagna", nature="Benefic"):',
-        ARGALA
-        + '\n    def _check_argala(self, ctx, from_point="Lagna", nature="Benefic"):',
-    )
+    src = s1(src, "    def _check_argala(self, ctx, from_point=\"Lagna\", nature=\"Benefic\"):",
+             ARGALA + "\n    def _check_argala(self, ctx, from_point=\"Lagna\", nature=\"Benefic\"):")
     return src
-
 
 def f23(src, rm, s1):
     src = rm(src, "_check_jaimini_rajayoga", JR)
     src = rm(src, "_check_jaimini_ak_pk", AKPK)
-    src = s1(
-        src,
-        """        p1 = k.get(k1_name)
+    src = s1(src, '''        p1 = k.get(k1_name)
         p2 = k.get(k2_name)
         if not p1 or not p2:
-            return False""",
-        """        p1 = k.get(k1_name)
+            return False''', '''        p1 = k.get(k1_name)
         p2 = k.get(k2_name)
         if p1 not in ctx["planets"] or p2 not in ctx["planets"]:
-            return False""",
-    )
-    src = s1(
-        src,
-        "    def _check_parijata_classic(self, ctx, allow_own_sign=False):",
-        '    def _check_parijata_classic(self, ctx, allow_own_sign=False, navamsa_of="D2"):',
-    )
+            return False''')
+    src = s1(src, "    def _check_parijata_classic(self, ctx, allow_own_sign=False):",
+             "    def _check_parijata_classic(self, ctx, allow_own_sign=False, navamsa_of=\"D2\"):")
     src = s1(src, PARIJ_OLD, PARIJ_NEW)
-    src = rm(
-        src,
-        "_check_hari_specific",
-        '''    def _check_hari_specific(self, ctx):
+    src = rm(src, "_check_hari_specific", '''    def _check_hari_specific(self, ctx):
         """Unconfirmed rule kept (no source found): Venus in kendra from L2 and
         L11 conjunct Venus. Fix: missing planets -> False (was longitude 0)."""
         pl = ctx["planets"]
@@ -464,12 +421,8 @@ def f23(src, rm, s1):
             return False
         if self._hn(ctx, "Venus", get_sign(pl[l2])) in (1, 4, 7, 10):
             return is_conjunct(l11, "Venus", pl)
-        return False''',
-    )
-    src = rm(
-        src,
-        "_check_hara_specific",
-        '''    def _check_hara_specific(self, ctx):
+        return False''')
+    src = rm(src, "_check_hara_specific", '''    def _check_hara_specific(self, ctx):
         """Unconfirmed rule kept (no source found): L7 and L9 in kendra/trikona
         from L10. Fix: missing planets -> False (was longitude 0)."""
         pl = ctx["planets"]
@@ -479,14 +432,10 @@ def f23(src, rm, s1):
             return False
         r = get_sign(pl[l10])
         good = (1, 4, 5, 7, 9, 10)
-        return self._hn(ctx, l7, r) in good and self._hn(ctx, l9, r) in good''',
-    )
+        return self._hn(ctx, l7, r) in good and self._hn(ctx, l9, r) in good''')
     return src
 
-
-FIXES = [
-    ("C20_neechabhanga_redteam_helpers_moon_paksha", f20),
-    ("C21_trimurti_bphs_jp_options", f21),
-    ("C22_argala_family_rangacharya", f22),
-    ("C23_jaimini_vargas_akpk_parijata_jp_guards", f23),
-]
+FIXES = [("C20_neechabhanga_redteam_helpers_moon_paksha", f20),
+         ("C21_trimurti_bphs_jp_options", f21),
+         ("C22_argala_family_rangacharya", f22),
+         ("C23_jaimini_vargas_akpk_parijata_jp_guards", f23)]

@@ -2,7 +2,6 @@
 Signs 0-based (0=Aries). Longitude = sign*30 + deg (deg default 15.0).
 Run from repo root: PYTHONPATH=. pytest /workspace/research/yogas/tests/test_batch_A.py
 """
-
 import pytest
 
 from astrology.yogas.engine import YogaVerifier
@@ -14,16 +13,11 @@ AR, TA, GE, CN, LE, VI, LI, SC, SG, CP, AQ, PI = range(12)
 def ctx(asc, opts=None, states=None, d9=None, **pl):
     planets = {}
     for k, v in pl.items():
-        s, d = v if isinstance(v, tuple) else (v, 15.0)
+        s, d = (v if isinstance(v, tuple) else (v, 15.0))
         planets[k] = s * 30 + d
-    return {
-        "planets": planets,
-        "asc_sign": asc,
-        "asc_lon": asc * 30 + 1.0,
-        "charts": {"D9": d9 or {}},
-        "planetary_states": states or {},
-        "yoga_options": opts or {},
-    }
+    return {"planets": planets, "asc_sign": asc, "asc_lon": asc * 30 + 1.0,
+            "charts": {"D9": d9 or {}}, "planetary_states": states or {},
+            "yoga_options": opts or {}}
 
 
 def lib(name, c):
@@ -71,21 +65,15 @@ def test_asubha_only_2nd_fails():
 def test_hamsa_basic_and_combust():
     assert lib("hamsa yoga", ctx(AR, Jupiter=CN, Sun=LE))
     assert not lib("hamsa yoga", ctx(AR, Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
-    assert lib(
-        "hamsa yoga",
-        ctx(
-            AR, {"mahapurusha_combust_gate": False}, Jupiter=(CN, 15.0), Sun=(CN, 20.0)
-        ),
-    )
+    assert lib("hamsa yoga", ctx(AR, {"mahapurusha_combust_gate": False},
+                                 Jupiter=(CN, 15.0), Sun=(CN, 20.0)))
 
 
 def test_malavya_retro_orb():
     # Venus 9 deg from Sun: combust direct (orb 10), not combust retro (orb 8)
     c = ctx(LI, Venus=(LI, 10.0), Sun=(LI, 19.0))
     assert not lib("malavya yoga", c)
-    c = ctx(
-        LI, states={"Venus": {"is_retrograde": True}}, Venus=(LI, 10.0), Sun=(LI, 19.0)
-    )
+    c = ctx(LI, states={"Venus": {"is_retrograde": True}}, Venus=(LI, 10.0), Sun=(LI, 19.0))
     assert lib("malavya yoga", c)
 
 
@@ -96,9 +84,7 @@ def test_planetary_states_override():
 
 
 def test_sasa_from_moon_option():
-    c = ctx(
-        AR, Saturn=LI if False else AQ, Moon=SC
-    )  # AQ = 11th from Lagna, 4th from Moon
+    c = ctx(AR, Saturn=LI if False else AQ, Moon=SC)  # AQ = 11th from Lagna, 4th from Moon
     assert not lib("sasa yoga", c)
     c["yoga_options"] = {"mahapurusha_from_moon": True}
     assert lib("sasa yoga", c)
@@ -131,9 +117,7 @@ def test_gk_kendra_from_lagna_only_with_benefic_aspect():
 
 
 def test_gk_needs_benefic_link():
-    assert not lib(
-        "gaja-kesari", ctx(AR, Jupiter=CN, Moon=AR, Sun=SC, Venus=SC, Mercury=SG)
-    )
+    assert not lib("gaja-kesari", ctx(AR, Jupiter=CN, Moon=AR, Sun=SC, Venus=SC, Mercury=SG))
 
 
 def test_gk_moon_aspect_counts():
@@ -233,12 +217,8 @@ def test_lagnadhi_6th_only_fails_and_aspect_breaks():
 
 # ---- Shakata --------------------------------------------------------------
 def test_shakata_and_cancellation():
-    assert lib(
-        "shakata yoga", ctx(AR, Jupiter=AR, Moon=VI)
-    )  # 6th from Jup, 6th from Lagna
-    assert not lib(
-        "shakata yoga", ctx(SG, Jupiter=AR, Moon=VI)
-    )  # Moon 10th from SG Lagna
+    assert lib("shakata yoga", ctx(AR, Jupiter=AR, Moon=VI))  # 6th from Jup, 6th from Lagna
+    assert not lib("shakata yoga", ctx(SG, Jupiter=AR, Moon=VI))  # Moon 10th from SG Lagna
 
 
 # ---- Vasumati -------------------------------------------------------------
@@ -285,9 +265,7 @@ def _o(**kw):
 
 # ---- engine-wide 0.0 deg ---------------------------------------------------
 def test_no_truthiness_tests_on_planet_longitudes_engine_wide():
-    import ast
-    import pathlib
-
+    import ast, pathlib
     bad = []
     for f in pathlib.Path("astrology").rglob("*.py"):
         tree = ast.parse(f.read_text())
@@ -296,25 +274,13 @@ def test_no_truthiness_tests_on_planet_longitudes_engine_wide():
                 continue
             vs = set()
             for n in ast.walk(fn):
-                if (
-                    isinstance(n, ast.Assign)
-                    and isinstance(n.value, ast.Call)
-                    and isinstance(n.value.func, ast.Attribute)
-                    and n.value.func.attr == "get"
-                    and any(
-                        k in ast.unparse(n.value.func.value)
-                        for k in (
-                            "planets",
-                            "all_bodies",
-                            "lons",
-                            "positions",
-                            "bodies",
-                        )
-                    )
-                ):
+                if (isinstance(n, ast.Assign) and isinstance(n.value, ast.Call)
+                        and isinstance(n.value.func, ast.Attribute) and n.value.func.attr == "get"
+                        and any(k in ast.unparse(n.value.func.value)
+                                for k in ("planets", "all_bodies", "lons", "positions", "bodies"))):
                     vs |= {t.id for t in n.targets if isinstance(t, ast.Name)}
 
-            def tr(e, vs=vs):
+            def tr(e):
                 if isinstance(e, ast.Name):
                     return e.id in vs
                 if isinstance(e, ast.UnaryOp) and isinstance(e.op, ast.Not):
@@ -322,7 +288,6 @@ def test_no_truthiness_tests_on_planet_longitudes_engine_wide():
                 if isinstance(e, ast.BoolOp):
                     return any(tr(v) for v in e.values)
                 return False
-
             for n in ast.walk(fn):
                 if isinstance(n, (ast.If, ast.While, ast.IfExp)) and tr(n.test):
                     bad.append(f"{f}:{n.lineno}")
@@ -493,7 +458,6 @@ def test_yuti_orb_budhaditya_and_chandra_mangala():
 
 # ---- pass 4: occult.md sweep options + Moon nature hook ----------------------
 
-
 def test_moon_nature_paksha_default():
     # elongation 100 -> Shukla benefic; 200 -> Krishna malefic
     assert V._moon_is_benefic(ctx(AR, Sun=(AR, 0.0), Moon=(CN, 10.0)))
@@ -505,14 +469,12 @@ def test_moon_nature_paksha_default():
 
 def test_moon_nature_ashtami_and_edges():
     o = {"moon_nature_mode": "ashtami"}
-    assert not V._moon_is_benefic(ctx(AR, o, Sun=(AR, 0.0), Moon=(GE, 0.0)))  # 60
-    assert V._moon_is_benefic(ctx(AR, o, Sun=(AR, 0.0), Moon=(LI, 20.0)))  # 200
+    assert not V._moon_is_benefic(ctx(AR, o, Sun=(AR, 0.0), Moon=(GE, 0.0)))   # 60
+    assert V._moon_is_benefic(ctx(AR, o, Sun=(AR, 0.0), Moon=(LI, 20.0)))      # 200
     assert not V._moon_is_benefic(ctx(AR, o, Sun=(AR, 0.0), Moon=(GE, 27.0)))  # 87 < 90
     o2 = {"moon_nature_mode": "ashtami", "moon_ashtami_edge": "tithi_start"}
-    assert V._moon_is_benefic(ctx(AR, o2, Sun=(AR, 0.0), Moon=(GE, 27.0)))  # 87 >= 84
-    assert not V._moon_is_benefic(
-        ctx(AR, o2, Sun=(AR, 0.0), Moon=(SG, 25.0))
-    )  # 265 >= 264
+    assert V._moon_is_benefic(ctx(AR, o2, Sun=(AR, 0.0), Moon=(GE, 27.0)))     # 87 >= 84
+    assert not V._moon_is_benefic(ctx(AR, o2, Sun=(AR, 0.0), Moon=(SG, 25.0))) # 265 >= 264
 
 
 def test_moon_nature_always_override_and_callable():
@@ -535,14 +497,14 @@ def test_moon_benefic_aspect_override():
 def test_gk_uses_moon_nature():
     # Jupiter in Cancer (4th from Aries), Moon conjunct Jupiter is the only benefic link
     base = dict(Jupiter=CN, Sun=(LI, 0.0))
-    waxing = ctx(AR, Moon=(CN, 5.0), **base)  # elong 275 -> waning
+    waxing = ctx(AR, Moon=(CN, 5.0), **base)          # elong 275 -> waning
     assert not lib("gaja-kesari", waxing)
     waxing["yoga_options"] = {"moon_nature_mode": "always"}
     assert lib("gaja-kesari", waxing)
 
 
 def test_lagnadhi_fixed_lagna_only_ckn():
-    c = ctx(AR, Jupiter=LI)  # benefic in 7th, movable Lagna
+    c = ctx(AR, Jupiter=LI)                 # benefic in 7th, movable Lagna
     assert lib("lagnadhi yoga", c)
     c["yoga_options"] = {"lagnadhi_fixed_lagna_only": True}
     assert not lib("lagnadhi yoga", c)
@@ -575,11 +537,8 @@ def test_kema_conjunction_switch_jb13_7():
 def test_kema_all_four_kendras_jb13_14():
     # Aries Moon, Libra Lagna: kendras LI,CP,AR,CN. Planets: Mars LI, Saturn CP,
     # Jupiter CN, Moon itself in AR but not counted -> not all four
-    o = {
-        "kema_lagna_kendra_cancels": False,
-        "kema_conjunction_cancels": False,
-        "kema_all_four_kendras_cancels": True,
-    }
+    o = {"kema_lagna_kendra_cancels": False, "kema_conjunction_cancels": False,
+         "kema_all_four_kendras_cancels": True}
     c = ctx(LI, o, Moon=AR, Mars=LI, Saturn=CP, Jupiter=CN)
     assert lib("kemadruma yoga", c)
     c = ctx(LI, o, Moon=AR, Mars=LI, Saturn=CP, Jupiter=CN, Venus=AR)

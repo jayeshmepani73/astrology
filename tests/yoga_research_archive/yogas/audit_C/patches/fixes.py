@@ -1,33 +1,17 @@
 # Each fix: (tag, fn(src, replace_method, sub1) -> src)
 KT = "[1, 4, 7, 10]"
 
-
 def f_viparita(src, rm, s1):
-    src = s1(
-        src,
-        """        if n == "harsha yoga":
-            return self._check_vipareeta_raja(6, ctx)""",
-        """        if n == "harsha yoga":
-            return self._check_viparita_named(6, ctx)""",
-    )
-    src = s1(
-        src,
-        """        if n == "sarala yoga":
-            return self._check_vipareeta_raja(8, ctx)""",
-        """        if n == "sarala yoga":
-            return self._check_viparita_named(8, ctx)""",
-    )
-    src = s1(
-        src,
-        """        if n == "vimala yoga":
-            return self._check_vipareeta_raja(12, ctx)""",
-        """        if n == "vimala yoga":
-            return self._check_viparita_named(12, ctx)""",
-    )
-    src = s1(
-        src,
-        """    def _check_vipareeta_raja(self, l_house, ctx):""",
-        '''    def _check_viparita_named(self, l_house, ctx):
+    src = s1(src, '''        if n == "harsha yoga":
+            return self._check_vipareeta_raja(6, ctx)''', '''        if n == "harsha yoga":
+            return self._check_viparita_named(6, ctx)''')
+    src = s1(src, '''        if n == "sarala yoga":
+            return self._check_vipareeta_raja(8, ctx)''', '''        if n == "sarala yoga":
+            return self._check_viparita_named(8, ctx)''')
+    src = s1(src, '''        if n == "vimala yoga":
+            return self._check_vipareeta_raja(12, ctx)''', '''        if n == "vimala yoga":
+            return self._check_viparita_named(12, ctx)''')
+    src = s1(src, '''    def _check_vipareeta_raja(self, l_house, ctx):''', '''    def _check_viparita_named(self, l_house, ctx):
         """
         Harsha (6), Sarala (8), Vimala (12) - Phaladeepika 6.57 (as cited
         in audit_C); Raman, 300 Combinations (1947) #109-111.
@@ -40,10 +24,8 @@ def f_viparita(src, rm, s1):
         h = get_house_num_from_lagna(get_sign(ctx["planets"][lord]), ctx["asc_sign"])
         return h in [6, 8, 12]
 
-    def _check_vipareeta_raja(self, l_house, ctx):''',
-    )
+    def _check_vipareeta_raja(self, l_house, ctx):''')
     return src
-
 
 NEECHA = '''    def _check_neechabhanga(self, ctx, include_exalted_here_variant=False):
         """
@@ -88,11 +70,8 @@ NEECHA = '''    def _check_neechabhanga(self, ctx, include_exalted_here_variant=
                 return True
         return False
 '''
-
-
 def f_neecha(src, rm, s1):
     return rm(src, "_check_neechabhanga", NEECHA)
-
 
 KK = '''    def _check_kendra_kona_rajayoga(self, ctx):
         """
@@ -133,11 +112,8 @@ KK = '''    def _check_kendra_kona_rajayoga(self, ctx):
                     return True
         return False
 '''
-
-
 def f_kk(src, rm, s1):
     return rm(src, "_check_kendra_kona_rajayoga", KK, occ=-1)
-
 
 DK = '''    def _check_dharma_karmadhipati(self, ctx):
         """
@@ -161,11 +137,8 @@ DK = '''    def _check_dharma_karmadhipati(self, ctx):
         s9, s10 = get_sign(pl[l9]), get_sign(pl[l10])
         return SIGN_LORDS[s9] == l10 and SIGN_LORDS[s10] == l9
 '''
-
-
 def f_dk(src, rm, s1):
     return rm(src, "_check_dharma_karmadhipati", DK)
-
 
 GAURI = '''    def _check_gauri(self, ctx, school="raman_primary"):
         """
@@ -210,11 +183,8 @@ GAURI = '''    def _check_gauri(self, ctx, school="raman_primary"):
         return {"lagna_lord": ll, "10th_lord": l10, "navamsa_dispositor": nl,
                 "is_formed": True, "note": "Raman #28 (1947)"}
 '''
-
-
 def f_gauri(src, rm, s1):
     return rm(src, "_check_gauri", GAURI)
-
 
 RAMAN_SPECIFIC = '''    def _hn(self, ctx, p, ref_sign=None):
         """House of planet p from ref_sign (default lagna); None if absent."""
@@ -230,11 +200,8 @@ RAMAN_SPECIFIC = '''    def _hn(self, ctx, p, ref_sign=None):
                 and self._hn(ctx, get_house_lord(9, a)) == 10
                 and self._hn(ctx, get_house_lord(10, a)) == 5)
 '''
-
-
 def f_shiva(src, rm, s1):
     return rm(src, "_check_shiva_yoga_raj", RAMAN_SPECIFIC)
-
 
 INDRA = '''    def _check_indra_yoga(self, ctx):
         """Indra Yoga - Raman 300 Comb. (1947) #66: lords of 5 and 11
@@ -246,11 +213,8 @@ INDRA = '''    def _check_indra_yoga(self, ctx):
         return (self._hn(ctx, l5) == 11 and self._hn(ctx, l11) == 5
                 and self._hn(ctx, "Moon") == 5)
 '''
-
-
 def f_indra(src, rm, s1):
     return rm(src, "_check_indra_yoga", INDRA)
-
 
 BRAHMA = '''    def _check_brahma_specific(self, ctx):
         """Brahma Yoga - Raman 300 Comb. (1947) #65: Jupiter in a kendra from
@@ -269,17 +233,11 @@ BRAHMA = '''    def _check_brahma_specific(self, ctx):
                 and (k_from("Mercury", get_house_lord(1, a))
                      or k_from("Mercury", get_house_lord(10, a))))
 '''
-
-
 def f_brahma(src, rm, s1):
     return rm(src, "_check_brahma_specific", BRAHMA)
 
-
 def f_subhapada(src, rm, s1):
-    return rm(
-        src,
-        "_check_subhapada",
-        '''    def _check_subhapada(self, ctx):
+    return rm(src, "_check_subhapada", '''    def _check_subhapada(self, ctx):
         """Subhapada (source unverified): L1, L4, L9 all in exaltation/own/MT.
         Fix: dignity string is "Own" (was "Own Sign"); missing lord -> False."""
         a = ctx["asc_sign"]
@@ -288,9 +246,7 @@ def f_subhapada(src, rm, s1):
         if any(p not in pl for p in ps):
             return False
         return all(get_planet_dignity(p, pl[p]) in ("Exalted", "Own", "Moolatrikona") for p in ps)
-''',
-    )
-
+''')
 
 PARIJATA = '''    def _check_parijata_classic(self, ctx, allow_own_sign=False):
         """
@@ -322,20 +278,13 @@ PARIJATA = '''    def _check_parijata_classic(self, ctx, allow_own_sign=False):
                 return True
         return False
 '''
-
-
 def f_parijata(src, rm, s1):
     src = rm(src, "_check_parijata_classic", PARIJATA)
-    src = rm(
-        src,
-        "_check_parijata_yoga",
-        '''    def _check_parijata_yoga(self, ctx):
+    src = rm(src, "_check_parijata_yoga", '''    def _check_parijata_yoga(self, ctx):
         """Same yoga as 'parijata yoga (parashara)': JP 7.156 (see there)."""
         return self._check_parijata_classic(ctx)
-''',
-    )
+''')
     return src
-
 
 JAI = '''    def _special_lagna_signs(self, ctx):
         sl = ctx.get("special_lagnas", {}) or {}
@@ -367,21 +316,13 @@ JAI = '''    def _special_lagna_signs(self, ctx):
                 return True
         return False
 '''
-
-
 def f_jaimini(src, rm, s1):
     src = rm(src, "_check_jaimini_rajayoga", JAI)
-    src = rm(
-        src,
-        "_check_parama_raja",
-        '''    def _check_parama_raja(self, ctx):
+    src = rm(src, "_check_parama_raja", '''    def _check_parama_raja(self, ctx):
         """Dispatched 'parama raja (jaimini)': same JUS 1.3.24 rule."""
         return self._check_jaimini_rajayoga(ctx)
-''',
-        occ=-1,
-    )
+''', occ=-1)
     return src
-
 
 SENA = '''    def _check_senadhipa(self, ctx, refs=("AK", "AL", "Lagna"), need_both=True):
         """
@@ -416,59 +357,35 @@ SENA = '''    def _check_senadhipa(self, ctx, refs=("AK", "AL", "Lagna"), need_b
                 return True
         return False
 '''
-
-
 def f_sena(src, rm, s1):
     return rm(src, "_check_senadhipa", SENA)
 
-
 def f_missing(src, rm, s1):
-    src = rm(
-        src,
-        "_check_karmadhipati",
-        '''    def _check_karmadhipati(self, ctx):
+    src = rm(src, "_check_karmadhipati", '''    def _check_karmadhipati(self, ctx):
         """10th lord in a kendra from Lagna (source unverified). Missing -> False."""
         return self._hn(ctx, get_house_lord(10, ctx["asc_sign"])) in (1, 4, 7, 10)
-''',
-    )
-    src = rm(
-        src,
-        "_check_shakra_yoga",
-        '''    def _check_shakra_yoga(self, ctx):
+''')
+    src = rm(src, "_check_shakra_yoga", '''    def _check_shakra_yoga(self, ctx):
         """Unverified rule kept: Venus 9th from Moon, Jupiter 4th from Venus."""
         pl = ctx["planets"]
         if "Moon" not in pl or "Venus" not in pl:
             return False
         return (self._hn(ctx, "Venus", get_sign(pl["Moon"])) == 9
                 and self._hn(ctx, "Jupiter", get_sign(pl["Venus"])) == 4)
-''',
-    )
-    src = rm(
-        src,
-        "_check_vishwa_yoga",
-        '''    def _check_vishwa_yoga(self, ctx):
+''')
+    src = rm(src, "_check_vishwa_yoga", '''    def _check_vishwa_yoga(self, ctx):
         """Unverified rule kept: Jupiter and Venus in the 10th."""
         return self._hn(ctx, "Jupiter") == 10 and self._hn(ctx, "Venus") == 10
-''',
-    )
-    src = rm(
-        src,
-        "_check_kala_yoga",
-        '''    def _check_kala_yoga(self, ctx):
+''')
+    src = rm(src, "_check_kala_yoga", '''    def _check_kala_yoga(self, ctx):
         """Unverified rule kept: Jupiter and Saturn in the 10th."""
         return self._hn(ctx, "Jupiter") == 10 and self._hn(ctx, "Saturn") == 10
-''',
-    )
-    src = rm(
-        src,
-        "_check_narayana_angular",
-        '''    def _check_narayana_angular(self, ctx):
+''')
+    src = rm(src, "_check_narayana_angular", '''    def _check_narayana_angular(self, ctx):
         """Unverified rule kept: Mercury, Jupiter, Venus all in kendras."""
         return all(self._hn(ctx, p) in (1, 4, 7, 10) for p in ("Mercury", "Jupiter", "Venus"))
-''',
-    )
+''')
     return src
-
 
 FIXES = [
     ("C01_viparita_harsha_sarala_vimala", f_viparita),

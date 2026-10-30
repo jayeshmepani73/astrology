@@ -1280,15 +1280,15 @@ Engine: `astrology/yogas/engine.py` (9056 lines). Dispatch: `verify_chart` → l
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_ubhayachari(self, ctx):
-    """
-    Ubhayachari Yoga - Nadi Astrology
-    Formation: Sun with Moon, Rahu, or Ketu in 2nd house from Sun AND Sun with Moon, Rahu, or Ketu in 12th house from Sun.
-    Effects: The native has dual nature, moving between extremes; may have fluctuating fortunes.
-    """
-    return self._check_adj("Sun", 2, ["Moon", "Rahu", "Ketu"], ctx) and self._check_adj(
-        "Sun", 12, ["Moon", "Rahu", "Ketu"], ctx
-    )
+    def _check_ubhayachari(self, ctx):
+        """
+        Ubhayachari Yoga - Nadi Astrology
+        Formation: Sun with Moon, Rahu, or Ketu in 2nd house from Sun AND Sun with Moon, Rahu, or Ketu in 12th house from Sun.
+        Effects: The native has dual nature, moving between extremes; may have fluctuating fortunes.
+        """
+        return self._check_adj(
+            "Sun", 2, ["Moon", "Rahu", "Ketu"], ctx
+        ) and self._check_adj("Sun", 12, ["Moon", "Rahu", "Ketu"], ctx)
 ```
 </details>
 
@@ -1388,16 +1388,18 @@ def _check_ubhayachari(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_vasumati_yoga(self, ctx):
-    benefics = ["Mercury", "Jupiter", "Venus"]
-    upachaya = [3, 6, 10, 11]
-    count = 0
-    for b in benefics:
-        if b in ctx["planets"]:
-            h = get_house_num_from_lagna(get_sign(ctx["planets"][b]), ctx["asc_sign"])
-            if h in upachaya:
-                count += 1
-    return count >= 3
+    def _check_vasumati_yoga(self, ctx):
+        benefics = ["Mercury", "Jupiter", "Venus"]
+        upachaya = [3, 6, 10, 11]
+        count = 0
+        for b in benefics:
+            if b in ctx["planets"]:
+                h = get_house_num_from_lagna(
+                    get_sign(ctx["planets"][b]), ctx["asc_sign"]
+                )
+                if h in upachaya:
+                    count += 1
+        return count >= 3
 ```
 </details>
 
@@ -1646,22 +1648,24 @@ def _check_vasumati_yoga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_gurumangala(self, ctx):
-    """Gurumangala: Jupiter+Mars conjunction or mutual aspect."""
-    planets = ctx["planets"]
-    jup = planets.get("Jupiter")
-    mars = planets.get("Mars")
-    if jup is None or mars is None:
-        return False
-    conjunct = get_sign(jup) == get_sign(mars)
-    mutual = has_mutual_aspect("Jupiter", "Mars", planets) if not conjunct else False
-    if not conjunct and not mutual:
-        return False
-    return {
-        "link": "Conjunction" if conjunct else "Mutual Aspect",
-        "is_formed": True,
-        "note": "Guru-Mangal. Courage with wisdom. Success in ventures.",
-    }
+    def _check_gurumangala(self, ctx):
+        """Gurumangala: Jupiter+Mars conjunction or mutual aspect."""
+        planets = ctx["planets"]
+        jup = planets.get("Jupiter")
+        mars = planets.get("Mars")
+        if jup is None or mars is None:
+            return False
+        conjunct = get_sign(jup) == get_sign(mars)
+        mutual = (
+            has_mutual_aspect("Jupiter", "Mars", planets) if not conjunct else False
+        )
+        if not conjunct and not mutual:
+            return False
+        return {
+            "link": "Conjunction" if conjunct else "Mutual Aspect",
+            "is_formed": True,
+            "note": "Guru-Mangal. Courage with wisdom. Success in ventures.",
+        }
 ```
 </details>
 
@@ -4160,33 +4164,35 @@ def _check_gurumangala(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_trimurti_yoga(self, ctx):
-    """
-    Trimurti Yoga ('The Trinity') - BPHS Ch 36
-    Formation: Natural Benefic Planets (Jupiter, Venus, Mercury) must occupy the 2nd, 9th, and 11th houses.
-    One in each house.
-    """
-    # Check 2, 9, 11 for Benefics
-    benefics = ["Jupiter", "Venus", "Mercury"]
-    # Moon can count if strong, but standard rule implies the major benefics
-    # Let's check strict placement: One benefic in 2, One in 9, One in 11.
+    def _check_trimurti_yoga(self, ctx):
+        """
+        Trimurti Yoga ('The Trinity') - BPHS Ch 36
+        Formation: Natural Benefic Planets (Jupiter, Venus, Mercury) must occupy the 2nd, 9th, and 11th houses.
+        One in each house.
+        """
+        # Check 2, 9, 11 for Benefics
+        benefics = ["Jupiter", "Venus", "Mercury"]
+        # Moon can count if strong, but standard rule implies the major benefics
+        # Let's check strict placement: One benefic in 2, One in 9, One in 11.
 
-    houses_to_check = [2, 9, 11]
-    occupied_count = 0
+        houses_to_check = [2, 9, 11]
+        occupied_count = 0
 
-    for h in houses_to_check:
-        has_ben = False
-        for p in benefics:
-            if p not in ctx["planets"]:
-                continue
-            ph = get_house_num_from_lagna(get_sign(ctx["planets"][p]), ctx["asc_sign"])
-            if ph == h:
-                has_ben = True
-                break
-        if has_ben:
-            occupied_count += 1
+        for h in houses_to_check:
+            has_ben = False
+            for p in benefics:
+                if p not in ctx["planets"]:
+                    continue
+                ph = get_house_num_from_lagna(
+                    get_sign(ctx["planets"][p]), ctx["asc_sign"]
+                )
+                if ph == h:
+                    has_ben = True
+                    break
+            if has_ben:
+                occupied_count += 1
 
-    return occupied_count == 3
+        return occupied_count == 3
 ```
 </details>
 
@@ -4463,91 +4469,94 @@ def _check_trimurti_yoga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_jaimini_rajayoga(self, ctx):
-    # Supreme Jaimini Rajayoga (JUS 1.3.24-27)
-    # One planet aspects Janma Lagna + Hora Lagna + Ghatika Lagna
+    def _check_jaimini_rajayoga(self, ctx):
+        # Supreme Jaimini Rajayoga (JUS 1.3.24-27)
+        # One planet aspects Janma Lagna + Hora Lagna + Ghatika Lagna
 
-    # 1. Check for Supreme Yoga using Special Lagnas if available
-    if "Hora Lagna" in ctx["special_lagnas"] and "Ghati Lagna" in ctx["special_lagnas"]:
-        jl_sign = ctx["asc_sign"]
-        hl_lon = ctx["special_lagnas"]["Hora Lagna"]
-        gl_lon = ctx["special_lagnas"]["Ghati Lagna"]
+        # 1. Check for Supreme Yoga using Special Lagnas if available
+        if (
+            "Hora Lagna" in ctx["special_lagnas"]
+            and "Ghati Lagna" in ctx["special_lagnas"]
+        ):
+            jl_sign = ctx["asc_sign"]
+            hl_lon = ctx["special_lagnas"]["Hora Lagna"]
+            gl_lon = ctx["special_lagnas"]["Ghati Lagna"]
 
-        hl_sign = get_sign(hl_lon)
-        gl_sign = get_sign(gl_lon)
+            hl_sign = get_sign(hl_lon)
+            gl_sign = get_sign(gl_lon)
 
-        # Check for any planet aspecting all three
-        # Jaimini Aspects:
-        # Movable (1,4,7,10) aspect Fixed (2,5,8,11) except adjacent
-        # Fixed aspect Movable except adjacent
-        # Dual aspect other Duals
+            # Check for any planet aspecting all three
+            # Jaimini Aspects:
+            # Movable (1,4,7,10) aspect Fixed (2,5,8,11) except adjacent
+            # Fixed aspect Movable except adjacent
+            # Dual aspect other Duals
 
-        def get_rashi_aspects(s):
-            # s is 0-based index
-            from astrology.utils import check_dual, check_fixed, check_movable
+            def get_rashi_aspects(s):
+                # s is 0-based index
+                from astrology.utils import check_dual, check_fixed, check_movable
 
-            if check_movable(
-                s + 1
-            ):  # util expects 1-based house num for k/t checks? No, Movable check usually expects Sign Index?
-                # Let's check utility usage or implement raw.
-                # Raw: 0(Ar), 3(Cn), 6(Li), 9(Cp) -> Aspect Fixed (1,4,7,10) except (s+1) or (s-1)?
-                # Aries(0) aspects Leo(4), Scorp(7), Aqu(10) (Fixed, excludes Tau(1))
-                # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
-                # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
-                # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
-                if s == 0:
-                    return [4, 7, 10]
-                if s == 3:
-                    return [7, 10, 1]
-                if s == 6:
-                    return [10, 1, 4]
-                if s == 9:
-                    return [1, 4, 7]
+                if check_movable(
+                    s + 1
+                ):  # util expects 1-based house num for k/t checks? No, Movable check usually expects Sign Index?
+                    # Let's check utility usage or implement raw.
+                    # Raw: 0(Ar), 3(Cn), 6(Li), 9(Cp) -> Aspect Fixed (1,4,7,10) except (s+1) or (s-1)?
+                    # Aries(0) aspects Leo(4), Scorp(7), Aqu(10) (Fixed, excludes Tau(1))
+                    # Cancer(3) aspects Scorp(7), Aqu(10), Tau(1) (Fixed, excludes Leo(4))
+                    # Libra(6) aspects Aqu(10), Tau(1), Leo(4) (Fixed, excludes Scorp(7))
+                    # Cap(9) aspects Tau(1), Leo(4), Scorp(7) (Fixed, excludes Aqu(10))
+                    if s == 0:
+                        return [4, 7, 10]
+                    if s == 3:
+                        return [7, 10, 1]
+                    if s == 6:
+                        return [10, 1, 4]
+                    if s == 9:
+                        return [1, 4, 7]
 
-            elif check_fixed(s + 1):
-                # Fixed aspects Movable except adjacent (prev)
-                # Tau(1) aspects Cn(3), Li(6), Cp(9) (Movable, excludes Ar(0))
-                # Leo(4) aspects Li(6), Cp(9), Ar(0) (Movable, excludes Cn(3))
-                # Sc(7) aspects Cp(9), Ar(0), Cn(3) (Movable, excludes Li(6))
-                # Aq(10) aspects Ar(0), Cn(3), Li(6) (Movable, excludes Cp(9))
-                if s == 1:
-                    return [3, 6, 9]
-                if s == 4:
-                    return [6, 9, 0]
-                if s == 7:
-                    return [9, 0, 3]
-                if s == 10:
-                    return [0, 3, 6]
+                elif check_fixed(s + 1):
+                    # Fixed aspects Movable except adjacent (prev)
+                    # Tau(1) aspects Cn(3), Li(6), Cp(9) (Movable, excludes Ar(0))
+                    # Leo(4) aspects Li(6), Cp(9), Ar(0) (Movable, excludes Cn(3))
+                    # Sc(7) aspects Cp(9), Ar(0), Cn(3) (Movable, excludes Li(6))
+                    # Aq(10) aspects Ar(0), Cn(3), Li(6) (Movable, excludes Cp(9))
+                    if s == 1:
+                        return [3, 6, 9]
+                    if s == 4:
+                        return [6, 9, 0]
+                    if s == 7:
+                        return [9, 0, 3]
+                    if s == 10:
+                        return [0, 3, 6]
 
-            elif check_dual(s + 1):
-                # Dual(2,5,8,11) aspects other Duals
-                # Gem(2) aspects Vir(5), Sag(8), Pis(11)
-                others = list(DUAL_SIGNS)  # Make a copy to modify
-                others.remove(s)
-                return others
-            return []
+                elif check_dual(s + 1):
+                    # Dual(2,5,8,11) aspects other Duals
+                    # Gem(2) aspects Vir(5), Sag(8), Pis(11)
+                    others = list(DUAL_SIGNS)  # Make a copy to modify
+                    others.remove(s)
+                    return others
+                return []
 
-        target_signs = {jl_sign, hl_sign, gl_sign}
+            target_signs = {jl_sign, hl_sign, gl_sign}
 
-        for _p_name, p_lon in ctx["planets"].items():
-            p_sign = get_sign(p_lon)
-            aspects = set(get_rashi_aspects(p_sign))
-            aspects.add(
-                p_sign
-            )  # Planet aspects its own sign by presence? Usually yes for "influence".
+            for _p_name, p_lon in ctx["planets"].items():
+                p_sign = get_sign(p_lon)
+                aspects = set(get_rashi_aspects(p_sign))
+                aspects.add(
+                    p_sign
+                )  # Planet aspects its own sign by presence? Usually yes for "influence".
 
-            # Check coverage
-            if target_signs.issubset(aspects):
-                return True
+                # Check coverage
+                if target_signs.issubset(aspects):
+                    return True
 
-    # 2. Fallback to Karaka Association (Standard)
-    return (
-        self._check_jaimini_karaka_relation("Atmakaraka", "Amatyakaraka", ctx)
-        or self._check_jaimini_karaka_relation("Atmakaraka", "Putrakaraka", ctx)
-        or self._check_jaimini_karaka_relation("Atmakaraka", "Darakaraka", ctx)
-        or self._check_jaimini_karaka_relation("Amatyakaraka", "Putrakaraka", ctx)
-        or self._check_jaimini_karaka_relation("Amatyakaraka", "Darakaraka", ctx)
-    )
+        # 2. Fallback to Karaka Association (Standard)
+        return (
+            self._check_jaimini_karaka_relation("Atmakaraka", "Amatyakaraka", ctx)
+            or self._check_jaimini_karaka_relation("Atmakaraka", "Putrakaraka", ctx)
+            or self._check_jaimini_karaka_relation("Atmakaraka", "Darakaraka", ctx)
+            or self._check_jaimini_karaka_relation("Amatyakaraka", "Putrakaraka", ctx)
+            or self._check_jaimini_karaka_relation("Amatyakaraka", "Darakaraka", ctx)
+        )
 ```
 </details>
 
@@ -5324,20 +5333,22 @@ def _check_jaimini_rajayoga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_shakra_yoga(self, ctx):
-    moon_sign = get_sign(ctx["planets"].get("Moon", 0))
-    if (
-        get_house_num_from_lagna(get_sign(ctx["planets"].get("Venus", 0)), moon_sign)
-        == 9
-    ):
-        ven_sign = get_sign(ctx["planets"].get("Venus", 0))
-        return (
+    def _check_shakra_yoga(self, ctx):
+        moon_sign = get_sign(ctx["planets"].get("Moon", 0))
+        if (
             get_house_num_from_lagna(
-                get_sign(ctx["planets"].get("Jupiter", 0)), ven_sign
+                get_sign(ctx["planets"].get("Venus", 0)), moon_sign
             )
-            == 4
-        )
-    return False
+            == 9
+        ):
+            ven_sign = get_sign(ctx["planets"].get("Venus", 0))
+            return (
+                get_house_num_from_lagna(
+                    get_sign(ctx["planets"].get("Jupiter", 0)), ven_sign
+                )
+                == 4
+            )
+        return False
 ```
 </details>
 
@@ -5465,13 +5476,15 @@ def _check_shakra_yoga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_narayana_angular(self, ctx):
-    p_list = ["Mercury", "Jupiter", "Venus"]
-    houses = [
-        get_house_num_from_lagna(get_sign(ctx["planets"].get(p, 0)), ctx["asc_sign"])
-        for p in p_list
-    ]
-    return all(h in [1, 4, 7, 10] for h in houses)
+    def _check_narayana_angular(self, ctx):
+        p_list = ["Mercury", "Jupiter", "Venus"]
+        houses = [
+            get_house_num_from_lagna(
+                get_sign(ctx["planets"].get(p, 0)), ctx["asc_sign"]
+            )
+            for p in p_list
+        ]
+        return all(h in [1, 4, 7, 10] for h in houses)
 ```
 </details>
 
@@ -5578,18 +5591,15 @@ def _check_narayana_angular(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_hari_specific(self, ctx):
-    l2 = get_house_lord(2, ctx["asc_sign"])
-    l2_sign = get_sign(ctx["planets"].get(l2, 0))
-    if get_house_num_from_lagna(get_sign(ctx["planets"].get("Venus", 0)), l2_sign) in [
-        1,
-        4,
-        7,
-        10,
-    ]:
-        l11 = get_house_lord(11, ctx["asc_sign"])
-        return is_conjunct(l11, "Venus", ctx["planets"])
-    return False
+    def _check_hari_specific(self, ctx):
+        l2 = get_house_lord(2, ctx["asc_sign"])
+        l2_sign = get_sign(ctx["planets"].get(l2, 0))
+        if get_house_num_from_lagna(
+            get_sign(ctx["planets"].get("Venus", 0)), l2_sign
+        ) in [1, 4, 7, 10]:
+            l11 = get_house_lord(11, ctx["asc_sign"])
+            return is_conjunct(l11, "Venus", ctx["planets"])
+        return False
 ```
 </details>
 
@@ -5886,56 +5896,60 @@ def _check_hari_specific(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_devendra(self, ctx):
-    """
-    Devendra Yoga - BPHS Chapter 36
-    Formation: Fixed Lagna (Fixed Signs) AND Exchange between Lagna/11th Lords AND Exchange between 2nd/10th Lords.
-    Named after the King of Gods (Indra).
-    Effects: The native becomes a ruler of men, comparable to Indra; possesses immense wealth (2nd/11th connection);
-    enjoys a high reputation; commands vast resources; is beautiful or attractive; and has a regal demeanor.
-    It creates a powerful link between Self (1st), Gains (11th), Wealth (2nd), and Career (10th).
-    Context: Indra is the deity of thunder, rain, and the heavens, symbolizing supreme sovereignty.
-    """
-    # Check for Fixed Lagna (Taurus=1, Leo=4, Scorpio=7, Aquarius=10)
-    fixed_signs = FIXED_SIGNS
-    if ctx["asc_sign"] not in fixed_signs:
-        return False
+    def _check_devendra(self, ctx):
+        """
+        Devendra Yoga - BPHS Chapter 36
+        Formation: Fixed Lagna (Fixed Signs) AND Exchange between Lagna/11th Lords AND Exchange between 2nd/10th Lords.
+        Named after the King of Gods (Indra).
+        Effects: The native becomes a ruler of men, comparable to Indra; possesses immense wealth (2nd/11th connection);
+        enjoys a high reputation; commands vast resources; is beautiful or attractive; and has a regal demeanor.
+        It creates a powerful link between Self (1st), Gains (11th), Wealth (2nd), and Career (10th).
+        Context: Indra is the deity of thunder, rain, and the heavens, symbolizing supreme sovereignty.
+        """
+        # Check for Fixed Lagna (Taurus=1, Leo=4, Scorpio=7, Aquarius=10)
+        fixed_signs = FIXED_SIGNS
+        if ctx["asc_sign"] not in fixed_signs:
+            return False
 
-    # Get house lords
-    l1_lord = get_house_lord(1, ctx["asc_sign"])
-    l11_lord = get_house_lord(11, ctx["asc_sign"])
-    l2_lord = get_house_lord(2, ctx["asc_sign"])
-    l10_lord = get_house_lord(10, ctx["asc_sign"])
+        # Get house lords
+        l1_lord = get_house_lord(1, ctx["asc_sign"])
+        l11_lord = get_house_lord(11, ctx["asc_sign"])
+        l2_lord = get_house_lord(2, ctx["asc_sign"])
+        l10_lord = get_house_lord(10, ctx["asc_sign"])
 
-    if not all([l1_lord, l11_lord, l2_lord, l10_lord]):
-        return False
+        if not all([l1_lord, l11_lord, l2_lord, l10_lord]):
+            return False
 
-    # Check if l1_lord is in position of l11_lord and vice versa (exchange)
-    l1_lord_pos = ctx["planets"].get(l1_lord)
-    l11_lord_pos = ctx["planets"].get(l11_lord)
-    l2_lord_pos = ctx["planets"].get(l2_lord)
-    l10_lord_pos = ctx["planets"].get(l10_lord)
+        # Check if l1_lord is in position of l11_lord and vice versa (exchange)
+        l1_lord_pos = ctx["planets"].get(l1_lord)
+        l11_lord_pos = ctx["planets"].get(l11_lord)
+        l2_lord_pos = ctx["planets"].get(l2_lord)
+        l10_lord_pos = ctx["planets"].get(l10_lord)
 
-    if not all([l1_lord_pos, l11_lord_pos, l2_lord_pos, l10_lord_pos]):
-        return False
+        if not all([l1_lord_pos, l11_lord_pos, l2_lord_pos, l10_lord_pos]):
+            return False
 
-    # Check exchange between Lagna (1st) and 11th lords
-    l1_house_from_l11 = get_house_num_from_lagna(get_sign(l1_lord_pos), ctx["asc_sign"])
-    l11_house_from_l1 = get_house_num_from_lagna(
-        get_sign(l11_lord_pos), ctx["asc_sign"]
-    )
+        # Check exchange between Lagna (1st) and 11th lords
+        l1_house_from_l11 = get_house_num_from_lagna(
+            get_sign(l1_lord_pos), ctx["asc_sign"]
+        )
+        l11_house_from_l1 = get_house_num_from_lagna(
+            get_sign(l11_lord_pos), ctx["asc_sign"]
+        )
 
-    exchange_1_11 = l1_house_from_l11 == 11 and l11_house_from_l1 == 1
+        exchange_1_11 = l1_house_from_l11 == 11 and l11_house_from_l1 == 1
 
-    # Check exchange between 2nd and 10th lords
-    l2_house_from_l10 = get_house_num_from_lagna(get_sign(l2_lord_pos), ctx["asc_sign"])
-    l10_house_from_l2 = get_house_num_from_lagna(
-        get_sign(l10_lord_pos), ctx["asc_sign"]
-    )
+        # Check exchange between 2nd and 10th lords
+        l2_house_from_l10 = get_house_num_from_lagna(
+            get_sign(l2_lord_pos), ctx["asc_sign"]
+        )
+        l10_house_from_l2 = get_house_num_from_lagna(
+            get_sign(l10_lord_pos), ctx["asc_sign"]
+        )
 
-    exchange_2_10 = l2_house_from_l10 == 10 and l10_house_from_l2 == 2
+        exchange_2_10 = l2_house_from_l10 == 10 and l10_house_from_l2 == 2
 
-    return exchange_1_11 and exchange_2_10
+        return exchange_1_11 and exchange_2_10
 ```
 </details>
 
@@ -8971,40 +8985,42 @@ def _check_devendra(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_shakti_pravrajya(self, ctx):
-    """Shakti Pravrajya Yoga: 4+ planets in one house AND Moon conjunct/aspected by Saturn."""
-    planets = ctx["planets"]
-    asc_sign = ctx["asc_sign"]
-    house_counts = {}
-    for p, lon in planets.items():
-        if p in ["Ascendant", "Uranus", "Neptune", "Pluto"]:
-            continue
-        h = get_house_num_from_lagna(get_sign(lon), asc_sign)
-        house_counts.setdefault(h, []).append(p)
-    cluster_house = None
-    cluster_planets = []
-    for h, ps in house_counts.items():
-        if len(ps) >= 4:
-            cluster_house = h
-            cluster_planets = ps
-            break
-    if not cluster_house:
-        return False
-    moon_lon = planets.get("Moon")
-    sat_lon = planets.get("Saturn")
-    if moon_lon is None or sat_lon is None:
-        return False
-    conjunct = get_sign(moon_lon) == get_sign(sat_lon)
-    sat_asp = has_mutual_aspect("Saturn", "Moon", planets) if not conjunct else False
-    if not conjunct and not sat_asp:
-        return False
-    return {
-        "cluster_house": cluster_house,
-        "planets": cluster_planets,
-        "moon_saturn": "Conjunction" if conjunct else "Aspect",
-        "is_formed": True,
-        "note": "Renunciation yoga. Native inclined towards asceticism.",
-    }
+    def _check_shakti_pravrajya(self, ctx):
+        """Shakti Pravrajya Yoga: 4+ planets in one house AND Moon conjunct/aspected by Saturn."""
+        planets = ctx["planets"]
+        asc_sign = ctx["asc_sign"]
+        house_counts = {}
+        for p, lon in planets.items():
+            if p in ["Ascendant", "Uranus", "Neptune", "Pluto"]:
+                continue
+            h = get_house_num_from_lagna(get_sign(lon), asc_sign)
+            house_counts.setdefault(h, []).append(p)
+        cluster_house = None
+        cluster_planets = []
+        for h, ps in house_counts.items():
+            if len(ps) >= 4:
+                cluster_house = h
+                cluster_planets = ps
+                break
+        if not cluster_house:
+            return False
+        moon_lon = planets.get("Moon")
+        sat_lon = planets.get("Saturn")
+        if moon_lon is None or sat_lon is None:
+            return False
+        conjunct = get_sign(moon_lon) == get_sign(sat_lon)
+        sat_asp = (
+            has_mutual_aspect("Saturn", "Moon", planets) if not conjunct else False
+        )
+        if not conjunct and not sat_asp:
+            return False
+        return {
+            "cluster_house": cluster_house,
+            "planets": cluster_planets,
+            "moon_saturn": "Conjunction" if conjunct else "Aspect",
+            "is_formed": True,
+            "note": "Renunciation yoga. Native inclined towards asceticism.",
+        }
 ```
 </details>
 
@@ -9783,27 +9799,29 @@ def _check_shakti_pravrajya(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_mrityu(self, ctx):
-    """
-    Mrityu: 8th Lord in Lagna, or Lagna Lord in 8th.
-    """
-    l1 = ctx["asc_lord"]
-    l8 = get_house_lord(8, ctx["asc_sign"])
+    def _check_mrityu(self, ctx):
+        """
+        Mrityu: 8th Lord in Lagna, or Lagna Lord in 8th.
+        """
+        l1 = ctx["asc_lord"]
+        l8 = get_house_lord(8, ctx["asc_sign"])
 
-    l1_house = get_house_num_from_lagna(ctx["planets"][l1], ctx["asc_sign"])
-    l8_house = (
-        get_house_num_from_lagna(ctx["planets"][l8], ctx["asc_sign"]) if l8 else None
-    )
+        l1_house = get_house_num_from_lagna(ctx["planets"][l1], ctx["asc_sign"])
+        l8_house = (
+            get_house_num_from_lagna(ctx["planets"][l8], ctx["asc_sign"])
+            if l8
+            else None
+        )
 
-    if l1_house == 8 or l8_house == 1:
-        return {
-            "lagna_lord_house": l1_house,
-            "8th_lord_house": l8_house,
-            "is_formed": True,
-            "status": "Arishta/Vitality Crisis",
-        }
+        if l1_house == 8 or l8_house == 1:
+            return {
+                "lagna_lord_house": l1_house,
+                "8th_lord_house": l8_house,
+                "is_formed": True,
+                "status": "Arishta/Vitality Crisis",
+            }
 
-    return False
+        return False
 ```
 </details>
 
@@ -9923,29 +9941,31 @@ def _check_mrityu(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_arishta_bhanga_kendra_shubha(self, ctx):
-    """
-    Arishta Bhanga (Kendra-Shubha)
-    Formation: Strong Benefics (Jupiter, Venus, Mercury, Moon) in Kendras.
-    Cancels Arishta.
-    """
-    # Check if strong benefics are in Kendras
-    benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
-    count = 0
-    for b in benefics:
-        if b in ctx["planets"]:
-            h = get_house_num_from_lagna(get_sign(ctx["planets"][b]), ctx["asc_sign"])
-            if check_kendra(h):
-                # Should be strong? (Not debilitated)
-                dig = get_planet_dignity(b, ctx["planets"][b])
-                if dig != "Debilitated":
-                    count += 1
+    def _check_arishta_bhanga_kendra_shubha(self, ctx):
+        """
+        Arishta Bhanga (Kendra-Shubha)
+        Formation: Strong Benefics (Jupiter, Venus, Mercury, Moon) in Kendras.
+        Cancels Arishta.
+        """
+        # Check if strong benefics are in Kendras
+        benefics = ["Jupiter", "Venus", "Mercury", "Moon"]
+        count = 0
+        for b in benefics:
+            if b in ctx["planets"]:
+                h = get_house_num_from_lagna(
+                    get_sign(ctx["planets"][b]), ctx["asc_sign"]
+                )
+                if check_kendra(h):
+                    # Should be strong? (Not debilitated)
+                    dig = get_planet_dignity(b, ctx["planets"][b])
+                    if dig != "Debilitated":
+                        count += 1
 
-    return (
-        count >= 2
-    )  # Arbitrary threshold for "Strong cancellation"? Or just existence?
-    # Usually implies Jupiter or Venus in Kendra is enough. Refined to >= 1 strong benefic.
-    return count >= 1
+        return (
+            count >= 2
+        )  # Arbitrary threshold for "Strong cancellation"? Or just existence?
+        # Usually implies Jupiter or Venus in Kendra is enough. Refined to >= 1 strong benefic.
+        return count >= 1
 ```
 </details>
 
@@ -11128,31 +11148,33 @@ def _check_arishta_bhanga_kendra_shubha(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_dharma_karmadhipati_bhrigu(self, ctx):
-    """Dharma-Karmadhipati Yoga (Bhrigu): 9L+10L conjunct/mutual-aspect/exchange."""
-    planets = ctx["planets"]
-    asc_sign = ctx["asc_sign"]
-    l9 = get_house_lord(9, asc_sign)
-    l10 = get_house_lord(10, asc_sign)
-    if not l9 or not l10 or l9 not in planets or l10 not in planets:
-        return False
-    s9 = get_sign(planets[l9])
-    s10 = get_sign(planets[l10])
-    conjunct = s9 == s10
-    h9_target = (asc_sign + 9) % 12
-    h10_target = (asc_sign + 8) % 12
-    exchange = s9 == h10_target and s10 == h9_target
-    mutual_asp = has_mutual_aspect(l9, l10, planets) if not conjunct else False
-    if not conjunct and not exchange and not mutual_asp:
-        return False
-    link = "Conjunction" if conjunct else ("Exchange" if exchange else "Mutual Aspect")
-    return {
-        "9th_lord": l9,
-        "10th_lord": l10,
-        "link": link,
-        "is_formed": True,
-        "note": "Most eminent Raja Yoga. Destiny and career aligned.",
-    }
+    def _check_dharma_karmadhipati_bhrigu(self, ctx):
+        """Dharma-Karmadhipati Yoga (Bhrigu): 9L+10L conjunct/mutual-aspect/exchange."""
+        planets = ctx["planets"]
+        asc_sign = ctx["asc_sign"]
+        l9 = get_house_lord(9, asc_sign)
+        l10 = get_house_lord(10, asc_sign)
+        if not l9 or not l10 or l9 not in planets or l10 not in planets:
+            return False
+        s9 = get_sign(planets[l9])
+        s10 = get_sign(planets[l10])
+        conjunct = s9 == s10
+        h9_target = (asc_sign + 9) % 12
+        h10_target = (asc_sign + 8) % 12
+        exchange = s9 == h10_target and s10 == h9_target
+        mutual_asp = has_mutual_aspect(l9, l10, planets) if not conjunct else False
+        if not conjunct and not exchange and not mutual_asp:
+            return False
+        link = (
+            "Conjunction" if conjunct else ("Exchange" if exchange else "Mutual Aspect")
+        )
+        return {
+            "9th_lord": l9,
+            "10th_lord": l10,
+            "link": link,
+            "is_formed": True,
+            "note": "Most eminent Raja Yoga. Destiny and career aligned.",
+        }
 ```
 </details>
 
@@ -11984,48 +12006,50 @@ def _check_dharma_karmadhipati_bhrigu(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_surya_vyaya_daridra_garga(self, ctx):
-    """
-    Surya-Vyaya Daridra Yoga (Garga) - 'Sun-Expense Poverty' from Garga Hora
-    Formation: Sun in malefic positions (debilitated or in dusthana houses 6/8/12) AND malefic planets in wealth houses (2nd and 11th).
-    Effects: The native faces poverty and financial struggles;
-    suffers due to excessive expenses or wasteful spending;
-    may lose wealth through government or authority figures (Sun connection);
-    experiences obstacles in income generation;
-    may have issues with father or authority figures affecting finances;
-    tendency towards financial mismanagement;
-    gains are lost or spent unnecessarily;
-    may face penalties or fines from government sources;
-    financial instability due to ego or pride-related decisions.
-    Context: Combines the power of Sun (authority/government) with Vyaya (expense/loss) to create financial difficulties.
-    """
-    # This yoga involves Sun in inauspicious positions combined with malefic influence on wealth houses
-    sun = ctx["planets"].get("Sun")
-    if not sun:
-        return False
+    def _check_surya_vyaya_daridra_garga(self, ctx):
+        """
+        Surya-Vyaya Daridra Yoga (Garga) - 'Sun-Expense Poverty' from Garga Hora
+        Formation: Sun in malefic positions (debilitated or in dusthana houses 6/8/12) AND malefic planets in wealth houses (2nd and 11th).
+        Effects: The native faces poverty and financial struggles;
+        suffers due to excessive expenses or wasteful spending;
+        may lose wealth through government or authority figures (Sun connection);
+        experiences obstacles in income generation;
+        may have issues with father or authority figures affecting finances;
+        tendency towards financial mismanagement;
+        gains are lost or spent unnecessarily;
+        may face penalties or fines from government sources;
+        financial instability due to ego or pride-related decisions.
+        Context: Combines the power of Sun (authority/government) with Vyaya (expense/loss) to create financial difficulties.
+        """
+        # This yoga involves Sun in inauspicious positions combined with malefic influence on wealth houses
+        sun = ctx["planets"].get("Sun")
+        if not sun:
+            return False
 
-    # Check if Sun is in dusthana houses (6, 8, 12) which indicate expenses/losses
-    sun_house = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
-    sun_in_dusthana = check_dusthana(sun_house)
+        # Check if Sun is in dusthana houses (6, 8, 12) which indicate expenses/losses
+        sun_house = get_house_num_from_lagna(get_sign(sun), ctx["asc_sign"])
+        sun_in_dusthana = check_dusthana(sun_house)
 
-    # Check if Sun is debilitated
-    sun_dignity = get_planet_dignity("Sun", sun)
-    sun_debilitated = sun_dignity == "Debilitated"
+        # Check if Sun is debilitated
+        sun_dignity = get_planet_dignity("Sun", sun)
+        sun_debilitated = sun_dignity == "Debilitated"
 
-    # Check wealth houses (2nd and 11th) for malefic influence
-    wealth_houses = [2, 11]
-    malefics_in_wealth = False
-    for house in wealth_houses:
-        planets_in_house = get_planet_in_house(house, ctx["asc_sign"], ctx["planets"])
-        for p in planets_in_house:
-            if p in NATURAL_MALEFICS:
-                malefics_in_wealth = True
+        # Check wealth houses (2nd and 11th) for malefic influence
+        wealth_houses = [2, 11]
+        malefics_in_wealth = False
+        for house in wealth_houses:
+            planets_in_house = get_planet_in_house(
+                house, ctx["asc_sign"], ctx["planets"]
+            )
+            for p in planets_in_house:
+                if p in NATURAL_MALEFICS:
+                    malefics_in_wealth = True
+                    break
+            if malefics_in_wealth:
                 break
-        if malefics_in_wealth:
-            break
 
-    # Combination of Sun in dusthana/debilitated and malefics in wealth houses
-    return (sun_in_dusthana or sun_debilitated) and malefics_in_wealth
+        # Combination of Sun in dusthana/debilitated and malefics in wealth houses
+        return (sun_in_dusthana or sun_debilitated) and malefics_in_wealth
 ```
 </details>
 
@@ -12128,11 +12152,13 @@ def _check_surya_vyaya_daridra_garga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_deva_mani_yoga(self, ctx):
-    # 11th lord in Kendra/Trikona
-    l11 = get_house_lord(11, ctx["asc_sign"])
-    h = get_house_num_from_lagna(get_sign(ctx["planets"].get(l11, 0)), ctx["asc_sign"])
-    return h in [1, 4, 7, 10, 5, 9]
+    def _check_deva_mani_yoga(self, ctx):
+        # 11th lord in Kendra/Trikona
+        l11 = get_house_lord(11, ctx["asc_sign"])
+        h = get_house_num_from_lagna(
+            get_sign(ctx["planets"].get(l11, 0)), ctx["asc_sign"]
+        )
+        return h in [1, 4, 7, 10, 5, 9]
 ```
 </details>
 
@@ -12419,14 +12445,16 @@ def _check_deva_mani_yoga(self, ctx):
 <details><summary>Implemented code (verbatim, authoritative statement of conditions)</summary>
 
 ```python
-def _check_karma_klesha(self, ctx):
-    """Karma-Klesha (Kashyapa): Saturn AND Rahu planetary pair (conjunction)."""
-    result = self._check_kashyapa_pair("Saturn", "Rahu", ctx["planets"])
-    if not result:
-        return False
-    result["note"] = "Saturn-Rahu pair. Unnecessary strain and hardships per Kashyapa."
-    result["status"] = "Arishta"
-    return result
+    def _check_karma_klesha(self, ctx):
+        """Karma-Klesha (Kashyapa): Saturn AND Rahu planetary pair (conjunction)."""
+        result = self._check_kashyapa_pair("Saturn", "Rahu", ctx["planets"])
+        if not result:
+            return False
+        result["note"] = (
+            "Saturn-Rahu pair. Unnecessary strain and hardships per Kashyapa."
+        )
+        result["status"] = "Arishta"
+        return result
 ```
 </details>
 

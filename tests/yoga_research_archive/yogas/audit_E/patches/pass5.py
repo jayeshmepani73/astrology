@@ -1,23 +1,14 @@
-P = "/workspace/audit_E/repo/astrology/yogas/engine.py"
-s = open(P).read()
-
-
-def rep(a, b, n=1):
+P="/workspace/audit_E/repo/astrology/yogas/engine.py"
+s=open(P).read()
+def rep(a,b,n=1):
     global s
-    assert s.count(a) == n, (a[:70], s.count(a))
-    s = s.replace(a, b)
-
-
-rep(
-    """        # ctx["paksha"]. Default fallback = Moon-Sun elongation < 180 deg -> shukla
-        # (provisional; definition under research in /workspace/research/moon_paksha/).""",
-    """        # ctx["paksha"]. Default = Moon-Sun elongation 0 <= e < 180 deg -> shukla
-        # (final; /workspace/research/moon_paksha/report.md).""",
-)
-rep(
-    """        "saravali_10_8_benefics": ("Jupiter", "Mercury"),
-    }""",
-    """        "saravali_10_8_benefics": ("Jupiter", "Mercury"),
+    assert s.count(a)==n,(a[:70],s.count(a)); s=s.replace(a,b)
+rep('''        # ctx["paksha"]. Default fallback = Moon-Sun elongation < 180 deg -> shukla
+        # (provisional; definition under research in /workspace/research/moon_paksha/).''',
+'''        # ctx["paksha"]. Default = Moon-Sun elongation 0 <= e < 180 deg -> shukla
+        # (final; /workspace/research/moon_paksha/report.md).''')
+rep('''        "saravali_10_8_benefics": ("Jupiter", "Mercury"),
+    }''','''        "saravali_10_8_benefics": ("Jupiter", "Mercury"),
         # Moon's NATURE (benefic/malefic), /workspace/research/moon_paksha/report.md:
         # "paksha" (default; BPHS 3.11, BJ 2.5, JP 2.8-9, PD 2.27, HS ch.2: waxing = benefic,
         # 0 <= e < 180), "ashtami_90" (90 <= e < 270; Raman / UK translator gloss),
@@ -93,14 +84,11 @@ rep(
             out += [m for m in ("Rahu", "Ketu") if m in ctx["planets"]]
         if "Moon" in ctx["planets"] and self._moon_is_benefic(ctx) is False:
             out.append("Moon")
-        return out""",
-)
+        return out''')
 # arishta extra branches
-rep(
-    """                    br.append("Hora Sara 5.51")
+rep('''                    br.append("Hora Sara 5.51")
                     break
-        return {"is_formed": True, "branches": br} if br else False""",
-    '''                    br.append("Hora Sara 5.51")
+        return {"is_formed": True, "branches": br} if br else False''','''                    br.append("Hora Sara 5.51")
                     break
         if self._opt("arishta_bphs_10_9"):
             bens = self._benefics(ctx)
@@ -179,59 +167,44 @@ rep(
         if all(p in pl for p in ("Jupiter", "Venus")) and check_kendra(self._house_of("Jupiter", ctx)) \\
                 and check_kendra(self._house_of("Venus", ctx)):
             br.append("Saravali 12.13")
-        return br''',
-)
+        return br''')
 # pravrajya PD 27.2 + labels
-rep(
-    """            top = max(sb.values())
+rep('''            top = max(sb.values())
             strongest = [p for p in strong_ps if sb[p] == top]
             if planet not in strongest:
-                continue""",
-    """            top = max(sb.values())
+                continue''','''            top = max(sb.values())
             strongest = [p for p in strong_ps if sb[p] == top]
             l10 = get_house_lord(10, ctx["asc_sign"])
             pd272 = self._opt("pravrajya_pd_27_2") and l10 in group
             if pd272:
                 strongest = [l10]  # PD 27.2: kind of the 10th lord
             if planet not in strongest:
-                continue""",
-)
-rep(
-    """            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,
-                    "strongest": planet, "shadbala": sb,""",
-    """            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,
+                continue''')
+rep('''            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,
+                    "strongest": planet, "shadbala": sb,''','''            return {"is_formed": True, "sign": sign, "group": group, "strong": strong_ps,
                     "strongest": planet, "shadbala": sb,
                     "order": self._PRAVRAJYA_ORDER.get(planet),  # BPHS 79.2-3
                     "order_source": "PD 27.2 (10th lord)" if pd272 else "BPHS 79.3 (strongest)",
                     "label_status": "Interp.: yoga name is a project label, not in BPHS 79/BJ 15/"
                                     "PD 27/JP 15/JT; Golaka & Vibhuka are Nabhasa yogas "
-                                    "(BJ 12, JP 7), Hamsa a Mahapurusha yoga",""",
-)
-for nm in ("Goluka", "Hamsa", "Shakti", "Vibhuka"):
-    rep(
-        f"'{nm}' label is the project's",
-        f"'{nm}' label is UNSOURCED (Interp.); textual name = the order",
-    )
+                                    "(BJ 12, JP 7), Hamsa a Mahapurusha yoga",''')
+for nm in ("Goluka","Hamsa","Shakti","Vibhuka"):
+    rep(f"'{nm}' label is the project's", f"'{nm}' label is UNSOURCED (Interp.); textual name = the order")
 # JT krura shashtyamsha
-rep(
-    """                gk = ctx.get("all_bodies", {}).get("Gulika", ctx.get("all_bodies", {}).get("Mandi"))
+rep('''                gk = ctx.get("all_bodies", {}).get("Gulika", ctx.get("all_bodies", {}).get("Mandi"))
                 if "Moon" in planets and "Rahu" in planets and gk is not None and \\
                         get_sign(planets["Moon"]) == get_sign(planets["Rahu"]) == get_sign(gk):
-                    return False  # JT: Moon+Rahu with Gulika -> relinquishes""",
-    """                gk = ctx.get("all_bodies", {}).get("Gulika", ctx.get("all_bodies", {}).get("Mandi"))
+                    return False  # JT: Moon+Rahu with Gulika -> relinquishes''','''                gk = ctx.get("all_bodies", {}).get("Gulika", ctx.get("all_bodies", {}).get("Mandi"))
                 if "Moon" in planets and "Rahu" in planets and \\
                         get_sign(planets["Moon"]) == get_sign(planets["Rahu"]):
                     if gk is not None and get_sign(gk) == get_sign(planets["Moon"]):
                         return False  # JT: Moon+Rahu with Gulika -> relinquishes
                     if self._is_krura_shashtyamsha(planets["Moon"]) and \\
                             self._is_krura_shashtyamsha(planets["Rahu"]):
-                        return False  # JT: Moon+Rahu in krura shashtyamshas -> relinquishes""",
-)
+                        return False  # JT: Moon+Rahu in krura shashtyamshas -> relinquishes''')
 # PD 25.30 gulika
-rep(
-    """        h = get_house_num_from_lagna(get_sign(g_lon), ctx["asc_sign"])
-        return {"is_formed": True, "house": h} if h in tuple(self._opt("gulika_houses")) else False""",
-    """        h = get_house_num_from_lagna(get_sign(g_lon), ctx["asc_sign"])
+rep('''        h = get_house_num_from_lagna(get_sign(g_lon), ctx["asc_sign"])
+        return {"is_formed": True, "house": h} if h in tuple(self._opt("gulika_houses")) else False''','''        h = get_house_num_from_lagna(get_sign(g_lon), ctx["asc_sign"])
         if h not in tuple(self._opt("gulika_houses")):
             return False
         # PD 25.30 (note, does not cancel): lord of Gulika's sign in kendra/trikona, strong,
@@ -245,12 +218,9 @@ rep(
             stg = self._is_strong(gl, ctx)
             out["pd_25_30"] = {"kendra_trikona": kt, "strong": stg, "dignity": dig,
                                "favourable": bool(kt and (stg is True or dig in ("Exalted", "Moolatrikona", "Own", "Friend")))}
-        return out""",
-)
+        return out''')
 # HS 24 method after diksha raja
-rep(
-    """    def _check_goluka_pravrajya(self, ctx):""",
-    '''    def _check_hora_sara_sannyasa(self, ctx):
+rep('''    def _check_goluka_pravrajya(self, ctx):''','''    def _check_hora_sara_sannyasa(self, ctx):
         """Hora Sara ch.24 (Santhanam tr., OCR yoga_sources/hora_sara ~L21585-21665; verse
         numbers from OCR, the 53/54 numbering is garbled). No DB entry.
         24.50: Saturn strong in a kendra aspects the Moon-sign lord.
@@ -286,7 +256,5 @@ rep(
             br.append("Hora Sara 24.54 (OCR numbering)")
         return {"is_formed": True, "branches": br} if br else False
 
-    def _check_goluka_pravrajya(self, ctx):''',
-)
-open(P, "w").write(s)
-print("ok")
+    def _check_goluka_pravrajya(self, ctx):''')
+open(P,"w").write(s); print("ok")
