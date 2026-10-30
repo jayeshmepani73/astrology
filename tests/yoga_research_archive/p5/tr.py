@@ -5,7 +5,7 @@ s=open(p).read(); L=s.split('\n')
 path,status,test=sys.argv[1:4]
 hit=0
 for i,l in enumerate(L):
-    if l.startswith('| ') and f'| `{path}` |' in l:
+    if l.startswith('| ') and l.split(' | ')[1]==f'`{path}`':
         c=l.split(' | ')
         n=sum(1 for _ in open('/workspace/astro_733/'+path))
         c[2]=f'{n:,}'
