@@ -34,3 +34,5 @@
 - Parity after refactor: 156/156 identical.
 - ba251c5 pushed: navigation split, profiles sheet, sex, map picker, time stepper, match; fixed self-awaiting load() deadlock.
 - lint commit: make lint clean (55 infos fixed; make built from source into /workspace/deps/make since apt is broken). Parity 156/156 after. Perf after: /workspace/research/perf_after.log
+- Full flutter test on b8b3a9f: 574 passed, 25 skipped (22 are perf tests without PERF=1), 19m02s, /tmp/ft10.log.
+- APK built from worktree /tmp/nb at b8b3a9f (+ kernel copy): /workspace/release/nirnay-release.apk, 100.7 MB, SHA-256 da8ad6a921ef4bda8db5770979e30e2cbd3ad78011866814a05ab4f7aa623a82, debug-key signed. Pre-release https://github.com/jayeshmepani/nirnay/releases/tag/v2.0.0-test2
