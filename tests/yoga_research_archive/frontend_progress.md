@@ -26,3 +26,9 @@
 - Coverage audit: docs/FRONTEND_COVERAGE.md — 157 files, 76 dedicated (309 sections), 81 generic-only (484 sections). No file is explorer-only.
 
 - Structured visuals (section_visuals.dart) now cover the 79 files without a hand-built screen; 158 widget tests pass at 390/1100 px. Generic-only count is 0.
+
+## 2026-10-31 night: startup, profiles, electional/match split, perf
+- f660822: startup — today panchang (23 s on the box) moved off the UI thread into the worker isolate; splash removed at first frame; BootShell + skeleton; kernel extraction in an isolate. Perf harness test/perf/app_timings_test.dart (PERF=1), before numbers /tmp/perf_before.log.
+- Profiles: add/edit/delete/switch sheet, sex field (Male/Female/Other) wired to Jaimini Brahma, Trinity transit, marriage; map picker in the form; non-saving form mode for Match.
+- Navigation: Today · Month · Muhurta · Kundli · Match · More. Moment-only sections via electionalSections (+ fixed-input referenceSections), both equal to the full report (electional_sections_test). Kundli keeps natal areas; Transits and Rhythms are time-based with the snapshot stepper (±1m/15m/30m/1h/6h/12h, pick, now).
+- Parity after refactor: 156/156 identical.
