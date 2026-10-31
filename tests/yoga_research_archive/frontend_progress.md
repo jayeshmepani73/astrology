@@ -24,3 +24,5 @@
 - Relationship/Master_Marriage_Analysis (indent 4, default=str) now byte-identical too: 156 files. The 6 panchanga/*.json parity outputs come from the lib/src panchang engine, not the report generator.
 - Screens: Birth summary / Muhurta now / Rhythms & Prashna hub areas + marriage visuals (report_visuals.dart), test/ui/report_visuals_test.dart (20 render+no-overlap+no-raw-key cases at 390 and 1100 px). Screenshots kundli_{natal_analysis,panchanga_predictions,kunda_lagna,muhurta,sankranti,svara,bio_rhythm,individual_transit,prashna,marriage}.png in screenshots_final.
 - Coverage audit: docs/FRONTEND_COVERAGE.md — 157 files, 76 dedicated (309 sections), 81 generic-only (484 sections). No file is explorer-only.
+
+- Structured visuals (section_visuals.dart) now cover the 79 files without a hand-built screen; 158 widget tests pass at 390/1100 px. Generic-only count is 0.
