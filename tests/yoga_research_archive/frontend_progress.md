@@ -36,3 +36,10 @@
 - lint commit: make lint clean (55 infos fixed; make built from source into /workspace/deps/make since apt is broken). Parity 156/156 after. Perf after: /workspace/research/perf_after.log
 - Full flutter test on b8b3a9f: 574 passed, 25 skipped (22 are perf tests without PERF=1), 19m02s, /tmp/ft10.log.
 - APK built from worktree /tmp/nb at b8b3a9f (+ kernel copy): /workspace/release/nirnay-release.apk, 100.7 MB, SHA-256 da8ad6a921ef4bda8db5770979e30e2cbd3ad78011866814a05ab4f7aa623a82, debug-key signed. Pre-release https://github.com/jayeshmepani/nirnay/releases/tag/v2.0.0-test2
+
+## 2026-10-31 late: profiling and engine isolate (pt186u)
+- Profiled: docs/PERFORMANCE.md (ranked tables). Logs /workspace/research/prof_before.log, prof_after.log; CPU sample of panchang via tool/prof_panchang.dart (/tmp/prof_panchang_cpu.log).
+- Root cause: native engine, ~0.3 ms per calc_ut; masterMarriage = 61k positions (20.3 s of 23 s); today panchang = year festival rules (11 s) + year eclipse search (10–14 s); every panchang task used a fresh isolate (cold caches). Engine reports jme_jpl_is_thread_safe()==0 with process-global sidereal mode, so overlapping isolates were unsafe.
+- bf2d0cb: EngineWorker (one serial engine isolate, foreground first), jme_compat stats + per-session memo, runPrimary/runDeferred (marriage deferred; on demand for snapshots), eclipse search reuse, anchor lookup on the engine isolate. Parity 156/156 + app-path parity 157/157.
+- After: kundli sections 1.8 s (marriage 19.8 s in background), stepper 1.3–1.4 s (was ~23 s), panchang warm 0.54 s (cold 23.4 s unchanged).
+- Verified: full suite 574 pass/29 skip; format/lint/analyze clean. Docs 519922e, 02a2fd4. Pre-release v2.0.0-test3 (02a2fd4): https://github.com/jayeshmepani/nirnay/releases/tag/v2.0.0-test3 sha256 107495fc470d568e09966adaa0079b62032346bb8fd399c58566e789148e547f
