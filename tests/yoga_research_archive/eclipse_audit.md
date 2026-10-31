@@ -8,3 +8,4 @@ Reference: panchang-core scripts/output/amanta/en/eclipses_2026_2035.json (Bhuj)
 ## Notes
 - jme_extensions.jdToUtcDateTime rounds ms (PHP floors); not edited (shared, festival risk); eclipse engine uses local floor conversion.
 - Pre-existing failure: test_today_payload_matches_php_post_94_shape_for_nishita_yatra_and_vrata_parana (fails on clean HEAD).
+2026-10-31 audit done: all 140 astrology source files tracked; only non-yoga code change since 733e3fd is eclipse (synced). Rectification scripts left unported (one-off). Tracker commit pushed.
