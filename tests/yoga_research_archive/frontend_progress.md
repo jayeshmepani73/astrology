@@ -32,3 +32,5 @@
 - Profiles: add/edit/delete/switch sheet, sex field (Male/Female/Other) wired to Jaimini Brahma, Trinity transit, marriage; map picker in the form; non-saving form mode for Match.
 - Navigation: Today · Month · Muhurta · Kundli · Match · More. Moment-only sections via electionalSections (+ fixed-input referenceSections), both equal to the full report (electional_sections_test). Kundli keeps natal areas; Transits and Rhythms are time-based with the snapshot stepper (±1m/15m/30m/1h/6h/12h, pick, now).
 - Parity after refactor: 156/156 identical.
+- ba251c5 pushed: navigation split, profiles sheet, sex, map picker, time stepper, match; fixed self-awaiting load() deadlock.
+- lint commit: make lint clean (55 infos fixed; make built from source into /workspace/deps/make since apt is broken). Parity 156/156 after. Perf after: /workspace/research/perf_after.log
