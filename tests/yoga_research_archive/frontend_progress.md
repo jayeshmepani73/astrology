@@ -15,3 +15,4 @@
 - Deferred report files (need panchanga helpers): Natal_Horoscope_Analysis, Biological_Rhythm, Individual_Transit, Prashna_Horary, Svara, Kunda_Lagna, Muhurta_Report, Panchanga_Predictions, Sankranti_Phala, Master_Marriage.
 - Full flutter test (after ce9466a): All tests passed, +196 ~4 skipped, 17m47s. flutter analyze: 0 errors/warnings. Golden backup of 733e3fd output: /workspace/research/astro733_output_backup
 - 09ad5d0 humanizer committed; running full-tree no_raw_keys (/tmp/nrk.log)
+- Humanize: full-tree no_raw_keys 171/171 pass; full flutter test +236 ~4 all pass; screenshots /workspace/research/screenshots_humanized/
