@@ -88,3 +88,12 @@ Also:
   no longer show another location's data. The warmup skips cached months/years.
 - Note: "now"-dependent fields in the payload (Ishtkaal, current moon phase) are as of the first
   compute of the day.
+
+## Items 4-11 (summary)
+- 5/6 ff1f2c1: stepper, birth-time tuner (charts read back from the temp dir; first version returned nothing because charts are written to files, not `exported`), house sheet.
+- 8 1fd0e76: Muhurta tab drops Hora, Choghadiya, Rahu/Gulika/Yamaganda, Abhijit (Today "Right now"), Kala Nirnaya tab (Month day sheet + almanac), Vastu Shadvarga tab folded into Vastu.
+- 9 f17236f: CardRows 1-3 per row by width and text scale; no ellipsis on tiles/hub/home tiles.
+- 10 2ba7051: AccordionLevel / LeveledExpansion, max 2 levels everywhere.
+- Full suite: 328 passed, 175 skipped, 0 failed. Parity 156 golden files identical (+ allowed Dosha_Analysis extra).
+- APK v2.0.0-test4 at 2ba7051, sha256 5d017637614caa2526b88933ec059ddd113dcad98552b0b653a2b55d4218ecdc.
+- 11: ui_research.md + mockups; stopped before rebuild.
