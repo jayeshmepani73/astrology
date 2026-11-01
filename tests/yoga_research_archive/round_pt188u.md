@@ -68,3 +68,23 @@
   the full `today` replaces it and is written to the disk cache (today_v2). The home screen shows a
   "Checking festivals, vrats and eclipses" placeholder while those sections are pending.
 - Box timings (cold worker): todayCore 2245 ms, full today 16577 ms afterwards. Before: about 19 s until the first content.
+
+## Item 3b — compute Today once per key
+Root cause of "recomputed on every open": the full today payload was never written to disk.
+`ViewCacheStore.writeJson` used plain `jsonEncode`, and the payload contains DateTime values
+(classical_karmakala start/end) and a function value (electional_engine.dart:535 stores the
+`nakshatraIndex` function under `nakshatra_index` instead of `nakshatra`). The write threw, main.dart's
+catch then computed and showed the *fallback* payload, and the next launch found no cache.
+Fix: the cache encoder writes DateTime as ISO-8601 (every reader accepts both) and drops function values.
+Engine bug at electional_engine.dart:535 is reported, not changed (it feeds Chandra_Vaasa pada
+vaasa via `_asInt(..., 0)` → index 0; fixing it changes panchang output, needs owner approval).
+Also:
+- A cache hit returns at once with no recompute; recompute only on key change or pull to refresh.
+- Key = panchang day + exact lat/lon + timezone + month/year type. The panchang day comes from a
+  per-date sunrise boundary (task `anchorBoundary`, cached in `day_boundary_v1`), so a warm
+  launch makes no engine call (test/today_cache_test.dart checks this, and checks the boundary
+  against `panchangAnchorDate` at the boundary microsecond and either side of it).
+- ViewCacheStore is scoped by place and calendar settings, so month, festival, vrat and eclipse caches
+  no longer show another location's data. The warmup skips cached months/years.
+- Note: "now"-dependent fields in the payload (Ishtkaal, current moon phase) are as of the first
+  compute of the day.
