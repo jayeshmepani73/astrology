@@ -1,4 +1,4 @@
-# Round t192u / t195u — finished with v2.0.0-test8 (2026-11-06 IST)
+# Round t192u / t195u / t196u — finished with v2.0.0-test9 (2026-11-06 IST)
 
 ## Items 1–5 — DONE (test7 era)
 1. Vastu diagrams + reportVisuals registration
@@ -11,25 +11,32 @@
 designed_reports + report_visuals cover Jaimini, KP, Nadi/Bhrigu, Tajika, Lal Kitab, Medical/Death/Longevity/Gemology, Remedies, chakras, Dual/Vedha/Prasna Gochara/Saptashalaka, Shadbala, Ashtakavarga, Core attributes/aspects/lagnas/bhava chalit, Samhita, Samudrika, Satyacharya, Classical Anka/Kala/Surya, Vastu Ayadi+Shadvarga, Muhurta family, **all Dashas/** timeline builders.
 
 ## pt195u / test8 — DONE
-- Peer-style North Indian chart: sign numbers in corners, planet short names + in-sign degrees, export-only status markers + legend, DMS list, Lagna/Moon origin toggle — shared across Chart, Transit, designed divisional, arudha painters.
-- Research takeaways appended to `docs/UI_DESIGN.md` (Drik / AstroSage / Astro-Seek / Hora Prakash patterns for charts, panchang, festivals, dashas, ashtakavarga, shadbala, match, divisionals).
-- Purpose-built `panchangaAlmanacVisuals` (today’s five limbs, month calendar, eclipses) and `divisionalChartVisuals` with `VargaStepper` when ReportScope is present.
-- Bare-number OOM fix: heavy Divisional/panchanga only with `BARE_ALL=1`; fixture still covers D1/D9; `scripts/bare_all_batched.sh` runs one file per process.
-- Fixture tree: remaining vargas + sample panchanga JSON; goldens refreshed.
+- Peer-style North Indian chart: sign numbers, short names + degrees, status markers + legend, DMS, Lagna/Moon toggle
+- Research takeaways in `docs/UI_DESIGN.md`
+- Purpose-built panchanga almanac + divisional `VargaStepper`
+- Tag: v2.0.0-test8 @ 1b0d955
 
-## Release test8
-- Tag: v2.0.0-test8 @ 1b0d955568adb996586c4022e66c7e4f0048672f
-- Full suite: 1659 passed, 50 skipped
-- Screenshots: /workspace/research/screenshots_test8/ (app_* + kundli_*)
-- APK: https://github.com/jayeshmepani/nirnay/releases/download/v2.0.0-test8/nirnay-release.apk
-- SHA-256: 972f0b4b8c4b2fd31216c3e820859c36121f94d8e52e31dfa6d56e23a80d8c7e
+## pt196u / test9 — DONE
+1. Festival/vrat fixtures from Dart generator (`scripts/dump_panchanga_tree_fixtures.dart`): `festivals_2026`, `festivals_only_2026`, `vrats_2026` under tree/panchanga; by_date table UI — tests no longer skip
+2. Own-sign (`□`) and moolatrikona (`△`) chart markers + legend/DMS (export flags only)
+3. `BARE_ALL` batched: **0 failures** on fixture tree (163 files) and `/tmp/kundli_full` (157), including Divisional_Charts + panchanga
+4. Sweep: registered `Doshas/Dosha_Analysis` purpose-built view; screenshot test hardened; analyze/lint clean
 
-### Commits since test7
-- 7d27961 Charts: in-sign degrees, status markers with legend, DMS list, Lagna/Moon origin
-- 1b0d955 Peer-style charts + panchanga/varga views, bare batching, fixtures, goldens
+## Release test9
+- Tag: v2.0.0-test9 @ 340499ec5ee71ae12e2fcaacbe57084e668ed06c
+- Full suite: **1686 passed, 32 skipped**
+- Screenshots: /workspace/research/screenshots_test9/ (26)
+- APK: https://github.com/jayeshmepani/nirnay/releases/download/v2.0.0-test9/nirnay-release.apk
+- SHA-256: a15623410a9f189334726999238030d30105e4a6f831eff1661cb53c7d8e752b
 
-## Still remaining
-- Festival/vrat fixture JSON not in tree (designed_reports tests skip those paths); purpose-built table path is ready when fixtures land.
-- Optional chart polish: own-sign / moolatrikona markers not drawn (flags exist in export but no glyph in peer brief).
-- Do not touch astrology yoga work or electional_engine.dart:535.
-- android/build/reports/problems/problems-report.html local delete left unstaged on purpose.
+### Commits since test8
+- 327971f Panchanga festival/vrat tree fixtures from Dart generator
+- 9a4ef08 Chart markers for own-sign and moolatrikona with legend
+- 1b9ccf5 Dosha analysis purpose-built view; faster bare_all batches
+- 523e027 Screenshot test: avoid Google Fonts fetch and mock path_provider
+- 340499e Lint: const generatedAt and TextScaler.noScaling in screenshot host
+
+## Remaining (optional / out of scope)
+- Timeline strip / plot axis labels still use maxLines:1 + abbreviation by design (collision tests cover them); not general UI ellipsis
+- Yoga engines and electional_engine.dart:535 untouched
+- android/build/reports/problems/problems-report.html local delete left unstaged on purpose
