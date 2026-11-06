@@ -1,0 +1,1627 @@
+{
+  "shots_test10": [
+    "app_arudha",
+    "app_birth_form",
+    "app_divisional_d1",
+    "app_explorer",
+    "app_festivals",
+    "app_match",
+    "app_month_day_sheet",
+    "app_more",
+    "app_muhurta",
+    "app_muhurta_tab_choghadiya",
+    "app_muhurta_tab_hora",
+    "app_muhurta_tab_lagna",
+    "app_muhurta_tab_muhurt",
+    "app_muhurta_tab_panchak",
+    "app_settings",
+    "app_today",
+    "app_transits",
+    "app_vastu",
+    "app_vrats",
+    "kundli_ashtakavarga",
+    "kundli_bio_rhythm",
+    "kundli_birth_form",
+    "kundli_chakras",
+    "kundli_chart",
+    "kundli_dasha",
+    "kundli_divisional_d9",
+    "kundli_doshas",
+    "kundli_explorer",
+    "kundli_festivals",
+    "kundli_health",
+    "kundli_hub",
+    "kundli_individual_transit",
+    "kundli_jaimini",
+    "kundli_kp",
+    "kundli_kunda_lagna",
+    "kundli_lal_kitab",
+    "kundli_marriage",
+    "kundli_match",
+    "kundli_muhurta",
+    "kundli_nadi",
+    "kundli_natal_analysis",
+    "kundli_panchanga_predictions",
+    "kundli_panchanga_today",
+    "kundli_planets_houses",
+    "kundli_prashna",
+    "kundli_remedies",
+    "kundli_sankranti",
+    "kundli_shadbala",
+    "kundli_strength",
+    "kundli_svara",
+    "kundli_tajika",
+    "kundli_transits_area",
+    "kundli_vrats",
+    "kundli_yogas"
+  ],
+  "app_screens": [
+    {
+      "id": "nav.today",
+      "title": "Today",
+      "purpose_built": true,
+      "screenshot": "app_today",
+      "notes": "Bottom nav index 0",
+      "shot_covered": true
+    },
+    {
+      "id": "nav.month",
+      "title": "Month calendar",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "Bottom nav index 1 \u2014 NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "nav.muhurta",
+      "title": "Muhurta & Electional",
+      "purpose_built": true,
+      "screenshot": "app_muhurta",
+      "notes": "Bottom nav index 2",
+      "shot_covered": true
+    },
+    {
+      "id": "nav.kundli",
+      "title": "Kundli hub",
+      "purpose_built": true,
+      "screenshot": "kundli_hub",
+      "notes": "Bottom nav index 3",
+      "shot_covered": true
+    },
+    {
+      "id": "nav.match",
+      "title": "Matchmaking",
+      "purpose_built": true,
+      "screenshot": "app_match",
+      "notes": "Bottom nav index 4",
+      "shot_covered": true
+    },
+    {
+      "id": "nav.more",
+      "title": "More menu",
+      "purpose_built": true,
+      "screenshot": "app_more",
+      "notes": "Bottom nav index 5",
+      "shot_covered": true
+    },
+    {
+      "id": "today.twilight",
+      "title": "Today \u00b7 Twilight phases",
+      "purpose_built": true,
+      "screenshot": "app_today",
+      "notes": "Embedded in Today scroll",
+      "shot_covered": true
+    },
+    {
+      "id": "today.solar",
+      "title": "Today \u00b7 Solar transits",
+      "purpose_built": true,
+      "screenshot": "app_today",
+      "notes": "Embedded in Today scroll",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.day",
+      "title": "Day sheet \u00b7 Day",
+      "purpose_built": true,
+      "screenshot": "app_month_day_sheet",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.muhurt",
+      "title": "Day sheet \u00b7 Muhurt",
+      "purpose_built": true,
+      "screenshot": "app_muhurta_tab_muhurt",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.choghadiya",
+      "title": "Day sheet \u00b7 Choghadiya",
+      "purpose_built": true,
+      "screenshot": "app_muhurta_tab_choghadiya",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.hora",
+      "title": "Day sheet \u00b7 Hora",
+      "purpose_built": true,
+      "screenshot": "app_muhurta_tab_hora",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.lagna",
+      "title": "Day sheet \u00b7 Lagna",
+      "purpose_built": true,
+      "screenshot": "app_muhurta_tab_lagna",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.day_sheet.panchak",
+      "title": "Day sheet \u00b7 Panchak",
+      "purpose_built": true,
+      "screenshot": "app_muhurta_tab_panchak",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "month.almanac",
+      "title": "Almanac (from day sheet)",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "Pushed AlmanacScreen \u2014 NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "more.calendar_spans",
+      "title": "Calendar spans",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "more.eclipses",
+      "title": "Eclipses (year)",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "more.festivals",
+      "title": "Festivals (year)",
+      "purpose_built": true,
+      "screenshot": "app_festivals",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "more.shraddha",
+      "title": "Shraddha (year)",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "more.vrats",
+      "title": "Vrats (year)",
+      "purpose_built": true,
+      "screenshot": "app_vrats",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "more.karmakala",
+      "title": "Classical Karmakala",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "more.settings",
+      "title": "Settings",
+      "purpose_built": true,
+      "screenshot": "app_settings",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "settings.location_picker",
+      "title": "Settings \u00b7 OpenStreetMap picker",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "kundli.chart",
+      "title": "Chart (vargas)",
+      "purpose_built": true,
+      "screenshot": "kundli_chart",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.strength",
+      "title": "Strength",
+      "purpose_built": true,
+      "screenshot": "kundli_strength",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.dasha",
+      "title": "Dashas",
+      "purpose_built": true,
+      "screenshot": "kundli_dasha",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.yogas",
+      "title": "Yogas",
+      "purpose_built": true,
+      "screenshot": "kundli_yogas",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.doshas",
+      "title": "Doshas",
+      "purpose_built": true,
+      "screenshot": "kundli_doshas",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.birth_form",
+      "title": "Birth form create/edit",
+      "purpose_built": true,
+      "screenshot": "kundli_birth_form",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.explorer",
+      "title": "All data explorer",
+      "purpose_built": true,
+      "screenshot": "kundli_explorer",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "kundli.match",
+      "title": "Match (kundli entry)",
+      "purpose_built": true,
+      "screenshot": "kundli_match",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "match.person_picker",
+      "title": "Match \u00b7 choose person sheet",
+      "purpose_built": true,
+      "screenshot": null,
+      "notes": "Modal sheet \u2014 NEVER screenshotted",
+      "shot_covered": false
+    },
+    {
+      "id": "match.birth_form",
+      "title": "Match \u00b7 enter person form",
+      "purpose_built": true,
+      "screenshot": "app_birth_form",
+      "notes": "BirthFormScreen",
+      "shot_covered": true
+    },
+    {
+      "id": "area.birth_summary",
+      "title": "Area \u00b7 Birth summary",
+      "purpose_built": true,
+      "screenshot": "kundli_natal_analysis",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.planets",
+      "title": "Area \u00b7 Planets & Houses",
+      "purpose_built": true,
+      "screenshot": "kundli_planets_houses",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.transits",
+      "title": "Area \u00b7 Transits",
+      "purpose_built": true,
+      "screenshot": "kundli_transits_area",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.rhythms",
+      "title": "Area \u00b7 Rhythms",
+      "purpose_built": true,
+      "screenshot": "kundli_bio_rhythm",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.jaimini",
+      "title": "Area \u00b7 Jaimini",
+      "purpose_built": true,
+      "screenshot": "kundli_jaimini",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.kp",
+      "title": "Area \u00b7 KP",
+      "purpose_built": true,
+      "screenshot": "kundli_kp",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.nadi",
+      "title": "Area \u00b7 Nadi & Bhrigu",
+      "purpose_built": true,
+      "screenshot": "kundli_nadi",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.tajika",
+      "title": "Area \u00b7 Tajika",
+      "purpose_built": true,
+      "screenshot": "kundli_tajika",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.lal_kitab",
+      "title": "Area \u00b7 Lal Kitab",
+      "purpose_built": true,
+      "screenshot": "kundli_lal_kitab",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.health",
+      "title": "Area \u00b7 Health & Longevity",
+      "purpose_built": true,
+      "screenshot": "kundli_health",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.relationship",
+      "title": "Area \u00b7 Relationship",
+      "purpose_built": true,
+      "screenshot": "kundli_marriage",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.remedies",
+      "title": "Area \u00b7 Remedies",
+      "purpose_built": true,
+      "screenshot": "kundli_remedies",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "area.chakras",
+      "title": "Area \u00b7 Chakras",
+      "purpose_built": true,
+      "screenshot": "kundli_chakras",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.vastu",
+      "title": "Vastu visuals",
+      "purpose_built": true,
+      "screenshot": "app_vastu",
+      "notes": "Via More/report",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.arudha",
+      "title": "Arudha padas",
+      "purpose_built": true,
+      "screenshot": "app_arudha",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.transits_overlay",
+      "title": "Transit overlay",
+      "purpose_built": true,
+      "screenshot": "app_transits",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.divisional_d1",
+      "title": "Divisional D1 visuals",
+      "purpose_built": true,
+      "screenshot": "app_divisional_d1",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.divisional_d9",
+      "title": "Divisional D9",
+      "purpose_built": true,
+      "screenshot": "kundli_divisional_d9",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.shadbala_report",
+      "title": "Shadbala report",
+      "purpose_built": true,
+      "screenshot": "kundli_shadbala",
+      "notes": "",
+      "shot_covered": true
+    },
+    {
+      "id": "extra.ashtakavarga",
+      "title": "Ashtakavarga report",
+      "purpose_built": true,
+      "screenshot": "kundli_ashtakavarga",
+      "notes": "",
+      "shot_covered": true
+    }
+  ],
+  "reports": [
+    {
+      "rel": "Ashtakavarga/Ashtakavarga",
+      "layout": "purpose-built",
+      "builder": "ashtakavargaVisuals",
+      "screenshot": "kundli_ashtakavarga",
+      "shot_covered": true
+    },
+    {
+      "rel": "Classical_Texts/Anka_Yantra_Report",
+      "layout": "purpose-built",
+      "builder": "ankaYantraVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Classical_Texts/Hemadri_Remedial_Report",
+      "layout": "purpose-built",
+      "builder": "remedyVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Classical_Texts/Kala_Nirnaya_Report",
+      "layout": "purpose-built",
+      "builder": "kalaNirnayaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Classical_Texts/Surya_Siddhanta_Ephemeris",
+      "layout": "purpose-built",
+      "builder": "suryaSiddhantaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Classical_Texts/Vastu_Ayadi_Shadvarga_Report",
+      "layout": "purpose-built",
+      "builder": "vastuShadvargaReportVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/BPHS_Deep_Features",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Bhava_Chalit_Chart",
+      "layout": "purpose-built",
+      "builder": "bhavaChalitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Combustion_Details",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Dispositors",
+      "layout": "purpose-built",
+      "builder": "dispositorVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Graha_Drishti_Aspects",
+      "layout": "purpose-built",
+      "builder": "aspectVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/House_Lords",
+      "layout": "purpose-built",
+      "builder": "houseLordVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Nakshatra_Attributes",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Natal_Horoscope_Analysis",
+      "layout": "purpose-built",
+      "builder": "natalAnalysisVisuals",
+      "screenshot": "kundli_natal_analysis",
+      "shot_covered": true
+    },
+    {
+      "rel": "Core_Horoscope/Planetary_Analysis",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Planetary_States",
+      "layout": "purpose-built",
+      "builder": "planetaryStateVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Rashi_Drishti_Aspects",
+      "layout": "purpose-built",
+      "builder": "aspectVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Sign_Attributes",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Special_Lagnas",
+      "layout": "purpose-built",
+      "builder": "specialLagnaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Sphutas",
+      "layout": "purpose-built",
+      "builder": "planetKeyedTableVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Core_Horoscope/Western_Aspects",
+      "layout": "purpose-built",
+      "builder": "westernAspectVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Ashtakavarga_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Amshayu_Ayur_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Chakra_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Karaka_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Kendra_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Naisargika_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Panchasvara_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Pindayu_Ayur_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Sandhya_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Saptashiti_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Shastihayani_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Shishu_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Sthira_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Tara_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Trikona_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/BPHS_Yogardha_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Conditional_Dasha_Status",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Conditional_Dashas_Full",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Chara_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Chara_Paryaya",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Drekkana_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Drig_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Mandooka_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Moola_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Narayana_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Navamsha_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Sthira_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Surya_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Jaimini_Trikona_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Kaala_Chakra_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Satyacharya_Dasha_Timeline",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Tajika_Mudda_Dasha",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Vimsottari_Dasha_Timeline",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dashas/Yogini_Dasha_Timeline",
+      "layout": "purpose-built",
+      "builder": "dashaTimelineVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D1",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": "app_divisional_d1",
+      "shot_covered": true
+    },
+    {
+      "rel": "Divisional_Charts/D10",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D108",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D11",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D12",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D144",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D150",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D16",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D2",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D20",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D24",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D27",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D3",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D30",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D300",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D4",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D40",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D45",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D5",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D6",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D60",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D7",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D72",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D8",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D81",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/D9",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": "kundli_divisional_d9",
+      "shot_covered": true
+    },
+    {
+      "rel": "Divisional_Charts/Moon_Chart",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Divisional_Charts/Sun_Chart",
+      "layout": "purpose-built",
+      "builder": "divisionalChartVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Doshas/Dosha_Analysis",
+      "layout": "purpose-built",
+      "builder": "doshaAnalysisVisuals",
+      "screenshot": "kundli_doshas",
+      "shot_covered": true
+    },
+    {
+      "rel": "Dynamic_Anchors/Biological_Rhythm_Report",
+      "layout": "purpose-built",
+      "builder": "bioRhythmVisuals",
+      "screenshot": "kundli_bio_rhythm",
+      "shot_covered": true
+    },
+    {
+      "rel": "Dynamic_Anchors/Dual_Reference_Transits",
+      "layout": "purpose-built",
+      "builder": "dualReferenceVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Individual_Transit_Report",
+      "layout": "purpose-built",
+      "builder": "individualTransitVisuals",
+      "screenshot": "kundli_individual_transit",
+      "shot_covered": true
+    },
+    {
+      "rel": "Dynamic_Anchors/Katapayadi_Numerology_Report",
+      "layout": "purpose-built",
+      "builder": "katapayadiVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Prashna_Horary_Report",
+      "layout": "purpose-built",
+      "builder": "prashnaVisuals",
+      "screenshot": "kundli_prashna",
+      "shot_covered": true
+    },
+    {
+      "rel": "Dynamic_Anchors/Prasna_Gochara_Transits",
+      "layout": "purpose-built",
+      "builder": "prasnaGocharaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Prasna_Mathematics",
+      "layout": "purpose-built",
+      "builder": "prasnaMathVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Sakuna_Omen_Report",
+      "layout": "purpose-built",
+      "builder": "sakunaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Samhita_Mundane_Report",
+      "layout": "purpose-built",
+      "builder": "samhitaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Samudrika_Physiognomy_Report",
+      "layout": "purpose-built",
+      "builder": "samudrikaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Saptashalaka_Chakra",
+      "layout": "purpose-built",
+      "builder": "saptashalakaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Dynamic_Anchors/Svara_Shastra_Report",
+      "layout": "purpose-built",
+      "builder": "svaraVisuals",
+      "screenshot": "kundli_svara",
+      "shot_covered": true
+    },
+    {
+      "rel": "Dynamic_Anchors/Transit_Vedha_Full_Report",
+      "layout": "purpose-built",
+      "builder": "vedhaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Esoteric_Mystic/Navagraha_Magic_Squares",
+      "layout": "purpose-built",
+      "builder": "magicSquareVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Esoteric_Mystic/Sarvatobhadra_Chakra",
+      "layout": "purpose-built",
+      "builder": "sarvatobhadraVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Esoteric_Mystic/Sudarshana_Chakra",
+      "layout": "purpose-built",
+      "builder": "sudarshanaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Esoteric_Mystic/TriPataki_Chakra",
+      "layout": "purpose-built",
+      "builder": "tripatakiVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Arudha_Padas",
+      "layout": "purpose-built",
+      "builder": "arudhaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Chara_Karakas",
+      "layout": "purpose-built",
+      "builder": "charaKarakaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_AL_Transits",
+      "layout": "purpose-built",
+      "builder": "jaiminiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Advanced_Report",
+      "layout": "purpose-built",
+      "builder": "jaiminiAdvancedVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Amsha_Lagna_Transits",
+      "layout": "purpose-built",
+      "builder": "jaiminiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Argala",
+      "layout": "purpose-built",
+      "builder": "argalaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Arudha_Padas",
+      "layout": "purpose-built",
+      "builder": "arudhaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Karakamsha_Transits",
+      "layout": "purpose-built",
+      "builder": "jaiminiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Shoola_Dasha",
+      "layout": "purpose-built",
+      "builder": "shoolaDashaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Sthira_Karakas",
+      "layout": "purpose-built",
+      "builder": "sthiraKarakaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Trinity_Transits",
+      "layout": "purpose-built",
+      "builder": "jaiminiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Jaimini_Upapada_Transits",
+      "layout": "purpose-built",
+      "builder": "jaiminiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Jaimini/Varga_Deities",
+      "layout": "purpose-built",
+      "builder": "vargaDeityVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "KP/KP_Cusps_Detailed",
+      "layout": "purpose-built",
+      "builder": "kpCuspsVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "KP/KP_Horary_Seed_241",
+      "layout": "purpose-built",
+      "builder": "kpHoraryVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "KP/KP_System",
+      "layout": "purpose-built",
+      "builder": "kpSystemVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Lal_Kitab/Lal_Kitab_35Y_Dasha",
+      "layout": "purpose-built",
+      "builder": "lalKitabDashaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Lal_Kitab/Lal_Kitab_Debts",
+      "layout": "purpose-built",
+      "builder": "lalKitabDebtVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Lal_Kitab/Lal_Kitab_Report",
+      "layout": "purpose-built",
+      "builder": "lalKitabReportVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Medical_Gemology/Death_and_Longevity_Prediction",
+      "layout": "purpose-built",
+      "builder": "deathLongevityVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Medical_Gemology/Gemology_Ratna_Report",
+      "layout": "purpose-built",
+      "builder": "gemologyVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Medical_Gemology/Longevity_Report",
+      "layout": "purpose-built",
+      "builder": "longevityVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Medical_Gemology/Medical_Astrology_Report",
+      "layout": "purpose-built",
+      "builder": "medicalVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Medical_Gemology/Varahamihira_Longevity",
+      "layout": "purpose-built",
+      "builder": "longevityVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Bhrigu_Annual_Progression",
+      "layout": "purpose-built",
+      "builder": "bhriguProgressionVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Bhrigu_Nandi_Nadi",
+      "layout": "purpose-built",
+      "builder": "bhriguNandiVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_600_Amsha_Micro_Transits",
+      "layout": "purpose-built",
+      "builder": "microTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_600_Amsha_Progression",
+      "layout": "purpose-built",
+      "builder": "nadiAmshaProgressionVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Amsa_Projections",
+      "layout": "purpose-built",
+      "builder": "nadiAmsaProjectionVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Connections",
+      "layout": "purpose-built",
+      "builder": "nadiConnectionVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Directional_Transits",
+      "layout": "purpose-built",
+      "builder": "nadiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Navamsa_Tulya_Rasi",
+      "layout": "purpose-built",
+      "builder": "nadiTransitVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Report",
+      "layout": "purpose-built",
+      "builder": "nadiReportVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Nadi/Nadi_Transit_Timing",
+      "layout": "purpose-built",
+      "builder": "nadiTimingVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Panchanga_Muhurta/Kunda_Lagna_Rectification",
+      "layout": "purpose-built",
+      "builder": "kundaVisuals",
+      "screenshot": "kundli_kunda_lagna",
+      "shot_covered": true
+    },
+    {
+      "rel": "Panchanga_Muhurta/Muhurta_Report",
+      "layout": "purpose-built",
+      "builder": "muhurtaVisuals",
+      "screenshot": "kundli_muhurta",
+      "shot_covered": true
+    },
+    {
+      "rel": "Panchanga_Muhurta/Panchanga_Predictions",
+      "layout": "purpose-built",
+      "builder": "panchangaPredictionVisuals",
+      "screenshot": "kundli_panchanga_predictions",
+      "shot_covered": true
+    },
+    {
+      "rel": "Panchanga_Muhurta/Sankranti_Phala_Report",
+      "layout": "purpose-built",
+      "builder": "sankrantiVisuals",
+      "screenshot": "kundli_sankranti",
+      "shot_covered": true
+    },
+    {
+      "rel": "Panchanga_Muhurta/Vastu_Ayadi_Report",
+      "layout": "purpose-built",
+      "builder": "vastuAyadiReportVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Relationship/Master_Marriage_Analysis",
+      "layout": "purpose-built",
+      "builder": "marriageVisuals",
+      "screenshot": "kundli_marriage",
+      "shot_covered": true
+    },
+    {
+      "rel": "Satyacharya_Bhrigu/Bhrigu_Bindu",
+      "layout": "purpose-built",
+      "builder": "bhriguBinduVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Satyacharya_Bhrigu/Bhrigu_Keys",
+      "layout": "purpose-built",
+      "builder": "bhriguKeysVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Satyacharya_Bhrigu/Satyacharya_Report",
+      "layout": "purpose-built",
+      "builder": "satyacharyaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Shadbala_Avasthas/Avasthas_Classic",
+      "layout": "purpose-built",
+      "builder": "avasthaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Shadbala_Avasthas/Ishta_Kashta_Phala",
+      "layout": "purpose-built",
+      "builder": "ishtaKashtaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Shadbala_Avasthas/Planetary_Avasthas_Enhanced",
+      "layout": "purpose-built",
+      "builder": "avasthaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Shadbala_Avasthas/Shadbala_Report",
+      "layout": "purpose-built",
+      "builder": "shadbalaVisuals",
+      "screenshot": "kundli_shadbala",
+      "shot_covered": true
+    },
+    {
+      "rel": "Shadbala_Avasthas/Vimshopaka_Bala",
+      "layout": "purpose-built",
+      "builder": "vimshopakaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Annual_Yogini_Dasha",
+      "layout": "purpose-built",
+      "builder": "tajikaYoginiVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Aspect_Pairs",
+      "layout": "purpose-built",
+      "builder": "tajikaAspectVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Elements",
+      "layout": "purpose-built",
+      "builder": "tajikaElementVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Natal_Yogas",
+      "layout": "purpose-built",
+      "builder": "tajikaNatalYogaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Patyayini_Dasha",
+      "layout": "purpose-built",
+      "builder": "tajikaPatyayiniVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Sahams",
+      "layout": "purpose-built",
+      "builder": "tajikaSahamVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Tajika_Yogas",
+      "layout": "purpose-built",
+      "builder": "tajikaYogaVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "Tajika_Varshphal/Year_Lord",
+      "layout": "purpose-built",
+      "builder": "yearLordVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "panchanga/eclipses_2026_2032",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "panchanga/festivals_2026",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "panchanga/festivals_only_2026",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": "kundli_festivals",
+      "shot_covered": true
+    },
+    {
+      "rel": "panchanga/month_2026_06",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": null,
+      "shot_covered": false
+    },
+    {
+      "rel": "panchanga/today",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": "kundli_panchanga_today",
+      "shot_covered": true
+    },
+    {
+      "rel": "panchanga/vrats_2026",
+      "layout": "purpose-built",
+      "builder": "panchangaAlmanacVisuals",
+      "screenshot": "kundli_vrats",
+      "shot_covered": true
+    }
+  ]
+}
