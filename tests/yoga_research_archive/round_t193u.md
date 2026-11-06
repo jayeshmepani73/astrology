@@ -11,3 +11,7 @@
 - Classical_Texts: Anka_Yantra, Kala_Nirnaya, Surya_Siddhanta_Ephemeris (Vastu shadvarga already on Vastu tab).
 - Panchanga_Muhurta/Vastu_Ayadi_Report raw path (electional Vastu tab uses vastuVisuals).
 - panchanga/* almanac JSON and Divisional_Charts/* dumps for bare-number coverage.
+
+
+## Continued in t195u → v2.0.0-test8
+See round_t192u.md for test8 release details.
