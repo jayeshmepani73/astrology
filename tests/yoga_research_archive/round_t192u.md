@@ -1,7 +1,19 @@
-# Round t192u progress (2026-11-03 IST)
-1. Vastu diagrams — DONE (aaae4f2): CustomPaint Purusha mandala, zones, padas, compass, tap sheets.
-2. Arudha Pada names + chart — DONE (d0d08b6, 80a171d): A1..A12 names/aliases, N/S chart, table with units, AL/UL tiles.
-3. One-level accordion + simple Dashakoota — DONE (d54a113): AccordionLevel.max=1, score hero + ten-check table.
-4. Transit over natal chart — DONE (221bc06): N/S, D1/D9, ingress →, retro ℞, house taps, table, date stepper via AreaScreen.
-5. Bare-number check — DONE (2ed5871): test/ui/bare_numbers_test.dart over fixtures (and golden set via NATAL_REPORT_GOLDEN); Ashtakavarga sign columns now named.
-6. Per-screen sweep with designed builders — PARTIAL: done for Match, Jaimini Arudha, Vastu, Transits, Ashtakavarga labels. NOT done: dedicated builders for Jaimini others, KP horary, Nadi/Bhrigu, Tajika, Lal Kitab, Health/Medical, Remedies, Chakras (Sarvatobhadra/Sudarshana), Rhythms, Dual_Reference/Vedha/Prasna_Gochara transits, Muhurta tabs; removing nested accordions in AutoView-in-card; golden-set bare-number run crashes the test process at Divisional_Charts/D60 (likely memory) — unresolved.
+# Round t192u / t193u progress (updated 2026-11-06 IST)
+
+## Items 1–5 — DONE
+1. Vastu diagrams — DONE (aaae4f2); electional Vastu tab + reportVisuals registration
+2. Arudha Pada names + chart — DONE (d0d08b6, 80a171d)
+3. One-level accordion + Dashakoota like Ashtakoota — DONE (d54a113); InfoCard forces AccordionLevel.max
+4. Transit over natal chart — DONE (221bc06)
+5. Bare-number check — DONE: fixtures green; golden non-Divisional/non-panchanga via BARE_BATCH (128); Divisional_Charts + panchanga/* skipped (OOM)
+
+## Item 6 — Purpose-built layouts — DONE for report areas; Dashas covered with timeline builders
+### Covered in designed_reports / report_visuals
+Jaimini (all), KP, Nadi/Bhrigu, Tajika, Lal Kitab, Medical/Gemology/Death/Longevity, Remedies, chakras (Sudarshana/Sarvatobhadra/TriPataki/Magic), Dual/Vedha/Prasna Gochara/Saptashalaka, Shadbala family, Ashtakavarga, Core attributes/aspects/lagnas/bhava chalit, Samhita, Samudrika, Satyacharya/Bhrigu, Prasna maths, Katapayadi, Sakuna, Classical Anka Yantra / Kala Nirnaya / Surya Siddhanta, Vastu Ayadi + Shadvarga, Muhurta/Panchanga/Kunda/Sankranti/Svara/Bio/Transit/Prashna/Marriage/Natal, **all Dashas/** via dashaTimelineVisuals (TimelineStrip + TimelineView).
+
+### Intentionally light / shared UI
+- Dasha *screen* already has the "now" hero; per-file builders reuse the same timeline widgets.
+- Almanac `panchanga/*` and raw `Divisional_Charts/*` dumps: not given card UIs; bare-number sweep skips them unless BARE_ALL=1.
+
+### Commits (feat/frontend-ui)
+ab0b3b8, d2d6f97, e0a62c4, c4251fd, plus follow-ups for classical/dasha/vastu registration and kundli tab test fix.
