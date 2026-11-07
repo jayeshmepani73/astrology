@@ -1,84 +1,56 @@
 # Tree / creeper planting
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### TREE_PLANTING-001
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Vishakha,Mula,mridu,dhruva,Shatabhisha,kshipra.
+- Citation: MC 2.13
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: TREE_PLANTING-001@pass2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
 
-### TREE_PLANTING-001 — nakshatra [P]
+### TREE_PLANTING-002
+- Factor: `nakshatra`; evidence: `P`; class: `nibandha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Candeshvara: Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,three Uttaras,Ashvini,Shatabhisha. Differs from MC generic mridu/dhruva expansion.
+- Citation: Nirnayasindhu III purvardha, Vrksaropana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130727004628/view
+- supersedes: TREE_PLANTING-002@pass2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
 
-Interp. Vishakha,Mula,mridu,dhruva,Shatabhisha,kshipra.
+### TREE_PLANTING-003
+- Factor: `nakshatra`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Mula supports forest/garden creation; broader than one particular tree species.
+- Citation: Muhurta Ganapati 4.34
+- Edition: 1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read
+  https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
+- [TRANSCRIBED] “वनारामाः”
+- execution_status: research_only_scope_compilation_required
 
-Source: [MC 2.13](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### TREE_PLANTING-004
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Hasta/Chitra/Uttaras/Mula/Anuradha/Revati/Ashvini/Vishakha/Rohini/Pushya/Mrigashira for garden planting.
+- Citation: Muhurta Ganapati 11.108
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
+- [VQ] “वृक्षलतादिरोपण”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-Supersedes: `TREE_PLANTING-001@pass1` (ID retained).
-
-### TREE_PLANTING-002 — nakshatra [P]
-
-Interp. Candeshvara: Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,three Uttaras,Ashvini,Shatabhisha. Differs from MC generic mridu/dhruva expansion.
-
-Source: [Nirnayasindhu III purvardha, Vrksaropana](https://www.transliteral.org/pages/z130727004628/view).
-
-`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-Supersedes: `TREE_PLANTING-002@pass1` (ID retained).
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|U|
-|nakshatra|A|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|U|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, ritual_location, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

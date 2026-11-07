@@ -1,74 +1,22 @@
 # Vedic study / vedarambha
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### VEDARAMBHA-001
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_unresolved`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Veda-specific lists in5.57 (not one universal study list); broader study5.38; exact cryptogram expansions U.
+- Citation: MC 5.38,54–57
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: VEDARAMBHA-001@pass2
+- atomicity_review_note: Veda-specific cryptogram expansions remain unknown.
 
-### VEDARAMBHA-001 — nakshatra [P]
-
-Interp. Veda-specific lists in5.57 (not one universal study list); broader study5.38; exact cryptogram expansions U.
-
-Source: [MC 5.38,54–57](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-Supersedes: `VEDARAMBHA-001@pass1` (ID retained).
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|U|
-|nakshatra|A|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|U|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, ritual_location, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

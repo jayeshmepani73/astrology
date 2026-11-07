@@ -1,0 +1,589 @@
+{
+  "kind": "profiles",
+  "version": "2.0.0",
+  "profiles": [
+    {
+      "id": "PROFILE.VIVAH-002",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in MC 6.55; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-007",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-007"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only abhijit clause in MC 6.52–55; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-013",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only yoga clause in Raman, Muhurtha, 1948 first-edition witness, IX p.102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-014",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only abhijit clause in Drik, About Abhijit Muhurat; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C01",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only paksha clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C04",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C01",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect ORDINARY. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-017",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only paksha clause in Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-022",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-023",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-023"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-024",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-024"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-025",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-025"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tara_bala clause in Raman MuhurthaIII printed22/PDF27; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-007-C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-007-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-007-C02",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-007-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only other_doshas clause in Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-013",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-014",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only paksha clause in Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-017",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-019",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-019"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9); effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-021",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-021"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-022",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-023",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-023"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only masa clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-024",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-024"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-025",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-025"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-026",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-026"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-027",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-027"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only paksha clause in Jyotirnibandha Simantonnayana v8 quoting Kaladipika, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-001",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only event_relative_day clause in Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-002",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only event_relative_day clause in Brahmavaivartapurana2.43.46; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-003",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in Brahmavaivartapurana2.43.45; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-004",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only event_relative_day clause in Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-005",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only event_relative_day clause in Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U; effect ALLOW. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-007",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-007"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only apavada clause in Drik Shashthi-puja note; modern Hindi webpage; effect EXEMPTION_DECLARATION. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-008",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-008"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only ritual_location clause in Brahmavaivartapurana2.43.46; typed edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-009",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-009"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only procedure clause in Brahmavaivartapurana2.43.49; effect ALLOW. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect ORDINARY. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C03",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-002",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only hora clause in Drik Hora, Mercury Hora subsection; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-003",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only nakshatra clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-004",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tithi clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-005",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only karana clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-008",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-008"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only nakshatra clause in MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-011",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only vara clause in Raman Muhurtha first-edition1948, printed112/PDF105; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C01",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C02",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C03",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C04",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-011",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-012",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-012"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-013",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only tara_bala clause in Raman MuhurthaIII printed22/PDF27; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "allow_is_explicit_positive_evidence_only": true
+    }
+  ]
+}

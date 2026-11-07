@@ -64,7 +64,10 @@ def A(aid,factor,text,source,locator,quote='',status='P',**kw):
  if aid in ['surgery_medical','starting_medicine','medicine_preparation','bath_after_illness','garbhadhana','pumsavana','simantonnayana','annaprashana','jatakarma']:
   r['safety_scope']='Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.'
  if source=='GT':r['verification_scope']='Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.'
- if source=='NR':r['verification_scope']='Direct1906 scan visually read; OCR/XML used only as finding aid.'
+ if source=='NR':
+  r['verification_scope']='Direct1906 scan visually read; OCR/XML used only as finding aid.'
+  if 'UNVERIFIED' in text:
+   r['atomicity']='reviewed_unresolved';r['execution_status']='unverified_textual_reading'
  D[aid]['rules'].append(r);R[rid]=r;NEW.append(rid);REASONS[rid].append('New directly read witness evidence; source scope and uncertainties retained.');return r
 emit(A);emit_scan_supplement(A)
 # Independent new scan/algorithm addenda, prepared only after viewing.

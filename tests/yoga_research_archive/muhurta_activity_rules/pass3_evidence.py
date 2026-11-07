@@ -151,7 +151,8 @@ def emit(A):
  ('starting_medicine','lagna_shuddhi','Houses7/8/12 clear.','11.160','शुद्धे द्यूनमृतिव्यये'),
  ('medicine_preparation','tara_bala','Same explicit medicine-making/taking heading: exclude birth star.','11.159','विजन्मभे'),
  ('surgery_medical','nakshatra','Bloodletting subtype: Hasta trio, Ashvini/Pushya/Shatabhisha/Rohini/Mrigashira/Shravana/Anuradha/Jyeshtha; NOT blanket surgery list.','11.164','ज्येष्ठायां रक्तमोक्षणम्'),
- ('surgery_medical','vara','Bloodletting Thu/Tue/Sun; purging/vomiting additionally Fri/Mon in a separate clause. Historical evidence only.','11.165','गुरुभौमार्कवारेषु'),
+ ('surgery_medical','vara','Bloodletting Thu/Tue/Sun. Historical evidence only; NOT the adjacent purging/vomiting prescription.','11.165 bloodletting','गुरुभौमार्कवारेषु'),
+ ('surgery_medical','vara','Purging/vomiting has the adjacent Fri/Mon weekday clause; scope distinct from bloodletting. Historical evidence only, not medical advice.','11.165 purging/vomiting',''),
  ]:
   A(a,f,t,'GT',l,q,source_activity_pair_support='contextual_activity' if a=='business_shop_opening' else 'direct_activity')
  # New-house/old-house/return scope and exact single conditions.
@@ -185,7 +186,7 @@ def emit(A):
  ('idol_pratishtha','masa','Some call Chaitra middling, not universally excluded.','23.2','मध्यमः कैश्चिदीरितः'),
  ('idol_pratishtha','paksha','Shukla prescribed.','23.2','शुक्ले'),
  ('idol_pratishtha','apavada','Dakshinayana allowed for Varaha/Matrs/Bhairava/Vamana/Mahishasura-hantri/Narasimha; Vamana differs from the mediated Trivikrama name and is not silently equated.','23.12','याम्यायनेपि'),
- ('idol_pratishtha','lagna','Sun image Leo; Shiva Gemini; Vishnu Virgo; Brahma Aquarius. Deity-dependent lookup is ONE guarded sign predicate.','23.10','स्त्रियां हरिः'),
+ ('idol_pratishtha','lagna','Specific mappings: Sun image Leo; Shiva Gemini; Vishnu Virgo; Brahma Aquarius. Deity-dependent lookup is ONE guarded predicate. Verse also permits fixed signs generally; these mappings are not exclusive whitelists.','23.10','स्त्रियां हरिः'),
  ]:A(a,f,t,'GT',l,q)
  # Direct wider Puranas, not nibandha-mediated quotations.
  for a,f,t,l,q in [

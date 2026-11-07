@@ -1,98 +1,211 @@
 # Samavartana / graduation bath
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### SAMAVARTANA-001
+- Factor: `apavada`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `scope_or_crossreference_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Upanayana-prescribed day and related factors explicitly imported.
+- Citation: MC 5.60
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- [VQ] “व्रतोक्तदिवसादौ हि समावर्तनमिष्यते”
+- supersedes: SAMAVARTANA-001@pass2
+- atomicity_review_note: A scope/reference/attribution assertion rather than an independent executable condition; retain original wording.
 
-### SAMAVARTANA-001 — apavada [P]
+### SAMAVARTANA-002
+- Factor: `vara`; evidence: `P`; class: `nibandha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Sureshvara: Tue/Sat, with upanayana stars and tara/chandra shuddhi. Direct tension with wholesale inheritance of upanayana weekday rules.
+- Citation: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+- supersedes: SAMAVARTANA-002@pass2
+- split_children: ['SAMAVARTANA-002-P3C01', 'SAMAVARTANA-002-P3C02', 'SAMAVARTANA-002-P3C03', 'SAMAVARTANA-002-P3C04']
 
-Interp. Upanayana-prescribed day and related factors explicitly imported.
+### SAMAVARTANA-003
+- Factor: `hora`; evidence: `P`; class: `nibandha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Vasishtha: midday auspicious hora; failing that forenoon. Sudarshana bhashya permits dakshinayana when followed by dakshinayana marriage.
+- Citation: Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- supersedes: SAMAVARTANA-003@pass2
+- split_children: ['SAMAVARTANA-003-P3C01', 'SAMAVARTANA-003-P3C02']
 
-Source: [MC 5.60](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### SAMAVARTANA-002-P3C01
+- Factor: `vara`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sureshvara: Tue/Sat, not an unqualified upanayana weekday inheritance.
+- Citation: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+- split_from: SAMAVARTANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### SAMAVARTANA-002-P3C02
+- Factor: `nakshatra`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Use upanayana stars in the Sureshvara prescription.
+- Citation: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+- split_from: SAMAVARTANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-VQ: “व्रतोक्तदिवसादौ हि समावर्तनमिष्यते”
+### SAMAVARTANA-002-P3C03
+- Factor: `tara_bala`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Tara shuddhi required in that prescription.
+- Citation: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+- split_from: SAMAVARTANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `SAMAVARTANA-001@pass1` (ID retained).
+### SAMAVARTANA-002-P3C04
+- Factor: `chandra_bala`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Chandra shuddhi required in that prescription.
+- Citation: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+- split_from: SAMAVARTANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### SAMAVARTANA-002 — vara [P]
+### SAMAVARTANA-003-P3C01
+- Factor: `hora`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Vasishtha: midday auspicious hora; failing that forenoon (explicit fallback).
+- Citation: Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- split_from: SAMAVARTANA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Sureshvara: Tue/Sat, with upanayana stars and tara/chandra shuddhi. Direct tension with wholesale inheritance of upanayana weekday rules.
+### SAMAVARTANA-003-P3C02
+- Factor: `apavada`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sudarshana bhashya permits dakshinayana where followed by dakshinayana marriage.
+- Citation: Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z130726003514/view
+- split_from: SAMAVARTANA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAMAVARTANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [Nirnayasindhu III purvardha, Samavartana, Sureshvara](https://www.transliteral.org/pages/z130726003514/view).
+### SAMAVARTANA-004
+- Factor: `apavada`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Use vratabandha-prescribed times by explicit cross-reference.
+- Citation: Muhurta Ganapati 14.116
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “व्रतबंधोक्तकाले”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### SAMAVARTANA-005
+- Factor: `guru_shukra_asta`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Jupiter and Venus visible in the samavartana opening condition.
+- Citation: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-VQ: “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
+### SAMAVARTANA-006
+- Factor: `procedure`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Guru-directed permission and the observant/pure state of the dvija are part of the samavartana opening condition. Precise compound reading requires further philological work; no timing exemption is inferred.
+- Citation: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `SAMAVARTANA-002@pass1` (ID retained).
+### SAMAVARTANA-007
+- Factor: `ayana`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Samavartana in Uttarayana.
+- Citation: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-### SAMAVARTANA-003 — hora [P]
+### SAMAVARTANA-008
+- Factor: `nakshatra`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `reviewed_unresolved`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Includes Chitra, three Uttaras, Mrigashira, Punarvasu, Pushya, Revati, Shravana, Anuradha. Hindi also has a Mrigashira-starting group; compact root and full group expansion remain UNVERIFIED. This is a partial star set, not an exhaustive whitelist.
+- Citation: Narada Samhita (Jyotisha) 26.2; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: unverified_textual_reading
 
-Interp. Vasishtha: midday auspicious hora; failing that forenoon. Sudarshana bhashya permits dakshinayana when followed by dakshinayana marriage.
+### SAMAVARTANA-009
+- Factor: `vara`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Sun/Mon/Thu/Fri/Wed.
+- Citation: Narada Samhita (Jyotisha) 26.2; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-Source: [Nirnayasindhu III purvardha, Vasishtha / Sudarshana](https://www.transliteral.org/pages/z130726003514/view).
+### SAMAVARTANA-010
+- Factor: `apavada`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Use the star/day/navamsha prescription of upanayana by explicit cross-reference, unless the present samavartana clause overrides; do not duplicate this as a fresh star list.
+- Citation: Narada Samhita (Jyotisha) 26.3; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### SAMAVARTANA-011
+- Factor: `tithi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Avoid pratipada, full Moon, rikta, amavasya, seventh. This exclusion does not silently amend other sources.
+- Citation: Narada Samhita (Jyotisha) 26.3–4; printed140/PDF150
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `SAMAVARTANA-003@pass1` (ID retained).
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|A|
-|nakshatra|U|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|U|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|A|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|A|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: paksha, yoga, karana, lagna, lagna_shuddhi, masa, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_direction, ritual_location, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

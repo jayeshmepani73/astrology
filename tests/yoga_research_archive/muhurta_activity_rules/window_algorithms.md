@@ -1,10 +1,8 @@
-# Window algorithms — second-pass evidence profiles
+# Window algorithms — pass3
 
-All prose/formulas **Interp.**; definitions are not activity approval. Index bases, day/night anchors and uncertainty are explicit in JSON. No ephemeris or licensed implementation copied.
+16 earlier profiles retained unchanged; WINDOW-008 has a provenance-note correction only, and WINDOW-018 is an independent partial Narada witness. None of these definitions establishes an activity’s acceptance/precedence. Unknowns are not permission.
 
-## WINDOW-001 rahu_kala
-
-WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-kaal-yamaganda-gulika
+## WINDOW-001 — rahu_kala
 
 ```json
 {
@@ -54,9 +52,7 @@ WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-
 }
 ```
 
-## WINDOW-002 yamaganda
-
-WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-kaal-yamaganda-gulika
+## WINDOW-002 — yamaganda
 
 ```json
 {
@@ -106,9 +102,7 @@ WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-
 }
 ```
 
-## WINDOW-003 gulika
-
-WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-kaal-yamaganda-gulika
+## WINDOW-003 — gulika
 
 ```json
 {
@@ -158,9 +152,7 @@ WhatsMyTithi guide; opened7Nov2026 IST — https://whatsmytithi.com/guides/rahu-
 }
 ```
 
-## WINDOW-004 choghadiya
-
-Shri Bhuma Niketan shubh-muhurt tables; cross-checked Drik outputs7–13Nov2026 IST — https://shribhumaniketan.com/shubh-muhurt/
+## WINDOW-004 — choghadiya
 
 ```json
 {
@@ -339,9 +331,7 @@ Shri Bhuma Niketan shubh-muhurt tables; cross-checked Drik outputs7–13Nov2026 
 }
 ```
 
-## WINDOW-005 choghadiya_subwindows
-
-Drik daily choghadiya outputs on7–13Nov2026 IST; arrays are editorial extraction, not quoted classical verse — https://www.drikpanchang.com/muhurat/choghadiya.html
+## WINDOW-005 — choghadiya_subwindows
 
 ```json
 {
@@ -446,9 +436,7 @@ Drik daily choghadiya outputs on7–13Nov2026 IST; arrays are editorial extracti
 }
 ```
 
-## WINDOW-006 hora
-
-Drik Hora explanatory note and daily table — https://www.drikpanchang.com/muhurat/hora.html
+## WINDOW-006 — hora
 
 ```json
 {
@@ -484,9 +472,7 @@ Drik Hora explanatory note and daily table — https://www.drikpanchang.com/muhu
 }
 ```
 
-## WINDOW-007 abhijit
-
-Drik Abhijit notes; MC6.54 independently rejects Wednesday — https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html
+## WINDOW-007 — abhijit
 
 ```json
 {
@@ -513,9 +499,7 @@ Drik Abhijit notes; MC6.54 independently rejects Wednesday — https://www.drikp
 }
 ```
 
-## WINDOW-008 varjyam
-
-MC6.49–51, Govinda Piyushadhara and Pitambara, printed372–374/PDF426–428 — https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+## WINDOW-008 — varjyam
 
 ```json
 {
@@ -527,8 +511,8 @@ MC6.49–51, Govinda Piyushadhara and Pitambara, printed372–374/PDF426–428 �
   "source_class": "jyotisha",
   "text_type": "electional_treatise_with_commentary",
   "quote_kind": "Interp.",
-  "change_status": "new",
-  "revision": "pass2",
+  "change_status": "changed_pass3",
+  "revision": "pass3",
   "verification": "visual_scan",
   "scope": "shared window definition, not universal activity approval",
   "endpoint_convention": "not prescribed; [start,end) is a proposed software convention only",
@@ -572,15 +556,14 @@ MC6.49–51, Govinda Piyushadhara and Pitambara, printed372–374/PDF426–428 �
   "limitations": [
     "MC star-visha only; do not merge tithi/vara visha",
     "Hindi example begins Revati but later says Ashvini: printed inconsistency retained",
-    "Raman offset list remains separate OCR evidence"
+    "Raman printed offset list was independently scan-checked in pass2; remains separate in WINDOW-016"
   ],
-  "apavada": "6.49–51 commentary quotes scoped benefic/Moon/lagna cancellation authorities; not blanket approval"
+  "apavada": "6.49–51 commentary quotes scoped benefic/Moon/lagna cancellation authorities; not blanket approval",
+  "supersedes": "WINDOW-008@pass2"
 }
 ```
 
-## WINDOW-009 dur_muhurta
-
-MC6.52–54 with Piyushadhara/Pitambara printed374–375/PDF428–429 — https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+## WINDOW-009 — dur_muhurta
 
 ```json
 {
@@ -710,9 +693,7 @@ MC6.52–54 with Piyushadhara/Pitambara printed374–375/PDF428–429 — https:
 }
 ```
 
-## WINDOW-010 disha_shool
-
-MC11.10 typed witness (print uncollated) — https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+## WINDOW-010 — disha_shool
 
 ```json
 {
@@ -751,9 +732,7 @@ MC11.10 typed witness (print uncollated) — https://sa.wikisource.org/wiki/म�
 }
 ```
 
-## WINDOW-011 yogini
-
-Unidentified travel compilation vv27–34; first-pass attribution W remains — https://www.transliteral.org/pages/z130617044118/view
+## WINDOW-011 — yogini
 
 ```json
 {
@@ -788,9 +767,7 @@ Unidentified travel compilation vv27–34; first-pass attribution W remains — 
 }
 ```
 
-## WINDOW-012 chandra_vasa
-
-Shri Bhuma Niketan Chandra-vasa section — https://shribhumaniketan.com/shubh-muhurt/
+## WINDOW-012 — chandra_vasa
 
 ```json
 {
@@ -828,9 +805,7 @@ Shri Bhuma Niketan Chandra-vasa section — https://shribhumaniketan.com/shubh-m
 }
 ```
 
-## WINDOW-013 bhadra
-
-Drik Bhadra-vasa and BhumaNiketan tables — https://www.drikpanchang.com/panchang/info/bhadravasa/bhadravasa.html
+## WINDOW-013 — bhadra
 
 ```json
 {
@@ -874,9 +849,7 @@ Drik Bhadra-vasa and BhumaNiketan tables — https://www.drikpanchang.com/pancha
 }
 ```
 
-## WINDOW-014 dwi_tri_pushkara
-
-MC2.50 typed root; no print upgrade — https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+## WINDOW-014 — dwi_tri_pushkara
 
 ```json
 {
@@ -926,9 +899,7 @@ MC2.50 typed root; no print upgrade — https://sa.wikisource.org/wiki/मुह
 }
 ```
 
-## WINDOW-015 panchaka
-
-MC2.48,6.72–74; RamanIII19–22 checked separately in WINDOW-017 — https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+## WINDOW-015 — panchaka
 
 ```json
 {
@@ -958,9 +929,7 @@ MC2.48,6.72–74; RamanIII19–22 checked separately in WINDOW-017 — https://s
 }
 ```
 
-## WINDOW-016 varjyam
-
-Raman MuhurthaII printed15/PDF20; direct visual check — https://archive.org/details/in.ernet.dli.2015.128092
+## WINDOW-016 — varjyam
 
 ```json
 {
@@ -1024,9 +993,7 @@ Raman MuhurthaII printed15/PDF20; direct visual check — https://archive.org/de
 }
 ```
 
-## WINDOW-017 panchaka
-
-Raman MuhurthaIII printed19–22/PDF24–27; direct visual check — https://archive.org/details/in.ernet.dli.2015.128092
+## WINDOW-017 — panchaka
 
 ```json
 {
@@ -1106,3 +1073,44 @@ Raman MuhurthaIII printed19–22/PDF24–27; direct visual check — https://arc
 }
 ```
 
+## WINDOW-018 — varjyam
+
+```json
+{
+  "id": "WINDOW-018",
+  "name": "varjyam",
+  "profile": "Narada1906_29_55_61_partial",
+  "revision": "pass3",
+  "change_status": "new_evidence_pass3",
+  "source_class": "jyotisha",
+  "text_type": "jyotisha_samhita_with_hindi_tika",
+  "citation": "Narada Samhita29.55–61; printed161–162/PDF171–172",
+  "edition": "Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog",
+  "url": "https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress",
+  "quote_kind": "Interp.",
+  "verification": "visual_scan",
+  "scan_pages": [
+    171,
+    172
+  ],
+  "scope": "Nakshatra visha-nadi for marriage context, not universal activity rejection",
+  "offset_coefficients_partial": {
+    "Ashvini": 50,
+    "Rohini": 40,
+    "Hasta": 21,
+    "Mula": 56,
+    "Revati": 30
+  },
+  "other_offsets": null,
+  "duration_coefficient": 4,
+  "normalization": 60,
+  "formula_interpretation": "29.61 describes proportional conversion to actual nakshatra duration; source offsets are on a60-nadi scale. Exact anchor/rollover and remaining digits need further collation.",
+  "execution_status": "incomplete_NOT_executable",
+  "endpoint_convention": "U; half-open software convention would be an implementation choice",
+  "limitations": [
+    "Only five clear numeric entries transcribed. Missing entries MUST NOT be imported from WINDOW-008 or repaired from modern tables.",
+    "Mula56 differs from Raman printed Moola20 (WINDOW-016); witnesses unresolved.",
+    "Root and Hindi numeric encoding not fully collated; partial evidence is not a complete production algorithm."
+  ]
+}
+```

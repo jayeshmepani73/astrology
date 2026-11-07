@@ -1,7 +1,18 @@
 {
   "kind": "profiles",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "profiles": [
+    {
+      "id": "PROFILE.SAGAI_VAGDANA-003",
+      "activity_id": "sagai_vagdana",
+      "rule_ids": [
+        "SAGAI_VAGDANA-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
     {
       "id": "PROFILE.VIVAH-002",
       "activity_id": "vivah",
@@ -10,7 +21,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in MC 6.55; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -21,7 +32,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only abhijit clause in MC 6.52–55; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -32,7 +43,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only yoga clause in Raman, Muhurtha, 1948 first-edition witness, IX p.102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled yoga clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -43,7 +54,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only abhijit clause in Drik, About Abhijit Muhurat; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -54,7 +65,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only paksha clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -65,7 +76,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -76,7 +87,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -87,7 +98,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -98,7 +109,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -109,7 +120,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect ORDINARY. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -120,7 +131,18 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-016",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -131,7 +153,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only paksha clause in Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -142,7 +164,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -153,7 +175,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -164,7 +186,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -175,7 +197,106 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tara_bala clause in Raman MuhurthaIII printed22/PDF27; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-010-P3C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-010-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-010-P3C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-010-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-026",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-026"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-029",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-029"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-030",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ritu clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-032",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-032"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-035",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-035"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-002",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-004",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -186,7 +307,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -197,7 +318,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only other_doshas clause in Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled other_doshas clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -208,7 +329,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -219,7 +340,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only paksha clause in Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -230,7 +351,18 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-018",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-018"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled other_doshas clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -241,7 +373,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9); effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -252,7 +384,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -263,7 +395,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -274,7 +406,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only masa clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -285,7 +417,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -296,7 +428,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -307,7 +439,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -318,7 +450,95 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only paksha clause in Jyotirnibandha Simantonnayana v8 quoting Kaladipika, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-001-P3C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-001-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-010-P3C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-010-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-010-P3C03",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-010-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-028",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-028"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-030",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-035",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-035"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-046",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-046"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-047",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-047"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -329,7 +549,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only event_relative_day clause in Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -340,7 +560,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only event_relative_day clause in Brahmavaivartapurana2.43.46; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -351,7 +571,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in Brahmavaivartapurana2.43.45; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -362,7 +582,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only event_relative_day clause in Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -373,7 +593,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only event_relative_day clause in Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U; effect ALLOW. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -384,7 +604,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only apavada clause in Drik Shashthi-puja note; modern Hindi webpage; effect EXEMPTION_DECLARATION. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -395,7 +615,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only ritual_location clause in Brahmavaivartapurana2.43.46; typed edition unspecified; effect REQUIRE. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled ritual_location clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -406,7 +626,51 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only procedure clause in Brahmavaivartapurana2.43.49; effect ALLOW. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-013",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-015",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-016",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-017",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -417,7 +681,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -428,7 +692,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect ORDINARY. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -439,7 +703,315 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only lagna clause in Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-001-P3C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-001-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-001-P3C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-001-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C03",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C05",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C05"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C06",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C06"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-006-P3C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-006-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-008-P3C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-008-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled adhika_masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-011",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-012",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-012"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-013",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-014",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-015",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-017",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-019",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-019"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-020",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-020"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-022",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-027",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-027"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-028",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-028"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-029",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-029"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-030",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-031",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-031"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-032",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-032"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-001",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-002",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-003",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled guru_shukra_asta clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-004",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-005",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled guru_shukra_asta clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "activity_id": "griha_pravesh_after_travel",
+      "rule_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -450,7 +1022,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only hora clause in Drik Hora, Mercury Hora subsection; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled hora clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -461,7 +1033,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only nakshatra clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -472,7 +1044,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tithi clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -483,7 +1055,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only karana clause in MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled karana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -494,7 +1066,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only nakshatra clause in MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -505,7 +1077,29 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only vara clause in Raman Muhurtha first-edition1948, printed112/PDF105; effect RECOMMEND. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-001",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-002",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -516,7 +1110,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -527,7 +1121,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -538,7 +1132,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -549,7 +1143,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only disha_shool clause in MC 11.10; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -560,7 +1154,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tara_bala clause in VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -571,7 +1165,7 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only panchaka clause in Raman MuhurthaIII printed21/PDF26; effect FORBID. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
       "allow_is_explicit_positive_evidence_only": true
     },
     {
@@ -582,7 +1176,62 @@
       ],
       "complete_within_declared_scope": true,
       "full_activity_complete": false,
-      "verdict_scope": "Only tara_bala clause in Raman MuhurthaIII printed22/PDF27; effect DISFAVOUR. All parent context remains provenance, not automatic satisfaction of sibling requirements.",
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-004-P3C01",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-004-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-015",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-016",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-017",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C04",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only explicit MC rikta/amavasya prohibition; in-corpus numeric definition cited. Not complete activity.",
       "allow_is_explicit_positive_evidence_only": true
     }
   ]

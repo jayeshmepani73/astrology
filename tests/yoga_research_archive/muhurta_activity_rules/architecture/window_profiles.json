@@ -1,6 +1,6 @@
 {
   "kind": "windows",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "profiles": [
     {
       "id": "WINDOW-001",
@@ -575,8 +575,8 @@
         "source_class": "jyotisha",
         "text_type": "electional_treatise_with_commentary",
         "quote_kind": "Interp.",
-        "change_status": "new",
-        "revision": "pass2",
+        "change_status": "changed_pass3",
+        "revision": "pass3",
         "verification": "visual_scan",
         "scope": "shared window definition, not universal activity approval",
         "endpoint_convention": "not prescribed; [start,end) is a proposed software convention only",
@@ -620,9 +620,10 @@
         "limitations": [
           "MC star-visha only; do not merge tithi/vara visha",
           "Hindi example begins Revati but later says Ashvini: printed inconsistency retained",
-          "Raman offset list remains separate OCR evidence"
+          "Raman printed offset list was independently scan-checked in pass2; remains separate in WINDOW-016"
         ],
-        "apavada": "6.49–51 commentary quotes scoped benefic/Moon/lagna cancellation authorities; not blanket approval"
+        "apavada": "6.49–51 commentary quotes scoped benefic/Moon/lagna cancellation authorities; not blanket approval",
+        "supersedes": "WINDOW-008@pass2"
       },
       "model_readiness": "BOUNDS_EXACT_ENDPOINTS_UNKNOWN",
       "execution_enabled_by_source_code_alone": false,
@@ -634,7 +635,7 @@
       "unresolved": [
         "MC star-visha only; do not merge tithi/vara visha",
         "Hindi example begins Revati but later says Ashvini: printed inconsistency retained",
-        "Raman offset list remains separate OCR evidence"
+        "Raman printed offset list was independently scan-checked in pass2; remains separate in WINDOW-016"
       ]
     },
     {
@@ -1235,7 +1236,59 @@
         "Ordinary short travel/interview exemption is scoped to favourable tarabala",
         "Five sources terminology versus four summed inputs is left as written"
       ]
+    },
+    {
+      "id": "WINDOW-018",
+      "raw": {
+        "id": "WINDOW-018",
+        "name": "varjyam",
+        "profile": "Narada1906_29_55_61_partial",
+        "revision": "pass3",
+        "change_status": "new_evidence_pass3",
+        "source_class": "jyotisha",
+        "text_type": "jyotisha_samhita_with_hindi_tika",
+        "citation": "Narada Samhita29.55–61; printed161–162/PDF171–172",
+        "edition": "Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog",
+        "url": "https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress",
+        "quote_kind": "Interp.",
+        "verification": "visual_scan",
+        "scan_pages": [
+          171,
+          172
+        ],
+        "scope": "Nakshatra visha-nadi for marriage context, not universal activity rejection",
+        "offset_coefficients_partial": {
+          "Ashvini": 50,
+          "Rohini": 40,
+          "Hasta": 21,
+          "Mula": 56,
+          "Revati": 30
+        },
+        "other_offsets": null,
+        "duration_coefficient": 4,
+        "normalization": 60,
+        "formula_interpretation": "29.61 describes proportional conversion to actual nakshatra duration; source offsets are on a60-nadi scale. Exact anchor/rollover and remaining digits need further collation.",
+        "execution_status": "incomplete_NOT_executable",
+        "endpoint_convention": "U; half-open software convention would be an implementation choice",
+        "limitations": [
+          "Only five clear numeric entries transcribed. Missing entries MUST NOT be imported from WINDOW-008 or repaired from modern tables.",
+          "Mula56 differs from Raman printed Moola20 (WINDOW-016); witnesses unresolved.",
+          "Root and Hindi numeric encoding not fully collated; partial evidence is not a complete production algorithm."
+        ]
+      },
+      "model_readiness": "UNRESOLVED",
+      "execution_enabled_by_source_code_alone": false,
+      "source_endpoint_policy": "UNKNOWN",
+      "optional_engineering_endpoint_flag": "NONE_GATE_CANNOT_BE_BYPASSED",
+      "source_scope": "MARRIAGE_NARADA1906_PARTIAL_NOT_EXECUTABLE",
+      "independently_primary_verified": false,
+      "tier": "T2",
+      "unresolved": [
+        "Only five clear numeric entries transcribed. Missing entries MUST NOT be imported from WINDOW-008 or repaired from modern tables.",
+        "Mula56 differs from Raman printed Moola20 (WINDOW-016); witnesses unresolved.",
+        "Root and Hindi numeric encoding not fully collated; partial evidence is not a complete production algorithm."
+      ]
     }
   ],
-  "count": 17
+  "count": 18
 }

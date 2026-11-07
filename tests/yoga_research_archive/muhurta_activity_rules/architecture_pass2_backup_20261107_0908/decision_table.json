@@ -1,0 +1,166 @@
+{
+  "kind": "decision_table",
+  "version": "2.0.0",
+  "paths": [
+    {
+      "id": "T01_INVALID_INPUT",
+      "status": "INVALID_INPUT",
+      "condition": "Malformed schema/type/range/selection; all diagnostics gathered before terminal return."
+    },
+    {
+      "id": "T02_BUNDLE_EXCLUDED",
+      "status": "NOT_SELECTED",
+      "condition": "Source bundle retained as provenance, never an active predicate."
+    },
+    {
+      "id": "T03_RULE_DISABLED",
+      "status": "NOT_SELECTED",
+      "condition": "Explicit optional rule or tradition mask rejected; reason retained."
+    },
+    {
+      "id": "T04_SCOPE_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Applicability data missing; never assume applicable."
+    },
+    {
+      "id": "T05_OUTSIDE_SCOPE",
+      "status": "NOT_APPLICABLE",
+      "condition": "Applicability predicate proven false."
+    },
+    {
+      "id": "T06_UNFORMALIZED",
+      "status": "UNKNOWN",
+      "condition": "Natural-language predicate/effect unresolved."
+    },
+    {
+      "id": "T07_PREDICATE_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Required fact absent/unknown; all child diagnostics retained."
+    },
+    {
+      "id": "T08_FORBID_MATCH",
+      "status": "FORBID",
+      "condition": "Explicit sourced prohibition matches."
+    },
+    {
+      "id": "T09_ALLOW_MATCH",
+      "status": "ALLOW",
+      "condition": "Explicit sourced permission matches, clause scope only."
+    },
+    {
+      "id": "T10_REQUIRE_MATCH",
+      "status": "SATISFIED",
+      "condition": "Stated requirement satisfied; not universal permission."
+    },
+    {
+      "id": "T11_RECOMMEND_MATCH",
+      "status": "RECOMMENDED",
+      "condition": "Source recommendation; not a requirement or allowlist complement."
+    },
+    {
+      "id": "T12_ORDINARY_MATCH",
+      "status": "ORDINARY",
+      "condition": "Source middling grade preserved."
+    },
+    {
+      "id": "T13_DISFAVOUR_MATCH",
+      "status": "DISFAVOURED",
+      "condition": "Disapproval not silently promoted to universal prohibition."
+    },
+    {
+      "id": "T14_EXEMPTION_DECLARED",
+      "status": "EXEMPTION_DECLARED",
+      "condition": "No-special-muhurta wording; no unnamed target cancelled."
+    },
+    {
+      "id": "T15_FORBID_MISS",
+      "status": "PASS",
+      "condition": "This prohibition did not trigger; no global approval."
+    },
+    {
+      "id": "T16_POSITIVE_MISS",
+      "status": "UNKNOWN",
+      "condition": "Positive permission/recommendation/requirement not matched; no invented forbidden complement."
+    },
+    {
+      "id": "T17_PARTIAL_RECORD",
+      "status": "UNKNOWN",
+      "condition": "Retain known signal and unresolved residual."
+    },
+    {
+      "id": "T18_EXCEPTION_PENDING",
+      "status": "UNKNOWN",
+      "condition": "Potentially negating exact edge trigger unresolved; base forbid retained."
+    },
+    {
+      "id": "T19_EXACT_TARGET_CANCELLED",
+      "status": "CANCELLED",
+      "condition": "Only exact named prohibition suppressed; original reason kept."
+    },
+    {
+      "id": "T20_ACTIVITY_INCOMPLETE",
+      "status": "UNKNOWN",
+      "condition": "Every activity/factor record scanned; no universal complete profile."
+    },
+    {
+      "id": "T21_PROFILE_LOCAL_FORBID",
+      "status": "FORBID",
+      "condition": "Selected source-clause profile only, not complete activity."
+    },
+    {
+      "id": "T22_PROFILE_LOCAL_ALLOW",
+      "status": "ALLOW",
+      "condition": "Positive explicit source-clause permission only."
+    },
+    {
+      "id": "T23_PROFILE_LOCAL_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Selected profile has gaps; no closed-world complement."
+    },
+    {
+      "id": "T24_WINDOW_BOUNDS",
+      "status": "COMPUTED",
+      "condition": "Exact interval bounds; source endpoints still unknown."
+    },
+    {
+      "id": "T25_WINDOW_MAPPING",
+      "status": "COMPUTED",
+      "condition": "Absolute direction/loka/combination mapping, not auspiciousness."
+    },
+    {
+      "id": "T26_WINDOW_UNRESOLVED",
+      "status": "UNKNOWN",
+      "condition": "Code/data exists but semantics incomplete."
+    },
+    {
+      "id": "T27_WINDOW_ENDPOINT_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Exact endpoint is undecidable under source endpoint policy."
+    },
+    {
+      "id": "T28_WINDOW_ACTIVE",
+      "status": "COMPUTED",
+      "condition": "Strict interior membership, or explicit T3 half-open option."
+    },
+    {
+      "id": "T29_CANDIDATES_UNRANKED",
+      "status": "UNKNOWN",
+      "condition": "No invented source/tradition precedence."
+    },
+    {
+      "id": "T30_MODES_IDENTICAL",
+      "status": "UNCHANGED",
+      "condition": "Domain effects same; does not mean no cancellations exist."
+    },
+    {
+      "id": "T31_MODES_DIFFERENT",
+      "status": "DIFFERENT",
+      "condition": "Exact evidenced exception edges changed local effects."
+    },
+    {
+      "id": "T32_ARITHMETIC_ONLY",
+      "status": "COMPUTED",
+      "condition": "Exact numeric result, source tithi semantics not inferred."
+    }
+  ]
+}

@@ -1,38 +1,56 @@
 {
   "kind": "validation_report",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "interpreter": "/workspace/.venv-muhurta-schema/bin/python",
   "python_version": "3.13.5",
   "jsonschema_version": "4.26.0",
   "counts": {
     "activities": 59,
-    "source_records": 462,
-    "excluded_bundles": 21,
-    "active_ledger": 441,
-    "declared_atomic_conditions": 246,
-    "other_active_records": 195,
-    "split_children": 82,
-    "factors": 46,
-    "cells": 2714,
-    "window_profiles": 17,
-    "complete_clause_models": 53,
-    "partial_models": 4,
-    "fully_unresolved_active": 384,
+    "source_records": 1173,
+    "excluded_bundles": 123,
+    "active_ledger": 1050,
+    "declared_atomic_conditions": 957,
+    "other_active_records": 93,
+    "split_children": 437,
+    "factors": 47,
+    "cells": 2773,
+    "window_profiles": 18,
+    "complete_clause_models": 112,
+    "partial_models": 20,
+    "fully_unresolved_active": 918,
     "exception_edges": 2,
     "primary_verified_this_run": 0,
-    "fixtures": 142,
-    "fixtures_passed": 142,
-    "consistency_checks": 65,
-    "profile_local_classifiers": 53,
+    "full_activity_classifiers": 0,
+    "universal_full_activity_classifiers": 0,
+    "local_allow_clause_models": 7,
+    "local_forbid_clause_models": 34,
+    "priority_active_records": 223,
+    "priority_complete_clause_models": 106,
+    "priority_partial_models": 20,
+    "priority_fully_unresolved_records": 97,
+    "fixtures": 325,
+    "fixtures_passed": 325,
+    "consistency_checks": 92,
+    "profile_local_classifiers": 112,
     "window_models_with_execution": 14,
     "live_changed_files": 0,
-    "live_added_files": 415,
+    "live_added_files": 0,
     "live_missing_files": 0
   },
   "all_consistency_checks_passed": true,
   "checks": [
     {
       "name": "schema_meta",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:PRIORITY_BLOCKERS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:PRIORITY_BLOCKERS.json",
       "passed": true,
       "detail": ""
     },
@@ -83,6 +101,16 @@
     },
     {
       "name": "exact_transport:direction_diagnostics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:edition_registry.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:edition_registry.json",
       "passed": true,
       "detail": ""
     },
@@ -234,7 +262,7 @@
     {
       "name": "supplied_scan_links_exist",
       "passed": true,
-      "detail": "137 record-to-image links; no visual re-verification claim"
+      "detail": "256 record-to-image links; no visual re-verification claim"
     },
     {
       "name": "coverage_cartesian",
@@ -257,7 +285,112 @@
       "detail": ""
     },
     {
-      "name": "all_17_window_raw_payloads_retained",
+      "name": "all_18_window_raw_payloads_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_always_gated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_gated_despite_mislabel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_gated_despite_raw_status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edition_registry_exact_partition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edition_registry_matches_raw",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ganapati_editions_separate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "kamika_text_type_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema_rejects_kamika_retyping",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema_rejects_cross_edition_laundering",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_bundles_evaluation_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "supporting_definition_ids_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_delta_462_ids_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_changed_records_actual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_change_event_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_exact_event_id_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_field_change_payloads_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "priority_blockers_exact_47_factors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "priority_blockers_each_active_record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blocker_crosslinks_citations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_full_activity_certificate_invented",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blocker_counts_exact",
       "passed": true,
       "detail": ""
     },
@@ -304,7 +437,7 @@
     {
       "name": "fixtures",
       "passed": true,
-      "detail": "142/142"
+      "detail": "325/325"
     },
     {
       "name": "terminal_table_unique",
@@ -338,6 +471,16 @@
     },
     {
       "name": "all_59_full_activity_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "model_witness_fixture_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full_and_local_classifier_counts",
       "passed": true,
       "detail": ""
     },
@@ -1351,6 +1494,1287 @@
       "actual_status": "UNCHANGED",
       "passed": true,
       "schema_errors": []
+    },
+    {
+      "id": "pregnancy_at_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_barely_above_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_barely_below_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_zero_elapsed",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_negative_elapsed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_malformed_elapsed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_null_elapsed",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_absent",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_False",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_True",
+      "expected_status": "CANCELLED",
+      "actual_status": "CANCELLED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_absent",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_trigger_null",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_parent_now_excluded",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_sagai_parent_excluded",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_excluded_month",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_other_month_not_full_permission",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_no_modern_stage_inference",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "edition_day_5",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "edition_day_6",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "fifth_day_not_sixth_stage",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_chhathi_vigil_scope",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_chhathi_vigil_missing",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "scan1885_not_typed1910",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "ganapati_movable_and_both",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "ganapati_not_unconditional_movable_ban",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "roofless_explicit_forbid",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "roof_present_not_full_allow",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_emergency_exemption_not_cancellation",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_entry_not_new_stage",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sapurva_return_subset_not_new",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_month_permission",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_missing_binding",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_wrong_sign_not_forbid",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "narada_named_window_recommendation",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "narada_window_binding_missing",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "select_narada_does_not_cancel_drik",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "select_drik_masks_narada",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disputed_root_tika_A",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disputed_root_tika_B",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "conflicts_preserved_not_global_allow",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window018_gate_0",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window018_gate_3",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "empty_new_stage",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_boolean_malformed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-003",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-002",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-007",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-013",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-014",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C01",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C04",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C02",
+      "expected_status": "ORDINARY",
+      "actual_status": "ORDINARY",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-016",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-023",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-024",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-025",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-001-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C02",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C03",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-026",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-029",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-030",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-032",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-035",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-003",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-004",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-009",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C02",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-014",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-018",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-019",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-021",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-023",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-024",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-025",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-026",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-027",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-001-P3C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C03",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-028",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-030",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-031",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-035",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-046",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-047",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-001",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-002",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-003",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-004",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-005",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-007",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-008",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-009",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-014",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-015",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-016",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-009",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C02",
+      "expected_status": "ORDINARY",
+      "actual_status": "ORDINARY",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C02",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C04",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C05",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C06",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-005-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-006-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-008-P3C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-011",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-012",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-014",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-015",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-016",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-017",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-019",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-020",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-021",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-027",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-028",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-029",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-030",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-031",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-032",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-001",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-003",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-004",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-005",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-006",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-003",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-003",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-004",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-005",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-008",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-011",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-001",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-002",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C01",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C04",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-011",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-012",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-013",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-004-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C03",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C04",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C03",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-015",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-016",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-017",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_0",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_1",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_2",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_0",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_1",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_2",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
     }
   ],
   "criteria_all_ideals_satisfied": false,
@@ -1366,435 +2790,19 @@
   ],
   "source_snapshot_drift": {
     "kind": "source_drift",
-    "version": "2.0.0",
-    "frozen_at_ist": "2026-11-07T08:39:45.110600",
-    "reported_revision": "7ee68bd",
+    "version": "3.0.0",
+    "frozen_at_ist": "2026-11-07T09:08:50.410507",
+    "reported_revision": "bd0354c",
     "revision_independently_verified": false,
     "changed_live_paths": [],
     "missing_live_paths": [],
-    "added_live_paths": [
-      "pass3_atomicity.py",
-      "pass3_evidence.py",
-      "pass3_update.py",
-      "revisions/pass2_snapshot/CHANGELOG.md",
-      "revisions/pass2_snapshot/PASS2_REPORT.md",
-      "revisions/pass2_snapshot/activity_factor_matrix.json",
-      "revisions/pass2_snapshot/activity_factor_matrix.tsv",
-      "revisions/pass2_snapshot/annaprashana.md",
-      "revisions/pass2_snapshot/bath_after_illness.md",
-      "revisions/pass2_snapshot/bhoomi_pujan_shilanyas.md",
-      "revisions/pass2_snapshot/boat_building.md",
-      "revisions/pass2_snapshot/bride_entry.md",
-      "revisions/pass2_snapshot/build_corpus.py",
-      "revisions/pass2_snapshot/business_shop_opening.md",
-      "revisions/pass2_snapshot/cattle_trade.md",
-      "revisions/pass2_snapshot/changes.json",
-      "revisions/pass2_snapshot/chhathi_shashthi_puja.md",
-      "revisions/pass2_snapshot/coin_minting.md",
-      "revisions/pass2_snapshot/collation_register.json",
-      "revisions/pass2_snapshot/collation_register.tsv",
-      "revisions/pass2_snapshot/conflicts_pass2.json",
-      "revisions/pass2_snapshot/conflicts_pass2.md",
-      "revisions/pass2_snapshot/contracts.md",
-      "revisions/pass2_snapshot/corpus.md",
-      "revisions/pass2_snapshot/coverage_pass2.tsv",
-      "revisions/pass2_snapshot/cradling.md",
-      "revisions/pass2_snapshot/debt_repayment.md",
-      "revisions/pass2_snapshot/diksha.md",
-      "revisions/pass2_snapshot/dviragamana.md",
-      "revisions/pass2_snapshot/file_inventory.tsv",
-      "revisions/pass2_snapshot/finalize_pass2.py",
-      "revisions/pass2_snapshot/finish_corpus.py",
-      "revisions/pass2_snapshot/garbhadhana.md",
-      "revisions/pass2_snapshot/gold_jewellery_purchase.md",
-      "revisions/pass2_snapshot/grain_storage.md",
-      "revisions/pass2_snapshot/griha_pravesh_after_travel.md",
-      "revisions/pass2_snapshot/griha_pravesh_new.md",
-      "revisions/pass2_snapshot/griha_pravesh_old.md",
-      "revisions/pass2_snapshot/harvest.md",
-      "revisions/pass2_snapshot/idol_pratishtha.md",
-      "revisions/pass2_snapshot/jatakarma.md",
-      "revisions/pass2_snapshot/jewellery_manufacture.md",
-      "revisions/pass2_snapshot/jewellery_wearing.md",
-      "revisions/pass2_snapshot/karnavedha.md",
-      "revisions/pass2_snapshot/keshanta.md",
-      "revisions/pass2_snapshot/legal_matters.md",
-      "revisions/pass2_snapshot/loans.md",
-      "revisions/pass2_snapshot/medicine_preparation.md",
-      "revisions/pass2_snapshot/mundan_chudakarana.md",
-      "revisions/pass2_snapshot/namkarana.md",
-      "revisions/pass2_snapshot/new_clothes.md",
-      "revisions/pass2_snapshot/new_grain_eating.md",
-      "revisions/pass2_snapshot/new_job.md",
-      "revisions/pass2_snapshot/nishkramana.md",
-      "revisions/pass2_snapshot/pass2_update.py",
-      "revisions/pass2_snapshot/pass2_windows.py",
-      "revisions/pass2_snapshot/ploughing.md",
-      "revisions/pass2_snapshot/property_purchase.md",
-      "revisions/pass2_snapshot/pumsavana.md",
-      "revisions/pass2_snapshot/regional_profiles.json",
-      "revisions/pass2_snapshot/regional_profiles.md",
-      "revisions/pass2_snapshot/royal_coronation.md",
-      "revisions/pass2_snapshot/rules.json",
-      "revisions/pass2_snapshot/sagai_vagdana.md",
-      "revisions/pass2_snapshot/samavartana.md",
-      "revisions/pass2_snapshot/shaving.md",
-      "revisions/pass2_snapshot/simantonnayana.md",
-      "revisions/pass2_snapshot/source_scope_register.json",
-      "revisions/pass2_snapshot/source_scope_register.tsv",
-      "revisions/pass2_snapshot/sources_sha256.tsv",
-      "revisions/pass2_snapshot/sowing.md",
-      "revisions/pass2_snapshot/starting_medicine.md",
-      "revisions/pass2_snapshot/surgery_medical.md",
-      "revisions/pass2_snapshot/travel.md",
-      "revisions/pass2_snapshot/tree_planting.md",
-      "revisions/pass2_snapshot/upakarma.md",
-      "revisions/pass2_snapshot/upanayana.md",
-      "revisions/pass2_snapshot/upaveshana.md",
-      "revisions/pass2_snapshot/validation.json",
-      "revisions/pass2_snapshot/vastu_shanti.md",
-      "revisions/pass2_snapshot/vedarambha.md",
-      "revisions/pass2_snapshot/vehicle_purchase.md",
-      "revisions/pass2_snapshot/vidyarambha.md",
-      "revisions/pass2_snapshot/vivah.md",
-      "revisions/pass2_snapshot/well_digging.md",
-      "revisions/pass2_snapshot/window_algorithms.json",
-      "revisions/pass2_snapshot/window_algorithms.md",
-      "revisions/pass2_snapshot/yajna_havan.md",
-      "sources/pass3/Narada_source_pdfpage13.pdf",
-      "sources/pass3/Narada_source_pdfpage130.pdf",
-      "sources/pass3/Narada_source_pdfpage131.pdf",
-      "sources/pass3/Narada_source_pdfpage132.pdf",
-      "sources/pass3/Narada_source_pdfpage133.pdf",
-      "sources/pass3/Narada_source_pdfpage134.pdf",
-      "sources/pass3/Narada_source_pdfpage135.pdf",
-      "sources/pass3/Narada_source_pdfpage136.pdf",
-      "sources/pass3/Narada_source_pdfpage139.pdf",
-      "sources/pass3/Narada_source_pdfpage140.pdf",
-      "sources/pass3/Narada_source_pdfpage141.pdf",
-      "sources/pass3/Narada_source_pdfpage147.pdf",
-      "sources/pass3/Narada_source_pdfpage148.pdf",
-      "sources/pass3/Narada_source_pdfpage149.pdf",
-      "sources/pass3/Narada_source_pdfpage150.pdf",
-      "sources/pass3/Narada_source_pdfpage151.pdf",
-      "sources/pass3/Narada_source_pdfpage171.pdf",
-      "sources/pass3/Narada_source_pdfpage172.pdf",
-      "sources/pass3/Narada_source_pdfpage190.pdf",
-      "sources/pass3/Narada_source_pdfpage191.pdf",
-      "sources/pass3/Narada_source_pdfpage195.pdf",
-      "sources/pass3/Narada_source_pdfpage196.pdf",
-      "sources/pass3/Narada_source_pdfpage197.pdf",
-      "sources/pass3/Narada_source_pdfpage205.pdf",
-      "sources/pass3/Narada_source_pdfpage208.pdf",
-      "sources/pass3/Narada_source_pdfpage209.pdf",
-      "sources/pass3/Narada_source_pdfpage211.pdf",
-      "sources/pass3/Narada_source_pdfpage73.pdf",
-      "sources/pass3/Narada_source_pdfpage78.pdf",
-      "sources/pass3/Narada_source_pdfpage79.pdf",
-      "sources/pass3/Narada_source_pdfpage80.pdf",
-      "sources/pass3/Narada_source_pdfpage81.pdf",
-      "sources/pass3/Narada_source_pdfpage82.pdf",
-      "sources/pass3/Narada_source_pdfpage83.pdf",
-      "sources/pass3/Narada_source_pdfpage84.pdf",
-      "sources/pass3/Narada_source_pdfpage85.pdf",
-      "sources/pass3/Narada_source_pdfpage86.pdf",
-      "sources/pass3/extract_narada_ranges.py",
-      "sources/pass3/fetch_log.json",
-      "sources/pass3/ganapati1910_ch23.html",
-      "sources/pass3/ganapati1910_ch23.txt",
-      "sources/pass3/http_block_0.bin",
-      "sources/pass3/http_block_1.bin",
-      "sources/pass3/http_block_10.bin",
-      "sources/pass3/http_block_1002.bin",
-      "sources/pass3/http_block_1003.bin",
-      "sources/pass3/http_block_1004.bin",
-      "sources/pass3/http_block_1005.bin",
-      "sources/pass3/http_block_1006.bin",
-      "sources/pass3/http_block_1007.bin",
-      "sources/pass3/http_block_1008.bin",
-      "sources/pass3/http_block_1009.bin",
-      "sources/pass3/http_block_1010.bin",
-      "sources/pass3/http_block_1011.bin",
-      "sources/pass3/http_block_1012.bin",
-      "sources/pass3/http_block_1017.bin",
-      "sources/pass3/http_block_1018.bin",
-      "sources/pass3/http_block_1019.bin",
-      "sources/pass3/http_block_1020.bin",
-      "sources/pass3/http_block_1021.bin",
-      "sources/pass3/http_block_1022.bin",
-      "sources/pass3/http_block_13.bin",
-      "sources/pass3/http_block_1464.bin",
-      "sources/pass3/http_block_1465.bin",
-      "sources/pass3/http_block_1466.bin",
-      "sources/pass3/http_block_1467.bin",
-      "sources/pass3/http_block_1468.bin",
-      "sources/pass3/http_block_18.bin",
-      "sources/pass3/http_block_23.bin",
-      "sources/pass3/http_block_27.bin",
-      "sources/pass3/http_block_32.bin",
-      "sources/pass3/http_block_346.bin",
-      "sources/pass3/http_block_347.bin",
-      "sources/pass3/http_block_348.bin",
-      "sources/pass3/http_block_349.bin",
-      "sources/pass3/http_block_350.bin",
-      "sources/pass3/http_block_351.bin",
-      "sources/pass3/http_block_36.bin",
-      "sources/pass3/http_block_370.bin",
-      "sources/pass3/http_block_371.bin",
-      "sources/pass3/http_block_372.bin",
-      "sources/pass3/http_block_373.bin",
-      "sources/pass3/http_block_374.bin",
-      "sources/pass3/http_block_375.bin",
-      "sources/pass3/http_block_376.bin",
-      "sources/pass3/http_block_377.bin",
-      "sources/pass3/http_block_378.bin",
-      "sources/pass3/http_block_379.bin",
-      "sources/pass3/http_block_380.bin",
-      "sources/pass3/http_block_381.bin",
-      "sources/pass3/http_block_382.bin",
-      "sources/pass3/http_block_383.bin",
-      "sources/pass3/http_block_384.bin",
-      "sources/pass3/http_block_385.bin",
-      "sources/pass3/http_block_386.bin",
-      "sources/pass3/http_block_387.bin",
-      "sources/pass3/http_block_388.bin",
-      "sources/pass3/http_block_389.bin",
-      "sources/pass3/http_block_390.bin",
-      "sources/pass3/http_block_391.bin",
-      "sources/pass3/http_block_392.bin",
-      "sources/pass3/http_block_393.bin",
-      "sources/pass3/http_block_394.bin",
-      "sources/pass3/http_block_395.bin",
-      "sources/pass3/http_block_396.bin",
-      "sources/pass3/http_block_397.bin",
-      "sources/pass3/http_block_398.bin",
-      "sources/pass3/http_block_399.bin",
-      "sources/pass3/http_block_400.bin",
-      "sources/pass3/http_block_401.bin",
-      "sources/pass3/http_block_402.bin",
-      "sources/pass3/http_block_403.bin",
-      "sources/pass3/http_block_404.bin",
-      "sources/pass3/http_block_405.bin",
-      "sources/pass3/http_block_406.bin",
-      "sources/pass3/http_block_407.bin",
-      "sources/pass3/http_block_408.bin",
-      "sources/pass3/http_block_409.bin",
-      "sources/pass3/http_block_41.bin",
-      "sources/pass3/http_block_46.bin",
-      "sources/pass3/http_block_5.bin",
-      "sources/pass3/http_block_50.bin",
-      "sources/pass3/http_block_51.bin",
-      "sources/pass3/http_block_52.bin",
-      "sources/pass3/http_block_53.bin",
-      "sources/pass3/http_block_54.bin",
-      "sources/pass3/http_block_55.bin",
-      "sources/pass3/http_block_60.bin",
-      "sources/pass3/http_block_608.bin",
-      "sources/pass3/http_block_609.bin",
-      "sources/pass3/http_block_610.bin",
-      "sources/pass3/http_block_611.bin",
-      "sources/pass3/http_block_612.bin",
-      "sources/pass3/http_block_613.bin",
-      "sources/pass3/http_block_614.bin",
-      "sources/pass3/http_block_615.bin",
-      "sources/pass3/http_block_616.bin",
-      "sources/pass3/http_block_617.bin",
-      "sources/pass3/http_block_618.bin",
-      "sources/pass3/http_block_619.bin",
-      "sources/pass3/http_block_620.bin",
-      "sources/pass3/http_block_621.bin",
-      "sources/pass3/http_block_622.bin",
-      "sources/pass3/http_block_623.bin",
-      "sources/pass3/http_block_624.bin",
-      "sources/pass3/http_block_625.bin",
-      "sources/pass3/http_block_626.bin",
-      "sources/pass3/http_block_627.bin",
-      "sources/pass3/http_block_628.bin",
-      "sources/pass3/http_block_629.bin",
-      "sources/pass3/http_block_630.bin",
-      "sources/pass3/http_block_631.bin",
-      "sources/pass3/http_block_632.bin",
-      "sources/pass3/http_block_633.bin",
-      "sources/pass3/http_block_634.bin",
-      "sources/pass3/http_block_635.bin",
-      "sources/pass3/http_block_636.bin",
-      "sources/pass3/http_block_637.bin",
-      "sources/pass3/http_block_638.bin",
-      "sources/pass3/http_block_639.bin",
-      "sources/pass3/http_block_640.bin",
-      "sources/pass3/http_block_641.bin",
-      "sources/pass3/http_block_642.bin",
-      "sources/pass3/http_block_643.bin",
-      "sources/pass3/http_block_644.bin",
-      "sources/pass3/http_block_65.bin",
-      "sources/pass3/http_block_654.bin",
-      "sources/pass3/http_block_655.bin",
-      "sources/pass3/http_block_656.bin",
-      "sources/pass3/http_block_657.bin",
-      "sources/pass3/http_block_658.bin",
-      "sources/pass3/http_block_659.bin",
-      "sources/pass3/http_block_660.bin",
-      "sources/pass3/http_block_661.bin",
-      "sources/pass3/http_block_662.bin",
-      "sources/pass3/http_block_663.bin",
-      "sources/pass3/http_block_664.bin",
-      "sources/pass3/http_block_665.bin",
-      "sources/pass3/http_block_666.bin",
-      "sources/pass3/http_block_667.bin",
-      "sources/pass3/http_block_668.bin",
-      "sources/pass3/http_block_669.bin",
-      "sources/pass3/http_block_694.bin",
-      "sources/pass3/http_block_695.bin",
-      "sources/pass3/http_block_696.bin",
-      "sources/pass3/http_block_697.bin",
-      "sources/pass3/http_block_698.bin",
-      "sources/pass3/http_block_699.bin",
-      "sources/pass3/http_block_70.bin",
-      "sources/pass3/http_block_700.bin",
-      "sources/pass3/http_block_701.bin",
-      "sources/pass3/http_block_702.bin",
-      "sources/pass3/http_block_703.bin",
-      "sources/pass3/http_block_704.bin",
-      "sources/pass3/http_block_705.bin",
-      "sources/pass3/http_block_706.bin",
-      "sources/pass3/http_block_707.bin",
-      "sources/pass3/http_block_708.bin",
-      "sources/pass3/http_block_709.bin",
-      "sources/pass3/http_block_710.bin",
-      "sources/pass3/http_block_711.bin",
-      "sources/pass3/http_block_712.bin",
-      "sources/pass3/http_block_713.bin",
-      "sources/pass3/http_block_714.bin",
-      "sources/pass3/http_block_715.bin",
-      "sources/pass3/http_block_716.bin",
-      "sources/pass3/http_block_717.bin",
-      "sources/pass3/http_block_718.bin",
-      "sources/pass3/http_block_719.bin",
-      "sources/pass3/http_block_720.bin",
-      "sources/pass3/http_block_813.bin",
-      "sources/pass3/http_block_814.bin",
-      "sources/pass3/http_block_815.bin",
-      "sources/pass3/http_block_816.bin",
-      "sources/pass3/http_block_817.bin",
-      "sources/pass3/http_block_818.bin",
-      "sources/pass3/http_block_819.bin",
-      "sources/pass3/http_block_820.bin",
-      "sources/pass3/http_block_821.bin",
-      "sources/pass3/http_block_822.bin",
-      "sources/pass3/http_block_823.bin",
-      "sources/pass3/http_block_824.bin",
-      "sources/pass3/http_block_910.bin",
-      "sources/pass3/http_block_911.bin",
-      "sources/pass3/http_block_912.bin",
-      "sources/pass3/http_block_913.bin",
-      "sources/pass3/http_block_914.bin",
-      "sources/pass3/http_block_915.bin",
-      "sources/pass3/http_block_916.bin",
-      "sources/pass3/http_block_917.bin",
-      "sources/pass3/http_block_918.bin",
-      "sources/pass3/http_block_919.bin",
-      "sources/pass3/http_block_920.bin",
-      "sources/pass3/http_block_921.bin",
-      "sources/pass3/http_block_936.bin",
-      "sources/pass3/http_block_937.bin",
-      "sources/pass3/http_block_938.bin",
-      "sources/pass3/http_block_939.bin",
-      "sources/pass3/http_block_940.bin",
-      "sources/pass3/http_block_941.bin",
-      "sources/pass3/http_block_942.bin",
-      "sources/pass3/http_block_943.bin",
-      "sources/pass3/http_block_944.bin",
-      "sources/pass3/http_block_945.bin",
-      "sources/pass3/http_block_946.bin",
-      "sources/pass3/http_block_947.bin",
-      "sources/pass3/http_block_948.bin",
-      "sources/pass3/http_block_949.bin",
-      "sources/pass3/http_block_950.bin",
-      "sources/pass3/http_block_951.bin",
-      "sources/pass3/http_block_986.bin",
-      "sources/pass3/http_block_987.bin",
-      "sources/pass3/http_block_988.bin",
-      "sources/pass3/http_block_989.bin",
-      "sources/pass3/http_block_990.bin",
-      "sources/pass3/http_block_991.bin",
-      "sources/pass3/narada_range_log.json",
-      "sources/pass3/original_atomicity_review.txt",
-      "sources/pass3/scan_checks/Ganapati_pdf14.png",
-      "sources/pass3/scan_checks/Ganapati_pdf15.png",
-      "sources/pass3/scan_checks/Ganapati_pdf16.png",
-      "sources/pass3/scan_checks/Ganapati_pdf21.png",
-      "sources/pass3/scan_checks/Ganapati_pdf5.png",
-      "sources/pass3/scan_checks/Ganapati_pdf6.png",
-      "sources/pass3/scan_checks/Ganapati_pdf7.png",
-      "sources/pass3/scan_checks/Ganapati_pdf8.png",
-      "sources/pass3/scan_checks/KP_pdf142.png",
-      "sources/pass3/scan_checks/KP_pdf190.png",
-      "sources/pass3/scan_checks/KP_pdf191.png",
-      "sources/pass3/scan_checks/KP_pdf192.png",
-      "sources/pass3/scan_checks/KP_pdf193.png",
-      "sources/pass3/scan_checks/KP_pdf194.png",
-      "sources/pass3/scan_checks/KP_pdf195.png",
-      "sources/pass3/scan_checks/KP_pdf87.png",
-      "sources/pass3/scan_checks/KP_pdf88.png",
-      "sources/pass3/scan_checks/KP_pdf89.png",
-      "sources/pass3/scan_checks/KP_pdf90.png",
-      "sources/pass3/scan_checks/KP_pdf91.png",
-      "sources/pass3/scan_checks/KP_pdf92.png",
-      "sources/pass3/scan_checks/KP_pdf93.png",
-      "sources/pass3/scan_checks/KP_pdf94.png",
-      "sources/pass3/scan_checks/Narada_pdf13.png",
-      "sources/pass3/scan_checks/Narada_pdf130.png",
-      "sources/pass3/scan_checks/Narada_pdf130_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf131.png",
-      "sources/pass3/scan_checks/Narada_pdf131_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf132.png",
-      "sources/pass3/scan_checks/Narada_pdf132_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf133.png",
-      "sources/pass3/scan_checks/Narada_pdf133_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf134.png",
-      "sources/pass3/scan_checks/Narada_pdf134_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf135.png",
-      "sources/pass3/scan_checks/Narada_pdf135_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf136.png",
-      "sources/pass3/scan_checks/Narada_pdf136_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf139.png",
-      "sources/pass3/scan_checks/Narada_pdf139_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf13_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf140.png",
-      "sources/pass3/scan_checks/Narada_pdf140_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf141.png",
-      "sources/pass3/scan_checks/Narada_pdf141_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf147.png",
-      "sources/pass3/scan_checks/Narada_pdf147_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf148.png",
-      "sources/pass3/scan_checks/Narada_pdf148_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf149.png",
-      "sources/pass3/scan_checks/Narada_pdf149_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf150.png",
-      "sources/pass3/scan_checks/Narada_pdf150_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf172.png",
-      "sources/pass3/scan_checks/Narada_pdf172_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf191.png",
-      "sources/pass3/scan_checks/Narada_pdf191_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf73.png",
-      "sources/pass3/scan_checks/Narada_pdf73_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf79.png",
-      "sources/pass3/scan_checks/Narada_pdf79_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf80.png",
-      "sources/pass3/scan_checks/Narada_pdf80_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf81.png",
-      "sources/pass3/scan_checks/Narada_pdf81_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf85.png",
-      "sources/pass3/scan_checks/Narada_pdf85_crop.png",
-      "sources/pass3/scan_checks/Narada_pdf86.png",
-      "sources/pass3/scan_checks/Narada_pdf86_crop.png"
-    ],
-    "policy": "All model/fixture evaluation uses frozen_pass2 only. Live differences never imported."
+    "added_live_paths": [],
+    "policy": "All model/fixture evaluation uses frozen_pass3 only. Live differences never imported."
   },
   "limitations": [
     "Zero independent primary verification this run; supplied source assertions retained.",
-    "441 active evidence records are not 441 independently verified atomic rules: 246 are tagged atomic_condition.",
-    "No complete 46-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.",
+    "1050 active records:957 tagged atomic conditions/evidence plus93 other evidence. Tags do not prove semantic completeness.",
+    "No complete 47-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.",
     "Windows are definitions, not executable activity approval merely by code existence.",
     "Exact source endpoints unknown; optional half-open convention is T3 only."
   ]

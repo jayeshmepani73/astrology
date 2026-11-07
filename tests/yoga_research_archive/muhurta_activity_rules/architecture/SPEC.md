@@ -1,86 +1,57 @@
-# Activity-specific Hindu muhurta — frozen pass-two EXTRACT architecture 2.0.0
+# Muhurta activity architecture — frozen PASS3 EXTRACT 3.0.0
 
 ## 0. Subject / mode / shape / format / assumptions
 
-**Subject:** source-faithful activity-specific muhurta and associated ritual/documentary prescriptions, as actually present in the frozen local pass-two corpus. **Mode: EXTRACT, not BUILD.** The engineering envelope is T3; source interpretations remain T2 here. Source gaps are never repaired by a demand for ALLOW.
+Subject: source-faithful muhurta activity evidence. Mode EXTRACT, not invented religious BUILD. Shape: frozen bytes/provenance → disjoint active/bundle ledgers → explicit selection/applicability → bounded predicates → exact exceptions in both modes → scoped result/comparison. Universal specification plus JSON Schema Draft2020-12 and a bounded validation helper; no production Python/Dart astrology or ephemeris implementation.
 
-**Shape:** frozen bytes/provenance → disjoint source-bundle and active-evidence ledgers → explicit witness/optional selection → applicability → bounded predicates → evidenced exceptions in WITH/WITHOUT modes → scoped result and comparison. Every classifier returns `RESULT(status, valid, computed_value, reason)`. No production Python/Dart engine, ephemeris or date generator is supplied; `validate.py` is a local bounded interpreter/fixture validator only.
+FIRST froze828 files at **2026-11-07 09:08:50 IST** into frozen_pass3/. Manifest SHA256 `335c466d7a341ee8b67120807e256868807c31f6aae981bf8e025f9a1955ef1c`. Repo backup revision **bd0354c is reported, not independently verified**. Prior architecture preserved nonrecursively at `/workspace/research/muhurta_activity_rules/architecture_pass2_backup_20261107_0908/`; its original frozen_pass2 directory was moved there, not recursively copied inside new snapshots. Shared research inputs/repos were not changed. No research generator executed; frozen pass3 outputs used. PASS3_REPORT, corpus/atomicity notes, source-edition registry, change history, raw source clauses and window metadata inspected. Prior pass2 scripts only definitions/context, not rerun. Local Ekadashi filename search earlier found implementations/tests but no specification; no domain rules borrowed.
 
-**Verified counts:** 59 activities; **462 original source records = 21 excluded source bundles + 441 active evidence records**. The active ledger comprises **246 source-tagged atomic_condition records + 195 other active evidence/guardrail records**. It is false to call all 441 atomic religious rules. Exactly **82 split children** replace the 21 parents in evaluation; full parent payload/context is retained as provenance. Formalization partition: **53 complete bounded clause models + 4 partial models + 384 fully unresolved active records = 441**, plus the 21 excluded bundles = 462. “Complete clause” does not mean complete activity or independently verified scripture.
+**Verified denominator:**1173 source records =123 excluded source_bundle parents +1050 active records. Active957 source-tagged atomic conditions/evidence +93 other evidence/guardrails/index. Atomic metadata is NOT proof of complete semantics.437 replacement children =82 pass2 +355 pass3;123 parents =21 pass2 +102 newly split. All462 pass2 IDs retained;711 new records,192 changed old records;903 events are in changes.pass3.record_changes, not unique rule IDs. Exact roundtrip preserves originals and full parent context without double counting.
 
-Coverage: **46 factors × 59 activities = 2,714 cells**. All 17 source window profiles are retained. Eight priority canonical IDs distinguish new/old/return house entry; contracts receives supplemental elaboration. Chhathi now has **12 records**, not zero/all-unknown; contracts has **21**. Chhathi's day6, day21, monthly Shashthi, customary day6/7, first-yama/pradosha, ritual representation/location and deity identity remain separate.
+59 activities ×47 actual factors =2773 cells. The old46 factors remain; scope is the additional actual factor.8 priority IDs distinguish sagai, simanta, Chhathi, all3 house-entry types, vivah and travel. Priority249 original records =26 bundles +223 active (200 atomic +23 non-atomic);827 non-priority active records retained, not pretended fully elaborated. Chhathi now17 records; contracts27. Current formalization:112 complete local clauses +20 partial +918 fully unresolved =1050. Priority106 complete local +20 partial +97 unresolved =223. No complete bounded activity certificate was established: full classifiers0, universal full verdicts0. All59 full aggregates remain UNKNOWN with known/active signals and cited reasons.
 
-**Input authority:** `frozen_pass2/FROZEN_MANIFEST.json` hashes 369 captured input files; `manifest.json` identifies its fingerprint and capture time (IST). Reported repo revision **7ee68bd is not independently verified**. Build reads only frozen pass-two inputs, never a changing pass-three file. Any newly added/modified/missing live input is listed in `observed_source_changes.json` and the validation report; drift is diagnostic, never silently imported. Pass-one architecture is preserved at `../architecture_pass1_backup_20261107/`, including its own original snapshot, without recursive architecture snapshots.
+**RESULT(status, valid, computed_value, reason):** status vocabulary is in decision_table.json. TRUE valid applies only to bounded PASS/ALLOW/SATISFIED/RECOMMENDED/COMPUTED; FALSE to FORBID/INVALID_INPUT; NULL to UNKNOWN/CANCELLED/other grades. This is scoped validity, not complete religious permission. Scopes: SOURCE_CLAUSE_ONLY, SOURCE_PROFILE_LOCAL, FULL_ACTIVITY, WINDOW_DEFINITION, MODE_COMPARISON, CANDIDATE_COMPARISON. Every root reason ID=entity_id+terminal_path; (status, root-ID) is unique per terminal path. Ordered child chains retain original bans, rejected masks, unknowns, applied/pending edges and actual citation/edition identity. NONE/null fallbacks are named; source-missing fallbacks are UNKNOWN, never allow. Missing and explicit NULL are separately diagnosed. Positive-list misses are not automatically forbidden.
 
-Frozen `pass2_windows.py` and `finalize_pass2.py` were inspected. The former hardcodes shared output paths; the latter imports `pass2_update` and rewrites research exports. **Neither was executed.** Their actual frozen JSON outputs were used; no regeneration/sandbox was needed. First-pass generators were not run. No repository, research source input, external message, publication or push was changed.
+Integers within ±9007199254740991 are Python/Dart/web safe; arbitrary exact quantities use numerator/positive denominator integer STRINGS and Python integer/Dart BigInt cross-multiplication, never double. Floats, including integral floats, unsafe integer transport and zero denominator rejected by semantic helper. Safe integer bound and registry type/range constraints are T3, not scripture. Zero time origins/elapsed months can be valid; zero/negative durations and negative ordinals/elapsed pregnancy quantities are malformed. All astronomical/canonical source facts are supplied, not derived; an unregistered observation cannot become a predicate. Source-undefined strength/orbs/overlap/endpoints do not become hidden Boolean oracles or guessed constants.
 
-Style-only check: a local filename search found Ekadashi implementation/test files, but no Ekadashi specification among searched workspace/research filenames. No Ekadashi domain implementation was opened or borrowed.
+**Evidence tiers:** T0 directly independently read primary evidence; T1 necessary inference; T2 mediated/source-editorial interpretation; T3 engineering; T4 contested relation. Domain models here T2, envelope T3, variant relations T4. Independent primary/edition verifications THIS run=ZERO. Supplied status counts {"P": 799, "T": 367, "W": 7}; source-class counts {"custom": 8, "jyotisha": 900, "nibandha": 140, "purana": 36, "shruti": 5, "smriti": 84}. Source P/T/scan/verification_scope claims stay literal, not architecture verification.
 
-### Evidence and verification boundary
+**Edition firewall:** edition_registry.json keys exact source_work+edition+URL, never work name alone. Ganapati1885 scan claim and claimed1910 VedicPupil typed witness are disjoint, with original verification_scope, edition, URL and source_witness_id carried into verdict citations. No cross-edition joins or typed→scan upgrades. Quoted authority inside a nibandha is not direct verification of the quoted original. Kamika retains text_type=shaiva_agama even where source_class administratively says smriti. Semantic/schema tests enforce these distinctions.
 
-Supplied status counts across all 462 records: **P 288, T 161, W 4, O 9**. Source classes: **jyotisha 326, smriti 73, nibandha 50, shruti 5, purana 7, custom 1**. These counts were recomputed from actual payloads. P/T/etc., source_class, text_type, witness relationships, scans, quotes, locators, changes and supersedes fields are preserved, not trusted as independent verification. **Independent primary-text/edition verifications in this run: ZERO.** Hashing an image or checking a supplied image path exists is not visually reading its religious meaning. Raman's new T assertions are no longer incorrectly blocked as OCR, but are not promoted to independently verified T0.
+## 1. Numbered justified priorities
 
-T0 = directly read primary evidence; T1 = necessary inference; T2 = mediated/secondary/commentarial evidence; T3 = engineering convention; T4 = contested relation. All domain predicates here derive from the supplied corpus interpretations at T2, even when its author reports scan verification. Computation and transport policies are T3. Conflicts carry T4 relation labels without upgrading either witness.
+1. Freeze/hashes before reading model semantics; this outranks normalization because concurrent bytes cannot be silently imported. The capture is not claimed a transactional git snapshot.
+2. Gather all malformed-input diagnostics then return INVALID_INPUT; invalid transport has no religious verdict.
+3. Exclude ALL bundles before active evaluation; this outranks selection flags to prevent parent/child double counts in either mode.
+4. Apply explicit Boolean switches and tradition/source masks before applicability; a masked witness cannot supply a verdict. ALL_UNRESOLVED retains competing evidence, not a religious union/intersection/default ranking.
+5. Check source stage/person/authority/window binding before predicate evaluation; modern sagai is not automatically kanya-varana/samvarana, fifth-day Jivanti is not sixth-day Shashthi, royal/civil and new/old/return entry differ.
+6. Evaluate all child predicates before reduction; named AND/OR/NOT booleans retain unknown diagnostics, including true OR unknown and false AND unknown.
+7. Preserve base effect before exact target/trigger edges; WITH and WITHOUT differ only where evidence supports. No early local-FORBID return before applicable exact edges. An exemption declaration without a complete target is not a cancellation.
+8. Preserve all47 factor/profile gaps before activity aggregation; local favorable clauses, PASS, recommendations and CANCELLED never become whole-activity ALLOW. WINDOW-018 is explicitly non-executable before any formula dispatch.
+9. Compare modes/candidates last; retain both chains and NULL preferred candidate where source ranking is missing.
 
-### Result contract and precision
+This is engineering execution order, not scripture precedence. Original source ordering is reversible. No numerical religious priority or cross-tradition override has been invented. Per-function P-comments match this order. Criteria5 remains partial for missing religious priority.
 
-Statuses: INVALID_INPUT, NOT_SELECTED, UNKNOWN, NOT_APPLICABLE, FORBID, ALLOW, SATISFIED, RECOMMENDED, ORDINARY, DISFAVOURED, EXEMPTION_DECLARED, PASS, CANCELLED, COMPUTED, UNCHANGED, DIFFERENT.
+## 2. Evidence table and actual classifications
 
-- `valid=TRUE`: bounded PASS/ALLOW/SATISFIED/RECOMMENDED/COMPUTED; **not** universal religious permission. FALSE: FORBID/INVALID_INPUT. NULL: all other states, including UNKNOWN and CANCELLED.
-- `computed_value` includes entity ID, named terminal path, assessment scope, original and active forbid signals, unknowns, exact values, child results, applied/pending exception IDs, and `universal_activity_verdict=UNKNOWN`.
-- Scope is SOURCE_CLAUSE_ONLY, SOURCE_PROFILE_LOCAL, FULL_ACTIVITY, WINDOW_DEFINITION, MODE_COMPARISON or CANDIDATE_COMPARISON. A profile-local ALLOW must not be relabelled full-activity ALLOW. All 59 full-activity completeness/ALLOW/FORBID flags remain FALSE.
-- `reason` is an ordered cited chain. Root ID is `entity_id + terminal_path`; the **(status, root reason ID)** pair uniquely identifies a terminal path per entity. Status names alone are intentionally shared. Children retain the base prohibition, parent pointers, suppressed candidate, source status/class, exact citation and trigger diagnostics. Root and child IDs may recur across repeated evaluations of the same path; that is stable identity, not a collision between distinct paths.
-- NONE/null fallbacks are named where engineering-defined. Absent observations are NOT_PROVIDED, explicit NULL is UNKNOWN; both abstain and are distinguished in diagnostics. A source's missing religious fallback is not silently replaced with permission.
-
-**Exact values:** no float, rounding, epsilon, modulo repair or numeric-string coercion. JSON integers are bounded to ±9,007,199,254,740,991 for Python/Dart/web-safe transport. Greater precision uses `numerator` and positive `denominator` integer strings, parsed as Python integers/Dart BigInt; compare by cross multiplication. Never convert to double. Semantic helper validation rejects integral floats too (JSON Schema alone may regard 360.0 as an integer).
-
-Named T3 transport constants: `SAFE_INTEGER_ABS_MAX=9007199254740991`, `TITHI_ORDINAL_MIN=1`, `TITHI_ORDINAL_MAX=15`, `FIRST_INDEX=ZERO`, `INDEX_STEP=ONE`. Tithi numbering is explicitly day-in-paksha input, not a Gregorian calculation. Birth-relative/pregnancy month ordinals are externally supplied; birth-inclusive/sunrise/month endpoints remain unknown. Zero can be a valid exact time origin, but is invalid as a tithi ordinal. Negative epoch-relative times are valid if durations are positive; negative ordinals and zero/negative durations are malformed, not religious rejections.
-
-## 1. Numbered justified priorities, matching execution
-
-1. **Freeze before interpretation.** Hashing and a coherent count/cross-link audit precede normalization so pass-three additions cannot silently alter results. Capture is a set of exact file byte snapshots, not a claim of a transactional filesystem or git snapshot.
-2. **Validate all diagnostics before terminal INVALID_INPUT.** This engineering terminal outranks predicate evaluation; malformed category/selection/quantity is not astrology. Return immediately after collecting validation errors, never after the first local religious prohibition.
-3. **Exclude provenance bundles before active evaluation.** Child replacements inherit all raw context but do not count the parent again or imply sibling requirements are satisfied.
-4. **Apply explicit optional/source selection before applicability/predicates.** Boolean flags control the two evidenced exceptions, secondary windows, inferred durmuhurta, engineering endpoints and local permission reporting. `disabled_rule_ids` is an additional T3 evaluation mask, not a declaration that scripture makes a rule optional.
-5. **Evaluate applicability before condition/effect.** Unknown rite/stage/custom/namespace yields UNKNOWN; proven differing stage yields NOT_APPLICABLE. Modern sagai is not automatically kanya-varana; monthly Shashthi is not neonatal Chhathi.
-6. **Collect all children before reducing predicate truth.** This order preserves missing/unknown diagnostics even when a disjunction is already true or conjunction already false. All predicates in an active scope are evaluated without source-search backtracking.
-7. **Evaluate base source effect, then named exact exceptions.** WITH applies only evidenced target+scope+trigger edges; WITHOUT retains the base restriction while reporting skipped exceptions. Do not skip a mixed apavada record wholesale.
-8. **Aggregate without invented completeness or precedence.** Retain local positive/negative signals and every factor gap; all full activities remain UNKNOWN. Witness options are not merged into a universal whitelist. Window definitions never fill absent activity rules.
-9. **Compare modes/candidates last.** A real mode difference names its applied source edge. A candidate comparison retains both reason chains and NULL preferred candidate; it does not rank traditions or infer religious priority.
-
-This is engineering work/execution order, not a religious hierarchy of factors. Original source record order remains reversible. Full text ordering and conflict precedence unresolved in the corpus remain unresolved here.
-
-## 2. Evidence table, exact preservation and supported classifications
-
-| Set | Tier / source claim | Basis and limit |
+| Set | Tier | Basis / limit |
 |---|---|---|
-| 462 source records | T2 here; original P/T/W/O retained | Entire raw records and exact pointers; no new primary verification. |
-| 21 source bundles | Provenance only | Parent children lists and full context retained; excluded from 441 active ledger and predicate counts. |
-| 53 bounded complete clause models | T2 | Explicit supplied categorical predicates/effects; no claim of complete muhurta or original-source collation. |
-| 4 partial models | T2 plus EXTRACT gap | Numeric/weekday negative clauses preserved; residual source conditions UNKNOWN. Known forbid signal remains visible. |
-| 384 fully unresolved active records | T2, abstention | Natural-language category, scope, relative frame, endpoints or effect cannot safely be formalized. Documentary fields/deity identity are not election filters. |
-| 2 executable exception edges | T2 supplied target/trigger | Raman movable lagna unless Taurus navamsha; Raman ordinary short journey/favourable tara exempts its arithmetic panchaka only. |
-| 17 windows | T2 supplied profiles, T3 arithmetic | 8 exact-bound formulas; 6 further partial/mapping/arithmetic models; 3 unresolved algorithms. Endpoints all UNKNOWN unless explicit T3 option. |
-| 32 selectable variant groups | T4 relation | 21 retained pass-one groups plus 11 pass-two additions; raw new register and original corpus retained. No automatic conflict resolution. |
-| Schema, optional flags, path IDs, rational transport | T3 | Engineering only, not scripture. |
-| Newly primary-verified T0/T1 domain rules | None | No fabricated verification or missing religious threshold. |
+|1173 records,123 provenance bundles|T2 source claims|All raw fields/parents/edition/verification metadata reversible; bundles never execute.|
+|112 complete local clause models|T2|Exact supported categorical effects; completeness is local, not an activity universe.|
+|20 partial,918 fully unresolved|T2 with EXTRACT gaps|Partial base effects and residual unknowns retained; unsupported natural language never evaluated as an expression.|
+|2 exact exception edges|T2|Raman movable lagna unless Taurus navamsha; ordinary-short travel/favourable tara cancels Raman arithmetic Chora only.|
+|18 window profiles|T2 +T3 exact arithmetic|14 with some execution:8 bound algorithms +6 partial/mapping/arithmetic;11/15/16/18 unresolved;018 ALWAYS gated. No automatic activity inheritance.|
+|43 selectable variant groups|T4 relation|32 retained +11 pass3 conflicts. No school harmonization; root/tika weekday conflict stays unknown even after selection.|
+|Schema, safe arithmetic, six optional flags, unique path IDs|T3|Engineering not sacred tradition.|
+|New independently primary verified domain evidence|NONE|No fabricated T0 or cross-edition verification.|
 
-`RULE_APPENDIX.md` covers **every source record**, including excluded bundles, actual supplied citation, source class/status, interpretation, parent, formalization, gaps and exception edges. `normalized_corpus.json` retains full raw payloads, source pointer and context; exact roundtrip reconstructs `frozen_pass2/rules.json`. `coverage.json` shows all 2,714 cells with disjoint active IDs and provenance bundle IDs. A means indexed evidence, never completeness/executability. Primary-tag coverage does not claim full indexing of composite conditions.
+Read RULE_APPENDIX.md for every record/citation/decision disposition, PRIORITY_COVERAGE.md for47 factors per priority, and PRIORITY_BLOCKERS.md/json for **610 exact factor/record/implementation completion items**, affected outcomes, IDs/citations and concrete source-work questions. They distinguish missing evidence from missing compiler support. All8 priority full-profile certificates are NULL, not silently failed numeric targets.
 
-### What can actually return a sourced local verdict?
-
-- **Chhathi:** CHHATHI_SHASHTHI_PUJA-005 ALLOW applies only to its explicit customary day6/7 choice, with canonical neonatal stage and chosen custom day supplied. -009 ALLOW applies only to its stated representation alternatives. Other dates/objects do not acquire an invented FORBID complement. -001/-004 day6 and -003 monthly Shukla6 are requirements, not full election approvals. First-yama/pradosha definitions and birth-day counting still lack numerical endpoints.
-- **Vivah:** local explicit tithi/weekday/Abhijit/source-list prohibitions can return FORBID; favourable/middling/disfavoured distinctions remain different effects. Printed Raman Dhruva is preserved, not repaired to Vaidhriti. No full 46-factor marriage approval/rejection is asserted.
-- **Travel/Disha Shool:** the four pass-two children now explicitly say weekday **OR** named star. Each is executable within its selected direction. The old compound parent is excluded, not counted or evaluated again. All-direction stars are not silently treated as universal shula cancellation. Remainder-based Raman travel panchaka is conditional on a supplied explicitly named profile/remainder, not a derived astronomical truth.
-- **Simanta:** named school month/fortnight/eligibility requirements and explicit weekday prohibitions are executable as bounded clauses. Schools (fourth/seventh, 4/6/8, 5/7, first-pregnancy/prior-pumsavana) are not blended. Month endpoints/strength/class conditions remain unresolved.
-- **New house entry:** a local movable-lagna base prohibition and its Taurus-navamsha exception are executable; full sibling/MC/natal/combustion requirements remain distinct. Old/emergency and return-entry are not automatic extensions of the new-house profile.
-- **Sagai:** no complete bounded classifier safely supplied; stage mapping/class cross-reference and “auspicious day” remain UNKNOWN.
-- **Contracts:** Mercury hora for written-agreement finalization and sandhana/purchase/sale recommendations are scoped RECOMMENDED, never a universal signing-time ALLOW. Yajnavalkya documentary recording/procedure is not an election filter.
-- **All other activities:** every record retained; only explicitly modeled IDs are executable. A source tag or newly downloaded text does not imply elaboration.
+Local ALLOW now includes explicit Raman some-author Pausha/Capricorn and Chaitra/Aries clauses, Dharmasindhu missed-postpartum/holding-son clause, Narada simanta star-list permission, two Chhathi choice/representation clauses, and Revati travel star-list permission. These are SOURCE_CLAUSE_ONLY, never full activity permission. New explicit prohibitions include sagai excluded months under kanya-samvarana binding, Ganapati1885 Pushya marriage exclusion, source-specific house-entry conditions and observable roof/door/Vastu prerequisites. Recommendations/ordinary/disfavour stay distinct; Ganapati movable lagna AND movable navamsha is adverse, not an unconditional movable-sign FORBID. Old/emergency and royal same-day exemption declarations have no invented exact cancellation edges.
 
 ## 3. Full universal PSEUDOCODE and algorithm contract
 
-The pseudocode has no braces/types/arbitrary expressions. Named collection primitives implement exact iteration and data retrieval only. Membership arrays and window sequences are source data, **not verdict-dispatch lookup tables or religious priority tables**. The executable AST is limited to MEMBER, EQ_FIELDS, ALL and ANY. Source formula strings are never evaluated. Python/Dart implementations can translate this envelope without importing a real-code implementation from this document.
+The pseudocode has no braces/types/arbitrary expressions. Named collection primitives implement exact iteration and data retrieval only. Membership arrays and window sequences are source data, **not verdict-dispatch lookup tables or religious priority tables**. The executable AST is limited to MEMBER, EQ_FIELDS, ALL, ANY and exact GT. Source formula strings are never evaluated. GT compares exact externally supplied month quantities; it does not create a month/calendar convention. Python/Dart implementations can translate this envelope without importing a real-code implementation from this document.
 
 ### 3.1 Input and selection
 
@@ -136,6 +107,7 @@ FUNCTION EVALUATE_PREDICATE(node, facts)
     SET diagnostics TO EMPTY_LIST
     SET truth TO UNKNOWN
     SET is_member TO node.op = MEMBER
+    SET is_greater_than TO node.op = GT
     SET is_field_equality TO node.op = EQ_FIELDS
     SET is_any TO node.op = ANY
     SET is_all TO node.op = ALL
@@ -145,6 +117,15 @@ FUNCTION EVALUATE_PREDICATE(node, facts)
         SET known TO fact.state = KNOWN
         IF known THEN
             SET truth TO EXACT_TYPED_MEMBER(fact.value, node.values)
+        ELSE
+            APPEND MISSING_OR_UNKNOWN_FACT(fact, node.field) TO diagnostics
+        END IF
+    ELSE IF is_greater_than THEN
+        SET fact TO READ_FACT(facts, node.field)
+        SET quantity_known TO fact.state = KNOWN
+        SET sourced_threshold TO node.threshold
+        IF quantity_known THEN
+            SET truth TO EXACT_RATIONAL_GREATER_THAN(fact.value, sourced_threshold)
         ELSE
             APPEND MISSING_OR_UNKNOWN_FACT(fact, node.field) TO diagnostics
         END IF
@@ -269,6 +250,10 @@ No early RETURN after a genuine local forbid occurs before its exact later excep
 
 ### 3.3 Named constants and boundaries
 
+Named source threshold RAMAN_WIFE_PREGNANCY_MONTH_LIMIT=6 from GRIHA_PRAVESH_NEW-009. GT lower bound is strictly open: (6, no sourced finite upper endpoint). At6 the ban subcondition is FALSE; barely above6 it is TRUE. The record remains PARTIAL/UNKNOWN because pregnancy month counting is not defined. Negative elapsed month quantity is malformed T3 transport; zero is not missing. No calendar duration is invented.
+
+Supporting MC rikta definition4/9/14 is cited through actual VIVAH-002 and is attached to the MC simanta/travel/house models which use it, not silently borrowed from an uncited convention. G02 class glossary exists in the frozen corpus; uncompiled group adapters are identified separately from missing evidence.
+
 Sourced MEMBER sets live in normalized predicates, with source IDs: VIVAH-002 values 4/9/14 and explicit amavasya; Raman marriage child sets; TRAVEL-003 direction-specific weekday/star sets; Chhathi birth-relative day6/7 and custom equality. They are source data, not global constants applicable to every activity. VIVAH-011-C01 uses Krishna ordinals 11–14 OR explicitly supplied amavasya; it does not guess a phase endpoint from ordinal15.
 
 | Check | Boundary semantics |
@@ -276,7 +261,7 @@ Sourced MEMBER sets live in normalized predicates, with source IDs: VIVAH-002 va
 | All categorical MEMBER/EQ_FIELDS checks | Exact discrete equality; not open/closed real intervals. No unlisted value implies a religious ban. |
 | Input tithi ordinal | Closed T3 transport range [1,15]. |
 | Birth/pregnancy ordinal matches | Exact ordinal equality only; underlying birth-inclusive/sunrise/month interval conventions UNKNOWN. |
-| Window arithmetic | Exact lower/upper bounds derived from source formula and supplied anchors. **All 17 source endpoint-convention fields remain UNKNOWN.** |
+| Window arithmetic | Exact lower/upper bounds derived from source formula and supplied anchors. **All 18 source endpoint-convention fields remain UNKNOWN.** |
 | Window strict interior/outside | Membership known away from endpoints; computed window membership still not auspiciousness. |
 | Exact window endpoint | UNKNOWN by default; no epsilon or guessed overlap rule. |
 | Optional `use_engineering_half_open_endpoints=TRUE` | Explicit **T3** [start,end), never attributed to source. |
@@ -354,6 +339,10 @@ FUNCTION COMPUTE_WINDOW(profile, facts, config)
     SET invalid TO WINDOW_INPUT_INVALID(profile, facts, config)
     IF invalid THEN
         RETURN WINDOW_INVALID_RESULT(profile)
+    END IF
+    SET explicitly_not_executable TO profile.id = WINDOW_018
+    IF explicitly_not_executable THEN
+        RETURN UNRESOLVED_WINDOW_RESULT_WITH_EXPLICIT_GATE(profile, T26_WINDOW_UNRESOLVED)
     END IF
     SET modern_secondary TO SOURCE_IS_MODERN_SECONDARY(profile)
     SET secondary_disabled TO modern_secondary AND NOT config.optional_flags.enable_modern_secondary_windows
@@ -448,13 +437,15 @@ FUNCTION ASSESS_WINDOW_MEMBERSHIP_WITHOUT_ACTIVITY_VERDICT(profile, bounds, fact
 END FUNCTION
 ```
 
+WINDOW-018 is an unconditional non-execution gate after input validation and before formulas/readiness dispatch. It returns UNKNOWN even when an external readiness tag says executable or every optional flag is enabled. Never import WINDOW-008 offsets or repair Mula56/Moola20; missing anchor/rollover/digits stay unknown.
+
 All returned window results cite the frozen source definition, retain unresolved limitations, and never set universal permission. Numeric equality/endpoints use exact fractions, not tolerance.
 
 ### 3.6 Activity aggregation, source profiles and comparison
 
 ```
 FUNCTION CLASSIFY_ACTIVITY(activity, facts, mode, config)
-    # P1 terminal validation; P2 all active clauses; P3 all 46 factor gaps; P4 source-bounded aggregation. P3 precedes final status so no local signal masks missing coverage.
+    # P1 terminal validation; P2 all active clauses; P3 all 47 factor gaps; P4 source-bounded aggregation. P3 precedes final status so no local signal masks missing coverage.
     SET diagnostics TO VALIDATE_ACTIVITY_REQUEST(activity, facts, mode, config)
     SET invalid TO diagnostics IS NOT EMPTY
     IF invalid THEN
@@ -499,125 +490,72 @@ FUNCTION COMPARE_CANDIDATES(left, right)
 END FUNCTION
 ```
 
-DOMAIN_EFFECTS includes status, active prohibition and applied edge IDs (and local effects for activity comparisons), not cosmetic mode text. A full activity can remain UNKNOWN in both modes while a real local prohibition changes; the difference is still reported. A profile result never infers complement prohibition from a positive source list. All 53 profiles are explicitly single-clause assessments; no arbitrary selected subset is falsely called a complete religious activity profile.
+DOMAIN_EFFECTS includes status, active prohibition and applied edge IDs (and local effects for activity comparisons), not cosmetic mode text. A full activity can remain UNKNOWN in both modes while a real local prohibition changes; the difference is still reported. A profile result never infers complement prohibition from a positive source list. All 112 profiles are explicitly single-clause assessments; no arbitrary selected subset is falsely called a complete religious activity profile.
 
-## 4. Exhaustive decision paths, evidence appendix, variants and rejected candidates
+## 4. Exhaustive architecture decision paths
 
-`decision_table.json` / `DECISION_TABLE.md` enumerate **T01–T32**. They partition validation, bundle exclusion, optional selection, scope, unresolved predicate, positive and negative effects, partial record, pending/applied exceptions, full-activity incompleteness, bounded profile results, exact windows, unresolved windows/endpoints, arithmetic, candidate comparison and mode differences. Each runtime root carries an entity-specific path/reason identity and nested reasons. The full three-state ALL/ANY truth tables (18 combinations) are exercised rather than testing only status smoke paths.
+DECISION_TABLE.md/json enumerates all32 terminal paths with status and condition. RULE_APPENDIX.md gives a per-record evidence/decision appendix for all1173 records, including123 excluded parents. All32 paths are exercised by fixtures; model-witness tests cover every132 modeled record. Exhaustive architecture paths do not imply exhaustive source semantics. Full activity evaluation collects all active records in source order plus every47-factor gap; comparison is separate and never ranks missing source priority.
 
-`RULE_APPENDIX.md` provides all 462 evidence rows and their dispositions. Counts and the ledger exclude the 21 bundles even though those bundles remain authoritative provenance. `profiles.json` enumerates 53 bounded profiles; the four partial models are not advertised as complete profiles. `window_profiles.json` retains every raw source window and readiness label; 14 have some executable bounds/mapping/arithmetic behavior, not 14 complete religious windows or activity classifiers.
+## 5. Exact15 criteria audit
 
-Variants: 32 groups preserve source families, quoted-author alternatives, language discrepancies, same-page contradictions, scope exceptions and provisional unverified claims. P2-C02's reported blanket footer side remains unverified; P2-C03 confirms printed Dhruva but not universal same-scope contradiction; P2-C08 Thursday is unchosen; P2-C09 printed Raman digits are unrepaired; P2-C10 nuptials/marriage wording is not silently synonymized; P2-C11 Devaseṇa/Katyayani identities are not harmonized. Existing arithmetic-example C09 and rejected would-be conflict C19 are retained in the frozen corpus, not promoted to religious tradition options. An empty active-rule list on an option points to the raw register/window context, not an invented active rule.
+Seven engineering passes; eight partial EXTRACT ideals. Criteria9 six Boolean optional flags and13 unique terminal status/root-reason pair maintained. All criteria satisfied FALSE. No source repair is invented to turn an audit ideal into scripture.
 
-Rejected candidates/reasons remain visible: source bundle as a second vote; day6 neonatal rule transferred to lunar tithi6; lunar monthly rule transferred to newborn rite; all-yama/pradosha clock definitions invented; “no special muhurta” treated as every planetary cancellation; modern Mercury recommendation turned into classical universal signature permission; Yajnavalkya date recording turned into favourable timing; source list positive nonmembership turned into FORBID; old/emergency entry merged with new entry; all-direction stars assumed to cancel all shula; Raman/MC varjyam tables repaired/merged; Thursday Toya guessed; tithi index convention inferred; panchaka namespaces combined; Chandra-vasa equated to natal bala; source code equated to source verification; T3 half-open interval presented as scripture. Every rejection keeps a source pointer or named engineering reason.
-
-## 5. Exact fifteen parent criteria audit
-
-Audit ideals do not authorize changing source semantics. `CRITERIA_AUDIT.md` and `criteria_audit.json` reproduce each criterion verbatim, actual locations and candid gaps. Criteria **9 and 13 are addressed at the engineering level**, not by inventing optionality or religious terminal priorities. Status vocabulary is shared; unique terminal identity is the requested **status/reason combination**.
-
-The exact supplied parent criteria below are audit ideals. PASS_ENGINEERING means the bounded T3 envelope only; PARTIAL_EXTRACT_GAP is not full compliance. No missing source rule, boundary, category or precedence was invented. Engineering passes: [1, 3, 7, 9, 11, 12, 13]. Partial ideals: [2, 4, 5, 6, 8, 10, 14, 15]. No remaining outright engineering failures are asserted, but not all ideals are satisfied.
-
-| # | Exact parent criterion (verbatim) | Audit | Actual location | Candid gap / scope |
+| # | Exact parent criterion (verbatim) | Audit | Actual locations | Scope/gap |
 |---|---|---|---|---|
 | 1 | Forward chain deterministic top-down pass no backtracking. | PASS_ENGINEERING | SPEC 3.1–3.6 PREPARE_INPUT/EVALUATE_RECORD/CLASSIFY_ACTIVITY; validate.py forward bounded traversal. | Bounded forward traversal collects results once per mode. AST recursion is structural traversal, not rule-search backtracking; cancellations operate on retained results. No claim that all natural-language religious conditions are formalized. |
 | 2 | Explicit IF/ELSE IF/ELSE not lookup tables. | PARTIAL_EXTRACT_GAP | SPEC 3.2 explicit operator/effect branches and 3.5 explicit profile branches; normalized source membership arrays. | Membership sets encode actual source values, not a status-dispatch table. Source/variant registries and direction marker rows are lookup data; unresolved category/jurisdiction logic is not rewritten as fake explicit religious branches. Some helper functions remain abstract. |
 | 3 | Precompute named AND/OR/NOT booleans; no complex inline tests. | PASS_ENGINEERING | SPEC 3.2 named effect/scope truth flags, 3.4 exception flags, 3.5 window/category flags. | Compound branch tests are replaced by named booleans in normative pseudocode. The validation helper is real validation code, not a claim that unformalized source prose satisfies this ideal. |
-| 4 | Name thresholds/arithmetic no magic numbers. | PARTIAL_EXTRACT_GAP | SPEC 0 transport constants; 3.3 sourced categorical boundaries; 3.5 named arithmetic constants/formulas. | Categorical sourced constants and engineering numeric limits are named. Religious clock/month/strength thresholds and formulas remain UNKNOWN; quoted quantities are preserved, not executable magic-number defaults. |
+| 4 | Name thresholds/arithmetic no magic numbers. | PARTIAL_EXTRACT_GAP | SPEC3.3 named sourced threshold and window constants; GT node.threshold; input_fields/schema exact transport. | Named engineering/source constants include the strict >6 pregnancy threshold; unspecified source counting, orbs, strength thresholds and index semantics stay UNKNOWN. |
 | 5 | Number priorities in comments; justify N over N+1; match execution. | PARTIAL_EXTRACT_GAP | SPEC 1 numbered execution order; local P1–P4 numbered function comments and justification. | Comments justify engineering stage order and match the pseudocode sequence. They do not certify religious precedence. Source priority among factors, overrides and traditions is unresolved; not every unformalized per-rule branch has numbered executable priorities. |
-| 6 | Per check open/closed/half-open endpoints; flag mixed boundaries. | PARTIAL_EXTRACT_GAP | SPEC 3.3 boundary table and 3.5 endpoint classifier; window_profiles.json source_endpoint_policy. | All 17 source endpoint policies remain UNKNOWN; exact bounds computed separately. Optional half-open flag is explicitly T3 only. No religious boundary repaired. |
+| 6 | Per check open/closed/half-open endpoints; flag mixed boundaries. | PARTIAL_EXTRACT_GAP | SPEC 3.3 boundary table and 3.5 endpoint classifier; window_profiles.json source_endpoint_policy. | All 18 source endpoint policies remain UNKNOWN; exact bounds computed separately. Optional half-open flag is explicitly T3 only. No religious boundary repaired. |
 | 7 | Separate selection/evaluation/candidate-comparison functions. | PASS_ENGINEERING | SPEC 3.1 SELECT_RECORD; 3.2 EVALUATE_RECORD; 3.6 CLASSIFY_SOURCE_PROFILE/COMPARE_CANDIDATES/COMPARE_RESULTS. | Candidate comparison is distinct from cancellation-mode comparison. It retains both chains and returns NULL preference because no sourced ranking exists. No runnable date-candidate generator or ranking algorithm is claimed. |
 | 8 | Every branch fallback named NONE/null unless EXTRACT lacks it. | PARTIAL_EXTRACT_GAP | SPEC 0 missing/null contract and 3.2 positive nonmatch fallback; 3.6 preferred_candidate NULL. | Named envelope fallbacks exist, but not every IF has an explicit ELSE statement. Missing source outcomes remain UNKNOWN rather than an invented religious NONE outcome. Structural data functions retain named empty lists/maps where required. |
 | 9 | Boolean flags for optional rules. | PASS_ENGINEERING | SPEC 3.4; config.json six Boolean optional_flags; validate.py tests flag-off behavior. | Explicit Boolean flags for both real exceptions, modern windows, inferred durmuhurta, half-open convention and profile-local permissions. No invented optionality of unresolved religious rules. |
-| 10 | Branch by differing category/tier/jurisdiction/tradition. | PARTIAL_EXTRACT_GAP | SPEC 2 source classes/statuses; 3.1 variant masks and 3.2 applicability; variants.json 32 groups; unresolved geography retained. | Selection distinguishes profiles/options and O/W eligibility. Ancient-region mapping, many categories and tradition-specific applicability are unresolved; full jurisdiction branches are not supplied. Tiers remain provenance, not invented precedence. |
+| 10 | Branch by differing category/tier/jurisdiction/tradition. | PARTIAL_EXTRACT_GAP | SPEC0/2 provenance policy;3.1 variant masks; PRIORITY_BLOCKERS;43 selectable variant groups; raw source_class and shaiva_agama text_type preserved. | Selection distinguishes profiles/options; source status/class/tier remain provenance, not automatic execution eligibility. Ancient-region mapping, many categories and tradition-specific applicability are unresolved; full jurisdiction branches are not supplied. Tiers remain provenance, not invented precedence. |
 | 11 | Early RETURN when higher-priority terminal rule fires. | PASS_ENGINEERING | SPEC 3.2 and 3.6 terminal validation/selection/scope returns before meaningful domain work; edges checked before local forbid return. | Genuine engineering terminal guards return early with diagnostics. No claimed religious terminal priority; local prohibitions still wait for exact scoped overrides. |
 | 12 | RESULT status/valid/computed_value/reason, rejected candidates/reasons. | PASS_ENGINEERING | SPEC 0 RESULT and source chains; 3.2 predicate_truth/effect preservation; 3.6 rejected/unranked candidate comparison. | Four-field scoped results retain predicate truth, rejected selections, exact source pointers and ordered base/edge/candidate chains. Positive requirement nonmatch is explicit, not silently made religious FORBID. |
 | 13 | Unique status and reason per terminal path including rejection/null. | PASS_ENGINEERING | SPEC 0 terminal status/reason pair; DECISION_TABLE.md T01–T32; helper root-identity/crosspath checks. | Unique terminal (status, reason[0].id) pair per entity/path. Status vocabulary remains shared; not a claim that statuses alone are globally unique. Parent context and all nested reason chains retained. |
 | 14 | Name later overrides negating earlier qualification. | PARTIAL_EXTRACT_GAP | SPEC 3.4 two named exact override edges; normalized_corpus.json exception_edges; fixture mode differences. | Two exact targeted exception edges now executable and tested; other cancellation targets/scope remain unresolved, not inferred. |
-| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PARTIAL_EXTRACT_GAP | SPEC 6 hand traces; fixtures.json numeric/predicate/exception/aggregation/boundary tests; TEST_REPORT.md actual results. | Actual categorical/predicate/edge/aggregation/window rational endpoint and barely-inside/outside tests; unresolved religious boundary meanings and Dart runtime remain gaps. |
+| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PARTIAL_EXTRACT_GAP | SPEC6 hand traces; fixtures.json and TEST_REPORT.md; all32 terminal paths; every modeled rule has a satisfying-witness consistency fixture. | Actual boundary/malformed/zero/negative/empty, exception trigger states and edition/window gates are tested. Source-undefined religious boundaries cannot receive invented barely-pass/fail outcomes. Model-witness tests are not independent philology. |
 
+## 6. Detailed hand traces / actual tests
 
-## 6. Detailed hand traces and actual test coverage
+### A — expected ALLOW locally; full vivah UNKNOWN
+VIVAH-010-P3C02: choose source.authority_branch=Raman_some_Pausha_authorities, masa=Pausha, Sun=Capricorn. Applicability TRUE; named month AND sign TRUE; explicit some-author permission gives ALLOW/TRUE at T09_ALLOW_MATCH, then profile T22 if requested. It is month-clause only. Missing branch gives UNKNOWN; Sun=Aries gives UNKNOWN with predicate_truth FALSE, never a new FORBID. No other marriage rule is cancelled and no modern regional mapping is inferred. Reason cites Raman IX100–102 with its supplied edition, not an independently checked primary edition.
 
-### Trace A — expected ALLOW for explicit Chhathi customary-day clause; full activity UNKNOWN
+### B — expected SATISFIED for fifth-day Jivanti; wrong stage NOT_APPLICABLE
+CHHATHI_SHASHTHI_PUJA-013: scope.stage=jivanti_fifth_day and birth.relative_day=5 → scope TRUE, exact ordinal5 TRUE → SATISFIED/TRUE, T10. Source Ganapati14.42 is the claimed1910 typed witness; verdict carries ganapati_1910_typed_claimed, not1885 scan verification. At neonatal_shashthi stage the same day5 is NOT_APPLICABLE, not a generic sixth-day exception. -015 independently requires supplied day6 for neonatal Shashthika; -014 night applies to fifth day and remains PARTIAL because night endpoints are unknown. -016 songs AND vigil are procedural requirements, without inventing a sixth-day night modifier or vigil duration. Full Chhathi UNKNOWN, not old zero/all-unknown evidence.
 
-Input: `scope.stage=neonatal_shashthi`, `birth.relative_day=7`, `custom.selected_relative_day=7`. Target CHHATHI_SHASHTHI_PUJA-005; source Baudhayaniya Brahmakarmasamuccaya Samskarakanda21, supplied P/nibandha.
+### C — expected FORBID for Disha Shool; whole travel UNKNOWN
+TRAVEL-003-C01: east, Monday, Rohini → direction applies; Mon/Sat predicate TRUE, Jyeshtha FALSE; explicit source OR gives TRUE → local FORBID/FALSE. Parent TRAVEL-003 excluded from evaluation/count. Four separate directional children exist, not a blended all-direction ban. Named all-direction favorable stars are not automatically shula cancellation. Full travel preserves known/active signal and all gaps. East+Tuesday+Rohini yields PASS for this check only, not journey ALLOW.
 
-1. Validate integer ordinals; canonical neonatal stage proves this clause's applicability. No lunar tithi is read.
-2. Day7 in source 6/7 options = TRUE; custom selection7 in 6/7 = TRUE; exact field equality7=7 = TRUE.
-3. ALL = TRUE; actual source effect is explicit allowance, not a guessed complement. T09_ALLOW_MATCH → ALLOW/TRUE, scope SOURCE_CLAUSE_ONLY. The profile wrapper yields SOURCE_PROFILE_LOCAL ALLOW, not full rite approval.
-4. Both modes have no exact edge on this clause; allowance unchanged. Birth-day ordinal is an assertion, not a date derived from an unknown sunrise convention.
-5. Full Chhathi remains UNKNOWN/NULL: first-yama/pradosha, location/procedure/deity alternatives and other factor completeness have not been collapsed. Day8 or a nonmatching custom gives UNKNOWN with `predicate_truth=FALSE`, not FORBID. Missing custom gives UNKNOWN with diagnostics.
+### D — expected DIFFERENT cancellation modes, never ALLOW
+GRIHA_PRAVESH_NEW-007-C03 with movable lagna,Taurus navamsha: WITHOUT→FORBID; WITH→CANCELLED/NULL through EX-RAMAN-NEWENTRY-NAVAMSHA only. Base cited FORBID remains a child; active_forbid FALSE, known_forbid TRUE. Navamsha absent or NULL yields pending UNKNOWN; Aries yields FORBID; Boolean switch FALSE retains FORBID. No eighth-house or another-witness ban is cancelled.
 
-### Trace B — expected FORBID for the source-bounded Disha Shool clause; full travel UNKNOWN
+TRAVEL-012 with explicit Raman_arithmetic_mod9 remainder6, ordinary_short_journey, favourable tara TRUE: WITHOUT FORBID versus WITH CANCELLED. Missing/NULL favourable tara → pending UNKNOWN; FALSE → FORBID. East/Monday/Jyeshtha still triggers the unrelated shula child. Both whole-travel modes UNKNOWN, but exact local effects differ. No other panchaka namespace or source's natal-star rule is erased.
 
-Input: direction east, vara Monday, nakshatra Rohini. Target **TRAVEL-003-C01**, not retained bundle TRAVEL-003.
+### E — expected UNKNOWN for strict pregnancy-boundary record, with exact known signal
+GRIHA_PRAVESH_NEW-009, new_house_entry: named threshold RAMAN_WIFE_PREGNANCY_MONTH_LIMIT=6. Exact elapsed6 → GT FALSE, known_forbid FALSE; 6000001/1000000 → GT TRUE, known_forbid TRUE; 5999999/1000000 → FALSE. All record results remain PARTIAL/UNKNOWN because the source's pregnancy-month counting convention is not supplied. Exact threshold endpoints are not replaced by ordinal7 or an invented calendar duration. Zero is valid elapsed input; negative or numeric string is INVALID_INPUT; absent/NULL yields UNKNOWN. This is historical ritual evidence, not clinical advice or a reason to delay necessary healthcare.
 
-1. East direction applicability TRUE. Weekday in Mon/Sat TRUE; star=Jyeshtha FALSE.
-2. Pass-two child explicitly supplies **OR**: TRUE OR FALSE = TRUE. This is an improvement over the first pass's undecoded compact parent, not an invented connective.
-3. T08_FORBID_MATCH → local FORBID/FALSE, cited MC11.10 as supplied, independent primary verification FALSE.
-4. No exact TRAVEL-004/-005 edge is invented; local prohibition stays. The parent remains provenance only; no duplicate active evaluation/vote.
-5. Full travel visits every active record and all46 factor gaps, returning UNKNOWN with known/active forbid signals. Direction east + Tuesday + Rohini makes this clause PASS only, not ALLOW for a journey.
+### F — expected UNKNOWN from explicit WINDOW-018 gate, even with data
+Supply Ashvini, starStart0,starEnd60, unit minute and all optional arithmetic switches TRUE: WINDOW-018 returns T26_WINDOW_UNRESOLVED with EXPLICIT_NOT_EXECUTABLE_GATE. Even tampering local readiness metadata to BOUNDS_EXACT_ENDPOINTS_UNKNOWN cannot execute it. No offsets imported from008 and no repair from016; Mula56 versus Moola20 remains a conflict. Citation/edition/limitations retained, no intervals manufactured.
 
-### Trace C — expected real DIFFERENT modes through an explicit Raman exception
+### G — expected COMPUTED interval bounds, UNKNOWN exact endpoints
+WINDOW-007 with rise360,set1080: D720; named start-part7/end-part8 over DAY_MUHURTAS15 → [696,744] bounds, not sourced endpoint inclusion. Instant696 or744 returns UNKNOWN. Instant696000001/1000000 is strictly inside;695999999/1000000 outside; both COMPUTED membership, not activity ALLOW. Only explicit T3 half-open option changes exact-endpoint handling. WINDOW-018 cannot be enabled by that option.
 
-Input: `lagna.category=movable`, `navamsha.sign=Taurus`. Target GRIHA_PRAVESH_NEW-007-C03; exact child says movable sign prohibited **unless** navamsha Taurus.
+### H — expected UNKNOWN for conflicting evidence, no guessed priority
+With Narada1906_29_144 named Abhijit fact TRUE, VIVAH-032 is RECOMMENDED while Drik VIVAH-014 is FORBID when all evidence is retained. Whole vivah stays UNKNOWN with cited chains. P3-C01=A explicitly masks Drik clause; B masks Narada clause. Neither selection certifies an activity. P3-C02 Narada root versus Hindi-tika weekday readings both remain unformalized UNKNOWN even when their individual option is selected. A selectable witness is not automatically executable.
 
-1. Base predicate movable = TRUE, original source prohibition retained.
-2. WITHOUT: exception flag recorded/skipped; T08_FORBID_MATCH → FORBID/FALSE.
-3. WITH: Boolean `apply_newentry_navamsha_exception=TRUE`; Taurus trigger TRUE; exact same target known. Apply EX-RAMAN-NEWENTRY-NAVAMSHA only.
-4. T19_EXACT_TARGET_CANCELLED → CANCELLED/NULL, known_forbid TRUE, active_forbid FALSE; original FORBID remains as cited child. No ALLOW is created, and empty-eighth/natal/MC restrictions remain untouched.
-5. Mode comparison T31_MODES_DIFFERENT → DIFFERENT. Missing navamsha instead yields WITH UNKNOWN/pending while preserving the base known signal. Boolean flag FALSE retains FORBID even in WITH mode.
+Actual fixture/check totals are generated in TEST_REPORT.md/validation_report.json. Hand-asserted semantic cases and every-model satisfying-witness consistency fixtures are distinguished; neither is primary-source verification. Tests include all18 three-state ANY/ALL combinations; malformed/missing/NULL; Boolean/string safety; unsafe integers, exact rationals/zero denominator; zero/negative ordinals/durations/elapsed months; empty sets/predicates; barely inside/outside and exact endpoints; source-grade differences; source selection/conflicts; ALL123 bundle exclusions; exact437-child lineage; edition/Kamika schema checks; both cancellation modes and absent/NULL/TRUE/FALSE triggers; no arbitrary expressions; all32 terminal paths. Model-witness generation is a model consistency test, not independent source oracle. No Dart runtime, ephemeris or complete election-date search is claimed.
 
-### Trace D — expected real DIFFERENT travel modes, with unrelated shula surviving
+## 7. EXTRACT GAPS / source-work next steps
 
-Input: supplied `panchaka.namespace=Raman_arithmetic_mod9`, remainder6, travel.kind ordinary_short_journey, favourable tara TRUE; also east/Monday/Jyeshtha.
+No complete bounded activity universe, exception closure, applicability certificate or religious precedence was established. Full-profile classifiers0; all59 whole-activity verdicts remain UNKNOWN. The112 complete predicates are local symbolic clauses under explicitly supplied source facts, not complete astronomical/religious models.20 partial +918 fully unresolved active records remain; non-priority evidence is preserved, not elaborated by keyword guessing.
 
-1. TRAVEL-012's explicitly named source-profile remainder restriction matches6. This assumes the externally supplied remainder; it does not derive or certify the source's unresolved tithi indexing.
-2. WITHOUT returns local FORBID. WITH applies exact TRAVEL-014→TRAVEL-012 edge because both ordinary-short and favourable-tara predicates are TRUE, returning CANCELLED.
-3. No other panchaka family or natal-star/shula rule is targeted. TRAVEL-003-C01 still FORBID.
-4. Both full travel statuses remain UNKNOWN, but mode comparison is DIFFERENT because the exact local edge changed domain effects. Full WITH still has active_forbid TRUE from unrelated shula. This behavior is asserted in an actual aggregation fixture.
+PRIORITY_BLOCKERS.md/json gives each priority's complete47-factor inventory plus every active-priority record and implementation deficits.599 research completion items plus11 implementation items are NOT610 distinct religious defects: there are376 factor items,223 record items and11 implementation items. No supplied source for a factor means UNKNOWN, not inferred inapplicability or permission. Exact source questions distinguish missing thresholds/counting/endpoints, applicability/overlap/precedence, target closure and tradition binding. Known single-record multi-grade compiler limits and source-local group adapters are labeled implementation missing, not fictional missing scripture.
 
-### Trace E — expected COMPUTED bounds, UNKNOWN exact endpoint, no religious permission
+Outstanding conflicts include Narada root/tika weekdays, Narada/Drik Abhijit and incomplete durations, Raman printed Dhruva, Mula56/Moola20 varjyam, star classes/cross-references, month schools, natal-star scopes, ancient territorial applicability, and missing physical orbs/strength definitions. WINDOW-018 explicitly remains non-executable. Typed1910 Ganapati ancestry is not scan-corroborated by1885; no cross-edition source joins. Kamika's Agama identity remains separate from administrative source class. Primary/edition verification this run ZERO.
 
-Input WINDOW-007: sunrise360, sunset1080 in supplied minutes. D=720; source daytime eighth-of15 formula yields start360+7×720/15=696 and end360+8×720/15=744, exactly.
+Next source work: independently verify exact editions/passages; establish source-local requirement universes and exceptions; resolve frames/planet sets and source-calculation thresholds; define calendar/gestational/event counting and endpoints; bind exact traditional/ritual/royal versus civil stages. Next engineering work: compile explicitly known multi-grade branches and cited naming/class adapters without source blending. Later source updates require another frozen revision, never live silent import. Review text/translation licences before distribution; nothing was published.
 
-1. No floating point, no source example repair: computed bounds 696/1 and744/1 are retained with citation and original limitations.
-2. Without `time.instant`, T24_WINDOW_BOUNDS → COMPUTED, scope WINDOW_DEFINITION; activity suitability not evaluated by the window.
-3. At instant696 or744, T27_WINDOW_ENDPOINT_UNKNOWN → UNKNOWN because no source inclusivity is prescribed. Bounds remain present.
-4. At 696000001/1000000, strictly inside: COMPUTED with active label Abhijit_muhurta_not_star. At695999999/1000000, outside: COMPUTED with empty active labels. Neither is an activity ALLOW.
-5. The optional half-open flag changes boundary handling only as explicitly labelled T3. The source endpoint remains UNKNOWN. Separate tests exercise half-open start/end with Rahu-kala and exact MC varjyam endpoints.
-
-### Trace F — expected UNKNOWN for unresolved night time, NOT_APPLICABLE for wrong stage
-
-CHHATHI_SHASHTHI_PUJA-006's “first yama of night” has no numerical yama/endpoints in the corpus; no quarter-night/fixed-ghati conversion is invented. It remains unformalized UNKNOWN. CHHATHI_SHASHTHI_PUJA-003 with neonatal stage is NOT_APPLICABLE even if lunar tithi6/Shukla is supplied; its monthly stage is not a newborn-day rule. The same monthly clause with its own correct stage and tithi/fortnight can return SATISFIED only for that prescription.
-
-### Fixture/validation scope
-
-`fixtures.json` contains actual expected statuses and exact numerical/Boolean/path assertions. Tests exercise all18 ALL/ANY three-state combinations; missing versus explicit NULL; malformed strings/Booleans; zero/negative/out-of-range ordinals; exact zero/negative epoch times; zero/negative day/night/star duration; empty sets/AND/OR; arbitrary-expression rejection; rational denominator zero; integer/float safety; barely inside/outside and exact endpoints; Boolean optional flags; witness masking; bundle exclusion; parent links; actual edge target/trigger and aggregation; recommendation versus permission; false positive-list complement; unknown candidate ranking; 17 source-window outcomes and exact values including Saturday duplicate positions and continuous hora.
-
-Actual pass/fail totals are generated in TEST_REPORT.md / validation_report.json. The fixtures currently exercise all32 named terminal paths; this is engineering path coverage, not complete religious semantics. Checks separately validate the pinned schema, frozen hashes, exact source roundtrip, active/bundle disjointness, **exact 21-parent/82-child bidirectional coverage**, raw parent context, source classes/status counts, scan-link existence without claiming visual verification, complete 59×46 coverage, schema/cross-links, optional Boolean types and unique root status/reason-pair identity. All59 full activity evaluations remain UNKNOWN. No Dart runtime, date-window ephemeris or independent textual correctness test is claimed.
-
-## 7. EXTRACT GAPS, actionable next work and deliverables
-
-1. **No full activity has a defensible complete46-factor ALLOW/FORBID classifier.** Keep `full_activity_complete=FALSE`. Report local source permission/prohibition, recommendations, requirements, pending exceptions and all missing factors instead of manufacturing a global answer.
-2. Chhathi is no longer zero evidence: preserve its12 records and distinct stages. Research actual birth-relative/sunrise/night-yama/pradosha counting conventions and procedure scope before a date-level implementation. Do not substitute monthly Shashthi or solar Chhath.
-3. Resolve untouched atomicity: 441 active evidence records include195 not labelled atomic conditions; 384 are fully unresolved and4 partially modeled. Declared single-condition metadata is not proof of complete religious semantics. Per-record gaps and source bundles remain in the appendix.
-4. Verify principal editions/quoted authority relationships independently. This run did not visually re-verify any primary passage. Supplied T status/scan link/class cannot become this run's T0. The reported revision is not git-verified.
-5. Complete exact scopes, frame/planet/class definitions, source thresholds and edge targets for remaining cancellations. Do not extrapolate two working edges into universal apavada precedence. Different traditions, jurisdictions and source-class labels are not higher/lower religious priority.
-6. Complete window semantics where genuinely sourced: Thursday Toya/name alternatives, source index/phase convention for arithmetic panchaka, Raman unrepaired varjyam subtype/missing coefficient and ghati model, yogini orientation/indexing, Bhadra face/tail, classical hora variants, endpoints and overlap hierarchy. No window code or table becomes activity approval merely by existing.
-7. Keep regional profiles as incomplete modern calendar options, not complete North/South/Gujarati/Marathi ceremonial law. No original-authority quotation is independently verified merely by appearing in NS/DS/MC commentary.
-8. Preserve the exact15 criteria audit. Criteria9/13 are improved engineering guarantees; partial ideals2/4/5/6/8/10/14/15 remain gaps. No source fix or owner astrology question is inferred from an audit ideal.
-9. Review quotation/e-text/translation licences before any MIT distribution. Local snapshots and cited assertions are not automatically MIT. Nothing was pushed or published here.
-10. Pass three is concurrent. Use this exact frozen manifest fingerprint and `observed_source_changes.json`; reconciliation of later files is a new revision, not an implicit reread. Shared inputs were never overwritten.
-
-### Exact output paths and reproducibility
-
-Directory: `/workspace/research/muhurta_activity_rules/architecture/`.
-
-Core outputs: SPEC.md, schema.json, normalized_corpus.json, coverage.json, profiles.json, window_profiles.json, input_fields.json, variants.json, config.json, decision_table.json, DECISION_TABLE.md, RULE_APPENDIX.md, PRIORITY_COVERAGE.md, direction_diagnostics.json, criteria_audit.json, CRITERIA_AUDIT.md, fixtures.json, example_input.json, example_output.json, manifest.json, observed_source_changes.json, validation_report.json, TEST_REPORT.md, PASS2_ARCHITECTURE_CHANGELOG.md, ENVIRONMENT.md, requirements.txt, validate.py and frozen_pass2/.
-
-Reproducible actual invocation:
-
-`/workspace/.venv-muhurta-schema/bin/python /workspace/research/muhurta_activity_rules/architecture/validate.py`
-
-Actual environment: Python3.13.5, jsonschema4.26.0; pinned transitive dependencies and independent-venv recreation commands are in requirements.txt / ENVIRONMENT.md. System python3 is not assumed to have jsonschema. The helper never imports/runs research generators or evaluates arbitrary source expression strings. Re-running updates only local validation/example/drift reports against the same frozen corpus.
+Reproducible validation: `/workspace/.venv-muhurta-schema/bin/python /workspace/research/muhurta_activity_rules/architecture/validate.py`. ENVIRONMENT.md/requirements.txt pin Python3.13.5/jsonschema4.26.0 and dependencies; system python3 need not have jsonschema. All current outputs reside in architecture/, including schema.json, normalized_corpus.json, coverage/profiles/window/input/variants/config, edition_registry.json, decision tables, full evidence appendix, blockers, fixtures, reports, manifest and observed_source_changes.json. Read drift report for actual changed/added/missing paths; only frozen_pass3 informs models. No shared research input, repository or external message/publication changed.

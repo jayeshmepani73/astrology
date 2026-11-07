@@ -1,6 +1,6 @@
-# Terminal architecture paths 2.0.0
+# Terminal paths — pass3
 
-Terminal identity is the pair (status, reason[0].id), where reason[0].id = entity_id + terminal_path. Shared status vocabulary is not claimed unique by itself. Source-set membership is predicate data, not a dispatch table of religious verdicts.
+All32 paths retained; terminal identity=(status, entity_id+terminal_path), with cited raw edition/authority and ordered child reasons. Generic paths serve many records without pretending different religious precedence.
 
 | Path | Status | Condition |
 |---|---|---|
@@ -36,5 +36,3 @@ Terminal identity is the pair (status, reason[0].id), where reason[0].id = entit
 | T30_MODES_IDENTICAL | UNCHANGED | Domain effects same; does not mean no cancellations exist. |
 | T31_MODES_DIFFERENT | DIFFERENT | Exact evidenced exception edges changed local effects. |
 | T32_ARITHMETIC_ONLY | COMPUTED | Exact numeric result, source tithi semantics not inferred. |
-
-Aggregation and three-state ANY/ALL semantics are specified in SPEC.md; all record paths retain rejection/missing/scope reasons.

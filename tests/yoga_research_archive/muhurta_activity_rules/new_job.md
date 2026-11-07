@@ -1,96 +1,115 @@
 # Entering service / new job
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
-
 Classical seva is joining service under a master, not every modern employment contract.
 
-## Source-indexed evidence
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+## Evidence records
 
-### NEW_JOB-001 — nakshatra [P]
+### NEW_JOB-001
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Kshipra or Anuradha.
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे”
+- supersedes: NEW_JOB-001@pass2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
 
-Interp. Kshipra or Anuradha.
+### NEW_JOB-002
+- Factor: `vara`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Wed/Fri/Sun/Thu. Benefic lagna; Sun or Mars11; master-servant yoni and sign-lord friendship.
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: NEW_JOB-002@pass2
+- split_children: ['NEW_JOB-002-P3C01', 'NEW_JOB-002-P3C02', 'NEW_JOB-002-P3C03', 'NEW_JOB-002-P3C04']
 
-Source: [MC 2.26](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### NEW_JOB-003
+- Factor: `panchaka`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
+- Citation: Raman MuhurthaIII printed21/PDF26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/in.ernet.dli.2015.128092
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### NEW_JOB-002-P3C01
+- Factor: `vara`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Wed/Fri/Sun/Thu for beginning service.
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: NEW_JOB-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-VQ: “क्षिप्रे मैत्रे वित्सितार्केज्यवारे”
+### NEW_JOB-002-P3C02
+- Factor: `lagna`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Benefic lagna.
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: NEW_JOB-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `NEW_JOB-001@pass1` (ID retained).
+### NEW_JOB-002-P3C03
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sun or Mars in house 11 (disjunction retained).
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: NEW_JOB-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### NEW_JOB-002 — vara [P]
+### NEW_JOB-002-P3C04
+- Factor: `other_doshas`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Master/servant yoni and sign-lord friendship; historical service scope retained.
+- Citation: MC 2.26
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: NEW_JOB-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Wed/Fri/Sun/Thu. Benefic lagna; Sun or Mars11; master-servant yoni and sign-lord friendship.
+### NEW_JOB-004
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Beginning royal service: Hasta/Chitra, Anuradha, Revati/Ashvini, Mrigashira, Pushya; modern employment generalization is not asserted.
+- Citation: Muhurta Ganapati 11.70
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
+- [VQ] “हस्तद्वयेऽनुराधायां”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Source: [MC 2.26](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### NEW_JOB-005
+- Factor: `vara`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] For that royal-service stage: Wed/Thu/Fri/Sun.
+- Citation: Muhurta Ganapati 11.70
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
+- [VQ] “बुधे गुरौ शुक्रे”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-Supersedes: `NEW_JOB-002@pass1` (ID retained).
-
-### NEW_JOB-003 — panchaka [T]
-
-Interp. Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
-
-Source: [Raman MuhurthaIII printed21/PDF26](https://archive.org/details/in.ernet.dli.2015.128092).
-
-`source_class=jyotisha`; `text_type=modern_compilation`; `change_status=new`; `record_type=atomic_condition`.
-
-PDF scan page(s): 26. Edition/locator metadata in rules.json.
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|A|
-|nakshatra|A|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|U|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|A|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, paksha, tara_bala, chandra_bala, yoga, karana, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, ritual_location, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

@@ -1,0 +1,62 @@
+{
+  "profiles": [
+    {
+      "id": "REGION-001",
+      "region": "North",
+      "calendar_mode_as_documented": "purnimanta_option",
+      "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
+      "source_class": "custom",
+      "text_type": "modern_calendar_option_note",
+      "quote_kind": "Interp.",
+      "change_status": "new",
+      "revision": "pass2",
+      "note": "Drik FAQ names North states; no universal North ceremonial blackout profile.",
+      "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
+      "activity_variant_refs": []
+    },
+    {
+      "id": "REGION-002",
+      "region": "South",
+      "calendar_mode_as_documented": "amanta_option_in_selected_states",
+      "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
+      "source_class": "custom",
+      "text_type": "modern_calendar_option_note",
+      "quote_kind": "Interp.",
+      "change_status": "new",
+      "revision": "pass2",
+      "note": "Drik names Andhra/Karnataka etc; Tamil solar/custom profile not inferred.",
+      "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
+      "activity_variant_refs": [
+        "VIVAH-010"
+      ]
+    },
+    {
+      "id": "REGION-003",
+      "region": "Gujarati",
+      "calendar_mode_as_documented": "amanta_option",
+      "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
+      "source_class": "custom",
+      "text_type": "modern_calendar_option_note",
+      "quote_kind": "Interp.",
+      "change_status": "new",
+      "revision": "pass2",
+      "note": "Gujarat option is not every ancient Gurjara/Saurashtra rule.",
+      "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
+      "activity_variant_refs": []
+    },
+    {
+      "id": "REGION-004",
+      "region": "Marathi",
+      "calendar_mode_as_documented": "amanta_option",
+      "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
+      "source_class": "custom",
+      "text_type": "modern_calendar_option_note",
+      "quote_kind": "Interp.",
+      "change_status": "new",
+      "revision": "pass2",
+      "note": "Maharashtra option; no claim Maharashtra is Purnimanta.",
+      "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
+      "activity_variant_refs": []
+    }
+  ]
+}

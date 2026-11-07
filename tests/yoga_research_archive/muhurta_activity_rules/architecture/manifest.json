@@ -1,11 +1,11 @@
 {
   "kind": "manifest",
-  "version": "2.0.0",
-  "frozen_manifest": "frozen_pass2/FROZEN_MANIFEST.json",
-  "frozen_manifest_sha256": "56f9cf2ef7444c88776bd9f3e86b7318c818cf67a59610aeacfc5df32186bdd3",
-  "frozen_at_ist": "2026-11-07T08:39:45.110600",
-  "reported_revision": "7ee68bd",
+  "version": "3.0.0",
+  "frozen_manifest": "frozen_pass3/FROZEN_MANIFEST.json",
+  "frozen_manifest_sha256": "335c466d7a341ee8b67120807e256868807c31f6aae981bf8e025f9a1955ef1c",
+  "frozen_at_ist": "2026-11-07T09:08:50.410507",
+  "reported_revision": "bd0354c",
   "revision_independently_verified": false,
-  "backup": "../architecture_pass1_backup_20261107/",
-  "generator_policy": "Inspected frozen pass2_windows.py and finalize_pass2.py. Neither generator was run: hardcoded shared paths and imports have side effects. Frozen JSON outputs used; formula strings never eval-executed. No regeneration needed."
+  "backup": "../architecture_pass2_backup_20261107_0908/",
+  "generator_policy": "Frozen actual pass3 outputs used. PASS3_REPORT, atomicity/source editions/conflicts/changes and actual clauses inspected. No research generator run; pass2 definitions reused only where frozen window outputs support them."
 }

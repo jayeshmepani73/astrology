@@ -1,74 +1,82 @@
 # Cradling / dolarohana
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### CRADLING-001
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.
+- Citation: MC 5.14–15
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: CRADLING-001@pass2
+- split_children: ['CRADLING-001-P3C01', 'CRADLING-001-P3C02', 'CRADLING-001-P3C03']
 
-### CRADLING-001 — masa [P]
+### CRADLING-001-P3C01
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Cradle day alternatives 12/16/6/10 in this witness; retain against Ganapati’s differing 18/12/16/10/32.
+- Citation: MC 5.14–15
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: CRADLING-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.
+### CRADLING-001-P3C02
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Mridu/laghu/dhruva cradle stars.
+- Citation: MC 5.14–15
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: CRADLING-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [MC 5.14–15](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### CRADLING-001-P3C03
+- Factor: `scope`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Solar-star cradle chakra is separate, not decoded in this parent.
+- Citation: MC 5.14–15
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: CRADLING-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### CRADLING-002
+- Factor: `event_relative_day`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Cradle day alternatives 18/12/16/10/32 from birth, numeric glosses printed in typed witness.
+- Citation: Muhurta Ganapati 14.52
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
+- [VQ] “धृत्य १८ र्क १२”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `CRADLING-001@pass1` (ID retained).
+### CRADLING-003
+- Factor: `other_doshas`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Solar-star cradle count: first5 good, next15 bad, remaining7 good; Sun-star inclusive counting is interpretation requiring implementation guard.
+- Citation: Muhurta Ganapati 14.53
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
+- [VQ] “ततः पंचदशस्व १५”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|U|
-|nakshatra|U|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|A|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, time_of_day.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

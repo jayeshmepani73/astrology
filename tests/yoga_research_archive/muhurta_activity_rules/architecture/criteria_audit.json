@@ -1,6 +1,6 @@
 {
   "kind": "criteria_audit",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "criteria": [
     {
       "id": 1,
@@ -27,8 +27,8 @@
       "id": 4,
       "criterion_verbatim": "Name thresholds/arithmetic no magic numbers.",
       "audit_result": "PARTIAL_EXTRACT_GAP",
-      "locations": "SPEC 0 transport constants; 3.3 sourced categorical boundaries; 3.5 named arithmetic constants/formulas.",
-      "gap_or_scope": "Categorical sourced constants and engineering numeric limits are named. Religious clock/month/strength thresholds and formulas remain UNKNOWN; quoted quantities are preserved, not executable magic-number defaults."
+      "locations": "SPEC3.3 named sourced threshold and window constants; GT node.threshold; input_fields/schema exact transport.",
+      "gap_or_scope": "Named engineering/source constants include the strict >6 pregnancy threshold; unspecified source counting, orbs, strength thresholds and index semantics stay UNKNOWN."
     },
     {
       "id": 5,
@@ -42,7 +42,7 @@
       "criterion_verbatim": "Per check open/closed/half-open endpoints; flag mixed boundaries.",
       "audit_result": "PARTIAL_EXTRACT_GAP",
       "locations": "SPEC 3.3 boundary table and 3.5 endpoint classifier; window_profiles.json source_endpoint_policy.",
-      "gap_or_scope": "All 17 source endpoint policies remain UNKNOWN; exact bounds computed separately. Optional half-open flag is explicitly T3 only. No religious boundary repaired."
+      "gap_or_scope": "All 18 source endpoint policies remain UNKNOWN; exact bounds computed separately. Optional half-open flag is explicitly T3 only. No religious boundary repaired."
     },
     {
       "id": 7,
@@ -69,8 +69,8 @@
       "id": 10,
       "criterion_verbatim": "Branch by differing category/tier/jurisdiction/tradition.",
       "audit_result": "PARTIAL_EXTRACT_GAP",
-      "locations": "SPEC 2 source classes/statuses; 3.1 variant masks and 3.2 applicability; variants.json 32 groups; unresolved geography retained.",
-      "gap_or_scope": "Selection distinguishes profiles/options and O/W eligibility. Ancient-region mapping, many categories and tradition-specific applicability are unresolved; full jurisdiction branches are not supplied. Tiers remain provenance, not invented precedence."
+      "locations": "SPEC0/2 provenance policy;3.1 variant masks; PRIORITY_BLOCKERS;43 selectable variant groups; raw source_class and shaiva_agama text_type preserved.",
+      "gap_or_scope": "Selection distinguishes profiles/options; source status/class/tier remain provenance, not automatic execution eligibility. Ancient-region mapping, many categories and tradition-specific applicability are unresolved; full jurisdiction branches are not supplied. Tiers remain provenance, not invented precedence."
     },
     {
       "id": 11,
@@ -104,8 +104,8 @@
       "id": 15,
       "criterion_verbatim": "Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets.",
       "audit_result": "PARTIAL_EXTRACT_GAP",
-      "locations": "SPEC 6 hand traces; fixtures.json numeric/predicate/exception/aggregation/boundary tests; TEST_REPORT.md actual results.",
-      "gap_or_scope": "Actual categorical/predicate/edge/aggregation/window rational endpoint and barely-inside/outside tests; unresolved religious boundary meanings and Dart runtime remain gaps."
+      "locations": "SPEC6 hand traces; fixtures.json and TEST_REPORT.md; all32 terminal paths; every modeled rule has a satisfying-witness consistency fixture.",
+      "gap_or_scope": "Actual boundary/malformed/zero/negative/empty, exception trigger states and edition/window gates are tested. Source-undefined religious boundaries cannot receive invented barely-pass/fail outcomes. Model-witness tests are not independent philology."
     }
   ],
   "all_criteria_satisfied": false,

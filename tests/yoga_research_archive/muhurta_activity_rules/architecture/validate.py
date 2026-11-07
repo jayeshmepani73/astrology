@@ -1,5 +1,5 @@
-"""Pass-two local artifact/fixture validator, not a production astrology engine.
-Inputs only frozen_pass2 plus versioned declarative artifacts. Formula strings never eval.
+"""Pass-three local artifact/fixture validator, not a production astrology engine.
+Inputs only frozen_pass3 plus versioned declarative artifacts. Formula strings never eval.
 Run with the exact interpreter documented in ENVIRONMENT.md. Writes reports/examples only.
 """
 from pathlib import Path
@@ -7,7 +7,7 @@ from fractions import Fraction
 from importlib.metadata import version
 import sys,json,re,hashlib,collections,copy
 import jsonschema
-P=Path(__file__).resolve().parent;S=P/'frozen_pass2';V='2.0.0'
+P=Path(__file__).resolve().parent;S=P/'frozen_pass3';V='3.0.0'
 def load(n):return json.loads((P/n).read_text())
 C=load('normalized_corpus.json');R={r['id']:r for r in C['active_rules']};B={r['id']:r for r in C['source_bundles']};A={a['id']:a for a in C['activities']};W={w['id']:w for w in load('window_profiles.json')['profiles']};CFG=load('config.json');GROUPS=load('variants.json')['groups'];SCHEMA=load('schema.json')
 SAFE=9007199254740991
@@ -54,7 +54,9 @@ def validate_facts(facts):
         if typ=='boolean' and type(value) is not bool:errors.append(key+': boolean required');continue
         if typ=='string' and type(value) is not str:errors.append(key+': string required');continue
         if typ=='exact':
-            try:rational(value)
+            try:
+                q=rational(value)
+                if 'minimum' in spec and q<spec['minimum']:errors.append(key+': below '+str(spec['minimum']))
             except (ValueError,KeyError,TypeError):errors.append(key+': exact quantity required')
             continue
         if 'minimum' in spec and value<spec['minimum']:errors.append(key+': below '+str(spec['minimum']))
@@ -63,16 +65,21 @@ def validate_facts(facts):
         if typ=='string' and not value:errors.append(key+': empty known string')
     return errors
 
+EDITION_REGISTRY=load('edition_registry.json')['witnesses']
+EDITION_BY_RULE={rid:w['id'] for w in EDITION_REGISTRY for rid in w['record_ids']}
+def source_identity(raw,rid):
+    return {'edition':raw.get('edition','UNSPECIFIED'),'source_witness_id':raw.get('source_witness_id','UNSPECIFIED'),'text_type':raw.get('text_type','UNSPECIFIED'),'verification_claim':str(raw.get('verification_scope',raw.get('verification_method',raw.get('verification','source status only')))),'edition_registry_id':EDITION_BY_RULE.get(rid)}
+
 def provenance(ids):
     out=[]
     for rid in dict.fromkeys(ids):
         r=R.get(rid) or B.get(rid)
         if r:
-            out.append({'rule_id':rid,'citation':r['raw']['citation'],'url':r['raw']['url'],'source_pointer':'frozen_pass2/rules.json#'+r['source_pointer'],'source_class':r['source_class'],'supplied_status':r['source_status_claim'],'independently_primary_verified':False,'tier':'T2'})
+            out.append({'rule_id':rid,'citation':r['raw']['citation'],'url':r['raw']['url'],'source_pointer':'frozen_pass3/rules.json#'+r['source_pointer'],'source_class':r['source_class'],'supplied_status':r['source_status_claim'],'independently_primary_verified':False,'tier':'T2',**source_identity(r['raw'],rid)})
     for wid in dict.fromkeys(ids):
         if wid in W:
             w=W[wid]['raw'];i=int(wid.split('-')[1])-1
-            out.append({'rule_id':wid,'citation':w['citation'],'url':w['url'],'source_pointer':'frozen_pass2/window_algorithms.json#/records/'+str(i),'source_class':w['source_class'],'supplied_status':w['verification'],'independently_primary_verified':False,'tier':'T2'})
+            out.append({'rule_id':wid,'citation':w['citation'],'url':w['url'],'source_pointer':'frozen_pass3/window_algorithms.json#/records/'+str(i),'source_class':w['source_class'],'supplied_status':w['verification'],'independently_primary_verified':False,'tier':'T2',**source_identity(w,wid)})
     return out
 
 def result(entity,path,status,scope='SOURCE_CLAUSE_ONLY',source_ids=(),message='',known=False,active=False,unknowns=None,values=None,children=None,applied=None,pending=None):
@@ -90,6 +97,10 @@ def predicate(node,facts,node_path='root'):
         if f not in facts:return None,[node_path+': NOT_PROVIDED '+f]
         if facts[f] is None:return None,[node_path+': UNKNOWN '+f]
         return any(strict_equal(facts[f],x) for x in node['values']),[]
+    if node['op']=='GT':
+        f=node['field']
+        if f not in facts or facts[f] is None:return None,[node_path+': unknown '+f]
+        return rational(facts[f])>rational(node['threshold']),[]
     if node['op']=='EQ_FIELDS':
         fs=[node['left'],node['right']];missing=[node_path+': unknown '+f for f in fs if f not in facts or facts[f] is None]
         return (None,missing) if missing else (strict_equal(facts[fs[0]],facts[fs[1]]),[])
@@ -110,10 +121,13 @@ def selected(rid,cfg):
     return True
 
 def validate_config(cfg):
+    if not isinstance(cfg,dict):return ['Config must be object']
     errors=[]
     try:jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/config'}).validate(cfg)
     except jsonschema.ValidationError as ex:errors.append('Config schema: '+ex.message)
-    for k,v in cfg.get('tradition_selection',{}).items():
+    choices=cfg.get('tradition_selection',{})
+    if not isinstance(choices,dict):choices={}
+    for k,v in choices.items():
         gs=[g for g in GROUPS if g['id']==k]
         if not gs or v not in ['ALL_UNRESOLVED']+[o['id'] for o in gs[0]['options']]:errors.append('Unknown tradition option '+k+':'+v)
     for rid in cfg.get('disabled_rule_ids',[]):
@@ -121,28 +135,29 @@ def validate_config(cfg):
     return errors
 
 def eval_rule(rid,facts,mode='WITH_CANCELLATIONS',cfg=None):
-    cfg=cfg or CFG
+    cfg=CFG if cfg is None else cfg
     errors=validate_facts(facts)+validate_config(cfg)
     if mode not in ['WITH_CANCELLATIONS','WITHOUT_CANCELLATIONS']:errors.append('Unknown mode')
     if rid not in R and rid not in B:errors.append('Unknown rule ID')
     if errors:return result(rid,'T01_INVALID_INPUT','INVALID_INPUT',unknowns=errors)
     if rid in B:return result(rid,'T02_BUNDLE_EXCLUDED','NOT_SELECTED',source_ids=[rid],message='Provenance bundle excluded from active predicates/counts.')
     r=R[rid]
-    if not selected(rid,cfg):return result(rid,'T03_RULE_DISABLED','NOT_SELECTED',source_ids=[rid],message='Explicit optional/source selection; not a religious rejection.')
+    cited_ids=[rid]+r.get('supporting_rule_ids',[])
+    if not selected(rid,cfg):return result(rid,'T03_RULE_DISABLED','NOT_SELECTED',source_ids=cited_ids,message='Explicit optional/source selection; not a religious rejection.')
     if r['applicability']:
         applies,scope_diags=predicate(r['applicability'],facts)
-        if applies is None:return result(rid,'T04_SCOPE_UNKNOWN','UNKNOWN',source_ids=[rid],unknowns=scope_diags)
-        if applies is False:return result(rid,'T05_OUTSIDE_SCOPE','NOT_APPLICABLE',source_ids=[rid])
-    if r['predicate'] is None:return result(rid,'T06_UNFORMALIZED','UNKNOWN',source_ids=[rid],unknowns=r['limitations'])
+        if applies is None:return result(rid,'T04_SCOPE_UNKNOWN','UNKNOWN',source_ids=cited_ids,unknowns=scope_diags)
+        if applies is False:return result(rid,'T05_OUTSIDE_SCOPE','NOT_APPLICABLE',source_ids=cited_ids)
+    if r['predicate'] is None:return result(rid,'T06_UNFORMALIZED','UNKNOWN',source_ids=cited_ids,unknowns=r['limitations'])
     truth,diags=predicate(r['predicate'],facts)
-    if truth is None:return result(rid,'T07_PREDICATE_UNKNOWN','UNKNOWN',source_ids=[rid],unknowns=diags+r['limitations'])
+    if truth is None:return result(rid,'T07_PREDICATE_UNKNOWN','UNKNOWN',source_ids=cited_ids,unknowns=diags+r['limitations'])
     effect=r['effect'];known=truth is True and effect=='FORBID'
     if truth is True:
         path,status={'FORBID':('T08_FORBID_MATCH','FORBID'),'ALLOW':('T09_ALLOW_MATCH','ALLOW'),'REQUIRE':('T10_REQUIRE_MATCH','SATISFIED'),'RECOMMEND':('T11_RECOMMEND_MATCH','RECOMMENDED'),'ORDINARY':('T12_ORDINARY_MATCH','ORDINARY'),'DISFAVOUR':('T13_DISFAVOUR_MATCH','DISFAVOURED'),'EXEMPTION_DECLARATION':('T14_EXEMPTION_DECLARED','EXEMPTION_DECLARED')}[effect]
         if effect=='ALLOW' and not cfg['optional_flags']['enable_profile_local_permissions']:path,status='T03_RULE_DISABLED','NOT_SELECTED'
     elif effect=='FORBID':path,status='T15_FORBID_MISS','PASS'
     else:path,status='T16_POSITIVE_MISS','UNKNOWN'
-    base=result(rid,path,status,source_ids=[rid],known=known,active=known,unknowns=diags,values={'predicate_truth':truth,'source_effect':effect,'parent_id':r['parent_id'],'mode':mode,'source_limitations':r['limitations']})
+    base=result(rid,path,status,source_ids=cited_ids,known=known,active=known,unknowns=diags,values={'predicate_truth':truth,'source_effect':effect,'parent_id':r['parent_id'],'mode':mode,'source_limitations':r['limitations']})
     relevant=[e for e in C['exception_edges'] if e['target_rule_id']==rid]
     applied=[];pending=[];edge_children=[]
     for edge in relevant:
@@ -154,9 +169,9 @@ def eval_rule(rid,facts,mode='WITH_CANCELLATIONS',cfg=None):
             applied.append(edge['id']);edge_children.append(result(edge['id'],'T19_EXACT_TARGET_CANCELLED','CANCELLED',source_ids=[edge['source_rule_id']],message=edge['scope']))
         elif trigger is None and known:
             pending.append(edge['id']);edge_children.append(result(edge['id'],'T18_EXCEPTION_PENDING','UNKNOWN',source_ids=[edge['source_rule_id']],unknowns=ed))
-    if applied:return result(rid,'T19_EXACT_TARGET_CANCELLED','CANCELLED',source_ids=[rid],known=known,active=False,children=[base]+edge_children,applied=applied)
-    if pending:return result(rid,'T18_EXCEPTION_PENDING','UNKNOWN',source_ids=[rid],known=known,active=known,children=[base]+edge_children,pending=pending)
-    if r['formalization']=='PARTIAL':return result(rid,'T17_PARTIAL_RECORD','UNKNOWN',source_ids=[rid],known=known,active=known,unknowns=r['limitations']+diags,children=[base]+edge_children)
+    if applied:return result(rid,'T19_EXACT_TARGET_CANCELLED','CANCELLED',source_ids=cited_ids,known=known,active=False,children=[base]+edge_children,applied=applied)
+    if pending:return result(rid,'T18_EXCEPTION_PENDING','UNKNOWN',source_ids=cited_ids,known=known,active=known,children=[base]+edge_children,pending=pending)
+    if r['formalization']=='PARTIAL':return result(rid,'T17_PARTIAL_RECORD','UNKNOWN',source_ids=cited_ids,known=known,active=known,unknowns=r['limitations']+diags,children=[base]+edge_children)
     base['reason']+=sum([x['reason'] for x in edge_children],[])
     return base
 
@@ -169,7 +184,7 @@ def eval_profile(pid,facts,mode='WITH_CANCELLATIONS',cfg=None):
     return result(pid,path,s if s not in ['INVALID_INPUT'] else 'INVALID_INPUT',scope='SOURCE_PROFILE_LOCAL',source_ids=profile['rule_ids'],known=child['computed_value']['known_forbid'],active=child['computed_value']['active_forbid'],children=children,applied=child['computed_value']['applied_edge_ids'],pending=child['computed_value']['pending_edge_ids'],message=profile['verdict_scope'])
 
 def eval_activity(aid,facts,mode='WITH_CANCELLATIONS',cfg=None):
-    cfg=cfg or CFG;errors=validate_facts(facts)+validate_config(cfg)
+    cfg=CFG if cfg is None else cfg;errors=validate_facts(facts)+validate_config(cfg)
     if aid not in A:errors.append('Unknown activity')
     if errors:return result(aid,'T01_INVALID_INPUT','INVALID_INPUT',scope='FULL_ACTIVITY',unknowns=errors)
     children=[eval_rule(r,facts,mode,cfg) for r in A[aid]['active_ids']]
@@ -191,10 +206,11 @@ def compare_candidates(left,right):
     return result('CANDIDATES','T29_CANDIDATES_UNRANKED','UNKNOWN',scope='CANDIDATE_COMPARISON',children=[left,right],values={'preferred_candidate':None,'same_status':left['status']==right['status']},message='Both cited candidates retained; no sourced precedence or completeness permits ranking.')
 
 def eval_window(wid,facts,cfg=None):
-    cfg=cfg or CFG;errors=validate_facts(facts)+validate_config(cfg)
+    cfg=CFG if cfg is None else cfg;errors=validate_facts(facts)+validate_config(cfg)
     if wid not in W:errors.append('Unknown window')
     if errors:return result(wid,'T01_INVALID_INPUT','INVALID_INPUT',scope='WINDOW_DEFINITION',unknowns=errors)
     n=int(wid.split('-')[1]);w=W[wid]['raw'];unknown=W[wid]['unresolved'];intervals=[];values={'source_endpoint_policy':'UNKNOWN','source_verification_claim':w['verification'],'independently_primary_verified':False}
+    if wid=='WINDOW-018':return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=['EXPLICIT_NOT_EXECUTABLE_GATE: no offset import, anchor/rollover or missing-digit completion permitted']+unknown,values=values,message='WINDOW-018 cannot execute even if readiness metadata, tags or optional flags elsewhere claim executable.')
     if w['verification']=='modern_secondary' and not cfg['optional_flags']['enable_modern_secondary_windows']:return result(wid,'T03_RULE_DISABLED','NOT_SELECTED',scope='WINDOW_DEFINITION')
     def missing(keys):return [k for k in keys if k not in facts or facts[k] is None]
     needed=[]
@@ -246,7 +262,7 @@ def eval_window(wid,facts,cfg=None):
             for i in indices:interval(anchor+(i-1)*length/15,anchor+i*length/15,part+':'+str(i),'SUPPLIED_INFERRED_INDICES_EXPLICIT_OPT_IN')
     elif n==10:
         weekday=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][WEEKDAYS.index(facts['vara'])]
-        values.update({'weekday_direction':w['weekday_directions'][weekday],'star_direction':w['star_directions'].get(facts['nakshatra.name']),'join':'OR explicitly in pass-two children, not inferred from old parent'})
+        values.update({'weekday_direction':w['weekday_directions'][weekday],'star_direction':w['star_directions'].get(facts['nakshatra.name']),'join':'OR explicitly in pass-three children, not inferred from old parent'})
     elif n==12:values['absolute_moon_direction']=w['sign_directions'][facts['moon.transit_sign']]
     elif n==13:values['bhadra_loka']=next(k for k,signs in w['loka'].items() if facts['moon.transit_sign'] in signs)
     elif n==14:
@@ -280,33 +296,69 @@ def main():
     original=json.loads((S/'rules.json').read_text());rr={r['id']:r for r in C['active_rules']+C['source_bundles']}
     rebuilt={a['id']:{'title':a['title'],'scope':a['scope_raw'],'rules':[rr[r]['raw'] for r in a['original_record_order']]} for a in C['activities']}
     check('exact_roundtrip',rebuilt==original)
-    check('unique_source_ids',len(rr)==462 and len(C['active_rules'])+len(C['source_bundles'])==462)
-    check('bundle_active_disjoint',not(set(R)&set(B)) and len(R)==441 and len(B)==21)
+    check('unique_source_ids',len(rr)==1173 and len(C['active_rules'])+len(C['source_bundles'])==1173)
+    check('bundle_active_disjoint',not(set(R)&set(B)) and len(R)==1050 and len(B)==123)
     parent_children=[child for parent in B.values() for child in parent['raw']['split_children']]
-    check('exact_child_lists',len(parent_children)==82 and len(set(parent_children))==82 and set(parent_children)=={r['id'] for r in R.values() if r['parent_id']})
+    check('exact_child_lists',len(parent_children)==437 and len(set(parent_children))==437 and set(parent_children)=={r['id'] for r in R.values() if r['parent_id']})
     check('parent_child_reverse_links',all(R[c]['parent_id']==pid for pid,b in B.items() for c in b['raw']['split_children']))
     check('source_pointer_reversibility',all(original[r['activity_id']]['rules'][int(r['source_pointer'].split('/')[-1])]==r['raw'] for r in rr.values()))
     check('parent_context_exact',all(r['parent_context']==B[r['parent_id']]['raw'] for r in R.values() if r['parent_id']))
     check('no_active_bundle_predicates',all(r['raw']['record_type']!='source_bundle' for r in R.values()))
-    check('active_type_counts',sum(r['raw']['record_type']=='atomic_condition' for r in R.values())==246 and len(R)==246+195)
+    check('active_type_counts',sum(r['raw']['record_type'] in ['atomic_condition','atomic_condition_evidence'] for r in R.values())==957 and len(R)==957+93)
     check('formalization_partition',len(R)==sum(C['counts'][k] for k in ['complete_clause_models','partial_models','fully_unresolved_active']))
     check('original_baseline_ids_retained',set(json.loads((S/'revisions/pass1_snapshot/rules.json').read_text())[a]['rules'][i]['id'] for a in json.loads((S/'revisions/pass1_snapshot/rules.json').read_text()) for i in range(len(json.loads((S/'revisions/pass1_snapshot/rules.json').read_text())[a]['rules'])))<=set(rr))
     check('source_class_counts',dict(collections.Counter(r['raw']['source_class'] for r in rr.values()))==C['source_class_counts_all'])
     check('no_independent_primary_claim',all(not r['independently_primary_verified'] for r in rr.values()))
-    scan_paths=[path for r in rr.values() for path in r['raw'].get('scan_evidence',[])]
+    scan_paths=[path for r in rr.values() for path in r['raw'].get('scan_evidence',[])]+[r['raw']['scan_image'] for r in rr.values() if isinstance(r['raw'].get('scan_image'),str)]
     check('supplied_scan_links_exist',all((S/path).is_file() for path in scan_paths),str(len(scan_paths))+' record-to-image links; no visual re-verification claim')
-    cv=load('coverage.json');cells=cv['cells'];check('coverage_cartesian',len(cells)==59*46 and len({(x['activity_id'],x['factor']) for x in cells})==59*46)
+    cv=load('coverage.json');cells=cv['cells'];check('coverage_cartesian',len(cells)==59*47 and len({(x['activity_id'],x['factor']) for x in cells})==59*47)
     check('coverage_exact_active_links',all(set(x['active_rule_ids'])=={r['id'] for r in R.values() if r['activity_id']==x['activity_id'] and r['raw']['factor']==x['factor']} for x in cells))
     check('no_bundle_active_cell_links',all(not(set(x['active_rule_ids'])&set(B)) for x in cells))
-    check('chhathi_and_contracts_counts',cv['chhathi_source_record_count']==12 and cv['contracts_source_record_count']==21)
-    check('all_17_window_raw_payloads_retained',[w['raw'] for w in W.values()]==json.loads((S/'window_algorithms.json').read_text())['records'])
+    check('chhathi_and_contracts_counts',cv['chhathi_source_record_count']==17 and cv['contracts_source_record_count']==len(original['contracts']['rules']))
+    check('all_18_window_raw_payloads_retained',[w['raw'] for w in W.values()]==json.loads((S/'window_algorithms.json').read_text())['records'])
+    check('window018_always_gated',eval_window('WINDOW-018',{'star.start':0,'star.end':60,'nakshatra.name':'Ashvini','time.unit':'minute'})['status']=='UNKNOWN')
+    saved_readiness=W['WINDOW-018']['model_readiness'];W['WINDOW-018']['model_readiness']='BOUNDS_EXACT_ENDPOINTS_UNKNOWN'
+    check('window018_gated_despite_mislabel',eval_window('WINDOW-018',{'star.start':0,'star.end':60,'nakshatra.name':'Ashvini','time.unit':'minute'})['computed_value']['values'].get('intervals') is None)
+    W['WINDOW-018']['model_readiness']=saved_readiness
+    saved_execution=W['WINDOW-018']['raw']['execution_status'];W['WINDOW-018']['raw']['execution_status']='executable'
+    check('window018_gated_despite_raw_status',eval_window('WINDOW-018',{})['status']=='UNKNOWN')
+    W['WINDOW-018']['raw']['execution_status']=saved_execution
+    registry_ids=[rid for w in EDITION_REGISTRY for rid in w['record_ids']]
+    check('edition_registry_exact_partition',len(registry_ids)==len(set(registry_ids))==1173 and set(registry_ids)==set(rr))
+    check('edition_registry_matches_raw',all(all(rr[rid]['raw'].get(k)==w[k] for k in ['source_work','edition','url','text_type','source_class']) for w in EDITION_REGISTRY for rid in w['record_ids']))
+    ganapati=[r for r in rr.values() if r['raw'].get('source_work')=='Muhurta Ganapati']
+    check('ganapati_editions_separate',all((r['raw']['source_witness_id']=='ganapati_1885_scan' and '1885' in r['raw']['edition'] and 'archive.org' in r['raw']['url']) or (r['raw']['source_witness_id']=='ganapati_1910_typed_claimed' and '1910' in r['raw']['edition'] and 'vedicpupil.in' in r['raw']['url']) for r in ganapati) and not ({EDITION_BY_RULE[r['id']] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1885_scan'} & {EDITION_BY_RULE[r['id']] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1910_typed_claimed'}))
+    check('kamika_text_type_preserved',all(r['raw']['text_type']=='shaiva_agama' for r in rr.values() if r['raw']['source_work'].startswith('Kamika')))
+    raw_validator=jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/raw'})
+    kamika=copy.deepcopy(next(r['raw'] for r in rr.values() if r['raw']['source_work'].startswith('Kamika')));kamika['text_type']='dharmasastra_smriti'
+    check('schema_rejects_kamika_retyping',bool(list(raw_validator.iter_errors(kamika))))
+    typed=copy.deepcopy(next(r['raw'] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1910_typed_claimed'));typed['source_witness_id']='ganapati_1885_scan'
+    check('schema_rejects_cross_edition_laundering',bool(list(raw_validator.iter_errors(typed))))
+
+    check('all_bundles_evaluation_excluded',all(eval_rule(rid,{})['status']=='NOT_SELECTED' for rid in B))
+    check('supporting_definition_ids_valid',all(all(sid in R for sid in r.get('supporting_rule_ids',[])) for r in R.values()))
+    old_raw=json.loads((P.parent/'architecture_pass2_backup_20261107_0908/frozen_pass2/rules.json').read_text());old_by_id={r['id']:r for a in old_raw.values()for r in a['rules']}
+    check('pass3_delta_462_ids_retained',set(old_by_id)<=set(rr) and len(set(rr)-set(old_by_id))==711)
+    check('pass3_changed_records_actual',sum(old_by_id[rid]!=rr[rid]['raw'] for rid in old_by_id)==192)
+    change_events=json.loads((S/'changes.json').read_text())['pass3']['record_changes']
+    check('pass3_change_event_count',len(change_events)==903)
+    event_ids=[e['id'] for e in change_events];actual_changed={rid for rid in old_by_id if old_by_id[rid]!=rr[rid]['raw']}| (set(rr)-set(old_by_id))
+    check('pass3_exact_event_id_coverage',len(event_ids)==len(set(event_ids)) and set(event_ids)==actual_changed)
+    check('pass3_field_change_payloads_match',all(all(delta['after']==rr[e['id']]['raw'].get(field) and delta['before']==old_by_id.get(e['id'],{}).get(field) for field,delta in e['field_changes'].items()) for e in change_events))
+    bl=load('PRIORITY_BLOCKERS.json');inv=bl['activities'];blocker_ids={b['id'] for b in bl['blockers']}
+    check('priority_blockers_exact_47_factors',len(inv)==8 and all(len(a['factors'])==47 and {x['factor'] for x in a['factors']}==set(cv['factors']) and all(x['blocker_id'] in blocker_ids for x in a['factors']) for a in inv))
+    check('priority_blockers_each_active_record',set(rid for b in bl['blockers'] if b['level']=='RECORD_COMPLETION' for rid in b['record_ids'])=={rid for rid,r in R.items() if r['activity_id'] in cv['priority_activities']})
+    check('blocker_crosslinks_citations',len(blocker_ids)==len(bl['blockers']) and all(rid in R for b in bl['blockers'] for rid in b['record_ids']) and all(cit['citation']==R[cit['rule_id']]['raw']['citation'] for b in bl['blockers']for cit in b['citations']))
+    check('no_full_activity_certificate_invented',all(not a['full_activity_complete'] and a['completeness_certificate'] is None for a in inv))
+    check('blocker_counts_exact',len(bl['blockers'])==610 and sum(x['classification']=='RESEARCH_EVIDENCE_MISSING' for x in bl['blockers'])==599 and sum(x['classification']=='IMPLEMENTATION_MISSING' for x in bl['blockers'])==11)
+
     check('edge_targets_active',all(e['source_rule_id'] in R and e['target_rule_id'] in R for e in C['exception_edges']))
     check('optional_flags_boolean',all(type(x) is bool for x in CFG['optional_flags'].values()))
     check('edge_flags_exist',all(e['optional_flag'] in CFG['optional_flags'] for e in C['exception_edges']))
     check('variant_refs_not_bundles',all(r in R for g in GROUPS for o in g['options'] for r in o['active_rule_ids']))
     profile_rules=[rid for profile in PROFILES.values() for rid in profile['rule_ids']]
-    check('profile_complete_clause_exact_links',len(profile_rules)==len(set(profile_rules))==53 and set(profile_rules)=={r['id'] for r in R.values() if r['formalization']=='COMPLETE_CLAUSE'} and all(R[rid]['activity_id']==profile['activity_id'] and not profile['full_activity_complete'] for profile in PROFILES.values() for rid in profile['rule_ids']))
-    check('all_factors_in_coverage',len(cv['factors'])==46 and {cell['factor'] for cell in cells}==set(cv['factors']))
+    check('profile_complete_clause_exact_links',len(profile_rules)==len(set(profile_rules))==112 and set(profile_rules)=={r['id'] for r in R.values() if r['formalization']=='COMPLETE_CLAUSE'} and all(R[rid]['activity_id']==profile['activity_id'] and not profile['full_activity_complete'] for profile in PROFILES.values() for rid in profile['rule_ids']))
+    check('all_factors_in_coverage',len(cv['factors'])==47 and {cell['factor'] for cell in cells}==set(cv['factors']))
     manifest=json.loads((S/'FROZEN_MANIFEST.json').read_text());check('frozen_hashes',all(hashlib.sha256((S/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in manifest['files']))
     check('manifest_self_hash',hashlib.sha256((S/'FROZEN_MANIFEST.json').read_bytes()).hexdigest()==load('manifest.json')['frozen_manifest_sha256'])
     fixture_results=[];outputs=[]
@@ -316,7 +368,8 @@ def main():
         for k,v in t.get('selection_overrides',{}).items():cfg['tradition_selection'][k]=v
         cfg['disabled_rule_ids']=t.get('disabled_rule_ids',[])
         level=t['level'];facts=t.get('facts',{});mode=t.get('mode','WITH_CANCELLATIONS')
-        if level=='rule':out=eval_rule(t['target'],facts,mode,cfg)
+        if level=='config_rule':out=eval_rule(t['target'],facts,mode,t['raw_config'])
+        elif level=='rule':out=eval_rule(t['target'],facts,mode,cfg)
         elif level=='profile':out=eval_profile(t['target'],facts,mode,cfg)
         elif level=='activity':out=eval_activity(t['target'],facts,mode,cfg)
         elif level=='window':out=eval_window(t['target'],facts,cfg)
@@ -353,6 +406,8 @@ def main():
     covered_paths={x['computed_value']['terminal_path'] for out in outputs for x in all_results(out)}
     check('terminal_path_fixture_coverage',covered_paths==set(terminal_statuses),'Covered '+str(len(covered_paths))+'/'+str(len(terminal_statuses))+' terminal paths; uncovered='+str(sorted(set(terminal_statuses)-covered_paths)))
     check('all_59_full_activity_unknown',all(eval_activity(a,{},'WITH_CANCELLATIONS')['status']=='UNKNOWN' for a in A))
+    check('model_witness_fixture_coverage',set(t['target'] for t in load('fixtures.json')['tests'] if t['id'].startswith('model_witness_'))=={rid for rid,r in R.items() if r['predicate'] is not None})
+    check('full_and_local_classifier_counts',C['counts']['full_activity_classifiers']==0 and C['counts']['universal_full_activity_classifiers']==0 and C['counts']['local_allow_clause_models']==sum(r['effect']=='ALLOW' and r['formalization']=='COMPLETE_CLAUSE' for r in R.values()) and C['counts']['local_forbid_clause_models']==sum(r['effect']=='FORBID' and r['formalization']=='COMPLETE_CLAUSE' for r in R.values()))
     # Frozen-file comparison is diagnostic only: concurrent pass three is not consumed or overwritten.
     live=P.parent;changed=[];missing=[];frozen_paths={x['path'] for x in manifest['files']}
     for x in manifest['files']:
@@ -360,7 +415,7 @@ def main():
         if not f.exists():missing.append(x['path'])
         elif hashlib.sha256(f.read_bytes()).hexdigest()!=x['sha256']:changed.append(x['path'])
     added=[str(f.relative_to(live)) for f in live.rglob('*') if f.is_file() and not any(v.startswith('architecture') for v in f.relative_to(live).parts) and str(f.relative_to(live)) not in frozen_paths]
-    drift={'kind':'source_drift','version':V,'frozen_at_ist':manifest['frozen_at_ist'],'reported_revision':'7ee68bd','revision_independently_verified':False,'changed_live_paths':changed,'missing_live_paths':missing,'added_live_paths':sorted(added),'policy':'All model/fixture evaluation uses frozen_pass2 only. Live differences never imported.'}
+    drift={'kind':'source_drift','version':V,'frozen_at_ist':manifest['frozen_at_ist'],'reported_revision':'bd0354c','revision_independently_verified':False,'changed_live_paths':changed,'missing_live_paths':missing,'added_live_paths':sorted(added),'policy':'All model/fixture evaluation uses frozen_pass3 only. Live differences never imported.'}
     (P/'observed_source_changes.json').write_text(json.dumps(drift,ensure_ascii=False,indent=2)+'\n')
     example={'kind':'example_output','version':V,'examples':{'newentry_modes':compare_modes('GRIHA_PRAVESH_NEW-007-C03',{'lagna.category':'movable','navamsha.sign':'Taurus'}),'travel_modes':compare_modes('TRAVEL-012',{'panchaka.namespace':'Raman_arithmetic_mod9','panchaka.remainder':6,'travel.kind':'ordinary_short_journey','tara_bala.favourable':True}),'chhathi_day7_permission':eval_rule('CHHATHI_SHASHTHI_PUJA-005',{'scope.stage':'neonatal_shashthi','birth.relative_day':7,'custom.selected_relative_day':7}),'travel_full_activity':eval_activity('travel',{'travel.direction':'east','vara':'Monday','nakshatra.name':'Jyeshtha'})}}
     jsonschema.Draft202012Validator(SCHEMA).validate(example);(P/'example_output.json').write_text(json.dumps(example,ensure_ascii=False,indent=2)+'\n')
@@ -369,8 +424,8 @@ def main():
     check('criteria_verbatim_matches_supplied_parent_list',[x['criterion_verbatim'] for x in audit['criteria']]==[x['criterion_verbatim'] for x in old_audit['criteria']])
     check('exact_criteria_in_spec',all(x['criterion_verbatim'] in (P/'SPEC.md').read_text() for x in audit['criteria']))
     counts={**C['counts'],'fixtures':len(fixture_results),'fixtures_passed':sum(x['passed'] for x in fixture_results),'consistency_checks':len(checks),'profile_local_classifiers':len(PROFILES),'window_models_with_execution':sum(w['model_readiness']!='UNRESOLVED' for w in W.values()),'live_changed_files':len(changed),'live_added_files':len(added),'live_missing_files':len(missing)}
-    report={'kind':'validation_report','version':V,'interpreter':sys.executable,'python_version':sys.version.split()[0],'jsonschema_version':version('jsonschema'),'counts':counts,'all_consistency_checks_passed':all(x['passed'] for x in checks),'checks':checks,'fixture_results':fixture_results,'criteria_all_ideals_satisfied':audit['all_criteria_satisfied'],'criteria_remaining_gaps':audit['partial_criterion_ids'],'source_snapshot_drift':drift,'limitations':['Zero independent primary verification this run; supplied source assertions retained.','441 active evidence records are not 441 independently verified atomic rules: 246 are tagged atomic_condition.','No complete 46-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.','Windows are definitions, not executable activity approval merely by code existence.','Exact source endpoints unknown; optional half-open convention is T3 only.']}
+    report={'kind':'validation_report','version':V,'interpreter':sys.executable,'python_version':sys.version.split()[0],'jsonschema_version':version('jsonschema'),'counts':counts,'all_consistency_checks_passed':all(x['passed'] for x in checks),'checks':checks,'fixture_results':fixture_results,'criteria_all_ideals_satisfied':audit['all_criteria_satisfied'],'criteria_remaining_gaps':audit['partial_criterion_ids'],'source_snapshot_drift':drift,'limitations':['Zero independent primary verification this run; supplied source assertions retained.','1050 active records:957 tagged atomic conditions/evidence plus93 other evidence. Tags do not prove semantic completeness.','No complete 47-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.','Windows are definitions, not executable activity approval merely by code existence.','Exact source endpoints unknown; optional half-open convention is T3 only.']}
     jsonschema.Draft202012Validator(SCHEMA).validate(report);(P/'validation_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-    lines=['# Pass-two architecture validation','','Artifact/schema/fixture consistency passed: **'+str(report['all_consistency_checks_passed'])+'**. This is not universal religious completeness or all-criteria certification.','','Counts: `'+json.dumps(counts,sort_keys=True)+'`.','','## Actual checks','']+['- '+('PASS' if x['passed'] else 'FAIL')+' '+x['name']+(': '+x['detail'] if x['detail'] else '') for x in checks]+['','## Exact parent criteria','', 'All ideals satisfied: '+str(audit['all_criteria_satisfied'])+'. Partial/gap IDs: '+str(audit['partial_criterion_ids'])+'. Criteria 9 and 13 addressed at engineering level only.','','## Source drift','',json.dumps({'changed':changed,'added':sorted(added),'missing':missing},indent=2),'','## Limits','']+['- '+x for x in report['limitations']]
+    lines=['# Pass-three architecture validation','','Artifact/schema/fixture consistency passed: **'+str(report['all_consistency_checks_passed'])+'**. This is not universal religious completeness or all-criteria certification.','','Counts: `'+json.dumps(counts,sort_keys=True)+'`.','','## Actual checks','']+['- '+('PASS' if x['passed'] else 'FAIL')+' '+x['name']+(': '+x['detail'] if x['detail'] else '') for x in checks]+['','## Exact parent criteria','', 'All ideals satisfied: '+str(audit['all_criteria_satisfied'])+'. Partial/gap IDs: '+str(audit['partial_criterion_ids'])+'. Criteria 9 and 13 addressed at engineering level only.','','## Source drift','',json.dumps({'changed':changed,'added':sorted(added),'missing':missing},indent=2),'','## Limits','']+['- '+x for x in report['limitations']]
     (P/'TEST_REPORT.md').write_text('\n'.join(lines)+'\n');print(json.dumps({'passed':report['all_consistency_checks_passed'],'counts':counts,'failed_checks':[x for x in checks if not x['passed']],'failed_fixtures':[x for x in fixture_results if not x['passed']]},indent=2));return 0 if report['all_consistency_checks_passed'] else 1
 if __name__=='__main__':raise SystemExit(main())

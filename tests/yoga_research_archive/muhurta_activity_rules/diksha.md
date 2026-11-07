@@ -1,108 +1,197 @@
 # Diksha / mantra initiation
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### DIKSHA-001
+- Factor: `masa`; evidence: `T`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_unresolved`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- supersedes: DIKSHA-001@pass2
+- atomicity_review_note: Twelve-month effects plus internal Magha prohibition: preserved as conflicting table, not a scalar whitelist.
 
-### DIKSHA-001 — masa [O]
+### DIKSHA-002
+- Factor: `nakshatra`; evidence: `T`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- supersedes: DIKSHA-002@pass2
+- split_children: ['DIKSHA-002-P3C01', 'DIKSHA-002-P3C02', 'DIKSHA-002-P3C03']
 
-Interp. Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.
+### DIKSHA-003
+- Factor: `tithi`; evidence: `T`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- supersedes: DIKSHA-003@pass2
+- split_children: ['DIKSHA-003-P3C01', 'DIKSHA-003-P3C02', 'DIKSHA-003-P3C03', 'DIKSHA-003-P3C04', 'DIKSHA-003-P3C05', 'DIKSHA-003-P3C06']
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika).
+### DIKSHA-004
+- Factor: `masa`; evidence: `T`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.
+- Citation: Kalaprakasika X printed61 / PDF91
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- supersedes: DIKSHA-004@pass2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### DIKSHA-002-P3C01
+- Factor: `nakshatra`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] KP whitelist Rohini/Ardra/Punarvasu/Pushya/Magha/three Uttaras/Hasta/Chitra/Swati/Anuradha/Jyeshtha/Mula/Shravana/Dhanishtha/Revati.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `DIKSHA-001@pass1` (ID retained).
+### DIKSHA-002-P3C02
+- Factor: `tara_bala`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Birth/10th/19th stars beneficial for diksha in KP.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### DIKSHA-002 — nakshatra [O]
+### DIKSHA-002-P3C03
+- Factor: `other_doshas`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sankranti beneficial for diksha in KP.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.
+### DIKSHA-003-P3C01
+- Factor: `tithi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Reject fourth/eighth/amavasya for diksha.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika).
+### DIKSHA-003-P3C02
+- Factor: `vara`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Reject Tuesday.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### DIKSHA-003-P3C03
+- Factor: `lagna`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Movable best, dual neutral, fixed useless in this witness.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `DIKSHA-002@pass1` (ID retained).
+### DIKSHA-003-P3C04
+- Factor: `lagna_shuddhi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Eighth house empty.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### DIKSHA-003 — tithi [O]
+### DIKSHA-003-P3C05
+- Factor: `scope`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Mantra-siddha four-square test is a separate compatibility procedure; table not fully encoded.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.
+### DIKSHA-003-P3C06
+- Factor: `apavada`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] For Narasimha, Sun, Adi-Varaha, Devi (Parah Prasadam/Navavarnam), or Sapindakshari mantras, four-square test may be dispensed with; KP p64 printed names retained.
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/Kalaprakashika
+- split_from: DIKSHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64](https://archive.org/details/Kalaprakashika).
+### DIKSHA-005
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Rohini/three Uttaras plus upanayana-prescribed stars for mantra initiation.
+- Citation: Muhurta Ganapati 11.154
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
+- [VQ] “रोहिण्यां त्र्युत्तरे”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### DIKSHA-006
+- Factor: `eclipses`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Eclipse mantra initiation explicitly allowed, attributed to Agama; this verifies Ganapati attribution, not a separately identified Agama passage.
+- Citation: Muhurta Ganapati 11.154
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
+- [VQ] “ग्रहणेप्यागमोदिता”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `DIKSHA-003@pass1` (ID retained).
+### DIKSHA-007
+- Factor: `vara`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] KP also praises Wednesday for initiation; omitted from old indexed bundle, now added without replacing its Tuesday rejection.
+- Citation: Kalaprakasika X printed62/PDF92
+- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+  https://archive.org/details/Kalaprakashika
+- execution_status: research_only_scope_compilation_required
 
-### DIKSHA-004 — masa [T]
-
-Interp. The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.
-
-Source: [Kalaprakasika X printed61 / PDF91](https://archive.org/details/Kalaprakashika).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-TRANSCRIBED: “Magha tends to intellectual growth”
-
-TRANSCRIBED: “No Manthra should be commenced during the months of Ashada, Badhrapadha, Margasira and Magha which are known as Pithur-Masa.”
-
-Supersedes: `DIKSHA-004@pass1` (ID retained).
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|O|
-|paksha|U|
-|vara|U|
-|nakshatra|O|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|A|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: paksha, chandra_bala, yoga, karana, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, ritual_location, sequence, time_of_day.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

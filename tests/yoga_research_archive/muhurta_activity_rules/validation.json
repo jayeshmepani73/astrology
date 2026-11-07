@@ -1,397 +1,46 @@
 {
   "activities": 59,
-  "activity_records": 462,
-  "baseline_records": 214,
-  "existing_ids_retained": 214,
-  "existing_records_metadata_enriched": 214,
-  "new_evidence_records": 166,
-  "split_children": 82,
-  "split_parents": 21,
-  "original_verification_upgrades": 25,
-  "original_interpretation_changes": 3,
-  "factors": 46,
-  "matrix_rows": 59,
-  "status_counts": {
-    "P": 288,
-    "T": 161,
-    "W": 4,
-    "O": 9
+  "activity_records": 1173,
+  "pass2_baseline_records": 462,
+  "existing_ids_retained": 462,
+  "new_evidence_records": 356,
+  "new_split_children": 355,
+  "new_records": 711,
+  "changed_existing_records": 192,
+  "record_change_events_pass3": 903,
+  "originals_reviewed": 192,
+  "original_review_outcomes": {
+    "split_parent": 102,
+    "scope_reference": 16,
+    "single_predicate": 43,
+    "reviewed_unresolved": 30,
+    "source_index": 1
   },
-  "source_class_counts": {
-    "jyotisha": 326,
-    "smriti": 73,
-    "nibandha": 50,
-    "shruti": 5,
-    "purana": 7,
-    "custom": 1
-  },
-  "window_profiles": 17,
-  "regional_profiles": 4,
-  "collation_cells": 354,
-  "selected_verified_collation_cells": 15,
+  "original_O_to_T_upgrades": 9,
+  "remaining_O_records": 0,
+  "selected_source_activity_cells": 86,
+  "scan_supported_source_activity_cells": 55,
+  "source_activity_cells_total": 354,
+  "fully_collated_cells": 0,
   "new_conflicts": 11,
-  "atomicity_not_reviewed": 192,
-  "timestamp": "2026-11-07 08:36 IST",
-  "all_25_baseline_Raman_OCR_records_now_T": true,
-  "zero_record_activities": [],
-  "structural_errors": [],
-  "typed_quote_checks": [
-    {
-      "id": "VIVAH-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VIVAH-017",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VIVAH-018",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VIVAH-019",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VIVAH-020",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VIVAH-021",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-017",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-018",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-019",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "SIMANTONNAYANA-020",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "PUMSAVANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "PUMSAVANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "PUMSAVANA-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "GARBHADHANA-006",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "GARBHADHANA-007",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "JATAKARMA-005",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "JATAKARMA-006",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "JATAKARMA-007",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "JATAKARMA-008",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-001",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-002",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-003",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-004",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-005",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-006",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-008",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-009",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CHHATHI_SHASHTHI_PUJA-011",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-009",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-010",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-011",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-012",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NAMKARANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NISHKRAMANA-005",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "ANNAPRASHANA-012",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "ANNAPRASHANA-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "ANNAPRASHANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "ANNAPRASHANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "ANNAPRASHANA-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-010",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-011",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-012",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-017",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-018",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "MUNDAN_CHUDAKARANA-019",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-010",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-011",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-012",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-017",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-018",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-019",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-020",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-021",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-022",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "UPANAYANA-023",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-003",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-004",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-005",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-006",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-007",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-008",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "KESHANTA-009",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "GRIHA_PRAVESH_NEW-010",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "BHOOMI_PUJAN_SHILANYAS-007",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "VASTU_SHANTI-004",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CONTRACTS-012",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CONTRACTS-013",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CONTRACTS-014",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CONTRACTS-015",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "CONTRACTS-016",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "TRAVEL-009",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "YAJNA_HAVAN-005",
-      "exact_whitespace_normalized_match": true
-    },
-    {
-      "id": "NEW_GRAIN_EATING-002",
-      "exact_whitespace_normalized_match": true
-    }
-  ],
-  "textual_verification": "Incomplete selected-passages tranche, NOT exhaustive source collation; OCR no-hits never absence evidence.",
-  "known_limitations": [
-    "Remaining first-pass Kalaprakasika OCR records unverified",
-    "Some new and retained records still composite; curated children inherit source context",
-    "Most expanded primary-source families unprocessed; see scope register",
-    "No executable predicate AST, astronomical model, or universal region profile",
-    "Original P/T confidence labels do not mean every interpretation is correct",
-    "Narada full-PDF transfer cancelled after slow16.5min; OCR/XML retained; public IIIF image endpoint SSL verification failed; neither implies book unavailable"
+  "source_bundle_parents_total": 123,
+  "window_profiles": 18,
+  "regional_presets": 4,
+  "regional_presets_complete": 0,
+  "source_classes": {
+    "jyotisha": 900,
+    "smriti": 84,
+    "nibandha": 140,
+    "shruti": 5,
+    "purana": 36,
+    "custom": 8
+  },
+  "validation_errors": [],
+  "validation_ok": true,
+  "limitations": [
+    "Schema/provenance integrity validation only, not philological correctness or production astrology testing.",
+    "Not an exhaustive corpus.30 original compounds still unresolved; additional new unresolved readings explicitly labelled.",
+    "No ephemeris, Swiss Ephemeris or GPL/AGPL astrological code used; research scripts do not convey rights to third-party source texts.",
+    "architecture/ and architecture_pass1_backup_20261107/ are excluded from writes and current inventory; owned by Rule Architect."
   ]
 }

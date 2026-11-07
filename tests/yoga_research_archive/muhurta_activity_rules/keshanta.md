@@ -1,156 +1,154 @@
 # Keshanta / first beard shaving
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### KESHANTA-001
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Sixteenth year; days prescribed for chaula explicitly imported.
+- Citation: MC 5.60
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
+- supersedes: KESHANTA-001@pass2
+- split_children: ['KESHANTA-001-P3C01', 'KESHANTA-001-P3C02']
 
-### KESHANTA-001 — masa [P]
+### KESHANTA-002
+- Factor: `apavada`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `scope_or_crossreference_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Cross-reference mundan_chudakarana only for choulokta-divasa, not all age/child-specific conditions.
+- Citation: MC 5.60
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: KESHANTA-002@pass2
+- atomicity_review_note: A scope/reference/attribution assertion rather than an independent executable condition; retain original wording.
 
-Interp. Sixteenth year; days prescribed for chaula explicitly imported.
+### KESHANTA-003
+- Factor: `ayana`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
+- Citation: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
-Source: [MC 5.60](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KESHANTA-004
+- Factor: `paksha`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Waxing fortnight prescribed for the four explicitly named rites.
+- Citation: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “āpūryamāṇa.pakṣe”
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### KESHANTA-005
+- Factor: `nakshatra`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] An auspicious star required, but this sutra gives no exhaustive named-star list.
+- Citation: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “kalyāṇe.nakṣatre”
 
-VQ: “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
+### KESHANTA-006
+- Factor: `age`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Godana/first beard-shaving in sixteenth year; not a generic cattle-gift election.
+- Citation: Asvalayana Grhyasutra1.18.1–3; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “ṣoḍaśe.varṣe.”
 
-Supersedes: `KESHANTA-001@pass1` (ID retained).
+### KESHANTA-007
+- Factor: `age`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Godana in sixteenth year.
+- Citation: Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Edition: GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
+- [VQ] “ṣoḍaśe varṣe”
 
-### KESHANTA-002 — apavada [P]
+### KESHANTA-008
+- Factor: `apavada`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Godana may be in another star, unlike caula Punarvasu prescription.
+- Citation: Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Edition: GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
+- [VQ] “anyasminnapi nakṣatre”
 
-Interp. Cross-reference mundan_chudakarana only for choulokta-divasa, not all age/child-specific conditions.
+### KESHANTA-009
+- Factor: `ritual_location`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
+- Citation: Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)
+- Edition: H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+- [VQ] “pañcasu.bahiḥ.śālāyām.”
 
-Source: [MC 5.60](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KESHANTA-001-P3C01
+- Factor: `age`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sixteenth year.
+- Citation: MC 5.60
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
+- split_from: KESHANTA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KESHANTA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### KESHANTA-001-P3C02
+- Factor: `apavada`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Use chaula-prescribed days by explicit cross-reference; not childhood age.
+- Citation: MC 5.60
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
+- split_from: KESHANTA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KESHANTA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `KESHANTA-002@pass1` (ID retained).
+### KESHANTA-010
+- Factor: `age`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Sixteenth year.
+- Citation: Muhurta Ganapati 14.116
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “षोडशेऽब्दके”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-### KESHANTA-003 — ayana [P]
+### KESHANTA-011
+- Factor: `apavada`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Use chaula-prescribed times; do not import childhood age as well.
+- Citation: Muhurta Ganapati 14.116
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “चौलोक्तसमये”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
-
-Source: [Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
-
-### KESHANTA-004 — paksha [P]
-
-Interp. Waxing fortnight prescribed for the four explicitly named rites.
-
-Source: [Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “āpūryamāṇa.pakṣe”
-
-### KESHANTA-005 — nakshatra [P]
-
-Interp. An auspicious star required, but this sutra gives no exhaustive named-star list.
-
-Source: [Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “kalyāṇe.nakṣatre”
-
-### KESHANTA-006 — age [P]
-
-Interp. Godana/first beard-shaving in sixteenth year; not a generic cattle-gift election.
-
-Source: [Asvalayana Grhyasutra1.18.1–3; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “ṣoḍaśe.varṣe.”
-
-### KESHANTA-007 — age [P]
-
-Interp. Godana in sixteenth year.
-
-Source: [Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “ṣoḍaśe varṣe”
-
-### KESHANTA-008 — apavada [P]
-
-Interp. Godana may be in another star, unlike caula Punarvasu prescription.
-
-Source: [Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “anyasminnapi nakṣatre”
-
-### KESHANTA-009 — ritual_location [P]
-
-Interp. These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
-
-Source: [Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm).
-
-`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
-
-VQ: “pañcasu.bahiḥ.śālāyām.”
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|A|
-|vara|U|
-|nakshatra|A|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|U|
-|masa|A|
-|ayana|A|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|A|
-|regional|U|
-|chandra_vasa|U|
-|age|A|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|A|
-|sequence|U|
-|time_of_day|U|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, masa, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

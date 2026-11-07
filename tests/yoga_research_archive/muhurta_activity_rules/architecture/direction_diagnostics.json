@@ -1,6 +1,6 @@
 {
   "kind": "direction",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "source_window": "WINDOW-010",
   "replaced_parent": "TRAVEL-003",
   "active_children": [

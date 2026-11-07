@@ -1,6 +1,6 @@
 {
   "kind": "config",
-  "version": "2.0.0",
+  "version": "3.0.0",
   "mode": "EXTRACT",
   "optional_flags": {
     "apply_newentry_navamsha_exception": true,
@@ -43,7 +43,18 @@
     "P2-C08": "ALL_UNRESOLVED",
     "P2-C09": "ALL_UNRESOLVED",
     "P2-C10": "ALL_UNRESOLVED",
-    "P2-C11": "ALL_UNRESOLVED"
+    "P2-C11": "ALL_UNRESOLVED",
+    "P3-C01": "ALL_UNRESOLVED",
+    "P3-C02": "ALL_UNRESOLVED",
+    "P3-C03": "ALL_UNRESOLVED",
+    "P3-C04": "ALL_UNRESOLVED",
+    "P3-C05": "ALL_UNRESOLVED",
+    "P3-C06": "ALL_UNRESOLVED",
+    "P3-C07": "ALL_UNRESOLVED",
+    "P3-C08": "ALL_UNRESOLVED",
+    "P3-C09": "ALL_UNRESOLVED",
+    "P3-C10": "ALL_UNRESOLVED",
+    "P3-C11": "ALL_UNRESOLVED"
   },
   "evaluate_modes": [
     "WITHOUT_CANCELLATIONS",

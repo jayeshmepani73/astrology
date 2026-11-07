@@ -1,24 +1,65 @@
-# Activity-specific Hindu muhurta: cited research corpus
+# Muhurta activity-rule corpus — pass3
 
-Research date: 7 November 2026 (IST / Asia–Calcutta).
+Updated 2026-11-07 09:06 IST. Research corpus; incomplete, conflicts unresolved; not a production rule engine.
 
-## 1. Status and limits — read first
+## Pass3 current state
 
-**Second-pass update (2026-11-07 08:36 IST): 462 indexed records, all214 original IDs retained; 166 new evidence records + 82 split children, 21 retained split parents. 46 factors, 59 activities. Incomplete research, not a production whitelist.** Full changes: [CHANGELOG](CHANGELOG.md); exact status: [validation](validation.json).
+```json
 
-**Substantial but incomplete research tranche, NOT an exhaustive corpus or a production-ready lossless rule architecture.** The first pass had59 activity files/214 records/36 factors; the updated counts above supersede those counts. Every requested activity has a file; a file is NOT a claim that its rules have been fully recovered. One record may contain several conditions and still has only one primary factor tag. The matrix therefore audits **primary-tag extraction**, not every word in the records, and is not an executable whitelist. Shared rules below are not automatically inherited into every cell.
+{
+  "activities": 59,
+  "activity_records": 1173,
+  "pass2_baseline_records": 462,
+  "existing_ids_retained": 462,
+  "new_evidence_records": 356,
+  "new_split_children": 355,
+  "new_records": 711,
+  "changed_existing_records": 192,
+  "record_change_events_pass3": 903,
+  "originals_reviewed": 192,
+  "original_review_outcomes": {
+    "split_parent": 102,
+    "scope_reference": 16,
+    "single_predicate": 43,
+    "reviewed_unresolved": 30,
+    "source_index": 1
+  },
+  "original_O_to_T_upgrades": 9,
+  "remaining_O_records": 0,
+  "selected_source_activity_cells": 86,
+  "scan_supported_source_activity_cells": 55,
+  "source_activity_cells_total": 354,
+  "fully_collated_cells": 0,
+  "new_conflicts": 11,
+  "source_bundle_parents_total": 123,
+  "window_profiles": 18,
+  "regional_presets": 4,
+  "regional_presets_complete": 0,
+  "source_classes": {
+    "jyotisha": 900,
+    "smriti": 84,
+    "nibandha": 140,
+    "shruti": 5,
+    "purana": 36,
+    "custom": 8
+  }
+}
 
-Primary-work typed witnesses, scan-derived OCR and modern commentary are deliberately distinguished. Most Sanskrit typed witnesses lack an identified printed edition. Exact chapter/verse is supplied where present; unnumbered sections are identified by work/section/attributed authority and stable URL. **Missing edition/page/verse is an unresolved bibliographic gap, not silently supplied.** Selected Piyushadhara, Martanda and VrddhaVasistha passages are now visually collated; Ganapati/Jyotirnibandha and the remainder still require full collation. This tranche does not satisfy that part of the requested exhaustive edition-level verification.
+```
 
-Historical medical, obstetric and sex-prediction claims are recorded only as historical evidence: never delay treatment, surgery or medicines for these rules. Do not use muhurta to schedule avoidable premature delivery. No ritual changes fetal sex. Ritual honey preparations for infants are not feeding advice. Legal deadlines, engineering, water safety and agricultural evidence take precedence over historical timing prescriptions. Historical social categories are source scope, not endorsed discrimination.
+All462 pass2 IDs retained.355 hand-reviewed split children are linked to retained parent bundles; parents are NOT additional executable conditions. New primary-text evidence includes direct Narada scans, Ganapati typed Sanskrit plus1885 selected scan passages, Puranas, Kamika Agama and Nirnayasindhu.
 
-### Evidence labels
+### Meaning of verification
 
-- **VQ**: short quotation copied from an opened typed electronic witness; typography/whitespace may be normalized. This proves that witness's wording, not agreement with a printed archetype. Sanskrit and Marathi are identified separately.
-- **TRANSCRIBED**: short excerpt read directly from a rendered scan, with printed/PDF page indicated. All25 original Raman OCR activity records now have direct scan checks; additional selected source pages checked. T marks visually checked source assertions, but a paraphrase remains Interp.
-- **Interp.**: editorial reading/paraphrase, including every rules.json `interpretation` value. Not a direct quotation, and not a machine predicate.
-- Record status **P** = checked typed primary-work witness, printed edition uncollated; **T** = explicitly identified visually checked scan excerpt only; **W** = attributed/secondary web witness; **O** = OCR-derived preliminary, not visually scan-verified. Drik is a modern typed source, not classical authority, despite P status in the first-stage export.
-- Matrix **A** = at least one typed or scan record under this factor; **O** = only preliminary/attributed evidence under it; **U** = no independently indexed activity-specific record. A does not mean exhaustive, agreed or implementation-ready. A composite record under another factor can still mention this factor. Shared rules must be evaluated for scope, not treated as default permissions.
+P=directly read typed witness; not independent proof of its claimed print edition. T=direct visual scan check; the interpretation can still be uncertain. VQ=literal typed-source quote; TRANSCRIBED=literal scan quote; Interp.=our reading. Empty quote is not a missing fabricated quotation. All new evidence is research-only pending scope compilation.
+
+### Source/activity count
+
+Selected work/activity cells: 86/354 (pass2:15). Of these 55 have scan support. Ganapati typed1910 is publisher-claimed and NOT the1885 scan. No cell is claimed fully collated. Quoted authorities and contextual-only activity matches do not count as direct activity evidence.
+
+## General/shared rules — retained prior text
+
+The following earlier shared-rule/proposed architecture sections are historical evidence/context, not an endorsement of resolving conflicts. New pass3 witness distinctions and gaps govern current completeness statements.
 
 ## 2. Proposed lossless rule architecture (Interp.; design, not historical quotation)
 
@@ -117,587 +158,137 @@ Unidentified [typed travel compilation vv27–34](https://www.transliteral.org/p
 ### G19. Region and apavada must be first-class
 Explicit ancient regions include Madhyadesha,Gauda,Malava,Huna,Vanga,Khasha,Kalinga,Gurjara,Kuru/Bahlika,Saurashtra/Shalva and river-bounded areas (MC1.18–19,31,40,49–53;4.5;6.63,69). Preserve **as written**, not guessed modern states. Gujarati is a language/modern practice profile, not synonymous with all ancient Gurjara or Saurashtra rules. Tamil/Andhra/Karnataka marriage-month differences in VIVAH-010 are now Raman scan-checked. A North/South/Gujarati fully validated profile remains U. Every regional/apavada item needs a target rule and subject; no universal precedence list is extracted.
 
-## 4. Master activity × factor matrix
 
-46 factors; A=typed/scan assertion, O=secondary/OCR only, U=no independently indexed assertion. Shared windows never auto-fill activities; evidence bundles and children are not independent authorities.
 
-### Panel 1
+## Master activity × factor matrix
 
-|Activity|tithi|paksha|vara|nakshatra|tara_bala|chandra_bala|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|A|A|U|U|
-|[vivah](vivah.md)|A|A|A|A|A|U|
-|[simantonnayana](simantonnayana.md)|A|A|A|A|A|A|
-|[pumsavana](pumsavana.md)|A|A|A|A|U|U|
-|[garbhadhana](garbhadhana.md)|A|U|A|A|U|U|
-|[jatakarma](jatakarma.md)|A|U|U|U|U|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|A|U|U|U|U|U|
-|[namkarana](namkarana.md)|A|U|A|A|U|U|
-|[nishkramana](nishkramana.md)|U|U|A|A|U|U|
-|[annaprashana](annaprashana.md)|A|U|A|A|A|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|A|A|A|A|A|U|
-|[karnavedha](karnavedha.md)|U|U|A|A|U|U|
-|[vidyarambha](vidyarambha.md)|A|U|U|A|A|U|
-|[upanayana](upanayana.md)|A|A|A|A|A|U|
-|[keshanta](keshanta.md)|U|A|U|A|U|U|
-|[samavartana](samavartana.md)|U|U|A|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|A|U|A|A|A|A|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|A|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|A|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|U|A|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|A|U|U|
-|[property_purchase](property_purchase.md)|A|U|A|A|A|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|A|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|A|U|U|
-|[business_shop_opening](business_shop_opening.md)|A|U|A|A|U|U|
-|[new_job](new_job.md)|U|U|A|A|U|U|
-|[contracts](contracts.md)|A|U|A|A|U|U|
-|[travel](travel.md)|A|U|U|A|A|U|
-|[surgery_medical](surgery_medical.md)|A|A|A|A|U|A|
-|[starting_medicine](starting_medicine.md)|U|U|U|A|U|U|
-|[sowing](sowing.md)|U|U|U|A|U|U|
-|[harvest](harvest.md)|U|U|U|A|U|U|
-|[well_digging](well_digging.md)|U|U|U|A|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|A|U|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|A|U|
-|[diksha](diksha.md)|O|U|U|O|U|U|
-|[loans](loans.md)|A|U|A|A|U|U|
-|[legal_matters](legal_matters.md)|U|U|A|A|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|A|U|U|
-|[ploughing](ploughing.md)|U|U|U|A|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|A|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|A|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|A|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|A|U|U|
-|[cattle_trade](cattle_trade.md)|A|U|U|A|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|A|U|U|U|
-|[shaving](shaving.md)|A|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|A|U|A|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|A|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|A|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|A|A|U|
-|[vedarambha](vedarambha.md)|U|U|U|A|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|A|U|U|
-|[coin_minting](coin_minting.md)|U|U|A|A|U|U|
+A=typed/scan assertion; O=secondary only; U=no indexed assertion. Presence does not mean permission, agreement or full coverage.
 
-### Panel 2
+|Activity|tithi|paksha|vara|nakshatra|tara_bala|chandra_bala|yoga|karana|lagna|lagna_shuddhi|masa|ayana|ritu|guru_shukra_asta|adhika_masa|kharmas|holashtak|pitru_paksha|chaturmas|panchaka|bhadra|hora|choghadiya|abhijit|rahu_kala|yamaganda|gulika|dur_muhurta|varjyam|dwi_tri_pushkara|ganda_moola|eclipses|other_doshas|apavada|regional|chandra_vasa|age|calendar_recording|deity|disha_shool|event_relative_day|procedure|ritual_direction|ritual_location|sequence|time_of_day|scope|
 
-|Activity|yoga|karana|lagna|lagna_shuddhi|masa|ayana|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|A|U|U|A|A|A|
-|[simantonnayana](simantonnayana.md)|U|U|U|A|A|U|
-|[pumsavana](pumsavana.md)|U|U|A|A|A|U|
-|[garbhadhana](garbhadhana.md)|U|U|U|A|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|U|A|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|U|U|U|U|
-|[namkarana](namkarana.md)|U|U|A|A|A|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|A|U|
-|[annaprashana](annaprashana.md)|U|U|A|A|A|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|U|U|A|A|A|
-|[karnavedha](karnavedha.md)|U|U|U|A|A|U|
-|[vidyarambha](vidyarambha.md)|U|U|A|U|A|U|
-|[upanayana](upanayana.md)|U|U|U|A|A|A|
-|[keshanta](keshanta.md)|U|U|U|U|A|A|
-|[samavartana](samavartana.md)|U|U|U|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|U|A|A|A|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|A|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|U|A|A|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|A|U|U|
-|[property_purchase](property_purchase.md)|U|U|A|A|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|A|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|A|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|A|U|U|
-|[new_job](new_job.md)|U|U|U|U|U|U|
-|[contracts](contracts.md)|U|A|U|A|U|U|
-|[travel](travel.md)|U|U|U|A|U|U|
-|[surgery_medical](surgery_medical.md)|U|U|U|A|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|A|U|U|U|U|
-|[harvest](harvest.md)|U|U|A|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|A|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|A|U|A|A|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|U|A|
-|[diksha](diksha.md)|U|U|U|U|A|U|
-|[loans](loans.md)|U|U|A|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|A|A|U|U|
-|[cradling](cradling.md)|U|U|U|U|A|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|A|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|A|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|A|A|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|A|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|A|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|A|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|O|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-### Panel 3
+|sagai_vagdana|U|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-|Activity|ritu|guru_shukra_asta|adhika_masa|kharmas|holashtak|pitru_paksha|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|U|U|U|U|U|U|
-|[simantonnayana](simantonnayana.md)|U|A|U|U|U|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|U|U|U|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|U|U|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|U|U|U|U|
-|[namkarana](namkarana.md)|U|U|U|U|U|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|A|U|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|U|U|U|U|U|
-|[karnavedha](karnavedha.md)|U|U|U|U|U|U|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|U|U|
-|[upanayana](upanayana.md)|A|U|U|U|U|U|
-|[keshanta](keshanta.md)|U|U|U|U|U|U|
-|[samavartana](samavartana.md)|U|U|U|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|A|U|U|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|A|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|U|U|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|U|U|U|
-|[property_purchase](property_purchase.md)|U|U|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|U|U|A|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|U|U|U|
-|[new_job](new_job.md)|U|U|U|U|U|U|
-|[contracts](contracts.md)|U|U|U|U|U|U|
-|[travel](travel.md)|U|U|U|U|U|U|
-|[surgery_medical](surgery_medical.md)|U|U|U|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|U|U|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|U|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|U|U|
-|[diksha](diksha.md)|U|U|U|U|U|U|
-|[loans](loans.md)|U|U|U|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|U|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|vivah|A|A|A|A|A|U|A|U|U|A|A|A|A|U|U|U|U|U|U|A|U|U|U|A|U|U|U|U|A|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|U|
 
-### Panel 4
+|simantonnayana|A|A|A|A|A|A|U|U|A|A|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|U|
 
-|Activity|chaturmas|panchaka|bhadra|hora|choghadiya|abhijit|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|U|A|U|U|U|A|
-|[simantonnayana](simantonnayana.md)|U|U|U|U|U|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|U|U|U|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|U|U|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|U|U|U|U|
-|[namkarana](namkarana.md)|U|U|U|U|U|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|U|U|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|U|U|U|U|U|
-|[karnavedha](karnavedha.md)|U|U|U|U|U|U|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|U|U|
-|[upanayana](upanayana.md)|U|A|U|U|U|U|
-|[keshanta](keshanta.md)|U|U|U|U|U|U|
-|[samavartana](samavartana.md)|U|U|U|A|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|U|U|U|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|A|U|U|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|U|U|U|
-|[property_purchase](property_purchase.md)|U|U|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|U|U|U|
-|[new_job](new_job.md)|U|A|U|U|U|U|
-|[contracts](contracts.md)|U|U|U|A|U|U|
-|[travel](travel.md)|U|A|U|U|U|A|
-|[surgery_medical](surgery_medical.md)|U|U|U|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|U|U|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|U|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|U|U|
-|[diksha](diksha.md)|U|U|U|U|U|U|
-|[loans](loans.md)|U|U|U|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|U|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|pumsavana|A|A|A|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-### Panel 5
+|garbhadhana|A|U|A|A|U|A|A|U|A|A|A|U|U|A|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|A|A|U|
 
-|Activity|rahu_kala|yamaganda|gulika|dur_muhurta|varjyam|dwi_tri_pushkara|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|U|U|U|U|A|U|
-|[simantonnayana](simantonnayana.md)|U|U|U|U|U|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|U|U|U|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|U|U|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|U|U|U|U|
-|[namkarana](namkarana.md)|U|U|U|U|U|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|U|U|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|U|U|U|U|U|
-|[karnavedha](karnavedha.md)|U|U|U|U|U|U|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|U|U|
-|[upanayana](upanayana.md)|U|U|U|U|U|U|
-|[keshanta](keshanta.md)|U|U|U|U|U|U|
-|[samavartana](samavartana.md)|U|U|U|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|U|U|U|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|U|U|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|U|U|U|
-|[property_purchase](property_purchase.md)|U|U|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|A|U|U|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|U|U|U|
-|[new_job](new_job.md)|U|U|U|U|U|U|
-|[contracts](contracts.md)|U|U|U|U|U|U|
-|[travel](travel.md)|U|U|U|U|U|U|
-|[surgery_medical](surgery_medical.md)|U|U|U|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|U|U|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|U|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|U|U|
-|[diksha](diksha.md)|U|U|U|U|U|U|
-|[loans](loans.md)|U|U|U|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|U|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|O|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|jatakarma|A|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|A|U|U|A|U|U|
 
-### Panel 6
+|chhathi_shashthi_puja|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|A|U|A|A|U|A|U|A|U|
 
-|Activity|ganda_moola|eclipses|other_doshas|apavada|regional|chandra_vasa|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|U|U|A|A|A|U|
-|[simantonnayana](simantonnayana.md)|U|U|A|A|A|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|A|U|U|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|A|U|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|U|A|U|U|
-|[namkarana](namkarana.md)|U|U|U|A|U|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|U|A|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|U|U|A|A|U|
-|[karnavedha](karnavedha.md)|U|U|U|U|U|U|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|U|U|
-|[upanayana](upanayana.md)|U|U|U|A|U|U|
-|[keshanta](keshanta.md)|U|U|U|A|U|U|
-|[samavartana](samavartana.md)|U|U|U|A|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|U|U|A|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|A|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|A|A|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|A|U|U|
-|[property_purchase](property_purchase.md)|U|U|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|A|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|A|A|U|U|
-|[new_job](new_job.md)|U|U|U|U|U|U|
-|[contracts](contracts.md)|U|U|O|U|U|U|
-|[travel](travel.md)|U|U|A|A|A|O|
-|[surgery_medical](surgery_medical.md)|U|U|A|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|U|A|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|A|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|A|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|A|A|U|U|
-|[diksha](diksha.md)|U|U|U|U|U|U|
-|[loans](loans.md)|U|U|A|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|A|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|A|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|A|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|A|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|A|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|A|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|namkarana|A|U|A|A|A|A|A|U|A|A|A|A|U|A|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|A|A|U|U|U|U|U|
 
-### Panel 7
+|nishkramana|U|U|A|A|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|
 
-|Activity|age|calendar_recording|deity|disha_shool|event_relative_day|procedure|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|U|U|
-|[vivah](vivah.md)|U|U|U|U|U|U|
-|[simantonnayana](simantonnayana.md)|U|U|U|U|U|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|U|U|U|U|U|
-|[jatakarma](jatakarma.md)|U|U|U|U|U|A|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|U|A|U|A|A|
-|[namkarana](namkarana.md)|U|U|U|U|A|A|
-|[nishkramana](nishkramana.md)|U|U|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|U|U|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|A|U|U|U|U|U|
-|[karnavedha](karnavedha.md)|U|U|U|U|U|U|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|U|U|
-|[upanayana](upanayana.md)|A|U|U|U|U|U|
-|[keshanta](keshanta.md)|A|U|U|U|U|U|
-|[samavartana](samavartana.md)|U|U|U|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|U|U|U|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|U|U|U|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|U|U|A|
-|[property_purchase](property_purchase.md)|U|U|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|U|U|U|
-|[new_job](new_job.md)|U|U|U|U|U|U|
-|[contracts](contracts.md)|U|A|U|U|U|A|
-|[travel](travel.md)|U|U|U|A|U|U|
-|[surgery_medical](surgery_medical.md)|U|U|U|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|U|U|
-|[sowing](sowing.md)|U|U|U|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|U|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|U|U|U|
-|[diksha](diksha.md)|U|U|U|U|U|U|
-|[loans](loans.md)|U|U|U|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|U|U|U|
-|[cradling](cradling.md)|U|U|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|U|U|U|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|U|U|
+|annaprashana|A|U|A|A|A|A|U|U|A|A|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-### Panel 8
+|mundan_chudakarana|A|A|A|A|A|A|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|A|U|U|U|U|U|U|A|U|U|U|
 
-|Activity|ritual_direction|ritual_location|sequence|time_of_day|
-|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|U|U|U|U|
-|[vivah](vivah.md)|U|A|U|U|
-|[simantonnayana](simantonnayana.md)|U|A|U|U|
-|[pumsavana](pumsavana.md)|U|U|U|U|
-|[garbhadhana](garbhadhana.md)|U|U|A|A|
-|[jatakarma](jatakarma.md)|U|U|A|U|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|U|A|U|A|
-|[namkarana](namkarana.md)|U|U|U|U|
-|[nishkramana](nishkramana.md)|U|U|U|U|
-|[annaprashana](annaprashana.md)|U|U|U|U|
-|[mundan_chudakarana](mundan_chudakarana.md)|U|A|U|U|
-|[karnavedha](karnavedha.md)|U|U|U|A|
-|[vidyarambha](vidyarambha.md)|U|U|U|U|
-|[upanayana](upanayana.md)|U|A|U|A|
-|[keshanta](keshanta.md)|U|A|U|U|
-|[samavartana](samavartana.md)|U|U|U|U|
-|[griha_pravesh_new](griha_pravesh_new.md)|U|A|U|U|
-|[griha_pravesh_old](griha_pravesh_old.md)|U|U|U|U|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|U|U|U|U|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|U|A|U|U|
-|[vastu_shanti](vastu_shanti.md)|U|U|U|U|
-|[property_purchase](property_purchase.md)|U|U|U|U|
-|[vehicle_purchase](vehicle_purchase.md)|U|U|U|U|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|U|U|U|U|
-|[business_shop_opening](business_shop_opening.md)|U|U|U|U|
-|[new_job](new_job.md)|U|U|U|U|
-|[contracts](contracts.md)|U|U|U|U|
-|[travel](travel.md)|A|U|U|U|
-|[surgery_medical](surgery_medical.md)|U|U|U|U|
-|[starting_medicine](starting_medicine.md)|U|U|U|U|
-|[sowing](sowing.md)|U|U|U|U|
-|[harvest](harvest.md)|U|U|U|U|
-|[well_digging](well_digging.md)|U|U|U|U|
-|[idol_pratishtha](idol_pratishtha.md)|U|U|U|U|
-|[yajna_havan](yajna_havan.md)|U|U|U|A|
-|[diksha](diksha.md)|U|U|U|U|
-|[loans](loans.md)|U|U|U|U|
-|[legal_matters](legal_matters.md)|U|U|U|U|
-|[cradling](cradling.md)|U|U|U|U|
-|[upaveshana](upaveshana.md)|U|U|U|U|
-|[tree_planting](tree_planting.md)|U|U|U|U|
-|[ploughing](ploughing.md)|U|U|U|U|
-|[grain_storage](grain_storage.md)|U|U|U|U|
-|[new_grain_eating](new_grain_eating.md)|U|U|A|U|
-|[new_clothes](new_clothes.md)|U|U|U|U|
-|[jewellery_wearing](jewellery_wearing.md)|U|U|U|U|
-|[jewellery_manufacture](jewellery_manufacture.md)|U|U|U|U|
-|[cattle_trade](cattle_trade.md)|U|U|U|U|
-|[debt_repayment](debt_repayment.md)|U|U|U|U|
-|[shaving](shaving.md)|U|U|U|U|
-|[medicine_preparation](medicine_preparation.md)|U|U|U|U|
-|[bath_after_illness](bath_after_illness.md)|U|U|U|U|
-|[bride_entry](bride_entry.md)|U|U|U|U|
-|[dviragamana](dviragamana.md)|U|U|U|U|
-|[royal_coronation](royal_coronation.md)|U|U|U|U|
-|[vedarambha](vedarambha.md)|U|U|U|U|
-|[upakarma](upakarma.md)|U|U|U|U|
-|[boat_building](boat_building.md)|U|U|U|U|
-|[coin_minting](coin_minting.md)|U|U|U|U|
+|karnavedha|U|U|A|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|A|U|
 
-## 5. Activity inventory and coverage
+|vidyarambha|A|U|U|A|A|U|U|U|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|A|U|U|U|U|U|
 
-|Activity|Total records|New incl.split|Scan checked|Typed|Preliminary|Indexed factors|
-|---|---|---|---|---|---|---|
-|[sagai_vagdana](sagai_vagdana.md)|2|0|0|2|0|2/46|
-|[vivah](vivah.md)|36|21|15|20|1|16/46|
-|[simantonnayana](simantonnayana.md)|30|19|14|16|0|13/46|
-|[pumsavana](pumsavana.md)|26|16|15|11|0|7/46|
-|[garbhadhana](garbhadhana.md)|7|2|0|7|0|7/46|
-|[jatakarma](jatakarma.md)|8|4|0|8|0|5/46|
-|[chhathi_shashthi_puja](chhathi_shashthi_puja.md)|12|12|0|12|0|7/46|
-|[namkarana](namkarana.md)|15|9|3|12|0|9/46|
-|[nishkramana](nishkramana.md)|5|1|0|5|0|3/46|
-|[annaprashana](annaprashana.md)|23|14|7|16|0|9/46|
-|[mundan_chudakarana](mundan_chudakarana.md)|20|11|1|19|0|12/46|
-|[karnavedha](karnavedha.md)|10|5|1|9|0|5/46|
-|[vidyarambha](vidyarambha.md)|6|1|1|5|0|5/46|
-|[upanayana](upanayana.md)|27|19|6|21|0|14/46|
-|[keshanta](keshanta.md)|9|7|0|9|0|7/46|
-|[samavartana](samavartana.md)|3|0|0|3|0|3/46|
-|[griha_pravesh_new](griha_pravesh_new.md)|17|9|9|8|0|11/46|
-|[griha_pravesh_old](griha_pravesh_old.md)|3|0|0|3|0|3/46|
-|[griha_pravesh_after_travel](griha_pravesh_after_travel.md)|2|0|0|2|0|2/46|
-|[bhoomi_pujan_shilanyas](bhoomi_pujan_shilanyas.md)|9|3|2|7|0|7/46|
-|[vastu_shanti](vastu_shanti.md)|4|1|0|4|0|4/46|
-|[property_purchase](property_purchase.md)|14|9|13|0|1|6/46|
-|[vehicle_purchase](vehicle_purchase.md)|4|0|0|4|0|4/46|
-|[gold_jewellery_purchase](gold_jewellery_purchase.md)|4|2|3|1|0|3/46|
-|[business_shop_opening](business_shop_opening.md)|10|8|9|1|0|6/46|
-|[new_job](new_job.md)|3|1|1|2|0|3/46|
-|[contracts](contracts.md)|21|20|13|7|1|9/46|
-|[travel](travel.md)|24|16|4|18|2|12/46|
-|[surgery_medical](surgery_medical.md)|14|11|13|0|1|7/46|
-|[starting_medicine](starting_medicine.md)|3|0|0|2|1|1/46|
-|[sowing](sowing.md)|4|0|0|4|0|3/46|
-|[harvest](harvest.md)|3|0|0|3|0|2/46|
-|[well_digging](well_digging.md)|4|0|0|4|0|3/46|
-|[idol_pratishtha](idol_pratishtha.md)|6|0|0|6|0|5/46|
-|[yajna_havan](yajna_havan.md)|6|2|1|5|0|5/46|
-|[diksha](diksha.md)|4|0|1|0|3|3/46|
-|[loans](loans.md)|11|7|9|2|0|5/46|
-|[legal_matters](legal_matters.md)|9|7|9|0|0|5/46|
-|[cradling](cradling.md)|1|0|0|1|0|1/46|
-|[upaveshana](upaveshana.md)|1|0|0|1|0|1/46|
-|[tree_planting](tree_planting.md)|2|0|0|2|0|1/46|
-|[ploughing](ploughing.md)|2|0|0|2|0|2/46|
-|[grain_storage](grain_storage.md)|2|0|0|2|0|1/46|
-|[new_grain_eating](new_grain_eating.md)|2|1|0|2|0|2/46|
-|[new_clothes](new_clothes.md)|2|0|0|2|0|2/46|
-|[jewellery_wearing](jewellery_wearing.md)|1|0|0|1|0|1/46|
-|[jewellery_manufacture](jewellery_manufacture.md)|1|0|0|1|0|1/46|
-|[cattle_trade](cattle_trade.md)|3|2|2|1|0|3/46|
-|[debt_repayment](debt_repayment.md)|3|1|1|1|1|2/46|
-|[shaving](shaving.md)|2|0|0|2|0|2/46|
-|[medicine_preparation](medicine_preparation.md)|7|5|6|0|1|4/46|
-|[bath_after_illness](bath_after_illness.md)|1|0|0|1|0|1/46|
-|[bride_entry](bride_entry.md)|2|0|0|2|0|2/46|
-|[dviragamana](dviragamana.md)|2|0|0|2|0|2/46|
-|[royal_coronation](royal_coronation.md)|4|2|2|2|0|3/46|
-|[vedarambha](vedarambha.md)|1|0|0|1|0|1/46|
-|[upakarma](upakarma.md)|1|0|0|0|1|1/46|
-|[boat_building](boat_building.md)|2|0|0|2|0|1/46|
-|[coin_minting](coin_minting.md)|2|0|0|2|0|2/46|
+|upanayana|A|A|A|A|A|A|U|U|U|A|A|A|A|A|U|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|U|U|A|A|A|U|A|U|U|U|U|U|U|A|U|A|U|
 
-Detailed missing factors: coverage_pass2.tsv.
+|keshanta|U|A|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|A|U|U|U|U|U|U|A|U|U|U|
+
+|samavartana|A|U|A|A|A|A|U|U|U|U|U|A|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|
+
+|griha_pravesh_new|A|U|A|A|A|A|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|A|U|U|A|
+
+|griha_pravesh_old|U|U|U|A|U|U|U|U|U|U|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|griha_pravesh_after_travel|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|bhoomi_pujan_shilanyas|U|U|U|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|U|U|
+
+|vastu_shanti|U|U|U|A|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|A|U|U|
+
+|property_purchase|A|U|A|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|vehicle_purchase|U|U|U|A|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
+
+|gold_jewellery_purchase|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|business_shop_opening|A|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|new_job|U|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|contracts|A|U|A|A|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|O|U|U|U|U|A|U|U|U|A|U|U|U|U|U|
+
+|travel|A|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|U|U|O|A|A|O|U|U|U|A|U|U|A|U|U|U|U|
+
+|surgery_medical|A|A|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|starting_medicine|U|U|A|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|sowing|U|U|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|harvest|A|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|well_digging|A|U|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|idol_pratishtha|A|A|A|A|A|A|U|U|A|A|A|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|A|A|A|U|U|
+
+|yajna_havan|A|U|U|A|A|U|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|A|U|A|U|
+
+|diksha|A|U|A|A|A|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|A|
+
+|loans|A|U|A|A|U|U|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|legal_matters|U|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|cradling|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|A|
+
+|upaveshana|A|U|U|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|
+
+|tree_planting|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|ploughing|A|U|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|grain_storage|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
+
+|new_grain_eating|A|U|A|A|U|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|
+
+|new_clothes|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|jewellery_wearing|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|jewellery_manufacture|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|cattle_trade|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|debt_repayment|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|shaving|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|medicine_preparation|A|U|A|A|A|U|A|A|A|A|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|bath_after_illness|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|bride_entry|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|
+
+|dviragamana|U|U|A|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|royal_coronation|A|U|A|A|A|U|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|vedarambha|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|upakarma|A|U|U|A|U|U|U|U|U|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|A|U|U|U|U|U|A|A|U|U|A|U|U|
+
+|boat_building|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+|coin_minting|A|U|A|A|U|U|U|U|U|A|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+## Earlier conflicts and editions — preserved verbatim
+
+Historical C01–C19 and S01–S13 are retained below without resolution. Confidence/completeness statements are supplemented by the current pass3 register; earlier statements that Ganapati/Narada were not extracted are historical only.
 
 ## 6. Conflicts and variants register — do not resolve
 
@@ -860,57 +451,66 @@ Dynamic displayed dates are not timeless rule evidence. Minimum5-minute windows 
 ### Search-surface audit
 Archive.org, Wikisource, TransLiteral, Drik and existing GRETIL research supplied evidence. The requested **sanskritdocuments and Google Books have not yielded a directly collated source in this tranche**; no negative existence claim is made. Search presence is not verification. Public-source fetch problems were not treated as proof that an edition does not exist. No accounts, private data or outbound messages were used.
 
-## 8. Unverified, uncollated and access register
-
-- Exhaustiveness remains unfulfilled: see source_scope_register and354-cell collation ledger. No OCR negative is absence evidence.
-- Chhathi now has12 typed-witness records, including primary-work day6 and paddhati6/7 options. Printed editions and event-day/night counting conventions remainU. Do not confuse monthly Shashthi or solar Chhath.
-- Contracts now have stage-specific sandhana, sale/purchase, Mercury-hora written-agreement and documentary Smriti evidence; no universal classical contract-signature whitelist.
-- All25 baseline Raman OCR activity records scan-checked; remaining9 originalO records are non-Raman preliminary evidence. Typhoid comparison and other uncaptured general Raman material still need collation.
-- Complete six-work×59-activity collation and enlarged Shruti/Smriti/Purana/Agama/nibandha/custom universe remain unfinished; source availability is not the same as extraction.
-- Primary tagged evidence is not complete factor coverage. Astronomy, interval endpoints, source-specific tithi conventions, complete apavada graphs, Gregorian region mapping and all ceremonial regional presets remain open.
-- MC/Piyushadhara varjyam and named day/night windows, modern arrays and Raman panchaka checked as source profiles, not universal defaults. Bhadra face/tail, Thursday Toya ambiguity and conflicts remain unresolved.
-- Most untouched original records still need atomicity review; children inherit parent context and are not independent witnesses.
-- Narada full385MB PDF transfer cancelled after slow16.5min; OCR/XML retained. Public IIIF endpoint failed SSL validation, no bypass. This is not a claim that the source is unavailable.
-- Candidate GRETIL paths for Paraskara/Brhadaranyaka returned404; Brhadaranyaka located successfully through official catalog legacy URL. Paraskara original not extracted here.
-- Source snapshots/e-text licenses remain local; no SwissEphemeris, AGPL/GPL source code, commits or changes to architecture/. GRETIL/scan/text licenses are NOT relicensed MIT.
-
-## 9. Deliverables and validation
-
-- corpus.md, all59 activity markdown files, rules.json and activity_factor_matrix.tsv/json updated in place.
-- CHANGELOG.md and changes.json enumerate every changed/new/split activity ID. Original214 IDs retained; revisions/pass1_snapshot preserves old data.
-- validation.json gives current counts, quote/link/ID checks and limitations; coverage_pass2.tsv covers every activity/factor.
-- window_algorithms.md/json (17 source profiles), regional_profiles.md/json (4 incomplete profiles), conflicts_pass2.md/json (11 unresolved additions).
-- collation_register.tsv/json (354 cells) and source_scope_register.tsv/json distinguish searched/selected/unprocessed evidence.
-- PASS2_REPORT.md summarizes outcome, full activity record counts, integration cautions and file list. file_inventory.tsv and sources_sha256.tsv provide hashes.
-- Rebuild using pass2_windows.py followed by finalize_pass2.py (imports pass2_update.py). Do NOT rerun original build_corpus.py/finish_corpus.py, which reconstruct only pass1.
 
 
-## 10. Second-pass findings and expanded source scope
+## Pass3 conflicts
 
-Updated 2026-11-07 08:36 IST. See [CHANGELOG](CHANGELOG.md), [11 new conflicts](conflicts_pass2.md), [source scope](source_scope_register.tsv), and [354-cell collation ledger](collation_register.tsv).
+See [conflicts_pass3.md](conflicts_pass3.md) and earlier [conflicts_pass2.md](conflicts_pass2.md). Every conflict remains unresolved; quoted-source wording is not manufactured when only an interpretation is available.
 
-### Resolved verification gaps
+## Pass3 source witnesses / editions
 
-- Neonatal Shashthi directly attested in Brahmavaivarta2.43.46 and Devibhagavata9.46.46–47. Distinct from monthly ShuklaShashthi and solar Chhath. A later paddhati permits6/7 by custom; day-counting/printed editions still U.
-- Contract subtypes separated: sandhana friendship/alliance, kraya/vikraya, lending/borrowing, written agreement. Piyushadhara glosses Hari asDvadashi, NOT Leo lagna. Drik MercuryHora specifically mentions written agreements. Yajnavalkya2.84–87 adds documentary requirements, NOT auspicious timing.
-- All25 baseline Raman OCR activity records visually checked. Upanayana5 versus OCR6 corrected. Dhruva and the medicine dual/common contradiction are printed.
-- MC/Piyushadhara varjyam offsets, day/night durmuhurta sequences, modern day/night Choghadiya arrays, modern Rahu/Yamaganda/Gulika indices, hora cycle, Chandra-vasa and Bhadra-loka profiles serialized without universal precedence. Raman panchaka and varjyam tables independently checked, disagreements retained.
-- Asvalayana/Apastamba/Sankhayana Grhyasutras, Baudhayana Dharmasutra, Manu/Yajnavalkya and Kanva Brhadaranyaka supply direct ritual what/when/where prescriptions. Their source classes are explicit; these are not automatically elective muhurta rules.
+Full current witness/edition inventory: [source_editions_pass3.md](source_editions_pass3.md). Unknown print ancestry remains explicitly unverified.
 
-### Still unresolved — do not call this exhaustive
+- GT: **Muhurta Ganapati** — jyotisha / electional_treatise; VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated; https://vedicpupil.in/library/books/muhurta-ganapati/chapter-
 
-- Six-source×59-activity complete verse-by-verse collation is NOT done; OCR search performed across all354 cells, selected passages checked only. Ganapati/Narada have no newly emitted direct scan rule in this tranche; Jyotirnibandha selected simanta/cattle passages now checked. VrddhaVasistha recension identity versus quoted earlier Vasistha remains open.
-- All-Veda/Brahmana/Grhyasutra/Dharmasutra/Smriti/Purana/Agama/nibandha/custom scope is a large explicit backlog, not fulfilled by the small verified tranche. No actual Agama record was misclassified to force the supplied enum.
-- Gujarati/Marathi/North/South complete ceremonial presets and ethnographic folk customs remain unverified. Modern calendar-mode options carry Drik own disclaimer.
-- Thursday Toya mapping, source differences in durmuhurta, Raman varjyam unusual digits, Bhadra face/tail, Krishna panchaka tithi-index convention, complete eclipse/apavada propagation and astronomical boundary conventions remain open.
-- Curated split parents/children are an incremental migration, not full atomization. Source bundles retain compound context; records markednot_reviewed require further review. No executable predicate AST is claimed.
-- Clean-room: factual/interpretive research only; no SwissEphemeris or GPL/AGPL code consulted; source quotations/e-text licenses are NOT relicensed MIT. Downloaded sources stay local, not committed. No repo or architecture directory was changed.
+- GS: **Muhurta Ganapati** — jyotisha / electional_treatise; 1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read; https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
-### Second-pass source/edition additions
+- NR: **Narada Samhita (Jyotisha)** — jyotisha / jyotisha_samhita_with_hindi_tika; Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog; https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
-- MC with Govinda Piyushadhara Sanskrit and KedarDattJoshi Pitambara Hindi, local660-page witness; selectedPDF138–139,161–162,288,426–429 checked. Imprint/year not fully verified.
-- MuhurtaMartanda with Martandavallabha commentary, local148-page witness; miscellaneous14 commentary PDF132 checked; whole treatise uncollated.
-- VrddhaVasisthaSamhita Raina Sanskrit/Hindi vol1/2,362/464pages, selectedvol1PDF231 andvol2PDF33–34,41–42 checked; year/imprint U.
-- Asvalayana Grhyasutra Stenzler1864; Sankhayana Oldenberg IndischeStudienXV13–116; Apastamba SanskritNet witness notproofread/printU; Manu GRETILKulluka/Medhatithi editions and variants; Yajnavalkya AcharyaNirnayasagara1949; BaudhayanaDharmasutra Hultzsch1922/Pandeya1972; BrhadaranyakaKanva checked by e-text editors against Limaye/Vadekar1958. Exact URLs/locators in rules.json and source_scope_register. Typed is not scan-collated.
+- AG: **Agni Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_
 
-Current machine exports and validation are authoritative for counts; older source references are retained where scope has not been newly collated.
+- MP: **Matsya Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४
+
+- GP: **Garuda Purana** — purana / mahapurana; Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
+
+- VP: **Vishnu Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०
+
+- KA: **Kamika Agama, Purva** — smriti / shaiva_agama; Vishvasa typed witness, printed pages 190–193 markers; imprint U. Header/colophon calls patala68; internal verses numbered70.x; BOTH retained; https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
+
+- NS: **Nirnayasindhu** — nibandha / dharma_nibandha; TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification; https://www.transliteral.org/pages/z130726005726/view
+
+- GV: **Gujarati Vishwakosh, Samskara** — custom / regional_encyclopedic_custom_documentation; January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati; https://gujarativishwakosh.org/સંસ્કાર/
+
+- MCUST: **Saam TV: Dohale Jevan History** — custom / regional_press_custom_documentation; Manasvi Choudhary, 14 August 2025; custom reporting, not classical authority or medical evidence; https://saamtv.esakal.com/lifestyle/dohale-jevan-traditional-ritual-for-pregnant-women-celebrated-in-7-month-of-pregnancy-impoartance-history-msc01
+
+- KP: **Kalaprakasika** — jyotisha / electional_treatise_translation; N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list; https://archive.org/details/Kalaprakashika
+
+## Unverified / inaccessible / incomplete
+
+- ALL primary Hindu literature is not exhausted. Expanded source-scope register contains unprocessed Vedas/Brahmanas, Grihyas/Dharmasutras, Smritis, Puranas, Agamas and nibandhas. Selected chapters are not whole-work completion.
+
+-354 work/activity pairs: 268 still lack a selected verified direct passage. Even covered cells remain partial. Piyushadhara, Martanda, Jyotirnibandha and Vasishtha still require broad collation across activities.
+
+-Ganapati: typed Sanskrit claims1910 Mumbai Venkateshvara print; not independently scan-collated.1885 scan and1910 typed witness MUST remain separate. Only selected chapters/1885 pages read.
+
+-Narada: public PDF page ranges recovered as self-contained selected-page PDFs; no complete385MB PDF download claimed. Further chapters, numeric encodings and exact edition-title-page verification remain open.
+
+-Nine remaining old OCR assertions were Kalaprakasika, NOT Raman. All nine are now scan-checked; all25 original Raman OCR assertions were checked in pass2. Zero O records does NOT mean zero doubtful interpretations.
+
+-All192 previously not-reviewed originals were reviewed:102 split parents,43 single predicates/tables,30 still unresolved,16 scope/reference assertions,1 source index.30 compounds still require philological/AST work. New unresolved compounds are explicitly marked.
+
+-Regional presets remain partial. Documented calendar options, Gujarati customs, Marathi dohale custom and scoped South evidence are sourced; regional blackouts and window precedence are null/unverified. Do not auto-select by state/GPS.
+
+-WINDOW-018 is a partial Narada varjyam table, not a complete executable algorithm. Other17 window witnesses are retained; endpoint/day-boundary/precedence and source disagreements remain explicit.
+
+-Agama has no distinct slot in requested six-class vocabulary. Kamika is administratively bucketed smriti with text_type=shaiva_agama and a mapping warning; NOT a claim it is Dharmasmrti.
+
+-No modern surgery/medicine timing rule is clinical guidance; historical sex-selection/medical claims are not validated. Do not delay necessary healthcare.
+
+-Sword investiture and additional classical activities are visible leads but not yet new activity files; the59-activity/354-cell baseline remains stable.
+
+## Deliverables / reproducibility
+
+Canonical rules: rules.json. Readable evidence:59 activity markdown files. Derived coverage: activity_factor_matrix.json/.tsv, coverage_pass3.tsv, collation_register.json/.tsv. Expanded backlog: source_scope_register.json/.tsv. Deltas: changes.json pass3 section, CHANGELOG.md, atomicity_review_pass3.json. Profiles: regional_profiles and window_algorithms JSON/MD. Integrity: validation.json, file_inventory.tsv, sources_sha256.tsv.
+
+Rebuild: python3 finalize_pass3.py. DO NOT rerun old pass1/pass2 builders. They predate pass3 and can overwrite these files. No repository commits, no app code and no architecture/ changes by this pass.

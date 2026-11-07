@@ -1,168 +1,288 @@
 # Karnavedha / ear piercing
 
-Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
+Revision pass3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
 
-## Source-indexed evidence
+## Evidence records
 
-All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
+### KARNAVEDHA-001
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] 6th/7th/8th month or odd year; day 12/16 alternative. Avoid Chaitra/Pausha/avama, Hari-sleep, birth month, even year.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: KARNAVEDHA-001@pass2
+- split_children: ['KARNAVEDHA-001-P3C01', 'KARNAVEDHA-001-P3C02', 'KARNAVEDHA-001-P3C03', 'KARNAVEDHA-001-P3C04', 'KARNAVEDHA-001-P3C05', 'KARNAVEDHA-001-P3C06']
 
-### KARNAVEDHA-001 — masa [P]
+### KARNAVEDHA-002
+- Factor: `vara`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Wed/Thu/Fri/Mon.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: KARNAVEDHA-002@pass2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
 
-Interp. 6th/7th/8th month or odd year; day 12/16 alternative. Avoid Chaitra/Pausha/avama, Hari-sleep, birth month, even year.
+### KARNAVEDHA-003
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] Shravana,Dhanishtha,Punarvasu,mridu,laghu; birth star excluded.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: KARNAVEDHA-003@pass2
+- split_children: ['KARNAVEDHA-003-P3C01', 'KARNAVEDHA-003-P3C02']
 
-Source: [MC 5.24](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KARNAVEDHA-004
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `source_bundle`; atomicity: `split_parent_retained`
+- Revision/status: `pass2` / `changed_and_split`
+- [Interp.] Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good.
+- Citation: MC 5.25
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- supersedes: KARNAVEDHA-004@pass1
+- split_children: ['KARNAVEDHA-004-C01', 'KARNAVEDHA-004-C02', 'KARNAVEDHA-004-C03', 'KARNAVEDHA-004-C04']
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### KARNAVEDHA-005
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `scope_or_crossreference_not_executable`
+- Revision/status: `pass3` / `changed_pass3`
+- [Interp.] GRETIL base at 99.6: Pushya,Mrigashira,Chitra,Shravana,Revati; variant parallel at Kern 98.17 has similar text. Do not duplicate as independent authorities.
+- Citation: BS 99.6 and apparatus at 97
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm
+- [VQ] “vedhyau ca karṇāv amarejyalagne puṣya^indu^citrā^hari^pauṣṇa^bheṣu//”
+- supersedes: KARNAVEDHA-005@pass2
+- atomicity_review_note: A scope/reference/attribution assertion rather than an independent executable condition; retain original wording.
 
-Supersedes: `KARNAVEDHA-001@pass1` (ID retained).
+### KARNAVEDHA-006
+- Factor: `time_of_day`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `new`
+- [Interp.] Raman ear boring allows forenoon or afternoon, never night.
+- Citation: Raman Muhurtha first-edition1948, printed60/PDF65
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/in.ernet.dli.2015.128092
 
-### KARNAVEDHA-002 — vara [P]
+### KARNAVEDHA-004-C01
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `split`
+- [Interp.] MC karnavedha eighthclear.
+- Citation: MC 5.25
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-004
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-Interp. Wed/Thu/Fri/Mon.
+### KARNAVEDHA-004-C02
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `split`
+- [Interp.] MC karnavedha beneficskendra/trikona/3/11.
+- Citation: MC 5.25
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-004
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-Source: [MC 5.24](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KARNAVEDHA-004-C03
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `split`
+- [Interp.] MC karnavedha malefics3/6/11.
+- Citation: MC 5.25
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-004
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### KARNAVEDHA-004-C04
+- Factor: `lagna_shuddhi`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `pass2` / `split`
+- [Interp.] MC karnavedha Jupiterlagnaespeciallygood.
+- Citation: MC 5.25
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-004
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-Supersedes: `KARNAVEDHA-002@pass1` (ID retained).
+### KARNAVEDHA-001-P3C01
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Sixth/seventh/eighth month or odd year; day 12/16 are alternatives.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### KARNAVEDHA-003 — nakshatra [P]
+### KARNAVEDHA-001-P3C02
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Avoid Chaitra/Pausha.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Shravana,Dhanishtha,Punarvasu,mridu,laghu; birth star excluded.
+### KARNAVEDHA-001-P3C03
+- Factor: `other_doshas`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Avoid avama.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [MC 5.24](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KARNAVEDHA-001-P3C04
+- Factor: `chaturmas`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Avoid Hari-sleep interval; endpoints not invented here.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+### KARNAVEDHA-001-P3C05
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Avoid birth month.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `KARNAVEDHA-003@pass1` (ID retained).
+### KARNAVEDHA-001-P3C06
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Avoid even year.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-001
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-### KARNAVEDHA-004 — lagna_shuddhi [P]
+### KARNAVEDHA-003-P3C01
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Shravana/Dhanishtha/Punarvasu/mridu/laghu.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Interp. Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good.
+### KARNAVEDHA-003-P3C02
+- Factor: `tara_bala`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `pass3` / `new_split_child_pass3`
+- [Interp.] Exclude birth star.
+- Citation: MC 5.24
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+- split_from: KARNAVEDHA-003
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
 
-Source: [MC 5.25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+### KARNAVEDHA-007
+- Factor: `nakshatra`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Revati/Ashvini, Pushya, Punarvasu/Anuradha, Shravana/Dhanishtha, Chitra/Mrigashira/Hasta.
+- Citation: Muhurta Ganapati 14.66
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “श्रवणद्वितये चित्रामृगे”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=changed_and_split`; `record_type=source_bundle`.
+### KARNAVEDHA-008
+- Factor: `event_relative_day`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Twelfth or sixteenth day from birth.
+- Citation: Muhurta Ganapati 14.67
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “द्वादशे षोडशे दिने”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Supersedes: `KARNAVEDHA-004@pass1` (ID retained).
+### KARNAVEDHA-009
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Alternative sixth/seventh/eighth age month.
+- Citation: Muhurta Ganapati 14.67
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “षष्ठसप्ताष्टमेपि वा”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Children: `KARNAVEDHA-004-C01`, `KARNAVEDHA-004-C02`, `KARNAVEDHA-004-C03`, `KARNAVEDHA-004-C04`. Parent is evidence bundle, not an extra atomic condition.
+### KARNAVEDHA-010
+- Factor: `masa`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Exclude even year, birth month, Pausha and Chaitra.
+- Citation: Muhurta Ganapati 14.68
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “युग्माब्दं जन्ममासं च”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-### KARNAVEDHA-005 — nakshatra [P]
+### KARNAVEDHA-011
+- Factor: `chaturmas`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Exclude Hari-sleep interval; endpoints require separate calendar convention.
+- Citation: Muhurta Ganapati 14.68
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “हरेः शयम्”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Interp. GRETIL base at 99.6: Pushya,Mrigashira,Chitra,Shravana,Revati; variant parallel at Kern 98.17 has similar text. Do not duplicate as independent authorities.
+### KARNAVEDHA-012
+- Factor: `tara_bala`; evidence: `P`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `pass3` / `new_evidence_pass3`
+- [Interp.] Exclude birth star.
+- Citation: Muhurta Ganapati 14.68
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+  https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
+- [VQ] “जन्मतारां विहाय”
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+- execution_status: research_only_scope_compilation_required
 
-Source: [BS 99.6 and apparatus at 97](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
-
-VQ: “vedhyau ca karṇāv amarejyalagne puṣya^indu^citrā^hari^pauṣṇa^bheṣu//”
-
-Supersedes: `KARNAVEDHA-005@pass1` (ID retained).
-
-### KARNAVEDHA-006 — time_of_day [T]
-
-Interp. Raman ear boring allows forenoon or afternoon, never night.
-
-Source: [Raman Muhurtha first-edition1948, printed60/PDF65](https://archive.org/details/in.ernet.dli.2015.128092).
-
-`source_class=jyotisha`; `text_type=modern_compilation`; `change_status=new`; `record_type=atomic_condition`.
-
-PDF scan page(s): 65. Edition/locator metadata in rules.json.
-
-### KARNAVEDHA-004-C01 — lagna_shuddhi [P]
-
-Interp. MC karnavedha eighthclear.
-
-Source: [MC 5.25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=split`; `record_type=atomic_condition`.
-
-Split from: `KARNAVEDHA-004`; parent scope/prerequisites retained.
-
-### KARNAVEDHA-004-C02 — lagna_shuddhi [P]
-
-Interp. MC karnavedha beneficskendra/trikona/3/11.
-
-Source: [MC 5.25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=split`; `record_type=atomic_condition`.
-
-Split from: `KARNAVEDHA-004`; parent scope/prerequisites retained.
-
-### KARNAVEDHA-004-C03 — lagna_shuddhi [P]
-
-Interp. MC karnavedha malefics3/6/11.
-
-Source: [MC 5.25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=split`; `record_type=atomic_condition`.
-
-Split from: `KARNAVEDHA-004`; parent scope/prerequisites retained.
-
-### KARNAVEDHA-004-C04 — lagna_shuddhi [P]
-
-Interp. MC karnavedha Jupiterlagnaespeciallygood.
-
-Source: [MC 5.25](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
-
-`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=split`; `record_type=atomic_condition`.
-
-Split from: `KARNAVEDHA-004`; parent scope/prerequisites retained.
-
-## Factor audit (primary tags, no shared-rule inheritance)
-
-|Factor|Coverage|
-|---|---|
-|tithi|U|
-|paksha|U|
-|vara|A|
-|nakshatra|A|
-|tara_bala|U|
-|chandra_bala|U|
-|yoga|U|
-|karana|U|
-|lagna|U|
-|lagna_shuddhi|A|
-|masa|A|
-|ayana|U|
-|ritu|U|
-|guru_shukra_asta|U|
-|adhika_masa|U|
-|kharmas|U|
-|holashtak|U|
-|pitru_paksha|U|
-|chaturmas|U|
-|panchaka|U|
-|bhadra|U|
-|hora|U|
-|choghadiya|U|
-|abhijit|U|
-|rahu_kala|U|
-|yamaganda|U|
-|gulika|U|
-|dur_muhurta|U|
-|varjyam|U|
-|dwi_tri_pushkara|U|
-|ganda_moola|U|
-|eclipses|U|
-|other_doshas|U|
-|apavada|U|
-|regional|U|
-|chandra_vasa|U|
-|age|U|
-|calendar_recording|U|
-|deity|U|
-|disha_shool|U|
-|event_relative_day|U|
-|procedure|U|
-|ritual_direction|U|
-|ritual_location|U|
-|sequence|U|
-|time_of_day|A|
-
-## Remaining gaps
-
-A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
+## Remaining factor gaps
+No indexed activity-specific assertion: tithi, paksha, chandra_bala, yoga, karana, lagna, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.
