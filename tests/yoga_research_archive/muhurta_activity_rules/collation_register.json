@@ -1,5 +1,5 @@
 {
-  "revision": "pass3",
+  "revision": "pass4",
   "cells": [
     {
       "activity": "sagai_vagdana",
@@ -137,7 +137,7 @@
     {
       "activity": "vivah",
       "witness": "piyushadhara",
-      "status": "OCR_candidates_NOT_collated",
+      "status": "selected_passage_verified_NOT_full_collation",
       "keywords": [
         "विवाह"
       ],
@@ -1087,9 +1087,13 @@
           "pdf_page": 660
         }
       ],
-      "verified_record_ids": [],
+      "verified_record_ids": [
+        "VIVAH-042"
+      ],
       "warning": "Keyword candidates include quoted authorities, commentary, contents and false positives; neither hits nor no-hits establish an activity rule.",
-      "scan_verified_record_ids": [],
+      "scan_verified_record_ids": [
+        "VIVAH-042"
+      ],
       "typed_witness_record_ids": [],
       "full_activity_collation_completed": false,
       "contextual_only_record_ids": []
@@ -14171,7 +14175,12 @@
         "GRIHA_PRAVESH_NEW-026",
         "GRIHA_PRAVESH_NEW-027",
         "GRIHA_PRAVESH_NEW-028",
-        "GRIHA_PRAVESH_NEW-029"
+        "GRIHA_PRAVESH_NEW-029",
+        "GRIHA_PRAVESH_NEW-034",
+        "GRIHA_PRAVESH_NEW-035",
+        "GRIHA_PRAVESH_NEW-036",
+        "GRIHA_PRAVESH_NEW-037",
+        "GRIHA_PRAVESH_NEW-038"
       ],
       "warning": "Keyword candidates include quoted authorities, commentary, contents and false positives; neither hits nor no-hits establish an activity rule.",
       "scan_verified_record_ids": [
@@ -14195,7 +14204,12 @@
         "GRIHA_PRAVESH_NEW-026",
         "GRIHA_PRAVESH_NEW-027",
         "GRIHA_PRAVESH_NEW-028",
-        "GRIHA_PRAVESH_NEW-029"
+        "GRIHA_PRAVESH_NEW-029",
+        "GRIHA_PRAVESH_NEW-034",
+        "GRIHA_PRAVESH_NEW-035",
+        "GRIHA_PRAVESH_NEW-036",
+        "GRIHA_PRAVESH_NEW-037",
+        "GRIHA_PRAVESH_NEW-038"
       ],
       "full_activity_collation_completed": false,
       "edition_warning": "1885 scan and publisher-claimed1910 typed Sanskrit are distinct witnesses. Work-level count includes either; typed1910 ancestry NOT independently checked.",
@@ -14213,14 +14227,18 @@
       "verified_record_ids": [
         "GRIHA_PRAVESH_OLD-004",
         "GRIHA_PRAVESH_OLD-005",
-        "GRIHA_PRAVESH_OLD-006"
+        "GRIHA_PRAVESH_OLD-006",
+        "GRIHA_PRAVESH_OLD-007",
+        "GRIHA_PRAVESH_OLD-008"
       ],
       "warning": "Keyword candidates include quoted authorities, commentary, contents and false positives; neither hits nor no-hits establish an activity rule.",
       "scan_verified_record_ids": [],
       "typed_witness_record_ids": [
         "GRIHA_PRAVESH_OLD-004",
         "GRIHA_PRAVESH_OLD-005",
-        "GRIHA_PRAVESH_OLD-006"
+        "GRIHA_PRAVESH_OLD-006",
+        "GRIHA_PRAVESH_OLD-007",
+        "GRIHA_PRAVESH_OLD-008"
       ],
       "full_activity_collation_completed": false,
       "edition_warning": "1885 scan and publisher-claimed1910 typed Sanskrit are distinct witnesses. Work-level count includes either; typed1910 ancestry NOT independently checked.",
@@ -14253,12 +14271,14 @@
         }
       ],
       "verified_record_ids": [
-        "GRIHA_PRAVESH_AFTER_TRAVEL-003"
+        "GRIHA_PRAVESH_AFTER_TRAVEL-003",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-004"
       ],
       "warning": "Keyword candidates include quoted authorities, commentary, contents and false positives; neither hits nor no-hits establish an activity rule.",
       "scan_verified_record_ids": [],
       "typed_witness_record_ids": [
-        "GRIHA_PRAVESH_AFTER_TRAVEL-003"
+        "GRIHA_PRAVESH_AFTER_TRAVEL-003",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-004"
       ],
       "full_activity_collation_completed": false,
       "edition_warning": "1885 scan and publisher-claimed1910 typed Sanskrit are distinct witnesses. Work-level count includes either; typed1910 ancestry NOT independently checked.",
@@ -14671,13 +14691,32 @@
         }
       ],
       "verified_record_ids": [
-        "TRAVEL-015"
+        "TRAVEL-015",
+        "TRAVEL-020",
+        "TRAVEL-021",
+        "TRAVEL-022",
+        "TRAVEL-023",
+        "TRAVEL-024",
+        "TRAVEL-025",
+        "TRAVEL-026",
+        "TRAVEL-027",
+        "TRAVEL-028"
       ],
       "warning": "Keyword candidates include quoted authorities, commentary, contents and false positives; neither hits nor no-hits establish an activity rule.",
       "scan_verified_record_ids": [
         "TRAVEL-015"
       ],
-      "typed_witness_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-020",
+        "TRAVEL-021",
+        "TRAVEL-022",
+        "TRAVEL-023",
+        "TRAVEL-024",
+        "TRAVEL-025",
+        "TRAVEL-026",
+        "TRAVEL-027",
+        "TRAVEL-028"
+      ],
       "full_activity_collation_completed": false,
       "edition_warning": "1885 scan and publisher-claimed1910 typed Sanskrit are distinct witnesses. Work-level count includes either; typed1910 ancestry NOT independently checked.",
       "contextual_only_record_ids": []
@@ -33041,8 +33080,8 @@
   ],
   "expected_cells": 354,
   "full_collation_completed": false,
-  "verified_work_activity_cells": 86,
-  "scan_supported_work_activity_cells": 55,
+  "verified_work_activity_cells": 87,
+  "scan_supported_work_activity_cells": 56,
   "baseline_selected_passage_cells": 15,
   "counting_note": "354 fixed work/activity cells, not354 editions. Selected-passage coverage only. Quoted Narada in Nirnayasindhu does not count as direct Narada."
 }

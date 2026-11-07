@@ -1,8 +1,8 @@
-# Window algorithms — pass3
+# Window Algorithms — pass4 rendering
 
-16 earlier profiles retained unchanged; WINDOW-008 has a provenance-note correction only, and WINDOW-018 is an independent partial Narada witness. None of these definitions establishes an activity’s acceptance/precedence. Unknowns are not permission.
+No new automatic regional default or window precedence inferred. Read application_scope_pass4.json and precedence_pass4.json; earlier profiles remain partial.
 
-## WINDOW-001 — rahu_kala
+## WINDOW-001
 
 ```json
 {
@@ -52,7 +52,7 @@
 }
 ```
 
-## WINDOW-002 — yamaganda
+## WINDOW-002
 
 ```json
 {
@@ -102,7 +102,7 @@
 }
 ```
 
-## WINDOW-003 — gulika
+## WINDOW-003
 
 ```json
 {
@@ -152,7 +152,7 @@
 }
 ```
 
-## WINDOW-004 — choghadiya
+## WINDOW-004
 
 ```json
 {
@@ -331,7 +331,7 @@
 }
 ```
 
-## WINDOW-005 — choghadiya_subwindows
+## WINDOW-005
 
 ```json
 {
@@ -436,7 +436,7 @@
 }
 ```
 
-## WINDOW-006 — hora
+## WINDOW-006
 
 ```json
 {
@@ -472,7 +472,7 @@
 }
 ```
 
-## WINDOW-007 — abhijit
+## WINDOW-007
 
 ```json
 {
@@ -499,7 +499,7 @@
 }
 ```
 
-## WINDOW-008 — varjyam
+## WINDOW-008
 
 ```json
 {
@@ -563,7 +563,7 @@
 }
 ```
 
-## WINDOW-009 — dur_muhurta
+## WINDOW-009
 
 ```json
 {
@@ -693,7 +693,7 @@
 }
 ```
 
-## WINDOW-010 — disha_shool
+## WINDOW-010
 
 ```json
 {
@@ -732,7 +732,7 @@
 }
 ```
 
-## WINDOW-011 — yogini
+## WINDOW-011
 
 ```json
 {
@@ -767,7 +767,7 @@
 }
 ```
 
-## WINDOW-012 — chandra_vasa
+## WINDOW-012
 
 ```json
 {
@@ -805,7 +805,7 @@
 }
 ```
 
-## WINDOW-013 — bhadra
+## WINDOW-013
 
 ```json
 {
@@ -849,7 +849,7 @@
 }
 ```
 
-## WINDOW-014 — dwi_tri_pushkara
+## WINDOW-014
 
 ```json
 {
@@ -899,7 +899,7 @@
 }
 ```
 
-## WINDOW-015 — panchaka
+## WINDOW-015
 
 ```json
 {
@@ -929,7 +929,7 @@
 }
 ```
 
-## WINDOW-016 — varjyam
+## WINDOW-016
 
 ```json
 {
@@ -993,7 +993,7 @@
 }
 ```
 
-## WINDOW-017 — panchaka
+## WINDOW-017
 
 ```json
 {
@@ -1073,7 +1073,7 @@
 }
 ```
 
-## WINDOW-018 — varjyam
+## WINDOW-018
 
 ```json
 {

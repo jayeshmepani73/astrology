@@ -1,6 +1,6 @@
 {
   "format": "activity_factor_matrix",
-  "revision": "pass3",
+  "revision": "pass4",
   "legend": {
     "A": "at least one typed/scan evidence assertion; not complete, agreed, regional default or executable permission",
     "O": "secondary/preliminary evidence only",
@@ -99,10 +99,10 @@
       "deity": "U",
       "disha_shool": "U",
       "event_relative_day": "U",
-      "procedure": "U",
+      "procedure": "A",
       "ritual_direction": "U",
       "ritual_location": "U",
-      "sequence": "U",
+      "sequence": "A",
       "time_of_day": "U",
       "scope": "U"
     },
@@ -154,7 +154,7 @@
       "ritual_location": "A",
       "sequence": "U",
       "time_of_day": "U",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "simantonnayana",
@@ -204,7 +204,7 @@
       "ritual_location": "A",
       "sequence": "U",
       "time_of_day": "U",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "pumsavana",
@@ -404,7 +404,7 @@
       "ritual_location": "A",
       "sequence": "U",
       "time_of_day": "A",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "namkarana",
@@ -890,7 +890,7 @@
       "dwi_tri_pushkara": "U",
       "ganda_moola": "U",
       "eclipses": "U",
-      "other_doshas": "U",
+      "other_doshas": "A",
       "apavada": "A",
       "regional": "U",
       "chandra_vasa": "U",
@@ -954,7 +954,7 @@
       "ritual_location": "U",
       "sequence": "U",
       "time_of_day": "U",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "griha_pravesh_after_travel",
@@ -1004,7 +1004,7 @@
       "ritual_location": "U",
       "sequence": "U",
       "time_of_day": "U",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "bhoomi_pujan_shilanyas",
@@ -1454,7 +1454,7 @@
       "ritual_location": "U",
       "sequence": "U",
       "time_of_day": "U",
-      "scope": "U"
+      "scope": "A"
     },
     {
       "activity": "surgery_medical",

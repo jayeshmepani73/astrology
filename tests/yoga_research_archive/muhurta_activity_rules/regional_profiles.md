@@ -1,8 +1,8 @@
-# Regional presets — pass3
+# Regional Profiles — pass4 rendering
 
-Four partial selectable documentation presets. Every asserted element has a source or custom classification. Unverified blackouts and window precedence remain null. No universal North/South/Gujarati/Marathi practice is claimed.
+No new automatic regional default or window precedence inferred. Read application_scope_pass4.json and precedence_pass4.json; earlier profiles remain partial.
 
-## REGION-001 North
+## REGION-001
 
 ```json
 {
@@ -75,7 +75,7 @@ Four partial selectable documentation presets. Every asserted element has a sour
 }
 ```
 
-## REGION-002 South
+## REGION-002
 
 ```json
 {
@@ -177,7 +177,7 @@ Four partial selectable documentation presets. Every asserted element has a sour
 }
 ```
 
-## REGION-003 Gujarati
+## REGION-003
 
 ```json
 {
@@ -335,7 +335,7 @@ Four partial selectable documentation presets. Every asserted element has a sour
 }
 ```
 
-## REGION-004 Marathi
+## REGION-004
 
 ```json
 {

@@ -1,46 +1,84 @@
 {
   "activities": 59,
-  "activity_records": 1173,
-  "pass2_baseline_records": 462,
-  "existing_ids_retained": 462,
-  "new_evidence_records": 356,
-  "new_split_children": 355,
-  "new_records": 711,
-  "changed_existing_records": 192,
-  "record_change_events_pass3": 903,
-  "originals_reviewed": 192,
-  "original_review_outcomes": {
-    "split_parent": 102,
-    "scope_reference": 16,
-    "single_predicate": 43,
-    "reviewed_unresolved": 30,
-    "source_index": 1
+  "activity_records": 1228,
+  "pass3_baseline_records": 1173,
+  "existing_ids_retained": 1173,
+  "new_evidence_records": 45,
+  "new_split_children": 10,
+  "new_records": 55,
+  "changed_existing_records": 223,
+  "record_change_events_pass4": 278,
+  "source_bundle_parents_total": 126,
+  "precedence_exception_edges": 25,
+  "source_activity_cells": 87,
+  "scan_supported_source_activity_cells": 56,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "research_items": 599,
+    "implementation_items": 11,
+    "total_items": 610,
+    "by_activity_research_only": {
+      "sagai_vagdana": {
+        "not found": 42,
+        "partial": 7,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "simantonnayana": {
+        "partial": 62,
+        "not found": 32,
+        "unstated in the sources": 7,
+        "resolved": 2
+      },
+      "chhathi_shashthi_puja": {
+        "partial": 16,
+        "not found": 39,
+        "unstated in the sources": 9,
+        "resolved": 0
+      },
+      "griha_pravesh_new": {
+        "partial": 48,
+        "not found": 31,
+        "unstated in the sources": 19,
+        "resolved": 1
+      },
+      "griha_pravesh_old": {
+        "not found": 43,
+        "partial": 8,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "griha_pravesh_after_travel": {
+        "not found": 44,
+        "partial": 6,
+        "resolved": 0,
+        "unstated in the sources": 0
+      },
+      "vivah": {
+        "partial": 45,
+        "not found": 30,
+        "unstated in the sources": 21,
+        "resolved": 2
+      },
+      "travel": {
+        "partial": 34,
+        "not found": 39,
+        "unstated in the sources": 8,
+        "resolved": 0
+      }
+    },
+    "research_status_counts": {
+      "not found": 300,
+      "partial": 226,
+      "unstated in the sources": 68,
+      "resolved": 5
+    },
+    "implementation_status_counts": {
+      "partial": 11
+    }
   },
-  "original_O_to_T_upgrades": 9,
-  "remaining_O_records": 0,
-  "selected_source_activity_cells": 86,
-  "scan_supported_source_activity_cells": 55,
-  "source_activity_cells_total": 354,
-  "fully_collated_cells": 0,
-  "new_conflicts": 11,
-  "source_bundle_parents_total": 123,
-  "window_profiles": 18,
-  "regional_presets": 4,
-  "regional_presets_complete": 0,
-  "source_classes": {
-    "jyotisha": 900,
-    "smriti": 84,
-    "nibandha": 140,
-    "shruti": 5,
-    "purana": 36,
-    "custom": 8
-  },
-  "validation_errors": [],
   "validation_ok": true,
-  "limitations": [
-    "Schema/provenance integrity validation only, not philological correctness or production astrology testing.",
-    "Not an exhaustive corpus.30 original compounds still unresolved; additional new unresolved readings explicitly labelled.",
-    "No ephemeris, Swiss Ephemeris or GPL/AGPL astrological code used; research scripts do not convey rights to third-party source texts.",
-    "architecture/ and architecture_pass1_backup_20261107/ are excluded from writes and current inventory; owned by Rule Architect."
-  ]
+  "validation_errors": [],
+  "architecture_blocker_files_unchanged": true,
+  "scope": "Research schema/link integrity; not a production classifier or proof of philological completeness."
 }

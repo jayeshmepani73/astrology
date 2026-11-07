@@ -335,7 +335,7 @@ Named sourced arithmetic constants: `DAY_EIGHTHS=8`, `HORA_PARTS_PER_HALF=12`, `
 
 ```
 FUNCTION COMPUTE_WINDOW(profile, facts, config)
-    # P1 validate anchors/categories; P2 compute exact source definition; P3 assess endpoint/membership separately. P2 precedes P3 so boundary uncertainty does not lose known bounds.
+    # P1 validate anchors/categories; P2 explicit nonexecution gate and optional selection; P3 exact source bounds; P4 endpoint/membership. P2 outranks P3 because source refusal cannot be overridden by metadata; P3 precedes P4 so unknown endpoints retain known bounds.
     SET invalid TO WINDOW_INPUT_INVALID(profile, facts, config)
     IF invalid THEN
         RETURN WINDOW_INVALID_RESULT(profile)

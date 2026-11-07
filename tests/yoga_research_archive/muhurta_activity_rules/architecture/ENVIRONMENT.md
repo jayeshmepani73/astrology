@@ -12,9 +12,9 @@ Run from any directory:
 To recreate independently, using an available Python with venv support:
 
 ```sh
-python3 -m venv /workspace/.venv-muhurta-pass2
-/workspace/.venv-muhurta-pass2/bin/python -m pip install -r /workspace/research/muhurta_activity_rules/architecture/requirements.txt
-/workspace/.venv-muhurta-pass2/bin/python /workspace/research/muhurta_activity_rules/architecture/validate.py
+python3 -m venv /workspace/.venv-muhurta-pass3
+/workspace/.venv-muhurta-pass3/bin/python -m pip install -r /workspace/research/muhurta_activity_rules/architecture/requirements.txt
+/workspace/.venv-muhurta-pass3/bin/python /workspace/research/muhurta_activity_rules/architecture/validate.py
 ```
 
 No input generators run. The helper reads frozen_pass3 plus declarative architecture artifacts and writes validation/example/drift reports locally. Re-running it checks the same frozen payload and reports current live drift without importing it. Neither a Dart runtime test nor an ephemeris implementation is supplied.

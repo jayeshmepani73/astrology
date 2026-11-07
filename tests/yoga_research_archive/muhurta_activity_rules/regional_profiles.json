@@ -403,5 +403,6 @@
     }
   ],
   "revision": "pass3",
-  "selection_policy": "Choose explicitly by family/school; do not infer from GPS/state. Missing values are null, never false/permission."
+  "selection_policy": "Choose explicitly by family/school; do not infer from GPS/state. Missing values are null, never false/permission.",
+  "pass4_application_note": "No new automatic regional default or window precedence inferred. Read application_scope_pass4.json and precedence_pass4.json; earlier profiles remain partial."
 }

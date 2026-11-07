@@ -1,61 +1,137 @@
-# Muhurta activity-rule corpus — pass3
+# Muhurta activity corpus — pass4
 
-Updated 2026-11-07 09:06 IST. Research corpus; incomplete, conflicts unresolved; not a production rule engine.
+2026-11-07 09:44 IST
 
-## Pass3 current state
+Targeted research, not a complete classifier. All1173 pass3 IDs retained; architecture untouched. Primary scope/exception/precedence findings are separate from implementation.
+
+## Current counts
 
 ```json
 
 {
   "activities": 59,
-  "activity_records": 1173,
-  "pass2_baseline_records": 462,
-  "existing_ids_retained": 462,
-  "new_evidence_records": 356,
-  "new_split_children": 355,
-  "new_records": 711,
-  "changed_existing_records": 192,
-  "record_change_events_pass3": 903,
-  "originals_reviewed": 192,
-  "original_review_outcomes": {
-    "split_parent": 102,
-    "scope_reference": 16,
-    "single_predicate": 43,
-    "reviewed_unresolved": 30,
-    "source_index": 1
-  },
-  "original_O_to_T_upgrades": 9,
-  "remaining_O_records": 0,
-  "selected_source_activity_cells": 86,
-  "scan_supported_source_activity_cells": 55,
-  "source_activity_cells_total": 354,
-  "fully_collated_cells": 0,
-  "new_conflicts": 11,
-  "source_bundle_parents_total": 123,
-  "window_profiles": 18,
-  "regional_presets": 4,
-  "regional_presets_complete": 0,
-  "source_classes": {
-    "jyotisha": 900,
-    "smriti": 84,
-    "nibandha": 140,
-    "shruti": 5,
-    "purana": 36,
-    "custom": 8
+  "activity_records": 1228,
+  "pass3_baseline_records": 1173,
+  "existing_ids_retained": 1173,
+  "new_evidence_records": 45,
+  "new_split_children": 10,
+  "new_records": 55,
+  "changed_existing_records": 223,
+  "record_change_events_pass4": 278,
+  "source_bundle_parents_total": 126,
+  "precedence_exception_edges": 25,
+  "source_activity_cells": 87,
+  "scan_supported_source_activity_cells": 56,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "research_items": 599,
+    "implementation_items": 11,
+    "total_items": 610,
+    "by_activity_research_only": {
+      "sagai_vagdana": {
+        "not found": 42,
+        "partial": 7,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "simantonnayana": {
+        "partial": 62,
+        "not found": 32,
+        "unstated in the sources": 7,
+        "resolved": 2
+      },
+      "chhathi_shashthi_puja": {
+        "partial": 16,
+        "not found": 39,
+        "unstated in the sources": 9,
+        "resolved": 0
+      },
+      "griha_pravesh_new": {
+        "partial": 48,
+        "not found": 31,
+        "unstated in the sources": 19,
+        "resolved": 1
+      },
+      "griha_pravesh_old": {
+        "not found": 43,
+        "partial": 8,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "griha_pravesh_after_travel": {
+        "not found": 44,
+        "partial": 6,
+        "resolved": 0,
+        "unstated in the sources": 0
+      },
+      "vivah": {
+        "partial": 45,
+        "not found": 30,
+        "unstated in the sources": 21,
+        "resolved": 2
+      },
+      "travel": {
+        "partial": 34,
+        "not found": 39,
+        "unstated in the sources": 8,
+        "resolved": 0
+      }
+    },
+    "research_status_counts": {
+      "not found": 300,
+      "partial": 226,
+      "unstated in the sources": 68,
+      "resolved": 5
+    },
+    "implementation_status_counts": {
+      "partial": 11
+    }
   }
 }
 
 ```
 
-All462 pass2 IDs retained.355 hand-reviewed split children are linked to retained parent bundles; parents are NOT additional executable conditions. New primary-text evidence includes direct Narada scans, Ganapati typed Sanskrit plus1885 selected scan passages, Puranas, Kamika Agama and Nirnayasindhu.
+## Main targeted findings
 
-### Meaning of verification
+-Sagai: MC6.10 kanya-varana differs from6.11 vara-vriti; auspicious-day/performer clause belongs to groom selection. Modern ring engagement equivalence remains unverified.
 
-P=directly read typed witness; not independent proof of its claimed print edition. T=direct visual scan check; the interpretation can still be uncertain. VQ=literal typed-source quote; TRANSCRIBED=literal scan quote; Interp.=our reading. Empty quote is not a missing fabricated quotation. All new evidence is research-only pending scope compilation.
+-Simanta: source-specific month, first/every-pregnancy and hardship/postpartum branches preserved;6/8/12 omitted-ghatika anchor remains unstated. Raman month-over-combustion is explicit and limited.
 
-### Source/activity count
+-Chhathi: neonatal sixth/seventh-night family custom differs from monthly lunar Shashthi and fifth-day Jivanti. Paddhati first-yama and quoted pradosha priority is unstated; no invented planetary cancellations.
 
-Selected work/activity cells: 86/354 (pass2:15). Of these 55 have scan support. Ganapati typed1910 is publisher-claimed and NOT the1885 scan. No cell is claimed fully collated. Quoted authorities and contextual-only activity matches do not count as direct activity evidence.
+-House entry: new/old/rebuilt/return/emergency branches separate. Asta waiver does not silently remove roof/door/Vastu or all tithi rules. Taurus-navamsha Raman exception is distinct from Ganapati good-navamsa/upachaya exception.
+
+-Vivah: exact Venus6/Mars8/Moon6/8 targets linked. Piyushadhara explicitly argues specific-over-general for godhuli; other sources not forced to agree. Nirnayasindhu’s historical category/school month hierarchy remains scoped to that discussion.
+
+-Travel: urgent parigha exception PRESERVES Disha Shool; royal same-day entry/departure has a separately stated waiver and entry-time priority. Ganapati supplies independent Shool remedies and distance classes; Raman’s ordinary short trip is not automatically12yojanas.
+
+## Blocker status by activity
+
+Counts below cover599 research items.11 implementation items are separately partial. Resolved means the listed source questions, not full activity closure.
+
+|Activity|Resolved|Partial|Unstated|Not found|
+
+|---|---:|---:|---:|---:|
+
+|sagai_vagdana|0|7|2|42|
+
+|simantonnayana|2|62|7|32|
+
+|chhathi_shashthi_puja|0|16|9|39|
+
+|griha_pravesh_new|1|48|19|31|
+
+|griha_pravesh_old|0|8|2|43|
+
+|griha_pravesh_after_travel|0|6|0|44|
+
+|vivah|2|45|21|30|
+
+|travel|0|34|8|39|
+
+## Applicability / apavada / precedence deliverables
+
+[application_scope_pass4.json](application_scope_pass4.json); [precedence_pass4.json](precedence_pass4.json); [blocker_resolution_pass4.md](blocker_resolution_pass4.md) and JSON/TSV. No source silence is treated as approval. Numeric windows and operational tradition binding remain unknown unless separately cited.
 
 ## General/shared rules — retained prior text
 
@@ -160,19 +236,21 @@ Explicit ancient regions include Madhyadesha,Gauda,Malava,Huna,Vanga,Khasha,Kali
 
 
 
+
+
 ## Master activity × factor matrix
 
-A=typed/scan assertion; O=secondary only; U=no indexed assertion. Presence does not mean permission, agreement or full coverage.
+Evidence presence only: A=typed/scan; O=secondary; U=unindexed, not permission.
 
 |Activity|tithi|paksha|vara|nakshatra|tara_bala|chandra_bala|yoga|karana|lagna|lagna_shuddhi|masa|ayana|ritu|guru_shukra_asta|adhika_masa|kharmas|holashtak|pitru_paksha|chaturmas|panchaka|bhadra|hora|choghadiya|abhijit|rahu_kala|yamaganda|gulika|dur_muhurta|varjyam|dwi_tri_pushkara|ganda_moola|eclipses|other_doshas|apavada|regional|chandra_vasa|age|calendar_recording|deity|disha_shool|event_relative_day|procedure|ritual_direction|ritual_location|sequence|time_of_day|scope|
 
 |---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
 
-|sagai_vagdana|U|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|sagai_vagdana|U|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|A|U|U|
 
-|vivah|A|A|A|A|A|U|A|U|U|A|A|A|A|U|U|U|U|U|U|A|U|U|U|A|U|U|U|U|A|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|U|
+|vivah|A|A|A|A|A|U|A|U|U|A|A|A|A|U|U|U|U|U|U|A|U|U|U|A|U|U|U|U|A|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|A|
 
-|simantonnayana|A|A|A|A|A|A|U|U|A|A|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|U|
+|simantonnayana|A|A|A|A|A|A|U|U|A|A|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|U|A|
 
 |pumsavana|A|A|A|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
@@ -180,7 +258,7 @@ A=typed/scan assertion; O=secondary only; U=no indexed assertion. Presence does 
 
 |jatakarma|A|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|A|U|U|A|U|U|
 
-|chhathi_shashthi_puja|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|A|U|A|A|U|A|U|A|U|
+|chhathi_shashthi_puja|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|A|U|A|A|U|A|U|A|A|
 
 |namkarana|A|U|A|A|A|A|A|U|A|A|A|A|U|A|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|A|A|U|U|U|U|U|
 
@@ -200,11 +278,11 @@ A=typed/scan assertion; O=secondary only; U=no indexed assertion. Presence does 
 
 |samavartana|A|U|A|A|A|A|U|U|U|U|U|A|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|
 
-|griha_pravesh_new|A|U|A|A|A|A|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|A|U|U|A|
+|griha_pravesh_new|A|U|A|A|A|A|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|A|U|U|A|
 
-|griha_pravesh_old|U|U|U|A|U|U|U|U|U|U|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|griha_pravesh_old|U|U|U|A|U|U|U|U|U|U|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
 
-|griha_pravesh_after_travel|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|griha_pravesh_after_travel|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|
 
 |bhoomi_pujan_shilanyas|U|U|U|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|U|U|
 
@@ -222,7 +300,7 @@ A=typed/scan assertion; O=secondary only; U=no indexed assertion. Presence does 
 
 |contracts|A|U|A|A|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|O|U|U|U|U|A|U|U|U|A|U|U|U|U|U|
 
-|travel|A|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|U|U|O|A|A|O|U|U|U|A|U|U|A|U|U|U|U|
+|travel|A|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|U|U|O|A|A|O|U|U|U|A|U|U|A|U|U|U|A|
 
 |surgery_medical|A|A|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
@@ -453,64 +531,20 @@ Archive.org, Wikisource, TransLiteral, Drik and existing GRETIL research supplie
 
 
 
-## Pass3 conflicts
 
-See [conflicts_pass3.md](conflicts_pass3.md) and earlier [conflicts_pass2.md](conflicts_pass2.md). Every conflict remains unresolved; quoted-source wording is not manufactured when only an interpretation is available.
 
-## Pass3 source witnesses / editions
+## Current source/edition list
 
-Full current witness/edition inventory: [source_editions_pass3.md](source_editions_pass3.md). Unknown print ancestry remains explicitly unverified.
+See source_editions_pass4.md/.json. Typed print claims remain unverified where stated; source_class and exact chapter/verse retained for every record.
 
-- GT: **Muhurta Ganapati** — jyotisha / electional_treatise; VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated; https://vedicpupil.in/library/books/muhurta-ganapati/chapter-
+## Conflicts
 
-- GS: **Muhurta Ganapati** — jyotisha / electional_treatise; 1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read; https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
+Earlier C01–C19, conflicts_pass2 and conflicts_pass3 are unchanged/unresolved. Additional differences in conflicts_pass4.md/.json remain unresolved. A commentator’s source-local hierarchy is not cross-source reconciliation.
 
-- NR: **Narada Samhita (Jyotisha)** — jyotisha / jyotisha_samhita_with_hindi_tika; Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog; https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+## Gaps
 
-- AG: **Agni Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_
+No full activity certificates. Most of354 source/activity cells remain without a selected direct passage; every covered cell is still partial. Expanded Veda/Grhya/Smriti/Purana/Agama/nibandha work is not exhausted. Calendar day/yama boundaries, strengths, source-local class/vedha bindings and unknown applicability parameters must not be guessed. Regional presets/windows remain partial; no geographic defaults inferred.
 
-- MP: **Matsya Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४
+## Rebuild / migration
 
-- GP: **Garuda Purana** — purana / mahapurana; Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
-
-- VP: **Vishnu Purana** — purana / mahapurana; Sanskrit Wikisource typed witness; underlying printed edition U; https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०
-
-- KA: **Kamika Agama, Purva** — smriti / shaiva_agama; Vishvasa typed witness, printed pages 190–193 markers; imprint U. Header/colophon calls patala68; internal verses numbered70.x; BOTH retained; https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
-
-- NS: **Nirnayasindhu** — nibandha / dharma_nibandha; TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification; https://www.transliteral.org/pages/z130726005726/view
-
-- GV: **Gujarati Vishwakosh, Samskara** — custom / regional_encyclopedic_custom_documentation; January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati; https://gujarativishwakosh.org/સંસ્કાર/
-
-- MCUST: **Saam TV: Dohale Jevan History** — custom / regional_press_custom_documentation; Manasvi Choudhary, 14 August 2025; custom reporting, not classical authority or medical evidence; https://saamtv.esakal.com/lifestyle/dohale-jevan-traditional-ritual-for-pregnant-women-celebrated-in-7-month-of-pregnancy-impoartance-history-msc01
-
-- KP: **Kalaprakasika** — jyotisha / electional_treatise_translation; N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list; https://archive.org/details/Kalaprakashika
-
-## Unverified / inaccessible / incomplete
-
-- ALL primary Hindu literature is not exhausted. Expanded source-scope register contains unprocessed Vedas/Brahmanas, Grihyas/Dharmasutras, Smritis, Puranas, Agamas and nibandhas. Selected chapters are not whole-work completion.
-
--354 work/activity pairs: 268 still lack a selected verified direct passage. Even covered cells remain partial. Piyushadhara, Martanda, Jyotirnibandha and Vasishtha still require broad collation across activities.
-
--Ganapati: typed Sanskrit claims1910 Mumbai Venkateshvara print; not independently scan-collated.1885 scan and1910 typed witness MUST remain separate. Only selected chapters/1885 pages read.
-
--Narada: public PDF page ranges recovered as self-contained selected-page PDFs; no complete385MB PDF download claimed. Further chapters, numeric encodings and exact edition-title-page verification remain open.
-
--Nine remaining old OCR assertions were Kalaprakasika, NOT Raman. All nine are now scan-checked; all25 original Raman OCR assertions were checked in pass2. Zero O records does NOT mean zero doubtful interpretations.
-
--All192 previously not-reviewed originals were reviewed:102 split parents,43 single predicates/tables,30 still unresolved,16 scope/reference assertions,1 source index.30 compounds still require philological/AST work. New unresolved compounds are explicitly marked.
-
--Regional presets remain partial. Documented calendar options, Gujarati customs, Marathi dohale custom and scoped South evidence are sourced; regional blackouts and window precedence are null/unverified. Do not auto-select by state/GPS.
-
--WINDOW-018 is a partial Narada varjyam table, not a complete executable algorithm. Other17 window witnesses are retained; endpoint/day-boundary/precedence and source disagreements remain explicit.
-
--Agama has no distinct slot in requested six-class vocabulary. Kamika is administratively bucketed smriti with text_type=shaiva_agama and a mapping warning; NOT a claim it is Dharmasmrti.
-
--No modern surgery/medicine timing rule is clinical guidance; historical sex-selection/medical claims are not validated. Do not delay necessary healthcare.
-
--Sword investiture and additional classical activities are visible leads but not yet new activity files; the59-activity/354-cell baseline remains stable.
-
-## Deliverables / reproducibility
-
-Canonical rules: rules.json. Readable evidence:59 activity markdown files. Derived coverage: activity_factor_matrix.json/.tsv, coverage_pass3.tsv, collation_register.json/.tsv. Expanded backlog: source_scope_register.json/.tsv. Deltas: changes.json pass3 section, CHANGELOG.md, atomicity_review_pass3.json. Profiles: regional_profiles and window_algorithms JSON/MD. Integrity: validation.json, file_inventory.tsv, sources_sha256.tsv.
-
-Rebuild: python3 finalize_pass3.py. DO NOT rerun old pass1/pass2 builders. They predate pass3 and can overwrite these files. No repository commits, no app code and no architecture/ changes by this pass.
+Use python3 finalize_pass4.py. Do not rerun older builders. changes.json → pass4.record_changes is the exact delta. Three newly split parents are non-executable; nested source-bundle links now occur. architecture/ was read only, no commits, no prohibited astrological code. Source quotations do not become MIT-licensed code.
