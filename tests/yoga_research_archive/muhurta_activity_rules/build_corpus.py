@@ -313,14 +313,14 @@ for id,x in activities.items():
   if r['quote']:text+='VQ: “'+r['quote']+'”\n\n'
   if r.get('transcribed'):text+='TRANSCRIBED (scan visually checked): “'+r['transcribed']+'”\n\n'
   if r.get('transcribed_2'):text+='TRANSCRIBED (same page): “'+r['transcribed_2']+'”\n\n'
- text+='## Complete requested-factor audit\n\nA = direct activity record above (may be partial); O = OCR preliminary only; G? = candidate shared rule, **not inherited automatically**; U = no verified activity-specific rule in this tranche. No U means permission.\n\n| Factor | Coverage |\n|---|---|\n'
+ text+='## Complete requested-factor audit\n\nA = direct activity record above (may be partial); O = OCR/web-attributed preliminary only; shared rules are **not inherited automatically**; U = no verified activity-specific rule in this tranche. U never means permission.\n\n| Factor | Coverage |\n|---|---|\n'
  for f in F:
   rs=[r for r in x['rules'] if r['factor']==f]
   st='A: '+', '.join(r['id'] for r in rs) if rs else 'U; see shared-rule register for scoped candidates only'
-  if rs and all(r['status']=='O' for r in rs):st='O: '+', '.join(r['id'] for r in rs)
+  if rs and all(r['status'] not in ['P','T'] for r in rs):st='O: '+', '.join(r['id'] for r in rs)
   text+=f'| {f} | {st} |\n'
  text+='\n## Explicit gaps / implementation guardrails\n\n- All requested factors are audited, but most are not independently attested for every activity. General bans must carry source, scope and exception edges.\n- Modern activity-to-Sanskrit mappings, regional school, calendrical month convention, age basis, birth inputs and start/end instants require explicit metadata.\n- Do not execute O/W records or undecoded cryptograms as verified rules. Silence is unknown, not allowed.\n- No North/South/Gujarati default is inferred from language or geography alone.\n'
  (P/(id+'.md')).write_text(text)
 (P/'rules.json').write_text(json.dumps(activities,ensure_ascii=False,indent=2))
-(P/'activity_factor_matrix.tsv').write_text('activity\t'+'\t'.join(F)+'\n'+'\n'.join(id+'\t'+'\t'.join(('A' if any(r['factor']==f and r['status']!='O' for r in x['rules']) else 'O') if any(r['factor']==f for r in x['rules']) else 'U' for f in F) for id,x in activities.items())+'\n')
+(P/'activity_factor_matrix.tsv').write_text('activity\t'+'\t'.join(F)+'\n'+'\n'.join(id+'\t'+'\t'.join(('A' if any(r['factor']==f and r['status'] in ['P','T'] for r in x['rules']) else 'O') if any(r['factor']==f for r in x['rules']) else 'U' for f in F) for id,x in activities.items())+'\n')
 print(len(activities),'activities',sum(len(x['rules']) for x in activities.values()),'records')

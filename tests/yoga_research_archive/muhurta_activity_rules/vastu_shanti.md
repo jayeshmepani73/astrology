@@ -1,79 +1,106 @@
 # Vastu-shanti / vastu-archana
 
-Status: research tranche, not a complete or production-ready rule set.
+Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
 
-## Attested activity-specific records
+## Source-indexed evidence
 
-T = short visually checked scan passage only; P = checked typed primary-work witness (print edition not collated); W = attributed/web witness requiring edition collation; O = OCR-derived preliminary interpretation, NOT scan-verified. All paraphrases below are **Interp.**; quoted snippets are VQ only from typed pages, never OCR.
+All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
 
 ### VASTU_SHANTI-001 — nakshatra [P]
 
 Interp. Mridu,dhruva,kshipra,chara,Mula for vastu worship and bhutabali.
 
-Source: [MC 13.3](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः). Edition/witness limitations: see corpus.md source register.
+Source: [MC 13.3](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
 
 VQ: “मृदु ध्रुवक्षिप्रचरेषु मूलभे वास्त्वर्चनं भूतबलिं च कारयेत्”
+
+Supersedes: `VASTU_SHANTI-001@pass1` (ID retained).
 
 ### VASTU_SHANTI-002 — lagna_shuddhi [P]
 
 Interp. Benefics1/2/3/4/5/7/9/10/11; malefics3/6/11 from verse’s kendra/trikona/aya/dhana/tri expression.
 
-Source: [MC 13.3](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः). Edition/witness limitations: see corpus.md source register.
+Source: [MC 13.3](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `VASTU_SHANTI-002@pass1` (ID retained).
 
 ### VASTU_SHANTI-003 — apavada [P]
 
 Interp. Matsya quoted: vastu-shamana before renovation,garden,house-entry,new-prasada,building transformation,door transformation. Separate ritual prerequisite, not new-day filter.
 
-Source: [Nirnayasindhu III purvardha, Matsya quote](https://www.transliteral.org/pages/z130731000521/view). Edition/witness limitations: see corpus.md source register.
+Source: [Nirnayasindhu III purvardha, Matsya quote](https://www.transliteral.org/pages/z130731000521/view).
 
-## Complete requested-factor audit
+`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
 
-A = direct activity record above (may be partial); O = OCR preliminary only; G? = candidate shared rule, **not inherited automatically**; U = no verified activity-specific rule in this tranche. No U means permission.
+Supersedes: `VASTU_SHANTI-003@pass1` (ID retained).
 
-| Factor | Coverage |
+### VASTU_SHANTI-004 — procedure [P]
+
+Interp. House/site sprinkled three times clockwise in this house-establishment rite; not a lunar election.
+
+Source: [Apastamba Grhyasutra17.13; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries](https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm).
+
+`source_class=smriti`; `text_type=grhya_sutra`; `change_status=new`; `record_type=atomic_condition`.
+
+VQ: “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya”
+
+## Factor audit (primary tags, no shared-rule inheritance)
+
+|Factor|Coverage|
 |---|---|
-| tithi | U; see shared-rule register for scoped candidates only |
-| paksha | U; see shared-rule register for scoped candidates only |
-| vara | U; see shared-rule register for scoped candidates only |
-| nakshatra | A: VASTU_SHANTI-001 |
-| tara_bala | U; see shared-rule register for scoped candidates only |
-| chandra_bala | U; see shared-rule register for scoped candidates only |
-| yoga | U; see shared-rule register for scoped candidates only |
-| karana | U; see shared-rule register for scoped candidates only |
-| lagna | U; see shared-rule register for scoped candidates only |
-| lagna_shuddhi | A: VASTU_SHANTI-002 |
-| masa | U; see shared-rule register for scoped candidates only |
-| ayana | U; see shared-rule register for scoped candidates only |
-| ritu | U; see shared-rule register for scoped candidates only |
-| guru_shukra_asta | U; see shared-rule register for scoped candidates only |
-| adhika_masa | U; see shared-rule register for scoped candidates only |
-| kharmas | U; see shared-rule register for scoped candidates only |
-| holashtak | U; see shared-rule register for scoped candidates only |
-| pitru_paksha | U; see shared-rule register for scoped candidates only |
-| chaturmas | U; see shared-rule register for scoped candidates only |
-| panchaka | U; see shared-rule register for scoped candidates only |
-| bhadra | U; see shared-rule register for scoped candidates only |
-| hora | U; see shared-rule register for scoped candidates only |
-| choghadiya | U; see shared-rule register for scoped candidates only |
-| abhijit | U; see shared-rule register for scoped candidates only |
-| rahu_kala | U; see shared-rule register for scoped candidates only |
-| yamaganda | U; see shared-rule register for scoped candidates only |
-| gulika | U; see shared-rule register for scoped candidates only |
-| dur_muhurta | U; see shared-rule register for scoped candidates only |
-| varjyam | U; see shared-rule register for scoped candidates only |
-| dwi_tri_pushkara | U; see shared-rule register for scoped candidates only |
-| ganda_moola | U; see shared-rule register for scoped candidates only |
-| eclipses | U; see shared-rule register for scoped candidates only |
-| other_doshas | U; see shared-rule register for scoped candidates only |
-| apavada | A: VASTU_SHANTI-003 |
-| regional | U; see shared-rule register for scoped candidates only |
-| chandra_vasa | U; see shared-rule register for scoped candidates only |
+|tithi|U|
+|paksha|U|
+|vara|U|
+|nakshatra|A|
+|tara_bala|U|
+|chandra_bala|U|
+|yoga|U|
+|karana|U|
+|lagna|U|
+|lagna_shuddhi|A|
+|masa|U|
+|ayana|U|
+|ritu|U|
+|guru_shukra_asta|U|
+|adhika_masa|U|
+|kharmas|U|
+|holashtak|U|
+|pitru_paksha|U|
+|chaturmas|U|
+|panchaka|U|
+|bhadra|U|
+|hora|U|
+|choghadiya|U|
+|abhijit|U|
+|rahu_kala|U|
+|yamaganda|U|
+|gulika|U|
+|dur_muhurta|U|
+|varjyam|U|
+|dwi_tri_pushkara|U|
+|ganda_moola|U|
+|eclipses|U|
+|other_doshas|U|
+|apavada|A|
+|regional|U|
+|chandra_vasa|U|
+|age|U|
+|calendar_recording|U|
+|deity|U|
+|disha_shool|U|
+|event_relative_day|U|
+|procedure|A|
+|ritual_direction|U|
+|ritual_location|U|
+|sequence|U|
+|time_of_day|U|
 
-## Explicit gaps / implementation guardrails
+## Remaining gaps
 
-- All requested factors are audited, but most are not independently attested for every activity. General bans must carry source, scope and exception edges.
-- Modern activity-to-Sanskrit mappings, regional school, calendrical month convention, age basis, birth inputs and start/end instants require explicit metadata.
-- Do not execute O/W records or undecoded cryptograms as verified rules. Silence is unknown, not allowed.
-- No North/South/Gujarati default is inferred from language or geography alone.
+A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).

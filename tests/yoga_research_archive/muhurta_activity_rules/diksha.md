@@ -1,87 +1,108 @@
 # Diksha / mantra initiation
 
-Status: research tranche, not a complete or production-ready rule set.
+Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
 
-## Attested activity-specific records
+## Source-indexed evidence
 
-T = short visually checked scan passage only; P = checked typed primary-work witness (print edition not collated); W = attributed/web witness requiring edition collation; O = OCR-derived preliminary interpretation, NOT scan-verified. All paraphrases below are **Interp.**; quoted snippets are VQ only from typed pages, never OCR.
+All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
 
 ### DIKSHA-001 — masa [O]
 
 Interp. Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika). Edition/witness limitations: see corpus.md source register.
+Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `DIKSHA-001@pass1` (ID retained).
 
 ### DIKSHA-002 — nakshatra [O]
 
 Interp. Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika). Edition/witness limitations: see corpus.md source register.
+Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62](https://archive.org/details/Kalaprakashika).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `DIKSHA-002@pass1` (ID retained).
 
 ### DIKSHA-003 — tithi [O]
 
 Interp. Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.
 
-Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64](https://archive.org/details/Kalaprakashika). Edition/witness limitations: see corpus.md source register.
+Source: [Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64](https://archive.org/details/Kalaprakashika).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `DIKSHA-003@pass1` (ID retained).
 
 ### DIKSHA-004 — masa [T]
 
 Interp. The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.
 
-Source: [Kalaprakasika X printed61 / PDF91](https://archive.org/details/Kalaprakashika). Edition/witness limitations: see corpus.md source register.
+Source: [Kalaprakasika X printed61 / PDF91](https://archive.org/details/Kalaprakashika).
 
-TRANSCRIBED (scan visually checked): “Magha tends to intellectual growth”
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
 
-TRANSCRIBED (same page): “No Manthra should be commenced during the months of Ashada, Badhrapadha, Margasira and Magha which are known as Pithur-Masa.”
+TRANSCRIBED: “Magha tends to intellectual growth”
 
-## Complete requested-factor audit
+TRANSCRIBED: “No Manthra should be commenced during the months of Ashada, Badhrapadha, Margasira and Magha which are known as Pithur-Masa.”
 
-A = direct activity record above (may be partial); O = OCR preliminary only; G? = candidate shared rule, **not inherited automatically**; U = no verified activity-specific rule in this tranche. No U means permission.
+Supersedes: `DIKSHA-004@pass1` (ID retained).
 
-| Factor | Coverage |
+## Factor audit (primary tags, no shared-rule inheritance)
+
+|Factor|Coverage|
 |---|---|
-| tithi | O: DIKSHA-003 |
-| paksha | U; see shared-rule register for scoped candidates only |
-| vara | U; see shared-rule register for scoped candidates only |
-| nakshatra | O: DIKSHA-002 |
-| tara_bala | U; see shared-rule register for scoped candidates only |
-| chandra_bala | U; see shared-rule register for scoped candidates only |
-| yoga | U; see shared-rule register for scoped candidates only |
-| karana | U; see shared-rule register for scoped candidates only |
-| lagna | U; see shared-rule register for scoped candidates only |
-| lagna_shuddhi | U; see shared-rule register for scoped candidates only |
-| masa | A: DIKSHA-001, DIKSHA-004 |
-| ayana | U; see shared-rule register for scoped candidates only |
-| ritu | U; see shared-rule register for scoped candidates only |
-| guru_shukra_asta | U; see shared-rule register for scoped candidates only |
-| adhika_masa | U; see shared-rule register for scoped candidates only |
-| kharmas | U; see shared-rule register for scoped candidates only |
-| holashtak | U; see shared-rule register for scoped candidates only |
-| pitru_paksha | U; see shared-rule register for scoped candidates only |
-| chaturmas | U; see shared-rule register for scoped candidates only |
-| panchaka | U; see shared-rule register for scoped candidates only |
-| bhadra | U; see shared-rule register for scoped candidates only |
-| hora | U; see shared-rule register for scoped candidates only |
-| choghadiya | U; see shared-rule register for scoped candidates only |
-| abhijit | U; see shared-rule register for scoped candidates only |
-| rahu_kala | U; see shared-rule register for scoped candidates only |
-| yamaganda | U; see shared-rule register for scoped candidates only |
-| gulika | U; see shared-rule register for scoped candidates only |
-| dur_muhurta | U; see shared-rule register for scoped candidates only |
-| varjyam | U; see shared-rule register for scoped candidates only |
-| dwi_tri_pushkara | U; see shared-rule register for scoped candidates only |
-| ganda_moola | U; see shared-rule register for scoped candidates only |
-| eclipses | U; see shared-rule register for scoped candidates only |
-| other_doshas | U; see shared-rule register for scoped candidates only |
-| apavada | U; see shared-rule register for scoped candidates only |
-| regional | U; see shared-rule register for scoped candidates only |
-| chandra_vasa | U; see shared-rule register for scoped candidates only |
+|tithi|O|
+|paksha|U|
+|vara|U|
+|nakshatra|O|
+|tara_bala|U|
+|chandra_bala|U|
+|yoga|U|
+|karana|U|
+|lagna|U|
+|lagna_shuddhi|U|
+|masa|A|
+|ayana|U|
+|ritu|U|
+|guru_shukra_asta|U|
+|adhika_masa|U|
+|kharmas|U|
+|holashtak|U|
+|pitru_paksha|U|
+|chaturmas|U|
+|panchaka|U|
+|bhadra|U|
+|hora|U|
+|choghadiya|U|
+|abhijit|U|
+|rahu_kala|U|
+|yamaganda|U|
+|gulika|U|
+|dur_muhurta|U|
+|varjyam|U|
+|dwi_tri_pushkara|U|
+|ganda_moola|U|
+|eclipses|U|
+|other_doshas|U|
+|apavada|U|
+|regional|U|
+|chandra_vasa|U|
+|age|U|
+|calendar_recording|U|
+|deity|U|
+|disha_shool|U|
+|event_relative_day|U|
+|procedure|U|
+|ritual_direction|U|
+|ritual_location|U|
+|sequence|U|
+|time_of_day|U|
 
-## Explicit gaps / implementation guardrails
+## Remaining gaps
 
-- All requested factors are audited, but most are not independently attested for every activity. General bans must carry source, scope and exception edges.
-- Modern activity-to-Sanskrit mappings, regional school, calendrical month convention, age basis, birth inputs and start/end instants require explicit metadata.
-- Do not execute O/W records or undecoded cryptograms as verified rules. Silence is unknown, not allowed.
-- No North/South/Gujarati default is inferred from language or geography alone.
+A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).

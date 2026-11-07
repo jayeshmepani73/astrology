@@ -1,0 +1,43 @@
+{
+  "kind": "input",
+  "version": "1.0.0",
+  "activity_id": "vivah",
+  "activity_mapping": {
+    "stage": "ceremony",
+    "mapping_basis": "Canonical corpus activity, not modern-label inference."
+  },
+  "facts": {
+    "tithi.day_in_paksha": {
+      "state": "KNOWN",
+      "value": 3,
+      "basis": "Fixture categorical assertion; no astronomical endpoint derivation claimed.",
+      "unit": null
+    },
+    "tithi.is_amavasya": {
+      "state": "KNOWN",
+      "value": false,
+      "basis": "Fixture categorical assertion; no astronomical endpoint derivation claimed.",
+      "unit": null
+    },
+    "vara": {
+      "state": "KNOWN",
+      "value": "Monday",
+      "basis": "Fixture categorical assertion; no astronomical endpoint derivation claimed.",
+      "unit": null
+    },
+    "abhijit.muhurta_active": {
+      "state": "KNOWN",
+      "value": false,
+      "basis": "Fixture categorical assertion; no astronomical endpoint derivation claimed.",
+      "unit": null
+    }
+  },
+  "calendar_context": {
+    "timezone": null,
+    "location_basis": null,
+    "day_boundary": null,
+    "month_convention": null,
+    "star_mode": null,
+    "temporal_endpoints": "UNKNOWN"
+  }
+}

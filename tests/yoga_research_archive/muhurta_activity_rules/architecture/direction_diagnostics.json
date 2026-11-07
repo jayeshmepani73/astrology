@@ -1,0 +1,47 @@
+{
+  "kind": "direction_diagnostics",
+  "version": "1.0.0",
+  "rule_id": "TRAVEL-003",
+  "citation": "MC 11.10",
+  "tier": "T2",
+  "join_semantics": "UNKNOWN",
+  "markers": [
+    {
+      "direction": "east",
+      "nakshatra": "Jyeshtha",
+      "weekdays": [
+        "Monday",
+        "Saturday"
+      ]
+    },
+    {
+      "direction": "south",
+      "nakshatra": "Purvabhadrapada",
+      "weekdays": [
+        "Thursday"
+      ]
+    },
+    {
+      "direction": "west",
+      "nakshatra": "Rohini",
+      "weekdays": [
+        "Sunday",
+        "Friday"
+      ]
+    },
+    {
+      "direction": "north",
+      "nakshatra": "Uttaraphalguni",
+      "weekdays": [
+        "Tuesday",
+        "Wednesday"
+      ]
+    }
+  ],
+  "effect": "MARKERS_ONLY_NOT_A_JOURNEY_VERDICT",
+  "exception_candidates": [
+    "TRAVEL-004",
+    "TRAVEL-005"
+  ],
+  "exceptions_target_link_status": "UNRESOLVED"
+}

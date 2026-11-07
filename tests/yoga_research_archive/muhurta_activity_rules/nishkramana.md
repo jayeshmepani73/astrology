@@ -1,85 +1,116 @@
 # Nishkramana / first outing
 
-Status: research tranche, not a complete or production-ready rule set.
+Second-pass research update 2026-11-07 08:36 IST. Incomplete; no row is an executable permission.
 
 
 
-## Attested activity-specific records
+## Source-indexed evidence
 
-T = short visually checked scan passage only; P = checked typed primary-work witness (print edition not collated); W = attributed/web witness requiring edition collation; O = OCR-derived preliminary interpretation, NOT scan-verified. All paraphrases below are **Interp.**; quoted snippets are VQ only from typed pages, never OCR.
+All `interpretation` prose is **Interp.** VQ is from typed witnesses; TRANSCRIBED only from visually read scans. P=typed primary-work witness (or identified modern typed source), T=visually checked source assertion, O=OCR-only, W=attributed/secondary. T does not make a paraphrase a quotation.
 
 ### NISHKRAMANA-001 — masa [P]
 
 Interp. Fourth month or twelfth day; use travel times by explicit cross-reference.
 
-Source: [MC 5.15](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः). Edition/witness limitations: see corpus.md source register.
+Source: [MC 5.15](https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः).
+
+`source_class=jyotisha`; `text_type=electional_treatise`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
 
 VQ: “निष्क्रमणं चतुर्थमासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात्”
+
+Supersedes: `NISHKRAMANA-001@pass1` (ID retained).
 
 ### NISHKRAMANA-002 — masa [P]
 
 Interp. Jyotirnibandha quoting Yama: third/fourth month; Sun sight in third, Moon in fourth. Madanaratna permits at annaprashana.
 
-Source: [Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna](https://www.transliteral.org/pages/z130710000944/view). Edition/witness limitations: see corpus.md source register.
+Source: [Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna](https://www.transliteral.org/pages/z130710000944/view).
+
+`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `NISHKRAMANA-002@pass1` (ID retained).
 
 ### NISHKRAMANA-003 — nakshatra [P]
 
 Interp. Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira; favourable tara and Moon.
 
-Source: [Nirnayasindhu III purvardha, Vyasa](https://www.transliteral.org/pages/z130710000944/view). Edition/witness limitations: see corpus.md source register.
+Source: [Nirnayasindhu III purvardha, Vyasa](https://www.transliteral.org/pages/z130710000944/view).
+
+`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
+
+Supersedes: `NISHKRAMANA-003@pass1` (ID retained).
 
 ### NISHKRAMANA-004 — vara [P]
 
 Interp. Wed/Thu/Fri; no rikta; lagna benefic-aspected. Sanskrit sign string includes mrgari; Marathi rendering only Virgo/Aquarius/Libra/Leo; exact sign parsing U.
 
-Source: [Nirnayasindhu III purvardha, Vyasa](https://www.transliteral.org/pages/z130710000944/view). Edition/witness limitations: see corpus.md source register.
+Source: [Nirnayasindhu III purvardha, Vyasa](https://www.transliteral.org/pages/z130710000944/view).
 
-## Complete requested-factor audit
+`source_class=nibandha`; `text_type=ritual_digest`; `change_status=metadata_enriched`; `record_type=evidence_assertion`.
 
-A = direct activity record above (may be partial); O = OCR preliminary only; G? = candidate shared rule, **not inherited automatically**; U = no verified activity-specific rule in this tranche. No U means permission.
+Supersedes: `NISHKRAMANA-004@pass1` (ID retained).
 
-| Factor | Coverage |
+### NISHKRAMANA-005 — masa [P]
+
+Interp. Fourth month for infant leaving the house.
+
+Source: [Manusmrti2.34; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)](https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm).
+
+`source_class=smriti`; `text_type=dharmasastra_smriti`; `change_status=new`; `record_type=atomic_condition`.
+
+VQ: “caturthe māsi kartavyaṃ śiśor niṣkramaṇaṃ gṛhāt”
+
+## Factor audit (primary tags, no shared-rule inheritance)
+
+|Factor|Coverage|
 |---|---|
-| tithi | U; see shared-rule register for scoped candidates only |
-| paksha | U; see shared-rule register for scoped candidates only |
-| vara | A: NISHKRAMANA-004 |
-| nakshatra | A: NISHKRAMANA-003 |
-| tara_bala | U; see shared-rule register for scoped candidates only |
-| chandra_bala | U; see shared-rule register for scoped candidates only |
-| yoga | U; see shared-rule register for scoped candidates only |
-| karana | U; see shared-rule register for scoped candidates only |
-| lagna | U; see shared-rule register for scoped candidates only |
-| lagna_shuddhi | U; see shared-rule register for scoped candidates only |
-| masa | A: NISHKRAMANA-001, NISHKRAMANA-002 |
-| ayana | U; see shared-rule register for scoped candidates only |
-| ritu | U; see shared-rule register for scoped candidates only |
-| guru_shukra_asta | U; see shared-rule register for scoped candidates only |
-| adhika_masa | U; see shared-rule register for scoped candidates only |
-| kharmas | U; see shared-rule register for scoped candidates only |
-| holashtak | U; see shared-rule register for scoped candidates only |
-| pitru_paksha | U; see shared-rule register for scoped candidates only |
-| chaturmas | U; see shared-rule register for scoped candidates only |
-| panchaka | U; see shared-rule register for scoped candidates only |
-| bhadra | U; see shared-rule register for scoped candidates only |
-| hora | U; see shared-rule register for scoped candidates only |
-| choghadiya | U; see shared-rule register for scoped candidates only |
-| abhijit | U; see shared-rule register for scoped candidates only |
-| rahu_kala | U; see shared-rule register for scoped candidates only |
-| yamaganda | U; see shared-rule register for scoped candidates only |
-| gulika | U; see shared-rule register for scoped candidates only |
-| dur_muhurta | U; see shared-rule register for scoped candidates only |
-| varjyam | U; see shared-rule register for scoped candidates only |
-| dwi_tri_pushkara | U; see shared-rule register for scoped candidates only |
-| ganda_moola | U; see shared-rule register for scoped candidates only |
-| eclipses | U; see shared-rule register for scoped candidates only |
-| other_doshas | U; see shared-rule register for scoped candidates only |
-| apavada | U; see shared-rule register for scoped candidates only |
-| regional | U; see shared-rule register for scoped candidates only |
-| chandra_vasa | U; see shared-rule register for scoped candidates only |
+|tithi|U|
+|paksha|U|
+|vara|A|
+|nakshatra|A|
+|tara_bala|U|
+|chandra_bala|U|
+|yoga|U|
+|karana|U|
+|lagna|U|
+|lagna_shuddhi|U|
+|masa|A|
+|ayana|U|
+|ritu|U|
+|guru_shukra_asta|U|
+|adhika_masa|U|
+|kharmas|U|
+|holashtak|U|
+|pitru_paksha|U|
+|chaturmas|U|
+|panchaka|U|
+|bhadra|U|
+|hora|U|
+|choghadiya|U|
+|abhijit|U|
+|rahu_kala|U|
+|yamaganda|U|
+|gulika|U|
+|dur_muhurta|U|
+|varjyam|U|
+|dwi_tri_pushkara|U|
+|ganda_moola|U|
+|eclipses|U|
+|other_doshas|U|
+|apavada|U|
+|regional|U|
+|chandra_vasa|U|
+|age|U|
+|calendar_recording|U|
+|deity|U|
+|disha_shool|U|
+|event_relative_day|U|
+|procedure|U|
+|ritual_direction|U|
+|ritual_location|U|
+|sequence|U|
+|time_of_day|U|
 
-## Explicit gaps / implementation guardrails
+## Remaining gaps
 
-- All requested factors are audited, but most are not independently attested for every activity. General bans must carry source, scope and exception edges.
-- Modern activity-to-Sanskrit mappings, regional school, calendrical month convention, age basis, birth inputs and start/end instants require explicit metadata.
-- Do not execute O/W records or undecoded cryptograms as verified rules. Silence is unknown, not allowed.
-- No North/South/Gujarati default is inferred from language or geography alone.
+A=typed/scan evidence indexed, O=only secondary/preliminary, U=not independently indexed. An A is not exhaustive or agreement. All omitted factors and regional application remain unknown, not automatically permitted. See [collation register](collation_register.tsv), [source scope](source_scope_register.tsv), [windows](window_algorithms.md), [conflicts](conflicts_pass2.md), and [changelog](CHANGELOG.md).
