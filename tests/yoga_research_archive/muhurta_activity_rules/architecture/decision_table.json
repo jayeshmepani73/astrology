@@ -1,202 +1,166 @@
 {
   "kind": "decision_table",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "paths": [
     {
-      "id": "P01",
-      "condition": "Malformed schema or semantic range/type",
+      "id": "T01_INVALID_INPUT",
       "status": "INVALID_INPUT",
-      "valid": "false",
-      "action": "Collect every validation diagnostic; no religious evaluation."
+      "condition": "Malformed schema/type/range/selection; all diagnostics gathered before terminal return."
     },
     {
-      "id": "P02",
-      "condition": "Unknown activity identifier or invalid tradition option",
-      "status": "INVALID_INPUT",
-      "valid": "false",
-      "action": "No silent alias or modern-rite mapping."
-    },
-    {
-      "id": "P03",
-      "condition": "Activity known, no records/cells U",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Emit factor gap for every requested factor, including Chhathi."
-    },
-    {
-      "id": "P04",
-      "condition": "Source profile not selected",
+      "id": "T02_BUNDLE_EXCLUDED",
       "status": "NOT_SELECTED",
-      "valid": "null",
-      "action": "Retain rejected selection reason; do not report no source as permission."
+      "condition": "Source bundle retained as provenance, never an active predicate."
     },
     {
-      "id": "P05",
-      "condition": "O/W record or unformalized selected record",
+      "id": "T03_RULE_DISABLED",
+      "status": "NOT_SELECTED",
+      "condition": "Explicit optional rule or tradition mask rejected; reason retained."
+    },
+    {
+      "id": "T04_SCOPE_UNKNOWN",
       "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Preserve raw record; no arbitrary prose evaluation."
+      "condition": "Applicability data missing; never assume applicable."
     },
     {
-      "id": "P06",
-      "condition": "Predicate input absent or explicitly unknown",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Do not substitute zero, empty string, false or defaults."
-    },
-    {
-      "id": "P07",
-      "condition": "MEMBER true",
-      "status": "MATCH",
-      "valid": "null",
-      "action": "Predicate truth only; effect separate."
-    },
-    {
-      "id": "P08",
-      "condition": "MEMBER false",
-      "status": "NO_MATCH",
-      "valid": "null",
-      "action": "False predicate is not global allow."
-    },
-    {
-      "id": "P09",
-      "condition": "ANY has true and unknown",
-      "status": "MATCH",
-      "valid": "null",
-      "action": "All child reasons retained; true disjunction independent of unknown child."
-    },
-    {
-      "id": "P10",
-      "condition": "ANY no true; at least one unknown",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Do not collapse unknown to false."
-    },
-    {
-      "id": "P11",
-      "condition": "ANY all false",
-      "status": "NO_MATCH",
-      "valid": "null",
-      "action": "All categorical alternatives excluded."
-    },
-    {
-      "id": "P12",
-      "condition": "ALL has false and unknown",
-      "status": "NO_MATCH",
-      "valid": "null",
-      "action": "All child reasons retained; false conjunction independent of unknown child."
-    },
-    {
-      "id": "P13",
-      "condition": "ALL no false; at least one unknown",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Cannot assert all requirements."
-    },
-    {
-      "id": "P14",
-      "condition": "ALL all true",
-      "status": "MATCH",
-      "valid": "null",
-      "action": "All conjuncts known."
-    },
-    {
-      "id": "P15",
-      "condition": "Complete forbid clause MATCH",
-      "status": "FORBID",
-      "valid": "false",
-      "action": "Local prohibition established; all activity gaps remain."
-    },
-    {
-      "id": "P16",
-      "condition": "Complete forbid clause NO_MATCH",
-      "status": "PASS",
-      "valid": "true",
-      "action": "Passes this prohibition check only."
-    },
-    {
-      "id": "P17",
-      "condition": "Partial record has matching prohibition",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "known_forbid=true retained; unresolved residual not dropped."
-    },
-    {
-      "id": "P18",
-      "condition": "WITH and evidenced exact cancellation target + predicate known true",
-      "status": "CANCELLED",
-      "valid": "null",
-      "action": "Retain original signal and reason edge; never erase unrelated conditions."
-    },
-    {
-      "id": "P19",
-      "condition": "WITH exception target/predicate unknown",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Record pending exception; do not cancel any target."
-    },
-    {
-      "id": "P20",
-      "condition": "WITHOUT cancellation candidate",
-      "status": "NOT_APPLIED_MODE",
-      "valid": "null",
-      "action": "Still report existence and unresolved scope; formation exclusions run."
-    },
-    {
-      "id": "P21",
-      "condition": "Opposed sourced effects proven for same selected target/scope",
-      "status": "CONFLICT",
-      "valid": "null",
-      "action": "No union/intersection/priority invented; preserve both chains."
-    },
-    {
-      "id": "P22",
-      "condition": "Known conflict candidate but not all predicates/scope resolved",
-      "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Emit pending_conflict; not false assertion of realized contradiction."
-    },
-    {
-      "id": "P23",
-      "condition": "Complete applicable domain, all requirements satisfied, no unknowns/conflicts",
-      "status": "ALLOW",
-      "valid": "true",
-      "action": "Reserved architecture path; unreachable for current incomplete activity corpus."
-    },
-    {
-      "id": "P24",
-      "condition": "Complete applicable domain, prohibition survives all scoped exceptions",
-      "status": "FORBID",
-      "valid": "false",
-      "action": "Reserved full-activity path; current record gaps prevent it."
-    },
-    {
-      "id": "P25",
-      "condition": "Domain applicability proven false",
+      "id": "T05_OUTSIDE_SCOPE",
       "status": "NOT_APPLICABLE",
-      "valid": "null",
-      "action": "Not equivalent to missing input or source-profile exclusion."
+      "condition": "Applicability predicate proven false."
     },
     {
-      "id": "P26",
-      "condition": "Any remaining full-activity gap",
+      "id": "T06_UNFORMALIZED",
       "status": "UNKNOWN",
-      "valid": "null",
-      "action": "Include known forbids, local passes, unresolved variants, missing factors."
+      "condition": "Natural-language predicate/effect unresolved."
     },
     {
-      "id": "P27",
-      "condition": "Compare modes identical",
+      "id": "T07_PREDICATE_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Required fact absent/unknown; all child diagnostics retained."
+    },
+    {
+      "id": "T08_FORBID_MATCH",
+      "status": "FORBID",
+      "condition": "Explicit sourced prohibition matches."
+    },
+    {
+      "id": "T09_ALLOW_MATCH",
+      "status": "ALLOW",
+      "condition": "Explicit sourced permission matches, clause scope only."
+    },
+    {
+      "id": "T10_REQUIRE_MATCH",
+      "status": "SATISFIED",
+      "condition": "Stated requirement satisfied; not universal permission."
+    },
+    {
+      "id": "T11_RECOMMEND_MATCH",
+      "status": "RECOMMENDED",
+      "condition": "Source recommendation; not a requirement or allowlist complement."
+    },
+    {
+      "id": "T12_ORDINARY_MATCH",
+      "status": "ORDINARY",
+      "condition": "Source middling grade preserved."
+    },
+    {
+      "id": "T13_DISFAVOUR_MATCH",
+      "status": "DISFAVOURED",
+      "condition": "Disapproval not silently promoted to universal prohibition."
+    },
+    {
+      "id": "T14_EXEMPTION_DECLARED",
+      "status": "EXEMPTION_DECLARED",
+      "condition": "No-special-muhurta wording; no unnamed target cancelled."
+    },
+    {
+      "id": "T15_FORBID_MISS",
+      "status": "PASS",
+      "condition": "This prohibition did not trigger; no global approval."
+    },
+    {
+      "id": "T16_POSITIVE_MISS",
+      "status": "UNKNOWN",
+      "condition": "Positive permission/recommendation/requirement not matched; no invented forbidden complement."
+    },
+    {
+      "id": "T17_PARTIAL_RECORD",
+      "status": "UNKNOWN",
+      "condition": "Retain known signal and unresolved residual."
+    },
+    {
+      "id": "T18_EXCEPTION_PENDING",
+      "status": "UNKNOWN",
+      "condition": "Potentially negating exact edge trigger unresolved; base forbid retained."
+    },
+    {
+      "id": "T19_EXACT_TARGET_CANCELLED",
+      "status": "CANCELLED",
+      "condition": "Only exact named prohibition suppressed; original reason kept."
+    },
+    {
+      "id": "T20_ACTIVITY_INCOMPLETE",
+      "status": "UNKNOWN",
+      "condition": "Every activity/factor record scanned; no universal complete profile."
+    },
+    {
+      "id": "T21_PROFILE_LOCAL_FORBID",
+      "status": "FORBID",
+      "condition": "Selected source-clause profile only, not complete activity."
+    },
+    {
+      "id": "T22_PROFILE_LOCAL_ALLOW",
+      "status": "ALLOW",
+      "condition": "Positive explicit source-clause permission only."
+    },
+    {
+      "id": "T23_PROFILE_LOCAL_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Selected profile has gaps; no closed-world complement."
+    },
+    {
+      "id": "T24_WINDOW_BOUNDS",
+      "status": "COMPUTED",
+      "condition": "Exact interval bounds; source endpoints still unknown."
+    },
+    {
+      "id": "T25_WINDOW_MAPPING",
+      "status": "COMPUTED",
+      "condition": "Absolute direction/loka/combination mapping, not auspiciousness."
+    },
+    {
+      "id": "T26_WINDOW_UNRESOLVED",
+      "status": "UNKNOWN",
+      "condition": "Code/data exists but semantics incomplete."
+    },
+    {
+      "id": "T27_WINDOW_ENDPOINT_UNKNOWN",
+      "status": "UNKNOWN",
+      "condition": "Exact endpoint is undecidable under source endpoint policy."
+    },
+    {
+      "id": "T28_WINDOW_ACTIVE",
+      "status": "COMPUTED",
+      "condition": "Strict interior membership, or explicit T3 half-open option."
+    },
+    {
+      "id": "T29_CANDIDATES_UNRANKED",
+      "status": "UNKNOWN",
+      "condition": "No invented source/tradition precedence."
+    },
+    {
+      "id": "T30_MODES_IDENTICAL",
       "status": "UNCHANGED",
-      "valid": "null",
-      "action": "No equality-as-proof that cancellations do not exist."
+      "condition": "Domain effects same; does not mean no cancellations exist."
     },
     {
-      "id": "P28",
-      "condition": "Compare modes different",
+      "id": "T31_MODES_DIFFERENT",
       "status": "DIFFERENT",
-      "valid": "null",
-      "action": "Explain exact evidenced edges or unresolved-mode diagnostics; no ranking."
+      "condition": "Exact evidenced exception edges changed local effects."
+    },
+    {
+      "id": "T32_ARITHMETIC_ONLY",
+      "status": "COMPUTED",
+      "condition": "Exact numeric result, source tithi semantics not inferred."
     }
   ]
 }

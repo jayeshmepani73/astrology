@@ -1,0 +1,141 @@
+{
+  "kind": "criteria_audit",
+  "version": "1.0.0",
+  "basis": "Exact parent criteria supplied for this revision; EXTRACT fidelity overrides audit ideals.",
+  "normalized_corpus_sha256_before_revision": "9301c8a4e2e63b5b4d175b5fc97d9fb167a5ab4e866b7a64e40c54eb702c403a",
+  "criteria": [
+    {
+      "id": 1,
+      "criterion_verbatim": "Forward chain deterministic top-down pass no backtracking.",
+      "audit_result": "PASS_ENGINEERING",
+      "locations": "Sections 3.1–3.5; PREPARE_INPUT, EVALUATE_RECORD, CLASSIFY_ACTIVITY, EVALUATE_BOTH.",
+      "gap_or_scope": "Bounded forward traversal collects results once per mode. AST recursion is structural traversal, not rule-search backtracking; cancellations operate on retained results. No claim that all natural-language religious conditions are formalized."
+    },
+    {
+      "id": 2,
+      "criterion_verbatim": "Explicit IF/ELSE IF/ELSE not lookup tables.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Sections 3.1–3.5; EVALUATE_PREDICATE and CLASSIFY_ACTIVITY explicit branches.",
+      "gap_or_scope": "Membership sets encode actual source values, not a status-dispatch table. Source/variant registries and direction marker rows are lookup data; unresolved category/jurisdiction logic is not rewritten as fake explicit religious branches. Some helper functions remain abstract."
+    },
+    {
+      "id": 3,
+      "criterion_verbatim": "Precompute named AND/OR/NOT booleans; no complex inline tests.",
+      "audit_result": "PASS_ENGINEERING",
+      "locations": "Sections 3.1–3.5; group_selection_needed, reject_selected_option, is_composite_node, prohibition_matches, all_clauses_not_selected, applies, domain_incomplete.",
+      "gap_or_scope": "Compound branch tests are replaced by named booleans in normative pseudocode. The validation helper is real validation code, not a claim that unformalized source prose satisfies this ideal."
+    },
+    {
+      "id": 4,
+      "criterion_verbatim": "Name thresholds/arithmetic no magic numbers.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Section 0 exact-value contract; Section 3.2 Named constants and boundary audit.",
+      "gap_or_scope": "Categorical sourced constants and engineering numeric limits are named. Religious clock/month/strength thresholds and formulas remain UNKNOWN; quoted quantities are preserved, not executable magic-number defaults."
+    },
+    {
+      "id": 5,
+      "criterion_verbatim": "Number priorities in comments; justify N over N+1; match execution.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Section 1; numbered local P1–P4 comments in Section 3 functions; Section 3.5 aggregation.",
+      "gap_or_scope": "Comments justify engineering stage order and match the pseudocode sequence. They do not certify religious precedence. Source priority among factors, overrides and traditions is unresolved; not every unformalized per-rule branch has numbered executable priorities."
+    },
+    {
+      "id": 6,
+      "criterion_verbatim": "Per check open/closed/half-open endpoints; flag mixed boundaries.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Section 3.2 boundary audit; seven normalized clause boundary_policy values; Section 6 Trace C.",
+      "gap_or_scope": "Categorical membership uses exact equality, not interval endpoints; transport ordinal range is closed [1,15]. Time-window/month boundaries are UNKNOWN, with possible mixed-boundary comparisons explicitly blocked. No invented clock or ghati endpoints."
+    },
+    {
+      "id": 7,
+      "criterion_verbatim": "Separate selection/evaluation/candidate-comparison functions.",
+      "audit_result": "PASS_ENGINEERING",
+      "locations": "Sections 3.1 SELECT_RECORD/SELECT_CLAUSE; Sections 3.2–3.5 evaluation; Section 3.5 COMPARE_CANDIDATES and COMPARE_RESULTS.",
+      "gap_or_scope": "Candidate comparison is distinct from cancellation-mode comparison. It retains both chains and returns NULL preference because no sourced ranking exists. No runnable date-candidate generator or ranking algorithm is claimed."
+    },
+    {
+      "id": 8,
+      "criterion_verbatim": "Every branch fallback named NONE/null unless EXTRACT lacks it.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Sections 0 and 3; initial UNKNOWN/NULL results, NOT_PROVIDED facts, NULL preferred_candidate.",
+      "gap_or_scope": "Named envelope fallbacks exist, but not every IF has an explicit ELSE statement. Missing source outcomes remain UNKNOWN rather than an invented religious NONE outcome. Structural data functions retain named empty lists/maps where required."
+    },
+    {
+      "id": 9,
+      "criterion_verbatim": "Boolean flags for optional rules.",
+      "audit_result": "FAIL_AUDIT_IDEAL",
+      "locations": "Section 3.4 apply_cancellations/skip_cancellations; config.json evaluation_modes/source_profiles/tradition_selection.",
+      "gap_or_scope": "Cancellation mode has named booleans, but per-optional-rule Boolean configuration flags are not provided. Profile/variant selections remain arrays/string choices. Do not infer optionality of religious rules to fill this gap."
+    },
+    {
+      "id": 10,
+      "criterion_verbatim": "Branch by differing category/tier/jurisdiction/tradition.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Sections 2, 3.1, 3.2 EVALUATE_CLAUSE; variants.json; RULE_APPENDIX.md.",
+      "gap_or_scope": "Selection distinguishes profiles/options and O/W eligibility. Ancient-region mapping, many categories and tradition-specific applicability are unresolved; full jurisdiction branches are not supplied. Tiers remain provenance, not invented precedence."
+    },
+    {
+      "id": 11,
+      "criterion_verbatim": "Early RETURN when higher-priority terminal rule fires.",
+      "audit_result": "PASS_ENGINEERING",
+      "locations": "Section 3.5 CLASSIFY_ACTIVITY P1; validation helper invalid-input guard.",
+      "gap_or_scope": "Malformed/unknown identifiers are the genuine higher-priority engineering terminal gate and now return immediately with all validation diagnostics. No early religious rejection masks later exceptions, unknowns or conflicts; no sourced higher-priority religious terminal rule is asserted."
+    },
+    {
+      "id": 12,
+      "criterion_verbatim": "RESULT status/valid/computed_value/reason, rejected candidates/reasons.",
+      "audit_result": "PASS_ENGINEERING",
+      "locations": "Section 0; Sections 3.2–3.5 RESULT returns and candidate comparison; Section 4 rejected candidates; RULE_APPENDIX.md; example_output.json.",
+      "gap_or_scope": "Classifier results retain four fields, selection rejection, actual citations and gaps. Unranked candidates keep both chains. Auxiliary fact/predicate/report functions have explicitly separate helper shapes, not falsely advertised as classifier RESULT."
+    },
+    {
+      "id": 13,
+      "criterion_verbatim": "Unique status and reason per terminal path including rejection/null.",
+      "audit_result": "FAIL_AUDIT_IDEAL",
+      "locations": "Section 0 status vocabulary; DECISION_TABLE.md paths P01–P28; reason schema and example_output.json.",
+      "gap_or_scope": "Statuses are deliberately shared (especially UNKNOWN); not every terminal branch has a distinct status and a branch-specific unique reason ID. Rule/mode/factor IDs aid provenance but do not satisfy the stronger terminal-path uniqueness ideal. Do not claim otherwise."
+    },
+    {
+      "id": 14,
+      "criterion_verbatim": "Name later overrides negating earlier qualification.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Section 3.4 APPLY_CANCELLATIONS and MARK_EXACT_TARGET_CANCELLED; RULE_APPENDIX.md candidates; normalized cancellation_edges.",
+      "gap_or_scope": "Candidate exceptions/overrides are named and pre-cancellation evidence retained. Exact targets, trigger scopes and priority remain unresolved; zero executable override edges. Later qualification cannot be negated without textual evidence."
+    },
+    {
+      "id": 15,
+      "criterion_verbatim": "Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets.",
+      "audit_result": "PARTIAL_EXTRACT_GAP",
+      "locations": "Section 6; fixtures.json; validate.py; validation_report.json and TEST_REPORT.md.",
+      "gap_or_scope": "Fixtures cover missing/malformed, zero/negative, ordinal limits/neighbours, exact-value transport, empty sets and unresolved-window endpoint abstention. Religious continuous barely-pass/fail boundaries, real cancellation transformations and Dart runtime behavior are not testable from this extraction; no invented thresholds."
+    }
+  ],
+  "all_criteria_satisfied": false,
+  "remaining_failed_criterion_ids": [
+    9,
+    13
+  ],
+  "partial_criterion_ids": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    14,
+    15
+  ],
+  "engineering_pass_criterion_ids": [
+    1,
+    3,
+    7,
+    11,
+    12
+  ],
+  "corpus_partition": {
+    "fully_unresolved": 208,
+    "partial": 3,
+    "complete": 3,
+    "total": 214
+  }
+}

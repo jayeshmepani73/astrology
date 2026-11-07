@@ -1,0 +1,1043 @@
+{
+  "kind": "fixtures",
+  "version": "1.0.0",
+  "tests": [
+    {
+      "id": "trace_pass_local",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": 3,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "Only MC 6.55 prohibited-category check passes; no full marriage approval."
+    },
+    {
+      "id": "trace_reject_local",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": 4
+      },
+      "expected_status": "FORBID",
+      "expected_valid": false,
+      "expected_detail": "Known rikta match suffices for disjunction even while amavasya input missing; missing child retained."
+    },
+    {
+      "id": "trace_boundary_unknown",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "input": {
+        "vara": "Wednesday",
+        "abhijit.muhurta_active": null
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "At an unspecified Abhijit endpoint, no inclusive/exclusive boundary can be invented."
+    },
+    {
+      "id": "no_activity_allow",
+      "level": "activity",
+      "target": "vivah",
+      "input": {
+        "tithi.day_in_paksha": 3,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Complete activity has source gaps and unnormalized exceptions."
+    },
+    {
+      "id": "chhathi_all_unknown",
+      "level": "activity",
+      "target": "chhathi_shashthi_puja",
+      "input": {},
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Zero records; 36 U cells remain unknown."
+    },
+    {
+      "id": "missing_input",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {},
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "No default tithi."
+    },
+    {
+      "id": "null_input",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": null,
+        "tithi.is_amavasya": null
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Null represents unknown, never false/zero."
+    },
+    {
+      "id": "zero_ordinal",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": 0
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Engineering categorical ordinal range is 1..15; zero not missing."
+    },
+    {
+      "id": "negative_ordinal",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": -1
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No normalization or modulo applied."
+    },
+    {
+      "id": "upper_ordinal_15",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": 15,
+        "tithi.is_amavasya": true
+      },
+      "expected_status": "FORBID",
+      "expected_valid": false,
+      "expected_detail": "Amavasya supplied explicitly, not inferred from 15."
+    },
+    {
+      "id": "above_ordinal_15",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": 16
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No 30-day numbering silently accepted."
+    },
+    {
+      "id": "string_ordinal",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": "4"
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No string-to-number coercion."
+    },
+    {
+      "id": "bool_not_int",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "input": {
+        "tithi.day_in_paksha": true
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Python bool must not pass as integer."
+    },
+    {
+      "id": "empty_string",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "input": {
+        "vara": ""
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Empty value not a known weekday."
+    },
+    {
+      "id": "empty_known_values",
+      "level": "predicate",
+      "target": null,
+      "input": {
+        "op": "MEMBER",
+        "field": "vara",
+        "values": []
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Empty predicate sets forbidden by schema."
+    },
+    {
+      "id": "empty_conjunction",
+      "level": "predicate",
+      "target": null,
+      "input": {
+        "op": "ALL",
+        "args": []
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No vacuous religious pass."
+    },
+    {
+      "id": "zero_exact_quantity",
+      "level": "input",
+      "target": null,
+      "input": {
+        "longitude": {
+          "numerator": "0",
+          "denominator": "1"
+        }
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "Exact zero value is present; no longitude domain rule inferred."
+    },
+    {
+      "id": "denominator_zero",
+      "level": "input",
+      "target": null,
+      "input": {
+        "longitude": {
+          "numerator": "1",
+          "denominator": "0"
+        }
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Exact rational denominator must be positive."
+    },
+    {
+      "id": "float_rejected",
+      "level": "input",
+      "target": null,
+      "input": {
+        "longitude": 0.1
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No binary floating-point payloads."
+    },
+    {
+      "id": "not_wednesday",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "input": {
+        "vara": "Monday",
+        "abhijit.muhurta_active": null
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "Passes this conjunction-based prohibition only; unknown child still reported."
+    },
+    {
+      "id": "wednesday_abhijit",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "input": {
+        "vara": "Wednesday",
+        "abhijit.muhurta_active": true
+      },
+      "expected_status": "FORBID",
+      "expected_valid": false,
+      "expected_detail": "Known prohibited modern time-window fact, not the star."
+    },
+    {
+      "id": "partial_rejection",
+      "level": "rule",
+      "target": "TRAVEL-002",
+      "input": {
+        "tithi.day_in_paksha": 6
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Retain known_forbid=true, but residual clauses and exceptions unknown."
+    },
+    {
+      "id": "ocr_abstention",
+      "level": "rule",
+      "target": "VIVAH-013",
+      "input": {
+        "yoga": "Dhruva"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "No executable OCR correction."
+    },
+    {
+      "id": "typed_unparsed",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-002",
+      "input": {
+        "vara": "Thursday"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Auspicious day is not a numeric whitelist."
+    },
+    {
+      "id": "disha_markers_only",
+      "level": "direction",
+      "target": "TRAVEL-003",
+      "input": {
+        "direction": "east",
+        "vara": "Monday",
+        "nakshatra": "Jyeshtha"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "weekday_marker=true and star_marker=true; joint prohibition and exceptions still unresolved."
+    },
+    {
+      "id": "disha_nonmatch_unknown",
+      "level": "direction",
+      "target": "TRAVEL-003",
+      "input": {
+        "direction": "east",
+        "vara": "Tuesday",
+        "nakshatra": "Rohini"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Both markers false does not approve journey."
+    },
+    {
+      "id": "disha_missing_direction",
+      "level": "direction",
+      "target": "TRAVEL-003",
+      "input": {
+        "vara": "Monday"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "No inferred direction or star."
+    },
+    {
+      "id": "disha_invalid_direction",
+      "level": "direction",
+      "target": "TRAVEL-003",
+      "input": {
+        "direction": "up"
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No invented mapping to cardinal directions."
+    },
+    {
+      "id": "variant_valid",
+      "level": "selection",
+      "target": "SIMANTA_MONTHS",
+      "input": {
+        "option": "SIMANTONNAYANA-001"
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "Selection accepted only, unresolved pregnancy-month semantics unchanged."
+    },
+    {
+      "id": "variant_invalid",
+      "level": "selection",
+      "target": "SIMANTA_MONTHS",
+      "input": {
+        "option": "GUJARATI_DEFAULT"
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "No unsupported tradition default."
+    },
+    {
+      "id": "both_modes_unresolved",
+      "level": "mode_comparison",
+      "target": "vivah",
+      "input": {},
+      "expected_status": "UNCHANGED",
+      "expected_valid": null,
+      "expected_detail": "Both full activity statuses UNKNOWN; no executable cancellation edges, not no cancellations."
+    },
+    {
+      "id": "old_entry_scope",
+      "level": "activity",
+      "target": "griha_pravesh_old",
+      "input": {
+        "guru_shukra_asta": true
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Scoped exemption preserved but no guessed target edge or new-entry inheritance."
+    },
+    {
+      "id": "simanta_raman_not_verified",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-008",
+      "input": {},
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "OCR exception not executed in either mode."
+    },
+    {
+      "id": "empty_activity_id",
+      "level": "activity",
+      "target": "",
+      "input": {},
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Do not choose first corpus activity."
+    },
+    {
+      "id": "truth_ALL_True_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": true
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_True_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": false
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_True_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": null
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_False_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": true
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_False_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": false
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_False_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": null
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_None_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": true
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_None_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": false
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ALL_None_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ALL",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": null
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_True_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": true
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_True_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": false
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_True_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": true,
+          "b": null
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_False_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": true
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_False_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": false
+        }
+      },
+      "expected_status": "NO_MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_False_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": false,
+          "b": null
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_None_True",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": true
+        }
+      },
+      "expected_status": "MATCH",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_None_False",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": false
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "truth_ANY_None_None",
+      "level": "predicate_evaluation",
+      "target": null,
+      "input": {
+        "predicate": {
+          "op": "ANY",
+          "args": [
+            {
+              "op": "MEMBER",
+              "field": "a",
+              "values": [
+                true
+              ]
+            },
+            {
+              "op": "MEMBER",
+              "field": "b",
+              "values": [
+                true
+              ]
+            }
+          ]
+        },
+        "facts": {
+          "a": null,
+          "b": null
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_valid": null,
+      "expected_detail": "Full three-state truth table; unknown child diagnostics retained."
+    },
+    {
+      "id": "integral_float_rejected",
+      "level": "input",
+      "target": null,
+      "input": {
+        "longitude": 0.0
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_valid": false,
+      "expected_detail": "Even an integral binary-float transport value is rejected; exact zero uses integer or rational."
+    },
+    {
+      "id": "selected_rule_VIVAH-011",
+      "level": "selected_rule",
+      "target": "VIVAH-002",
+      "input": {
+        "group": "VIVAH_TITHI",
+        "option": "VIVAH-011",
+        "facts": {
+          "tithi.day_in_paksha": 3,
+          "tithi.is_amavasya": false
+        }
+      },
+      "expected_status": "NOT_SELECTED",
+      "expected_valid": null,
+      "expected_detail": "A selected source variant never unions competing tithi lists; checks remain local."
+    },
+    {
+      "id": "selected_rule_VIVAH-002",
+      "level": "selected_rule",
+      "target": "VIVAH-002",
+      "input": {
+        "group": "VIVAH_TITHI",
+        "option": "VIVAH-002",
+        "facts": {
+          "tithi.day_in_paksha": 3,
+          "tithi.is_amavasya": false
+        }
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "A selected source variant never unions competing tithi lists; checks remain local."
+    },
+    {
+      "id": "selected_rule_ALL_UNRESOLVED",
+      "level": "selected_rule",
+      "target": "VIVAH-002",
+      "input": {
+        "group": "VIVAH_TITHI",
+        "option": "ALL_UNRESOLVED",
+        "facts": {
+          "tithi.day_in_paksha": 3,
+          "tithi.is_amavasya": false
+        }
+      },
+      "expected_status": "PASS",
+      "expected_valid": true,
+      "expected_detail": "A selected source variant never unions competing tithi lists; checks remain local."
+    }
+  ]
+}

@@ -1,0 +1,2284 @@
+{
+  "sagai_vagdana": {
+    "title": "Sagai / vagdana / kanya-varana",
+    "scope": "Modern engagement is not automatically identical to kanya-varana or vara-varana. Separate stages; no rule transfer without explicit mapping.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars. Vara-varana separately: dhruva stars, Krittika and three Purvas.",
+        "citation": "MC 6.10–11",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः",
+        "status": "P",
+        "id": "SAGAI_VAGDANA-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Verse 6.11 says an auspicious day; no numeric weekday whitelist supplied here.",
+        "citation": "MC 6.11",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SAGAI_VAGDANA-002"
+      }
+    ]
+  },
+  "vivah": {
+    "title": "Vivaha / marriage",
+    "scope": "Election for the ceremony; matching/kuta is a separate dependency, not a substitute for election.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Without vedha: Mrigashira, Hasta, Mula, Anuradha, Magha, Rohini, Revati, three Uttaras and Swati. Do not globally reject Mula/Magha as gandamula.",
+        "citation": "MC 6.55–58",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "निर्वेधैः शशिकरमूलमैत्रपित्र्यब्राह्मान्त्योत्तरपवनैः शुभो विवाहः",
+        "status": "P",
+        "id": "VIVAH-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Reject rikta (4,9,14) and amavasya in this verse; it does not give Raman’s additional exclusions.",
+        "citation": "MC 6.55",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-002"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "No planet in seventh from lagna or Moon (jamitra); Mars eighth and Venus sixth disfavoured; Moon/lagna lord not sixth/eighth. Exact planet-placement prescriptions and exceptions must remain separate, not compressed to one empty-house rule.",
+        "citation": "MC 6.67,86–88",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-003"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Three gandantas, kartari, Moon conjunction, birth-lagna/rashi eighth and twelfth amsha issues; vedha/lata/pata/upagraha; rising/setting/navamsha defects.",
+        "citation": "MC 6.43–51,56–71,81–88,108–110",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-004"
+      },
+      {
+        "factor": "varjyam",
+        "interpretation": "Visha-nadi starts are encoded by star in 6.49–51; length four nadis scaled by actual star duration /60. Numeric table not decoded here because typed witness is visibly broken; U for executable offsets.",
+        "citation": "MC 6.49–51",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-005"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Budha/Shukra/Guru in kendra/trikona cancel specified defect groups in 6.89, not every imaginable ban. Additional cancellation claims in 6.68,90–91; keep all scopes distinct.",
+        "citation": "MC 6.68,88–91",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-006"
+      },
+      {
+        "factor": "abhijit",
+        "interpretation": "Wednesday Abhijit is prohibited among weekday durmuhurtas; Abhijit nakshatra definition in 6.55 is a DIFFERENT entity.",
+        "citation": "MC 6.52–55",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-007"
+      },
+      {
+        "factor": "regional",
+        "interpretation": "Upagraha in Kuru/Bahlika; pata-star in Kalinga/Vanga; lata in Saurashtra/Shalva; vedha all countries.",
+        "citation": "MC 6.63,69",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIVAH-008"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Godhuli declared free of many election checks in 6.100, yet 6.102 gives restrictions. Preserve both.",
+        "citation": "MC 6.100–102",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "नास्यामृक्षं न तिथिकरणं नैव लग्नस्य चिन्ता",
+        "status": "P",
+        "id": "VIVAH-009"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Good Magha, Phalguna, Vaishakha, Jyeshtha; ordinary Kartika/Margashirsha. Some allow Pausha with Sun Capricorn and Chaitra with Sun Aries. Tamil Ashadha before Sun Cancer differs from Andhra/Karnataka objection.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "VIVAH-010"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Reject Krishna 11 through amavasya, rikta, 8,12,6; best Shukla 2,3,5,7,10,11,13.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "VIVAH-011"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Mon/Wed/Thu/Fri best; Sun/Sat middling; Tue rejected.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "VIVAH-012"
+      },
+      {
+        "factor": "yoga",
+        "interpretation": "OCR lists Vyatipata, Dhruva, Mrityu, Ganda, Vajra, Shula, Vishkambha, Atiganda, Vyaghata, Parigha; Dhruva reading requires scan verification, do not silently replace with Vaidhriti.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX p.102",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "VIVAH-013"
+      },
+      {
+        "factor": "abhijit",
+        "interpretation": "Drik expressly says Abhijit unsuitable for marriage and upanayana; contrast Narada witness below.",
+        "citation": "Drik, About Abhijit Muhurat",
+        "url": "https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html",
+        "quote": "Abhijit Muhurat is also not suitable for Manglik activities like marriage and Upanayana ceremonies.",
+        "status": "P",
+        "id": "VIVAH-014"
+      },
+      {
+        "factor": "abhijit",
+        "interpretation": "Narada marriage chapter in blog witness allows Abhijit and godhuli, including regional godhuli preference. Blog chapter numbering 27 differs from 1906 contents chapter 29; edition unresolved.",
+        "citation": "Naradasamhita blog witness 27.144–148",
+        "url": "https://ptvaishnavi.blogspot.com/2022/02/Narad-samhita-adhyay-27.html",
+        "quote": "चतुर्थमभिजिल्लग्नमुदयर्क्षात्तु सप्तमम् ।। गोधूलिकं तदुभयं विवाहे पुत्रपौत्रदम् ॥ १४४ ॥",
+        "status": "W",
+        "id": "VIVAH-015"
+      }
+    ]
+  },
+  "simantonnayana": {
+    "title": "Simantonnayana / godh bharai",
+    "scope": "Godh bharai is a modern regional label; identity with Vedic simanta must be a setting, not presumed.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Sixth or eighth pregnancy month. Month-lord strong; male sign/navamsha.",
+        "citation": "MC 5.8–10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "सीमन्तोऽष्टमषष्ठमासि",
+        "status": "P",
+        "id": "SIMANTONNAYANA-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Guru, Ravi, Bhauma (Thu/Sun/Tue), unlike Raman.",
+        "citation": "MC 5.8",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mrigashira, Pushya, Mula, Shravana, Punarvasu, Hasta; verse also adds dhruva and Revati in later clause.",
+        "citation": "MC 5.8",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-003"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Reject rikta, amavasya, 12,6,8 (arka=12 in numeric context); retain Sanskrit for specialist collation.",
+        "citation": "MC 5.8",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-004"
+      },
+      {
+        "factor": "chandra_bala",
+        "interpretation": "Use woman’s Moon strength for marriage and pregnancy samskara; other works husband’s strength.",
+        "citation": "MC 5.9",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोः",
+        "status": "P",
+        "id": "SIMANTONNAYANA-005"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Benefics kendra/trikona, malefics 3/6/11.",
+        "citation": "MC 5.8",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-006"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Fifth or seventh month, first conception; if missed, before delivery (attributed to Shankha).",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "SIMANTONNAYANA-007"
+      },
+      {
+        "factor": "guru_shukra_asta",
+        "interpretation": "Month predominates, so combustion can be ignored.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.58",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "SIMANTONNAYANA-008"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Reject Sun/Tue/Sat; Mon/Wed/Thu/Fri good.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.57",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "SIMANTONNAYANA-009"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Fourth, eighth, sixth, fifth or ninth month; terminal time birth; if not performed before delivery, rite with son in hand allowed.",
+        "citation": "Dharmasindhu, Simantakala",
+        "url": "https://www.transliteral.org/pages/z80512015839/view",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-010"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Uses pumsavana factors; some extend Krishna to tenth. In difficulty allow 6,8,12,14,full moon; first 8/14/10 ghatis respectively excluded for 6/8/12. Fallback Rohini, Revati, three Uttaras; text recommends middle padas.",
+        "citation": "Dharmasindhu, Simantakala",
+        "url": "https://www.transliteral.org/pages/z80512015839/view",
+        "quote": "",
+        "status": "P",
+        "id": "SIMANTONNAYANA-011"
+      }
+    ]
+  },
+  "pumsavana": {
+    "title": "Pumsavana",
+    "scope": "Historical ritual timing only. No biological/medical claim that rituals change fetal sex is endorsed.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Third pregnancy month; previous simanta factors imported by explicit cross-reference.",
+        "citation": "MC 5.10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "पूर्वोदितैः पुंसवनं विधेयं मासे तृतीये",
+        "status": "P",
+        "id": "PUMSAVANA-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Explicit previous-rule cross-reference to MC 5.8, not a modern universal list.",
+        "citation": "MC 5.8–10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "PUMSAVANA-002"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Marathi Dharmasindhu witness: when pregnancy evident, second/fourth/sixth/eighth months, or along with simanta; every pregnancy.",
+        "citation": "Dharmasindhu, Pumsavana",
+        "url": "https://www.transliteral.org/pages/z80512015706/view",
+        "quote": "",
+        "status": "P",
+        "id": "PUMSAVANA-003"
+      },
+      {
+        "factor": "paksha",
+        "interpretation": "Shukla fifth through Krishna fifth, excluding 4/9/14 and full moon.",
+        "citation": "Dharmasindhu, Pumsavana",
+        "url": "https://www.transliteral.org/pages/z80512015706/view",
+        "quote": "",
+        "status": "P",
+        "id": "PUMSAVANA-004"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Sun/Tue/Thu; some books also Mon/Wed/Fri.",
+        "citation": "Dharmasindhu, Pumsavana",
+        "url": "https://www.transliteral.org/pages/z80512015706/view",
+        "quote": "",
+        "status": "P",
+        "id": "PUMSAVANA-005"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Pushya, Shravana, Hasta, Punarvasu, Mrigashira, Abhijit, Mula, Anuradha, Ashvini; priority Pushya, then Shravana, then Hasta.",
+        "citation": "Dharmasindhu, Pumsavana",
+        "url": "https://www.transliteral.org/pages/z80512015706/view",
+        "quote": "",
+        "status": "P",
+        "id": "PUMSAVANA-006"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "All except Gemini, Cancer, Virgo.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.56",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "PUMSAVANA-007"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Eighth empty; benefics kendra/trikona; Moon lagna or twelfth and Venus aspecting lagna favoured.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII pp.56–57",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "PUMSAVANA-008"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Jatukarnya in Prayogaparijata: second/third or with simanta; Brhaspati: third except grsti (previously delivered woman), for whom4/6/8; Yama first/second. Preserve distinctions rather than choose one month.",
+        "citation": "Nirnayasindhu III purvardha, Pumsavana, named quotations",
+        "url": "https://www.transliteral.org/pages/z130624051105/view",
+        "quote": "द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍",
+        "status": "P",
+        "id": "PUMSAVANA-009"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Jyotirnibandha quoting Vasishtha: Sunday/Tuesday/Thursday beneficial, Monday/Wednesday/Friday/Saturday adverse. Not an independently verified Vasishtha-samhita verse.",
+        "citation": "Nirnayasindhu III purvardha, Vasishtha via Jyotirnibandha",
+        "url": "https://www.transliteral.org/pages/z130624051105/view",
+        "quote": "स्त्रीपुत्रलाभोरविभौमजीवैः",
+        "status": "P",
+        "id": "PUMSAVANA-010"
+      }
+    ]
+  },
+  "garbhadhana": {
+    "title": "Garbhadhana / nisheka",
+    "scope": "Separate first ritual/first union from later union; historical sex-prediction claims are not medical guidance.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Three Uttaras, Mrigashira, Hasta, Anuradha, Rohini, Swati, Shravana, Dhanishtha, Shatabhisha good; Chitra/Punarvasu/Pushya/Ashvini middling.",
+        "citation": "MC 5.5–7",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्",
+        "status": "P",
+        "id": "GARBHADHANA-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Avoid bhadra,6,parva,rikta, sandhya, first four menstrual nights.",
+        "citation": "MC 5.5–7",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GARBHADHANA-002"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Reject Tue/Sun/Sat.",
+        "citation": "MC 5.6",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GARBHADHANA-003"
+      },
+      {
+        "factor": "eclipses",
+        "interpretation": "Eclipse days, vyatipata, vaidhriti, first half parigha, parents’ shraddha day, day-time, gandanta and birth/eighth star exclusions.",
+        "citation": "MC 5.5–6",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GARBHADHANA-004"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Benefics kendra/trikona, malefics 3/6/11; male-planet-aspected lagna, Moon odd navamsha, even night.",
+        "citation": "MC 5.7",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GARBHADHANA-005"
+      }
+    ]
+  },
+  "jatakarma": {
+    "title": "Jatakarma",
+    "scope": "Event-triggered birth rite is not an elective birth-delivery or Caesarean timing rule.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Jatakarma and related rites on 11th/12th day in this compressed passage; precise scope of adi must be checked in commentary.",
+        "citation": "MC 5.11",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "तज्जातकर्मादि शिशोर्विधेयं",
+        "status": "P",
+        "id": "JATAKARMA-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Parva and rikta excluded in 5.11; auspicious day and mridu/dhruva/kshipra stars.",
+        "citation": "MC 5.11",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "JATAKARMA-002"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Birth-time rite and ritual-impurity handling must be separated from postponed rite. This section contains birth-triggered purification and delayed performance conditions; not a blanket auspicious-day scheduler.",
+        "citation": "Nirnayasindhu III purvardha, Jatakarma",
+        "url": "https://www.transliteral.org/pages/z130624051529/view",
+        "quote": "",
+        "status": "P",
+        "id": "JATAKARMA-003"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "If father under Jyotishtoma diksha, defer until avabhrtha; some defer under death impurity until it ends; immediate purification for birth impurity.",
+        "citation": "Dharmasindhu, Jatakarma-samskara-vidhi",
+        "url": "https://www.transliteral.org/pages/z80512021020/view",
+        "quote": "",
+        "status": "P",
+        "id": "JATAKARMA-004"
+      }
+    ]
+  },
+  "chhathi_shashthi_puja": {
+    "title": "Chhathi / Shashthi puja",
+    "scope": "U: no verified neonatal sixth-day election rule located. Do not substitute Skanda-Shashthi monthly vrata or Navaratri sixth-day worship. Preserve birth-day-relative ritual date separately from lunar tithi.",
+    "rules": []
+  },
+  "namkarana": {
+    "title": "Namakarana",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Main time: Brahmana 12th or 11th day (some 10th); Kshatriya/Vaishya 13th/16th; Shudra 22nd day or month. Secondary times month/100 days/year stated. These are historical source categories, not recommended discrimination.",
+        "citation": "Dharmasindhu, Namakarana",
+        "url": "https://www.transliteral.org/pages/z80517015359/view",
+        "quote": "",
+        "status": "P",
+        "id": "NAMKARANA-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "At main prescribed time auspicious tithi/nakshatra/chandrabala need not be checked; after it, check. Yet vaidhriti/vyatipata/sankranti/eclipse/amavasya/bhadra prohibited even at main time. Adhika and Guru/Shukra asta no defect. Afternoon/night prohibited.",
+        "citation": "Dharmasindhu, Namakarana",
+        "url": "https://www.transliteral.org/pages/z80517015359/view",
+        "quote": "मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.",
+        "status": "P",
+        "id": "NAMKARANA-002"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Mon/Wed/Thu/Fri for postponed performance.",
+        "citation": "Dharmasindhu, Namakarana",
+        "url": "https://www.transliteral.org/pages/z80517015359/view",
+        "quote": "",
+        "status": "P",
+        "id": "NAMKARANA-003"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Ashvini, three Uttaras, Rohini, Mrigashira, Punarvasu, Pushya, Hasta, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, Revati.",
+        "citation": "Dharmasindhu, Namakarana",
+        "url": "https://www.transliteral.org/pages/z80517015359/view",
+        "quote": "",
+        "status": "P",
+        "id": "NAMKARANA-004"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Taurus/Leo/Scorpio recommended.",
+        "citation": "Dharmasindhu, Namakarana",
+        "url": "https://www.transliteral.org/pages/z80517015359/view",
+        "quote": "",
+        "status": "P",
+        "id": "NAMKARANA-005"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "10th,12th,16th day; otherwise auspicious day.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VIII pp.58–59",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "NAMKARANA-006"
+      }
+    ]
+  },
+  "nishkramana": {
+    "title": "Nishkramana / first outing",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Fourth month or twelfth day; use travel times by explicit cross-reference.",
+        "citation": "MC 5.15",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "निष्क्रमणं चतुर्थमासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात्",
+        "status": "P",
+        "id": "NISHKRAMANA-001"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Jyotirnibandha quoting Yama: third/fourth month; Sun sight in third, Moon in fourth. Madanaratna permits at annaprashana.",
+        "citation": "Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna",
+        "url": "https://www.transliteral.org/pages/z130710000944/view",
+        "quote": "",
+        "status": "P",
+        "id": "NISHKRAMANA-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira; favourable tara and Moon.",
+        "citation": "Nirnayasindhu III purvardha, Vyasa",
+        "url": "https://www.transliteral.org/pages/z130710000944/view",
+        "quote": "",
+        "status": "P",
+        "id": "NISHKRAMANA-003"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Wed/Thu/Fri; no rikta; lagna benefic-aspected. Sanskrit sign string includes mrgari; Marathi rendering only Virgo/Aquarius/Libra/Leo; exact sign parsing U.",
+        "citation": "Nirnayasindhu III purvardha, Vyasa",
+        "url": "https://www.transliteral.org/pages/z130710000944/view",
+        "quote": "",
+        "status": "P",
+        "id": "NISHKRAMANA-004"
+      }
+    ]
+  },
+  "annaprashana": {
+    "title": "Annaprashana / first solid food",
+    "scope": "Historical ritual timing. Infant feeding and safe food choices follow paediatric guidance; source ritual recipes are not recommendations.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Boys even months beginning sixth; girls odd months beginning fifth.",
+        "citation": "MC 5.17–18",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे",
+        "status": "P",
+        "id": "ANNAPRASHANA-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Exclude rikta,nanda,8,amavasya,dvadashi.",
+        "citation": "MC 5.17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-002"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Exclude Sat/Tue/Sun.",
+        "citation": "MC 5.17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-003"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Dhruva,mridu,laghu,chara. Some reject Anuradha/Shatabhisha/Swati/birth-star; this is explicitly some authors, not consensus.",
+        "citation": "MC 5.17–18",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-004"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Avoid birth-lagna’s eighth (including amsha), Pisces/Aries/Scorpio.",
+        "citation": "MC 5.17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-005"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Tenth empty; benefics kendra/trikona/third, malefics 3/6/11; Moon not 1/6/8.",
+        "citation": "MC 5.18",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-006"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Narada in Parijata: solar sixth, or eighth/ninth/tenth/twelfth or completed year. Laugakshi permits after teeth; Shankha half-year/year. Jyotirnibandha: boys sixth/eighth, girls fifth/seventh.",
+        "citation": "Nirnayasindhu III purvardha, Annaprashana",
+        "url": "https://www.transliteral.org/pages/z130710001733/view",
+        "quote": "",
+        "status": "P",
+        "id": "ANNAPRASHANA-007"
+      },
+      {
+        "factor": "tara_bala",
+        "interpretation": "Vasishtha quoted: birth-star favourable for annaprashana, upanayana, coronation; unfavourable marriage/simanta/travel. Direct conflict with MC some-authors restriction.",
+        "citation": "Nirnayasindhu III purvardha, Vasishtha",
+        "url": "https://www.transliteral.org/pages/z130710001733/view",
+        "quote": "बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं",
+        "status": "P",
+        "id": "ANNAPRASHANA-008"
+      },
+      {
+        "factor": "guru_shukra_asta",
+        "interpretation": "Month is most important; combustion ignored.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VIII p.60",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "ANNAPRASHANA-009"
+      }
+    ]
+  },
+  "mundan_chudakarana": {
+    "title": "Mundan / chudakarana / chaula",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Odd years from third; avoid Chaitra; uttarayana.",
+        "citation": "MC 5.29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Wed/Mon/Fri/Thu; favourable matching lagna and amsha.",
+        "citation": "MC 5.29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-002"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Avoid 8,12,rikta,pratipada,6,parva.",
+        "citation": "MC 5.29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-003"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mridu/chara/laghu with Jyeshtha, but not Anuradha; not birth star.",
+        "citation": "MC 5.29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-004"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Avoid natal-lagna eighth; eighth empty; malefics 3/6/11.",
+        "citation": "MC 5.29–30",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-005"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Mother pregnancy beyond fifth month prohibits for young child; older than fifth year allowed; menstruating/puerperal mother prohibition. Taradosha can be mitigated by Moon strength under 5.32.",
+        "citation": "MC 5.31–33",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-006"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "From birth or conception: first/second/third/fifth year or with upanayana per family custom; Magha/Phalguna/Vaishakha/Jyeshtha; no birth month or adhika; eldest not Jyeshtha.",
+        "citation": "Dharmasindhu, Atha chaulam",
+        "url": "https://www.transliteral.org/pages/z80513225817/view",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-007"
+      },
+      {
+        "factor": "paksha",
+        "interpretation": "Shukla good; Krishna except last three tithis.",
+        "citation": "Dharmasindhu, Atha chaulam",
+        "url": "https://www.transliteral.org/pages/z80513225817/view",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-008"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "2,3,5,7,10,11,13 recommended.",
+        "citation": "Dharmasindhu, Atha chaulam",
+        "url": "https://www.transliteral.org/pages/z80513225817/view",
+        "quote": "",
+        "status": "P",
+        "id": "MUNDAN_CHUDAKARANA-009"
+      }
+    ]
+  },
+  "karnavedha": {
+    "title": "Karnavedha / ear piercing",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "6th/7th/8th month or odd year; day 12/16 alternative. Avoid Chaitra/Pausha/avama, Hari-sleep, birth month, even year.",
+        "citation": "MC 5.24",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "KARNAVEDHA-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Wed/Thu/Fri/Mon.",
+        "citation": "MC 5.24",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "KARNAVEDHA-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Shravana,Dhanishtha,Punarvasu,mridu,laghu; birth star excluded.",
+        "citation": "MC 5.24",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "KARNAVEDHA-003"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good.",
+        "citation": "MC 5.25",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "KARNAVEDHA-004"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "GRETIL base at 99.6: Pushya,Mrigashira,Chitra,Shravana,Revati; variant parallel at Kern 98.17 has similar text. Do not duplicate as independent authorities.",
+        "citation": "BS 99.6 and apparatus at 97",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+        "quote": "vedhyau ca karṇāv amarejyalagne puṣya^indu^citrā^hari^pauṣṇa^bheṣu//",
+        "status": "P",
+        "id": "KARNAVEDHA-005"
+      }
+    ]
+  },
+  "vidyarambha": {
+    "title": "Vidyarambha / aksharabhyasa / first alphabet",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Fifth year, Sun north; worship Ganesh,Vishnu,Sarasvati,Lakshmi.",
+        "citation": "MC 5.37",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIDYARAMBHA-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Laghu,Shravana,Swati,Revati,Punarvasu,Ardra,Chitra,Anuradha.",
+        "citation": "MC 5.37",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIDYARAMBHA-002"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Auspicious non-movable lagna. Exact tithi cryptogram left U rather than guessed.",
+        "citation": "MC 5.37",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VIDYARAMBHA-003"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Nrsimha in Madanaratna: fifth year, uttarayana, exclude Kumbha month.",
+        "citation": "Nirnayasindhu III purvardha, Vidyarambha",
+        "url": "https://www.transliteral.org/pages/z130726001917/view",
+        "quote": "",
+        "status": "P",
+        "id": "VIDYARAMBHA-004"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Shridhara: exclude1,rikta,6,8; full Moon strength, fixed or dual sign, eighth clear. Avoid Tue/Sat weekday, sign and amsha. Dipika excludes rainy season and anadhyaya.",
+        "citation": "Nirnayasindhu III purvardha, Shridhara / Dipika",
+        "url": "https://www.transliteral.org/pages/z130726001917/view",
+        "quote": "",
+        "status": "P",
+        "id": "VIDYARAMBHA-005"
+      }
+    ]
+  },
+  "upanayana": {
+    "title": "Upanayana / maunji / vratabandha",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Brahmana8th or5th, Kshatriya6th/11th, Vaishya8th/12th from conception or birth; twice stated age is secondary limit. Preserve historical social scope as source metadata.",
+        "citation": "MC 5.39",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "2,3,5,11,12,10; Krishna first third permitted; not afternoon.",
+        "citation": "MC 5.40",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-002"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Sun/Wed/Thu/Fri/Mon in 5.40. Saturday/night/afternoon/pradosha/anadhyaya prohibitions 5.48.",
+        "citation": "MC 5.40,48",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-003"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Kshipra,dhruva,Ashlesha,chara,Mula,mridu,three Purvas,Ardra. Keep this broad MC list distinct from modern restricted lists.",
+        "citation": "MC 5.40",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-004"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Benefics not6/8/12; malefics3/6/11; Venus/Moon not12; malefics not1/5/8; full Moon Taurus/Cancer lagna allowed. Jupiter dignity exception for 4/8/12 from natal Moon.",
+        "citation": "MC 5.41–47",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-005"
+      },
+      {
+        "factor": "tara_bala",
+        "interpretation": "Birth star/month/lagna expressly favourable for specified first-born Brahmana case; other categories not first-born in 5.45.",
+        "citation": "MC 5.45",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-006"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Anadhyaya/utpata arising after brahmaudana preparation / commencement can continue after shanti.",
+        "citation": "MC 5.56",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPANAYANA-007"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "OCR pp64–65 has a different list including Shukla6/7 and Krishna1–3, rejects11/12; late-age14 exception. Must scan-collate before encoding.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, VIII pp.64–65",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "UPANAYANA-008"
+      }
+    ]
+  },
+  "keshanta": {
+    "title": "Keshanta / first beard shaving",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Sixteenth year; days prescribed for chaula explicitly imported.",
+        "citation": "MC 5.60",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्",
+        "status": "P",
+        "id": "KESHANTA-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Cross-reference mundan_chudakarana only for choulokta-divasa, not all age/child-specific conditions.",
+        "citation": "MC 5.60",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "KESHANTA-002"
+      }
+    ]
+  },
+  "samavartana": {
+    "title": "Samavartana / graduation bath",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "apavada",
+        "interpretation": "Upanayana-prescribed day and related factors explicitly imported.",
+        "citation": "MC 5.60",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "व्रतोक्तदिवसादौ हि समावर्तनमिष्यते",
+        "status": "P",
+        "id": "SAMAVARTANA-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Sureshvara: Tue/Sat, with upanayana stars and tara/chandra shuddhi. Direct tension with wholesale inheritance of upanayana weekday rules.",
+        "citation": "Nirnayasindhu III purvardha, Samavartana, Sureshvara",
+        "url": "https://www.transliteral.org/pages/z130726003514/view",
+        "quote": "भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते",
+        "status": "P",
+        "id": "SAMAVARTANA-002"
+      },
+      {
+        "factor": "hora",
+        "interpretation": "Vasishtha: midday auspicious hora; failing that forenoon. Sudarshana bhashya permits dakshinayana when followed by dakshinayana marriage.",
+        "citation": "Nirnayasindhu III purvardha, Vasishtha / Sudarshana",
+        "url": "https://www.transliteral.org/pages/z130726003514/view",
+        "quote": "",
+        "status": "P",
+        "id": "SAMAVARTANA-003"
+      }
+    ]
+  },
+  "griha_pravesh_new": {
+    "title": "Griha-pravesha: new house",
+    "scope": "Do not conflate new-house entry, old/emergency entry and return from travel.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Jyeshtha,Magha,Phalguna,Vaishakha; uttarayana.",
+        "citation": "MC 13.1",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mridu and dhruva; fixed rising sign in natal lagna/Moon upachaya.",
+        "citation": "MC 13.1",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "स्याद्वेशनं द्वाःस्थमृदुध्रुवोऽडुभिर्जन्मर्क्षलग्नोपचयोदये स्थिरे",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-002"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Fourth/eighth clear; no natal-star/eighth; avoid Sun/Tue,rikta,movable,amavasya,Chaitra.",
+        "citation": "MC 13.3–4",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-003"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Door-specific: fulla group east, nanda south,bhadra west,jaya north; broad prohibitions still recorded separately.",
+        "citation": "MC 13.5",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-004"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Ratnakosha quoted allows Pushya,Dhanishtha,Mrigashira,Shatabhisha,Rohini,three Uttaras; Vrddha Garga mridu+dhruva. Different quoted authorities in one source, not one union whitelist.",
+        "citation": "Nirnayasindhu III purvardha, Griha-pravesha",
+        "url": "https://www.transliteral.org/pages/z130731000521/view",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-005"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Vasishtha Wed/Thu/Fri auspicious; Sat stable but theft fear.",
+        "citation": "Nirnayasindhu III purvardha, Vasishtha",
+        "url": "https://www.transliteral.org/pages/z130731000521/view",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-006"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Fixed best,dual ordinary,movable prohibited unless navamsha Taurus; eighth empty. Natal rashi/star/lagna praised.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "GRIHA_PRAVESH_NEW-007"
+      },
+      {
+        "factor": "guru_shukra_asta",
+        "interpretation": "Drik removes Guru/Shukra set/combust dates and leap lunar month; published windows need location and further lagna selection.",
+        "citation": "Drik 2026 griha-pravesha notes",
+        "url": "https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026",
+        "quote": "All days during Leaped Lunar month are also removed during Panchangam Shuddhi.",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_NEW-008"
+      }
+    ]
+  },
+  "griha_pravesh_old": {
+    "title": "Griha-pravesha: old / repaired / emergency house",
+    "scope": "Do not conflate new-house entry, old/emergency entry and return from travel.",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Old house or even new after fire/emergency: Margashirsha,Kartika,Shravana additionally good.",
+        "citation": "MC 13.2",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_OLD-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Shatabhisha,Pushya,Swati,Dhanishtha additional stars.",
+        "citation": "MC 13.2",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_OLD-002"
+      },
+      {
+        "factor": "guru_shukra_asta",
+        "interpretation": "No necessary asta etc consideration in this scoped old/emergency clause, NOT blanket exemption for all new entries.",
+        "citation": "MC 13.2",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "नावश्यमस्तादिविचारणाऽत्र",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_OLD-003"
+      }
+    ]
+  },
+  "griha_pravesh_after_travel": {
+    "title": "Griha re-entry after travel",
+    "scope": "Do not conflate new-house entry, old/emergency entry and return from travel.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Return-entry mridu/dhruva; next departure kshipra/chara. Chitra,Krittika,daruna/ugra have distinct feared results.",
+        "citation": "MC 11.109",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "यात्रानिवृत्तौ शुभदं प्रवेशनं मृदुध्रुवैः क्षिप्रचरैः पुनर्गमः",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_AFTER_TRAVEL-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Same-day royal departure/entry: do not consider vara/star-shula,pratishukra,yogini; consider entry time rather than departure. Scope royal same-day case, not every journey.",
+        "citation": "MC 11.80–82",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRIHA_PRAVESH_AFTER_TRAVEL-002"
+      }
+    ]
+  },
+  "bhoomi_pujan_shilanyas": {
+    "title": "Bhumi-pujana / shilanyasa / building commencement",
+    "scope": "Earth worship, digging, foundation and full building start are distinct events; MC geharambha is direct for building commencement, not every modern bhoomi pujan.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Dhruva,mridu,Shatabhisha,Swati,Dhanishtha,Hasta,Pushya. Sutikagriha special Punarvasu.",
+        "citation": "MC 12.15",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-001"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Reject Sun/Tue,rikta,amavasya; lagna not movable; no panchaka; benefics exclude8/12, malefics3/6/11. Full exact compound in 12.18 merits commentary collation.",
+        "citation": "MC 12.18",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-002"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Door orientation conditioned by solar and lunar month, with alternative authors in12.16. Do NOT reduce these verses to month-only whitelist.",
+        "citation": "MC 12.15–17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-003"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Rahu-mukha direction and digging side in12.19; vrsavastu chakra12.13–14. Diagram and index expansion U.",
+        "citation": "MC 12.13–14,19",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-004"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Jyotirnibandha quoting Badarayana explicitly prescribes sutrarambha,shilanyasa,stambharambha in Vaishakha,Phalguna,Pausha,Shravana,Margashirsha. Narada quoted gives Margashirsha,Phalguna,Vaishakha,Magha,Shravana,Kartika for building. Kaladarsha interprets Vaishakha/Shravana/Kartika as SOLAR Taurus/Leo/Scorpio; do not conflate lunar months.",
+        "citation": "Nirnayasindhu III purvardha, Grharambha, named quotations",
+        "url": "https://www.transliteral.org/pages/z130731000349/view",
+        "quote": "सूत्रारंभः शिलान्यासः स्तंभारंभः प्रशस्यते",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-005"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Pausha/Ashadha prohibitions scoped to principal house; allowed road-house/mathas. Kumbha month allowed buildings except granary; kitchen/dining have separate months. This is the source’s own scope interpretation, not corpus reconciliation.",
+        "citation": "Nirnayasindhu III purvardha, Kaladarsha / Karanatantra",
+        "url": "https://www.transliteral.org/pages/z130731000349/view",
+        "quote": "",
+        "status": "P",
+        "id": "BHOOMI_PUJAN_SHILANYAS-006"
+      }
+    ]
+  },
+  "vastu_shanti": {
+    "title": "Vastu-shanti / vastu-archana",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mridu,dhruva,kshipra,chara,Mula for vastu worship and bhutabali.",
+        "citation": "MC 13.3",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "मृदु ध्रुवक्षिप्रचरेषु मूलभे वास्त्वर्चनं भूतबलिं च कारयेत्",
+        "status": "P",
+        "id": "VASTU_SHANTI-001"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Benefics1/2/3/4/5/7/9/10/11; malefics3/6/11 from verse’s kendra/trikona/aya/dhana/tri expression.",
+        "citation": "MC 13.3",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VASTU_SHANTI-002"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Matsya quoted: vastu-shamana before renovation,garden,house-entry,new-prasada,building transformation,door transformation. Separate ritual prerequisite, not new-day filter.",
+        "citation": "Nirnayasindhu III purvardha, Matsya quote",
+        "url": "https://www.transliteral.org/pages/z130731000521/view",
+        "quote": "",
+        "status": "P",
+        "id": "VASTU_SHANTI-003"
+      }
+    ]
+  },
+  "property_purchase": {
+    "title": "Property / land purchase",
+    "scope": "Separate negotiation, purchase, possession, registration, disputed possession; no automatic equation.",
+    "rules": [
+      {
+        "factor": "vara",
+        "interpretation": "To buy land and cattle: Mon/Tue/Wed/Sat; weekday lord lagna.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, XXI p.112",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "PROPERTY_PURCHASE-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Mon/Wed/Thu/Sat; some ancient authors allow Tue but Raman rejects it.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII p.137",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "PROPERTY_PURCHASE-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,UPhalguni,Hasta,Swati,Anuradha,UAshadha,Shravana,Dhanishtha,Shatabhisha,UBhadrapada; avoid rikta.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII p.137",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "PROPERTY_PURCHASE-003"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Final negotiations fixed lagna,Jupiter kendra/trikona,Mars11 not1; lagna/seventh lords harmonious; no11th lord12.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII p.137",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "PROPERTY_PURCHASE-004"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Tuesday is explicitly included in this scanned translation.",
+        "citation": "Kalaprakasika XXI printed112 / PDF142",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "T",
+        "transcribed": "To Buy Land and Cattle—Monday, Tuesday, Wednesday and Saturday are good.",
+        "id": "PROPERTY_PURCHASE-005"
+      }
+    ]
+  },
+  "vehicle_purchase": {
+    "title": "Vehicle purchase / first driving",
+    "scope": "Modern cars/bikes: use explicit modern compilation; classical animal mounting is an analogy only.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Movable Punarvasu,Swati,Shravana,Dhanishtha,Shatabhisha best; sweet/small stars also first drive.",
+        "citation": "Drik vehicle purchase notes",
+        "url": "https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026",
+        "quote": "Chara and Dwiswabhava Lagna are good for driving and buying a new vehicle.",
+        "status": "P",
+        "id": "VEHICLE_PURCHASE-001"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Movable Aries/Cancer/Libra/Capricorn; dual Gemini/Virgo/Sagittarius/Pisces. Fortify auspicious lagna.",
+        "citation": "Drik vehicle purchase notes",
+        "url": "https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026",
+        "quote": "",
+        "status": "P",
+        "id": "VEHICLE_PURCHASE-002"
+      },
+      {
+        "factor": "rahu_kala",
+        "interpretation": "Avoid Rahu-kala overlap; reject windows shorter5min; windows starting after21:00 omitted by display policy, not a classical prohibition.",
+        "citation": "Drik vehicle purchase notes",
+        "url": "https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026",
+        "quote": "",
+        "status": "P",
+        "id": "VEHICLE_PURCHASE-003"
+      },
+      {
+        "factor": "pitru_paksha",
+        "interpretation": "Page explicitly rejects Pitru Paksha; no complete timeless date-rule inferred from generated calendar.",
+        "citation": "Drik 2026 vehicle calendar",
+        "url": "https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026",
+        "quote": "No Auspicious Muhurat due to Pitru Paksha",
+        "status": "P",
+        "id": "VEHICLE_PURCHASE-004"
+      }
+    ]
+  },
+  "gold_jewellery_purchase": {
+    "title": "Gold / jewellery purchase",
+    "scope": "Acquisition, manufacture, storage and wearing are separate. Most classical jewellery verses concern wearing/manufacture, not buying.",
+    "rules": [
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Buying jewellery: Sun and Moon well placed/aspected; usual unfavourable tithis/stars omitted here rather than guessed.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, X p.110–111",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "GOLD_JEWELLERY_PURCHASE-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Generic BUYING stars MC2.16: Revati,Shatabhisha,Ashvini,Swati,Shravana,Chitra. This is generic purchase, not a gold-specific auspicious-festival rule.",
+        "citation": "MC 2.16",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "पौष्णाम्बुपाश्विनीवातश्रवश्चित्राः क्रये शुभाः",
+        "status": "P",
+        "id": "GOLD_JEWELLERY_PURCHASE-002"
+      }
+    ]
+  },
+  "business_shop_opening": {
+    "title": "Business / shop opening",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mitra(Anuradha),dhruva,kshipra; avoid rikta,Tue,Aquarius lagna. Moon/Venus lagna; malefics not8/12; benefics2/11/10.",
+        "citation": "MC 2.17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "विपणिर्मित्रध्रुवक्षिग्रभैः",
+        "status": "P",
+        "id": "BUSINESS_SHOP_OPENING-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Buying stock for business is separate: Thu,tenth tithi,Pushya; reject Tue; Mercury/second lord/second house strong; avoid Mercury-Mars affliction. Do not silently apply to opening.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, X p.112",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "BUSINESS_SHOP_OPENING-002"
+      }
+    ]
+  },
+  "new_job": {
+    "title": "Entering service / new job",
+    "scope": "Classical seva is joining service under a master, not every modern employment contract.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Kshipra or Anuradha.",
+        "citation": "MC 2.26",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "क्षिप्रे मैत्रे वित्सितार्केज्यवारे",
+        "status": "P",
+        "id": "NEW_JOB-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Wed/Fri/Sun/Thu. Benefic lagna; Sun or Mars11; master-servant yoni and sign-lord friendship.",
+        "citation": "MC 2.26",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "NEW_JOB-002"
+      }
+    ]
+  },
+  "contracts": {
+    "title": "Contracts / agreements",
+    "scope": "U: no verified universal private-contract signing election. Friendship, peace treaties, buying/selling, royal seals and loans are distinct activities; retain distinction.",
+    "rules": [
+      {
+        "factor": "karana",
+        "interpretation": "BS kaulava promotes friendship/choice of friends, vanij commerce; these are thematic support, not proof of a contract-signature rule.",
+        "citation": "BS99.3–4",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+        "quote": "samprīti^mitra^varaṇāni ca kaulave[k.kaulabe] syuḥ",
+        "status": "P",
+        "id": "CONTRACTS-001"
+      }
+    ]
+  },
+  "travel": {
+    "title": "Travel / yatra",
+    "scope": "Civil/mercantile, royal military, pilgrimage, return and same-day travel must remain separate. Chandra-vasa is not a synonym of chandra-bala.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Ashvini,Punarvasu,Anuradha,Mrigashira,Pushya,Revati,Hasta,Shravana,Dhanishtha.",
+        "citation": "MC 11.9",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Reject6,12,8,Shukla1,full/new Moon,rikta.",
+        "citation": "MC 11.9",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-002"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Directional shula: east Jyeshtha and Mon/Sat; south Purvabhadrapada and Thu; west Rohini and Sun/Fri; north Uttaraphalguni and Tue/Wed.",
+        "citation": "MC 11.10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-003"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Anuradha,Hasta,Pushya,Ashvini support all directions; urgent parigha exception subject direction-lagna shuddhi11.37.",
+        "citation": "MC 11.37–38",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-004"
+      },
+      {
+        "factor": "abhijit",
+        "interpretation": "Dawn except east,godhuli except west,midnight except north,Abhijit except south.",
+        "citation": "MC 11.54",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना",
+        "status": "P",
+        "id": "TRAVEL-005"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Benefics kendra/trikona; malefics3/6/10/11; Moon not1/6/8/12; Saturn not10,Venus not7; lagna lord not7/6/8/12.",
+        "citation": "MC 11.56",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-006"
+      },
+      {
+        "factor": "regional",
+        "interpretation": "Definitions of departure attributed: Garga house-to-house,Bhrgu boundary-to-boundary,Bharadvaja arrow-distance,Vasishtha outside town; further distance variants in11.94. These are genuine rule disagreements, not unit conversions.",
+        "citation": "MC 11.93–95",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TRAVEL-007"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Yogini tithi directions in unidentified TransLiteral travel compilation:1/9 E,2/10 N,3/11 SE,4/12 SW,5/13 S,6/14 W,7/15 NW,8/amavasya NE. Left/behind favourable; right/front prohibited for civil travel, but right allowed enemy-conquest travel. Attribution to Jyotirnibandha is mediated quote, not direct verification.",
+        "citation": "Unidentified travel compilation vv27–34",
+        "url": "https://www.transliteral.org/pages/z130617044118/view",
+        "quote": "रिपोर्ज यार्थिनां याने योगिनी दक्षिणे शुभा । व्यवहारार्थिनां याने वामे शस्ता समीरिता ॥३४॥",
+        "status": "W",
+        "id": "TRAVEL-008"
+      }
+    ]
+  },
+  "surgery_medical": {
+    "title": "Surgery / medical procedure",
+    "scope": "Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.",
+    "rules": [
+      {
+        "factor": "vara",
+        "interpretation": "Tue/Sat,Mars strong,eighth empty; Ardra/Jyeshtha/Ashlesha/Mula with rikta4/9/14; Aries/Cancer/Virgo/Taurus lagna.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "SURGERY_MEDICAL-001"
+      },
+      {
+        "factor": "paksha",
+        "interpretation": "Waxing Moon preferred; exact full Moon avoided; do not operate body-part ruled by transiting Moon sign, natal Moon sign avoided. Historical claims, not validated surgical advice.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XV p.167",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "SURGERY_MEDICAL-002"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Empty eighth,strong Mars,fortify body-part house,avoid Mars-Saturn mutual aspects.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XV pp.167–168",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "SURGERY_MEDICAL-003"
+      }
+    ]
+  },
+  "starting_medicine": {
+    "title": "Starting medicine / treatment",
+    "scope": "Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Laghu,mridu,chara,Mula; dual lagna; benefic weekdays and Sunday;12/7/8 clear; not birth star.",
+        "citation": "MC 2.15",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने",
+        "status": "P",
+        "id": "STARTING_MEDICINE-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Candeshvara: Mula,Anuradha,Mrigashira,Pushya,Punarvasu,Revati,Ashvini,Shravana,Jyeshtha,Hasta,Chitra,Swati. Thu/Fri/Mon.",
+        "citation": "Nirnayasindhu III purvardha, Bheshaja, Candeshvara",
+        "url": "https://www.transliteral.org/pages/z130731000107/view",
+        "quote": "",
+        "status": "P",
+        "id": "STARTING_MEDICINE-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "General treatment: Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,three Uttaras,Hasta,Chitra,Swati,Anuradha,Shravana,Dhanishtha,Shatabhisha,Revati. Separate disease-specific prescriptions follow.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, XXXI pp.160–162",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "STARTING_MEDICINE-003"
+      }
+    ]
+  },
+  "sowing": {
+    "title": "Sowing / bijopti",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "MC2.29 refers back to ploughing stars and names Shravana,Shatabhisha,Punarvasu,Vishakha; Tue excluded. The exact additive scope of eteshu requires commentary collation; do not implement a subtractive list. Underlying ploughing includes Mula,Vishakha,Magha,chara,dhruva,mridu,kshipra.",
+        "citation": "MC 2.28–29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SOWING-001"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Solar-star relative sowing/ploughing chakra in2.29 encoded numbers; not decoded here, executable table U.",
+        "citation": "MC 2.29",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SOWING-002"
+      },
+      {
+        "factor": "karana",
+        "interpretation": "Gara explicitly supports agriculture and seed sowing.",
+        "citation": "BS99.4",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+        "quote": "kṛṣi^bīja^gṛha^āśraya^jāni gare",
+        "status": "P",
+        "id": "SOWING-003"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Rajamartanda quoted: Rohini,Shravana,three Uttaras,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha;Thu/Sun/Mon/Fri/Wed;good lagna for sowing,planting AND harvesting. Do not confuse Rajamartanda with Muhurta Martanda.",
+        "citation": "Nirnayasindhu III purvardha, Krshi, Rajamartanda",
+        "url": "https://www.transliteral.org/pages/z130730234637/view",
+        "quote": "",
+        "status": "P",
+        "id": "SOWING-004"
+      }
+    ]
+  },
+  "harvest": {
+    "title": "Harvest / dhanyaccheda",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "List encoded in2.31 includes tikshna,PBhadrapada,Hasta,Krittika,Dhanishtha,Shravana,Mrigashira,Swati,Magha,three Uttaras,Purvashadha,Bharani,Chitra,Pushya; preserve original for collation. Fixed lagna; no Sat/Tue/rikta.",
+        "citation": "MC 2.31",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "HARVEST-001"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Fixed rising sign; distinct threshing/storage rules2.32–33 are not harvest synonyms.",
+        "citation": "MC 2.31–33",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "HARVEST-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Rajamartanda quoted: Rohini,Shravana,three Uttaras,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha;Thu/Sun/Mon/Fri/Wed;good lagna for sowing,planting AND harvesting. Do not confuse Rajamartanda with Muhurta Martanda.",
+        "citation": "Nirnayasindhu III purvardha, Krshi, Rajamartanda",
+        "url": "https://www.transliteral.org/pages/z130730234637/view",
+        "quote": "",
+        "status": "P",
+        "id": "HARVEST-003"
+      }
+    ]
+  },
+  "well_digging": {
+    "title": "Well / reservoir digging",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Anuradha,Hasta,dhruva,Dhanishtha,Shatabhisha,Magha,Purvashadha,Revati,Pushya,Mrigashira (compacted Sanskrit list; commentary collation desirable).",
+        "citation": "MC 2.25",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "WELL_DIGGING-001"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Weak malefics,Jupiter lagna,Mercury/Venus10,Moon watery amsha. Digging separate from consecrating reservoir MC2.61.",
+        "citation": "MC 2.25",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "WELL_DIGGING-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Varaha quoted: Hasta,Shatabhisha,Revati,Shravana,Magha,Anuradha,three Uttaras,Rohini,Pushya; alternate commencement list adds Mrigashira/Dhanishtha. Mon/Wed/Thu/Fri,non-rikta/non-chidra,Taurus/Capricorn/Cancer/Aquarius/Pisces,eighth clear.",
+        "citation": "Nirnayasindhu III purvardha, Kshudrakala, Varaha",
+        "url": "https://www.transliteral.org/pages/z130727004009/view",
+        "quote": "",
+        "status": "P",
+        "id": "WELL_DIGGING-003"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Reservoir CONSECRATION distinct: Bhavishya via Hemadri says full of water,especially Kartika,some after uttarayana,and no fixed time because WATER is the cause. Dipika prescribes Magha-six-month Shukla excluding Vishnu sleep. Do not reconcile the water-event and seasonal rules.",
+        "citation": "Nirnayasindhu III purvardha, Bhavishya / Dipika",
+        "url": "https://www.transliteral.org/pages/z130727004009/view",
+        "quote": "नकालनियमस्तत्रसलिलंतत्रकारणम्‍",
+        "status": "P",
+        "id": "WELL_DIGGING-004"
+      }
+    ]
+  },
+  "idol_pratishtha": {
+    "title": "Idol / deity pratishtha",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "ayana",
+        "interpretation": "Uttarayana; Jupiter/Moon/Venus visible; Shukla; mridu/kshipra/chara/dhruva or deity’s own star/tithi/time.",
+        "citation": "MC 2.61",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-001"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Exclude rikta and Tue; malefics/Moon3/11,benefics not2/12/8.",
+        "citation": "MC 2.62",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-002"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Sun idol Leo,Vishnu Aquarius/Virgo/Gemini,Shiva Gemini,Devi dual,minor deities movable,all fixed; planet-installation Pushya,other entities Revati,Jina Shravana. The text compact mapping needs commentary check for punctuation/scope.",
+        "citation": "MC 2.62–63",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-003"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "Matsya allows Chaitra,Phalguna,Jyeshtha,Vaishakha,Magha; Narada excludes Chaitra. Hemadri restricts Magha approval to non-Vishnu installation, citing Vishnudharma. Preserve quotation context.",
+        "citation": "Nirnayasindhu III purvardha, Murtipratishtha, Matsya/Narada/Hemadri",
+        "url": "https://www.transliteral.org/pages/z130727004730/view",
+        "quote": "नारदस्तुचैत्रंनिषेधति",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-004"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Vaikhanasa via Madhaviya permits also dakshinayana for Matrka,Bhairava,Varaha,Narasimha,Trivikrama,Mahishasuramardini. These are deity-scoped exceptions to generic uttarayana.",
+        "citation": "Nirnayasindhu III purvardha, Vaikhanasa via Madhaviya",
+        "url": "https://www.transliteral.org/pages/z130727004730/view",
+        "quote": "मातृभैरववाराहनरसिंहत्रिविक्रमाः",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-005"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Matsya:1,2,3,5,6,7,8,10,11,12,13,full Moon favourable with specified fruits;4 destructive except Yama/Vinayaka;9 destructive except Bhadrakali;14/amavasya adverse. Keep deity exceptions.",
+        "citation": "Nirnayasindhu III purvardha, Matsya quoted",
+        "url": "https://www.transliteral.org/pages/z130727004730/view",
+        "quote": "",
+        "status": "P",
+        "id": "IDOL_PRATISHTHA-006"
+      }
+    ]
+  },
+  "yajna_havan": {
+    "title": "Yajna / havan / homa",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "other_doshas",
+        "interpretation": "Homa-ahuti: count Sun-star to Moon-star in triplets with planetary sequence Sun,Mercury,Venus,Saturn,Moon,Mars,Jupiter,Rahu,Ketu; malefic group adverse. Agnivasa: (tithi+weekday+1)/4; remainder3/0 earth good,1/2 other realms adverse. Weekday indexing needs commentator confirmation.",
+        "citation": "MC 2.35–36",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "YAJNA_HAVAN-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Naimittika shanti/pushti in2.34 distinguished from elective auspicious works; do not impose every asta rule on obligatory daily agnihotra.",
+        "citation": "MC 2.34–36",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "YAJNA_HAVAN-002"
+      },
+      {
+        "factor": "ayana",
+        "interpretation": "Initial agnyadhana: Sun north; mixed,dhruva,Revati,Mrigashira,Jyeshtha,Pushya stars; no rikta; Moon/Mars/Jupiter/Venus not fallen/combust/defeated/enemy. Not identical to every havan.",
+        "citation": "MC 9.1–3",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "YAJNA_HAVAN-003"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Kriyasara quoted: do not examine ahuti/agni chakra for nitya,naimittika,Durga and (Marathi explanatory scope) samskara homas. Explicit cancellation target is this chakra, not every muhurta factor.",
+        "citation": "Nirnayasindhu III purvardha, Kriyasara",
+        "url": "https://www.transliteral.org/pages/z130730235803/view",
+        "quote": "नित्येनैमित्तिकेदुर्गाहोमादौनविचारयेत्",
+        "status": "P",
+        "id": "YAJNA_HAVAN-004"
+      }
+    ]
+  },
+  "diksha": {
+    "title": "Diksha / mantra initiation",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "DIKSHA-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "DIKSHA-002"
+      },
+      {
+        "factor": "tithi",
+        "interpretation": "Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "DIKSHA-003"
+      },
+      {
+        "factor": "masa",
+        "interpretation": "The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.",
+        "citation": "Kalaprakasika X printed61 / PDF91",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "T",
+        "transcribed": "Magha tends to intellectual growth",
+        "transcribed_2": "No Manthra should be commenced during the months of Ashada, Badhrapadha, Margasira and Magha which are known as Pithur-Masa.",
+        "id": "DIKSHA-004"
+      }
+    ]
+  },
+  "loans": {
+    "title": "Loans: lending / borrowing",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Lending/investing: Swati,Punarvasu,mridu,Vishakha,Pushya,karna-traya,Ashvini. Karna-traya tentatively Shravana,Dhanishtha,Shatabhisha, pending commentary. Movable lagna;5/8/9 clear. This is NOT the similar-looking fever verse2.45.",
+        "citation": "MC 2.27",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "LOANS-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Borrowing not Tue,sankranti,vrddhi-yoga,Hasta,Sunday; Wednesday do not give money. Scope borrow vs give retained.",
+        "citation": "MC 2.27",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "न च बुधे देयं कदाचिद्धनम्",
+        "status": "P",
+        "id": "LOANS-002"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Lending avoid Krittika,Magha,Mula,Shatabhisha,UPhalguni,Punarvasu,birth-star; borrowing avoid Krittika,Mula,Punarvasu,Dhanishtha,birth-star. Potential tension with MC2.27 karna-traya expansion; this expansion is not yet verified.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, X p.111",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "LOANS-003"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "Lending Tue/Fri bad; Saturday amavasya never lend; Moon Scorpio bad for lender.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, X p.111",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "LOANS-004"
+      }
+    ]
+  },
+  "legal_matters": {
+    "title": "Legal matters / filing suit",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Filing suit: Ashvini,Rohini,Mrigashira,Pushya,UPhalguni,Hasta,Chitra,Anuradha,Dhanishtha,Revati; no Tue/Sat.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XVII p.176",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "LEGAL_MATTERS-001"
+      },
+      {
+        "factor": "lagna_shuddhi",
+        "interpretation": "Jupiter trikona; no malefic sixth; lagna/sixth lords far apart; Aries lagna or navamsha; benefics kendras imply peace. Do not override legal deadlines.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XVII p.176",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "LEGAL_MATTERS-002"
+      }
+    ]
+  },
+  "cradling": {
+    "title": "Cradling / dolarohana",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.",
+        "citation": "MC 5.14–15",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "CRADLING-001"
+      }
+    ]
+  },
+  "upaveshana": {
+    "title": "Upaveshana / first sitting",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Fifth month; worship Earth/Varaha; Mars favourable,non-rikta. Dhruva,Mrigashira,Jyeshtha,Anuradha,laghu.",
+        "citation": "MC 5.21",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "UPAVESHANA-001"
+      }
+    ]
+  },
+  "tree_planting": {
+    "title": "Tree / creeper planting",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Vishakha,Mula,mridu,dhruva,Shatabhisha,kshipra.",
+        "citation": "MC 2.13",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "TREE_PLANTING-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Candeshvara: Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,three Uttaras,Ashvini,Shatabhisha. Differs from MC generic mridu/dhruva expansion.",
+        "citation": "Nirnayasindhu III purvardha, Vrksaropana",
+        "url": "https://www.transliteral.org/pages/z130727004628/view",
+        "quote": "",
+        "status": "P",
+        "id": "TREE_PLANTING-002"
+      }
+    ]
+  },
+  "ploughing": {
+    "title": "First ploughing",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Mula,Vishakha,Magha,chara,dhruva,mridu,kshipra; avoid Sun/Sat; weak malefics,well-grown Moon in watery navamsha,Jupiter lagna.",
+        "citation": "MC 2.28",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "PLOUGHING-001"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "Not Leo/Aquarius; verse repeats Cancer/Aries/Capricorn/Aquarius as loss-signs; no rikta/6. Keep textual repeat not silently repair.",
+        "citation": "MC 2.28",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "PLOUGHING-002"
+      }
+    ]
+  },
+  "grain_storage": {
+    "title": "Grain storage",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Exclude mixed,ugra,Ardra,Ashlesha,Jyeshtha; avoid Cancer/Aries/Libra lagna; auspicious day. Separate grain growth stars dhruva,Pushya,Vishakha,Jyeshtha,Ashvini,chara.",
+        "citation": "MC 2.33",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "GRAIN_STORAGE-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Candeshvara: Hasta,Chitra,Punarvasu,Swati,Revati,Shravana,Dhanishtha,Shatabhisha;Thu/Wed/Fri;fixed lagna.",
+        "citation": "Nirnayasindhu III purvardha, Candeshvara",
+        "url": "https://www.transliteral.org/pages/z130730234637/view",
+        "quote": "",
+        "status": "P",
+        "id": "GRAIN_STORAGE-002"
+      }
+    ]
+  },
+  "new_grain_eating": {
+    "title": "Eating new harvest grain / navanna",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Chara/kshipra/mridu,good lagna; avoid nanda,visha-ghati,Chaitra/Pausha,Sat/Tue.",
+        "citation": "MC 2.37",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "NEW_GRAIN_EATING-001"
+      }
+    ]
+  },
+  "new_clothes": {
+    "title": "Wearing new clothes",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Revati,dhruva,Ashvini,Hasta,Pushya,Punarvasu plus compact panchaka/vasava expression in2.10 (exact expansion U); red garment Mars day special; avoid rikta/Sat/Mon/Tue generally.",
+        "citation": "MC 2.10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "NEW_CLOTHES-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "At marriage, Brahmana’s instruction or king’s affectionate gift, clothes may be worn on otherwise rejected star/day.",
+        "citation": "MC 2.12",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "निन्द्येऽपि धिष्ण्ये वारादौ वस्त्रं धार्यं",
+        "status": "P",
+        "id": "NEW_CLOTHES-002"
+      }
+    ]
+  },
+  "jewellery_wearing": {
+    "title": "Wearing jewellery",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "apavada",
+        "interpretation": "MC2.10 includes coral,teeth,conch,gold with clothes; wearing not purchase.",
+        "citation": "MC 2.10",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "JEWELLERY_WEARING-001"
+      }
+    ]
+  },
+  "jewellery_manufacture": {
+    "title": "Making jewellery",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Tri-pushkara,chara,kshipra,dhruva for making ornaments; gems exclude tikshna/ugra; Sunday/Tuesday with Aries/Scorpio/Leo lagna; pearl ornaments additional chara/dhruva/mridu/kshipra.",
+        "citation": "MC 2.19",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "JEWELLERY_MANUFACTURE-001"
+      }
+    ]
+  },
+  "cattle_trade": {
+    "title": "Buying / selling cattle",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Kshipra,Revati,Krittika,Jyeshtha,Mrigashira,Punarvasu,Shatabhisha,Dhanishtha for cattle buying/selling; 2.16 prohibits sale in buying-star and vice versa. Keep scoped cattle exception separate.",
+        "citation": "MC 2.13–17",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "CATTLE_TRADE-001"
+      }
+    ]
+  },
+  "debt_repayment": {
+    "title": "Debt repayment / rnamoksha",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "vara",
+        "interpretation": "Shridhara: Guru/Shani days/signs/amshas,rikta,on Saturday kulika rising; Anuradha second pada and Maitra muhurta. Exact AND/OR logical grouping requires punctuation collation, do not assume all simultaneous.",
+        "citation": "Nirnayasindhu III purvardha, Rnamoksha",
+        "url": "https://www.transliteral.org/pages/z130730235453/view",
+        "quote": "रिक्तासुमंददिवसेकुलिकोदयेच",
+        "status": "P",
+        "id": "DEBT_REPAYMENT-001"
+      },
+      {
+        "factor": "gulika",
+        "interpretation": "Gulika lagna Tue/Sat/Sun with9/14/4 respectively auspicious, but Vishti+Gulika on same weekday/tithi groups in following paragraph adverse. Internal conjunction-sensitive tension; do not globally ban gulika for repayment.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "DEBT_REPAYMENT-002"
+      }
+    ]
+  },
+  "shaving": {
+    "title": "Routine shaving / nails",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "tithi",
+        "interpretation": "Chaula weekdays/stars cross-reference; avoid vyatipata,11,12,9th day,sandhya,rikta,parva,night; context restrictions after bathing/oiling/eating and departure.",
+        "citation": "MC 5.34–36",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "SHAVING-001"
+      },
+      {
+        "factor": "apavada",
+        "interpretation": "Royal order,brahmana consent,marriage,death impurity,release from bonds,sacrificial initiation permit all stars.",
+        "citation": "BS97.14",
+        "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+        "quote": "sarveṣu śastaṃ kṣurakarma bheṣu//",
+        "status": "P",
+        "id": "SHAVING-002"
+      }
+    ]
+  },
+  "medicine_preparation": {
+    "title": "Preparing medicine",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "tithi",
+        "interpretation": "6/8/4/14/9 good;2/12 reject;some1/6/11;movable best,fixed avoid,dual neutral;6/7/8 empty;fixed karanas and nitya-yogas good,Vishti reject.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "MEDICINE_PREPARATION-001"
+      },
+      {
+        "factor": "lagna",
+        "interpretation": "OCR says Chara OR Dwiswabhava then says common signs invariably rejected. Internal contradiction must be scanned, not repaired by assumption.",
+        "citation": "Raman, Muhurtha, 1948 first-edition witness, XV p.168",
+        "url": "https://archive.org/details/in.ernet.dli.2015.128092",
+        "quote": "",
+        "status": "O",
+        "id": "MEDICINE_PREPARATION-002"
+      }
+    ]
+  },
+  "bath_after_illness": {
+    "title": "Bath after recovery",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Shripati rejects dhruva,Ashlesha,Punarvasu,Swati,Magha,Revati and Mon/Fri. Next Sanskrit says bahula-paksha; Marathi says Shukla. Preserve Sanskrit/translation conflict.",
+        "citation": "Nirnayasindhu III purvardha, Arogya-snana",
+        "url": "https://www.transliteral.org/pages/z130731000107/view",
+        "quote": "",
+        "status": "P",
+        "id": "BATH_AFTER_ILLNESS-001"
+      }
+    ]
+  },
+  "bride_entry": {
+    "title": "Bride’s first entry",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Within16 days: even days and5/7/9; later odd year/month/day,after5th year unrestricted. Exact16-day boundary from coded astidina should be commentary-collated.",
+        "citation": "MC 7.1",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BRIDE_ENTRY-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Dhruva,kshipra,mridu,Shravana,Dhanishtha,Mula,Magha,Swati; no rikta/Tue/Sun; some also Wed.",
+        "citation": "MC 7.2",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BRIDE_ENTRY-002"
+      }
+    ]
+  },
+  "dviragamana": {
+    "title": "Bride’s second coming / dviragamana",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Odd year; Sun Aquarius/Scorpio/Aries;Sun/Jupiter shuddhi;benefic weekday;Gemini/Pisces/Virgo/Libra/Taurus lagna;kshipra/dhruva/chara/Mrigashira/mridu.",
+        "citation": "MC 8.1",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "DVIRAGAMANA-001"
+      },
+      {
+        "factor": "other_doshas",
+        "interpretation": "Facing/right Venus prohibited for child,pregnant,newly married; city-entry,emergency,marriage,first deity/pilgrimage,royal harassment,bride-entry exemptions and lineage exemptions.",
+        "citation": "MC 8.2–4",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "DVIRAGAMANA-002"
+      }
+    ]
+  },
+  "royal_coronation": {
+    "title": "Royal coronation / rajabhisheka",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "ayana",
+        "interpretation": "Uttarayana; Jupiter/Moon/Venus risen/strong;Mars/Sun/lagna,dasha,natal lords strong; noChaitra/rikta/Tue/night/adhika.",
+        "citation": "MC 10.1–4",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ROYAL_CORONATION-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Jyeshtha,Shravana,kshipra,mridu,dhruva;shirsodaya or natal-upachaya rising;malefics3/6/11,benefics kendra/trikona/11/2/3.",
+        "citation": "MC 10.2",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "ROYAL_CORONATION-002"
+      }
+    ]
+  },
+  "vedarambha": {
+    "title": "Vedic study / vedarambha",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Veda-specific lists in5.57 (not one universal study list); broader study5.38; exact cryptogram expansions U.",
+        "citation": "MC 5.38,54–57",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "VEDARAMBHA-001"
+      }
+    ]
+  },
+  "upakarma": {
+    "title": "Upakarma / annual Vedic renewal",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "masa",
+        "interpretation": "Dedicated chapter IX pp57–60, adhika/mala month and Shravana/Bhadrapada full Moon distinctions. Located and downloaded, not yet extracted losslessly.",
+        "citation": "Kalaprakasika, N. P. Subramonia Iyer translation, IX pp.57–60",
+        "url": "https://archive.org/details/Kalaprakashika",
+        "quote": "",
+        "status": "O",
+        "id": "UPAKARMA-001"
+      }
+    ]
+  },
+  "boat_building": {
+    "title": "Boat building / launching",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Exclusion expression yamya-traya-vishakhendra-sarpa-pitryesha is NOT fully expanded; exact yamya-traya parsing U. Thu/Fri/Sun and good lagna; see NS Candeshvara for explicit different list.",
+        "citation": "MC 2.38",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "BOAT_BUILDING-001"
+      },
+      {
+        "factor": "nakshatra",
+        "interpretation": "Candeshvara list in Rnamoksha section: Revati,Ashvini,Shatabhisha,Anuradha,Chitra,Mrigashira,Hasta,Dhanishtha,Krittika;Thu/Fri.",
+        "citation": "Nirnayasindhu III purvardha, Candeshvara, nauka",
+        "url": "https://www.transliteral.org/pages/z130730235453/view",
+        "quote": "",
+        "status": "P",
+        "id": "BOAT_BUILDING-002"
+      }
+    ]
+  },
+  "coin_minting": {
+    "title": "Coin / royal seal establishment",
+    "scope": "",
+    "rules": [
+      {
+        "factor": "nakshatra",
+        "interpretation": "Dhruva,mridu,chara,kshipra;weekday cryptogram vindusaure is U pending commentary (do not add Tuesday);fulla/jaya tithi;not Guru/Shukra asta;benefics lagna.",
+        "citation": "MC 2.20",
+        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+        "quote": "",
+        "status": "P",
+        "id": "COIN_MINTING-001"
+      },
+      {
+        "factor": "vara",
+        "interpretation": "NS says noSat/Mon. MC weekday cryptogram is unresolved here; NO verified conflict is claimed.",
+        "citation": "Nirnayasindhu III purvardha, Rajamudra",
+        "url": "https://www.transliteral.org/pages/z130730235453/view",
+        "quote": "",
+        "status": "P",
+        "id": "COIN_MINTING-002"
+      }
+    ]
+  }
+}

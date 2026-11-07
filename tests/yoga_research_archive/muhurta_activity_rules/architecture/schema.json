@@ -1,7 +1,7 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "$id": "urn:jayesh:muhurta-activity-extract:1.0.0",
-  "title": "Source-faithful muhurta architecture 1.0.0",
+  "$id": "urn:jayesh:muhurta-activity-extract:2.0.0",
+  "title": "Frozen pass-two source-faithful architecture",
   "$defs": {
     "rational": {
       "type": "object",
@@ -42,63 +42,90 @@
         }
       ]
     },
-    "fact": {
-      "type": "object",
-      "properties": {
-        "state": {
-          "enum": [
-            "KNOWN",
-            "UNKNOWN",
-            "NOT_PROVIDED"
-          ]
-        },
-        "value": {
+    "json": {
+      "oneOf": [
+        {
           "$ref": "#/$defs/value"
         },
-        "basis": {
-          "type": "string"
-        },
-        "unit": {
-          "type": [
-            "string",
-            "null"
-          ]
-        }
-      },
-      "required": [
-        "state",
-        "value",
-        "basis",
-        "unit"
-      ],
-      "additionalProperties": false,
-      "allOf": [
         {
-          "if": {
-            "properties": {
-              "state": {
-                "const": "KNOWN"
-              }
-            }
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/json"
           },
-          "then": {
-            "properties": {
-              "value": {
-                "not": {
-                  "type": "null"
-                }
-              }
-            }
+          "minItems": 0
+        },
+        {
+          "type": "object",
+          "not": {
+            "required": [
+              "numerator",
+              "denominator"
+            ]
           },
-          "else": {
-            "properties": {
-              "value": {
-                "type": "null"
-              }
-            }
+          "additionalProperties": {
+            "$ref": "#/$defs/json"
           }
         }
       ]
+    },
+    "raw": {
+      "type": "object",
+      "required": [
+        "id",
+        "factor",
+        "interpretation",
+        "citation",
+        "url",
+        "status",
+        "source_class",
+        "record_type"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "factor": {
+          "type": "string"
+        },
+        "interpretation": {
+          "type": "string"
+        },
+        "citation": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "P",
+            "T",
+            "O",
+            "W"
+          ]
+        },
+        "source_class": {
+          "enum": [
+            "shruti",
+            "smriti",
+            "purana",
+            "jyotisha",
+            "nibandha",
+            "custom"
+          ]
+        },
+        "record_type": {
+          "enum": [
+            "atomic_condition",
+            "evidence_assertion",
+            "source_bundle",
+            "scope_guardrail"
+          ]
+        }
+      },
+      "additionalProperties": {
+        "$ref": "#/$defs/json"
+      }
     },
     "predicate": {
       "oneOf": [
@@ -148,76 +175,144 @@
             "args"
           ],
           "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "properties": {
+            "op": {
+              "const": "EQ_FIELDS"
+            },
+            "left": {
+              "type": "string"
+            },
+            "right": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "op",
+            "left",
+            "right"
+          ],
+          "additionalProperties": false
         }
       ]
     },
-    "clause": {
+    "bundle": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string"
         },
-        "effect": {
+        "activity_id": {
+          "type": "string"
+        },
+        "original_order": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "source_pointer": {
+          "type": "string"
+        },
+        "raw": {
+          "$ref": "#/$defs/raw"
+        },
+        "source_class": {
           "enum": [
-            "FORBID"
+            "shruti",
+            "smriti",
+            "purana",
+            "jyotisha",
+            "nibandha",
+            "custom"
           ]
         },
-        "predicate": {
-          "$ref": "#/$defs/predicate"
+        "source_status_claim": {
+          "enum": [
+            "P",
+            "T",
+            "O",
+            "W"
+          ]
         },
-        "scope_note": {
-          "type": "string"
+        "independently_primary_verified": {
+          "const": false
         },
         "tier": {
           "const": "T2"
         },
-        "primary_verified_this_extract": {
-          "const": false
-        },
-        "boundary_policy": {
+        "evidence_basis": {
           "type": "string"
         },
-        "variant_group_id": {
+        "parent_id": {
           "type": [
             "string",
             "null"
           ]
+        },
+        "parent_context": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/raw"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "excluded_from_active_ledger": {
+          "const": true
         }
       },
       "required": [
         "id",
-        "effect",
-        "predicate",
-        "scope_note",
+        "activity_id",
+        "original_order",
+        "source_pointer",
+        "raw",
+        "source_class",
+        "source_status_claim",
+        "independently_primary_verified",
         "tier",
-        "primary_verified_this_extract",
-        "boundary_policy",
-        "variant_group_id"
+        "evidence_basis",
+        "parent_id",
+        "parent_context",
+        "excluded_from_active_ledger"
       ],
       "additionalProperties": false
     },
-    "raw_rule": {
+    "active_rule": {
       "type": "object",
       "properties": {
         "id": {
           "type": "string"
         },
-        "factor": {
+        "activity_id": {
           "type": "string"
         },
-        "interpretation": {
+        "original_order": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 9007199254740991
+        },
+        "source_pointer": {
           "type": "string"
         },
-        "citation": {
-          "type": "string"
+        "raw": {
+          "$ref": "#/$defs/raw"
         },
-        "url": {
-          "type": "string"
+        "source_class": {
+          "enum": [
+            "shruti",
+            "smriti",
+            "purana",
+            "jyotisha",
+            "nibandha",
+            "custom"
+          ]
         },
-        "quote": {
-          "type": "string"
-        },
-        "status": {
+        "source_status_claim": {
           "enum": [
             "P",
             "T",
@@ -225,68 +320,120 @@
             "W"
           ]
         },
-        "transcribed": {
+        "independently_primary_verified": {
+          "const": false
+        },
+        "tier": {
+          "const": "T2"
+        },
+        "evidence_basis": {
           "type": "string"
         },
-        "transcribed_2": {
+        "parent_id": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "parent_context": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/raw"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "excluded_from_active_ledger": {
+          "const": false
+        },
+        "effect": {
+          "enum": [
+            "FORBID",
+            "ALLOW",
+            "REQUIRE",
+            "RECOMMEND",
+            "ORDINARY",
+            "DISFAVOUR",
+            "EXEMPTION_DECLARATION",
+            "UNRESOLVED"
+          ]
+        },
+        "predicate": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/predicate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "applicability": {
+          "oneOf": [
+            {
+              "$ref": "#/$defs/predicate"
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "formalization": {
+          "enum": [
+            "COMPLETE_CLAUSE",
+            "PARTIAL",
+            "UNRESOLVED"
+          ]
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "assessment_scope": {
+          "const": "SOURCE_CLAUSE_ONLY"
+        },
+        "source_effect_not_complemented": {
+          "const": true
+        },
+        "boundary_policy": {
           "type": "string"
+        },
+        "applicable_edge_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
         }
       },
       "required": [
         "id",
-        "factor",
-        "interpretation",
-        "citation",
-        "url",
-        "quote",
-        "status"
-      ],
-      "additionalProperties": false
-    },
-    "evidence": {
-      "type": "object",
-      "properties": {
-        "tier": {
-          "enum": [
-            "T0",
-            "T1",
-            "T2",
-            "T3",
-            "T4"
-          ]
-        },
-        "basis": {
-          "type": "string"
-        },
-        "source_status_supplied": {
-          "enum": [
-            "P",
-            "T",
-            "O",
-            "W"
-          ]
-        },
-        "citation_supplied": {
-          "type": "boolean"
-        },
-        "primary_verified_this_extract": {
-          "type": "boolean"
-        },
-        "quote_kind": {
-          "type": "string"
-        },
-        "edition_verified_this_extract": {
-          "type": "boolean"
-        }
-      },
-      "required": [
+        "activity_id",
+        "original_order",
+        "source_pointer",
+        "raw",
+        "source_class",
+        "source_status_claim",
+        "independently_primary_verified",
         "tier",
-        "basis",
-        "source_status_supplied",
-        "citation_supplied",
-        "primary_verified_this_extract",
-        "quote_kind",
-        "edition_verified_this_extract"
+        "evidence_basis",
+        "parent_id",
+        "parent_context",
+        "excluded_from_active_ledger",
+        "effect",
+        "predicate",
+        "applicability",
+        "formalization",
+        "limitations",
+        "assessment_scope",
+        "source_effect_not_complemented",
+        "boundary_policy",
+        "applicable_edge_ids"
       ],
       "additionalProperties": false
     },
@@ -296,166 +443,51 @@
         "id": {
           "type": "string"
         },
+        "source_rule_id": {
+          "type": "string"
+        },
         "target_rule_id": {
-          "type": "string"
-        },
-        "target_clause_id": {
-          "type": "string"
-        },
-        "evidence_rule_id": {
           "type": "string"
         },
         "trigger": {
           "$ref": "#/$defs/predicate"
         },
-        "target_scope_verified": {
-          "type": "boolean"
+        "optional_flag": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "target_link_basis": {
+          "type": "string"
+        },
+        "tier": {
+          "const": "T2"
+        },
+        "independently_primary_verified": {
+          "const": false
         }
       },
       "required": [
         "id",
+        "source_rule_id",
         "target_rule_id",
-        "target_clause_id",
-        "evidence_rule_id",
         "trigger",
-        "target_scope_verified"
+        "optional_flag",
+        "scope",
+        "target_link_basis",
+        "tier",
+        "independently_primary_verified"
       ],
       "additionalProperties": false
     },
-    "rule": {
+    "counts": {
       "type": "object",
-      "properties": {
-        "id": {
-          "type": "string"
-        },
-        "activity_id": {
-          "type": "string"
-        },
-        "source_pointer": {
-          "type": "string"
-        },
-        "raw": {
-          "$ref": "#/$defs/raw_rule"
-        },
-        "factor_tags": {
-          "type": "array",
-          "items": {
-            "enum": [
-              "tithi",
-              "paksha",
-              "vara",
-              "nakshatra",
-              "tara_bala",
-              "chandra_bala",
-              "yoga",
-              "karana",
-              "lagna",
-              "lagna_shuddhi",
-              "masa",
-              "ayana",
-              "ritu",
-              "guru_shukra_asta",
-              "adhika_masa",
-              "kharmas",
-              "holashtak",
-              "pitru_paksha",
-              "chaturmas",
-              "panchaka",
-              "bhadra",
-              "hora",
-              "choghadiya",
-              "abhijit",
-              "rahu_kala",
-              "yamaganda",
-              "gulika",
-              "dur_muhurta",
-              "varjyam",
-              "dwi_tri_pushkara",
-              "ganda_moola",
-              "eclipses",
-              "other_doshas",
-              "apavada",
-              "regional",
-              "chandra_vasa"
-            ]
-          },
-          "minItems": 1
-        },
-        "factor_tag_basis": {
-          "type": "string"
-        },
-        "source_profile": {
-          "enum": [
-            "MC_TYPED",
-            "NS_QUOTED",
-            "DS_TYPED",
-            "BS_TYPED",
-            "RAMAN_OCR",
-            "KP_TRANSLATION",
-            "DRIK_MODERN",
-            "NARADA_BLOG",
-            "UNIDENTIFIED_WEB"
-          ]
-        },
-        "evidence": {
-          "$ref": "#/$defs/evidence"
-        },
-        "formalization": {
-          "enum": [
-            "COMPLETE",
-            "PARTIAL",
-            "UNRESOLVED"
-          ]
-        },
-        "clauses": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/clause"
-          },
-          "minItems": 0
-        },
-        "unresolved": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "minItems": 0
-        },
-        "cancellation_edges": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/edge"
-          },
-          "minItems": 0
-        },
-        "exception_candidate": {
-          "type": "boolean"
-        },
-        "temporal_overlap": {
-          "const": "UNKNOWN"
-        },
-        "religious_precedence": {
-          "const": "UNKNOWN"
-        }
-      },
-      "required": [
-        "id",
-        "activity_id",
-        "source_pointer",
-        "raw",
-        "factor_tags",
-        "factor_tag_basis",
-        "source_profile",
-        "evidence",
-        "formalization",
-        "clauses",
-        "unresolved",
-        "cancellation_edges",
-        "exception_candidate",
-        "temporal_overlap",
-        "religious_precedence"
-      ],
-      "additionalProperties": false
+      "additionalProperties": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 9007199254740991
+      }
     },
     "activity": {
       "type": "object",
@@ -469,25 +501,37 @@
         "scope_raw": {
           "type": "string"
         },
-        "corpus_order": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        },
-        "elaboration": {
-          "enum": [
-            "PRIORITY_EXTRACT",
-            "PRESERVED_NOT_ELABORATED"
-          ]
-        },
-        "rule_ids": {
+        "active_ids": {
           "type": "array",
           "items": {
             "type": "string"
           },
           "minItems": 0
         },
-        "full_activity_formalization_complete": {
+        "bundle_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "original_record_order": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "priority": {
+          "type": "boolean"
+        },
+        "full_activity_complete": {
+          "const": false
+        },
+        "full_activity_allow_enabled": {
+          "const": false
+        },
+        "full_activity_forbid_enabled": {
           "const": false
         }
       },
@@ -495,58 +539,13 @@
         "id",
         "title",
         "scope_raw",
-        "corpus_order",
-        "elaboration",
-        "rule_ids",
-        "full_activity_formalization_complete"
-      ],
-      "additionalProperties": false
-    },
-    "section": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string"
-        },
-        "title": {
-          "type": "string"
-        },
-        "raw_markdown": {
-          "type": "string"
-        },
-        "source_path": {
-          "type": "string"
-        },
-        "start_line": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        },
-        "end_line": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        },
-        "formalization": {
-          "const": "UNRESOLVED"
-        },
-        "tier": {
-          "const": "T2"
-        },
-        "primary_verified_this_extract": {
-          "const": false
-        }
-      },
-      "required": [
-        "id",
-        "title",
-        "raw_markdown",
-        "source_path",
-        "start_line",
-        "end_line",
-        "formalization",
-        "tier",
-        "primary_verified_this_extract"
+        "active_ids",
+        "bundle_ids",
+        "original_record_order",
+        "priority",
+        "full_activity_complete",
+        "full_activity_allow_enabled",
+        "full_activity_forbid_enabled"
       ],
       "additionalProperties": false
     },
@@ -557,60 +556,19 @@
           "const": "corpus"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
-        "mode": {
-          "const": "EXTRACT"
-        },
-        "engineering_tier": {
-          "const": "T3"
-        },
-        "source_snapshot": {
+        "source": {
           "type": "string"
         },
-        "factors": {
-          "type": "array",
-          "items": {
-            "enum": [
-              "tithi",
-              "paksha",
-              "vara",
-              "nakshatra",
-              "tara_bala",
-              "chandra_bala",
-              "yoga",
-              "karana",
-              "lagna",
-              "lagna_shuddhi",
-              "masa",
-              "ayana",
-              "ritu",
-              "guru_shukra_asta",
-              "adhika_masa",
-              "kharmas",
-              "holashtak",
-              "pitru_paksha",
-              "chaturmas",
-              "panchaka",
-              "bhadra",
-              "hora",
-              "choghadiya",
-              "abhijit",
-              "rahu_kala",
-              "yamaganda",
-              "gulika",
-              "dur_muhurta",
-              "varjyam",
-              "dwi_tri_pushkara",
-              "ganda_moola",
-              "eclipses",
-              "other_doshas",
-              "apavada",
-              "regional",
-              "chandra_vasa"
-            ]
-          },
-          "minItems": 36
+        "reported_revision": {
+          "type": "string"
+        },
+        "revision_independently_verified": {
+          "const": false
+        },
+        "counts": {
+          "$ref": "#/$defs/counts"
         },
         "activities": {
           "type": "array",
@@ -619,169 +577,55 @@
           },
           "minItems": 59
         },
-        "rules": {
+        "source_bundles": {
           "type": "array",
           "items": {
-            "$ref": "#/$defs/rule"
+            "$ref": "#/$defs/bundle"
           },
-          "minItems": 214
+          "minItems": 21
         },
-        "source_profiles": {
+        "active_rules": {
           "type": "array",
           "items": {
-            "enum": [
-              "MC_TYPED",
-              "NS_QUOTED",
-              "DS_TYPED",
-              "BS_TYPED",
-              "RAMAN_OCR",
-              "KP_TRANSLATION",
-              "DRIK_MODERN",
-              "NARADA_BLOG",
-              "UNIDENTIFIED_WEB"
-            ]
+            "$ref": "#/$defs/active_rule"
+          },
+          "minItems": 441
+        },
+        "exception_edges": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/edge"
           },
           "minItems": 0
         },
-        "shared_candidates": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/section"
-          },
-          "minItems": 19
+        "source_status_counts_all": {
+          "$ref": "#/$defs/counts"
         },
-        "conflicts": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/section"
-          },
-          "minItems": 19
+        "source_class_counts_all": {
+          "$ref": "#/$defs/counts"
         },
-        "primary_verification_count": {
-          "const": 0
+        "source_status_counts_active": {
+          "$ref": "#/$defs/counts"
         },
-        "executable_cancellation_edge_count": {
-          "const": 0
+        "source_class_counts_active": {
+          "$ref": "#/$defs/counts"
         }
       },
       "required": [
         "kind",
         "version",
-        "mode",
-        "engineering_tier",
-        "source_snapshot",
-        "factors",
+        "source",
+        "reported_revision",
+        "revision_independently_verified",
+        "counts",
         "activities",
-        "rules",
-        "source_profiles",
-        "shared_candidates",
-        "conflicts",
-        "primary_verification_count",
-        "executable_cancellation_edge_count"
-      ],
-      "additionalProperties": false
-    },
-    "coverage_cell": {
-      "type": "object",
-      "properties": {
-        "activity_id": {
-          "type": "string"
-        },
-        "factor": {
-          "enum": [
-            "tithi",
-            "paksha",
-            "vara",
-            "nakshatra",
-            "tara_bala",
-            "chandra_bala",
-            "yoga",
-            "karana",
-            "lagna",
-            "lagna_shuddhi",
-            "masa",
-            "ayana",
-            "ritu",
-            "guru_shukra_asta",
-            "adhika_masa",
-            "kharmas",
-            "holashtak",
-            "pitru_paksha",
-            "chaturmas",
-            "panchaka",
-            "bhadra",
-            "hora",
-            "choghadiya",
-            "abhijit",
-            "rahu_kala",
-            "yamaganda",
-            "gulika",
-            "dur_muhurta",
-            "varjyam",
-            "dwi_tri_pushkara",
-            "ganda_moola",
-            "eclipses",
-            "other_doshas",
-            "apavada",
-            "regional",
-            "chandra_vasa"
-          ]
-        },
-        "corpus_primary_matrix": {
-          "enum": [
-            "A",
-            "O",
-            "U"
-          ]
-        },
-        "primary_rule_ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "minItems": 0
-        },
-        "composite_mention_rule_ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "minItems": 0
-        },
-        "shared_candidate_ids": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "minItems": 0
-        },
-        "shared_inheritance": {
-          "const": "UNRESOLVED_NOT_APPLIED"
-        },
-        "evaluation_readiness": {
-          "enum": [
-            "PARTIAL",
-            "UNKNOWN"
-          ]
-        },
-        "gap": {
-          "type": "string"
-        },
-        "elaboration": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "activity_id",
-        "factor",
-        "corpus_primary_matrix",
-        "primary_rule_ids",
-        "composite_mention_rule_ids",
-        "shared_candidate_ids",
-        "shared_inheritance",
-        "evaluation_readiness",
-        "gap",
-        "elaboration"
+        "source_bundles",
+        "active_rules",
+        "exception_edges",
+        "source_status_counts_all",
+        "source_class_counts_all",
+        "source_status_counts_active",
+        "source_class_counts_active"
       ],
       "additionalProperties": false
     },
@@ -792,35 +636,89 @@
           "const": "coverage"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
-        "activity_count": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
+        "counts": {
+          "$ref": "#/$defs/counts"
         },
-        "rule_count": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
+        "factors": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 46
         },
-        "factor_count": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        },
-        "cell_count": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        },
-        "source_status_counts": {
-          "type": "object",
-          "additionalProperties": {
-            "type": "integer",
-            "minimum": 0,
-            "maximum": 9007199254740991
-          }
+        "cells": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "activity_id": {
+                "type": "string"
+              },
+              "factor": {
+                "type": "string"
+              },
+              "source_matrix_value": {
+                "enum": [
+                  "A",
+                  "O",
+                  "U"
+                ]
+              },
+              "active_rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              },
+              "provenance_bundle_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              },
+              "complete_clause_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              },
+              "partial_clause_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              },
+              "full_factor_complete": {
+                "const": false
+              },
+              "unknown_not_allow": {
+                "const": true
+              },
+              "shared_windows_inherited": {
+                "const": false
+              }
+            },
+            "required": [
+              "activity_id",
+              "factor",
+              "source_matrix_value",
+              "active_rule_ids",
+              "provenance_bundle_ids",
+              "complete_clause_ids",
+              "partial_clause_ids",
+              "full_factor_complete",
+              "unknown_not_allow",
+              "shared_windows_inherited"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 2714
         },
         "priority_activities": {
           "type": "array",
@@ -829,63 +727,159 @@
           },
           "minItems": 0
         },
-        "priority_rule_count": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
+        "chhathi_source_record_count": {
+          "const": 12
         },
-        "chhathi_rule_count": {
-          "const": 0
+        "contracts_source_record_count": {
+          "const": 21
         },
-        "chhathi_matrix_all_unknown": {
-          "const": true
+        "primary_tag_only_warning": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "counts",
+        "factors",
+        "cells",
+        "priority_activities",
+        "chhathi_source_record_count",
+        "contracts_source_record_count",
+        "primary_tag_only_warning"
+      ],
+      "additionalProperties": false
+    },
+    "windows": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "windows"
         },
-        "cells": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/coverage_cell"
-          },
-          "minItems": 0
+        "version": {
+          "const": "2.0.0"
         },
-        "duplicate_id_groups": {
-          "type": "array",
-          "items": {
-            "type": "array",
-            "items": {
-              "type": "string"
-            },
-            "minItems": 0
-          },
-          "minItems": 0
-        },
-        "same_passage_or_derivative_groups": {
+        "profiles": {
           "type": "array",
           "items": {
             "type": "object",
             "properties": {
-              "rule_ids": {
+              "id": {
+                "type": "string"
+              },
+              "raw": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/json"
+                }
+              },
+              "model_readiness": {
+                "type": "string"
+              },
+              "execution_enabled_by_source_code_alone": {
+                "const": false
+              },
+              "source_endpoint_policy": {
+                "const": "UNKNOWN"
+              },
+              "optional_engineering_endpoint_flag": {
+                "type": "string"
+              },
+              "source_scope": {
+                "type": "string"
+              },
+              "independently_primary_verified": {
+                "const": false
+              },
+              "tier": {
+                "const": "T2"
+              },
+              "unresolved": {
                 "type": "array",
                 "items": {
                   "type": "string"
                 },
                 "minItems": 0
-              },
-              "reason": {
-                "type": "string"
               }
             },
             "required": [
-              "rule_ids",
-              "reason"
+              "id",
+              "raw",
+              "model_readiness",
+              "execution_enabled_by_source_code_alone",
+              "source_endpoint_policy",
+              "optional_engineering_endpoint_flag",
+              "source_scope",
+              "independently_primary_verified",
+              "tier",
+              "unresolved"
             ],
             "additionalProperties": false
           },
-          "minItems": 0
+          "minItems": 17
         },
-        "unrepresentable_as_complete_predicate_ids": {
+        "count": {
+          "const": 17
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "profiles",
+        "count"
+      ],
+      "additionalProperties": false
+    },
+    "profiles": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "profiles"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "profiles": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "activity_id": {
+                "type": "string"
+              },
+              "rule_ids": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 1
+              },
+              "complete_within_declared_scope": {
+                "const": true
+              },
+              "full_activity_complete": {
+                "const": false
+              },
+              "verdict_scope": {
+                "type": "string"
+              },
+              "allow_is_explicit_positive_evidence_only": {
+                "const": true
+              }
+            },
+            "required": [
+              "id",
+              "activity_id",
+              "rule_ids",
+              "complete_within_declared_scope",
+              "full_activity_complete",
+              "verdict_scope",
+              "allow_is_explicit_positive_evidence_only"
+            ],
+            "additionalProperties": false
           },
           "minItems": 0
         }
@@ -893,19 +887,7 @@
       "required": [
         "kind",
         "version",
-        "activity_count",
-        "rule_count",
-        "factor_count",
-        "cell_count",
-        "source_status_counts",
-        "priority_activities",
-        "priority_rule_count",
-        "chhathi_rule_count",
-        "chhathi_matrix_all_unknown",
-        "cells",
-        "duplicate_id_groups",
-        "same_passage_or_derivative_groups",
-        "unrepresentable_as_complete_predicate_ids"
+        "profiles"
       ],
       "additionalProperties": false
     },
@@ -916,27 +898,48 @@
           "const": "config"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "mode": {
           "const": "EXTRACT"
         },
-        "source_profiles": {
+        "optional_flags": {
+          "type": "object",
+          "properties": {
+            "apply_newentry_navamsha_exception": {
+              "type": "boolean"
+            },
+            "apply_short_travel_panchaka_exception": {
+              "type": "boolean"
+            },
+            "enable_modern_secondary_windows": {
+              "type": "boolean"
+            },
+            "enable_inferred_durmuhurta_indices": {
+              "type": "boolean"
+            },
+            "use_engineering_half_open_endpoints": {
+              "type": "boolean"
+            },
+            "enable_profile_local_permissions": {
+              "type": "boolean"
+            }
+          },
+          "required": [
+            "apply_newentry_navamsha_exception",
+            "apply_short_travel_panchaka_exception",
+            "enable_modern_secondary_windows",
+            "enable_inferred_durmuhurta_indices",
+            "use_engineering_half_open_endpoints",
+            "enable_profile_local_permissions"
+          ],
+          "additionalProperties": false
+        },
+        "disabled_rule_ids": {
           "type": "array",
           "items": {
-            "enum": [
-              "MC_TYPED",
-              "NS_QUOTED",
-              "DS_TYPED",
-              "BS_TYPED",
-              "RAMAN_OCR",
-              "KP_TRANSLATION",
-              "DRIK_MODERN",
-              "NARADA_BLOG",
-              "UNIDENTIFIED_WEB"
-            ]
+            "type": "string"
           },
-          "minItems": 1,
           "uniqueItems": true
         },
         "tradition_selection": {
@@ -945,28 +948,19 @@
             "type": "string"
           }
         },
-        "evaluation_modes": {
+        "evaluate_modes": {
           "const": [
             "WITHOUT_CANCELLATIONS",
             "WITH_CANCELLATIONS"
           ]
         },
-        "evidence_policy": {
-          "const": "CORPUS_INTERPRETATIONS_EXPLICIT"
-        },
-        "shared_rule_policy": {
-          "const": "NO_AUTOMATIC_INHERITANCE"
-        },
-        "overlap_policy": {
+        "global_precedence": {
           "const": "UNKNOWN"
         },
-        "religious_precedence": {
-          "const": "UNKNOWN"
+        "shared_inheritance": {
+          "const": "DISABLED"
         },
-        "decimal_policy": {
-          "const": "EXACT_RATIONAL_STRINGS_ONLY"
-        },
-        "full_activity_approval_enabled": {
+        "full_activity_complete": {
           "const": false
         }
       },
@@ -974,15 +968,75 @@
         "kind",
         "version",
         "mode",
-        "source_profiles",
+        "optional_flags",
+        "disabled_rule_ids",
         "tradition_selection",
-        "evaluation_modes",
-        "evidence_policy",
-        "shared_rule_policy",
-        "overlap_policy",
-        "religious_precedence",
-        "decimal_policy",
-        "full_activity_approval_enabled"
+        "evaluate_modes",
+        "global_precedence",
+        "shared_inheritance",
+        "full_activity_complete"
+      ],
+      "additionalProperties": false
+    },
+    "input_fields": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "input_fields"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "fields": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "enum": [
+                  "boolean",
+                  "string",
+                  "integer",
+                  "exact"
+                ]
+              },
+              "minimum": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "maximum": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 9007199254740991
+              },
+              "enum": {
+                "type": "array",
+                "items": {
+                  "$ref": "#/$defs/value"
+                },
+                "minItems": 1
+              }
+            },
+            "required": [
+              "type"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "unknown_fields_policy": {
+          "type": "string"
+        },
+        "astronomical_endpoint_defaults": {
+          "const": "NONE"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "fields",
+        "unknown_fields_policy",
+        "astronomical_endpoint_defaults"
       ],
       "additionalProperties": false
     },
@@ -993,7 +1047,7 @@
           "const": "input"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "activity_id": {
           "enum": [
@@ -1058,191 +1112,555 @@
             "coin_minting"
           ]
         },
-        "activity_mapping": {
-          "type": "object",
-          "properties": {
-            "stage": {
-              "type": [
-                "string",
-                "null"
-              ]
-            },
-            "mapping_basis": {
-              "type": "string"
-            }
-          },
-          "required": [
-            "stage",
-            "mapping_basis"
-          ],
-          "additionalProperties": false
+        "query": {
+          "enum": [
+            "RULE",
+            "PROFILE",
+            "ACTIVITY",
+            "WINDOW"
+          ]
+        },
+        "target_id": {
+          "type": [
+            "string",
+            "null"
+          ]
         },
         "facts": {
           "type": "object",
-          "propertyNames": {
-            "pattern": "^[a-z][a-z0-9_.]*$"
-          },
-          "additionalProperties": {
-            "$ref": "#/$defs/fact"
-          },
           "properties": {
-            "vara": {
-              "allOf": [
+            "tithi.ordinal": {
+              "anyOf": [
                 {
-                  "$ref": "#/$defs/fact"
+                  "minimum": 1,
+                  "maximum": 15,
+                  "type": "integer"
                 },
                 {
-                  "properties": {
-                    "value": {
-                      "enum": [
-                        "Sunday",
-                        "Monday",
-                        "Tuesday",
-                        "Wednesday",
-                        "Thursday",
-                        "Friday",
-                        "Saturday",
-                        null
-                      ]
-                    }
-                  }
-                }
-              ]
-            },
-            "paksha": {
-              "allOf": [
-                {
-                  "$ref": "#/$defs/fact"
-                },
-                {
-                  "properties": {
-                    "value": {
-                      "enum": [
-                        "Shukla",
-                        "Krishna",
-                        null
-                      ]
-                    }
-                  }
+                  "type": "null"
                 }
               ]
             },
             "tithi.is_amavasya": {
-              "allOf": [
+              "anyOf": [
                 {
-                  "$ref": "#/$defs/fact"
+                  "type": "boolean"
                 },
                 {
-                  "properties": {
-                    "value": {
-                      "enum": [
-                        true,
-                        false,
-                        null
-                      ]
-                    }
-                  }
+                  "type": "null"
                 }
               ]
             },
-            "abhijit.muhurta_active": {
-              "allOf": [
+            "vara": {
+              "anyOf": [
                 {
-                  "$ref": "#/$defs/fact"
+                  "enum": [
+                    "Sunday",
+                    "Monday",
+                    "Tuesday",
+                    "Wednesday",
+                    "Thursday",
+                    "Friday",
+                    "Saturday"
+                  ],
+                  "type": "string"
                 },
                 {
-                  "properties": {
-                    "value": {
-                      "enum": [
-                        true,
-                        false,
-                        null
-                      ]
-                    }
-                  }
+                  "type": "null"
                 }
               ]
             },
-            "tithi.day_in_paksha": {
-              "allOf": [
+            "abhijit.active": {
+              "anyOf": [
                 {
-                  "$ref": "#/$defs/fact"
+                  "type": "boolean"
                 },
                 {
-                  "properties": {
-                    "value": {
-                      "oneOf": [
-                        {
-                          "type": "integer",
-                          "minimum": 1,
-                          "maximum": 15
-                        },
-                        {
-                          "type": "null"
-                        }
-                      ]
-                    }
-                  }
+                  "type": "null"
                 }
               ]
-            }
-          }
-        },
-        "calendar_context": {
-          "type": "object",
-          "properties": {
-            "timezone": {
-              "type": [
-                "string",
-                "null"
+            },
+            "yoga.name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
-            "location_basis": {
-              "type": [
-                "string",
-                "null"
+            "yoga.namespace": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
-            "day_boundary": {
-              "type": [
-                "string",
-                "null"
+            "paksha": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "Shukla",
+                    "Krishna"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
-            "month_convention": {
-              "type": [
-                "string",
-                "null"
+            "nakshatra.is_natal": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
-            "star_mode": {
-              "type": [
-                "string",
-                "null"
+            "panchaka.remainder": {
+              "anyOf": [
+                {
+                  "minimum": 0,
+                  "maximum": 8,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
               ]
             },
-            "temporal_endpoints": {
-              "const": "UNKNOWN"
+            "panchaka.namespace": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pregnancy.month_ordinal": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "scope.stage": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "pregnancy.is_first": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ritual.pumsavana_previously_performed": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "birth.relative_day": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "custom.selected_relative_day": {
+              "anyOf": [
+                {
+                  "enum": [
+                    6,
+                    7
+                  ],
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ritual.location": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "ritual.representation": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "lagna.category": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "fixed",
+                    "dual",
+                    "movable"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "hora.planet": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "nakshatra.name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "karana.name": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "travel.direction": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "east",
+                    "south",
+                    "west",
+                    "north"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "navamsha.sign": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "Aries",
+                    "Taurus",
+                    "Gemini",
+                    "Cancer",
+                    "Leo",
+                    "Virgo",
+                    "Libra",
+                    "Scorpio",
+                    "Sagittarius",
+                    "Capricorn",
+                    "Aquarius",
+                    "Pisces"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "travel.kind": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "tara_bala.favourable": {
+              "anyOf": [
+                {
+                  "type": "boolean"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "panchaka.tithi_index": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "panchaka.weekday_index": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "maximum": 7,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "panchaka.star_index": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "maximum": 27,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "panchaka.lagna_index": {
+              "anyOf": [
+                {
+                  "minimum": 1,
+                  "maximum": 12,
+                  "type": "integer"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "moon.transit_sign": {
+              "anyOf": [
+                {
+                  "enum": [
+                    "Aries",
+                    "Taurus",
+                    "Gemini",
+                    "Cancer",
+                    "Leo",
+                    "Virgo",
+                    "Libra",
+                    "Scorpio",
+                    "Sagittarius",
+                    "Capricorn",
+                    "Aquarius",
+                    "Pisces"
+                  ],
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "time.sunrise": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "time.sunset": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "time.next_sunrise": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "time.instant": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "star.start": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "star.end": {
+              "oneOf": [
+                {
+                  "type": "integer",
+                  "minimum": -9007199254740991,
+                  "maximum": 9007199254740991
+                },
+                {
+                  "$ref": "#/$defs/rational"
+                },
+                {
+                  "type": "null"
+                }
+              ]
+            },
+            "time.unit": {
+              "anyOf": [
+                {
+                  "type": "string"
+                },
+                {
+                  "type": "null"
+                }
+              ]
             }
           },
-          "required": [
-            "timezone",
-            "location_basis",
-            "day_boundary",
-            "month_convention",
-            "star_mode",
-            "temporal_endpoints"
-          ],
-          "additionalProperties": false
+          "additionalProperties": {
+            "$ref": "#/$defs/value"
+          }
         }
       },
       "required": [
         "kind",
         "version",
         "activity_id",
-        "activity_mapping",
-        "facts",
-        "calendar_context"
+        "query",
+        "target_id",
+        "facts"
+      ],
+      "additionalProperties": false
+    },
+    "citation": {
+      "type": "object",
+      "properties": {
+        "rule_id": {
+          "type": "string"
+        },
+        "citation": {
+          "type": "string"
+        },
+        "url": {
+          "type": "string"
+        },
+        "source_pointer": {
+          "type": "string"
+        },
+        "source_class": {
+          "type": "string"
+        },
+        "supplied_status": {
+          "type": "string"
+        },
+        "independently_primary_verified": {
+          "const": false
+        },
+        "tier": {
+          "const": "T2"
+        }
+      },
+      "required": [
+        "rule_id",
+        "citation",
+        "url",
+        "source_pointer",
+        "source_class",
+        "supplied_status",
+        "independently_primary_verified",
+        "tier"
       ],
       "additionalProperties": false
     },
@@ -1252,69 +1670,37 @@
         "id": {
           "type": "string"
         },
-        "rule_id": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "clause_id": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "factor": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "effect": {
-          "type": "string"
-        },
-        "citation": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "tier": {
-          "enum": [
-            "T0",
-            "T1",
-            "T2",
-            "T3",
-            "T4"
-          ]
-        },
-        "source_pointer": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "primary_verified_this_extract": {
-          "const": false
-        },
         "status": {
           "enum": [
-            "PASS",
+            "INVALID_INPUT",
+            "NOT_SELECTED",
+            "UNKNOWN",
+            "NOT_APPLICABLE",
             "FORBID",
             "ALLOW",
-            "UNKNOWN",
-            "CONFLICT",
-            "INVALID_INPUT",
-            "NOT_APPLICABLE",
-            "NOT_SELECTED",
-            "NOT_APPLIED_MODE",
-            "CANCELLED"
+            "SATISFIED",
+            "RECOMMENDED",
+            "ORDINARY",
+            "DISFAVOURED",
+            "EXEMPTION_DECLARED",
+            "PASS",
+            "CANCELLED",
+            "COMPUTED",
+            "UNCHANGED",
+            "DIFFERENT"
           ]
         },
         "message": {
           "type": "string"
         },
-        "dependencies": {
+        "sources": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/citation"
+          },
+          "minItems": 0
+        },
+        "diagnostics": {
           "type": "array",
           "items": {
             "type": "string"
@@ -1324,17 +1710,10 @@
       },
       "required": [
         "id",
-        "rule_id",
-        "clause_id",
-        "factor",
-        "effect",
-        "citation",
-        "tier",
-        "source_pointer",
-        "primary_verified_this_extract",
         "status",
         "message",
-        "dependencies"
+        "sources",
+        "diagnostics"
       ],
       "additionalProperties": false
     },
@@ -1343,16 +1722,22 @@
       "properties": {
         "status": {
           "enum": [
-            "PASS",
+            "INVALID_INPUT",
+            "NOT_SELECTED",
+            "UNKNOWN",
+            "NOT_APPLICABLE",
             "FORBID",
             "ALLOW",
-            "UNKNOWN",
-            "CONFLICT",
-            "INVALID_INPUT",
-            "NOT_APPLICABLE",
-            "NOT_SELECTED",
-            "NOT_APPLIED_MODE",
-            "CANCELLED"
+            "SATISFIED",
+            "RECOMMENDED",
+            "ORDINARY",
+            "DISFAVOURED",
+            "EXEMPTION_DECLARED",
+            "PASS",
+            "CANCELLED",
+            "COMPUTED",
+            "UNCHANGED",
+            "DIFFERENT"
           ]
         },
         "valid": {
@@ -1364,7 +1749,59 @@
         "computed_value": {
           "type": "object",
           "properties": {
+            "entity_id": {
+              "type": "string"
+            },
+            "terminal_path": {
+              "enum": [
+                "T01_INVALID_INPUT",
+                "T02_BUNDLE_EXCLUDED",
+                "T03_RULE_DISABLED",
+                "T04_SCOPE_UNKNOWN",
+                "T05_OUTSIDE_SCOPE",
+                "T06_UNFORMALIZED",
+                "T07_PREDICATE_UNKNOWN",
+                "T08_FORBID_MATCH",
+                "T09_ALLOW_MATCH",
+                "T10_REQUIRE_MATCH",
+                "T11_RECOMMEND_MATCH",
+                "T12_ORDINARY_MATCH",
+                "T13_DISFAVOUR_MATCH",
+                "T14_EXEMPTION_DECLARED",
+                "T15_FORBID_MISS",
+                "T16_POSITIVE_MISS",
+                "T17_PARTIAL_RECORD",
+                "T18_EXCEPTION_PENDING",
+                "T19_EXACT_TARGET_CANCELLED",
+                "T20_ACTIVITY_INCOMPLETE",
+                "T21_PROFILE_LOCAL_FORBID",
+                "T22_PROFILE_LOCAL_ALLOW",
+                "T23_PROFILE_LOCAL_UNKNOWN",
+                "T24_WINDOW_BOUNDS",
+                "T25_WINDOW_MAPPING",
+                "T26_WINDOW_UNRESOLVED",
+                "T27_WINDOW_ENDPOINT_UNKNOWN",
+                "T28_WINDOW_ACTIVE",
+                "T29_CANDIDATES_UNRANKED",
+                "T30_MODES_IDENTICAL",
+                "T31_MODES_DIFFERENT",
+                "T32_ARITHMETIC_ONLY"
+              ]
+            },
+            "assessment_scope": {
+              "enum": [
+                "SOURCE_CLAUSE_ONLY",
+                "SOURCE_PROFILE_LOCAL",
+                "FULL_ACTIVITY",
+                "WINDOW_DEFINITION",
+                "MODE_COMPARISON",
+                "CANDIDATE_COMPARISON"
+              ]
+            },
             "known_forbid": {
+              "type": "boolean"
+            },
+            "active_forbid": {
               "type": "boolean"
             },
             "unknowns": {
@@ -1374,81 +1811,49 @@
               },
               "minItems": 0
             },
-            "pending_exception_ids": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "minItems": 0
-            },
-            "pending_conflict_ids": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "minItems": 0
-            },
-            "local_statuses": {
+            "values": {
               "type": "object",
               "additionalProperties": {
-                "enum": [
-                  "PASS",
-                  "FORBID",
-                  "ALLOW",
-                  "UNKNOWN",
-                  "CONFLICT",
-                  "INVALID_INPUT",
-                  "NOT_APPLICABLE",
-                  "NOT_SELECTED",
-                  "NOT_APPLIED_MODE",
-                  "CANCELLED"
-                ]
+                "$ref": "#/$defs/json"
               }
             },
-            "full_activity_complete": {
-              "type": "boolean"
+            "local_results": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/result"
+              },
+              "minItems": 0
             },
-            "direction_markers": {
-              "oneOf": [
-                {
-                  "type": "null"
-                },
-                {
-                  "type": "object",
-                  "properties": {
-                    "weekday_marker": {
-                      "type": [
-                        "boolean",
-                        "null"
-                      ]
-                    },
-                    "star_marker": {
-                      "type": [
-                        "boolean",
-                        "null"
-                      ]
-                    },
-                    "join_semantics": {
-                      "const": "UNKNOWN"
-                    }
-                  },
-                  "required": [
-                    "weekday_marker",
-                    "star_marker",
-                    "join_semantics"
-                  ],
-                  "additionalProperties": false
-                }
-              ]
+            "applied_edge_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "pending_edge_ids": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              },
+              "minItems": 0
+            },
+            "universal_activity_verdict": {
+              "const": "UNKNOWN"
             }
           },
           "required": [
+            "entity_id",
+            "terminal_path",
+            "assessment_scope",
             "known_forbid",
+            "active_forbid",
             "unknowns",
-            "pending_exception_ids",
-            "pending_conflict_ids",
-            "local_statuses",
-            "full_activity_complete"
+            "values",
+            "local_results",
+            "applied_edge_ids",
+            "pending_edge_ids",
+            "universal_activity_verdict"
           ],
           "additionalProperties": false
         },
@@ -1457,7 +1862,7 @@
           "items": {
             "$ref": "#/$defs/reason"
           },
-          "minItems": 0
+          "minItems": 1
         }
       },
       "required": [
@@ -1473,8 +1878,11 @@
             "properties": {
               "status": {
                 "enum": [
+                  "PASS",
                   "ALLOW",
-                  "PASS"
+                  "SATISFIED",
+                  "RECOMMENDED",
+                  "COMPUTED"
                 ]
               }
             }
@@ -1511,12 +1919,15 @@
             "properties": {
               "status": {
                 "enum": [
-                  "UNKNOWN",
-                  "CONFLICT",
-                  "NOT_APPLICABLE",
                   "NOT_SELECTED",
-                  "NOT_APPLIED_MODE",
-                  "CANCELLED"
+                  "UNKNOWN",
+                  "NOT_APPLICABLE",
+                  "ORDINARY",
+                  "DISFAVOURED",
+                  "EXEMPTION_DECLARED",
+                  "CANCELLED",
+                  "UNCHANGED",
+                  "DIFFERENT"
                 ]
               }
             }
@@ -1531,59 +1942,145 @@
         }
       ]
     },
-    "output": {
+    "example_output": {
       "type": "object",
       "properties": {
         "kind": {
-          "const": "output"
+          "const": "example_output"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
-        "activity_id": {
-          "type": "string"
-        },
-        "without_cancellations": {
-          "$ref": "#/$defs/result"
-        },
-        "with_cancellations": {
-          "$ref": "#/$defs/result"
-        },
-        "comparison": {
+        "examples": {
           "type": "object",
-          "properties": {
-            "status": {
-              "enum": [
-                "UNCHANGED",
-                "DIFFERENT"
-              ]
-            },
-            "changed_rule_ids": {
-              "type": "array",
-              "items": {
-                "type": "string"
-              },
-              "minItems": 0
-            },
-            "note": {
-              "type": "string"
-            }
-          },
-          "required": [
-            "status",
-            "changed_rule_ids",
-            "note"
-          ],
-          "additionalProperties": false
+          "additionalProperties": {
+            "$ref": "#/$defs/result"
+          }
         }
       },
       "required": [
         "kind",
         "version",
-        "activity_id",
-        "without_cancellations",
-        "with_cancellations",
-        "comparison"
+        "examples"
+      ],
+      "additionalProperties": false
+    },
+    "fixture": {
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "level": {
+          "enum": [
+            "rule",
+            "activity",
+            "profile",
+            "window",
+            "modes",
+            "predicate",
+            "malformed_predicate",
+            "candidates"
+          ]
+        },
+        "target": {
+          "type": "string"
+        },
+        "facts": {
+          "type": "object"
+        },
+        "mode": {
+          "enum": [
+            "WITH_CANCELLATIONS",
+            "WITHOUT_CANCELLATIONS"
+          ]
+        },
+        "expected_status": {
+          "enum": [
+            "INVALID_INPUT",
+            "NOT_SELECTED",
+            "UNKNOWN",
+            "NOT_APPLICABLE",
+            "FORBID",
+            "ALLOW",
+            "SATISFIED",
+            "RECOMMENDED",
+            "ORDINARY",
+            "DISFAVOURED",
+            "EXEMPTION_DECLARED",
+            "PASS",
+            "CANCELLED",
+            "COMPUTED",
+            "UNCHANGED",
+            "DIFFERENT"
+          ]
+        },
+        "expected_values": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/json"
+          }
+        },
+        "flag_overrides": {
+          "type": "object"
+        },
+        "selection_overrides": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "disabled_rule_ids": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "predicate": {
+          "$ref": "#/$defs/json"
+        },
+        "require_diagnostics": {
+          "type": "boolean"
+        },
+        "comparison_level": {
+          "enum": [
+            "rule",
+            "activity",
+            "profile"
+          ]
+        }
+      },
+      "required": [
+        "id",
+        "level",
+        "target",
+        "facts",
+        "expected_status"
+      ],
+      "additionalProperties": false
+    },
+    "fixtures": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "fixtures"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/fixture"
+          },
+          "minItems": 3
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "tests"
       ],
       "additionalProperties": false
     },
@@ -1594,7 +2091,7 @@
           "const": "variants"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "groups": {
           "type": "array",
@@ -1621,15 +2118,22 @@
                     "id": {
                       "type": "string"
                     },
-                    "rule_ids": {
+                    "label": {
+                      "type": "string"
+                    },
+                    "active_rule_ids": {
                       "type": "array",
                       "items": {
                         "type": "string"
                       },
                       "minItems": 0
                     },
-                    "label": {
-                      "type": "string"
+                    "provenance_rule_ids": {
+                      "type": "array",
+                      "items": {
+                        "type": "string"
+                      },
+                      "minItems": 0
                     },
                     "runnable": {
                       "type": "boolean"
@@ -1637,13 +2141,14 @@
                   },
                   "required": [
                     "id",
-                    "rule_ids",
                     "label",
+                    "active_rule_ids",
+                    "provenance_rule_ids",
                     "runnable"
                   ],
                   "additionalProperties": false
                 },
-                "minItems": 1
+                "minItems": 0
               },
               "selection_note": {
                 "type": "string"
@@ -1661,14 +2166,20 @@
           },
           "minItems": 0
         },
-        "unlinked_conflict_ids": {
+        "new_conflicts_raw": {
           "type": "array",
           "items": {
-            "type": "string"
+            "type": "object",
+            "additionalProperties": {
+              "$ref": "#/$defs/json"
+            }
           },
           "minItems": 0
         },
-        "unlinked_note": {
+        "original_conflicts_pointer": {
+          "type": "string"
+        },
+        "default_policy": {
           "type": "string"
         }
       },
@@ -1676,161 +2187,9 @@
         "kind",
         "version",
         "groups",
-        "unlinked_conflict_ids",
-        "unlinked_note"
-      ],
-      "additionalProperties": false
-    },
-    "filehash": {
-      "type": "object",
-      "properties": {
-        "path": {
-          "type": "string"
-        },
-        "sha256": {
-          "type": "string",
-          "pattern": "^[0-9a-f]{64}$"
-        },
-        "bytes": {
-          "type": "integer",
-          "minimum": 0,
-          "maximum": 9007199254740991
-        }
-      },
-      "required": [
-        "path",
-        "sha256",
-        "bytes"
-      ],
-      "additionalProperties": false
-    },
-    "manifest": {
-      "type": "object",
-      "properties": {
-        "kind": {
-          "const": "manifest"
-        },
-        "version": {
-          "const": "1.0.0"
-        },
-        "reported_repository": {
-          "type": "string"
-        },
-        "reported_commit": {
-          "type": "string"
-        },
-        "reported_repository_path": {
-          "type": "string"
-        },
-        "repository_verification": {
-          "type": "string"
-        },
-        "snapshot_files": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/filehash"
-          },
-          "minItems": 0
-        },
-        "source_files": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/filehash"
-          },
-          "minItems": 0
-        }
-      },
-      "required": [
-        "kind",
-        "version",
-        "reported_repository",
-        "reported_commit",
-        "reported_repository_path",
-        "repository_verification",
-        "snapshot_files",
-        "source_files"
-      ],
-      "additionalProperties": false
-    },
-    "direction_diagnostics": {
-      "type": "object",
-      "properties": {
-        "kind": {
-          "const": "direction_diagnostics"
-        },
-        "version": {
-          "const": "1.0.0"
-        },
-        "rule_id": {
-          "type": "string"
-        },
-        "citation": {
-          "type": "string"
-        },
-        "tier": {
-          "const": "T2"
-        },
-        "join_semantics": {
-          "const": "UNKNOWN"
-        },
-        "markers": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "direction": {
-                "enum": [
-                  "east",
-                  "south",
-                  "west",
-                  "north"
-                ]
-              },
-              "nakshatra": {
-                "type": "string"
-              },
-              "weekdays": {
-                "type": "array",
-                "items": {
-                  "type": "string"
-                },
-                "minItems": 0
-              }
-            },
-            "required": [
-              "direction",
-              "nakshatra",
-              "weekdays"
-            ],
-            "additionalProperties": false
-          },
-          "minItems": 4
-        },
-        "effect": {
-          "const": "MARKERS_ONLY_NOT_A_JOURNEY_VERDICT"
-        },
-        "exception_candidates": {
-          "type": "array",
-          "items": {
-            "type": "string"
-          },
-          "minItems": 0
-        },
-        "exceptions_target_link_status": {
-          "const": "UNRESOLVED"
-        }
-      },
-      "required": [
-        "kind",
-        "version",
-        "rule_id",
-        "citation",
-        "tier",
-        "join_semantics",
-        "markers",
-        "effect",
-        "exception_candidates",
-        "exceptions_target_link_status"
+        "new_conflicts_raw",
+        "original_conflicts_pointer",
+        "default_policy"
       ],
       "additionalProperties": false
     },
@@ -1841,7 +2200,7 @@
           "const": "decision_table"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
         "paths": {
           "type": "array",
@@ -1851,29 +2210,17 @@
               "id": {
                 "type": "string"
               },
-              "condition": {
-                "type": "string"
-              },
               "status": {
                 "type": "string"
               },
-              "valid": {
-                "enum": [
-                  "true",
-                  "false",
-                  "null"
-                ]
-              },
-              "action": {
+              "condition": {
                 "type": "string"
               }
             },
             "required": [
               "id",
-              "condition",
               "status",
-              "valid",
-              "action"
+              "condition"
             ],
             "additionalProperties": false
           },
@@ -1887,203 +2234,159 @@
       ],
       "additionalProperties": false
     },
-    "fixture": {
-      "type": "object",
-      "properties": {
-        "id": {
-          "type": "string"
-        },
-        "level": {
-          "enum": [
-            "clause",
-            "rule",
-            "activity",
-            "input",
-            "direction",
-            "selection",
-            "predicate",
-            "mode_comparison",
-            "predicate_evaluation",
-            "selected_rule"
-          ]
-        },
-        "target": {
-          "type": [
-            "string",
-            "null"
-          ]
-        },
-        "input": {
-          "type": "object"
-        },
-        "expected_status": {
-          "type": "string"
-        },
-        "expected_valid": {
-          "type": [
-            "boolean",
-            "null"
-          ]
-        },
-        "expected_detail": {
-          "type": "string"
-        }
-      },
-      "required": [
-        "id",
-        "level",
-        "target",
-        "input",
-        "expected_status",
-        "expected_valid",
-        "expected_detail"
-      ],
-      "additionalProperties": false
-    },
-    "fixtures": {
+    "direction": {
       "type": "object",
       "properties": {
         "kind": {
-          "const": "fixtures"
+          "const": "direction"
         },
         "version": {
-          "const": "1.0.0"
+          "const": "2.0.0"
         },
-        "tests": {
-          "type": "array",
-          "items": {
-            "$ref": "#/$defs/fixture"
-          },
-          "minItems": 3
-        }
-      },
-      "required": [
-        "kind",
-        "version",
-        "tests"
-      ],
-      "additionalProperties": false
-    },
-    "validation_report": {
-      "type": "object",
-      "properties": {
-        "kind": {
-          "const": "validation_report"
-        },
-        "version": {
-          "const": "1.0.0"
-        },
-        "validator": {
+        "source_window": {
           "type": "string"
         },
-        "schema_draft": {
+        "replaced_parent": {
           "type": "string"
         },
-        "checks": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "name": {
-                "type": "string"
-              },
-              "passed": {
-                "type": "boolean"
-              },
-              "detail": {
-                "type": "string"
-              }
-            },
-            "required": [
-              "name",
-              "passed",
-              "detail"
-            ],
-            "additionalProperties": false
-          },
-          "minItems": 0
-        },
-        "fixture_results": {
-          "type": "array",
-          "items": {
-            "type": "object",
-            "properties": {
-              "id": {
-                "type": "string"
-              },
-              "actual_status": {
-                "type": "string"
-              },
-              "expected_status": {
-                "type": "string"
-              },
-              "passed": {
-                "type": "boolean"
-              }
-            },
-            "required": [
-              "id",
-              "actual_status",
-              "expected_status",
-              "passed"
-            ],
-            "additionalProperties": false
-          },
-          "minItems": 0
-        },
-        "counts": {
-          "type": "object",
-          "additionalProperties": {
-            "type": "integer",
-            "minimum": 0,
-            "maximum": 9007199254740991
-          }
-        },
-        "all_checks_passed": {
-          "type": "boolean"
-        },
-        "scope_limitations": {
+        "active_children": {
           "type": "array",
           "items": {
             "type": "string"
           },
           "minItems": 0
         },
-        "criteria_audit_passed": {
-          "type": "boolean"
+        "join": {
+          "type": "string"
         },
-        "criteria_audit_failed_ids": {
+        "independently_primary_verified": {
+          "const": false
+        },
+        "no_automatic_exceptions": {
           "type": "array",
           "items": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 15
+            "type": "string"
           },
-          "uniqueItems": true
+          "minItems": 0
         },
-        "criteria_audit_partial_ids": {
-          "type": "array",
-          "items": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 15
-          },
-          "uniqueItems": true
+        "raw": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/json"
+          }
         }
       },
       "required": [
         "kind",
         "version",
-        "validator",
-        "schema_draft",
-        "checks",
-        "fixture_results",
-        "counts",
-        "all_checks_passed",
-        "scope_limitations",
-        "criteria_audit_passed",
-        "criteria_audit_failed_ids",
-        "criteria_audit_partial_ids"
+        "source_window",
+        "replaced_parent",
+        "active_children",
+        "join",
+        "independently_primary_verified",
+        "no_automatic_exceptions",
+        "raw"
+      ],
+      "additionalProperties": false
+    },
+    "manifest": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "manifest"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "frozen_manifest": {
+          "type": "string"
+        },
+        "frozen_manifest_sha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "frozen_at_ist": {
+          "type": "string"
+        },
+        "reported_revision": {
+          "type": "string"
+        },
+        "revision_independently_verified": {
+          "const": false
+        },
+        "backup": {
+          "type": "string"
+        },
+        "generator_policy": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "frozen_manifest",
+        "frozen_manifest_sha256",
+        "frozen_at_ist",
+        "reported_revision",
+        "revision_independently_verified",
+        "backup",
+        "generator_policy"
+      ],
+      "additionalProperties": false
+    },
+    "source_drift": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "source_drift"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "frozen_at_ist": {
+          "type": "string"
+        },
+        "reported_revision": {
+          "type": "string"
+        },
+        "revision_independently_verified": {
+          "const": false
+        },
+        "changed_live_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "missing_live_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "added_live_paths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        },
+        "policy": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "frozen_at_ist",
+        "reported_revision",
+        "revision_independently_verified",
+        "changed_live_paths",
+        "missing_live_paths",
+        "added_live_paths",
+        "policy"
       ],
       "additionalProperties": false
     },
@@ -2094,19 +2397,10 @@
           "const": "criteria_audit"
         },
         "version": {
-          "const": "1.0.0"
-        },
-        "basis": {
-          "type": "string"
-        },
-        "normalized_corpus_sha256_before_revision": {
-          "type": "string",
-          "pattern": "^[0-9a-f]{64}$"
+          "const": "2.0.0"
         },
         "criteria": {
           "type": "array",
-          "minItems": 15,
-          "maxItems": 15,
           "items": {
             "type": "object",
             "properties": {
@@ -2140,74 +2434,176 @@
               "gap_or_scope"
             ],
             "additionalProperties": false
-          }
+          },
+          "minItems": 15
         },
         "all_criteria_satisfied": {
           "const": false
-        },
-        "remaining_failed_criterion_ids": {
-          "type": "array",
-          "items": {
-            "type": "integer",
-            "minimum": 1,
-            "maximum": 15
-          },
-          "uniqueItems": true
         },
         "partial_criterion_ids": {
           "type": "array",
           "items": {
             "type": "integer",
-            "minimum": 1,
-            "maximum": 15
+            "minimum": 0,
+            "maximum": 9007199254740991
           },
-          "uniqueItems": true
+          "minItems": 0
         },
         "engineering_pass_criterion_ids": {
           "type": "array",
           "items": {
             "type": "integer",
-            "minimum": 1,
-            "maximum": 15
+            "minimum": 0,
+            "maximum": 9007199254740991
           },
-          "uniqueItems": true
+          "minItems": 0
         },
-        "corpus_partition": {
-          "type": "object",
-          "properties": {
-            "fully_unresolved": {
-              "const": 208
-            },
-            "partial": {
-              "const": 3
-            },
-            "complete": {
-              "const": 3
-            },
-            "total": {
-              "const": 214
-            }
+        "remaining_failed_criterion_ids": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
           },
-          "required": [
-            "fully_unresolved",
-            "partial",
-            "complete",
-            "total"
-          ],
-          "additionalProperties": false
+          "minItems": 0
+        },
+        "qualification": {
+          "type": "string"
         }
       },
       "required": [
         "kind",
         "version",
-        "basis",
-        "normalized_corpus_sha256_before_revision",
         "criteria",
         "all_criteria_satisfied",
-        "remaining_failed_criterion_ids",
         "partial_criterion_ids",
         "engineering_pass_criterion_ids",
-        "corpus_partition"
+        "remaining_failed_criterion_ids",
+        "qualification"
+      ],
+      "additionalProperties": false
+    },
+    "validation_report": {
+      "type": "object",
+      "properties": {
+        "kind": {
+          "const": "validation_report"
+        },
+        "version": {
+          "const": "2.0.0"
+        },
+        "interpreter": {
+          "type": "string"
+        },
+        "python_version": {
+          "type": "string"
+        },
+        "jsonschema_version": {
+          "type": "string"
+        },
+        "counts": {
+          "$ref": "#/$defs/counts"
+        },
+        "all_consistency_checks_passed": {
+          "type": "boolean"
+        },
+        "checks": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "name": {
+                "type": "string"
+              },
+              "passed": {
+                "type": "boolean"
+              },
+              "detail": {
+                "type": "string"
+              }
+            },
+            "required": [
+              "name",
+              "passed",
+              "detail"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "fixture_results": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "expected_status": {
+                "type": "string"
+              },
+              "actual_status": {
+                "type": "string"
+              },
+              "passed": {
+                "type": "boolean"
+              },
+              "schema_errors": {
+                "type": "array",
+                "items": {
+                  "type": "string"
+                },
+                "minItems": 0
+              }
+            },
+            "required": [
+              "id",
+              "expected_status",
+              "actual_status",
+              "passed",
+              "schema_errors"
+            ],
+            "additionalProperties": false
+          },
+          "minItems": 0
+        },
+        "criteria_all_ideals_satisfied": {
+          "type": "boolean"
+        },
+        "criteria_remaining_gaps": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 0,
+            "maximum": 9007199254740991
+          },
+          "minItems": 0
+        },
+        "source_snapshot_drift": {
+          "$ref": "#/$defs/source_drift"
+        },
+        "limitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "minItems": 0
+        }
+      },
+      "required": [
+        "kind",
+        "version",
+        "interpreter",
+        "python_version",
+        "jsonschema_version",
+        "counts",
+        "all_consistency_checks_passed",
+        "checks",
+        "fixture_results",
+        "criteria_all_ideals_satisfied",
+        "criteria_remaining_gaps",
+        "source_snapshot_drift",
+        "limitations"
       ],
       "additionalProperties": false
     }
@@ -2220,34 +2616,46 @@
       "$ref": "#/$defs/coverage"
     },
     {
+      "$ref": "#/$defs/windows"
+    },
+    {
+      "$ref": "#/$defs/profiles"
+    },
+    {
       "$ref": "#/$defs/config"
+    },
+    {
+      "$ref": "#/$defs/input_fields"
     },
     {
       "$ref": "#/$defs/input"
     },
     {
-      "$ref": "#/$defs/output"
-    },
-    {
-      "$ref": "#/$defs/variants"
-    },
-    {
-      "$ref": "#/$defs/manifest"
-    },
-    {
-      "$ref": "#/$defs/direction_diagnostics"
-    },
-    {
-      "$ref": "#/$defs/decision_table"
+      "$ref": "#/$defs/example_output"
     },
     {
       "$ref": "#/$defs/fixtures"
     },
     {
-      "$ref": "#/$defs/validation_report"
+      "$ref": "#/$defs/variants"
+    },
+    {
+      "$ref": "#/$defs/decision_table"
+    },
+    {
+      "$ref": "#/$defs/direction"
+    },
+    {
+      "$ref": "#/$defs/manifest"
+    },
+    {
+      "$ref": "#/$defs/source_drift"
     },
     {
       "$ref": "#/$defs/criteria_audit"
+    },
+    {
+      "$ref": "#/$defs/validation_report"
     }
   ]
 }

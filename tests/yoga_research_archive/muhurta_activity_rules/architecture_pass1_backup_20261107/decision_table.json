@@ -1,0 +1,202 @@
+{
+  "kind": "decision_table",
+  "version": "1.0.0",
+  "paths": [
+    {
+      "id": "P01",
+      "condition": "Malformed schema or semantic range/type",
+      "status": "INVALID_INPUT",
+      "valid": "false",
+      "action": "Collect every validation diagnostic; no religious evaluation."
+    },
+    {
+      "id": "P02",
+      "condition": "Unknown activity identifier or invalid tradition option",
+      "status": "INVALID_INPUT",
+      "valid": "false",
+      "action": "No silent alias or modern-rite mapping."
+    },
+    {
+      "id": "P03",
+      "condition": "Activity known, no records/cells U",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Emit factor gap for every requested factor, including Chhathi."
+    },
+    {
+      "id": "P04",
+      "condition": "Source profile not selected",
+      "status": "NOT_SELECTED",
+      "valid": "null",
+      "action": "Retain rejected selection reason; do not report no source as permission."
+    },
+    {
+      "id": "P05",
+      "condition": "O/W record or unformalized selected record",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Preserve raw record; no arbitrary prose evaluation."
+    },
+    {
+      "id": "P06",
+      "condition": "Predicate input absent or explicitly unknown",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Do not substitute zero, empty string, false or defaults."
+    },
+    {
+      "id": "P07",
+      "condition": "MEMBER true",
+      "status": "MATCH",
+      "valid": "null",
+      "action": "Predicate truth only; effect separate."
+    },
+    {
+      "id": "P08",
+      "condition": "MEMBER false",
+      "status": "NO_MATCH",
+      "valid": "null",
+      "action": "False predicate is not global allow."
+    },
+    {
+      "id": "P09",
+      "condition": "ANY has true and unknown",
+      "status": "MATCH",
+      "valid": "null",
+      "action": "All child reasons retained; true disjunction independent of unknown child."
+    },
+    {
+      "id": "P10",
+      "condition": "ANY no true; at least one unknown",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Do not collapse unknown to false."
+    },
+    {
+      "id": "P11",
+      "condition": "ANY all false",
+      "status": "NO_MATCH",
+      "valid": "null",
+      "action": "All categorical alternatives excluded."
+    },
+    {
+      "id": "P12",
+      "condition": "ALL has false and unknown",
+      "status": "NO_MATCH",
+      "valid": "null",
+      "action": "All child reasons retained; false conjunction independent of unknown child."
+    },
+    {
+      "id": "P13",
+      "condition": "ALL no false; at least one unknown",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Cannot assert all requirements."
+    },
+    {
+      "id": "P14",
+      "condition": "ALL all true",
+      "status": "MATCH",
+      "valid": "null",
+      "action": "All conjuncts known."
+    },
+    {
+      "id": "P15",
+      "condition": "Complete forbid clause MATCH",
+      "status": "FORBID",
+      "valid": "false",
+      "action": "Local prohibition established; all activity gaps remain."
+    },
+    {
+      "id": "P16",
+      "condition": "Complete forbid clause NO_MATCH",
+      "status": "PASS",
+      "valid": "true",
+      "action": "Passes this prohibition check only."
+    },
+    {
+      "id": "P17",
+      "condition": "Partial record has matching prohibition",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "known_forbid=true retained; unresolved residual not dropped."
+    },
+    {
+      "id": "P18",
+      "condition": "WITH and evidenced exact cancellation target + predicate known true",
+      "status": "CANCELLED",
+      "valid": "null",
+      "action": "Retain original signal and reason edge; never erase unrelated conditions."
+    },
+    {
+      "id": "P19",
+      "condition": "WITH exception target/predicate unknown",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Record pending exception; do not cancel any target."
+    },
+    {
+      "id": "P20",
+      "condition": "WITHOUT cancellation candidate",
+      "status": "NOT_APPLIED_MODE",
+      "valid": "null",
+      "action": "Still report existence and unresolved scope; formation exclusions run."
+    },
+    {
+      "id": "P21",
+      "condition": "Opposed sourced effects proven for same selected target/scope",
+      "status": "CONFLICT",
+      "valid": "null",
+      "action": "No union/intersection/priority invented; preserve both chains."
+    },
+    {
+      "id": "P22",
+      "condition": "Known conflict candidate but not all predicates/scope resolved",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Emit pending_conflict; not false assertion of realized contradiction."
+    },
+    {
+      "id": "P23",
+      "condition": "Complete applicable domain, all requirements satisfied, no unknowns/conflicts",
+      "status": "ALLOW",
+      "valid": "true",
+      "action": "Reserved architecture path; unreachable for current incomplete activity corpus."
+    },
+    {
+      "id": "P24",
+      "condition": "Complete applicable domain, prohibition survives all scoped exceptions",
+      "status": "FORBID",
+      "valid": "false",
+      "action": "Reserved full-activity path; current record gaps prevent it."
+    },
+    {
+      "id": "P25",
+      "condition": "Domain applicability proven false",
+      "status": "NOT_APPLICABLE",
+      "valid": "null",
+      "action": "Not equivalent to missing input or source-profile exclusion."
+    },
+    {
+      "id": "P26",
+      "condition": "Any remaining full-activity gap",
+      "status": "UNKNOWN",
+      "valid": "null",
+      "action": "Include known forbids, local passes, unresolved variants, missing factors."
+    },
+    {
+      "id": "P27",
+      "condition": "Compare modes identical",
+      "status": "UNCHANGED",
+      "valid": "null",
+      "action": "No equality-as-proof that cancellations do not exist."
+    },
+    {
+      "id": "P28",
+      "condition": "Compare modes different",
+      "status": "DIFFERENT",
+      "valid": "null",
+      "action": "Explain exact evidenced edges or unresolved-mode diagnostics; no ranking."
+    }
+  ]
+}

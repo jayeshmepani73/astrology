@@ -1,38 +1,40 @@
-# Exhaustive architecture paths (T3 engineering)
+# Terminal architecture paths 2.0.0
 
-Predicate paths P07–P14 partition supported operators; P15–P26 classify effects and completeness; they are not scripture precedence. All reasons are collected.
+Terminal identity is the pair (status, reason[0].id), where reason[0].id = entity_id + terminal_path. Shared status vocabulary is not claimed unique by itself. Source-set membership is predicate data, not a dispatch table of religious verdicts.
 
-| Path | Condition | Status | Valid | Action |
-|---|---|---|---|---|
-| P01 | Malformed schema or semantic range/type | INVALID_INPUT | false | Collect every validation diagnostic; no religious evaluation. |
-| P02 | Unknown activity identifier or invalid tradition option | INVALID_INPUT | false | No silent alias or modern-rite mapping. |
-| P03 | Activity known, no records/cells U | UNKNOWN | null | Emit factor gap for every requested factor, including Chhathi. |
-| P04 | Source profile not selected | NOT_SELECTED | null | Retain rejected selection reason; do not report no source as permission. |
-| P05 | O/W record or unformalized selected record | UNKNOWN | null | Preserve raw record; no arbitrary prose evaluation. |
-| P06 | Predicate input absent or explicitly unknown | UNKNOWN | null | Do not substitute zero, empty string, false or defaults. |
-| P07 | MEMBER true | MATCH | null | Predicate truth only; effect separate. |
-| P08 | MEMBER false | NO_MATCH | null | False predicate is not global allow. |
-| P09 | ANY has true and unknown | MATCH | null | All child reasons retained; true disjunction independent of unknown child. |
-| P10 | ANY no true; at least one unknown | UNKNOWN | null | Do not collapse unknown to false. |
-| P11 | ANY all false | NO_MATCH | null | All categorical alternatives excluded. |
-| P12 | ALL has false and unknown | NO_MATCH | null | All child reasons retained; false conjunction independent of unknown child. |
-| P13 | ALL no false; at least one unknown | UNKNOWN | null | Cannot assert all requirements. |
-| P14 | ALL all true | MATCH | null | All conjuncts known. |
-| P15 | Complete forbid clause MATCH | FORBID | false | Local prohibition established; all activity gaps remain. |
-| P16 | Complete forbid clause NO_MATCH | PASS | true | Passes this prohibition check only. |
-| P17 | Partial record has matching prohibition | UNKNOWN | null | known_forbid=true retained; unresolved residual not dropped. |
-| P18 | WITH and evidenced exact cancellation target + predicate known true | CANCELLED | null | Retain original signal and reason edge; never erase unrelated conditions. |
-| P19 | WITH exception target/predicate unknown | UNKNOWN | null | Record pending exception; do not cancel any target. |
-| P20 | WITHOUT cancellation candidate | NOT_APPLIED_MODE | null | Still report existence and unresolved scope; formation exclusions run. |
-| P21 | Opposed sourced effects proven for same selected target/scope | CONFLICT | null | No union/intersection/priority invented; preserve both chains. |
-| P22 | Known conflict candidate but not all predicates/scope resolved | UNKNOWN | null | Emit pending_conflict; not false assertion of realized contradiction. |
-| P23 | Complete applicable domain, all requirements satisfied, no unknowns/conflicts | ALLOW | true | Reserved architecture path; unreachable for current incomplete activity corpus. |
-| P24 | Complete applicable domain, prohibition survives all scoped exceptions | FORBID | false | Reserved full-activity path; current record gaps prevent it. |
-| P25 | Domain applicability proven false | NOT_APPLICABLE | null | Not equivalent to missing input or source-profile exclusion. |
-| P26 | Any remaining full-activity gap | UNKNOWN | null | Include known forbids, local passes, unresolved variants, missing factors. |
-| P27 | Compare modes identical | UNCHANGED | null | No equality-as-proof that cancellations do not exist. |
-| P28 | Compare modes different | DIFFERENT | null | Explain exact evidenced edges or unresolved-mode diagnostics; no ranking. |
+| Path | Status | Condition |
+|---|---|---|
+| T01_INVALID_INPUT | INVALID_INPUT | Malformed schema/type/range/selection; all diagnostics gathered before terminal return. |
+| T02_BUNDLE_EXCLUDED | NOT_SELECTED | Source bundle retained as provenance, never an active predicate. |
+| T03_RULE_DISABLED | NOT_SELECTED | Explicit optional rule or tradition mask rejected; reason retained. |
+| T04_SCOPE_UNKNOWN | UNKNOWN | Applicability data missing; never assume applicable. |
+| T05_OUTSIDE_SCOPE | NOT_APPLICABLE | Applicability predicate proven false. |
+| T06_UNFORMALIZED | UNKNOWN | Natural-language predicate/effect unresolved. |
+| T07_PREDICATE_UNKNOWN | UNKNOWN | Required fact absent/unknown; all child diagnostics retained. |
+| T08_FORBID_MATCH | FORBID | Explicit sourced prohibition matches. |
+| T09_ALLOW_MATCH | ALLOW | Explicit sourced permission matches, clause scope only. |
+| T10_REQUIRE_MATCH | SATISFIED | Stated requirement satisfied; not universal permission. |
+| T11_RECOMMEND_MATCH | RECOMMENDED | Source recommendation; not a requirement or allowlist complement. |
+| T12_ORDINARY_MATCH | ORDINARY | Source middling grade preserved. |
+| T13_DISFAVOUR_MATCH | DISFAVOURED | Disapproval not silently promoted to universal prohibition. |
+| T14_EXEMPTION_DECLARED | EXEMPTION_DECLARED | No-special-muhurta wording; no unnamed target cancelled. |
+| T15_FORBID_MISS | PASS | This prohibition did not trigger; no global approval. |
+| T16_POSITIVE_MISS | UNKNOWN | Positive permission/recommendation/requirement not matched; no invented forbidden complement. |
+| T17_PARTIAL_RECORD | UNKNOWN | Retain known signal and unresolved residual. |
+| T18_EXCEPTION_PENDING | UNKNOWN | Potentially negating exact edge trigger unresolved; base forbid retained. |
+| T19_EXACT_TARGET_CANCELLED | CANCELLED | Only exact named prohibition suppressed; original reason kept. |
+| T20_ACTIVITY_INCOMPLETE | UNKNOWN | Every activity/factor record scanned; no universal complete profile. |
+| T21_PROFILE_LOCAL_FORBID | FORBID | Selected source-clause profile only, not complete activity. |
+| T22_PROFILE_LOCAL_ALLOW | ALLOW | Positive explicit source-clause permission only. |
+| T23_PROFILE_LOCAL_UNKNOWN | UNKNOWN | Selected profile has gaps; no closed-world complement. |
+| T24_WINDOW_BOUNDS | COMPUTED | Exact interval bounds; source endpoints still unknown. |
+| T25_WINDOW_MAPPING | COMPUTED | Absolute direction/loka/combination mapping, not auspiciousness. |
+| T26_WINDOW_UNRESOLVED | UNKNOWN | Code/data exists but semantics incomplete. |
+| T27_WINDOW_ENDPOINT_UNKNOWN | UNKNOWN | Exact endpoint is undecidable under source endpoint policy. |
+| T28_WINDOW_ACTIVE | COMPUTED | Strict interior membership, or explicit T3 half-open option. |
+| T29_CANDIDATES_UNRANKED | UNKNOWN | No invented source/tradition precedence. |
+| T30_MODES_IDENTICAL | UNCHANGED | Domain effects same; does not mean no cancellations exist. |
+| T31_MODES_DIFFERENT | DIFFERENT | Exact evidenced exception edges changed local effects. |
+| T32_ARITHMETIC_ONLY | COMPUTED | Exact numeric result, source tithi semantics not inferred. |
 
-## Per-rule appendix
-
-See RULE_APPENDIX.md for all 214 source records, including partial and unresolved paths. No complete activity approval is enabled.
+Aggregation and three-state ANY/ALL semantics are specified in SPEC.md; all record paths retain rejection/missing/scope reasons.

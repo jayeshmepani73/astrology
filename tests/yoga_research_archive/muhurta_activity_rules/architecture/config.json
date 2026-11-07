@@ -1,18 +1,16 @@
 {
   "kind": "config",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "mode": "EXTRACT",
-  "source_profiles": [
-    "MC_TYPED",
-    "NS_QUOTED",
-    "DS_TYPED",
-    "BS_TYPED",
-    "RAMAN_OCR",
-    "KP_TRANSLATION",
-    "DRIK_MODERN",
-    "NARADA_BLOG",
-    "UNIDENTIFIED_WEB"
-  ],
+  "optional_flags": {
+    "apply_newentry_navamsha_exception": true,
+    "apply_short_travel_panchaka_exception": true,
+    "enable_modern_secondary_windows": true,
+    "enable_inferred_durmuhurta_indices": false,
+    "use_engineering_half_open_endpoints": false,
+    "enable_profile_local_permissions": true
+  },
+  "disabled_rule_ids": [],
   "tradition_selection": {
     "SIMANTA_MONTHS": "ALL_UNRESOLVED",
     "SIMANTA_WEEKDAYS": "ALL_UNRESOLVED",
@@ -34,16 +32,24 @@
     "C12_CHAITRA_INSTALLATION": "ALL_UNRESOLVED",
     "C13_INSTALLATION_AYANA": "ALL_UNRESOLVED",
     "C14_RESERVOIR_TIME": "ALL_UNRESOLVED",
-    "C15_ABHUKTA_MULA": "ALL_UNRESOLVED"
+    "C15_ABHUKTA_MULA": "ALL_UNRESOLVED",
+    "P2-C01": "ALL_UNRESOLVED",
+    "P2-C02": "ALL_UNRESOLVED",
+    "P2-C03": "ALL_UNRESOLVED",
+    "P2-C04": "ALL_UNRESOLVED",
+    "P2-C05": "ALL_UNRESOLVED",
+    "P2-C06": "ALL_UNRESOLVED",
+    "P2-C07": "ALL_UNRESOLVED",
+    "P2-C08": "ALL_UNRESOLVED",
+    "P2-C09": "ALL_UNRESOLVED",
+    "P2-C10": "ALL_UNRESOLVED",
+    "P2-C11": "ALL_UNRESOLVED"
   },
-  "evaluation_modes": [
+  "evaluate_modes": [
     "WITHOUT_CANCELLATIONS",
     "WITH_CANCELLATIONS"
   ],
-  "evidence_policy": "CORPUS_INTERPRETATIONS_EXPLICIT",
-  "shared_rule_policy": "NO_AUTOMATIC_INHERITANCE",
-  "overlap_policy": "UNKNOWN",
-  "religious_precedence": "UNKNOWN",
-  "decimal_policy": "EXACT_RATIONAL_STRINGS_ONLY",
-  "full_activity_approval_enabled": false
+  "global_precedence": "UNKNOWN",
+  "shared_inheritance": "DISABLED",
+  "full_activity_complete": false
 }
