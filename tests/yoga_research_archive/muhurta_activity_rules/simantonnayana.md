@@ -2,11 +2,11 @@
 
 Godh bharai is a modern regional label; identity with Vedic simanta must be a setting, not presumed.
 
-Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SIMANTONNAYANA-001
@@ -4535,6 +4535,1484 @@ See application_scope_pass4.json + application_scope_pass5.json, precedence_pass
 ```
 
 
+### SIMANTONNAYANA-087
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Simanta in the 4th month.
+
+- Citation: Kauthuma Grhyasutra kauthgs_9
+
+- Edition: GRETIL e-text, data entry J.S. Nair; no source given (cf. Suryakanta ed., Bibl. Indica 279, 1956); GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
+
+- [VQ] “atha caturthe māsi sīmantonnayanaṃ kartavyam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-7acbb626d87a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta in the 4th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-088
+
+- Factor/status/class: `event_relative_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Nandimukha (ancestral offering) on the previous day; simanta on the next day.
+
+- Citation: Kauthuma Grhyasutra kauthgs_9
+
+- Edition: GRETIL e-text, data entry J.S. Nair; no source given (cf. Suryakanta ed., Bibl. Indica 279, 1956); GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
+
+- [VQ] “nāndīmukhaṃ pūrve 'hani tataḥ pare 'hanyuṣasi snātvā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-7acbb626d87a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Nandimukha (ancestral offering) on the previous day; simanta on the next day.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-089
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The sacrificer bathes at dawn (uṣasi) on the day of the rite.
+
+- Citation: Kauthuma Grhyasutra kauthgs_9
+
+- Edition: GRETIL e-text, data entry J.S. Nair; no source given (cf. Suryakanta ed., Bibl. Indica 279, 1956); GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
+
+- [VQ] “pare 'hanyuṣasi snātvā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-7acbb626d87a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "The sacrificer bathes at dawn (uṣasi) on the day of the rite.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-090
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Order: nandimukha (previous day) -> dawn bath -> rite as for pumsavana -> Brahmin feeding at the end.
+
+- Citation: Kauthuma Grhyasutra kauthgs_9
+
+- Edition: GRETIL e-text, data entry J.S. Nair; no source given (cf. Suryakanta ed., Bibl. Indica 279, 1956); GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
+
+- [VQ] “tato brāhmaṇabhojanaṃ tato brāhmaṇabhojanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-7acbb626d87a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Order: nandimukha (previous day) -> dawn bath -> rite as for pumsavana -> Brahmin feeding at the end.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-091
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Simanta in the 6th or 8th month.
+
+- Citation: Yajnavalkya Smrti YajñS_1.11
+
+- Edition: GRETIL e-text, data entry M. Tokunaga from N.R. Acharya ed. (Mitaksara), Bombay 1949; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm
+
+- [VQ] “ṣaṣṭhe 'ṣṭame vā sīmanto”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-94844e96197b",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta in the 6th or 8th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-092
+
+- Factor/status/class: `masa` / `W` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Visnu Smrti 27.3: "… or in the 8th month, simantonnayana"; the first month number is missing in the e-text line (UNVERIFIED; commonly read 6th or 8th).
+
+- Citation: Visnu Smrti ViS_27.3
+
+- Edition: GRETIL e-text, data entry I. Shima from V. Krishnamacharya ed., Adyar 1964; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNusmRti.htm
+
+- [VQ] “'ṣṭame vā māsi sīmantonnayanam”
+
+- verification_scope: UNVERIFIED reading (unclear or corrupt e-text); do not compute from this record
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-66b58da4dc9b",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Visnu Smrti 27.3: \"… or in the 8th month, simantonnayana\"; the first month number is missing in the e-text line (UNVERIFIED; commonly read 6th or 8th).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-093
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Bull-hide spread west of the fire, neck to the east, hair upward; the wife sits on it.
+
+- Citation: Asvalayana Grhyasutra 1.14.3
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “paścād.asya.anaḍuham.carma.āstīrya.prāg.grīvam.uttara.loma”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-def4e9557966",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Bull-hide spread west of the fire, neck to the east, hair upward; the wife sits on it.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-094
+
+- Factor/status/class: `deity` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Oblations with the Dhatr and Raka verses and to Prajapati (AGS 1.14.3).
+
+- Citation: Asvalayana Grhyasutra 1.14.3
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “dhātā.dadātu.dāśuṣa.iti.dvābhyām.rākām.aham.iti.dvābhyām”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-def4e9557966",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Oblations with the Dhatr and Raka verses and to Prajapati (AGS 1.14.3).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-095
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Whatever aged Brahmin women with living husbands and children instruct, that they should do (custom deferred to by the source).
+
+- Citation: Asvalayana Grhyasutra 1.14.8
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “brāhmaṇyaś.ca.vṛddhā.jīva.patyo.jīva.prajā.yad.yad.upadiśeyus.tat.tat.kuryuḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-def4e9557966",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Whatever aged Brahmin women with living husbands and children instruct, that they should do (custom deferred to by the source).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-003"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-096
+
+- Factor/status/class: `deity` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Having offered to Prajapati (rice-pot with sesame and mung).
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.15.4
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “prajāpaterhutvā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Having offered to Prajapati (rice-pot with sesame and mung).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-097
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Wife seated west of the fire on a bhadrapitha.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.15.4
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “paścādagnerbʰadrapīṭʰa upaviṣṭāyā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Wife seated west of the fire on a bhadrapitha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-098
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] In the 4th, 6th or 8th month (first pregnancy).
+
+- Citation: Gobhila Grhyasutra 2.7.2
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “caturtʰe māsi ṣaṣṭhe 'ṣṭame vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "In the 4th, 6th or 8th month (first pregnancy).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-099
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] In the morning (prātaḥ) the wife, having bathed with her head, sits.
+
+- Citation: Gobhila Grhyasutra 2.7.3
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “prātaḥ saśiraskā ''pluto”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "In the morning (prātaḥ) the wife, having bathed with her head, sits.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-100
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] She sits west of the fire facing east on darbha with tips to the north.
+
+- Citation: Gobhila Grhyasutra 2.7.3
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “paścād agner udagagreṣu darbʰeṣu prācy upaviśati”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "She sits west of the fire facing east on darbha with tips to the north.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-101
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The husband parts the hair upward with darbha bunches, with bhuh, bhuvah, svah successively.
+
+- Citation: Gobhila Grhyasutra 2.7.5
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “sīmantam ūrdʰvam unnayati bʰūr iti darbʰapiñjūlībʰir eva pratʰamaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "The husband parts the hair upward with darbha bunches, with bhuh, bhuvah, svah successively.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-102
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Feed Brahmins and have blessings pronounced before the fire is laid.
+
+- Citation: Apastamba Grhyasutra 14.2
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “brāhmaṇānbʰojayitvāśiṣo vācayitvāgnerupasamādʰānād”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Feed Brahmins and have blessings pronounced before the fire is laid.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-103
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Wife seated west of the fire facing east.
+
+- Citation: Apastamba Grhyasutra 14.3
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “pariṣecanāntaṃ kr̥tvāpareṇāgniṃ prācīnamupaveśya”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Wife seated west of the fire facing east.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-104
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] She keeps silence until the stars appear; when the stars have risen she goes out to the east or north and releases speech.
+
+- Citation: Apastamba Grhyasutra 14.7–8
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “vācaṃ yaccʰatyānakṣatrebʰyaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "She keeps silence until the stars appear; when the stars have risen she goes out to the east or north and releases speech.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-105
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] After star-rise: go out east/north, touch a calf, mutter vyahrtis, release speech (closing sequence).
+
+- Citation: Apastamba Grhyasutra 14.8
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “uditeṣu nakṣatreṣu prācīmudīcīṃ vā diśamupaniṣkramya vatsamanvārabʰya”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "After star-rise: go out east/north, touch a calf, mutter vyahrtis, release speech (closing sequence).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-106
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Husband stands east of her facing west (purastat pratyan) while parting; wife seated facing east in a circular enclosure.
+
+- Citation: Hiranyakesi Grhyasutra 2.1.1.3 (TITUS Patala 1 Khanda 1.3)
+
+- Edition: TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm
+
+- [VQ] “maṇḍalāgāre prācīmupaveśya”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-140b1a274b1d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Husband stands east of her facing west (purastat pratyan) while parting; wife seated facing east in a circular enclosure.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-107
+
+- Factor/status/class: `deity` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Raka verses at the parting.
+
+- Citation: Hiranyakesi Grhyasutra 2.1.1.3 (TITUS Patala 1 Khanda 1.3)
+
+- Edition: TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm
+
+- [VQ] “rākāmaham \ yāste rāke”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-140b1a274b1d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Raka verses at the parting.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-108
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Simanta in months 3 to 10 of pregnancy, according to capacity; if an earlier month is impossible, in the following one (author's statement).
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “पूर्वपूर्वासंभवे उत्तरोत्तरे मासि कार्यम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta in months 3 to 10 of pregnancy, according to capacity; if an earlier month is impossible, in the following one (author's statement).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-109
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Laugakshi (quoted): in the 3rd month.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “तृतीये गर्भमासे सीमन्तं कारयेदिति”
+
+- quoted_authority: Laugakshi
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Laugakshi (quoted): in the 3rd month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-110
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Baijavapa (quoted): in the 4th, 5th or 6th.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “सीमन्तोन्नयनं चतुर्थे पञ्चमे षष्ठे वाऽपीति”
+
+- quoted_authority: Baijavapa
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Baijavapa (quoted): in the 4th, 5th or 6th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-111
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Jyotir-Vasishtha (quoted): in the 4th, 7th, 6th or 8th month.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “चतुर्थे सप्तमे मासि षष्ठे वाऽप्यथवाऽष्टमे”
+
+- quoted_authority: Jyotir-Vasishtha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Jyotir-Vasishtha (quoted): in the 4th, 7th, 6th or 8th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-112
+
+- Factor/status/class: `sequence` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Baudhayana (quoted): nandimukha etc. in the 4th, 5th or 6th month for a first pregnancy.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “कुर्यान्नान्दीमुखादिकम्”
+
+- quoted_authority: Baudhayana
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Baudhayana (quoted): nandimukha etc. in the 4th, 5th or 6th month for a first pregnancy.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-113
+
+- Factor/status/class: `calendar_recording` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The month (of pregnancy) here is solar or savana; of these, the solar month (is taken).
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “मासश्चात्र सौरः सावनो वा । तत्र सौरः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "The month (of pregnancy) here is solar or savana; of these, the solar month (is taken).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-114
+
+- Factor/status/class: `calendar_recording` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Kalavidhana (quoted): in the 4th, 6th or 8th month reckoned by the solar month, first pregnancy; Vishnubali in the 8th.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “सौरेण गर्भे प्रथमे विधेयम्”
+
+- quoted_authority: Kalavidhana
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Kalavidhana (quoted): in the 4th, 6th or 8th month reckoned by the solar month, first pregnancy; Vishnubali in the 8th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-115
+
+- Factor/status/class: `calendar_recording` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Barhaspatya (quoted): by the solar month only, 4th, 6th or 8th.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “सौरेणैव चतुर्थे स्यान्मासे षष्ठाष्टमेऽपि वा”
+
+- quoted_authority: Barhaspatya
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Barhaspatya (quoted): by the solar month only, 4th, 6th or 8th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-116
+
+- Factor/status/class: `paksha` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Brihaspati (quoted): bright fortnight auspicious; in the dark fortnight except the last three days.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “पूर्वपक्षः शुभः प्रोक्तः कृष्णे चान्त्यत्रिकं विना”
+
+- quoted_authority: Brihaspati
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Brihaspati (quoted): bright fortnight auspicious; in the dark fortnight except the last three days.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-117
+
+- Factor/status/class: `tithi` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Brihaspati (quoted): all tithis except pakshachhidra, rikta and amavasya; 14th and 4th sometimes auspicious.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “पक्षच्छिद्रां च रिक्तां च विना पञ्चदशी शुभाः”
+
+- quoted_authority: Brihaspati
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Brihaspati (quoted): all tithis except pakshachhidra, rikta and amavasya; 14th and 4th sometimes auspicious.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-118
+
+- Factor/status/class: `tithi` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Kalanirnaya (quoted): some praise 4th, 14th and purnima when the Moon is well placed (attributed alternative).
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “पौर्णमासीं प्रशंसन्ति केचित् सीमन्तकर्मणि”
+
+- quoted_authority: Kalanirnaya
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Kalanirnaya (quoted): some praise 4th, 14th and purnima when the Moon is well placed (attributed alternative).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-119
+
+- Factor/status/class: `tithi` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Nrsimha (quoted): always avoid rikta, 8th and 6th.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “वर्ज्या रिक्ताऽष्टमी षष्ठी सीमन्तोन्नयने सदा”
+
+- quoted_authority: Nrsimha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Nrsimha (quoted): always avoid rikta, 8th and 6th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-120
+
+- Factor/status/class: `tara_bala` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Nrsimha (quoted): avoid night(?), Moon in 8th, and the naidhana, tri-janma, vipat and ari stars.
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “रात्रिश्चन्द्रोऽष्टमो नाशत्रिजन्मविपदारयः”
+
+- quoted_authority: Nrsimha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Nrsimha (quoted): avoid night(?), Moon in 8th, and the naidhana, tri-janma, vipat and ari stars.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-121
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Narada (quoted), on the prohibition of night: for Brahmins and Kshatriyas by day; for Vaishyas and Shudras some allow night as well (varna-scoped; attributed alternative).
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “विप्रक्षत्रिययोः कुर्याद्दिवा सीमन्तकर्म तत्”
+
+- quoted_authority: Narada
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Narada (quoted), on the prohibition of night: for Brahmins and Kshatriyas by day; for Vaishyas and Shudras some allow night as well (varna-scoped; attributed alternative).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-122
+
+- Factor/status/class: `vara` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Vyasa (quoted): male-planet days (Sun, Tue, Thu) auspicious, female (Mon, Fri) middling, avoid neuter (Sat, Wed).
+
+- Citation: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+
+- Edition: IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175
+
+- URL: https://archive.org/details/viramitrodaya
+
+- [TRANSCRIBED] “पुरुषग्रहवाराः स्युः शुभाः सीमन्तकर्मणि”
+
+- quoted_authority: Vyasa
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-49439fe6b296",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vyasa (quoted): male-planet days (Sun, Tue, Thu) auspicious, female (Mon, Fri) middling, avoid neuter (Sat, Wed).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-ayana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, sequence; absence is not permission.
+ayana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, disha_shool; absence is not permission.

@@ -2,11 +2,11 @@
 
 Neonatal day-relative Shashthi puja now attested in primary-work typed witnesses; sixth/seventh-night options preserved. Not Kartika solar Chhath or a generic lunar-Shashthi election. Printed editions of these typed witnesses remain uncollated.
 
-Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### CHHATHI_SHASHTHI_PUJA-001
@@ -1440,6 +1440,832 @@ See application_scope_pass4.json + application_scope_pass5.json, precedence_pass
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
   "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-034
+
+- Factor/status/class: `event_relative_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Brahma Purana narrative: on the sixth day after birth Pradyumna was taken from the lying-in room by Shambara (narrative attestation of sixth-day danger, not a rule).
+
+- Citation: Brahma Purana BrP_200.2
+
+- Edition: GRETIL e-text, data entry P. Schreiner and R. Soehnen-Thieme; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmapurANa-1-246.htm
+
+- [VQ] “ṣaṣṭhe 'hni jātamātre tu pradyumnaṃ sūtikāgṛhāt”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-5402cc57fea8",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Brahma Purana narrative: on the sixth day after birth Pradyumna was taken from the lying-in room by Shambara (narrative attestation of sixth-day danger, not a rule).",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-035
+
+- Factor/status/class: `event_relative_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Visnu Purana parallel narrative (5.27.3).
+
+- Citation: Visnu Purana vip_5,27.3
+
+- Edition: GRETIL e-text, Sansknet input; source field blank; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm
+
+- [VQ] “ṣaṣṭhehni jātamātraṃ tu pradyumnaṃ sūtikāgṛhāt”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-dbeb7e41c4e9",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Visnu Purana parallel narrative (5.27.3).",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-036
+
+- Factor/status/class: `ritual_location` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The lying-in room must not lack fire, water, incense, lamp, weapon, pestle, ashes and mustard; otherwise the Jataharini takes the child — protect it carefully (neonatal period generally; the 6th day is not named).
+
+- Citation: Markandeya Purana markp_51.105–107
+
+- Edition: GRETIL e-text, Sansknet input; source field blank; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm
+
+- [VQ] “tasmāt saṃrakṣaṇaṃ kāryaṃ yatnataḥ sūtikāgṛhe”
+
+- source_activity_pair_support: related_neonatal_period_not_day_named
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-dca60e6f64ed",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The lying-in room must not lack fire, water, incense, lamp, weapon, pestle, ashes and mustard; otherwise the Jataharini takes the child — protect it carefully (neonatal period generally; the 6th day is not named).",
+  "source_activity_pair_support": "related_neonatal_period_not_day_named",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-037
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Same Markandeya passage: required items in the lying-in room (fire, water, incense, lamp, weapon, pestle, ashes, mustard).
+
+- Citation: Markandeya Purana markp_51.105
+
+- Edition: GRETIL e-text, Sansknet input; source field blank; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm
+
+- [VQ] “agnyambuśūnye ca tathā vidhūpe sūtikāgṛhe”
+
+- source_activity_pair_support: related_neonatal_period_not_day_named
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-dca60e6f64ed",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Same Markandeya passage: required items in the lying-in room (fire, water, incense, lamp, weapon, pestle, ashes, mustard).",
+  "source_activity_pair_support": "related_neonatal_period_not_day_named",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-038
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Janmada goddesses dwelling in the lying-in room; purity is declared at birth for their worship (Vyasa, quoted).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 506 (p.448)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “सूतिकावासनिलया जन्मदा नाम देवताः”
+
+- quoted_authority: Vyasa
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Janmada goddesses dwelling in the lying-in room; purity is declared at birth for their worship (Vyasa, quoted).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-039
+
+- Factor/status/class: `event_relative_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] On the 1st, 6th and 10th day there is no birth-impurity for a son's birth (for the stated acts).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “प्रथमे दिवसे षष्ठे दशमे चैव सर्वदा”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "On the 1st, 6th and 10th day there is no birth-impurity for a son's birth (for the stated acts).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-040
+
+- Factor/status/class: `event_relative_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Gold gift on the 1st, 6th or 7th; bali and food-gift on the 10th.
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “दद्यात्तु प्रथमे हेम षष्ठे वा सप्तमेऽपि वा”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Gold gift on the 1st, 6th or 7th; bali and food-gift on the 10th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-041
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with "first watch of night" (SK) and "purvaratre" (pass5).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्”
+
+- quoted_authority: Nibandhasara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with \"first watch of night\" (SK) and \"purvaratre\" (pass5).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-042
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Worship the eight dikpalas at the 6th-night bali (Nibandhasara, quoted).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “अर्चयेदष्टदिक्पालान्”
+
+- quoted_authority: Nibandhasara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Worship the eight dikpalas at the 6th-night bali (Nibandhasara, quoted).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-043
+
+- Factor/status/class: `procedure` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Vigil with lamps and peace-recitations; figures/collyrium at the door (Nibandhasara, quoted).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “कृत्वा जागरणं दीपैः सूक्तैश्च शान्तिपाठकैः”
+
+- quoted_authority: Nibandhasara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Vigil with lamps and peace-recitations; figures/collyrium at the door (Nibandhasara, quoted).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-044
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The sixth night is to be specially guarded; night vigil, food-gift and bali (attributed to Markandeya Purana; not found in GRETIL Markandeya 1-93).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “रक्षणीया तथा षष्ठी निशा तत्र विशेषतः”
+
+- quoted_authority: Markandeya Purana (as quoted)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The sixth night is to be specially guarded; night vigil, food-gift and bali (attributed to Markandeya Purana; not found in GRETIL Markandeya 1-93).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-045
+
+- Factor/status/class: `procedure` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Men with weapons and women with dance/song keep vigil at night (same quotation; reading "janmadanam tatha balih" noted as variant).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “पुरुषाः शस्त्रहस्ताश्च नृत्यगीतैश्च योषितः”
+
+- quoted_authority: Markandeya Purana (as quoted)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Men with weapons and women with dance/song keep vigil at night (same quotation; reading \"janmadanam tatha balih\" noted as variant).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-046
+
+- Factor/status/class: `event_relative_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Narada (quoted): on the 7th day after birth a killing death comes; protection that day; evening worship of Vighnesha with cakes. CONFLICTS on the day (6th vs 7th).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “जननात्सप्तमे वाऽह्नि मृत्युरायाति घातकः”
+
+- quoted_authority: Narada
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Narada (quoted): on the 7th day after birth a killing death comes; protection that day; evening worship of Vighnesha with cakes. CONFLICTS on the day (6th vs 7th).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-047
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Narada (quoted): evening (sayahna) worship of Vighnesha with various cakes.
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “सायाह्ने पूज्य विघ्नेशमपूपैश्च पृथग्विधैः”
+
+- quoted_authority: Narada
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Narada (quoted): evening (sayahna) worship of Vighnesha with various cakes.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-048
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Vighnesha (Ganesha) worshipped on the 7th-day protection (Narada, quoted).
+
+- Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+
+- Edition: Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “सायाह्ने पूज्य विघ्नेशमपूपैश्च पृथग्विधैः”
+
+- quoted_authority: Narada
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-e1c5e420c2f3",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Vighnesha (Ganesha) worshipped on the 7th-day protection (Narada, quoted).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-049
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Puja procedure: on the 5th or a following day, in the first watch of the night (spacing normalised).
+
+- Citation: Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+
+- Edition: Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61
+
+- URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
+
+- [TRANSCRIBED] “पंचमादिदिने रात्रेः प्रथमयामे”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-8a0be27993cb",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Puja procedure: on the 5th or a following day, in the first watch of the night (spacing normalised).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-050
+
+- Factor/status/class: `event_relative_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] The "ca" extends the no-impurity days to the 5th and 8th as well (commentary on the 1st/6th/10th rule).
+
+- Citation: Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+
+- Edition: Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61
+
+- URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
+
+- [TRANSCRIBED] “चकारात्पंचमाष्टमयोरपि”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-8a0be27993cb",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The \"ca\" extends the no-impurity days to the 5th and 8th as well (commentary on the 1st/6th/10th rule).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-051
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Janmada deities: Skanda, Raka etc., and Jivantika; Shashthi also called Jivanti, Skanda, Raka, Anumati, Sinivali, Kuhu, Bhagavati on the sword etc.
+
+- Citation: Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+
+- Edition: Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61
+
+- URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
+
+- [TRANSCRIBED] “स्कंदस्वराकादीनांजन्मदानांजीवंतिकायाश्चपूजनंकरिष्ये”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-8a0be27993cb",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Janmada deities: Skanda, Raka etc., and Jivantika; Shashthi also called Jivanti, Skanda, Raka, Anumati, Sinivali, Kuhu, Bhagavati on the sword etc.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-052
+
+- Factor/status/class: `ritual_location` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Images drawn on the wall (or on rice heaps) for the Janmada worship.
+
+- Citation: Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+
+- Edition: Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61
+
+- URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
+
+- [TRANSCRIBED] “ततःकुड्यादिलिखितप्रतिमासुतंदुलपुंजेषुवाजन्मदाः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-8a0be27993cb",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Images drawn on the wall (or on rice heaps) for the Janmada worship.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-053
+
+- Factor/status/class: `procedure` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Father etc. of the child performs achamana and desha-kala sankirtana, then worships (procedure start).
+
+- Citation: Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+
+- Edition: Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61
+
+- URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
+
+- [TRANSCRIBED] “कुमारस्यपित्रादिराचमनादिदेशकालसंकीर्तनांते”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-8a0be27993cb",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Father etc. of the child performs achamana and desha-kala sankirtana, then worships (procedure start).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
   "exception_relations": [],
   "general_scope_only": false,
   "narrative_only": false

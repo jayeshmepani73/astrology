@@ -2,7 +2,7 @@
 
 Separate first ritual/first union from later union; historical sex-prediction claims are not medical guidance.
 
-Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### GARBHADHANA-001

@@ -2,11 +2,11 @@
 
 Civil/mercantile, royal military, pilgrimage, return and same-day travel must remain separate. Chandra-vasa is not a synonym of chandra-bala.
 
-Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### TRAVEL-001
@@ -4760,6 +4760,128 @@ See application_scope_pass4.json + application_scope_pass5.json, precedence_pass
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
   "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-092
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Daily/routine travel (nityayana): Jupiter/Venus combustion is not considered (same verse). Scope of nityayana undefined.
+
+- Citation: Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28
+
+- Edition: TransLiteral typed Sanskrit with Hindi translation (shloka 21-40); print edition/imprint U; verse numbers as in e-text
+
+- URL: https://www.transliteral.org/pages/z100409053001/view
+
+- [VQ] “नित्ययाने गृहे जीर्णे प्राशने परिधानके”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-070508fd9d9e",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Daily/routine travel (nityayana): Jupiter/Venus combustion is not considered (same verse). Scope of nityayana undefined.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-093
+
+- Factor/status/class: `event_relative_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Departure/entry not in the 9th year, month or day from the (previous) departure (same verse, travel side).
+
+- Citation: Vishvakarma Prakasha (ch.10 Grihapravesha) 10.12
+
+- Edition: TransLiteral typed Sanskrit with Hindi translation (shloka 1-20); print edition/imprint U; verse numbers as in e-text
+
+- URL: https://www.transliteral.org/pages/z100409052847/view
+
+- [VQ] “प्रवेशं निगमं चैव नैव कुर्यात्कदाचन”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-070508fd9d9e",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Departure/entry not in the 9th year, month or day from the (previous) departure (same verse, travel side).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P6-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-094
+
+- Factor/status/class: `event_relative_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Prayana-navami: do not depart on the 9th day from the (return) entry (same verse).
+
+- Citation: Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.24
+
+- Edition: Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155
+
+- URL: https://archive.org/details/zvcn-vasishtha-samhita-vasishtha
+
+- [TRANSCRIBED] “नवमदिनं प्रवेशाद्यत्प्रयाणनवमी च नवमदिनम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-97d4b00b62d5",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Prayana-navami: do not depart on the 9th day from the (return) entry (same verse).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
   "exception_relations": [],
   "general_scope_only": false,
   "narrative_only": false

@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_NEW-001
@@ -4621,6 +4621,370 @@ See application_scope_pass4.json + application_scope_pass5.json, precedence_pass
 ```
 
 
+### GRIHA_PRAVESH_NEW-080
+
+- Factor/status/class: `eclipses` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Same eclipse-star rule for new-house entry (three-entry scope).
+
+- Citation: Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+
+- Edition: TransLiteral typed Sanskrit with Hindi translation (shloka 21-40); print edition/imprint U; verse numbers as in e-text
+
+- URL: https://www.transliteral.org/pages/z100409053001/view
+
+- [VQ] “प्रवेशे त्रिविधे त्याज्यं ग्रहणेनाभिदूषितम”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-070508fd9d9e",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Same eclipse-star rule for new-house entry (three-entry scope).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-081
+
+- Factor/status/class: `sequence` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] A lamp is given on the previous day, then vastu-puja.
+
+- Citation: Vishvakarma Prakasha (ch.10 Grihapravesha) 10.4
+
+- Edition: TransLiteral typed Sanskrit with Hindi translation (shloka 1-20); print edition/imprint U; verse numbers as in e-text
+
+- URL: https://www.transliteral.org/pages/z100409052847/view
+
+- [VQ] “दद्याद्दीपं पूर्वदिने वास्तुपूजां ततश्चरेत”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-070508fd9d9e",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "A lamp is given on the previous day, then vastu-puja.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-082
+
+- Factor/status/class: `masa` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] New-house entry is to be avoided altogether with the Sun in Aquarius and in Phalguna, Margashirsha, Kartika and Ashadha (v.9-10) — CONFLICTS with v.1 (Phalguna gives sons) and v.2 (Margashirsha/Ashadha middling).
+
+- Citation: Vishvakarma Prakasha (ch.10 Grihapravesha) 10.9–10
+
+- Edition: TransLiteral typed Sanskrit with Hindi translation (shloka 1-20); print edition/imprint U; verse numbers as in e-text
+
+- URL: https://www.transliteral.org/pages/z100409052847/view
+
+- [VQ] “नववेश्मप्रवेशं तु सर्वथा परिवर्जयेत”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-070508fd9d9e",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "New-house entry is to be avoided altogether with the Sun in Aquarius and in Phalguna, Margashirsha, Kartika and Ashadha (v.9-10) — CONFLICTS with v.1 (Phalguna gives sons) and v.2 (Margashirsha/Ashadha middling).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-083
+
+- Factor/status/class: `sequence` / `P` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] After punyahavacana the wife carrying the water pot is made to enter, the sacrificer carrying the fire, then the others.
+
+- Citation: Kausika-paddhati (Kesava) on Kausika Sutra kauśs_5,7{43}.10
+
+- Edition: GRETIL e-text, data entry K. Gokhale; source field blank; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kezava-kauzikapaddhati.htm
+
+- [VQ] “ityṛcodakumbhasahitāṃ patnīmabhimantrya bāhyato gṛhaṃ praveśayanti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-117789d9a28d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "After punyahavacana the wife carrying the water pot is made to enter, the sacrificer carrying the fire, then the others.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-084
+
+- Factor/status/class: `sequence` / `P` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Shraddha: some do it after, some before (attributed alternatives; no ranking).
+
+- Citation: Kausika-paddhati (Kesava) on Kausika Sutra kauśs_5,7{43}.15
+
+- Edition: GRETIL e-text, data entry K. Gokhale; source field blank; GRETIL labels; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kezava-kauzikapaddhati.htm
+
+- [VQ] “śrāddhaṃ ca kecit paścāt kurvanti kecit pūrvaṃ kurvanti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-117789d9a28d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Shraddha: some do it after, some before (attributed alternatives; no ranking).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-085
+
+- Factor/status/class: `ayana` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Same Pramitakshara reconciliation: uttarayana restriction applies to new-house entry (reading moderate confidence; Interp.).
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “नूतनजीर्णगृहप्रवेशव्यवस्था”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Same Pramitakshara reconciliation: uttarayana restriction applies to new-house entry (reading moderate confidence; Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-086
+
+- Factor/status/class: `nakshatra` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] Apurva entry in the construction stars; some call Hasta middling.
+
+- Citation: Jyotirnibandha (Shivaraja) p.177 v.15
+
+- Edition: Anandashrama Sanskrit Series 85 (IA scan; editor/year not read from title page); printed pp.176-177
+
+- URL: https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
+
+- [TRANSCRIBED] “अपूर्वः प्रवेशो गृहारम्भधिष्ण्ये विधेयः”
+
+- quoted_authority: Jyotishprakasha (continuing)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-dd196485de7d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Apurva entry in the construction stars; some call Hasta middling.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-087
+
+- Factor/status/class: `ayana` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] New-house entry in uttarayana, with Jupiter and Venus strong, bright fortnight, auspicious weekday, after vastu worship and bhutabali.
+
+- Citation: Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.1
+
+- Edition: Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155
+
+- URL: https://archive.org/details/zvcn-vasishtha-samhita-vasishtha
+
+- [TRANSCRIBED] “अथ प्रवेशो नवसद्मनश्च सौम्यायने जीवसिते बलाढ्ये”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-97d4b00b62d5",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "New-house entry in uttarayana, with Jupiter and Venus strong, bright fortnight, auspicious weekday, after vastu worship and bhutabali.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-088
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass6 / new_evidence_pass6
+
+- [Interp.] First entry: Magha wealth, Phalguna sons and wealth, Chaitra loss, Vaishakha cattle and sons; Jyeshtha and following months loss and enemy fear.
+
+- Citation: Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.8
+
+- Edition: Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155
+
+- URL: https://archive.org/details/zvcn-vasishtha-samhita-vasishtha
+
+- [TRANSCRIBED] “माघेऽर्थलाभः प्रथमप्रवेशे”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass6):
+```json
+{
+  "source_profile_id": "WITNESS-97d4b00b62d5",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "First entry: Magha wealth, Phalguna sons and wealth, Chaitra loss, Vaishakha cattle and sons; Jyeshtha and following months loss and enemy fear.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass6_review": "selected_source_passage_read_pass6",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-ritu, kharmas, holashtak, pitru_paksha, chaturmas, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool; absence is not permission.
+ritu, kharmas, holashtak, pitru_paksha, chaturmas, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool; absence is not permission.

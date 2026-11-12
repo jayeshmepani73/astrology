@@ -2328,3 +2328,268 @@ Artifact changes: REGION-001–004 changed; WINDOW-008 provenance-note corrected
 
 - Pass6 start 2026-11-12 IST: revisions/pass5_snapshot written (copy of pass-5 outputs). Architecture untouched.
 - Batch 1: `pass6_work/ev6_batch1_vishvakarma.py` — 40 records, Vishvakarma Prakasha ch.10 (TransLiteral typed): old-house month waiver, jirna stars, no-maudhya, three-entry eclipse/latta/kranti rules, return-entry 9th-day/month/year ban, same-day entry precedence, previous-day vastu/bali. 0 quote misses.
+- Batch 2: `pass6_work/ev6_batch2_mc.py` — 22 records, Muhurta Chintamani 13.1–13.7 (Sanskrit Wikisource raw, local copy sources/pass6/typed/mc_raw.txt): royal return-entry ayana/masa/lagna; general entry rules (13.3–13.5) attached to old/return entries with flag `general_entry_rule_entry_type_not_specified`.
+- Batch 3: `pass6_work/ev6_batch3_gretil_misc.py` — 26 records: Yogayatra 16.12–13 (royal return-entry), Brhatsamhita 97.16/85.55, Tikanikayatra 9.23, AV Parisista 1.10.9, Kauthuma GS 9 (simanta month 4, nandimukha previous day, dawn), Yajnavalkya 1.11, Visnu Smrti 27.3 (W), Kausika-paddhati house entry, Brahma/Visnu Purana narrative (6th day), Markandeya 51 lying-in room.
+- Batch 4: `pass6_work/ev6_batch4_grhya_simanta_return.py` — 20 records: simanta direction/time/deity/sequence (AGS, PGS, GGS, ApGS, HGS); return-from-journey son-greeting rites (BhGS, GGS, KhGS, ApGS, HGS) flagged `related_rite_context_not_activity_named`.
+- Batch 5: `pass6_work/ev6_batch5_scans.py` — 21 scan-checked (T) records: Samskara Ganapati pdf 506–507 (chhathi day/time/deity/procedure, quoted Nibandhasara/Markandeya/Narada), Samskara Kaustubha folio 61 (first-watch-of-night puja, Janmada/Jivanti deities, wall images), Pramitakshara on MC 13.2 (old-house months; uttarayana reconciliation). Transcriptions in sources/pass6/scan_checks/transcriptions_pass6.txt.
+- Edition identification: Shighrabodha = Haridas Sanskrit Series 51, ed. with 'Sarala' commentary by Pt. Anoopa Misra, Jaya Krishna Das Haridas Gupta (Chowkhamba Sanskrit Series Office), Benares, printed Vidya Vilas Press, 1936 (IA `shighrabodha`, pdf 5–6). Muhurta Prakasha = Pt. Vaidya Chaturthilal (Chauthamal) Sharma with own 'Chaturthilali' Hindi tika, Khemraj Shrikrishnadass, Shri Venkateshwar Press, Mumbai; scan is the Feb 2016 (Samvat 2072) edition (IA `muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal`, pdf 3–4). Details: sources/pass6/editions/edition_identification_pass6.json.
+- Retry/attempt search: sources/pass6/ia_search/pass6_ia_search.json; IA texts in sources/pass6/ia_texts/. Newly obtained: Jyotirnibandha (AnSS 85), Muhurta Martanda (several scans), Viramitrodaya (12 vols; vol.2 = Samskara Prakasha by OCR hits), Samarangana Sutradhara (GOS 25/32), Hemadri CCM (Kalanirnaya and other khandas), Kane HDH vol.2 pt.1, SBE 29/30 (Oldenberg), Illustrated Dictionary of Vedic Rituals (WG148), Muhurta Darpana (Kannada ed. 2003; ms CGV-PSS). Still none: Vidyamadhaviya; Brihaspati Samhita (jyotisha) by title.
+- Batch 6: `pass6_work/ev6_batch6_jyotirnibandha.py` — 24 T records, Jyotirnibandha pp.176–177 (page images): three entry types defined (apurva / sapurva = end of journey / dvandva = fire-fear), sapurva stars (fixed + maitra), royal return-entry stars (Vrittashata), day/night entry, weekdays, Jupiter-Venus visibility.
+- Batch 7: `pass6_work/ev6_batch7_viramitrodaya.py` — 15 T records, Viramitrodaya Samskara Prakasha pp.173–175 (page images): simanta months 3–10 with later-month fallback (source-local edge), solar month reckoning (calendar_recording), paksha, tithi, weekday classes, day-only for Brahmin/Kshatriya (time_of_day).
+- Batch 8: `pass6_work/ev6_batch8_dharma_return.py` — 3 records (Manu 2.132, 2.217; Gautama 6.2): greeting duties on return from a journey (related-rite context).
+- Sweep notes (keyword sweeps, bounded): GRETIL Brahmanas/Shrauta sutras/other Puranas give no house-entry, sixth-day or return-entry timing beyond the records above; Samarangana Sutradhara (GOS OCR) has no grihapravesha-timing chapter by keyword (vanapravesha is timber collection); Hemadri Kalanirnaya OCR (1985 Chaukhambha, missing pages) gave no hits; Kane HDH II.1 and the Illustrated Dictionary of Vedic Rituals are secondary works and are used as locators only.
+- Batch 9: `pass6_work/ev6_batch9_vasishtha.py` — 23 T records, Vriddha-Vasishtha Samhita (Lakshmi Venkateshwar Press) ch.38 pp.154–155 and ch.12 p.36 (page images): three entry types; v.2 states kalashuddhi is NOT required for dvandva and sapurva (return) entries (source-local edge); three-entry tithi/vara/star exclusions; pravesha-navami (9th day from departure).
+
+
+# Pass6 — final (2026-11-12 08:22 IST)
+
+```json
+{
+  "activities": 59,
+  "activity_records": 1797,
+  "pass5_baseline_records": 1603,
+  "existing_ids_retained": 1603,
+  "new_evidence_records_pass6": 194,
+  "new_status_counts": {
+    "P": 110,
+    "W": 1,
+    "T": 83
+  },
+  "changed_existing_records": 0,
+  "precedence_edges_pass6": 6,
+  "source_activity_cells": 229,
+  "scan_supported_source_activity_cells": 77,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "sagai_vagdana": {
+      "not_found": "26->26",
+      "partial": "23->23"
+    },
+    "simantonnayana": {
+      "not_found": "27->21",
+      "partial": "67->73"
+    },
+    "chhathi_shashthi_puja": {
+      "not_found": "35->35",
+      "partial": "20->20"
+    },
+    "griha_pravesh_new": {
+      "not_found": "21->20",
+      "partial": "58->59"
+    },
+    "griha_pravesh_old": {
+      "not_found": "39->25",
+      "partial": "12->26"
+    },
+    "griha_pravesh_after_travel": {
+      "not_found": "40->26",
+      "partial": "10->24"
+    },
+    "vivah": {
+      "not_found": "15->15",
+      "partial": "60->60"
+    },
+    "travel": {
+      "not_found": "21->21",
+      "partial": "52->52"
+    }
+  }
+}
+```
+
+- `SIMANTONNAYANA-087` [new_evidence_pass6] Kauthuma Grhyasutra kauthgs_9
+- `SIMANTONNAYANA-088` [new_evidence_pass6] Kauthuma Grhyasutra kauthgs_9
+- `SIMANTONNAYANA-089` [new_evidence_pass6] Kauthuma Grhyasutra kauthgs_9
+- `SIMANTONNAYANA-090` [new_evidence_pass6] Kauthuma Grhyasutra kauthgs_9
+- `SIMANTONNAYANA-091` [new_evidence_pass6] Yajnavalkya Smrti YajñS_1.11
+- `SIMANTONNAYANA-092` [new_evidence_pass6] Visnu Smrti ViS_27.3
+- `SIMANTONNAYANA-093` [new_evidence_pass6] Asvalayana Grhyasutra 1.14.3
+- `SIMANTONNAYANA-094` [new_evidence_pass6] Asvalayana Grhyasutra 1.14.3
+- `SIMANTONNAYANA-095` [new_evidence_pass6] Asvalayana Grhyasutra 1.14.8
+- `SIMANTONNAYANA-096` [new_evidence_pass6] Paraskara Grhyasutra (with Parisista) 1.15.4
+- `SIMANTONNAYANA-097` [new_evidence_pass6] Paraskara Grhyasutra (with Parisista) 1.15.4
+- `SIMANTONNAYANA-098` [new_evidence_pass6] Gobhila Grhyasutra 2.7.2
+- `SIMANTONNAYANA-099` [new_evidence_pass6] Gobhila Grhyasutra 2.7.3
+- `SIMANTONNAYANA-100` [new_evidence_pass6] Gobhila Grhyasutra 2.7.3
+- `SIMANTONNAYANA-101` [new_evidence_pass6] Gobhila Grhyasutra 2.7.5
+- `SIMANTONNAYANA-102` [new_evidence_pass6] Apastamba Grhyasutra 14.2
+- `SIMANTONNAYANA-103` [new_evidence_pass6] Apastamba Grhyasutra 14.3
+- `SIMANTONNAYANA-104` [new_evidence_pass6] Apastamba Grhyasutra 14.7–8
+- `SIMANTONNAYANA-105` [new_evidence_pass6] Apastamba Grhyasutra 14.8
+- `SIMANTONNAYANA-106` [new_evidence_pass6] Hiranyakesi Grhyasutra 2.1.1.3 (TITUS Patala 1 Khanda 1.3)
+- `SIMANTONNAYANA-107` [new_evidence_pass6] Hiranyakesi Grhyasutra 2.1.1.3 (TITUS Patala 1 Khanda 1.3)
+- `SIMANTONNAYANA-108` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- `SIMANTONNAYANA-109` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- `SIMANTONNAYANA-110` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- `SIMANTONNAYANA-111` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- `SIMANTONNAYANA-112` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- `SIMANTONNAYANA-113` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- `SIMANTONNAYANA-114` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- `SIMANTONNAYANA-115` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- `SIMANTONNAYANA-116` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- `SIMANTONNAYANA-117` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `SIMANTONNAYANA-118` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `SIMANTONNAYANA-119` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `SIMANTONNAYANA-120` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `SIMANTONNAYANA-121` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `SIMANTONNAYANA-122` [new_evidence_pass6] Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- `CHHATHI_SHASHTHI_PUJA-034` [new_evidence_pass6] Brahma Purana BrP_200.2
+- `CHHATHI_SHASHTHI_PUJA-035` [new_evidence_pass6] Visnu Purana vip_5,27.3
+- `CHHATHI_SHASHTHI_PUJA-036` [new_evidence_pass6] Markandeya Purana markp_51.105–107
+- `CHHATHI_SHASHTHI_PUJA-037` [new_evidence_pass6] Markandeya Purana markp_51.105
+- `CHHATHI_SHASHTHI_PUJA-038` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 506 (p.448)
+- `CHHATHI_SHASHTHI_PUJA-039` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-040` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-041` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-042` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-043` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-044` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-045` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-046` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-047` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-048` [new_evidence_pass6] Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
+- `CHHATHI_SHASHTHI_PUJA-049` [new_evidence_pass6] Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+- `CHHATHI_SHASHTHI_PUJA-050` [new_evidence_pass6] Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+- `CHHATHI_SHASHTHI_PUJA-051` [new_evidence_pass6] Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+- `CHHATHI_SHASHTHI_PUJA-052` [new_evidence_pass6] Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+- `CHHATHI_SHASHTHI_PUJA-053` [new_evidence_pass6] Samskara Kaustubha (Anantadeva) pdf 144 (f.61)
+- `GRIHA_PRAVESH_NEW-080` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- `GRIHA_PRAVESH_NEW-081` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.4
+- `GRIHA_PRAVESH_NEW-082` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.9–10
+- `GRIHA_PRAVESH_NEW-083` [new_evidence_pass6] Kausika-paddhati (Kesava) on Kausika Sutra kauśs_5,7{43}.10
+- `GRIHA_PRAVESH_NEW-084` [new_evidence_pass6] Kausika-paddhati (Kesava) on Kausika Sutra kauśs_5,7{43}.15
+- `GRIHA_PRAVESH_NEW-085` [new_evidence_pass6] Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- `GRIHA_PRAVESH_NEW-086` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.15
+- `GRIHA_PRAVESH_NEW-087` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.1
+- `GRIHA_PRAVESH_NEW-088` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.8
+- `GRIHA_PRAVESH_OLD-013` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10
+- `GRIHA_PRAVESH_OLD-014` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10
+- `GRIHA_PRAVESH_OLD-015` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.16
+- `GRIHA_PRAVESH_OLD-016` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28
+- `GRIHA_PRAVESH_OLD-017` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32
+- `GRIHA_PRAVESH_OLD-018` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- `GRIHA_PRAVESH_OLD-019` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- `GRIHA_PRAVESH_OLD-020` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.19
+- `GRIHA_PRAVESH_OLD-021` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.19
+- `GRIHA_PRAVESH_OLD-022` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.20
+- `GRIHA_PRAVESH_OLD-023` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.20
+- `GRIHA_PRAVESH_OLD-024` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.29
+- `GRIHA_PRAVESH_OLD-025` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.33–34
+- `GRIHA_PRAVESH_OLD-026` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.39–40
+- `GRIHA_PRAVESH_OLD-027` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.43
+- `GRIHA_PRAVESH_OLD-028` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.14
+- `GRIHA_PRAVESH_OLD-029` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.15
+- `GRIHA_PRAVESH_OLD-030` [new_evidence_pass6] Muhurta Chintamani 13.2
+- `GRIHA_PRAVESH_OLD-031` [new_evidence_pass6] Muhurta Chintamani 13.3
+- `GRIHA_PRAVESH_OLD-032` [new_evidence_pass6] Muhurta Chintamani 13.3
+- `GRIHA_PRAVESH_OLD-033` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_OLD-034` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_OLD-035` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_OLD-036` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_OLD-037` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_OLD-038` [new_evidence_pass6] Muhurta Chintamani 13.5
+- `GRIHA_PRAVESH_OLD-039` [new_evidence_pass6] Brhat Samhita (Varahamihira) 97.16d
+- `GRIHA_PRAVESH_OLD-040` [new_evidence_pass6] Brhat Samhita (Varahamihira) 97.16a-c
+- `GRIHA_PRAVESH_OLD-041` [new_evidence_pass6] Atharvaveda Parisistas (Naksatrakalpa, Paris. 1) avparis_1,10.9
+- `GRIHA_PRAVESH_OLD-042` [new_evidence_pass6] Kausika-paddhati (Kesava) on Kausika Sutra kauśs_5,7{43}.16
+- `GRIHA_PRAVESH_OLD-043` [new_evidence_pass6] Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- `GRIHA_PRAVESH_OLD-044` [new_evidence_pass6] Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- `GRIHA_PRAVESH_OLD-045` [new_evidence_pass6] Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- `GRIHA_PRAVESH_OLD-046` [new_evidence_pass6] Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- `GRIHA_PRAVESH_OLD-047` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.14
+- `GRIHA_PRAVESH_OLD-048` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.15
+- `GRIHA_PRAVESH_OLD-049` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.11
+- `GRIHA_PRAVESH_OLD-050` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.6
+- `GRIHA_PRAVESH_OLD-051` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.7
+- `GRIHA_PRAVESH_OLD-052` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 vv.8-9
+- `GRIHA_PRAVESH_OLD-053` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.5
+- `GRIHA_PRAVESH_OLD-054` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.4
+- `GRIHA_PRAVESH_OLD-055` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.2
+- `GRIHA_PRAVESH_OLD-056` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.5
+- `GRIHA_PRAVESH_OLD-057` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.2
+- `GRIHA_PRAVESH_OLD-058` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.4
+- `GRIHA_PRAVESH_OLD-059` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- `GRIHA_PRAVESH_OLD-060` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- `GRIHA_PRAVESH_OLD-061` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.10
+- `GRIHA_PRAVESH_OLD-062` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.9
+- `GRIHA_PRAVESH_AFTER_TRAVEL-013` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32
+- `GRIHA_PRAVESH_AFTER_TRAVEL-014` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- `GRIHA_PRAVESH_AFTER_TRAVEL-015` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- `GRIHA_PRAVESH_AFTER_TRAVEL-016` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.19
+- `GRIHA_PRAVESH_AFTER_TRAVEL-017` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.19
+- `GRIHA_PRAVESH_AFTER_TRAVEL-018` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.20
+- `GRIHA_PRAVESH_AFTER_TRAVEL-019` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.20
+- `GRIHA_PRAVESH_AFTER_TRAVEL-020` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.29
+- `GRIHA_PRAVESH_AFTER_TRAVEL-021` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.33–34
+- `GRIHA_PRAVESH_AFTER_TRAVEL-022` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.39–40
+- `GRIHA_PRAVESH_AFTER_TRAVEL-023` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.43
+- `GRIHA_PRAVESH_AFTER_TRAVEL-024` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.15
+- `GRIHA_PRAVESH_AFTER_TRAVEL-025` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.11
+- `GRIHA_PRAVESH_AFTER_TRAVEL-026` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.12
+- `GRIHA_PRAVESH_AFTER_TRAVEL-027` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-028` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.2–3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-029` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.2–3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-030` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-031` [new_evidence_pass6] Muhurta Chintamani 13.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-032` [new_evidence_pass6] Muhurta Chintamani 13.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-033` [new_evidence_pass6] Muhurta Chintamani 13.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-034` [new_evidence_pass6] Muhurta Chintamani 13.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-035` [new_evidence_pass6] Muhurta Chintamani 13.3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-036` [new_evidence_pass6] Muhurta Chintamani 13.3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-037` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-038` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-039` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-040` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-041` [new_evidence_pass6] Muhurta Chintamani 13.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-042` [new_evidence_pass6] Muhurta Chintamani 13.5
+- `GRIHA_PRAVESH_AFTER_TRAVEL-043` [new_evidence_pass6] Muhurta Chintamani 13.7
+- `GRIHA_PRAVESH_AFTER_TRAVEL-044` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.12
+- `GRIHA_PRAVESH_AFTER_TRAVEL-045` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.12
+- `GRIHA_PRAVESH_AFTER_TRAVEL-046` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.12
+- `GRIHA_PRAVESH_AFTER_TRAVEL-047` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-048` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-049` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-050` [new_evidence_pass6] Yogayatra (Varahamihira) YY_16.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-051` [new_evidence_pass6] Brhat Samhita (Varahamihira) 97.16d
+- `GRIHA_PRAVESH_AFTER_TRAVEL-052` [new_evidence_pass6] Brhat Samhita (Varahamihira) 85.50, 85.55
+- `GRIHA_PRAVESH_AFTER_TRAVEL-053` [new_evidence_pass6] Tikanikayatra (Varahamihira) TY_9.23
+- `GRIHA_PRAVESH_AFTER_TRAVEL-054` [new_evidence_pass6] Bharadvaja Grhyasutra TITUS Adhyaya 27.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-055` [new_evidence_pass6] Gobhila Grhyasutra 2.8.21 (TITUS Paragraph 8)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-056` [new_evidence_pass6] Khadira Grhyasutra 2.3.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-057` [new_evidence_pass6] Apastamba Grhyasutra 15.12 (TITUS Khanda 15)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-058` [new_evidence_pass6] Hiranyakesi Grhyasutra TITUS Khanda 4.16 (prasna II)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-059` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-060` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.14
+- `GRIHA_PRAVESH_AFTER_TRAVEL-061` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.15
+- `GRIHA_PRAVESH_AFTER_TRAVEL-062` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.16
+- `GRIHA_PRAVESH_AFTER_TRAVEL-063` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.17
+- `GRIHA_PRAVESH_AFTER_TRAVEL-064` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.17
+- `GRIHA_PRAVESH_AFTER_TRAVEL-065` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.6
+- `GRIHA_PRAVESH_AFTER_TRAVEL-066` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 vv.8-9
+- `GRIHA_PRAVESH_AFTER_TRAVEL-067` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-068` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-069` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-070` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.176 v.3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-071` [new_evidence_pass6] Jyotirnibandha (Shivaraja) p.177 v.20
+- `GRIHA_PRAVESH_AFTER_TRAVEL-072` [new_evidence_pass6] Manusmrti Manu_2.132
+- `GRIHA_PRAVESH_AFTER_TRAVEL-073` [new_evidence_pass6] Manusmrti Manu_2.217
+- `GRIHA_PRAVESH_AFTER_TRAVEL-074` [new_evidence_pass6] Gautama Dharmasutra GautSt_6.2
+- `GRIHA_PRAVESH_AFTER_TRAVEL-075` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.3
+- `GRIHA_PRAVESH_AFTER_TRAVEL-076` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.2
+- `GRIHA_PRAVESH_AFTER_TRAVEL-077` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.2
+- `GRIHA_PRAVESH_AFTER_TRAVEL-078` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.4
+- `GRIHA_PRAVESH_AFTER_TRAVEL-079` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- `GRIHA_PRAVESH_AFTER_TRAVEL-080` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- `GRIHA_PRAVESH_AFTER_TRAVEL-081` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- `GRIHA_PRAVESH_AFTER_TRAVEL-082` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.10
+- `GRIHA_PRAVESH_AFTER_TRAVEL-083` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.14–15
+- `GRIHA_PRAVESH_AFTER_TRAVEL-084` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.12
+- `GRIHA_PRAVESH_AFTER_TRAVEL-085` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.12–13
+- `GRIHA_PRAVESH_AFTER_TRAVEL-086` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.16
+- `GRIHA_PRAVESH_AFTER_TRAVEL-087` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.9
+- `GRIHA_PRAVESH_AFTER_TRAVEL-088` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.23–24
+- `TRAVEL-092` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28
+- `TRAVEL-093` [new_evidence_pass6] Vishvakarma Prakasha (ch.10 Grihapravesha) 10.12
+- `TRAVEL-094` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.24
+
+610 blocker mappings (previous/new status) in blocker_resolution_pass6.*; 6 source-local P5 edges. No architecture edits. No commits.

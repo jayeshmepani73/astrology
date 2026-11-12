@@ -62,6 +62,6 @@ EV=[
  ('V40',GN,'masa','New-house entry is to be avoided altogether with the Sun in Aquarius and in Phalguna, Margashirsha, Kartika and Ashadha (v.9-10) — CONFLICTS with v.1 (Phalguna gives sons) and v.2 (Margashirsha/Ashadha middling).','VK1','10.9–10','नववेश्मप्रवेशं तु सर्वथा परिवर्जयेत'),
 ]
 EDGES=[
- (['V35'],['GRIHA_PRAVESH_AFTER_TRAVEL:factor:apavada'],'Same-day royal departure and entry','entry_rules_over_travel_rules_source_local','Vishvakarma-local; does not state which entry rules; travel factors not cancelled outside this case.'),
+ (['V35'],['V34','V33'],'Same-day royal departure and entry','entry_rules_over_travel_rules_source_local','Vishvakarma-local; does not state which entry rules; travel factors not cancelled outside this case.'),
  (['V2'],['V29'],'dvandva/sapurvika house','month_fault_waiver_source_local','Vishvakarma-local; does not waive stars, lagna or tithi.'),
 ]
