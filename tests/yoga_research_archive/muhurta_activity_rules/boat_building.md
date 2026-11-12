@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### BOAT_BUILDING-001
@@ -179,6 +179,10 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “गजाश्वरथनौकानां”
+
+- source_activity_pair_support: contextual_activity
+
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
 
 - execution_status: research_only_scope_compilation_required
 

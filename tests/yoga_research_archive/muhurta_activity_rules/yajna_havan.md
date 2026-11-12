@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### YAJNA_HAVAN-001
@@ -366,8 +366,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “उत्तरदिग्भागे शान्तिहोमं”
-
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,11 +2,11 @@
 
 Godh bharai is a modern regional label; identity with Vedic simanta must be a setting, not presumed.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SIMANTONNAYANA-001
@@ -50,7 +50,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-002@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -91,7 +91,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-003@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -132,7 +132,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-004@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -238,7 +238,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-008@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -279,7 +279,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-009@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -362,7 +362,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-012@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6b361d1a62bd",
@@ -407,7 +407,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -454,7 +454,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -499,7 +499,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -544,7 +544,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-013@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -587,7 +587,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-014@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -630,7 +630,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-015@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -673,7 +673,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-016@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -716,7 +716,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-017@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-1d1b348654f4",
@@ -759,7 +759,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-018@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-1d1b348654f4",
@@ -802,7 +802,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-019@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-635e6f947db5",
@@ -845,7 +845,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-020@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-635e6f947db5",
@@ -886,7 +886,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-021@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-361b7bd1703c",
@@ -929,7 +929,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-022@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-361b7bd1703c",
@@ -972,7 +972,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-023@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-f40c98e974d0",
@@ -1015,7 +1015,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-024@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-f40c98e974d0",
@@ -1058,7 +1058,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-025@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-f40c98e974d0",
@@ -1101,7 +1101,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-026@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-f40c98e974d0",
@@ -1144,7 +1144,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SIMANTONNAYANA-027@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-f40c98e974d0",
@@ -1193,7 +1193,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1242,7 +1242,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1291,7 +1291,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1340,7 +1340,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1389,7 +1389,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1438,7 +1438,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1485,7 +1485,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1532,7 +1532,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1579,7 +1579,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -1626,7 +1626,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -1675,7 +1675,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -1726,7 +1726,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1775,7 +1775,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1822,7 +1822,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-b7d487f0fe36",
@@ -1869,7 +1869,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0fd7d511ca3f",
@@ -1916,7 +1916,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0fd7d511ca3f",
@@ -1963,7 +1963,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0fd7d511ca3f",
@@ -2010,7 +2010,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-b0232d17483f",
@@ -2049,6 +2049,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-035@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2057,7 +2059,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2096,6 +2098,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-036@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2104,7 +2108,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2143,6 +2147,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-037@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2151,7 +2157,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2190,6 +2196,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-038@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2198,7 +2206,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2239,6 +2247,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “कुजजीवार्कवासरे”
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-039@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2247,7 +2257,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2286,6 +2296,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-040@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2294,7 +2306,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2333,6 +2345,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-041@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2341,7 +2355,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2380,6 +2394,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
+
 - supersedes: SIMANTONNAYANA-042@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2388,7 +2404,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2427,6 +2443,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
+
 - supersedes: SIMANTONNAYANA-043@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2435,7 +2453,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2474,6 +2492,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
+
 - supersedes: SIMANTONNAYANA-044@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2482,7 +2502,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2521,6 +2541,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
+
 - supersedes: SIMANTONNAYANA-045@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2529,7 +2551,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2576,7 +2598,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2615,6 +2637,8 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+
 - supersedes: SIMANTONNAYANA-047@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2623,7 +2647,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2666,7 +2690,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2709,7 +2733,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2752,7 +2776,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2797,7 +2821,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2840,7 +2864,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2885,7 +2909,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -2926,7 +2950,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-4e29bab629bc",
@@ -2969,7 +2993,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-4e29bab629bc",
@@ -3014,7 +3038,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -3057,7 +3081,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9487eb78f868",
@@ -3098,9 +3122,11 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “month ranks first in importance”
 
+- scan_image: sources/pass2/scan_checks/Raman_pdf63.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -3139,9 +3165,11 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- scan_image: sources/pass2/scan_checks/Raman_pdf62.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -3180,9 +3208,11 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- scan_image: sources/pass2/scan_checks/Raman_pdf62.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -3205,6 +3235,1306 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### SIMANTONNAYANA-055
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: simanta like pumsavana, in the first pregnancy, in the 6th or 8th month. CONFLICTS with AsvGS (4th), SGS (7th) — kept.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.15.2–3
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “prathamagarbhe māse ṣaṣṭhe 'ṣṭame vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Paraskara: simanta like pumsavana, in the first pregnancy, in the 6th or 8th month. CONFLICTS with AsvGS (4th), SGS (7th) — kept.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-056
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gobhila: simanta in the first pregnancy in the 4th, 6th or 8th month.
+
+- Citation: Gobhila Grhyasutra 2.7.1–2
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “caturthe māsi ṣaṣṭhe 'ṣṭame vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Gobhila: simanta in the first pregnancy in the 4th, 6th or 8th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-057
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Khadira: simanta in the 4th or 6th month.
+
+- Citation: Khadira Grhyasutra 2.2.24
+
+- Edition: TITUS typed e-text, Th. U. N. Singh ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm
+
+- [VQ] “athāsyāścaturthe māsi ṣaṣṭhe vā sīmantonnayanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-28ea5f1e5f41",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Khadira: simanta in the 4th or 6th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-058
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kausitaki: simanta in the 7th month of the first pregnancy.
+
+- Citation: Kausitaki Grhyasutra 1.14.1
+
+- Edition: TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
+
+- [VQ] “saptame māsi prathamagarbhe sīmantonnayanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-4496c16718ed",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Kausitaki: simanta in the 7th month of the first pregnancy.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-059
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka: simanta in the 3rd month of pregnancy (garbhamasa).
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_31,1a
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “tṛtīye garbhamāse sīmantaṃ kārayate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-8af43d16f78a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Kathaka: simanta in the 3rd month of pregnancy (garbhamasa).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-060
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka: on a puṇya day of the bright fortnight, or on a parvan.
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_31,2
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “śuddhapakṣasya puṇyāhe parvaṇi vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-8af43d16f78a",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Kathaka: on a puṇya day of the bright fortnight, or on a parvan.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-061
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: simanta in the 4th month of the first pregnancy.
+
+- Citation: Baudhayana Grhyasutra 1.10.1
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “prathamagarbhāyāścaturthe māsi sīmantonnayanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Baudhayana: simanta in the 4th month of the first pregnancy.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-062
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: simanta of the first-pregnant woman in the 4th month, waxing fortnight, puṇya nakshatra.
+
+- Citation: Bharadvaja Grhyasutra 1.21.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “prathamagarbhiṇyāścaturthe māsi sīmantaṃ kurvantyāpūryamāṇapakṣe puṇye nakṣatre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c2197d39f9c0",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Bharadvaja: simanta of the first-pregnant woman in the 4th month, waxing fortnight, puṇya nakshatra.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-063
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Hiranyakesin: (simanta) of the first pregnancy in the 4th month, waxing fortnight, puṇya nakshatra.
+
+- Citation: Hiranyakesi Grhyasutra 2.1.1.2
+
+- Edition: TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm
+
+- [VQ] “prathamagarbhāyāścaturthe māsyāpūryamāṇapakṣe puṇye nakṣatre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-140b1a274b1d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Hiranyakesin: (simanta) of the first pregnancy in the 4th month, waxing fortnight, puṇya nakshatra.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-064
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Agnivesya: simanta of first pregnancy in the 4th month, waxing fortnight, puṇya nakshatra.
+
+- Citation: Agnivesya Grhyasutra 2.1.2.2
+
+- Edition: TITUS typed e-text, L.A. Ravi Varma ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/agngs/agngs.htm
+
+- [VQ] “prathamagarbhāyāścaturthe māsyāpūryamāṇapakṣe puṇye nakṣatre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-14cc1f88fe98",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Agnivesya: simanta of first pregnancy in the 4th month, waxing fortnight, puṇya nakshatra.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-065
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jaiminiya: simanta in the 4th, 6th or 8th month, in the former (bright) fortnight under a puṇya nakshatra, or under Hasta or the Uttaras.
+
+- Citation: Jaiminiya Grhyasutra JaimGS_1.7
+
+- Edition: GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
+
+- [VQ] “sīmantonnayanaṃ caturthe māsi ṣaṣṭhe 'ṣṭame vā pūrvapakṣe puṇye nakṣatre hastottarābhirvā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-646144115ca3",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Jaiminiya: simanta in the 4th, 6th or 8th month, in the former (bright) fortnight under a puṇya nakshatra, or under Hasta or the Uttaras.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-066
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jaiminiya: simanta under a puṇya nakshatra or under Hasta / the Uttaras.
+
+- Citation: Jaiminiya Grhyasutra JaimGS_1.7
+
+- Edition: GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
+
+- [VQ] “puṇye nakṣatre hastottarābhirvā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-646144115ca3",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Jaiminiya: simanta under a puṇya nakshatra or under Hasta / the Uttaras.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-067
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vaikhanasa: simanta in the 8th month from garbhadhana; paksha and day as stated before (for pumsavana: shukla paksha, pure day, forenoon — VaiGS 1.3.11).
+
+- Citation: Vaikhanasa Grhyasutra 1.3.12
+
+- Edition: TITUS typed e-text, W. Caland ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
+
+- [VQ] “garbhādhānādyaṣṭame māsi sīmantonnayanaṃ kuryātpakṣo dinaṃ ca vyākhyātaṃ pūrvavad”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-46285e996ae9",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vaikhanasa: simanta in the 8th month from garbhadhana; paksha and day as stated before (for pumsavana: shukla paksha, pure day, forenoon — VaiGS 1.3.11).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-068
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vaikhanasa: by cross-reference (1.3.12 → 1.3.11), forenoon with shukla paksha and a pure day. Import of the forenoon clause through "pakṣo dinaṃ ca" is Interp.
+
+- Citation: Vaikhanasa Grhyasutra 1.3.11–12
+
+- Edition: TITUS typed e-text, W. Caland ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
+
+- [VQ] “śuklapakṣe śuddhe 'hani pūrvāhne”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-46285e996ae9",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vaikhanasa: by cross-reference (1.3.12 → 1.3.11), forenoon with shukla paksha and a pure day. Import of the forenoon clause through \"pakṣo dinaṃ ca\" is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-069
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Pumsavana in the 2nd/3rd month of a first pregnancy and simanta likewise; simanta in the 4th, 6th or 8th month, with the month-lord strong.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “caturthe māsi ṣaṣṭe vāpyaṣṭame vā tadīśvare”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Pumsavana in the 2nd/3rd month of a first pregnancy and simanta likewise; simanta in the 4th, 6th or 8th month, with the month-lord strong.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-070
+
+- Factor/status/class: `chandra_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] With Moon strength of the couple.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “daṃpatyoścandratārābalānvite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "With Moon strength of the couple.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-071
+
+- Factor/status/class: `tara_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] With tara strength of the couple.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “candratārābalānvite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "With tara strength of the couple.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-072
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On a non-rikta, non-parva day.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ariktāparvadivase”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "On a non-rikta, non-parva day.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-073
+
+- Factor/status/class: `vara` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On Tuesday, Thursday or Sunday (Mars, Jupiter, Sun days).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “kujajīvārkavāsare”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "On Tuesday, Thursday or Sunday (Mars, Jupiter, Sun days).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-074
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Excluding tikshna and mishra stars (classes not enumerated in this verse).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “tīkṣṇamiśrārkavarjyeṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Excluding tikshna and mishra stars (classes not enumerated in this verse).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-075
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Lagna in a masculine navamsha (reading "puṃbhāṃśe" Interp.).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “puṃbhāṃśerātrināyake”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Lagna in a masculine navamsha (reading \"puṃbhāṃśe\" Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-076
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] 8th pure from the couple's janma lagna; not the 8th as lagna; benefics in 5/9/kendras, malefics in 3/6/11; a strong malefic in 12/5/8 from lagna kills the pregnant woman or the fetus.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “krūragrahāṇāmekopi lagnādantyātmajāṣṭagaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "8th pure from the couple's janma lagna; not the 8th as lagna; benefics in 5/9/kendras, malefics in 3/6/11; a strong malefic in 12/5/8 from lagna kills the pregnant woman or the fetus.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-077
+
+- Factor/status/class: `dur_muhurta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (auspicious acts): weekday-forbidden muhurtas avoided in auspicious acts.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vāreṣu varjanīyāste muhūrtāḥ śubhakarmasu”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "General (auspicious acts): weekday-forbidden muhurtas avoided in auspicious acts.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-078
+
+- Factor/status/class: `bhadra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: Vishti not desired in mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “viṣyirneṣṭā tu maṅgale”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "General: Vishti not desired in mangala.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-079
+
+- Factor/status/class: `karana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: six karanas Bava…Vanija good (auspicious acts).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “bavādivaṇijāntāni śubhāni karaṇāni ṣaṭ”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "General: six karanas Bava…Vanija good (auspicious acts).",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-080
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts): Parigha first half etc.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "General (all acts): Parigha first half etc.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-081
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same Garuda general yoga-ghatika rule (all acts).
+
+- Citation: Garuda Purana 1,59.42–43
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “etai mṛtyuyutā hyeṣu sarvakarmāṇi varjayet”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-082
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Simanta is held in the 8th month only (pumsavana: first three months). CONFLICTS with Grhya 4/6/8 and others — unresolved.
+
+- Citation: Shighrabodha (with Hindi commentary) Pumsavana-simanta muhurta v.5, printed p.45 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “सीमन्ते त्वष्टमो मतः”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta is held in the 8th month only (pumsavana: first three months). CONFLICTS with Grhya 4/6/8 and others — unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-083
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Stars: Ardra-triad, two Bhadrapadas, Mrigashira, Revati, Shravana, Hasta, Mula-triad (all pumsavana rules apply to simanta per v.5).
+
+- Citation: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “आर्द्रात्रयं भाद्रयुग्मं मृगः पूषा श्रुतिः करः”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Stars: Ardra-triad, two Bhadrapadas, Mrigashira, Revati, Shravana, Hasta, Mula-triad (all pumsavana rules apply to simanta per v.5).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-084
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Weekdays Mars, Sun, Jupiter.
+
+- Citation: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “कुजार्केज्या वारा”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Weekdays Mars, Sun, Jupiter.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-085
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Any tithi except rikta.
+
+- Citation: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “रिक्तां विना तिथिः”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Any tithi except rikta.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-086
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Lagna other than movable (cara).
+
+- Citation: Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “चरवर्जितलग्नकम्”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Lagna other than movable (cara).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-yoga, karana, ayana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, sequence, time_of_day; absence is not permission.
+ayana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, sequence; absence is not permission.

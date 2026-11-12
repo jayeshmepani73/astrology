@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### SHAVING-001
@@ -60,6 +60,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

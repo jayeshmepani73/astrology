@@ -1,5 +1,5 @@
 {
-  "revision": "pass4",
+  "revision": "pass5",
   "cells": [
     {
       "activity": "sagai_vagdana",
@@ -33076,12 +33076,1891 @@
       "typed_witness_record_ids": [],
       "full_activity_collation_completed": false,
       "contextual_only_record_ids": []
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "baudhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-009",
+        "SAGAI_VAGDANA-010",
+        "SAGAI_VAGDANA-011",
+        "SAGAI_VAGDANA-012"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-009",
+        "SAGAI_VAGDANA-010",
+        "SAGAI_VAGDANA-011",
+        "SAGAI_VAGDANA-012"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "garudapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-024"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-024"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "kgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-008"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-008"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "mangs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-006"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-006"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "muhurta_prakasha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-041",
+        "SAGAI_VAGDANA-042",
+        "SAGAI_VAGDANA-043",
+        "SAGAI_VAGDANA-044",
+        "SAGAI_VAGDANA-045",
+        "SAGAI_VAGDANA-046"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "SAGAI_VAGDANA-041",
+        "SAGAI_VAGDANA-042",
+        "SAGAI_VAGDANA-043",
+        "SAGAI_VAGDANA-044",
+        "SAGAI_VAGDANA-045",
+        "SAGAI_VAGDANA-046"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-013",
+        "SAGAI_VAGDANA-014",
+        "SAGAI_VAGDANA-015",
+        "SAGAI_VAGDANA-016",
+        "SAGAI_VAGDANA-017",
+        "SAGAI_VAGDANA-018",
+        "SAGAI_VAGDANA-019",
+        "SAGAI_VAGDANA-020",
+        "SAGAI_VAGDANA-021",
+        "SAGAI_VAGDANA-022",
+        "SAGAI_VAGDANA-023"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-013",
+        "SAGAI_VAGDANA-014",
+        "SAGAI_VAGDANA-015",
+        "SAGAI_VAGDANA-016",
+        "SAGAI_VAGDANA-017",
+        "SAGAI_VAGDANA-018",
+        "SAGAI_VAGDANA-019",
+        "SAGAI_VAGDANA-020",
+        "SAGAI_VAGDANA-021",
+        "SAGAI_VAGDANA-022",
+        "SAGAI_VAGDANA-023"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "samskara_ratnamala_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-025",
+        "SAGAI_VAGDANA-026",
+        "SAGAI_VAGDANA-027",
+        "SAGAI_VAGDANA-028",
+        "SAGAI_VAGDANA-029",
+        "SAGAI_VAGDANA-030",
+        "SAGAI_VAGDANA-031",
+        "SAGAI_VAGDANA-032",
+        "SAGAI_VAGDANA-033",
+        "SAGAI_VAGDANA-034",
+        "SAGAI_VAGDANA-035",
+        "SAGAI_VAGDANA-036",
+        "SAGAI_VAGDANA-037",
+        "SAGAI_VAGDANA-038",
+        "SAGAI_VAGDANA-039",
+        "SAGAI_VAGDANA-040"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "SAGAI_VAGDANA-025",
+        "SAGAI_VAGDANA-026",
+        "SAGAI_VAGDANA-027",
+        "SAGAI_VAGDANA-028",
+        "SAGAI_VAGDANA-029",
+        "SAGAI_VAGDANA-030",
+        "SAGAI_VAGDANA-031",
+        "SAGAI_VAGDANA-032",
+        "SAGAI_VAGDANA-033",
+        "SAGAI_VAGDANA-034",
+        "SAGAI_VAGDANA-035",
+        "SAGAI_VAGDANA-036",
+        "SAGAI_VAGDANA-037",
+        "SAGAI_VAGDANA-038",
+        "SAGAI_VAGDANA-039",
+        "SAGAI_VAGDANA-040"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "vgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-007"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-007"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "agnipurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-153",
+        "VIVAH-154",
+        "VIVAH-155",
+        "VIVAH-156",
+        "VIVAH-157",
+        "VIVAH-158",
+        "VIVAH-159",
+        "VIVAH-160",
+        "VIVAH-161",
+        "VIVAH-162",
+        "VIVAH-163",
+        "VIVAH-164",
+        "VIVAH-165",
+        "VIVAH-166",
+        "VIVAH-167",
+        "VIVAH-168",
+        "VIVAH-169",
+        "VIVAH-170",
+        "VIVAH-171",
+        "VIVAH-172",
+        "VIVAH-173",
+        "VIVAH-174",
+        "VIVAH-175"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-153",
+        "VIVAH-154",
+        "VIVAH-155",
+        "VIVAH-156",
+        "VIVAH-157",
+        "VIVAH-158",
+        "VIVAH-159",
+        "VIVAH-160",
+        "VIVAH-161",
+        "VIVAH-162",
+        "VIVAH-163",
+        "VIVAH-164",
+        "VIVAH-165",
+        "VIVAH-166",
+        "VIVAH-167",
+        "VIVAH-168",
+        "VIVAH-169",
+        "VIVAH-170",
+        "VIVAH-171",
+        "VIVAH-172",
+        "VIVAH-173",
+        "VIVAH-174",
+        "VIVAH-175"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "apgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-098",
+        "VIVAH-099",
+        "VIVAH-100",
+        "VIVAH-101"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-098",
+        "VIVAH-099",
+        "VIVAH-100",
+        "VIVAH-101"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "avs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-179"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-179"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "baudhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-103",
+        "VIVAH-104",
+        "VIVAH-105",
+        "VIVAH-106"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-103",
+        "VIVAH-104",
+        "VIVAH-105",
+        "VIVAH-106"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "baudhgss_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-109",
+        "VIVAH-110"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-109",
+        "VIVAH-110"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-107",
+        "VIVAH-108"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-107",
+        "VIVAH-108"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "garudapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-176",
+        "VIVAH-177"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-176",
+        "VIVAH-177"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "gobhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-096",
+        "VIVAH-097"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-096",
+        "VIVAH-097"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "kaugs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-095"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-095"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "kgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-088",
+        "VIVAH-089"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-088",
+        "VIVAH-089"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "kumarasambhava_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-183",
+        "VIVAH-184"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-183",
+        "VIVAH-184"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "mangs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-086"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-086"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "mbh_bori_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-182"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-182"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "muhurta_prakasha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-185"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "VIVAH-185"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "vivah",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-112",
+        "VIVAH-113",
+        "VIVAH-114",
+        "VIVAH-115",
+        "VIVAH-117",
+        "VIVAH-118",
+        "VIVAH-119",
+        "VIVAH-120",
+        "VIVAH-121",
+        "VIVAH-122",
+        "VIVAH-123",
+        "VIVAH-124",
+        "VIVAH-125",
+        "VIVAH-126",
+        "VIVAH-127",
+        "VIVAH-128",
+        "VIVAH-129",
+        "VIVAH-130",
+        "VIVAH-131",
+        "VIVAH-132",
+        "VIVAH-133",
+        "VIVAH-134",
+        "VIVAH-135",
+        "VIVAH-136",
+        "VIVAH-137",
+        "VIVAH-138",
+        "VIVAH-139",
+        "VIVAH-140",
+        "VIVAH-141",
+        "VIVAH-142",
+        "VIVAH-143",
+        "VIVAH-144",
+        "VIVAH-145",
+        "VIVAH-146",
+        "VIVAH-147",
+        "VIVAH-148",
+        "VIVAH-149",
+        "VIVAH-150",
+        "VIVAH-151",
+        "VIVAH-152"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-112",
+        "VIVAH-113",
+        "VIVAH-114",
+        "VIVAH-115",
+        "VIVAH-117",
+        "VIVAH-118",
+        "VIVAH-119",
+        "VIVAH-120",
+        "VIVAH-121",
+        "VIVAH-122",
+        "VIVAH-123",
+        "VIVAH-124",
+        "VIVAH-125",
+        "VIVAH-126",
+        "VIVAH-127",
+        "VIVAH-128",
+        "VIVAH-129",
+        "VIVAH-130",
+        "VIVAH-131",
+        "VIVAH-132",
+        "VIVAH-133",
+        "VIVAH-134",
+        "VIVAH-135",
+        "VIVAH-136",
+        "VIVAH-137",
+        "VIVAH-138",
+        "VIVAH-139",
+        "VIVAH-140",
+        "VIVAH-141",
+        "VIVAH-142",
+        "VIVAH-143",
+        "VIVAH-144",
+        "VIVAH-145",
+        "VIVAH-146",
+        "VIVAH-147",
+        "VIVAH-148",
+        "VIVAH-149",
+        "VIVAH-150",
+        "VIVAH-151",
+        "VIVAH-152"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-090",
+        "VIVAH-091",
+        "VIVAH-092"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-090",
+        "VIVAH-091",
+        "VIVAH-092"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "ramayana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-180",
+        "VIVAH-181"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-180",
+        "VIVAH-181"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "rv_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-178"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-178"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "sgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-093",
+        "VIVAH-094",
+        "VIVAH-111"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-093",
+        "VIVAH-094",
+        "VIVAH-111"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "vgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-087",
+        "VIVAH-102"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-087",
+        "VIVAH-102"
+      ]
+    },
+    {
+      "activity": "vivah",
+      "witness": "vivahapatala_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-049",
+        "VIVAH-050",
+        "VIVAH-051",
+        "VIVAH-052",
+        "VIVAH-053",
+        "VIVAH-054",
+        "VIVAH-055",
+        "VIVAH-056",
+        "VIVAH-057",
+        "VIVAH-058",
+        "VIVAH-059",
+        "VIVAH-060",
+        "VIVAH-061",
+        "VIVAH-062",
+        "VIVAH-063",
+        "VIVAH-064",
+        "VIVAH-065",
+        "VIVAH-066",
+        "VIVAH-067",
+        "VIVAH-068",
+        "VIVAH-069",
+        "VIVAH-070",
+        "VIVAH-071",
+        "VIVAH-072",
+        "VIVAH-073",
+        "VIVAH-074",
+        "VIVAH-075",
+        "VIVAH-076",
+        "VIVAH-077",
+        "VIVAH-078",
+        "VIVAH-079",
+        "VIVAH-080",
+        "VIVAH-081",
+        "VIVAH-082",
+        "VIVAH-083",
+        "VIVAH-084",
+        "VIVAH-085"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VIVAH-049",
+        "VIVAH-050",
+        "VIVAH-051",
+        "VIVAH-052",
+        "VIVAH-053",
+        "VIVAH-054",
+        "VIVAH-055",
+        "VIVAH-056",
+        "VIVAH-057",
+        "VIVAH-058",
+        "VIVAH-059",
+        "VIVAH-060",
+        "VIVAH-061",
+        "VIVAH-062",
+        "VIVAH-063",
+        "VIVAH-064",
+        "VIVAH-065",
+        "VIVAH-066",
+        "VIVAH-067",
+        "VIVAH-068",
+        "VIVAH-069",
+        "VIVAH-070",
+        "VIVAH-071",
+        "VIVAH-072",
+        "VIVAH-073",
+        "VIVAH-074",
+        "VIVAH-075",
+        "VIVAH-076",
+        "VIVAH-077",
+        "VIVAH-078",
+        "VIVAH-079",
+        "VIVAH-080",
+        "VIVAH-081",
+        "VIVAH-082",
+        "VIVAH-083",
+        "VIVAH-084",
+        "VIVAH-085"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "aggs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-064"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-064"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "baudhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-061"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-061"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-062"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-062"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "garudapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-081"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-081"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "gobhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-056"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-056"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "hgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-063"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-063"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "jaimgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-065",
+        "SIMANTONNAYANA-066"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-065",
+        "SIMANTONNAYANA-066"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "kaugs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-058"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-058"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "kgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-059",
+        "SIMANTONNAYANA-060"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-059",
+        "SIMANTONNAYANA-060"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "khgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-057"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-057"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-069",
+        "SIMANTONNAYANA-070",
+        "SIMANTONNAYANA-071",
+        "SIMANTONNAYANA-072",
+        "SIMANTONNAYANA-073",
+        "SIMANTONNAYANA-074",
+        "SIMANTONNAYANA-075",
+        "SIMANTONNAYANA-076",
+        "SIMANTONNAYANA-077",
+        "SIMANTONNAYANA-078",
+        "SIMANTONNAYANA-079",
+        "SIMANTONNAYANA-080"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-069",
+        "SIMANTONNAYANA-070",
+        "SIMANTONNAYANA-071",
+        "SIMANTONNAYANA-072",
+        "SIMANTONNAYANA-073",
+        "SIMANTONNAYANA-074",
+        "SIMANTONNAYANA-075",
+        "SIMANTONNAYANA-076",
+        "SIMANTONNAYANA-077",
+        "SIMANTONNAYANA-078",
+        "SIMANTONNAYANA-079",
+        "SIMANTONNAYANA-080"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-055"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-055"
+      ]
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "shighrabodha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-082",
+        "SIMANTONNAYANA-083",
+        "SIMANTONNAYANA-084",
+        "SIMANTONNAYANA-085",
+        "SIMANTONNAYANA-086"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "SIMANTONNAYANA-082",
+        "SIMANTONNAYANA-083",
+        "SIMANTONNAYANA-084",
+        "SIMANTONNAYANA-085",
+        "SIMANTONNAYANA-086"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "vaigs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-067",
+        "SIMANTONNAYANA-068"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SIMANTONNAYANA-067",
+        "SIMANTONNAYANA-068"
+      ]
+    },
+    {
+      "activity": "pumsavana",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PUMSAVANA-031"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PUMSAVANA-031"
+      ]
+    },
+    {
+      "activity": "pumsavana",
+      "witness": "sgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PUMSAVANA-030"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PUMSAVANA-030"
+      ]
+    },
+    {
+      "activity": "pumsavana",
+      "witness": "vaigs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PUMSAVANA-032"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PUMSAVANA-032"
+      ]
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "CHHATHI_SHASHTHI_PUJA-020"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "CHHATHI_SHASHTHI_PUJA-020"
+      ]
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "witness": "samskara_ganapati_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "CHHATHI_SHASHTHI_PUJA-021",
+        "CHHATHI_SHASHTHI_PUJA-022",
+        "CHHATHI_SHASHTHI_PUJA-023",
+        "CHHATHI_SHASHTHI_PUJA-024",
+        "CHHATHI_SHASHTHI_PUJA-025",
+        "CHHATHI_SHASHTHI_PUJA-026",
+        "CHHATHI_SHASHTHI_PUJA-027",
+        "CHHATHI_SHASHTHI_PUJA-028",
+        "CHHATHI_SHASHTHI_PUJA-029",
+        "CHHATHI_SHASHTHI_PUJA-030",
+        "CHHATHI_SHASHTHI_PUJA-031",
+        "CHHATHI_SHASHTHI_PUJA-032",
+        "CHHATHI_SHASHTHI_PUJA-033"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "CHHATHI_SHASHTHI_PUJA-021",
+        "CHHATHI_SHASHTHI_PUJA-022",
+        "CHHATHI_SHASHTHI_PUJA-023",
+        "CHHATHI_SHASHTHI_PUJA-024",
+        "CHHATHI_SHASHTHI_PUJA-025",
+        "CHHATHI_SHASHTHI_PUJA-026",
+        "CHHATHI_SHASHTHI_PUJA-027",
+        "CHHATHI_SHASHTHI_PUJA-028",
+        "CHHATHI_SHASHTHI_PUJA-029",
+        "CHHATHI_SHASHTHI_PUJA-030",
+        "CHHATHI_SHASHTHI_PUJA-031",
+        "CHHATHI_SHASHTHI_PUJA-032",
+        "CHHATHI_SHASHTHI_PUJA-033"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "namkarana",
+      "witness": "jaimgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "NAMKARANA-026"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "NAMKARANA-026"
+      ]
+    },
+    {
+      "activity": "annaprashana",
+      "witness": "kgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "ANNAPRASHANA-035"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "ANNAPRASHANA-035"
+      ]
+    },
+    {
+      "activity": "annaprashana",
+      "witness": "vaigs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "ANNAPRASHANA-036"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "ANNAPRASHANA-036"
+      ]
+    },
+    {
+      "activity": "mundan_chudakarana",
+      "witness": "mangs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "MUNDAN_CHUDAKARANA-038"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "MUNDAN_CHUDAKARANA-038"
+      ]
+    },
+    {
+      "activity": "mundan_chudakarana",
+      "witness": "vaigs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "MUNDAN_CHUDAKARANA-037"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "MUNDAN_CHUDAKARANA-037"
+      ]
+    },
+    {
+      "activity": "mundan_chudakarana",
+      "witness": "vgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "MUNDAN_CHUDAKARANA-039"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "MUNDAN_CHUDAKARANA-039"
+      ]
+    },
+    {
+      "activity": "samavartana",
+      "witness": "hgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAMAVARTANA-012"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAMAVARTANA-012"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "agnipurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-067",
+        "GRIHA_PRAVESH_NEW-068",
+        "GRIHA_PRAVESH_NEW-069",
+        "GRIHA_PRAVESH_NEW-070"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-067",
+        "GRIHA_PRAVESH_NEW-068",
+        "GRIHA_PRAVESH_NEW-069",
+        "GRIHA_PRAVESH_NEW-070"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "asvgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-045"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-045"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-040",
+        "GRIHA_PRAVESH_NEW-041"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-040",
+        "GRIHA_PRAVESH_NEW-041"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "brhadyatra_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-039"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-039"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "garudapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-071"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-071"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "kaugs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-044"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-044"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "mangs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-047"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-047"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "muhurta_prakasha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-072"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-072"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-048",
+        "GRIHA_PRAVESH_NEW-049",
+        "GRIHA_PRAVESH_NEW-050",
+        "GRIHA_PRAVESH_NEW-051",
+        "GRIHA_PRAVESH_NEW-052",
+        "GRIHA_PRAVESH_NEW-053",
+        "GRIHA_PRAVESH_NEW-054",
+        "GRIHA_PRAVESH_NEW-055",
+        "GRIHA_PRAVESH_NEW-056",
+        "GRIHA_PRAVESH_NEW-057",
+        "GRIHA_PRAVESH_NEW-058",
+        "GRIHA_PRAVESH_NEW-059",
+        "GRIHA_PRAVESH_NEW-060",
+        "GRIHA_PRAVESH_NEW-061",
+        "GRIHA_PRAVESH_NEW-062",
+        "GRIHA_PRAVESH_NEW-063",
+        "GRIHA_PRAVESH_NEW-064",
+        "GRIHA_PRAVESH_NEW-065",
+        "GRIHA_PRAVESH_NEW-066"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-048",
+        "GRIHA_PRAVESH_NEW-049",
+        "GRIHA_PRAVESH_NEW-050",
+        "GRIHA_PRAVESH_NEW-051",
+        "GRIHA_PRAVESH_NEW-052",
+        "GRIHA_PRAVESH_NEW-053",
+        "GRIHA_PRAVESH_NEW-054",
+        "GRIHA_PRAVESH_NEW-055",
+        "GRIHA_PRAVESH_NEW-056",
+        "GRIHA_PRAVESH_NEW-057",
+        "GRIHA_PRAVESH_NEW-058",
+        "GRIHA_PRAVESH_NEW-059",
+        "GRIHA_PRAVESH_NEW-060",
+        "GRIHA_PRAVESH_NEW-061",
+        "GRIHA_PRAVESH_NEW-062",
+        "GRIHA_PRAVESH_NEW-063",
+        "GRIHA_PRAVESH_NEW-064",
+        "GRIHA_PRAVESH_NEW-065",
+        "GRIHA_PRAVESH_NEW-066"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-046"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-046"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "sgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-042",
+        "GRIHA_PRAVESH_NEW-043"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_NEW-042",
+        "GRIHA_PRAVESH_NEW-043"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "shighrabodha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-073",
+        "GRIHA_PRAVESH_NEW-074",
+        "GRIHA_PRAVESH_NEW-075",
+        "GRIHA_PRAVESH_NEW-076",
+        "GRIHA_PRAVESH_NEW-077",
+        "GRIHA_PRAVESH_NEW-078",
+        "GRIHA_PRAVESH_NEW-079"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-073",
+        "GRIHA_PRAVESH_NEW-074",
+        "GRIHA_PRAVESH_NEW-075",
+        "GRIHA_PRAVESH_NEW-076",
+        "GRIHA_PRAVESH_NEW-077",
+        "GRIHA_PRAVESH_NEW-078",
+        "GRIHA_PRAVESH_NEW-079"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "witness": "muhurta_prakasha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_OLD-012"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_OLD-012"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_OLD-009",
+        "GRIHA_PRAVESH_OLD-010",
+        "GRIHA_PRAVESH_OLD-011"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_OLD-009",
+        "GRIHA_PRAVESH_OLD-010",
+        "GRIHA_PRAVESH_OLD-011"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "asvgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-010"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-010"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "brhadyatra_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-005"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-005"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "kaugs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-007"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-007"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-011",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-012"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-011",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-012"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-008"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-008"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "sgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-006"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-006"
+      ]
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "vgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-009"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-009"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "agnipurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-023",
+        "BHOOMI_PUJAN_SHILANYAS-024",
+        "BHOOMI_PUJAN_SHILANYAS-025"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-023",
+        "BHOOMI_PUJAN_SHILANYAS-024",
+        "BHOOMI_PUJAN_SHILANYAS-025"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-017"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-017"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "gobhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-020"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-020"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "hgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-018"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-018"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-021",
+        "BHOOMI_PUJAN_SHILANYAS-022"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-021",
+        "BHOOMI_PUJAN_SHILANYAS-022"
+      ]
+    },
+    {
+      "activity": "bhoomi_pujan_shilanyas",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-019"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BHOOMI_PUJAN_SHILANYAS-019"
+      ]
+    },
+    {
+      "activity": "vastu_shanti",
+      "witness": "jaimgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VASTU_SHANTI-008"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VASTU_SHANTI-008"
+      ]
+    },
+    {
+      "activity": "vehicle_purchase",
+      "witness": "bhgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VEHICLE_PURCHASE-005"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "VEHICLE_PURCHASE-005"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "agnipurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-081",
+        "TRAVEL-082",
+        "TRAVEL-083"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-081",
+        "TRAVEL-082",
+        "TRAVEL-083"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "asvgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-057"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-057"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "brhadyatra_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-029",
+        "TRAVEL-030",
+        "TRAVEL-031",
+        "TRAVEL-032",
+        "TRAVEL-033",
+        "TRAVEL-034",
+        "TRAVEL-035",
+        "TRAVEL-036",
+        "TRAVEL-037",
+        "TRAVEL-038",
+        "TRAVEL-039",
+        "TRAVEL-040",
+        "TRAVEL-041",
+        "TRAVEL-042",
+        "TRAVEL-043",
+        "TRAVEL-044",
+        "TRAVEL-045",
+        "TRAVEL-046",
+        "TRAVEL-047",
+        "TRAVEL-048",
+        "TRAVEL-049",
+        "TRAVEL-050",
+        "TRAVEL-051",
+        "TRAVEL-052",
+        "TRAVEL-053",
+        "TRAVEL-054",
+        "TRAVEL-055"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-029",
+        "TRAVEL-030",
+        "TRAVEL-031",
+        "TRAVEL-032",
+        "TRAVEL-033",
+        "TRAVEL-034",
+        "TRAVEL-035",
+        "TRAVEL-036",
+        "TRAVEL-037",
+        "TRAVEL-038",
+        "TRAVEL-039",
+        "TRAVEL-040",
+        "TRAVEL-041",
+        "TRAVEL-042",
+        "TRAVEL-043",
+        "TRAVEL-044",
+        "TRAVEL-045",
+        "TRAVEL-046",
+        "TRAVEL-047",
+        "TRAVEL-048",
+        "TRAVEL-049",
+        "TRAVEL-050",
+        "TRAVEL-051",
+        "TRAVEL-052",
+        "TRAVEL-053",
+        "TRAVEL-054",
+        "TRAVEL-055"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "garudapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-085",
+        "TRAVEL-086",
+        "TRAVEL-087",
+        "TRAVEL-088"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-085",
+        "TRAVEL-086",
+        "TRAVEL-087",
+        "TRAVEL-088"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "muhurta_prakasha_scan",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-091"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [
+        "TRAVEL-091"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "travel",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-058",
+        "TRAVEL-059",
+        "TRAVEL-060",
+        "TRAVEL-061",
+        "TRAVEL-062",
+        "TRAVEL-063",
+        "TRAVEL-064",
+        "TRAVEL-065",
+        "TRAVEL-066",
+        "TRAVEL-067",
+        "TRAVEL-068",
+        "TRAVEL-069",
+        "TRAVEL-070",
+        "TRAVEL-071",
+        "TRAVEL-072",
+        "TRAVEL-073",
+        "TRAVEL-074",
+        "TRAVEL-075",
+        "TRAVEL-076",
+        "TRAVEL-077",
+        "TRAVEL-078",
+        "TRAVEL-079",
+        "TRAVEL-080"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-058",
+        "TRAVEL-059",
+        "TRAVEL-060",
+        "TRAVEL-061",
+        "TRAVEL-062",
+        "TRAVEL-063",
+        "TRAVEL-064",
+        "TRAVEL-065",
+        "TRAVEL-066",
+        "TRAVEL-067",
+        "TRAVEL-068",
+        "TRAVEL-069",
+        "TRAVEL-070",
+        "TRAVEL-071",
+        "TRAVEL-072",
+        "TRAVEL-073",
+        "TRAVEL-074",
+        "TRAVEL-075",
+        "TRAVEL-076",
+        "TRAVEL-077",
+        "TRAVEL-078",
+        "TRAVEL-079",
+        "TRAVEL-080"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "ramayana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-089",
+        "TRAVEL-090"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-089",
+        "TRAVEL-090"
+      ]
+    },
+    {
+      "activity": "travel",
+      "witness": "sgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-056"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "TRAVEL-056"
+      ]
+    },
+    {
+      "activity": "idol_pratishtha",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "IDOL_PRATISHTHA-055"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "IDOL_PRATISHTHA-055"
+      ]
+    },
+    {
+      "activity": "ploughing",
+      "witness": "asvgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PLOUGHING-006"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PLOUGHING-006"
+      ]
+    },
+    {
+      "activity": "ploughing",
+      "witness": "kaugs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PLOUGHING-008"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PLOUGHING-008"
+      ]
+    },
+    {
+      "activity": "ploughing",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "PLOUGHING-007"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "PLOUGHING-007"
+      ]
+    },
+    {
+      "activity": "bride_entry",
+      "witness": "kgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BRIDE_ENTRY-010"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BRIDE_ENTRY-010"
+      ]
+    },
+    {
+      "activity": "bride_entry",
+      "witness": "mangs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BRIDE_ENTRY-006",
+        "BRIDE_ENTRY-007",
+        "BRIDE_ENTRY-011"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BRIDE_ENTRY-006",
+        "BRIDE_ENTRY-007",
+        "BRIDE_ENTRY-011"
+      ]
+    },
+    {
+      "activity": "bride_entry",
+      "witness": "mbh_bori_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BRIDE_ENTRY-013"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BRIDE_ENTRY-013"
+      ]
+    },
+    {
+      "activity": "bride_entry",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BRIDE_ENTRY-012"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BRIDE_ENTRY-012"
+      ]
+    },
+    {
+      "activity": "bride_entry",
+      "witness": "vgs_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "BRIDE_ENTRY-008",
+        "BRIDE_ENTRY-009"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "BRIDE_ENTRY-008",
+        "BRIDE_ENTRY-009"
+      ]
+    },
+    {
+      "activity": "dviragamana",
+      "witness": "naradapurana_gretil",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "DVIRAGAMANA-007"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "DVIRAGAMANA-007"
+      ]
+    },
+    {
+      "activity": "upakarma",
+      "witness": "pgs_titus",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "UPAKARMA-036"
+      ],
+      "added_revision": "pass5",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "UPAKARMA-036"
+      ]
     }
   ],
   "expected_cells": 354,
   "full_collation_completed": false,
-  "verified_work_activity_cells": 87,
-  "scan_supported_work_activity_cells": 56,
+  "verified_work_activity_cells": 190,
+  "scan_supported_work_activity_cells": 65,
   "baseline_selected_passage_cells": 15,
   "counting_note": "354 fixed work/activity cells, not354 editions. Selected-passage coverage only. Quoted Narada in Nirnayasindhu does not count as direct Narada."
 }

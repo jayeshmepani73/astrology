@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### MUNDAN_CHUDAKARANA-001
@@ -852,6 +852,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [TRANSCRIBED] “चौले चौपनये”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1030,6 +1032,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1050,6 +1054,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1072,6 +1078,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1092,6 +1100,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1114,6 +1124,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1135,6 +1147,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1155,6 +1169,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1180,6 +1196,69 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - [TRANSCRIBED] “शुभदं जन्मनक्षत्र”
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MUNDAN_CHUDAKARANA-037
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vaikhanasa: chaula in the 1st or 3rd year, uttarayana, waxing fortnight, under a masculine-named (star).
+
+- Citation: Vaikhanasa Grhyasutra 1.3.23
+
+- Edition: TITUS typed e-text, W. Caland ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
+
+- [VQ] “cauḍakamuttarāyaṇe pakṣa āpūryamāṇe puṃnāmny”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MUNDAN_CHUDAKARANA-038
+
+- Factor/status/class: `tithi` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava (chaula context): udagayana, bright fortnight, puṇya nakshatra, except the 9th (tithi?) — "anyatra navābhyām" read by Interp. as excluding ninth tithis; cf. VGrs_3.13 navamīvarjam.
+
+- Citation: Manava Grhyasutra ManGS_1,21.1
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “udagayane jyautsne puṇye nakṣatre 'nyatra navābhyām”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MUNDAN_CHUDAKARANA-039
+
+- Factor/status/class: `tithi` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varaha: child rites (kumarakarmani) in shukla, udagayana, puṇya nakshatra, avoiding the 9th tithi.
+
+- Citation: Varaha Grhyasutra VGrs_3.13
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “kumārakarmāṇi śukla udagayane puṇye nakṣatre navamīvarjam”
 
 - execution_status: research_only_scope_compilation_required
 

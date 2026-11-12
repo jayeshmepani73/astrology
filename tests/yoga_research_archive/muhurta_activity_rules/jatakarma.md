@@ -2,7 +2,7 @@
 
 Event-triggered birth rite is not an elective birth-delivery or Caesarean timing rule.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### JATAKARMA-001
@@ -415,6 +415,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -439,6 +441,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
 - [TRANSCRIBED] “पितृपूजनपूर्वकम्”
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

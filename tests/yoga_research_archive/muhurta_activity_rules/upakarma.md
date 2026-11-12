@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### UPAKARMA-001
@@ -734,6 +734,27 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/Kalaprakashika
 
 - [TRANSCRIBED] “does not terminate before dawn”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### UPAKARMA-036
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: upakarma when herbs appear, under Shravana on the Shravana full moon, or on the 5th of Shravana under Hasta.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 2.10.2
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “oṣadhīnāṃ prādurbhāve śravaṇena śrāvaṇyāṃ paurṇamāsyāṃ”
 
 - execution_status: research_only_scope_compilation_required
 

@@ -1,3 +1,122 @@
+# Muhurta activity corpus — pass5
+
+2026-11-12 07:50 IST
+
+Targeted research, not a complete classifier. All 1228 pass4 IDs retained unchanged; 375 new records; architecture untouched; no commits.
+
+## Current counts
+
+```json
+
+{
+  "activities": 59,
+  "activity_records": 1603,
+  "pass4_baseline_records": 1228,
+  "existing_ids_retained": 1228,
+  "new_evidence_records_pass5": 375,
+  "new_status_counts": {
+    "P": 322,
+    "W": 2,
+    "T": 51
+  },
+  "changed_existing_records": 0,
+  "precedence_edges_pass5": 17,
+  "source_activity_cells": 190,
+  "scan_supported_source_activity_cells": 65,
+  "full_activity_certificates": 0
+}
+
+```
+
+## Pass5 blocker deltas (research items)
+
+|Activity|not found p4→p5|partial p4→p5|nf→partial (general-only)|
+|---|---|---|---|
+|sagai_vagdana|42→26|7→23|16 (4)|
+|simantonnayana|32→27|62→67|5 (4)|
+|chhathi_shashthi_puja|39→35|16→20|4 (1)|
+|griha_pravesh_new|31→21|48→58|10 (4)|
+|griha_pravesh_old|43→39|8→12|4 (4)|
+|griha_pravesh_after_travel|44→40|6→10|4 (1)|
+|vivah|30→15|45→60|15 (1)|
+|travel|39→21|34→52|18 (0)|
+
+## Pass5 sources
+
+Grhya Sutras (GRETIL/TITUS, 17 witnesses), Vivahapatala, Brhadyatra, Narada Purana 1.56, Agni Purana, Garuda Purana, RV/AV/Ramayana/MBh/Kumarasambhava (narrative only), and page-image-checked Samskara Ganapati, Samskara Ratnamala, Muhurta Prakasha, Shighrabodha. See source_editions_pass5.md and text_checklist_pass5.md.
+
+## Pass5 deliverables
+
+[blocker_resolution_pass5.md](blocker_resolution_pass5.md), [precedence_pass5.json](precedence_pass5.json), [conflicts_pass5.md](conflicts_pass5.md), [application_scope_pass5.json](application_scope_pass5.json), [text_checklist_pass5.md](text_checklist_pass5.md), [PASS5_REPORT.md](PASS5_REPORT.md).
+
+## Master activity × factor matrix
+
+Evidence presence only: A=typed/scan; O=secondary/unverified; U=unindexed, not permission.
+
+|Activity|tithi|paksha|vara|nakshatra|tara_bala|chandra_bala|yoga|karana|lagna|lagna_shuddhi|masa|ayana|ritu|guru_shukra_asta|adhika_masa|kharmas|holashtak|pitru_paksha|chaturmas|panchaka|bhadra|hora|choghadiya|abhijit|rahu_kala|yamaganda|gulika|dur_muhurta|varjyam|dwi_tri_pushkara|ganda_moola|eclipses|other_doshas|apavada|regional|chandra_vasa|age|calendar_recording|deity|disha_shool|event_relative_day|procedure|ritual_direction|ritual_location|sequence|time_of_day|scope|
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+|sagai_vagdana|A|A|A|A|A|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|A|U|U|U|A|U|A|U|U|A|A|A|A|A|U|
+|vivah|A|A|A|A|A|A|A|A|A|A|A|A|A|A|U|U|U|U|A|A|A|U|U|A|U|U|U|A|A|A|A|A|A|A|A|U|A|U|A|U|U|A|U|A|A|A|A|
+|simantonnayana|A|A|A|A|A|A|A|A|A|A|A|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|A|U|A|A|
+|pumsavana|A|A|A|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|garbhadhana|A|U|A|A|U|A|A|U|A|A|A|U|U|A|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|A|A|U|
+|jatakarma|A|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|A|U|U|A|U|U|
+|chhathi_shashthi_puja|A|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|A|U|A|A|A|A|A|A|A|
+|namkarana|A|U|A|A|A|A|A|U|A|A|A|A|U|A|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|A|A|U|U|U|U|U|
+|nishkramana|U|U|A|A|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|
+|annaprashana|A|A|A|A|A|A|U|U|A|A|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|mundan_chudakarana|A|A|A|A|A|A|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|A|U|U|U|U|U|U|A|U|U|U|
+|karnavedha|U|U|A|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|A|U|
+|vidyarambha|A|U|U|A|A|U|U|U|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|A|U|U|U|U|U|
+|upanayana|A|A|A|A|A|A|U|U|U|A|A|A|A|A|U|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|U|U|A|A|A|U|A|U|U|U|U|U|U|A|U|A|U|
+|keshanta|U|A|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|A|U|U|U|U|U|U|A|U|U|U|
+|samavartana|A|U|A|A|A|A|U|U|U|U|U|A|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|
+|griha_pravesh_new|A|A|A|A|A|A|A|A|A|A|A|A|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|A|U|U|U|U|A|A|U|U|U|U|U|U|A|A|A|A|A|A|A|
+|griha_pravesh_old|U|U|U|A|U|A|A|U|U|U|A|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
+|griha_pravesh_after_travel|U|U|U|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|A|U|A|
+|bhoomi_pujan_shilanyas|A|A|U|A|U|U|U|U|U|A|A|U|U|U|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|A|A|A|U|U|
+|vastu_shanti|U|A|U|A|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|A|U|U|
+|property_purchase|A|U|A|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|vehicle_purchase|U|U|U|A|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
+|gold_jewellery_purchase|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|business_shop_opening|A|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|new_job|U|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|contracts|A|U|A|A|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|O|U|U|U|U|A|U|U|U|A|U|U|U|U|U|
+|travel|A|A|A|A|A|A|A|A|A|A|A|A|A|A|A|U|U|U|U|A|U|A|U|A|U|U|U|U|U|U|A|U|A|A|A|O|U|U|A|A|A|A|A|U|A|A|A|
+|surgery_medical|A|A|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|starting_medicine|U|U|A|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|sowing|U|U|A|A|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|harvest|A|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|well_digging|A|U|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|idol_pratishtha|A|A|A|A|A|A|U|U|A|A|A|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|A|A|A|U|U|
+|yajna_havan|A|U|U|A|A|U|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|A|U|A|U|A|U|
+|diksha|A|U|A|A|A|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|A|
+|loans|A|U|A|A|U|U|A|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|legal_matters|U|U|A|A|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|cradling|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|A|U|U|U|U|U|A|
+|upaveshana|A|U|U|A|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|
+|tree_planting|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|ploughing|A|U|A|A|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|grain_storage|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|
+|new_grain_eating|A|U|A|A|U|U|U|U|A|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|
+|new_clothes|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|jewellery_wearing|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|jewellery_manufacture|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|cattle_trade|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|debt_repayment|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|shaving|A|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|medicine_preparation|A|U|A|A|A|U|A|A|A|A|U|U|U|U|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|bath_after_illness|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|bride_entry|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|A|U|U|U|U|A|U|
+|dviragamana|U|U|A|A|U|U|U|U|A|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|royal_coronation|A|U|A|A|A|U|U|U|A|A|A|A|U|A|A|U|U|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|vedarambha|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|upakarma|A|U|U|A|U|U|U|U|U|U|A|U|U|A|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|A|A|A|A|U|U|U|U|U|A|A|U|U|A|U|U|
+|boat_building|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+|coin_minting|A|U|A|A|U|U|U|U|U|A|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
+
+## Earlier passes (pass4 corpus overview retained below verbatim)
+
 # Muhurta activity corpus — pass4
 
 2026-11-07 09:44 IST
@@ -548,3 +667,4 @@ No full activity certificates. Most of354 source/activity cells remain without a
 ## Rebuild / migration
 
 Use python3 finalize_pass4.py. Do not rerun older builders. changes.json → pass4.record_changes is the exact delta. Three newly split parents are non-executable; nested source-bundle links now occur. architecture/ was read only, no commits, no prohibited astrological code. Source quotations do not become MIT-licensed code.
+

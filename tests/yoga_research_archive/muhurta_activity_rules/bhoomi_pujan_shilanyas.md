@@ -2,7 +2,7 @@
 
 Earth worship, digging, foundation and full building start are distinct events; MC geharambha is direct for building commencement, not every modern bhoomi pujan.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### BHOOMI_PUJAN_SHILANYAS-001
@@ -194,6 +194,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [TRANSCRIBED] “गृहारंभप्रवेशनम्”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -234,6 +236,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf205.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -254,6 +258,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -276,6 +282,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -296,6 +304,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -318,11 +328,202 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf211.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: unverified_textual_reading
 
 
+### BHOOMI_PUJAN_SHILANYAS-017
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja salakarman (house building): waxing fortnight, puṇya nakshatra.
+
+- Citation: Bharadvaja Grhyasutra 2.3.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “śālāṃ kārayiṣyamāṇa āpūryamāṇapakṣe puṇye nakṣatre”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-018
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Hiranyakesin: one about to build a house — udagayana, waxing fortnight, under Rohini or the three Uttaras.
+
+- Citation: Hiranyakesi Grhyasutra 1.8.27.1
+
+- Edition: TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm
+
+- [VQ] “śālāṃ kārayiṣyannudagayana āpūryamāṇapakṣe rohiṇyāṃ triṣu cottareṣv”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-019
+
+- Factor/status/class: `tithi` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: build the house on a puṇya day (tithi/day class not specified).
+
+- Citation: Paraskara Grhyasutra (with Parisista) 3.4.2
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “puṇyāhe śālāṃ kārayet”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-020
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gobhila: door to the east for fame/strength, north for sons and cattle, south for all desires; not a west-facing door. Building orientation, not entry direction.
+
+- Citation: Gobhila Grhyasutra 4.7.15–18
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “na pratyagdvāraṃ kurvīta”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-021
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] House construction: Margashirsha, Phalguna, Vaishakha, Magha, Shravana, Kartika give sons, health and wealth.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.558–559
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “māsāḥ syurgṛhanirmāṇe putrārogyadhanapradāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-022
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Peg (shanku) placed under soft, fixed and swift stars, avoiding rikta and amavasya, excluding Sun/Mars days and movable (cara) lagnas (compound "vyarkāracaralagneṣu" read with vi- applying to all three: Interp.), with 8th pure.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.577–578
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “mṛdudhruvakṣiprabheṣu riktāmāvarjite dine”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-023
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] House (building) auspicious in months other than Chaitra, Jyeshtha, Bhadra, Ashvina, Pausha, Magha.
+
+- Citation: Agni Purana 121.37
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “māghaṃ caiva parityajya śeṣamāse gṛhaṃ śubhaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-024
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Griharambha stars: Ashvini, Rohini, Mula, three Uttaras, Mrigashira, Svati, Hasta, Anuradha.
+
+- Citation: Agni Purana 121.38
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “svātī hastānurādhā ca gṛhārambhe praśasyate”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BHOOMI_PUJAN_SHILANYAS-025
+
+- Factor/status/class: `adhika_masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid house work (gṛhakarma) when Jupiter is in Leo, in gurvaditya, in malimluca (intercalary month), and when Venus is child/old/set.
+
+- Citation: Agni Purana 121.39–40
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “siṃharāśigate jīve gurvāditye malimluce”
+
+- execution_status: research_only_scope_compilation_required
+
+
 ## Unindexed factors
 
-tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, time_of_day, scope; absence is not permission.
+vara, tara_bala, chandra_bala, yoga, karana, lagna, ayana, ritu, guru_shukra_asta, kharmas, holashtak, pitru_paksha, chaturmas, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, time_of_day, scope; absence is not permission.

@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### IDOL_PRATISHTHA-001
@@ -415,6 +415,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “देवतास्थापनं”
+
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -932,8 +934,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “द्रव्यसङ्ग्रहणं पूर्वं”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
-
 - execution_status: research_only_scope_compilation_required
 
 
@@ -954,8 +954,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “पश्चान्मण्डपनिर्माणं”
-
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
 
 - execution_status: research_only_scope_compilation_required
 
@@ -978,8 +976,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “सुमुहूर्ते सुलग्ने”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
-
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1000,8 +996,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “उत्तराभिमुखो गुरुः”
-
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1024,8 +1018,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “अष्टोत्तरं शतम्”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
-
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1046,8 +1038,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “नेत्रद्वययुतर्क्षे”
-
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1070,8 +1060,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “बिम्बं प्राङ्मुखं”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
-
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1093,8 +1081,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “प्रथमं दक्षिणं नेत्रं”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
-
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1115,8 +1101,6 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “जलाधिवासनं रत्नन्यासं”
-
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1158,6 +1142,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1178,6 +1164,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1200,6 +1188,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1220,6 +1210,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1242,6 +1234,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1262,6 +1256,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1284,6 +1280,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1304,6 +1302,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1326,6 +1326,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1346,6 +1348,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1368,6 +1372,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1388,6 +1394,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf197.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1410,6 +1418,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: unverified_textual_reading
@@ -1431,7 +1441,30 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf197.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### IDOL_PRATISHTHA-055
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Installation of all deities in uttarayana with Jupiter/Venus visible, in months from Magha except Chaitra (five months).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.524–525
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vicaitreṣveva māseṣu māghādiṣu ca pañcasu”
 
 - execution_status: research_only_scope_compilation_required
 

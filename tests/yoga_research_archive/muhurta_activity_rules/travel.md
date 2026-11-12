@@ -2,11 +2,11 @@
 
 Civil/mercantile, royal military, pilgrimage, return and same-day travel must remain separate. Chandra-vasa is not a synonym of chandra-bala.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### TRAVEL-001
@@ -27,7 +27,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-001@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -70,7 +70,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-002@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -245,7 +245,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-009@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-1d1b348654f4",
@@ -290,7 +290,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -338,7 +338,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -386,7 +386,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -434,7 +434,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -482,7 +482,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -527,7 +527,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -572,7 +572,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -617,7 +617,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -662,7 +662,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -707,7 +707,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -748,7 +748,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-010@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-1eafcac912c8",
@@ -791,7 +791,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-011@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-361b7bd1703c",
@@ -832,7 +832,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-012@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -873,7 +873,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-013@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -914,7 +914,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: TRAVEL-014@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -961,7 +961,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1008,7 +1008,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1062,7 +1062,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1111,7 +1111,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1160,7 +1160,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1209,7 +1209,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1256,7 +1256,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1303,7 +1303,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1350,7 +1350,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1397,7 +1397,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1446,7 +1446,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
@@ -1495,7 +1495,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
@@ -1544,7 +1544,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
@@ -1585,11 +1585,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “यात्राविद्याविवाहादि”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+
 - supersedes: TRAVEL-015@pass3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ed9b0db52332",
@@ -1634,7 +1636,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -1673,13 +1675,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+
 - supersedes: TRAVEL-017@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -1722,7 +1726,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1765,7 +1769,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1809,7 +1813,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1854,7 +1858,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1899,7 +1903,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1944,7 +1948,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1991,7 +1995,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2036,7 +2040,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2081,7 +2085,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2124,7 +2128,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2167,7 +2171,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2192,6 +2196,2577 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### TRAVEL-029
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Tithi classes nanda/bhadra/jaya/rikta/purna give bad/middling/best in Shukla and the reverse in Krishna paksha.
+
+- Citation: Brhadyatra (Varahamihira) BY_3.1
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “neṣṭā madhyā pravarāś ceti śukle kṛṇṇe cintyās tithayas tāḥ pratīpāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Tithi classes nanda/bhadra/jaya/rikta/purna give bad/middling/best in Shukla and the reverse in Krishna paksha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-006"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-030
+
+- Factor/status/class: `paksha` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] All Shukla tithis are praised; some exclude the last third of the dark fortnight (bahula) and its last (amavasya). Going on 6th/8th or 12th quickly brings ruin even after gaining wealth.
+
+- Citation: Brhadyatra (Varahamihira) BY_3.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “sarvāḥ śastās tithayaḥ śuklapakṣe hitvā tryṃśaṃ bahule 'ntyaṃ ca kaiścit”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "All Shukla tithis are praised; some exclude the last third of the dark fortnight (bahula) and its last (amavasya). Going on 6th/8th or 12th quickly brings ruin even after gaining wealth.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-031
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Some say pratipad and the 15th give no result / are not desired; experts call it tolerable (yapya); BY comments that such divergent statements leave no clear consistency. Conflict retained verbatim.
+
+- Citation: Brhadyatra (Varahamihira) BY_3.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “pratipadi phalam eke pañcadaśyāṃ ca neṣṭaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Some say pratipad and the 15th give no result / are not desired; experts call it tolerable (yapya); BY comments that such divergent statements leave no clear consistency. Conflict retained verbatim.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-032
+
+- Factor/status/class: `disha_shool` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Directional star groups: seven stars per direction starting from Krittika (bahula) eastward; the danda (rod) line across the wind/fire directions; even Indra suffers crossing it. Star membership per direction not listed here explicitly.
+
+- Citation: Brhadyatra (Varahamihira) BY_4.1
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “diśi diśi bahulādyāḥ saptakāḥ prākpravṛttāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Directional star groups: seven stars per direction starting from Krittika (bahula) eastward; the danda (rod) line across the wind/fire directions; even Indra suffers crossing it. Star membership per direction not listed here explicitly.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-033
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] A king may cross the danda at will, EXCEPT the shula (spear), provided direction-face and lagna are pure. Same guard as MC 11.37: shula remains excluded.
+
+- Citation: Brhadyatra (Varahamihira) BY_4.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “ullaṃghya daṇḍam api kāmam iyān narendraḥ śūlaṃ vihāya yadi diṅmukhalagnaśuddhiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "A king may cross the danda at will, EXCEPT the shula (spear), provided direction-face and lagna are pure. Same guard as MC 11.37: shula remains excluded.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-005"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-034
+
+- Factor/status/class: `disha_shool` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Star-shula exemplars: Jyeshtha facing east (Bali bound), Purva Bhadrapada (ajapada) south, Rohini west, Uttara Phalguni (aryaman) north — mythic exemplars matching the later star-shula list. Weekday-shula not stated in this verse.
+
+- Citation: Brhadyatra (Varahamihira) BY_4.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “jyeṣṭhāyāṃ puruhūtadiṅmukhagataḥ prāpto balir bandhanaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Star-shula exemplars: Jyeshtha facing east (Bali bound), Purva Bhadrapada (ajapada) south, Rohini west, Uttara Phalguni (aryaman) north — mythic exemplars matching the later star-shula list. Weekday-shula not stated in this verse.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-035
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Best stars for travel: sarva-dvarika stars, Pushya (guru-bha), Hasta, Ashvini, Anuradha, Mrigashira (aindava), Revati, Shravana, Dhanishtha, with the first ones — always. Condemned: Ardra, Purva Bhadrapada, Ashlesha, Bharani, Svati, Krittika, Magha, Jyeshtha(?) etc. (reading of compound Interp.).
+
+- Citation: Brhadyatra (Varahamihira) BY_4.5
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “raudrājāhiyamānilānalamaghāśāktāgnibhir ninditaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Best stars for travel: sarva-dvarika stars, Pushya (guru-bha), Hasta, Ashvini, Anuradha, Mrigashira (aindava), Revati, Shravana, Dhanishtha, with the first ones — always. Condemned: Ardra, Purva Bhadrapada, Ashlesha, Bharani, Svati, Krittika, Magha, Jyeshtha(?) etc. (reading of compound Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-006"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-036
+
+- Factor/status/class: `time_of_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Star-specific day/night parts: e.g. in Mula, Mrigashira(?), Ashlesha, Ardra go to kill enemies except midday; Rohini, three Uttaras, Vishakha good for victory except first part of the day (Garga). Composite table; split needed before execution.
+
+- Citation: Brhadyatra (Varahamihira) BY_4.6
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “tyaktvā vāsarapūrvabhāgam avadad gargo 'dhirājyārthinaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Star-specific day/night parts: e.g. in Mula, Mrigashira(?), Ashlesha, Ardra go to kill enemies except midday; Rohini, three Uttaras, Vishakha good for victory except first part of the day (Garga). Composite table; split needed before execution.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-037
+
+- Factor/status/class: `time_of_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Hasta, Mrigashira, Shravana, Pushya: travel praised at any time (yatheshta-vela).
+
+- Citation: Brhadyatra (Varahamihira) BY_4.9
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “yatheṣṭavelāgamanaṃ praśastaṃ hastaindavopendrasurejyabheṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Hasta, Mrigashira, Shravana, Pushya: travel praised at any time (yatheshta-vela).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-038
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE (Bhrigu): if tithi is good but star bad, going by day is beneficial; if star good but tithi faulty, travel by night is praised; one going contrary incurs the faults stated for star and tithi.
+
+- Citation: Brhadyatra (Varahamihira) BY_4.30
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “guṇavati tithāv ṛkṣe 'niṣṭe divā gamanaṃ hitaṃ niśi ca bhagane śastaṃ yānaṃ tithau guṇavarjite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "PRECEDENCE (Bhrigu): if tithi is good but star bad, going by day is beneficial; if star good but tithi faulty, travel by night is praised; one going contrary incurs the faults stated for star and tithi.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-006"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-039
+
+- Factor/status/class: `vara` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Weekday results of departure: Sun day eye/stomach disease, loss of wealth; Monday wind/phlegm diseases, water trouble; Mars day fire/poison/blood troubles and enemy affliction; Saturday misery, separation, death; Mercury day defeats enemies; Jupiter gains; Venus pleasures. Plus: a good day is bad if the day-lord is in anupachaya; a malefic day is good if lord in upachaya (BY_5.4).
+
+- Citation: Brhadyatra (Varahamihira) BY_5.1–5.4
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “anupacayagato 'haḥ śastam apy apraśastaṃ śubham upacayasaṃsthaḥ pāpasaṃjño vidhatte”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Weekday results of departure: Sun day eye/stomach disease, loss of wealth; Monday wind/phlegm diseases, water trouble; Mars day fire/poison/blood troubles and enemy affliction; Saturday misery, separation, death; Mercury day defeats enemies; Jupiter gains; Venus pleasures. Plus: a good day is bad if the day-lord is in anupachaya; a malefic day is good if lord in upachaya (BY_5.4).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-007"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-040
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Weekday override: a praised day becomes unfavourable if its lord is in anupachaya; a malefic day becomes good when its lord is in upachaya. Target: weekday results only.
+
+- Citation: Brhadyatra (Varahamihira) BY_5.4
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “anupacayagato 'haḥ śastam apy apraśastaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Weekday override: a praised day becomes unfavourable if its lord is in anupachaya; a malefic day becomes good when its lord is in upachaya. Target: weekday results only.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-007"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-041
+
+- Factor/status/class: `karana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Karanas except Gara, Vanija, Vishti are desirable for the traveller; some praise Gara too, and Vanija only for trade activities.
+
+- Citation: Brhadyatra (Varahamihira) BY_6.1
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “garavaṇijaviṣṭiparivarjitāni karaṇāni yātur iṣṭāni”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Karanas except Gara, Vanija, Vishti are desirable for the traveller; some praise Gara too, and Vanija only for trade activities.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-042
+
+- Factor/status/class: `abhijit` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The 8th muhurta of the day (vidhi/vibhu), at half-day, is auspicious: by it (Abhijit) travel is praised in all directions EXCEPT south. Muhurta = 1/15 of day or night (BY_6.4). Exact angular/time endpoints by shadow/water instruments.
+
+- Citation: Brhadyatra (Varahamihira) BY_6.7
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “tena yānam apahāya dakṣiṇāṃ sarvadikṣv abhijitā praśasyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "The 8th muhurta of the day (vidhi/vibhu), at half-day, is auspicious: by it (Abhijit) travel is praised in all directions EXCEPT south. Muhurta = 1/15 of day or night (BY_6.4). Exact angular/time endpoints by shadow/water instruments.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-043
+
+- Factor/status/class: `chandra_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Satya: Moon in janma rashi is harmful for travel; but if the Moon is purified by ashtakavarga it is praised even in janma. Attributed variants.
+
+- Citation: Brhadyatra (Varahamihira) BY_7.1–7.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “janmago 'pi hi tadā praśasyate yo 'ṣṭavargaśubhadaḥ sa śobhanaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Satya: Moon in janma rashi is harmful for travel; but if the Moon is purified by ashtakavarga it is praised even in janma. Attributed variants.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-044
+
+- Factor/status/class: `chandra_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon in 7th, 11th, 10th, 6th, 3rd, 1st is good unless planets in 2nd/8th...; and Moon in 4th/12th/9th/5th good if in reverse (Interp. U; complex verse).
+
+- Citation: Brhadyatra (Varahamihira) BY_7.4
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “saptamāyadaśaṣaṭtrijanmago neṣṭado”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Moon in 7th, 11th, 10th, 6th, 3rd, 1st is good unless planets in 2nd/8th...; and Moon in 4th/12th/9th/5th good if in reverse (Interp. U; complex verse).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-008"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-045
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Even a waning Moon in anupachaya: travel confidently if Moon is in a friend's/vashya/karaka sign; if not, do not travel even with full Moon in upachaya from lagna/janma. Target: Moon-strength condition.
+
+- Citation: Brhadyatra (Varahamihira) BY_7.9
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “prakṣīṇe 'pya anupacayasthite 'pe yāyād viśrabdhaṃ yadi sakhivaśyakārakarkṣe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Even a waning Moon in anupachaya: travel confidently if Moon is in a friend's/vashya/karaka sign; if not, do not travel even with full Moon in upachaya from lagna/janma. Target: Moon-strength condition.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-008"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-046
+
+- Factor/status/class: `lagna` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shirshodaya lagna gives success, prishthodaya fruitlessness; lagna facing the direction of travel is good, contrary lagna gives wasted effort.
+
+- Citation: Brhadyatra (Varahamihira) BY_8.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “śīrṣodaye samabhivāṃchitakāryasiddhiḥ pṛṣṭhodaye viphalatāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Shirshodaya lagna gives success, prishthodaya fruitlessness; lagna facing the direction of travel is good, contrary lagna gives wasted effort.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-047
+
+- Factor/status/class: `lagna` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Pisces lagna (or Pisces navamsha) makes the road crooked and the task undone; Taurus, Scorpio, Cancer lagnas condemned by munis even when favourable.
+
+- Citation: Brhadyatra (Varahamihira) BY_8.5; 8.19
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “mīnodaye pravasataḥ kuṭilaḥ sadoṣo”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Pisces lagna (or Pisces navamsha) makes the road crooked and the task undone; Taurus, Scorpio, Cancer lagnas condemned by munis even when favourable.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-048
+
+- Factor/status/class: `yoga` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vyatipata: great calamity or death for one who sets out; same with Vaidhriti and a tryahasprik (3-day touching) tithi.
+
+- Citation: Brhadyatra (Varahamihira) BY_12.1
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “vyasanaṃ prāpno(ti) mahad vyatipāte nirgato 'thavā mṛtyum”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Vyatipata: great calamity or death for one who sets out; same with Vaidhriti and a tryahasprik (3-day touching) tithi.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-049
+
+- Factor/status/class: `adhika_masa` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Do not travel on an avamaratra (omitted lunar day); in an adhimasa there is calamity; a king desiring victory should not set out at the junction of ritu, ayana or yuga.
+
+- Citation: Brhadyatra (Varahamihira) BY_12.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “nāvamarātre yāyād doṣas tatrādhimāsake vyasanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Do not travel on an avamaratra (omitted lunar day); in an adhimasa there is calamity; a king desiring victory should not set out at the junction of ritu, ayana or yuga.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-050
+
+- Factor/status/class: `ayana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] No departure at the junction (apti) of ritu, ayana or yuga for a king seeking victory.
+
+- Citation: Brhadyatra (Varahamihira) BY_12.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “ṛtvayanayugasyāptau na vijayakāṅkṣī nṛpaḥ pravaset”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "No departure at the junction (apti) of ritu, ayana or yuga for a king seeking victory.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-051
+
+- Factor/status/class: `ritu` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same verse: ritu-junction prohibition.
+
+- Citation: Brhadyatra (Varahamihira) BY_12.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “ṛtvayanayugasyāptau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Same verse: ritu-junction prohibition.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-052
+
+- Factor/status/class: `event_relative_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] After staying at one place: Atri, Gautama and Cyavana say re-yoke the journey with an auspicious (time) after 3, 5 or 7 days; horashastra experts call this improper — the journey ends when its desired goal is attained. CONFLICT verbatim, unresolved.
+
+- Citation: Brhadyatra (Varahamihira) BY_29.3–29.4
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “yātrāṃ tripañcasaptāhāt punarbhadreṇa yojayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "After staying at one place: Atri, Gautama and Cyavana say re-yoke the journey with an auspicious (time) after 3, 5 or 7 days; horashastra experts call this improper — the journey ends when its desired goal is attained. CONFLICT verbatim, unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-053
+
+- Factor/status/class: `procedure` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Departure: placing the direction-lord in the heart, the king first puts forward the right foot; after 32 paces ... set out (prasthanika). Royal procedure.
+
+- Citation: Brhadyatra (Varahamihira) BY_20.1–20.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “visarjayed dakṣiṇapādam ādau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Departure: placing the direction-lord in the heart, the king first puts forward the right foot; after 32 paces ... set out (prasthanika). Royal procedure.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-054
+
+- Factor/status/class: `other_doshas` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] For siege acts: malefic lagna, vyatipata, rikta tithi, ritu-ends, vaidhriti, tikshna/ugra stars and dark fortnight bring success to fire/poison/violent acts (inverse election). Recorded to prevent misuse as ordinary travel permission.
+
+- Citation: Brhadyatra (Varahamihira) BY_33.2
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “krūrodaye tadahani vyatipātayoge rikte tithāv ṛtusamāptiṣu vaidhṛte vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "For siege acts: malefic lagna, vyatipata, rikta tithi, ritu-ends, vaidhriti, tikshna/ugra stars and dark fortnight bring success to fire/poison/violent acts (inverse election). Recorded to prevent misuse as ordinary travel permission.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-055
+
+- Factor/status/class: `scope` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] BY addresses a king's military expedition (yatra) and asks the astrologer to judge from the nativity; even without known birth time a praśna lagna may be used (Vasishtha). Scope: royal expedition; transfer to ordinary travel unstated.
+
+- Citation: Brhadyatra (Varahamihira) BY_2.1–2.3
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “anye vadanty avidite (tva)pi janmakāle yogyaḥ prayāṇasamayo manujeśvarāṇām”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "BY addresses a king's military expedition (yatra) and asks the astrologer to judge from the nativity; even without known birth time a praśna lagna may be used (Vasishtha). Scope: royal expedition; transfer to ordinary travel unstated.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-056
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: one without the srauta fires, about to travel, looks at the house (gṛhān samīkṣate).
+
+- Citation: Sankhayana Grhyasutra ŚGS_3.6.1
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “anāhita.agniḥ.pravatsyan.gṛhān.samīkṣate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Sankhayana: one without the srauta fires, about to travel, looks at the house (gṛhān samīkṣate).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-057
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Asvalayana: before a long or dangerous journey, recite "sam pūṣann adhvanaḥ…".
+
+- Citation: Asvalayana Grhyasutra AsvGS_3.7.10
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “mahāntam.adhvānam.eṣyan.pratibhayam.vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-def4e9557966",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Asvalayana: before a long or dangerous journey, recite \"sam pūṣann adhvanaḥ…\".",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-058
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Travel on 6, 8, 12, rikta, amavasya, purnima, and Shukla pratipada leads to poverty and loss.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.622
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ṣaṣṭyaṣṭamīdvādaśīṣu riktāmāpūrṇimāsu ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Travel on 6, 8, 12, rikta, amavasya, purnima, and Shukla pratipada leads to poverty and loss.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-014",
+    "P5-EDGE-015"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-059
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Anuradha, Punarvasu, Mrigashira, Hasta, Revati, Ashvini, Shravana, Pushya, Dhanishtha (compact; decoding Interp.) give results — excluding the 7th, 5th, 3rd and 1st (taras).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “maitrāditīndvārkāntyāśvihāgitiṣyavasūḍuṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Anuradha, Punarvasu, Mrigashira, Hasta, Revati, Ashvini, Shravana, Pushya, Dhanishtha (compact; decoding Interp.) give results — excluding the 7th, 5th, 3rd and 1st (taras).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-014"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-060
+
+- Factor/status/class: `tara_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Excluding the 7th, 5th, 3rd and 1st (tara) — reading Interp.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “asaptapañcatryādyeṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Excluding the 7th, 5th, 3rd and 1st (tara) — reading Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-061
+
+- Factor/status/class: `disha_shool` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Weekday direction bans: not east on Saturday/Monday, not south on Thursday, not west on Friday/Sunday, not north on Wednesday/Tuesday.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.624
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “na mandendudine prācīṃ na vrajeddakṣiṇaṃ gurau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Weekday direction bans: not east on Saturday/Monday, not south on Thursday, not west on Friday/Sunday, not north on Wednesday/Tuesday.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-062
+
+- Factor/status/class: `disha_shool` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Nakshatra-shula: Jyeshtha, Purva Bhadrapada, Rohini, Uttara Phalguni are shula in the directions counted from east (east, south, west, north respectively — order Interp.); Anuradha, Hasta, Pushya, Ashvini "all-door" stars; 7-star direction groups from Krittika; parigha crossing (626) — decoding Interp.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.625–626
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “śūlāni sarvadvārāṇi mitrārkejyāśvabhāni ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Nakshatra-shula: Jyeshtha, Purva Bhadrapada, Rohini, Uttara Phalguni are shula in the directions counted from east (east, south, west, north respectively — order Interp.); Anuradha, Hasta, Pushya, Ashvini \"all-door\" stars; 7-star direction groups from Krittika; parigha crossing (626) — decoding Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-063
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Lalata (planet on the forehead of the direction): Sun in lagna for east, Venus 11/12 for SE, Mars 10th for south, Rahu 8/9 SW, Saturn 7th west, Moon 5/6 NW, Mercury 4th north, Jupiter 2/3 NE; avoid lalata.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.628–632
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “lalāṭaṃ tu parityajya jīvitecchurvrajennaraḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Lalata (planet on the forehead of the direction): Sun in lagna for east, Venus 11/12 for SE, Mars 10th for south, Rahu 8/9 SW, Saturn 7th west, Moon 5/6 NW, Mercury 4th north, Jupiter 2/3 NE; avoid lalata.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-016"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-064
+
+- Factor/status/class: `ayana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The ayana of Sun and Moon favourable to the direction is auspicious; if absent, travel by day (Sun) or night (Moon) accordingly.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.634
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ravīndvayanayoryātamanukūlaṃ śubhapradam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "The ayana of Sun and Moon favourable to the direction is auspicious; if absent, travel by day (Sun) or night (Moon) accordingly.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-065
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Venus set — failure; pratishukra (Venus facing) — defeat, not removable by other planets.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.635
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “mūḍhe śukre kāryahāniḥ pratiśukre parājayaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Venus set — failure; pratishukra (Venus facing) — defeat, not removable by other planets.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-013"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-066
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Pratishukra does not apply to the five gotras Vasishtha, Kashyapa, Atri, Bharadvaja, Gautama; nor within one village, at marriage, famine, royal conflict, disturbance of Brahmins or king.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.636–637
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ekagrāme vivāhe ca durbhikṣe rājavigrahe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Pratishukra does not apply to the five gotras Vasishtha, Kashyapa, Atri, Bharadvaja, Gautama; nor within one village, at marriage, famine, royal conflict, disturbance of Brahmins or king.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-013"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-067
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Dual sign lagna with malefic aspect/conjunction gives failure; fixed lagna undesirable for travel; Pisces lagna/navamsha gives crooked path; Aquarius lagna/navamsha condemned in all journeys.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.641,646
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “nindyo nikhilayātrāsu ghaṭalagno ghaṭāṃśakaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Dual sign lagna with malefic aspect/conjunction gives failure; fixed lagna undesirable for travel; Pisces lagna/navamsha gives crooked path; Aquarius lagna/navamsha condemned in all journeys.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-068
+
+- Factor/status/class: `panchaka` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] In the five stars from the latter half of Dhanishtha: no gathering grass/wood, no going south, no bed (-making), no roofing.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.642
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vasvantyārddhādipañcarkṣe saṃgrahaṃ tṛṇakāṣṭayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "In the five stars from the latter half of Dhanishtha: no gathering grass/wood, no going south, no bed (-making), no roofing.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-069
+
+- Factor/status/class: `abhijit` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Abhijit kshana for travel in all directions except south; gives results even on a day without panchanga purity (NP-local override statement).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.650–651
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pañcāṅgaśuddhirahite divase 'pi phalapradaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Abhijit kshana for travel in all directions except south; gives results even on a day without panchanga purity (NP-local override statement).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-014"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-070
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vijaya: the tenth of the bright fortnight in Ashvina (Ishe) — travellers get victory, or a treaty, not defeat.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675–676
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vijayastatra yātṝṇāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Vijaya: the tenth of the bright fortnight in Ashvina (Ishe) — travellers get victory, or a treaty, not defeat.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-015"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-071
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vijaya day is Ashvina (Isha) Shukla 10 (reading "balakṣaya-pakṣa" as bright fortnight is Interp.).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “daśamīmāsīṣe vijayābhidhā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Vijaya day is Ashvina (Isha) Shukla 10 (reading \"balakṣaya-pakṣa\" as bright fortnight is Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-072
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE stated (NP-local): mental resolve (manodaya) is principal over nimitta and shakuna.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.676–677
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “nimittaśakunādibhyaḥ pradhānaṃ hi manodayaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "PRECEDENCE stated (NP-local): mental resolve (manodaya) is principal over nimitta and shakuna.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-016"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-073
+
+- Factor/status/class: `sequence` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Do not travel while a festival, upanayana, marriage, installation or impurity (death/birth) is unfinished.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.677–678
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “asamāpte na kurvīta yātrāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Do not travel while a festival, upanayana, marriage, installation or impurity (death/birth) is unfinished.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-074
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Before setting out the king eats foods prescribed by direction (679–680), weekday (681–682) and star (682–684).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.679–684
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “prāgādikramaśo bhuktvā yāti rājā jayatyarīn”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Before setting out the king eats foods prescribed by direction (679–680), weekday (681–682) and star (682–684).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-075
+
+- Factor/status/class: `deity` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Offer sesame into fire and worship the lord of the direction (Indra, Agni, Yama, Nirrti, Varuna, Vayu, Kubera, Ishana: 686–694) before departure.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.685
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “hutvā pūjayeta digīśvaram”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Offer sesame into fire and worship the lord of the direction (Indra, Agni, Yama, Nirrti, Varuna, Vayu, Kubera, Ishana: 686–694) before departure.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-076
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On untimely lightning, thunder, rain and the three kinds of portents, the king should not travel for seven nights.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.697–698
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “utpāteṣu trividheṣu saptarātraṃ tu na vrajet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "On untimely lightning, thunder, rain and the three kinds of portents, the king should not travel for seven nights.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-016"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-077
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On a first adverse omen remember the chosen deity; on a second, worship Brahmins and return.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.710
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “kṛtvā pūjāṃ nivartayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "On a first adverse omen remember the chosen deity; on a second, worship Brahmins and return.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-078
+
+- Factor/status/class: `ganda_moola` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gandanta is deadly in travel (and birth, marriage, vrata).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “gaṇḍāntaṃ mṛtyudaṃ janmayātrodvāhavratādiṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Gandanta is deadly in travel (and birth, marriage, vrata).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-079
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Acts prescribed for a nakshatra may also be done in the muhurta whose deity is that nakshatra's deity — e.g. travel (substitution rule).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.229
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “taddaivatye muhūrte 'pi kāryaṃ yātrādikaṃ sadā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Acts prescribed for a nakshatra may also be done in the muhurta whose deity is that nakshatra's deity — e.g. travel (substitution rule).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-080
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts): Parigha first half and named yoga ghatikas condemned.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "General (all acts): Parigha first half and named yoga ghatikas condemned.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-014"
+  ],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-081
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same yoga-ghatika rule explicitly for travel and battle (yātrāyuddhādi).
+
+- Citation: Agni Purana 127.2cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “vaidhṛte taddinañcaiva yātrāyuddhādikantyajet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Same yoga-ghatika rule explicitly for travel and battle (yātrāyuddhādi).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-082
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Dual-sign lagnas good for travel (with trade, battle, marriage).
+
+- Citation: Agni Purana 127.17–18
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “yātrāvāṇijyasaṅgrāme”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Dual-sign lagnas good for travel (with trade, battle, marriage).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-083
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The five kshipra/chara stars (Ashvini, Revati, Svati, Dhanishtha, Shatabhisha per 126.13cd) should be used by one wishing to travel; kshipra best for travel (126.16).
+
+- Citation: Agni Purana 126.14ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “kṣiprāṇi pañcabhānyeva yātrārthī”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "The five kshipra/chara stars (Ashvini, Revati, Svati, Dhanishtha, Shatabhisha per 126.13cd) should be used by one wishing to travel; kshipra best for travel (126.16).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-084
+
+- Factor/status/class: `nakshatra` / `W` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Purva triad, Dhanishtha, Ardra, Krittika, Mrigashira, Vishakha, Ashlesha, Ashvini: "yātrāsiddhi" — list as in the e-text; conflicts with 126.14 and with the common bans on Ardra/Ashlesha/Krittika; reading/sense UNVERIFIED.
+
+- Citation: Agni Purana 121.43
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “yātrāsiddhistu sampadā”
+
+- verification_scope: UNVERIFIED reading (unclear or corrupt e-text); do not compute from this record
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Purva triad, Dhanishtha, Ardra, Krittika, Mrigashira, Vishakha, Ashlesha, Ashvini: \"yātrāsiddhi\" — list as in the e-text; conflicts with 126.14 and with the common bans on Ardra/Ashlesha/Krittika; reading/sense UNVERIFIED.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-085
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Travel stars: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta always good (with kanyapradana, installations).
+
+- Citation: Garuda Purana 1,61.12
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “mṛgāśvicitrāpuṣyāśca mūlā hastā śubhāḥ sadā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Travel stars: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta always good (with kanyapradana, installations).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-086
+
+- Factor/status/class: `disha_shool` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Directional star groups: seven from Krittika go east, from Magha south, from Anuradha west; north travel praised in the seven from Dhanishtha.
+
+- Citation: Garuda Purana 1,61.10–11
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “kṛttikādau ca pūrveṇa saptarkṣāṇi ca vai vrajet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Directional star groups: seven from Krittika go east, from Magha south, from Anuradha west; north travel praised in the seven from Dhanishtha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-087
+
+- Factor/status/class: `chandra_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon from the janma rashi: 1st contentment, 2nd no peace, 3rd royal honour, 4th quarrel, 5th gain of woman, 6th wealth, 7th pleasure, 8th danger to life, 9th treasury, 10th success, 11th victory, 12th death. Context is the travel/yatra section (activity-scope of this list Interp.).
+
+- Citation: Garuda Purana 1,61.6–9
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “aṣṭame prāṇasandeho navame kośasañcayaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Moon from the janma rashi: 1st contentment, 2nd no peace, 3rd royal honour, 4th quarrel, 5th gain of woman, 6th wealth, 7th pleasure, 8th danger to life, 9th treasury, 10th success, 11th victory, 12th death. Context is the travel/yatra section (activity-scope of this list Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-088
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same Garuda general yoga-ghatika rule (all acts).
+
+- Citation: Garuda Purana 1,59.42–43
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “etai mṛtyuyutā hyeṣu sarvakarmāṇi varjayet”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-089
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Rama: departure (prayana) in this very muhurta — the Vijaya muhurta has come, the Sun is at midday.
+
+- Citation: Valmiki Ramayana R_6,004.003
+
+- Edition: GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm
+
+- [VQ] “yukto muhūrto vijayaḥ prāpto madhyaṃ divākaraḥ”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-f6bfa14f5e23",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Rama: departure (prayana) in this very muhurta — the Vijaya muhurta has come, the Sun is at midday.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### TRAVEL-090
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Today is Uttara Phalguni; tomorrow (the Moon) joins Hasta — let us set out.
+
+- Citation: Valmiki Ramayana R_6,004.004
+
+- Edition: GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm
+
+- [VQ] “uttarā phalgunī hy adya śvas tu hastena yokṣyate”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-f6bfa14f5e23",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Today is Uttara Phalguni; tomorrow (the Moon) joins Hasta — let us set out.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### TRAVEL-091
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] For travel (yātrādau) the birth rashi is primary for Moon/transit evaluation.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.152, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “विवाहे सर्वमांगल्ये यात्रादौ ग्रहगोचरे । जन्मराशेः प्रधानत्वं”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "For travel (yātrādau) the birth rashi is primary for Moon/transit evaluation.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-paksha, vara, chandra_bala, yoga, karana, lagna, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, bhadra, choghadiya, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, age, calendar_recording, deity, event_relative_day, procedure, ritual_location, sequence, time_of_day; absence is not permission.
+kharmas, holashtak, pitru_paksha, chaturmas, bhadra, choghadiya, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, eclipses, age, calendar_recording, ritual_location; absence is not permission.

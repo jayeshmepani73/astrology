@@ -2,7 +2,7 @@
 
 Written agreement has modern explicit Mercury-hora evidence. Classical sandhana concerns friendship/alliance; buying, selling, lending and borrowing retain distinct subtypes. None implies a universal signature-time whitelist.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### CONTRACTS-001
@@ -395,6 +395,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “संधिविग्रहौ”
+
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 

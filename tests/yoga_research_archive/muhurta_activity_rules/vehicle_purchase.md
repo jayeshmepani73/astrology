@@ -2,7 +2,7 @@
 
 Modern cars/bikes: use explicit modern compilation; classical animal mounting is an analogy only.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### VEHICLE_PURCHASE-001
@@ -252,6 +252,27 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - split_from: VEHICLE_PURCHASE-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VEHICLE_PURCHASE-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### VEHICLE_PURCHASE-005
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: mounting a (newly obtained) chariot — waxing fortnight, puṇya nakshatra. Chariot, not modern vehicle; transfer is Interp.
+
+- Citation: Bharadvaja Grhyasutra 2.29.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “atha rathārohaṇaṃ yadi rathaṃ labhata āpūryamāṇapakṣe puṇye nakṣatre”
 
 - execution_status: research_only_scope_compilation_required
 

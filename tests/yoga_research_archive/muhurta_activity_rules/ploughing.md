@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### PLOUGHING-001
@@ -269,6 +269,69 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PLOUGHING-006
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Asvalayana: plough the field under Uttara Proshthapada, the Phalgunis or Rohini.
+
+- Citation: Asvalayana Grhyasutra AsvGS_2.10.3
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “kṣetram.prakarṣayed.uttaraiḥ.proṣṭhapadaiḥ.phālgunībhī.rohiṇyā.vā”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PLOUGHING-007
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: yoking the plough on a puṇya day or under Jyeshtha (Indra's star).
+
+- Citation: Paraskara Grhyasutra (with Parisista) 2.13.1
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “puṇyāhe lāṅgalayojanaṃ jyeṣṭhayā vendradaivatyam”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PLOUGHING-008
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kausitaki: have agricultural work done under Rohini.
+
+- Citation: Kausitaki Grhyasutra 3.13.1
+
+- Edition: TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
+
+- [VQ] “rohiṇyāṃ kṛṣikarmāṇi kārayet”
 
 - execution_status: research_only_scope_compilation_required
 

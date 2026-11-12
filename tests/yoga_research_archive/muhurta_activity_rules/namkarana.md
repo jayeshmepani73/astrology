@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### NAMKARANA-001
@@ -619,6 +619,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -639,6 +641,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -661,6 +665,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -681,6 +687,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -705,6 +713,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [TRANSCRIBED] “चंद्रताराबलोपेते”
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -728,6 +738,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [TRANSCRIBED] “चंद्रताराबलोपेते”
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -749,7 +761,30 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### NAMKARANA-026
+
+- Factor/status/class: `event_relative_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jaiminiya: namakarman in the bright fortnight under a puṇya nakshatra, or on the 12th (day); father or teacher gives the name.
+
+- Citation: Jaiminiya Grhyasutra JaimGS_1.9
+
+- Edition: GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
+
+- [VQ] “athāto nāmakarma pūrvapakṣe puṇye nakṣatre dvādaśayāṃ vā”
 
 - execution_status: research_only_scope_compilation_required
 

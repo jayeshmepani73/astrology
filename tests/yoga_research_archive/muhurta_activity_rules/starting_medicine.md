@@ -2,7 +2,7 @@
 
 Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### STARTING_MEDICINE-001
@@ -257,6 +257,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [TRANSCRIBED] “कुर्यादौषधसेवनम्”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -377,6 +379,10 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: contextual_activity_only
+
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

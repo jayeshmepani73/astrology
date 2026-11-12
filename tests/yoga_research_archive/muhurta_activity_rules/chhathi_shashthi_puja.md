@@ -2,11 +2,11 @@
 
 Neonatal day-relative Shashthi puja now attested in primary-work typed witnesses; sixth/seventh-night options preserved. Not Kartika solar Chhath or a generic lunar-Shashthi election. Printed editions of these typed witnesses remain uncollated.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### CHHATHI_SHASHTHI_PUJA-001
@@ -29,7 +29,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-001@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -73,7 +73,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-002@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -117,7 +117,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-003@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -161,7 +161,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-004@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-2713ee178441",
@@ -205,7 +205,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-005@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
@@ -249,7 +249,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-006@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
@@ -293,7 +293,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-007@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-b69a3c0d738b",
@@ -337,7 +337,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-008@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -381,7 +381,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-009@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -423,7 +423,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-010@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
@@ -467,7 +467,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-011@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
@@ -511,7 +511,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-012@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-b69a3c0d738b",
@@ -559,7 +559,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -607,7 +607,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -655,7 +655,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -703,7 +703,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -749,7 +749,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0fd7d511ca3f",
@@ -793,7 +793,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
@@ -835,7 +835,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
@@ -859,6 +859,594 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### CHHATHI_SHASHTHI_PUJA-020
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts) only: Parigha first half and initial ghatikas of named yogas condemned. No chhathi-specific NP verse found in 1.56 (jatakarma/namakarma at 326–327 only).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "General (all acts) only: Parigha first half and initial ghatikas of named yogas condemned. No chhathi-specific NP verse found in 1.56 (jatakarma/namakarma at 326–327 only).",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-021
+
+- Factor/status/class: `event_relative_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shashthi-puja after birth is done on the 5th and 6th days, or on the 6th day only (two stated alternatives).
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16 (Shashthi-puja), printed p.454
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “पञ्चमे षष्ठे च दिने षष्ठे एव वा”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Shashthi-puja after birth is done on the 5th and 6th days, or on the 6th day only (two stated alternatives).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-022
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The puja is done in the first part of the night (pūrvarātra); the sankalpa says "this night". The extent of pūrvarātra is not defined here.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.454
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “षष्ठे एव वा पूर्वरात्रे”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The puja is done in the first part of the night (pūrvarātra); the sankalpa says \"this night\". The extent of pūrvarātra is not defined here.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-023
+
+- Factor/status/class: `sequence` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sequence opens with Ganapati puja and kalasha-sthapana as subsidiary steps, then Kshetrapala and other deities with bali.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.454
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “तदङ्गतया निर्विघ्नार्थं गणपतिपूजनं कलशस्थापनं च करिष्ये”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Sequence opens with Ganapati puja and kalasha-sthapana as subsidiary steps, then Kshetrapala and other deities with bali.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-024
+
+- Factor/status/class: `ritual_location` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] After washing hands and feet, Ganapati is worshipped at the house door.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “गृहद्वारमागत्य गणपतिं पूजयेत्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "After washing hands and feet, Ganapati is worshipped at the house door.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-025
+
+- Factor/status/class: `ritual_direction` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kshetrapala is worshipped on the right side of the door and Durga on the left side (relative to the door, not a compass direction).
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “ततो द्वारदक्षिणप्रदेशे क्षेत्रपालं पूजयेत्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Kshetrapala is worshipped on the right side of the door and Durga on the left side (relative to the door, not a compass direction).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-026
+
+- Factor/status/class: `ritual_direction` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Durga on the left side of the door (pairs with S5).
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “ततो वामद्वारप्रदेशे दुर्गां पूजयेत्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Durga on the left side of the door (pairs with S5).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-027
+
+- Factor/status/class: `sequence` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Then the seven mothers beginning with Nandini at the door; afterwards the worshipper enters the house to worship Shashthi.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed pp.456-457
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “ततो द्वारे नन्दिन्यादिसप्तमातृपूजनम्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Then the seven mothers beginning with Nandini at the door; afterwards the worshipper enters the house to worship Shashthi.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-028
+
+- Factor/status/class: `ritual_location` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shashthi Devi is worshipped inside the house (gṛhamadhya); the new lying-in room is to be decorated.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “ततो गृहमध्ये प्रविश्य षष्ठीं देवीं पूजयेत्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "Shashthi Devi is worshipped inside the house (gṛhamadhya); the new lying-in room is to be decorated.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-029
+
+- Factor/status/class: `ritual_location` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The new lying-in room (sūtikāgṛha) is to be adorned.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “नवसूतिकागृहं भूषितं कार्यम्”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The new lying-in room (sūtikāgṛha) is to be adorned.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-030
+
+- Factor/status/class: `regional` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The source itself says that the worship of these (preceding door deities etc.) is a certain local custom (deśācāra); no region named.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “एतेषां पूजनादि कश्चिद्देशाचारः”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The source itself says that the worship of these (preceding door deities etc.) is a certain local custom (deśācāra); no region named.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-031
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The deities of the main sankalpa are Shashthi Devi and Jivantika.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “षष्ठीदेव्याः जीवन्तिकायाश्च”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "The deities of the main sankalpa are Shashthi Devi and Jivantika.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-032
+
+- Factor/status/class: `apavada` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] During birth impurity, giving and receiving gifts is not faulty on the 1st, 5th, 6th and 10th days; food is excluded.
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.460
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “जननाशौचमध्ये प्रथमपञ्चमषष्ठदशमदिनेषु दाने प्रतिग्रहे च न दोषः”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "During birth impurity, giving and receiving gifts is not faulty on the 1st, 5th, 6th and 10th days; food is excluded.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### CHHATHI_SHASHTHI_PUJA-033
+
+- Factor/status/class: `sequence` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] After Shashthi puja, dakshina to Brahmins "for completeness of the Shashthi-puja done this night".
+
+- Citation: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.460
+
+- Edition: Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485512
+
+- [TRANSCRIBED] “अस्यां रात्रौ कृतषष्ठीपूजनसाङ्गतासिद्ध्यर्थं”
+
+- scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c5a51fc1ac4e",
+  "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
+  "predicate_as_indexed": "After Shashthi puja, dakshina to Brahmins \"for completeness of the Shashthi-puja done this night\".",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-paksha, vara, nakshatra, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, disha_shool, ritual_direction, sequence; absence is not permission.
+paksha, vara, nakshatra, tara_bala, chandra_bala, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, chandra_vasa, age, calendar_recording, disha_shool; absence is not permission.

@@ -2,11 +2,11 @@
 
 Modern engagement is not automatically identical to kanya-varana or vara-varana. Separate stages; no rule transfer without explicit mapping.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SAGAI_VAGDANA-001
@@ -50,7 +50,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: SAGAI_VAGDANA-002@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -100,7 +100,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -150,7 +150,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -196,7 +196,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -240,7 +240,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -284,7 +284,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -308,6 +308,1740 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### SAGAI_VAGDANA-006
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varana (wooing) is to be done under Krittika, Svati or the Purva stars. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Manava Grhyasutra ManGS_1,7.4
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “kṛttikā svāti pūrvairiti varayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-5d7bf646cc6a",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Varana (wooing) is to be done under Krittika, Svati or the Purva stars. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-007
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same varana star rule (Krittika, Svati, Purvas); independent Maitrayaniya-school witness. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Varaha Grhyasutra VGrs_10.3
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “kṛttikāsvātipūrvair iti varayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0ce9e94b7980",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same varana star rule (Krittika, Svati, Purvas); independent Maitrayaniya-school witness. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-008
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka school: varana under Krittika, Svati, Purvas. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_14,2
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “kṛttikāsvātipūrvair iti varayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-8af43d16f78a",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Kathaka school: varana under Krittika, Svati, Purvas. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-009
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: wooers (varan) are sent in udagayana. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Baudhayana Grhyasutra 1.1.14
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “udagayana āpūryamāṇapakṣe puṇye nakṣatre yugmān brāhmaṇān varān prahiṇoti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Baudhayana: wooers (varan) are sent in udagayana. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-010
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: wooers are sent in the waxing fortnight (apuryamana paksha). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Baudhayana Grhyasutra 1.1.14
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “āpūryamāṇapakṣe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Baudhayana: wooers are sent in the waxing fortnight (apuryamana paksha). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-011
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: wooers are sent under a puṇya (auspicious) nakshatra; the list is not given in this sutra. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Baudhayana Grhyasutra 1.1.14
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “puṇye nakṣatre yugmān brāhmaṇān varān prahiṇoti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Baudhayana: wooers are sent under a puṇya (auspicious) nakshatra; the list is not given in this sutra. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-012
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: an even number (yugman) of Brahmins are sent as wooers; if the girl is given together with gifts (dakshina), no wooers are sent (1.1.16). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
+
+- Citation: Baudhayana Grhyasutra 1.1.14–16
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “atha yadi dakṣiṇābhissaha dattā syānnātra varān prahiṇuyāt”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Baudhayana: an even number (yugman) of Brahmins are sent as wooers; if the girl is given together with gifts (dakshina), no wooers are sent (1.1.16). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-013
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kanya-varana (formal choosing of the girl) on a day of panchanga purity (tithi, vara, nakshatra, yoga, karana pure); specific tithi list not given. Scope: varana, not automatically modern ring sagai.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pañcāṅgaśuddhidivase candratārābalānvite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Kanya-varana (formal choosing of the girl) on a day of panchanga purity (tithi, vara, nakshatra, yoga, karana pure); specific tithi list not given. Scope: varana, not automatically modern ring sagai.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-014
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same: panchanga purity includes yoga (no list).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pañcāṅgaśuddhidivase”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same: panchanga purity includes yoga (no list).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-015
+
+- Factor/status/class: `karana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same: panchanga purity includes karana (no list).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pañcāṅgaśuddhidivase”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same: panchanga purity includes karana (no list).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-016
+
+- Factor/status/class: `chandra_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kanya-varana with Moon strength.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “candratārābalānvite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Kanya-varana with Moon strength.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-017
+
+- Factor/status/class: `tara_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kanya-varana with tara strength.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “candratārābalānvite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Kanya-varana with tara strength.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-018
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Or at the rising of a marriage star/lagna ("vivāhabhasyodaye"); reading Interp.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhabhasyodaye vā kanyāvaraṇamanvayaiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Or at the rising of a marriage star/lagna (\"vivāhabhasyodaye\"); reading Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-019
+
+- Factor/status/class: `ritual_location` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The groom has the varana done at the girl's house with ornaments, flowers, betel, fruits, scents, white cloth, music and blessings; then her father gives her.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.408–409
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “kārayetkanyakāgehe varaḥ praṇavapūrvakam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "The groom has the varana done at the girl's house with ornaments, flowers, betel, fruits, scents, white cloth, music and blessings; then her father gives her.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-020
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varana materials: ornaments, flowers, betel, fruit, scent, akshata, white cloths, songs and instruments, blessings.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.408
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “bhūṣaṇaiḥ puṣpatāṃbūlaphalairgandhākṣatādibhiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Varana materials: ornaments, flowers, betel, fruit, scent, akshata, white cloths, songs and instruments, blessings.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-021
+
+- Factor/status/class: `dur_muhurta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (auspicious acts): the weekday-forbidden muhurtas are to be avoided in auspicious acts.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vāreṣu varjanīyāste muhūrtāḥ śubhakarmasu”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "General (auspicious acts): the weekday-forbidden muhurtas are to be avoided in auspicious acts.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-022
+
+- Factor/status/class: `bhadra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: Vishti not desired in mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “viṣyirneṣṭā tu maṅgale”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "General: Vishti not desired in mangala.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-023
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts): Parigha first half and initial ghatikas of Vishkambha, Vajra, Ganda, Atiganda, Vyaghata, Shula condemned.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214–215
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "General (all acts): Parigha first half and initial ghatikas of Vishkambha, Vajra, Ganda, Atiganda, Vyaghata, Shula condemned.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-024
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same Garuda general yoga-ghatika rule (all acts).
+
+- Citation: Garuda Purana 1,59.42–43
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “etai mṛtyuyutā hyeṣu sarvakarmāṇi varjayet”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-025
+
+- Factor/status/class: `tithi` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vagdana avoids the first day of the month (māsādya), rikta tithis, ashtami and navami. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vivaha: Vagdanavidhi (Kasyapa Samhita quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “मासाद्यदिवसं रिक्तामष्टमीं नवमीं तथा”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Vagdana avoids the first day of the month (māsādya), rikta tithis, ashtami and navami. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-026
+
+- Factor/status/class: `tara_bala` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Requires a day with Moon and tara strength. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “चन्द्रताराबलान्विते”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Requires a day with Moon and tara strength. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-027
+
+- Factor/status/class: `chandra_bala` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Requires Moon strength (same clause as S15). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “चन्द्रताराबलान्विते”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Requires Moon strength (same clause as S15). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-028
+
+- Factor/status/class: `yoga` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Requires a day pure in the five limbs (pañcāṅgaśuddhi); which yogas are impure is NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “पञ्चाङ्गशुद्धिदिवसे”
+
+- source_activity_pair_support: cross_reference_interp
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Requires a day pure in the five limbs (pañcāṅgaśuddhi); which yogas are impure is NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-029
+
+- Factor/status/class: `karana` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same pañcāṅgaśuddhi clause; karana purity criteria are NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “पञ्चाङ्गशुद्धिदिवसे”
+
+- source_activity_pair_support: cross_reference_interp
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same pañcāṅgaśuddhi clause; karana purity criteria are NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-030
+
+- Factor/status/class: `nakshatra` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Under the stars prescribed for marriage (cross-reference to marriage stars). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “विवाहोक्तेषु ऋक्षेषु”
+
+- source_activity_pair_support: cross_reference_interp
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Under the stars prescribed for marriage (cross-reference to marriage stars). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-031
+
+- Factor/status/class: `vara` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On a weekday other than Tuesday. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “कुजवर्जितवासरे”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "On a weekday other than Tuesday. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-032
+
+- Factor/status/class: `procedure` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The girl is chosen (varayet) together with a group of elderly Brahmins, with fragrances, garlands, rice and fruit. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “सहवृद्धद्विजगणो वरयेत्कन्यकां सतीम्”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "The girl is chosen (varayet) together with a group of elderly Brahmins, with fragrances, garlands, rice and fruit. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-033
+
+- Factor/status/class: `deity` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shachi (Indrani) is worshipped first. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “आदौ कृत्वा शचीपूजां पश्चात्सर्वं समाचरेत्”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Shachi (Indrani) is worshipped first. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-034
+
+- Factor/status/class: `sequence` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shachi puja comes first, then everything else. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “आदौ कृत्वा शचीपूजां पश्चात्सर्वं समाचरेत्”
+
+- quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Shachi puja comes first, then everything else. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-035
+
+- Factor/status/class: `nakshatra` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jyotirnibandha (as quoted): Uttarashadha, the three Purvas, Shravana, Dhanishtha, Ashvini, Krittika, Anuradha, or the marriage stars (decoding given by the nibandha itself). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Jyotirnibandha quoted), printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “विश्वर्क्षपूर्वात्रयकर्णयुग्माश्विन्यग्निमैत्रैश्च विवाहभैर्वा”
+
+- quoted_authority: Jyotirnibandha as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Jyotirnibandha (as quoted): Uttarashadha, the three Purvas, Shravana, Dhanishtha, Ashvini, Krittika, Anuradha, or the marriage stars (decoding given by the nibandha itself). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-036
+
+- Factor/status/class: `ritual_direction` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The chooser faces west and chooses the girl, who faces east, with fruit etc. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Jyotirnibandha quoted), printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “प्रत्यङ्मुखस्तां वरयेत्कुमारीं फलादिभिः प्राग्वदनां सुवेषाम्”
+
+- quoted_authority: Jyotirnibandha as quoted by Samskara Ratnamala; original not seen
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "The chooser faces west and chooses the girl, who faces east, with fruit etc. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-037
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Another smriti (as quoted): vagdana in a month fit for marriage. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (smrtyantara quoted), printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “कुर्याद्वैवाहिके मासि वाग्दानं द्विजसत्तमः”
+
+- source_activity_pair_support: cross_reference_interp
+
+- quoted_authority: unnamed smrtyantara as quoted by Samskara Ratnamala
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Another smriti (as quoted): vagdana in a month fit for marriage. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-038
+
+- Factor/status/class: `time_of_day` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Prayoga: at an auspicious muhurta indicated by an astrologer; no clock-time stated. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “ज्योतिर्विदादिष्टे शुभे मुहूर्ते”
+
+- source_activity_pair_support: cross_reference_interp
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Prayoga: at an auspicious muhurta indicated by an astrologer; no clock-time stated. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-039
+
+- Factor/status/class: `ritual_location` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Prayoga: the groom's father and party go to the girl's house after seeing omens and sit in the courtyard. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “कन्यागृहमेत्य प्राङ्गण उपविशेत्”
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Prayoga: the groom's father and party go to the girl's house after seeing omens and sit in the courtyard. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-040
+
+- Factor/status/class: `other_doshas` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Prayoga: omens are observed before setting out (śakuna-darśana); which omens count is not stated here. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
+
+- Citation: Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+
+- Edition: Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)
+
+- URL: https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u
+
+- [TRANSCRIBED] “शकुनदर्शनपूर्वकं”
+
+- source_activity_pair_support: cross_reference_interp
+
+- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc486a56fd0d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Prayoga: omens are observed before setting out (śakuna-darśana); which omens count is not stated here. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-041
+
+- Factor/status/class: `age` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kumari-varana (and gift, mekhala-bandha) is auspicious after the 5th year from birth or conception. HISTORICAL source statement only; must not be operationalised (modern legal marriage-age law governs).
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.146, printed p.78 (inferred)
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “जन्मतो गर्भाधानाद्वा पंचमाब्दात्परं शुभम्”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf92.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: historical_child_age_rule_do_not_implement
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Kumari-varana (and gift, mekhala-bandha) is auspicious after the 5th year from birth or conception. HISTORICAL source statement only; must not be operationalised (modern legal marriage-age law governs).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-042
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Parallel of S14 (same verse, attributed to no authority here): avoid māsādya day, rikta, ashtami, navami. The Hindi tika reads māsādya as Shukla pratipada (commentator layer, Interp.).
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.148 with Bhashatika, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “मासाद्यदिवसं १ रिक्ता ४ । १४ अष्टमीं ८ नवमीं ९ तिथिम्”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Parallel of S14 (same verse, attributed to no authority here): avoid māsādya day, rikta, ashtami, navami. The Hindi tika reads māsādya as Shukla pratipada (commentator layer, Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-043
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Parallel of S20: weekday other than Tuesday.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “कुजवर्जितवासरे”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Parallel of S20: weekday other than Tuesday.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-044
+
+- Factor/status/class: `tara_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Parallel of S15: Moon and tara strength.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “चन्द्रताराबलान्विते”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Parallel of S15: Moon and tara strength.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-045
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Parallel of S16: Moon strength.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “चन्द्रताराबलान्विते”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Parallel of S16: Moon strength.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-046
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Hindi tika to v.144 ("sagai ka muhurta"): three Purvas, Krittika, three Uttaras and Rohini are best for choosing the groom (vara-varana subtype).
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.144 Bhashatika, printed p.78 (inferred)
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “पू. ३, कृ. उ. ३ रो यह नक्षत्र वरके वरनेमें श्रेष्ठ हैं”
+
+- commentary_layer: Hindi Bhashatika
+
+- scan_image: sources/pass5/scan_checks/mp_pdf92.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Hindi tika to v.144 (\"sagai ka muhurta\"): three Purvas, Krittika, three Uttaras and Rohini are best for choosing the groom (vara-varana subtype).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-tithi, paksha, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_direction, ritual_location, time_of_day, scope; absence is not permission.
+lagna_shuddhi, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, calendar_recording, disha_shool, event_relative_day, scope; absence is not permission.

@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### BRIDE_ENTRY-001
@@ -254,6 +254,176 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - execution_status: research_only_scope_compilation_required
 
 
+### BRIDE_ENTRY-006
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava: at the junction of the latter part of the day (evening twilight) he should bring (the bride) into the house.
+
+- Citation: Manava Grhyasutra ManGS_1,14.1
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “aparasminnahaḥ saṃdhau gṛhānpratipādayīta”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-007
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava: enter the dwelling under Rohini or Mula, or whatever is declared puṇya.
+
+- Citation: Manava Grhyasutra ManGS_1,14.6
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “rohiṇyā mūlena vā yadvā puṇyoktam”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-008
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varaha: enter under Revati or Rohini, or whatever is declared puṇya. Differs from ManGS 1.14.6 (Mula) — kept.
+
+- Citation: Varaha Grhyasutra VGrs_15.17
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “revatyā rohiṇyā yadvā puṇyoktam”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-009
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varaha: the bride is brought into the house at the junction of the latter part of the day.
+
+- Citation: Varaha Grhyasutra VGrs_15.14
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “aparasyāhnaḥ saṃdhikāle gṛhān prapādayet”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-010
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka: enter under Rohini or Mula, or what is declared puṇya.
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_28,4
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “rohiṇyā mūlena vā yad vā puṇyoktam”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-011
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava: they enter the village with the cows at sunset, or according to the word of Brahmins.
+
+- Citation: Manava Grhyasutra ManGS_1,13.19
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “gobhiḥ sahāstāmite grāmaṃ praviśanti brāhmaṇavacanādvā”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-012
+
+- Factor/status/class: `event_relative_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bride's entry (vadhu-pravesha) on the 6th or 8th day, or 10th/7th, from the wedding day.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.522
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vadhūpraveśa saṃpattyaidaśame saptame dine”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### BRIDE_ENTRY-013
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Star-passage (insertion @107 after 1.199.22, not constituted text): Kunti with the bride to be taken to Pandu's residence on an auspicious karana, muhurta, nakshatra and tithi.
+
+- Citation: Mahabharata 1.199.22@107_0012
+
+- Edition: GRETIL/BORI electronic text 1999 (Tokunaga et al., rev. J. Smith) of the Critical Edition; star-passages (*/@ numbers) are NOT constituted text
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm
+
+- [VQ] “karaṇena muhūrtena nakṣatreṇa tithau śubhe”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+
 ## Unindexed factors
 
-paksha, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, time_of_day, scope; absence is not permission.
+paksha, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, scope; absence is not permission.

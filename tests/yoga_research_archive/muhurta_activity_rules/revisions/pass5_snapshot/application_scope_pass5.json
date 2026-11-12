@@ -1,0 +1,1299 @@
+{
+  "revision": "pass5",
+  "profiles": [
+    {
+      "activity": "sagai_vagdana",
+      "source_profiles": [
+        {
+          "id": "WITNESS-5d7bf646cc6a",
+          "source_work": "Manava Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-006"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0ce9e94b7980",
+          "source_work": "Varaha Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-007"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-8af43d16f78a",
+          "source_work": "Kathaka Grhyasutra (Laugaksi)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-008"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-543dea48e843",
+          "source_work": "Baudhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-009",
+            "SAGAI_VAGDANA-010",
+            "SAGAI_VAGDANA-011",
+            "SAGAI_VAGDANA-012"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-013",
+            "SAGAI_VAGDANA-014",
+            "SAGAI_VAGDANA-015",
+            "SAGAI_VAGDANA-016",
+            "SAGAI_VAGDANA-017",
+            "SAGAI_VAGDANA-018",
+            "SAGAI_VAGDANA-019",
+            "SAGAI_VAGDANA-020",
+            "SAGAI_VAGDANA-021",
+            "SAGAI_VAGDANA-022",
+            "SAGAI_VAGDANA-023"
+          ],
+          "general_scope_record_ids": [
+            "SAGAI_VAGDANA-021",
+            "SAGAI_VAGDANA-022",
+            "SAGAI_VAGDANA-023"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c7bd790ca360",
+          "source_work": "Garuda Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+          "record_ids": [
+            "SAGAI_VAGDANA-024"
+          ],
+          "general_scope_record_ids": [
+            "SAGAI_VAGDANA-024"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dc486a56fd0d",
+          "source_work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)",
+          "source_class": "nibandha",
+          "edition": "Anandasrama Sanskrit Series 39, Part 1 (1899), ed. Kasinath Shastri Agase / Baba Shastri Phadke, per archive.org title; vivaha section, Vagdanavidhi, pdf 537-538 (printed 529-530 inferred)",
+          "url": "https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u",
+          "record_ids": [
+            "SAGAI_VAGDANA-025",
+            "SAGAI_VAGDANA-026",
+            "SAGAI_VAGDANA-027",
+            "SAGAI_VAGDANA-028",
+            "SAGAI_VAGDANA-029",
+            "SAGAI_VAGDANA-030",
+            "SAGAI_VAGDANA-031",
+            "SAGAI_VAGDANA-032",
+            "SAGAI_VAGDANA-033",
+            "SAGAI_VAGDANA-034",
+            "SAGAI_VAGDANA-035",
+            "SAGAI_VAGDANA-036",
+            "SAGAI_VAGDANA-037",
+            "SAGAI_VAGDANA-038",
+            "SAGAI_VAGDANA-039",
+            "SAGAI_VAGDANA-040"
+          ],
+          "general_scope_record_ids": [
+            "SAGAI_VAGDANA-028",
+            "SAGAI_VAGDANA-029",
+            "SAGAI_VAGDANA-030",
+            "SAGAI_VAGDANA-037",
+            "SAGAI_VAGDANA-038",
+            "SAGAI_VAGDANA-040"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-cf45a3ba1c89",
+          "source_work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan \"Muhurta Prakasha or Chaturthi Lal Prakash\"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)",
+          "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+          "record_ids": [
+            "SAGAI_VAGDANA-041",
+            "SAGAI_VAGDANA-042",
+            "SAGAI_VAGDANA-043",
+            "SAGAI_VAGDANA-044",
+            "SAGAI_VAGDANA-045",
+            "SAGAI_VAGDANA-046"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "simantonnayana",
+      "source_profiles": [
+        {
+          "id": "WITNESS-0382985bea19",
+          "source_work": "Paraskara Grhyasutra (with Parisista)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-055"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-e07ecf7ef30f",
+          "source_work": "Gobhila Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-056"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-28ea5f1e5f41",
+          "source_work": "Khadira Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, Th. U. N. Singh ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-057"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-4496c16718ed",
+          "source_work": "Kausitaki Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-058"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-8af43d16f78a",
+          "source_work": "Kathaka Grhyasutra (Laugaksi)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-059",
+            "SIMANTONNAYANA-060"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-543dea48e843",
+          "source_work": "Baudhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-061"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c2197d39f9c0",
+          "source_work": "Bharadvaja Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-062"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-140b1a274b1d",
+          "source_work": "Hiranyakesi Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-063"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-14cc1f88fe98",
+          "source_work": "Agnivesya Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, L.A. Ravi Varma ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/agngs/agngs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-064"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-646144115ca3",
+          "source_work": "Jaiminiya Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-065",
+            "SIMANTONNAYANA-066"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-46285e996ae9",
+          "source_work": "Vaikhanasa Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, W. Caland ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-067",
+            "SIMANTONNAYANA-068"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-069",
+            "SIMANTONNAYANA-070",
+            "SIMANTONNAYANA-071",
+            "SIMANTONNAYANA-072",
+            "SIMANTONNAYANA-073",
+            "SIMANTONNAYANA-074",
+            "SIMANTONNAYANA-075",
+            "SIMANTONNAYANA-076",
+            "SIMANTONNAYANA-077",
+            "SIMANTONNAYANA-078",
+            "SIMANTONNAYANA-079",
+            "SIMANTONNAYANA-080"
+          ],
+          "general_scope_record_ids": [
+            "SIMANTONNAYANA-077",
+            "SIMANTONNAYANA-078",
+            "SIMANTONNAYANA-079",
+            "SIMANTONNAYANA-080"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c7bd790ca360",
+          "source_work": "Garuda Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-081"
+          ],
+          "general_scope_record_ids": [
+            "SIMANTONNAYANA-081"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-df27dcc062e8",
+          "source_work": "Shighrabodha (with Hindi commentary)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan id \"shighrabodha\"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)",
+          "url": "https://archive.org/details/shighrabodha",
+          "record_ids": [
+            "SIMANTONNAYANA-082",
+            "SIMANTONNAYANA-083",
+            "SIMANTONNAYANA-084",
+            "SIMANTONNAYANA-085",
+            "SIMANTONNAYANA-086"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "source_profiles": [
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-020"
+          ],
+          "general_scope_record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-020"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c5a51fc1ac4e",
+          "source_work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+          "source_class": "nibandha",
+          "edition": "Pandit Sri Rama Krsna, 1938 (DLI 2015.485512 catalogue data; imprint not title-page collated). Prathama kanda, sodasi kandika (Shashthi-puja), printed pp.454-460 = pdf 512-518",
+          "url": "https://archive.org/details/in.ernet.dli.2015.485512",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-021",
+            "CHHATHI_SHASHTHI_PUJA-022",
+            "CHHATHI_SHASHTHI_PUJA-023",
+            "CHHATHI_SHASHTHI_PUJA-024",
+            "CHHATHI_SHASHTHI_PUJA-025",
+            "CHHATHI_SHASHTHI_PUJA-026",
+            "CHHATHI_SHASHTHI_PUJA-027",
+            "CHHATHI_SHASHTHI_PUJA-028",
+            "CHHATHI_SHASHTHI_PUJA-029",
+            "CHHATHI_SHASHTHI_PUJA-030",
+            "CHHATHI_SHASHTHI_PUJA-031",
+            "CHHATHI_SHASHTHI_PUJA-032",
+            "CHHATHI_SHASHTHI_PUJA-033"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "source_profiles": [
+        {
+          "id": "WITNESS-ade0c3a3ebd3",
+          "source_work": "Brhadyatra (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-039"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c2197d39f9c0",
+          "source_work": "Bharadvaja Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-040",
+            "GRIHA_PRAVESH_NEW-041"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-03fed3a248c3",
+          "source_work": "Sankhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-042",
+            "GRIHA_PRAVESH_NEW-043"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-4496c16718ed",
+          "source_work": "Kausitaki Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-044"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-def4e9557966",
+          "source_work": "Asvalayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-045"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0382985bea19",
+          "source_work": "Paraskara Grhyasutra (with Parisista)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-046"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-5d7bf646cc6a",
+          "source_work": "Manava Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-047"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_NEW-047"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-048",
+            "GRIHA_PRAVESH_NEW-049",
+            "GRIHA_PRAVESH_NEW-050",
+            "GRIHA_PRAVESH_NEW-051",
+            "GRIHA_PRAVESH_NEW-052",
+            "GRIHA_PRAVESH_NEW-053",
+            "GRIHA_PRAVESH_NEW-054",
+            "GRIHA_PRAVESH_NEW-055",
+            "GRIHA_PRAVESH_NEW-056",
+            "GRIHA_PRAVESH_NEW-057",
+            "GRIHA_PRAVESH_NEW-058",
+            "GRIHA_PRAVESH_NEW-059",
+            "GRIHA_PRAVESH_NEW-060",
+            "GRIHA_PRAVESH_NEW-061",
+            "GRIHA_PRAVESH_NEW-062",
+            "GRIHA_PRAVESH_NEW-063",
+            "GRIHA_PRAVESH_NEW-064",
+            "GRIHA_PRAVESH_NEW-065",
+            "GRIHA_PRAVESH_NEW-066"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_NEW-063",
+            "GRIHA_PRAVESH_NEW-064",
+            "GRIHA_PRAVESH_NEW-065",
+            "GRIHA_PRAVESH_NEW-066"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-a9a840f554f8",
+          "source_work": "Agni Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-067",
+            "GRIHA_PRAVESH_NEW-068",
+            "GRIHA_PRAVESH_NEW-069",
+            "GRIHA_PRAVESH_NEW-070"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c7bd790ca360",
+          "source_work": "Garuda Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-071"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_NEW-071"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-cf45a3ba1c89",
+          "source_work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan \"Muhurta Prakasha or Chaturthi Lal Prakash\"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)",
+          "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-072"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_NEW-072"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-df27dcc062e8",
+          "source_work": "Shighrabodha (with Hindi commentary)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan id \"shighrabodha\"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)",
+          "url": "https://archive.org/details/shighrabodha",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-073",
+            "GRIHA_PRAVESH_NEW-074",
+            "GRIHA_PRAVESH_NEW-075",
+            "GRIHA_PRAVESH_NEW-076",
+            "GRIHA_PRAVESH_NEW-077",
+            "GRIHA_PRAVESH_NEW-078",
+            "GRIHA_PRAVESH_NEW-079"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_NEW-079"
+          ],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "source_profiles": [
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-009",
+            "GRIHA_PRAVESH_OLD-010",
+            "GRIHA_PRAVESH_OLD-011"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-009",
+            "GRIHA_PRAVESH_OLD-010",
+            "GRIHA_PRAVESH_OLD-011"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-cf45a3ba1c89",
+          "source_work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan \"Muhurta Prakasha or Chaturthi Lal Prakash\"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)",
+          "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-012"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-012"
+          ],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "source_profiles": [
+        {
+          "id": "WITNESS-ade0c3a3ebd3",
+          "source_work": "Brhadyatra (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-005"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-03fed3a248c3",
+          "source_work": "Sankhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-006"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-4496c16718ed",
+          "source_work": "Kausitaki Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-007"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0382985bea19",
+          "source_work": "Paraskara Grhyasutra (with Parisista)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-008"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0ce9e94b7980",
+          "source_work": "Varaha Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-009"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-def4e9557966",
+          "source_work": "Asvalayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-010"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-011",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-012"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-012"
+          ],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "vivah",
+      "source_profiles": [
+        {
+          "id": "WITNESS-e4cb80bd6b76",
+          "source_work": "Vivahapatala (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm",
+          "record_ids": [
+            "VIVAH-049",
+            "VIVAH-050",
+            "VIVAH-051",
+            "VIVAH-052",
+            "VIVAH-053",
+            "VIVAH-054",
+            "VIVAH-055",
+            "VIVAH-056",
+            "VIVAH-057",
+            "VIVAH-058",
+            "VIVAH-059",
+            "VIVAH-060",
+            "VIVAH-061",
+            "VIVAH-062",
+            "VIVAH-063",
+            "VIVAH-064",
+            "VIVAH-065",
+            "VIVAH-066",
+            "VIVAH-067",
+            "VIVAH-068",
+            "VIVAH-069",
+            "VIVAH-070",
+            "VIVAH-071",
+            "VIVAH-072",
+            "VIVAH-073",
+            "VIVAH-074",
+            "VIVAH-075",
+            "VIVAH-076",
+            "VIVAH-077",
+            "VIVAH-078",
+            "VIVAH-079",
+            "VIVAH-080",
+            "VIVAH-081",
+            "VIVAH-082",
+            "VIVAH-083",
+            "VIVAH-084",
+            "VIVAH-085"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-5d7bf646cc6a",
+          "source_work": "Manava Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+          "record_ids": [
+            "VIVAH-086"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0ce9e94b7980",
+          "source_work": "Varaha Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm",
+          "record_ids": [
+            "VIVAH-087",
+            "VIVAH-102"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-8af43d16f78a",
+          "source_work": "Kathaka Grhyasutra (Laugaksi)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm",
+          "record_ids": [
+            "VIVAH-088",
+            "VIVAH-089"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0382985bea19",
+          "source_work": "Paraskara Grhyasutra (with Parisista)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+          "record_ids": [
+            "VIVAH-090",
+            "VIVAH-091",
+            "VIVAH-092"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-03fed3a248c3",
+          "source_work": "Sankhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+          "record_ids": [
+            "VIVAH-093",
+            "VIVAH-094",
+            "VIVAH-111"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-4496c16718ed",
+          "source_work": "Kausitaki Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+          "record_ids": [
+            "VIVAH-095"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-e07ecf7ef30f",
+          "source_work": "Gobhila Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+          "record_ids": [
+            "VIVAH-096",
+            "VIVAH-097"
+          ],
+          "general_scope_record_ids": [
+            "VIVAH-097"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-977dcad9dcd1",
+          "source_work": "Apastamba Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm",
+          "record_ids": [
+            "VIVAH-098",
+            "VIVAH-099",
+            "VIVAH-100",
+            "VIVAH-101"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-543dea48e843",
+          "source_work": "Baudhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+          "record_ids": [
+            "VIVAH-103",
+            "VIVAH-104",
+            "VIVAH-105",
+            "VIVAH-106"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c2197d39f9c0",
+          "source_work": "Bharadvaja Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+          "record_ids": [
+            "VIVAH-107",
+            "VIVAH-108"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dc645cc7d859",
+          "source_work": "Baudhayana Grhyasesasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Sesasutra section of the same TITUS file); TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+          "record_ids": [
+            "VIVAH-109",
+            "VIVAH-110"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "VIVAH-112",
+            "VIVAH-113",
+            "VIVAH-114",
+            "VIVAH-115",
+            "VIVAH-116",
+            "VIVAH-117",
+            "VIVAH-118",
+            "VIVAH-119",
+            "VIVAH-120",
+            "VIVAH-121",
+            "VIVAH-122",
+            "VIVAH-123",
+            "VIVAH-124",
+            "VIVAH-125",
+            "VIVAH-126",
+            "VIVAH-127",
+            "VIVAH-128",
+            "VIVAH-129",
+            "VIVAH-130",
+            "VIVAH-131",
+            "VIVAH-132",
+            "VIVAH-133",
+            "VIVAH-134",
+            "VIVAH-135",
+            "VIVAH-136",
+            "VIVAH-137",
+            "VIVAH-138",
+            "VIVAH-139",
+            "VIVAH-140",
+            "VIVAH-141",
+            "VIVAH-142",
+            "VIVAH-143",
+            "VIVAH-144",
+            "VIVAH-145",
+            "VIVAH-146",
+            "VIVAH-147",
+            "VIVAH-148",
+            "VIVAH-149",
+            "VIVAH-150",
+            "VIVAH-151",
+            "VIVAH-152"
+          ],
+          "general_scope_record_ids": [
+            "VIVAH-149",
+            "VIVAH-150",
+            "VIVAH-151",
+            "VIVAH-152"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-a9a840f554f8",
+          "source_work": "Agni Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm",
+          "record_ids": [
+            "VIVAH-153",
+            "VIVAH-154",
+            "VIVAH-155",
+            "VIVAH-156",
+            "VIVAH-157",
+            "VIVAH-158",
+            "VIVAH-159",
+            "VIVAH-160",
+            "VIVAH-161",
+            "VIVAH-162",
+            "VIVAH-163",
+            "VIVAH-164",
+            "VIVAH-165",
+            "VIVAH-166",
+            "VIVAH-167",
+            "VIVAH-168",
+            "VIVAH-169",
+            "VIVAH-170",
+            "VIVAH-171",
+            "VIVAH-172",
+            "VIVAH-173",
+            "VIVAH-174",
+            "VIVAH-175"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c7bd790ca360",
+          "source_work": "Garuda Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+          "record_ids": [
+            "VIVAH-176",
+            "VIVAH-177"
+          ],
+          "general_scope_record_ids": [
+            "VIVAH-177"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-1d47ed916757",
+          "source_work": "Rgveda Samhita",
+          "source_class": "shruti",
+          "edition": "GRETIL e-text of Th. Aufrecht ed. (2nd ed. 1877), labels RV_m,sss.vv",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+          "record_ids": [
+            "VIVAH-178"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-6f6805fa863d",
+          "source_work": "Atharvaveda Samhita (Saunaka)",
+          "source_class": "shruti",
+          "edition": "GRETIL 1_sanskr archive file avs___u.htm (Saunaka recension, unaccented; based on C. Orlandi transliteration, Pisa 1991, collated with Roth–Whitney 1856; input Petr/Vavrousek, rev. A. Griffiths 2009, per file header); labels AVŚ_k,s.v",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm",
+          "record_ids": [
+            "VIVAH-179"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-f6bfa14f5e23",
+          "source_work": "Valmiki Ramayana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+          "record_ids": [
+            "VIVAH-180",
+            "VIVAH-181"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-d0ff95802a6f",
+          "source_work": "Mahabharata",
+          "source_class": "purana",
+          "edition": "GRETIL/BORI electronic text 1999 (Tokunaga et al., rev. J. Smith) of the Critical Edition; star-passages (*/@ numbers) are NOT constituted text",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm",
+          "record_ids": [
+            "VIVAH-182"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-545f5bf53856",
+          "source_work": "Kumarasambhava (Kalidasa)",
+          "source_class": "custom",
+          "edition": "GRETIL e-text sa_kAlidAsa-kumArasaMbhava, labels Ks_c.v",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-kumArasaMbhava.htm",
+          "record_ids": [
+            "VIVAH-183",
+            "VIVAH-184"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-cf45a3ba1c89",
+          "source_work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan \"Muhurta Prakasha or Chaturthi Lal Prakash\"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)",
+          "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+          "record_ids": [
+            "VIVAH-185"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P5-EDGE-001",
+        "P5-EDGE-002",
+        "P5-EDGE-003",
+        "P5-EDGE-004",
+        "P5-EDGE-009",
+        "P5-EDGE-010",
+        "P5-EDGE-011",
+        "P5-EDGE-012",
+        "P5-EDGE-017"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "travel",
+      "source_profiles": [
+        {
+          "id": "WITNESS-ade0c3a3ebd3",
+          "source_work": "Brhadyatra (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm",
+          "record_ids": [
+            "TRAVEL-029",
+            "TRAVEL-030",
+            "TRAVEL-031",
+            "TRAVEL-032",
+            "TRAVEL-033",
+            "TRAVEL-034",
+            "TRAVEL-035",
+            "TRAVEL-036",
+            "TRAVEL-037",
+            "TRAVEL-038",
+            "TRAVEL-039",
+            "TRAVEL-040",
+            "TRAVEL-041",
+            "TRAVEL-042",
+            "TRAVEL-043",
+            "TRAVEL-044",
+            "TRAVEL-045",
+            "TRAVEL-046",
+            "TRAVEL-047",
+            "TRAVEL-048",
+            "TRAVEL-049",
+            "TRAVEL-050",
+            "TRAVEL-051",
+            "TRAVEL-052",
+            "TRAVEL-053",
+            "TRAVEL-054",
+            "TRAVEL-055"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-03fed3a248c3",
+          "source_work": "Sankhayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+          "record_ids": [
+            "TRAVEL-056"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-def4e9557966",
+          "source_work": "Asvalayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+          "record_ids": [
+            "TRAVEL-057"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94c0054e8e8c",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+          "record_ids": [
+            "TRAVEL-058",
+            "TRAVEL-059",
+            "TRAVEL-060",
+            "TRAVEL-061",
+            "TRAVEL-062",
+            "TRAVEL-063",
+            "TRAVEL-064",
+            "TRAVEL-065",
+            "TRAVEL-066",
+            "TRAVEL-067",
+            "TRAVEL-068",
+            "TRAVEL-069",
+            "TRAVEL-070",
+            "TRAVEL-071",
+            "TRAVEL-072",
+            "TRAVEL-073",
+            "TRAVEL-074",
+            "TRAVEL-075",
+            "TRAVEL-076",
+            "TRAVEL-077",
+            "TRAVEL-078",
+            "TRAVEL-079",
+            "TRAVEL-080"
+          ],
+          "general_scope_record_ids": [
+            "TRAVEL-080"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-a9a840f554f8",
+          "source_work": "Agni Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm",
+          "record_ids": [
+            "TRAVEL-081",
+            "TRAVEL-082",
+            "TRAVEL-083",
+            "TRAVEL-084"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c7bd790ca360",
+          "source_work": "Garuda Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+          "record_ids": [
+            "TRAVEL-085",
+            "TRAVEL-086",
+            "TRAVEL-087",
+            "TRAVEL-088"
+          ],
+          "general_scope_record_ids": [
+            "TRAVEL-088"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-f6bfa14f5e23",
+          "source_work": "Valmiki Ramayana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+          "record_ids": [
+            "TRAVEL-089",
+            "TRAVEL-090"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-cf45a3ba1c89",
+          "source_work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+          "source_class": "jyotisha",
+          "edition": "archive.org scan \"Muhurta Prakasha or Chaturthi Lal Prakash\"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)",
+          "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+          "record_ids": [
+            "TRAVEL-091"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P5-EDGE-005",
+        "P5-EDGE-006",
+        "P5-EDGE-007",
+        "P5-EDGE-008",
+        "P5-EDGE-013",
+        "P5-EDGE-014",
+        "P5-EDGE-015",
+        "P5-EDGE-016"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    }
+  ],
+  "policy": "Pass5 profiles are per source witness. Do not union profiles or rank them without a cited source-local edge."
+}

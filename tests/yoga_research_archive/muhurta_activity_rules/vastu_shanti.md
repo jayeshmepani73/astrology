@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### VASTU_SHANTI-001
@@ -195,11 +195,30 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - [VQ] “वास्तुहोमं तु कारयेत्”
 
-- source_class_mapping_note: The required six-class vocabulary has no agama. smriti is a broad post-Vedic normative administrative bucket, NOT a claim this Agama is a Dharmasmrti. text_type is authoritative; future schema may add agama.
+- execution_status: research_only_scope_compilation_required
+
+
+### VASTU_SHANTI-008
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jaiminiya: wishing increase of the house, perform grhashanti month by month, season by season or yearly, in the bright fortnight under a puṇya nakshatra.
+
+- Citation: Jaiminiya Grhyasutra JaimGS_2.6
+
+- Edition: GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
+
+- [VQ] “puṇye nakṣatre gṛhaśāntimārabhetā”
 
 - execution_status: research_only_scope_compilation_required
 
 
 ## Unindexed factors
 
-tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_direction, ritual_location, time_of_day, scope; absence is not permission.
+tithi, vara, tara_bala, chandra_bala, yoga, karana, lagna, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_direction, ritual_location, time_of_day, scope; absence is not permission.

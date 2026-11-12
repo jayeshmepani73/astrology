@@ -1877,3 +1877,454 @@ Artifact changes: REGION-001–004 changed; WINDOW-008 provenance-note corrected
 - Batch 2 `pass5_work/ev_batch2_grhya.py`: 88 VQ readings from 17 Grhya Sutra witnesses (GRETIL: Asvalayana, Sankhayana, Manava, Varaha, Jaiminiya; TITUS: Paraskara, Gobhila, Khadira, Kausitaki, Apastamba, Baudhayana (+Sesasutra), Bharadvaja, Hiranyakesin, Kathaka, Vaikhanasa, Agnivesya). Covers varana stars (sagai, scope-guarded), marriage season/month/star/ayana variants, simanta month conflicts (3rd/4th/6th/7th/8th kept unresolved), house building/entry, return-from-journey procedures, bride-entry time and stars, plus other samskaras.
 - Quote validation (`pass5_work/validate_quotes.py`, TITUS ʰ/r̥ normalisation): 154/154 quotes found in local copies.
 - Earlier interrupted attempt (Nov 7, 10:24 IST) had only downloaded sources into `sources/pass5/`; those files are reused, nothing deleted.
+
+### Pass5 batch 3 (2026-11-12 IST) — staged
+- `pass5_work/ev_batch3_narada_purana.py`: 117 VQ readings from Narada Purana 1.56 (GRETIL typed; source_class purana). Distinct work from the existing Narada Samhita (Khemraj 1906) records — parallels not merged. Covers vivah (month, age parity, asta day-counts, eclipse day-windows, 21 doshas incl. durmuhurta, vishaghati, gandanta, regional latta/pata, precedence of panchanga limbs), kanya-varana (sagai, scope-guarded), simanta (months 4/6/8, weekdays, tithi), new-house entry (ayana, months, stars, weekday, tithi, day/night vs forenoon conflict, Sun-on-left direction, vastu-puja previous day), travel (tithi, weekday and star shula, lalata, Venus/pratishukra with gotra exceptions, panchaka, Abhijit waiver, Vijaya day, food/deity procedure). General-scope verses flagged `general_rule_*`.
+- 117/117 quotes validated against local copy.
+
+### Pass5 batch 4–5 (2026-11-12 IST) — staged
+- `ev_batch4_agni_garuda.py`: 43 VQ readings — Agni Purana 121, 126–127, 154 (Mitra ed. via GRETIL) and Garuda Purana 1.59–61 (Venkatesvara via GRETIL): marriage asta/Leo-Jupiter/retrograde bans, months, weekdays, rikta, Vishti, star lists (two internally differing AP lists kept), dual-sign lagnas, yoga-ghatika rules (AP 3/5 vs GP 5/7 vs NP — conflict kept), house-building months/stars/malimluca, house-entry stars, travel stars and direction groups.
+- `ev_batch5_veda_itihasa_kavya.py`: 10 narrative attestations (RV 10.85.13, AVŚ 14.1.13, Ramayana 1.70.24, 1.71.12, 6.4.3–4, MBh 1.190.5 and star-passage after 1.199.22, Kumarasambhava 7.1, 7.6), flagged `narrative_attestation_not_rule`.
+- All quotes validated.
+
+- Batch 6 (2026-11-12 IST): `pass5_work/ev_batch6_scan_nibandha.py` — 51 page-image-checked records (status T, TRANSCRIBED): Samskara Ganapati Shashthi-puja (chhathi day/time/sequence/location/direction/regional/deity/apavada), Samskara Ratnamala Vagdanavidhi (sagai tithi/vara/tara/chandra/yoga/karana/nakshatra/masa/direction/location/deity/sequence), Muhurta Prakasha 5.144–152 (sagai; janma- vs nama-rashi), Shighrabodha (simanta, griha pravesh). Short transcriptions in sources/pass5/scan_checks/transcriptions_pass5.txt; 0 quote misses.
+
+
+# Pass5 — final (2026-11-12 07:50 IST)
+
+```json
+{
+  "activities": 59,
+  "activity_records": 1603,
+  "pass4_baseline_records": 1228,
+  "existing_ids_retained": 1228,
+  "new_evidence_records_pass5": 375,
+  "new_status_counts": {
+    "P": 322,
+    "W": 2,
+    "T": 51
+  },
+  "changed_existing_records": 0,
+  "precedence_edges_pass5": 17,
+  "source_activity_cells": 190,
+  "scan_supported_source_activity_cells": 65,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "sagai_vagdana": {
+      "not_found": "42->26",
+      "partial": "7->23"
+    },
+    "simantonnayana": {
+      "not_found": "32->27",
+      "partial": "62->67"
+    },
+    "chhathi_shashthi_puja": {
+      "not_found": "39->35",
+      "partial": "16->20"
+    },
+    "griha_pravesh_new": {
+      "not_found": "31->21",
+      "partial": "48->58"
+    },
+    "griha_pravesh_old": {
+      "not_found": "43->39",
+      "partial": "8->12"
+    },
+    "griha_pravesh_after_travel": {
+      "not_found": "44->40",
+      "partial": "6->10"
+    },
+    "vivah": {
+      "not_found": "30->15",
+      "partial": "45->60"
+    },
+    "travel": {
+      "not_found": "39->21",
+      "partial": "34->52"
+    }
+  }
+}
+```
+
+- `SAGAI_VAGDANA-006` [new_evidence_pass5] Manava Grhyasutra ManGS_1,7.4
+- `SAGAI_VAGDANA-007` [new_evidence_pass5] Varaha Grhyasutra VGrs_10.3
+- `SAGAI_VAGDANA-008` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_14,2
+- `SAGAI_VAGDANA-009` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.14
+- `SAGAI_VAGDANA-010` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.14
+- `SAGAI_VAGDANA-011` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.14
+- `SAGAI_VAGDANA-012` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.14–16
+- `SAGAI_VAGDANA-013` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-014` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-015` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-016` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-017` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-018` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- `SAGAI_VAGDANA-019` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.408–409
+- `SAGAI_VAGDANA-020` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.408
+- `SAGAI_VAGDANA-021` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `SAGAI_VAGDANA-022` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+- `SAGAI_VAGDANA-023` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214–215
+- `SAGAI_VAGDANA-024` [new_evidence_pass5] Garuda Purana 1,59.42–43
+- `SAGAI_VAGDANA-025` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vivaha: Vagdanavidhi (Kasyapa Samhita quoted), printed p.529
+- `SAGAI_VAGDANA-026` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-027` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-028` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-029` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-030` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-031` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-032` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-033` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-034` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- `SAGAI_VAGDANA-035` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Jyotirnibandha quoted), printed p.530
+- `SAGAI_VAGDANA-036` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Jyotirnibandha quoted), printed p.530
+- `SAGAI_VAGDANA-037` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (smrtyantara quoted), printed p.530
+- `SAGAI_VAGDANA-038` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+- `SAGAI_VAGDANA-039` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+- `SAGAI_VAGDANA-040` [new_evidence_pass5] Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanaprayoga, printed p.530
+- `SAGAI_VAGDANA-041` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.146, printed p.78 (inferred)
+- `SAGAI_VAGDANA-042` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.148 with Bhashatika, printed p.79
+- `SAGAI_VAGDANA-043` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+- `SAGAI_VAGDANA-044` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+- `SAGAI_VAGDANA-045` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+- `SAGAI_VAGDANA-046` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.144 Bhashatika, printed p.78 (inferred)
+- `VIVAH-049` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_16
+- `VIVAH-050` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_16
+- `VIVAH-051` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_17
+- `VIVAH-052` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_17
+- `VIVAH-053` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_17
+- `VIVAH-054` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_18
+- `VIVAH-055` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_19
+- `VIVAH-056` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_20
+- `VIVAH-057` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_21
+- `VIVAH-058` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_21
+- `VIVAH-059` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_22
+- `VIVAH-060` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_22
+- `VIVAH-061` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_23
+- `VIVAH-062` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_24
+- `VIVAH-063` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_39
+- `VIVAH-064` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_40
+- `VIVAH-065` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_41
+- `VIVAH-066` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_44
+- `VIVAH-067` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_47
+- `VIVAH-068` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_72
+- `VIVAH-069` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_73
+- `VIVAH-070` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_74
+- `VIVAH-071` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_74
+- `VIVAH-072` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_75
+- `VIVAH-073` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_76
+- `VIVAH-074` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_78
+- `VIVAH-075` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_79
+- `VIVAH-076` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_80
+- `VIVAH-077` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_81
+- `VIVAH-078` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_82
+- `VIVAH-079` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_83
+- `VIVAH-080` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_84
+- `VIVAH-081` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_87
+- `VIVAH-082` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_88
+- `VIVAH-083` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_89
+- `VIVAH-084` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_8
+- `VIVAH-085` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_9
+- `VIVAH-086` [new_evidence_pass5] Manava Grhyasutra ManGS_1,7.5
+- `VIVAH-087` [new_evidence_pass5] Varaha Grhyasutra VGrs_10.4
+- `VIVAH-088` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_14,8
+- `VIVAH-089` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_14,1
+- `VIVAH-090` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 1.4.7
+- `VIVAH-091` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 1.4.5
+- `VIVAH-092` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 1.4.5
+- `VIVAH-093` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_1.5.5
+- `VIVAH-094` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_1.5.5
+- `VIVAH-095` [new_evidence_pass5] Kausitaki Grhyasutra 1.1.8
+- `VIVAH-096` [new_evidence_pass5] Gobhila Grhyasutra 2.1.1
+- `VIVAH-097` [new_evidence_pass5] Gobhila Grhyasutra 1.1.3–4
+- `VIVAH-098` [new_evidence_pass5] Apastamba Grhyasutra 1.2.12
+- `VIVAH-099` [new_evidence_pass5] Apastamba Grhyasutra 1.2.13
+- `VIVAH-100` [new_evidence_pass5] Apastamba Grhyasutra 1.3.1–2
+- `VIVAH-101` [new_evidence_pass5] Apastamba Grhyasutra 1.3.3,1.3.5
+- `VIVAH-102` [new_evidence_pass5] Varaha Grhyasutra VGrs_3.13
+- `VIVAH-103` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.18
+- `VIVAH-104` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.19
+- `VIVAH-105` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.20
+- `VIVAH-106` [new_evidence_pass5] Baudhayana Grhyasutra 1.1.22
+- `VIVAH-107` [new_evidence_pass5] Bharadvaja Grhyasutra 1.11.2
+- `VIVAH-108` [new_evidence_pass5] Bharadvaja Grhyasutra 1.12.1
+- `VIVAH-109` [new_evidence_pass5] Baudhayana Grhyasesasutra 1.14.2
+- `VIVAH-110` [new_evidence_pass5] Baudhayana Grhyasesasutra 2.12.1
+- `VIVAH-111` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_1.1.7
+- `VIVAH-112` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.125–126
+- `VIVAH-113` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.415
+- `VIVAH-114` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.416
+- `VIVAH-115` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.420
+- `VIVAH-116` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.417
+- `VIVAH-117` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+- `VIVAH-118` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+- `VIVAH-119` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.419
+- `VIVAH-120` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.421
+- `VIVAH-121` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422
+- `VIVAH-122` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424
+- `VIVAH-123` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- `VIVAH-124` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- `VIVAH-125` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- `VIVAH-126` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426
+- `VIVAH-127` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201
+- `VIVAH-128` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.427
+- `VIVAH-129` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.429–432
+- `VIVAH-130` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.440
+- `VIVAH-131` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.438
+- `VIVAH-132` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.469
+- `VIVAH-133` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.443–444
+- `VIVAH-134` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.445–446
+- `VIVAH-135` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447–449
+- `VIVAH-136` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.450–451
+- `VIVAH-137` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.452–453
+- `VIVAH-138` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.454–455
+- `VIVAH-139` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.468
+- `VIVAH-140` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.472
+- `VIVAH-141` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.482
+- `VIVAH-142` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.486–489
+- `VIVAH-143` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.490
+- `VIVAH-144` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.510–511
+- `VIVAH-145` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.512–513
+- `VIVAH-146` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.515
+- `VIVAH-147` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.516
+- `VIVAH-148` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.411–414
+- `VIVAH-149` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220–221
+- `VIVAH-150` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221–223
+- `VIVAH-151` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214–215
+- `VIVAH-152` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.198–200
+- `VIVAH-153` [new_evidence_pass5] Agni Purana 121.4cd
+- `VIVAH-154` [new_evidence_pass5] Agni Purana 121.5
+- `VIVAH-155` [new_evidence_pass5] Agni Purana 121.6
+- `VIVAH-156` [new_evidence_pass5] Agni Purana 121.7ab
+- `VIVAH-157` [new_evidence_pass5] Agni Purana 121.7ab
+- `VIVAH-158` [new_evidence_pass5] Agni Purana 121.7ab
+- `VIVAH-159` [new_evidence_pass5] Agni Purana 121.7ab
+- `VIVAH-160` [new_evidence_pass5] Agni Purana 121.7cd
+- `VIVAH-161` [new_evidence_pass5] Agni Purana 121.7cd
+- `VIVAH-162` [new_evidence_pass5] Agni Purana 121.8ab
+- `VIVAH-163` [new_evidence_pass5] Agni Purana 121.8cd
+- `VIVAH-164` [new_evidence_pass5] Agni Purana 121.9
+- `VIVAH-165` [new_evidence_pass5] Agni Purana 154.13ab
+- `VIVAH-166` [new_evidence_pass5] Agni Purana 154.13cd
+- `VIVAH-167` [new_evidence_pass5] Agni Purana 154.14ab
+- `VIVAH-168` [new_evidence_pass5] Agni Purana 154.14cd
+- `VIVAH-169` [new_evidence_pass5] Agni Purana 154.15
+- `VIVAH-170` [new_evidence_pass5] Agni Purana 154.16ab
+- `VIVAH-171` [new_evidence_pass5] Agni Purana 154.16cd–18ab
+- `VIVAH-172` [new_evidence_pass5] Agni Purana 154.18cd
+- `VIVAH-173` [new_evidence_pass5] Agni Purana 154.12
+- `VIVAH-174` [new_evidence_pass5] Agni Purana 127.17–18
+- `VIVAH-175` [new_evidence_pass5] Agni Purana 127.1–2
+- `VIVAH-176` [new_evidence_pass5] Garuda Purana 1,61.12
+- `VIVAH-177` [new_evidence_pass5] Garuda Purana 1,59.42–43
+- `VIVAH-178` [new_evidence_pass5] Rgveda Samhita RV_10,085.13
+- `VIVAH-179` [new_evidence_pass5] Atharvaveda Samhita (Saunaka) AVŚ_14,1.13
+- `VIVAH-180` [new_evidence_pass5] Valmiki Ramayana R_1,070.024
+- `VIVAH-181` [new_evidence_pass5] Valmiki Ramayana R_1,071.012
+- `VIVAH-182` [new_evidence_pass5] Mahabharata 1.190.5
+- `VIVAH-183` [new_evidence_pass5] Kumarasambhava (Kalidasa) Ks_7.1
+- `VIVAH-184` [new_evidence_pass5] Kumarasambhava (Kalidasa) Ks_7.6
+- `VIVAH-185` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.152, printed p.79
+- `SIMANTONNAYANA-055` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 1.15.2–3
+- `SIMANTONNAYANA-056` [new_evidence_pass5] Gobhila Grhyasutra 2.7.1–2
+- `SIMANTONNAYANA-057` [new_evidence_pass5] Khadira Grhyasutra 2.2.24
+- `SIMANTONNAYANA-058` [new_evidence_pass5] Kausitaki Grhyasutra 1.14.1
+- `SIMANTONNAYANA-059` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_31,1a
+- `SIMANTONNAYANA-060` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_31,2
+- `SIMANTONNAYANA-061` [new_evidence_pass5] Baudhayana Grhyasutra 1.10.1
+- `SIMANTONNAYANA-062` [new_evidence_pass5] Bharadvaja Grhyasutra 1.21.1
+- `SIMANTONNAYANA-063` [new_evidence_pass5] Hiranyakesi Grhyasutra 2.1.1.2
+- `SIMANTONNAYANA-064` [new_evidence_pass5] Agnivesya Grhyasutra 2.1.2.2
+- `SIMANTONNAYANA-065` [new_evidence_pass5] Jaiminiya Grhyasutra JaimGS_1.7
+- `SIMANTONNAYANA-066` [new_evidence_pass5] Jaiminiya Grhyasutra JaimGS_1.7
+- `SIMANTONNAYANA-067` [new_evidence_pass5] Vaikhanasa Grhyasutra 1.3.12
+- `SIMANTONNAYANA-068` [new_evidence_pass5] Vaikhanasa Grhyasutra 1.3.11–12
+- `SIMANTONNAYANA-069` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321
+- `SIMANTONNAYANA-070` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+- `SIMANTONNAYANA-071` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+- `SIMANTONNAYANA-072` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- `SIMANTONNAYANA-073` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- `SIMANTONNAYANA-074` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- `SIMANTONNAYANA-075` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- `SIMANTONNAYANA-076` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325
+- `SIMANTONNAYANA-077` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `SIMANTONNAYANA-078` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+- `SIMANTONNAYANA-079` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220
+- `SIMANTONNAYANA-080` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `SIMANTONNAYANA-081` [new_evidence_pass5] Garuda Purana 1,59.42–43
+- `SIMANTONNAYANA-082` [new_evidence_pass5] Shighrabodha (with Hindi commentary) Pumsavana-simanta muhurta v.5, printed p.45 (inferred)
+- `SIMANTONNAYANA-083` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- `SIMANTONNAYANA-084` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- `SIMANTONNAYANA-085` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- `SIMANTONNAYANA-086` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
+- `PUMSAVANA-030` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_1.20.1–2
+- `PUMSAVANA-031` [new_evidence_pass5] Bharadvaja Grhyasutra 1.22.1
+- `PUMSAVANA-032` [new_evidence_pass5] Vaikhanasa Grhyasutra 1.3.11
+- `CHHATHI_SHASHTHI_PUJA-020` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `CHHATHI_SHASHTHI_PUJA-021` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16 (Shashthi-puja), printed p.454
+- `CHHATHI_SHASHTHI_PUJA-022` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.454
+- `CHHATHI_SHASHTHI_PUJA-023` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.454
+- `CHHATHI_SHASHTHI_PUJA-024` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+- `CHHATHI_SHASHTHI_PUJA-025` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+- `CHHATHI_SHASHTHI_PUJA-026` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.456
+- `CHHATHI_SHASHTHI_PUJA-027` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed pp.456-457
+- `CHHATHI_SHASHTHI_PUJA-028` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+- `CHHATHI_SHASHTHI_PUJA-029` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+- `CHHATHI_SHASHTHI_PUJA-030` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+- `CHHATHI_SHASHTHI_PUJA-031` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.457
+- `CHHATHI_SHASHTHI_PUJA-032` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.460
+- `CHHATHI_SHASHTHI_PUJA-033` [new_evidence_pass5] Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.460
+- `NAMKARANA-026` [new_evidence_pass5] Jaiminiya Grhyasutra JaimGS_1.9
+- `ANNAPRASHANA-035` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_39,1
+- `ANNAPRASHANA-036` [new_evidence_pass5] Vaikhanasa Grhyasutra 1.3.22
+- `MUNDAN_CHUDAKARANA-037` [new_evidence_pass5] Vaikhanasa Grhyasutra 1.3.23
+- `MUNDAN_CHUDAKARANA-038` [new_evidence_pass5] Manava Grhyasutra ManGS_1,21.1
+- `MUNDAN_CHUDAKARANA-039` [new_evidence_pass5] Varaha Grhyasutra VGrs_3.13
+- `SAMAVARTANA-012` [new_evidence_pass5] Hiranyakesi Grhyasutra 1.3.9.3
+- `GRIHA_PRAVESH_NEW-039` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_33.1
+- `GRIHA_PRAVESH_NEW-040` [new_evidence_pass5] Bharadvaja Grhyasutra 2.4.1
+- `GRIHA_PRAVESH_NEW-041` [new_evidence_pass5] Bharadvaja Grhyasutra 2.4.1
+- `GRIHA_PRAVESH_NEW-042` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_3.4.5–7
+- `GRIHA_PRAVESH_NEW-043` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_3.4.9
+- `GRIHA_PRAVESH_NEW-044` [new_evidence_pass5] Kausitaki Grhyasutra 3.3.6
+- `GRIHA_PRAVESH_NEW-045` [new_evidence_pass5] Asvalayana Grhyasutra AsvGS_2.10.1–2
+- `GRIHA_PRAVESH_NEW-046` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 3.4.18
+- `GRIHA_PRAVESH_NEW-047` [new_evidence_pass5] Manava Grhyasutra ManGS_2,11.16
+- `GRIHA_PRAVESH_NEW-048` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+- `GRIHA_PRAVESH_NEW-049` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+- `GRIHA_PRAVESH_NEW-050` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714
+- `GRIHA_PRAVESH_NEW-051` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+- `GRIHA_PRAVESH_NEW-052` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+- `GRIHA_PRAVESH_NEW-053` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- `GRIHA_PRAVESH_NEW-054` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- `GRIHA_PRAVESH_NEW-055` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- `GRIHA_PRAVESH_NEW-056` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+- `GRIHA_PRAVESH_NEW-057` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+- `GRIHA_PRAVESH_NEW-058` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.718
+- `GRIHA_PRAVESH_NEW-059` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.719
+- `GRIHA_PRAVESH_NEW-060` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.720
+- `GRIHA_PRAVESH_NEW-061` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.618
+- `GRIHA_PRAVESH_NEW-062` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.619
+- `GRIHA_PRAVESH_NEW-063` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `GRIHA_PRAVESH_NEW-064` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+- `GRIHA_PRAVESH_NEW-065` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220
+- `GRIHA_PRAVESH_NEW-066` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `GRIHA_PRAVESH_NEW-067` [new_evidence_pass5] Agni Purana 121.41cd
+- `GRIHA_PRAVESH_NEW-068` [new_evidence_pass5] Agni Purana 121.41
+- `GRIHA_PRAVESH_NEW-069` [new_evidence_pass5] Agni Purana 121.39–40
+- `GRIHA_PRAVESH_NEW-070` [new_evidence_pass5] Agni Purana 121.40ab
+- `GRIHA_PRAVESH_NEW-071` [new_evidence_pass5] Garuda Purana 1,59.42–43
+- `GRIHA_PRAVESH_NEW-072` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.150, printed p.79
+- `GRIHA_PRAVESH_NEW-073` [new_evidence_pass5] Shighrabodha (with Hindi commentary) Grihapravesha v.41, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-074` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-075` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-076` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-077` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-078` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- `GRIHA_PRAVESH_NEW-079` [new_evidence_pass5] Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- `GRIHA_PRAVESH_OLD-009` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `GRIHA_PRAVESH_OLD-010` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `GRIHA_PRAVESH_OLD-011` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+- `GRIHA_PRAVESH_OLD-012` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.150, printed p.79
+- `GRIHA_PRAVESH_AFTER_TRAVEL-005` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_34.4–34.5
+- `GRIHA_PRAVESH_AFTER_TRAVEL-006` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_3.7.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-007` [new_evidence_pass5] Kausitaki Grhyasutra 3.4.5
+- `GRIHA_PRAVESH_AFTER_TRAVEL-008` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 1.18.1
+- `GRIHA_PRAVESH_AFTER_TRAVEL-009` [new_evidence_pass5] Varaha Grhyasutra VGrs_17.22
+- `GRIHA_PRAVESH_AFTER_TRAVEL-010` [new_evidence_pass5] Asvalayana Grhyasutra AsvGS_1.15.9
+- `GRIHA_PRAVESH_AFTER_TRAVEL-011` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.702–703
+- `GRIHA_PRAVESH_AFTER_TRAVEL-012` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `BHOOMI_PUJAN_SHILANYAS-017` [new_evidence_pass5] Bharadvaja Grhyasutra 2.3.1
+- `BHOOMI_PUJAN_SHILANYAS-018` [new_evidence_pass5] Hiranyakesi Grhyasutra 1.8.27.1
+- `BHOOMI_PUJAN_SHILANYAS-019` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 3.4.2
+- `BHOOMI_PUJAN_SHILANYAS-020` [new_evidence_pass5] Gobhila Grhyasutra 4.7.15–18
+- `BHOOMI_PUJAN_SHILANYAS-021` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.558–559
+- `BHOOMI_PUJAN_SHILANYAS-022` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.577–578
+- `BHOOMI_PUJAN_SHILANYAS-023` [new_evidence_pass5] Agni Purana 121.37
+- `BHOOMI_PUJAN_SHILANYAS-024` [new_evidence_pass5] Agni Purana 121.38
+- `BHOOMI_PUJAN_SHILANYAS-025` [new_evidence_pass5] Agni Purana 121.39–40
+- `VASTU_SHANTI-008` [new_evidence_pass5] Jaiminiya Grhyasutra JaimGS_2.6
+- `VEHICLE_PURCHASE-005` [new_evidence_pass5] Bharadvaja Grhyasutra 2.29.1
+- `TRAVEL-029` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_3.1
+- `TRAVEL-030` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_3.2
+- `TRAVEL-031` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_3.3
+- `TRAVEL-032` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.1
+- `TRAVEL-033` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.2
+- `TRAVEL-034` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.3
+- `TRAVEL-035` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.5
+- `TRAVEL-036` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.6
+- `TRAVEL-037` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.9
+- `TRAVEL-038` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_4.30
+- `TRAVEL-039` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_5.1–5.4
+- `TRAVEL-040` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_5.4
+- `TRAVEL-041` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_6.1
+- `TRAVEL-042` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_6.7
+- `TRAVEL-043` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_7.1–7.3
+- `TRAVEL-044` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_7.4
+- `TRAVEL-045` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_7.9
+- `TRAVEL-046` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_8.3
+- `TRAVEL-047` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_8.5; 8.19
+- `TRAVEL-048` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_12.1
+- `TRAVEL-049` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_12.2
+- `TRAVEL-050` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_12.2
+- `TRAVEL-051` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_12.2
+- `TRAVEL-052` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_29.3–29.4
+- `TRAVEL-053` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_20.1–20.3
+- `TRAVEL-054` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_33.2
+- `TRAVEL-055` [new_evidence_pass5] Brhadyatra (Varahamihira) BY_2.1–2.3
+- `TRAVEL-056` [new_evidence_pass5] Sankhayana Grhyasutra ŚGS_3.6.1
+- `TRAVEL-057` [new_evidence_pass5] Asvalayana Grhyasutra AsvGS_3.7.10
+- `TRAVEL-058` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.622
+- `TRAVEL-059` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+- `TRAVEL-060` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+- `TRAVEL-061` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.624
+- `TRAVEL-062` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.625–626
+- `TRAVEL-063` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.628–632
+- `TRAVEL-064` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.634
+- `TRAVEL-065` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.635
+- `TRAVEL-066` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.636–637
+- `TRAVEL-067` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.641,646
+- `TRAVEL-068` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.642
+- `TRAVEL-069` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.650–651
+- `TRAVEL-070` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675–676
+- `TRAVEL-071` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675
+- `TRAVEL-072` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.676–677
+- `TRAVEL-073` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.677–678
+- `TRAVEL-074` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.679–684
+- `TRAVEL-075` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.685
+- `TRAVEL-076` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.697–698
+- `TRAVEL-077` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.710
+- `TRAVEL-078` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447
+- `TRAVEL-079` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.229
+- `TRAVEL-080` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+- `TRAVEL-081` [new_evidence_pass5] Agni Purana 127.2cd
+- `TRAVEL-082` [new_evidence_pass5] Agni Purana 127.17–18
+- `TRAVEL-083` [new_evidence_pass5] Agni Purana 126.14ab
+- `TRAVEL-084` [new_evidence_pass5] Agni Purana 121.43
+- `TRAVEL-085` [new_evidence_pass5] Garuda Purana 1,61.12
+- `TRAVEL-086` [new_evidence_pass5] Garuda Purana 1,61.10–11
+- `TRAVEL-087` [new_evidence_pass5] Garuda Purana 1,61.6–9
+- `TRAVEL-088` [new_evidence_pass5] Garuda Purana 1,59.42–43
+- `TRAVEL-089` [new_evidence_pass5] Valmiki Ramayana R_6,004.003
+- `TRAVEL-090` [new_evidence_pass5] Valmiki Ramayana R_6,004.004
+- `TRAVEL-091` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.152, printed p.79
+- `IDOL_PRATISHTHA-055` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.524–525
+- `PLOUGHING-006` [new_evidence_pass5] Asvalayana Grhyasutra AsvGS_2.10.3
+- `PLOUGHING-007` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 2.13.1
+- `PLOUGHING-008` [new_evidence_pass5] Kausitaki Grhyasutra 3.13.1
+- `BRIDE_ENTRY-006` [new_evidence_pass5] Manava Grhyasutra ManGS_1,14.1
+- `BRIDE_ENTRY-007` [new_evidence_pass5] Manava Grhyasutra ManGS_1,14.6
+- `BRIDE_ENTRY-008` [new_evidence_pass5] Varaha Grhyasutra VGrs_15.17
+- `BRIDE_ENTRY-009` [new_evidence_pass5] Varaha Grhyasutra VGrs_15.14
+- `BRIDE_ENTRY-010` [new_evidence_pass5] Kathaka Grhyasutra (Laugaksi) LGS_28,4
+- `BRIDE_ENTRY-011` [new_evidence_pass5] Manava Grhyasutra ManGS_1,13.19
+- `BRIDE_ENTRY-012` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.522
+- `BRIDE_ENTRY-013` [new_evidence_pass5] Mahabharata 1.199.22@107_0012
+- `DVIRAGAMANA-007` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.523
+- `UPAKARMA-036` [new_evidence_pass5] Paraskara Grhyasutra (with Parisista) 2.10.2
+
+610 blocker mappings (previous/new status) in blocker_resolution_pass5.*; 17 source-local P5 edges. No architecture edits. No commits.
+
+## Pass 6 — work in progress (batch log)
+
+- Pass6 start 2026-11-12 IST: revisions/pass5_snapshot written (copy of pass-5 outputs). Architecture untouched.
+- Batch 1: `pass6_work/ev6_batch1_vishvakarma.py` — 40 records, Vishvakarma Prakasha ch.10 (TransLiteral typed): old-house month waiver, jirna stars, no-maudhya, three-entry eclipse/latta/kranti rules, return-entry 9th-day/month/year ban, same-day entry precedence, previous-day vastu/bali. 0 quote misses.

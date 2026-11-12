@@ -2,7 +2,7 @@
 
 Historical ritual timing only. No biological/medical claim that rituals change fetal sex is endorsed.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### PUMSAVANA-001
@@ -984,6 +984,8 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf130_crop.png
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1008,6 +1010,69 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
 - [VQ] “त्याच्या अभावीं श्रवण”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PUMSAVANA-030
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: pumsavana in the 3rd month, under Pushya or Shravana.
+
+- Citation: Sankhayana Grhyasutra ŚGS_1.20.1–2
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “puṣyeṇa.śravaṇena.vā”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PUMSAVANA-031
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: pumsavana in the 3rd month or from the 4th, under Tishya, Hasta, Anuradha, the Uttaras or Proshthapadas.
+
+- Citation: Bharadvaja Grhyasutra 1.22.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “tiṣyeṇa vā hastena vānurādhairvottarairvā proṣṭhapadair”
+
+- execution_status: research_only_scope_compilation_required
+
+
+### PUMSAVANA-032
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vaikhanasa: pumsavana in the 4th month from garbhadhana, shukla paksha, pure day, forenoon. Differs from AsvGS/SGS 3rd month.
+
+- Citation: Vaikhanasa Grhyasutra 1.3.11
+
+- Edition: TITUS typed e-text, W. Caland ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
+
+- [VQ] “caturthe māsi puṃsavanaṃ bhavati śuklapakṣe śuddhe 'hani pūrvāhne”
 
 - execution_status: research_only_scope_compilation_required
 

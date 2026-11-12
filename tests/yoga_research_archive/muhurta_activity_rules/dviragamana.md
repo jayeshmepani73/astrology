@@ -2,7 +2,7 @@
 
 
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### DVIRAGAMANA-001
@@ -271,6 +271,27 @@ Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified
 - [VQ] “शुभो दीपोत्सवे”
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### DVIRAGAMANA-007
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The marriage-related journey (yatra vaivahiki) is auspicious even with Venus facing (atishukra), after leaving two years(?) and the birth star/lagna/day. Reading Interp.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.523
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “yātrā vaivāhikī śubhā”
 
 - execution_status: research_only_scope_compilation_required
 

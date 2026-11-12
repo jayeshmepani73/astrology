@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_NEW-001
@@ -199,7 +199,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: GRIHA_PRAVESH_NEW-009@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -244,7 +244,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -289,7 +289,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -359,7 +359,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -404,7 +404,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -449,7 +449,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -494,7 +494,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -537,7 +537,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: GRIHA_PRAVESH_NEW-010@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-1d1b348654f4",
@@ -584,7 +584,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -631,7 +631,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -680,7 +680,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -729,7 +729,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -776,7 +776,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -823,7 +823,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -870,7 +870,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -917,7 +917,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -964,7 +964,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1011,7 +1011,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1058,7 +1058,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1105,7 +1105,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1152,7 +1152,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1199,7 +1199,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1246,7 +1246,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9035fd9c8dd3",
@@ -1293,7 +1293,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9035fd9c8dd3",
@@ -1340,7 +1340,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9035fd9c8dd3",
@@ -1387,7 +1387,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-9035fd9c8dd3",
@@ -1436,7 +1436,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-a11e033d5a70",
@@ -1485,7 +1485,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-a11e033d5a70",
@@ -1534,7 +1534,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-a11e033d5a70",
@@ -1575,11 +1575,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “गृहारंभप्रवेशनम्”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+
 - supersedes: GRIHA_PRAVESH_NEW-011@pass3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ed9b0db52332",
@@ -1626,7 +1628,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1673,7 +1675,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1720,7 +1722,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1767,7 +1769,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1814,7 +1816,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1861,7 +1863,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1908,7 +1910,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -1955,7 +1957,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2002,7 +2004,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2049,7 +2051,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2096,7 +2098,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2145,7 +2147,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2194,7 +2196,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2241,7 +2243,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2288,7 +2290,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2335,7 +2337,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2382,7 +2384,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2429,7 +2431,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2474,7 +2476,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2513,13 +2515,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+
 - supersedes: GRIHA_PRAVESH_NEW-031@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2558,13 +2562,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+
 - supersedes: GRIHA_PRAVESH_NEW-032@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2607,7 +2613,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2652,7 +2658,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2699,7 +2705,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -2746,7 +2752,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -2791,7 +2797,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2834,7 +2840,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2877,7 +2883,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2920,7 +2926,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
@@ -2943,6 +2949,1678 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### GRIHA_PRAVESH_NEW-039
+
+- Factor/status/class: `lagna` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Captured city/fort: with malefics in 3/6/11, kendras/8th/12th free, Jupiter or Venus in kendra, a fixed or own-village sign rising, building of a good house or entry may be done. Royal conquered-city subtype; not ordinary griha pravesh.
+
+- Citation: Brhadyatra (Varahamihira) BY_33.1
+
+- Edition: GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse as in GRETIL
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm
+
+- [VQ] “svagrāmyasthirabhodaye subhavanaṃ kāryaṃ praveśo 'pi vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-ade0c3a3ebd3",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Captured city/fort: with malefics in 3/6/11, kendras/8th/12th free, Jupiter or Venus in kendra, a fixed or own-village sign rising, building of a good house or entry may be done. Royal conquered-city subtype; not ordinary griha pravesh.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-040
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: house entry (agarapravesha) in the waxing fortnight under a puṇya nakshatra.
+
+- Citation: Bharadvaja Grhyasutra 2.4.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “agārapraveśaṃ vyākhyāsyāma āpūryamāṇapakṣe puṇye nakṣatre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c2197d39f9c0",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Bharadvaja: house entry (agarapravesha) in the waxing fortnight under a puṇya nakshatra.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-041
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: house entry under a puṇya nakshatra (list not given in this sutra).
+
+- Citation: Bharadvaja Grhyasutra 2.4.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “āpūryamāṇapakṣe puṇye nakṣatre 'ntarāgāre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c2197d39f9c0",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Bharadvaja: house entry under a puṇya nakshatra (list not given in this sutra).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-042
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana house-entry rite (gṛhapraveśa): oblations with Rathantara verses in the forenoon, Vamadevya at midday, Brhat in the afternoon. Times of the oblation sets within the rite, not an entry-time window.
+
+- Citation: Sankhayana Grhyasutra ŚGS_3.4.5–7
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “bṛhato.apara.ahṇe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Sankhayana house-entry rite (gṛhapraveśa): oblations with Rathantara verses in the forenoon, Vamadevya at midday, Brhat in the afternoon. Times of the oblation sets within the rite, not an entry-time window.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-043
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: after the oblations he enters taking the eldest son and the wife, carrying grain (sahadhanyah).
+
+- Citation: Sankhayana Grhyasutra ŚGS_3.4.9
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “jyeṣṭham.putram.ādāya.jāyām.ca.sahadhānyaḥ.prapadyeta”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Sankhayana: after the oblations he enters taking the eldest son and the wife, carrying grain (sahadhanyah).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-044
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kausitaki parallel: enters with the eldest son and the wife, with grain.
+
+- Citation: Kausitaki Grhyasutra 3.3.6
+
+- Edition: TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
+
+- [VQ] “jyeṣṭhaṃ putramādāya jāyayā saddadhānyāḥ prapadyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-4496c16718ed",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Kausitaki parallel: enters with the eldest son and the wife, with grain.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-045
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Asvalayana: house entry (grhaprapadana) — one should enter the house carrying seeds.
+
+- Citation: Asvalayana Grhyasutra AsvGS_2.10.1–2
+
+- Edition: GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “bījavato.gṛhān.prapadyeta”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-def4e9557966",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Asvalayana: house entry (grhaprapadana) — one should enter the house carrying seeds.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-046
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara salakarman: the house is built on a puṇya day (3.4.2); he enters with permission of the Brahman (3.4.6); when finished he enters (niṣṭhitāṃ prapadyate, 3.4.18). Entry has no separate time in 3.4.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 3.4.18
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “niṣṭhitāṃ prapadyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Paraskara salakarman: the house is built on a puṇya day (3.4.2); he enters with permission of the Brahman (3.4.6); when finished he enters (niṣṭhitāṃ prapadyate, 3.4.18). Entry has no separate time in 3.4.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-047
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava house (avasana) rite: he enters "as explained before" (yathā purastād vyākhyātam), i.e. by back-reference to ManGS 1.14.6 (entry on Rohini or Mula or a puṇya star). Whether the back-reference imports the star clause or only the procedure is Interp.
+
+- Citation: Manava Grhyasutra ManGS_2,11.16
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “prapadyate yathā purastādvyākhyātam”
+
+- source_activity_pair_support: cross_reference_interp
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-5d7bf646cc6a",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Manava house (avasana) rite: he enters \"as explained before\" (yathā purastād vyākhyātam), i.e. by back-reference to ManGS 1.14.6 (entry on Rohini or Mula or a puṇya star). Whether the back-reference imports the star clause or only the procedure is Interp.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-048
+
+- Factor/status/class: `ayana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] New house entry first in uttarayana (saumyayana).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ādau saumyāyane kāryaṃnavavāstupraveśanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "New house entry first in uttarayana (saumyayana).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-049
+
+- Factor/status/class: `event_relative_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Perform vastu-puja and bali on the previous day (before entry).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vidhāya pūrvadivase vāstupūjābalikriyām”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Perform vastu-puja and bali on the previous day (before entry).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-050
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Magha, Phalguna, Vaishakha, Jyeshtha good; Saumya (Margashirsha) and Kartika middling.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “praveśo madhyamo jñeyaḥ saumyakārtikamāsayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Magha, Phalguna, Vaishakha, Jyeshtha good; Saumya (Margashirsha) and Kartika middling.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-051
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Stars: Mrigashira, Revati, Shatabhisha, Chitra, Anuradha and the fixed stars (compact names; decoding Interp.).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “śaśījyānteṣu varuṇatvāṣṭramitrasthiroḍuṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Stars: Mrigashira, Revati, Shatabhisha, Chitra, Anuradha and the fixed stars (compact names; decoding Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-052
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Entry auspicious when Jupiter and Venus are visible.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “devejyaśukrayorddṛśyamānayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Entry auspicious when Jupiter and Venus are visible.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-053
+
+- Factor/status/class: `vara` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Weekdays other than Sunday and Tuesday.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vyarkāravāre”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Weekdays other than Sunday and Tuesday.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-054
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Tithis other than rikta and amavasya.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “tithiṣu riktāmāvarjiteṣu ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Tithis other than rikta and amavasya.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-055
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Entry by day or by night is auspicious (716). CONFLICTS with 717 "pūrvāhne" (forenoon) in the next verse — kept unresolved.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “divā vā yadi vā rātrau praveśo maṅgalapradaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Entry by day or by night is auspicious (716). CONFLICTS with 717 \"pūrvāhne\" (forenoon) in the next verse — kept unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-056
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] With Moon and tara strength, in the forenoon of an auspicious day.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pūrvāhne śobhane dine”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "With Moon and tara strength, in the forenoon of an auspicious day.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-057
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Fixed lagna and fixed navamsha, 8th pure.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “sthiralagne sthirāṃśe ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Fixed lagna and fixed navamsha, 8th pure.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-058
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Benefics in trikona/kendra, malefics in 3/11/6; lagna/12/8/6 free of the Moon(?) (718b reading Interp.).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.718
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “trikoṇakendrasaṃsthaiś saumyaistryāyārigaiḥ paraiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Benefics in trikona/kendra, malefics in 3/11/6; lagna/12/8/6 free of the Moon(?) (718b reading Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-059
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] If the entry lagna is the doer's janma rashi/lagna or upachaya from them — prosperity; otherwise grief and poverty.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.719
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “karturṣā janmabhe lagne tābhyāmupacaye”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "If the entry lagna is the doer's janma rashi/lagna or upachaya from them — prosperity; otherwise grief and poverty.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-060
+
+- Factor/status/class: `ritual_direction` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Enter keeping the Sun on the left, with a water-vessel (bhṛṅgāra) in front, after decorating the house, with auspicious sounds.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.720
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “kṛtvārkaṃ vāmato vidvānbhṛṅgāraṃ cāgrato viśet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Enter keeping the Sun on the left, with a water-vessel (bhṛṅgāra) in front, after decorating the house, with auspicious sounds.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-061
+
+- Factor/status/class: `sequence` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vastu-puja for entering a new house (600–617); one who enters without vastu-puja suffers.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.618
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “akṛtvā vāstupūjāṃ yaḥ praviśennavamandiram”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Vastu-puja for entering a new house (600–617); one who enters without vastu-puja suffers.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-062
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Do not enter a house without door-leaves, without roof, or without bali and feeding.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.619
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “akapāṭamanācchannamadattabalibhojanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Do not enter a house without door-leaves, without roof, or without bali and feeding.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-063
+
+- Factor/status/class: `dur_muhurta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (auspicious acts): weekday-forbidden muhurtas.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vāreṣu varjanīyāste muhūrtāḥ śubhakarmasu”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "General (auspicious acts): weekday-forbidden muhurtas.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-064
+
+- Factor/status/class: `bhadra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: Vishti not desired in mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “viṣyirneṣṭā tu maṅgale”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "General: Vishti not desired in mangala.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-065
+
+- Factor/status/class: `karana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: six karanas Bava…Vanija good.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “bavādivaṇijāntāni śubhāni karaṇāni ṣaṭ”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "General: six karanas Bava…Vanija good.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-066
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts): Parigha first half etc.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "General (all acts): Parigha first half etc.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-067
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] House entry under Dhanishtha, Uttaras, Shatabhisha (vāruṇa).
+
+- Citation: Agni Purana 121.41cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “gṛhapraveśanaṃ kuryāddhaniṣṭhottaravāruṇe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "House entry under Dhanishtha, Uttaras, Shatabhisha (vāruṇa).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-068
+
+- Factor/status/class: `panchaka` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Panchaka-related: the source's Shravana-panchaka ban in 121.41ab is stated for gathering grass and wood (fire, fear, disease…); the very next half-verse names Dhanishtha and Shatabhisha (panchaka stars) for house entry. No panchaka ban on house entry is stated here.
+
+- Citation: Agni Purana 121.41
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “saṅgrahe tṛṇakāṣṭhānāṃ kṛte śravaṇapañcake”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Panchaka-related: the source's Shravana-panchaka ban in 121.41ab is stated for gathering grass and wood (fire, fear, disease…); the very next half-verse names Dhanishtha and Shatabhisha (panchaka stars) for house entry. No panchaka ban on house entry is stated here.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-069
+
+- Factor/status/class: `adhika_masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same 121.39–40 ban on gṛhakarma (house work) in malimluca; whether "gṛhakarma" includes entry is Interp.
+
+- Citation: Agni Purana 121.39–40
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “gurvāditye malimluce”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Same 121.39–40 ban on gṛhakarma (house work) in malimluca; whether \"gṛhakarma\" includes entry is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-070
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] 121.40: avoid gṛhakarma when Venus is child, old or set (entry inclusion Interp.).
+
+- Citation: Agni Purana 121.40ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “bāle vṛddhe 'stage śukre gṛhakarma vivarjayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "121.40: avoid gṛhakarma when Venus is child, old or set (entry inclusion Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-071
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Same Garuda general yoga-ghatika rule (all acts).
+
+- Citation: Garuda Purana 1,59.42–43
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “etai mṛtyuyutā hyeṣu sarvakarmāṇi varjayet”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-072
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] For house (gṛhe), village, country, war, service and dealings the name-rashi is primary, not the birth rashi. Applying "gṛhe" to griha pravesh is Interp. CONFLICTS with 5.152 ("sarvamāṅgalye" -> birth rashi) — unresolved.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.150, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “देशे ग्रामे गृहे युद्धे सेवायां व्यवहारके । नामराशेः प्रधानत्वं”
+
+- source_activity_pair_support: cross_reference_interp
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "For house (gṛhe), village, country, war, service and dealings the name-rashi is primary, not the birth rashi. Applying \"gṛhe\" to griha pravesh is Interp. CONFLICTS with 5.152 (\"sarvamāṅgalye\" -> birth rashi) — unresolved.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-073
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid Vishakha, Bharani, Ashlesha and Mrigashira for house entry.
+
+- Citation: Shighrabodha (with Hindi commentary) Grihapravesha v.41, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “विशाखा भरणी हेयाऽऽश्लेषाख्या च मृगस्तथा”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Avoid Vishakha, Bharani, Ashlesha and Mrigashira for house entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-074
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid amavasya and rikta tithis.
+
+- Citation: Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “अमावास्या च रिक्ता च”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Avoid amavasya and rikta tithis.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-075
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid Tuesday and Sunday.
+
+- Citation: Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “वारौ भौमरवी तथा”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Avoid Tuesday and Sunday.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-076
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Months Vaishakha, Shravana, Phalguna and Ashvina. Shravana and Ashvina differ from NP 1.56 and other witnesses — kept unresolved.
+
+- Citation: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “गृहप्रवेशो वैशाखे श्रावणे फाल्गुने तथा”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Months Vaishakha, Shravana, Phalguna and Ashvina. Shravana and Ashvina differ from NP 1.56 and other witnesses — kept unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-077
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Fixed lagna.
+
+- Citation: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “स्थिरे लग्ने”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Fixed lagna.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-078
+
+- Factor/status/class: `paksha` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] In the bright fortnight (sita dala; Hindi tika: shukla paksha).
+
+- Citation: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “सिते दले”
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "In the bright fortnight (sita dala; Hindi tika: shukla paksha).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-079
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] With an auspicious Moon (śubhe candre); criteria not defined here.
+
+- Citation: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+
+- Edition: archive.org scan id "shighrabodha"; author attribution, commentator and imprint U (not title-page collated); pdf 57 and 65 (printed 45 / 53 inferred)
+
+- URL: https://archive.org/details/shighrabodha
+
+- [TRANSCRIBED] “शुभे चन्द्रे”
+
+- source_activity_pair_support: cross_reference_interp
+
+- scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-df27dcc062e8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "With an auspicious Moon (śubhe candre); criteria not defined here.",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-paksha, yoga, karana, ritu, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_direction, sequence, time_of_day; absence is not permission.
+ritu, kharmas, holashtak, pitru_paksha, chaturmas, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, age, calendar_recording, deity, disha_shool; absence is not permission.

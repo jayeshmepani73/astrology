@@ -2,11 +2,11 @@
 
 Election for the ceremony; matching/kuta is a separate dependency, not a substitute for election.
 
-Revision pass4. P=typed witness, T=visually checked scan, W=secondary/unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_pass4.json. All unprovided endpoints/guards remain unknown. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass4.json + application_scope_pass5.json, precedence_pass4.json + precedence_pass5.json, blocker_resolution_pass5.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### VIVAH-001
@@ -50,7 +50,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-002@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -112,7 +112,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-004@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -155,7 +155,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-005@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -196,7 +196,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-006@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -237,7 +237,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-007@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -301,7 +301,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-009@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -407,7 +407,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-013@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -450,7 +450,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-014@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5bd8fc58d53e",
@@ -493,7 +493,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-015@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-10ff4498c378",
@@ -538,7 +538,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-011; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -583,7 +583,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-011; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -628,7 +628,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-011; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -673,7 +673,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-011; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -718,7 +718,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-012; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -763,7 +763,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-012; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -808,7 +808,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-012; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -853,7 +853,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -900,7 +900,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -947,7 +947,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent VIVAH-003; source bundle remains authoritative.
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1017,7 +1017,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-016@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -1060,7 +1060,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-017@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -1103,7 +1103,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-018@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -1146,7 +1146,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-019@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -1189,7 +1189,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-020@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-5b3f951a0f43",
@@ -1232,7 +1232,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-021@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-635e6f947db5",
@@ -1275,7 +1275,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-022@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-361b7bd1703c",
@@ -1316,7 +1316,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-023@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1357,7 +1357,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-024@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1398,7 +1398,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - supersedes: VIVAH-025@pass3
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1447,7 +1447,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1496,7 +1496,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1543,7 +1543,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1590,7 +1590,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1637,7 +1637,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1684,7 +1684,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -1731,7 +1731,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1778,7 +1778,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1827,7 +1827,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1876,7 +1876,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1923,7 +1923,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -1964,11 +1964,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “विवाहं वर्जयित्वा”
 
+- scan_image: sources/pass3/scan_checks/Ganapati_pdf14.png
+
 - supersedes: VIVAH-026@pass3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-ed9b0db52332",
@@ -2013,7 +2015,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2058,7 +2060,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2103,7 +2105,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2150,7 +2152,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2195,7 +2197,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2236,13 +2238,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf191.png
+
 - supersedes: VIVAH-032@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2281,13 +2285,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf191.png
+
 - supersedes: VIVAH-033@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2326,13 +2332,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf191.png
+
 - supersedes: VIVAH-034@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2371,13 +2379,15 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+
 - supersedes: VIVAH-035@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
@@ -2422,7 +2432,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2469,7 +2479,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2512,7 +2522,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2557,7 +2567,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2602,7 +2612,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2647,7 +2657,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2692,7 +2702,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2735,7 +2745,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
@@ -2776,9 +2786,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - [TRANSCRIBED] “विशेषविधेः”
 
+- commentary_layer: Govinda Piyushadhara Sanskrit
+
+- scan_image: sources/pass4/scan_checks/Piyushadhara_pdf473_precedence.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0419bfa16636",
@@ -2819,9 +2833,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- commentary_layer: Pitambara Hindi
+
+- scan_image: sources/pass4/scan_checks/Piyushadhara_pdf473_detail.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0419bfa16636",
@@ -2862,9 +2880,13 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- commentary_layer: Pitambara Hindi
+
+- scan_image: sources/pass4/scan_checks/Piyushadhara_pdf473_detail.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-0419bfa16636",
@@ -2905,9 +2927,11 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- scan_image: sources/pass2/scan_checks/Raman_pdf94.png
+
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
@@ -2953,7 +2977,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -2998,7 +3022,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -3041,7 +3065,7 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract:
+- Scope contract (pass4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
@@ -3064,6 +3088,5586 @@ See application_scope_pass4.json, precedence_pass4.json and blocker_resolution_p
 ```
 
 
+### VIVAH-049
+
+- Factor/status/class: `masa` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Month opinions are attributed and divergent: Vatsya (reading U), Mandavya's pupils exclude the woman's ritu(?) month, Parashara rejects Chaitra as causing misfortune to women, and some dvijas call the four months from Ashadha auspicious. Recorded as attributed opinions; no winner stated in this verse.
+
+- Citation: Vivahapatala (Varahamihira) VP_16
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “caitraṃ projjhya parāśāro kathayate durbhāgyadaṃ yoṣitāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Month opinions are attributed and divergent: Vatsya (reading U), Mandavya's pupils exclude the woman's ritu(?) month, Parashara rejects Chaitra as causing misfortune to women, and some dvijas call the four months from Ashadha auspicious. Recorded as attributed opinions; no winner stated in this verse.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-004"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-050
+
+- Factor/status/class: `masa` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Some dvijas (kaiś cit) declare the four months beginning with Ashadha auspicious for marriage. CONFLICTS with VP_74 (no marriage while Hari sleeps / in dakshinayana) — kept unresolved.
+
+- Citation: Vivahapatala (Varahamihira) VP_16
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “āṣāḍhādicatuṣṭayena śubhadaṃ kaiś cit pradiṣṭaṃ dvijaiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Some dvijas (kaiś cit) declare the four months beginning with Ashadha auspicious for marriage. CONFLICTS with VP_74 (no marriage while Hari sleeps / in dakshinayana) — kept unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-051
+
+- Factor/status/class: `paksha` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Shukla paksha is called best, and also the first third of the dark fortnight (asita). Third-part endpoint convention (tithi count vs time) not defined.
+
+- Citation: Vivahapatala (Varahamihira) VP_17
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “śreṣṭhaṃ pakṣam uṣanti śuklam asitasyādyaṃ tribhāgaṃ tathā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Shukla paksha is called best, and also the first third of the dark fortnight (asita). Third-part endpoint convention (tithi count vs time) not defined.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-052
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid rikta tithis; remaining tithis auspicious (in the context of this verse).
+
+- Citation: Vivahapatala (Varahamihira) VP_17
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “riktāṃ projjhya tithiṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid rikta tithis; remaining tithis auspicious (in the context of this verse).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-053
+
+- Factor/status/class: `ayana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid the junction (sandhi) of the two ayanas. Width of the sandhi not stated here.
+
+- Citation: Vivahapatala (Varahamihira) VP_17
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “tv ayanayoḥ sandhiṃ ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid the junction (sandhi) of the two ayanas. Width of the sandhi not stated here.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-054
+
+- Factor/status/class: `vara` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Days of the fiery (malefic) planets bring quarrel; benefic days bring affection. Some want Saturday (stability); Monday is said to bring a co-wife. Attributed variants, no winner. CONFLICTS with VP_74 listing Sun/Mon/Mars/Sat days as inauspicious.
+
+- Citation: Vivahapatala (Varahamihira) VP_18
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “kaiścit stharyam uṣanti sauradivase cāndre samāpatnikam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Days of the fiery (malefic) planets bring quarrel; benefic days bring affection. Some want Saturday (stability); Monday is said to bring a co-wife. Attributed variants, no winner. CONFLICTS with VP_74 listing Sun/Mon/Mars/Sat days as inauspicious.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-004"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-055
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage stars: Mrigashira, Magha, Hasta, Anuradha (mitra), the Uttaras, Svati (svasana), Mula (nirrti), Revati (pusha), Rohini (dhatr). Mula and Magha inclusion differs from several later lists — compare, do not merge.
+
+- Citation: Vivahapatala (Varahamihira) VP_19
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “mṛgaśirasi maghāyāṃ hastamitrottarāsu svasananirṛtipūṣādhātṛdeveṣu coḍhā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage stars: Mrigashira, Magha, Hasta, Anuradha (mitra), the Uttaras, Svati (svasana), Mula (nirrti), Revati (pusha), Rohini (dhatr). Mula and Magha inclusion differs from several later lists — compare, do not merge.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-056
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Forbidden: the four from Ardra (Ardra, Punarvasu, Pushya, Ashlesha) with Krittika (agneya) and Bharani (yamya) give widowhood; the rest (not listed in VP_19) give lasting faults, grief, death, disease.
+
+- Citation: Vivahapatala (Varahamihira) VP_20
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “ārdrādye bhacatuṣṭaye vidhavatā sāgneyayāmye smṛtā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Forbidden: the four from Ardra (Ardra, Punarvasu, Pushya, Ashlesha) with Krittika (agneya) and Bharani (yamya) give widowhood; the rest (not listed in VP_19) give lasting faults, grief, death, disease.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-057
+
+- Factor/status/class: `tara_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Tara: results follow the names of the taras counted from the birth star; Moon in upachaya, 1st or 7th gives fortune. Counting origin (bride/groom) not stated in this verse.
+
+- Citation: Vivahapatala (Varahamihira) VP_21
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “prītir janmasu tārakāsu parataḥ sañjñānurūpaṃ phalam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Tara: results follow the names of the taras counted from the birth star; Moon in upachaya, 1st or 7th gives fortune. Counting origin (bride/groom) not stated in this verse.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-058
+
+- Factor/status/class: `chandra_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon in upachaya houses, or 1st or 7th, gives saubhagya and happiness. Reference point (janma rashi of which party) not stated here; VP_86 separately requires Moon gochara purity for the bride and Sun for the groom.
+
+- Citation: Vivahapatala (Varahamihira) VP_21
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “candre copacayā ''dyasaptamagate saubhāgyasaukhyāptayaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Moon in upachaya houses, or 1st or 7th, gives saubhagya and happiness. Reference point (janma rashi of which party) not stated here; VP_86 separately requires Moon gochara purity for the bride and Sun for the groom.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-003"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-059
+
+- Factor/status/class: `karana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Harita, Babhru and Devala: all karanas except Vishti are praised for marriage.
+
+- Citation: Vivahapatala (Varahamihira) VP_22
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “viṣṭi vinā 'nyat karaṇaṃ praśastam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Harita, Babhru and Devala: all karanas except Vishti are praised for marriage.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-060
+
+- Factor/status/class: `other_doshas` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Garga: the muhurtas (kshanas) named after nakshatra lords give results equal to those nakshatras. Muhurta table not given in this verse.
+
+- Citation: Vivahapatala (Varahamihira) VP_22
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “nakṣatratulyaṃ phalam āha gargaḥ kṣeṇeṣu nakṣatrapasañjñiteṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Garga: the muhurtas (kshanas) named after nakshatra lords give results equal to those nakshatras. Muhurta table not given in this verse.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-061
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE (attributed, conflicting): Parashara ranks strength tithi<day<karana<star<lagna in increasing order; Gargas say tithi is strong; Bhaguri says day is stronger than karana; Bhrigu says star stronger than day and karana; Jivasharma says lagna (udaya) strength. Five authority opinions recorded verbatim, NOT resolved.
+
+- Citation: Vivahapatala (Varahamihira) VP_23
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “tithidinakaraṇarkṣalagnavīryaṃ paricayam āha parāśaraḥ krameṇa”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "PRECEDENCE (attributed, conflicting): Parashara ranks strength tithi<day<karana<star<lagna in increasing order; Gargas say tithi is strong; Bhaguri says day is stronger than karana; Bhrigu says star stronger than day and karana; Jivasharma says lagna (udaya) strength. Five authority opinions recorded verbatim, NOT resolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-062
+
+- Factor/status/class: `other_doshas` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] When karana, star or tithi is half-elapsed they do not give their own result; in equal case results follow quarter-division of karana, tithi, day and lagna in sequence (reading obscure; Interp. U).
+
+- Citation: Vivahapatala (Varahamihira) VP_24
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “karaṇabhatithayo 'rdhabhuktabhogāḥ svaphalakarā na bhavanti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "When karana, star or tithi is half-elapsed they do not give their own result; in equal case results follow quarter-division of karana, tithi, day and lagna in sequence (reading obscure; Interp. U).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-063
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Planet placements for the marriage lagna: benefics avoid 12th, 7th, 8th; Venus also avoids 3rd and 6th; Moon placed in 3rd, 2nd or 11th; malefics in 3rd, 6th, 8th, 11th, but Mars not in 8th.
+
+- Citation: Vivahapatala (Varahamihira) VP_39
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “pāpā triṣaḍnidhanalābhagatā vivāhe hitvā 'ṣṭamaṃ kṣitijam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Planet placements for the marriage lagna: benefics avoid 12th, 7th, 8th; Venus also avoids 3rd and 6th; Moon placed in 3rd, 2nd or 11th; malefics in 3rd, 6th, 8th, 11th, but Mars not in 8th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-002"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-064
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Cancellation: if Jupiter or Venus is in the 5th, 4th, 10th, lagna or 9th, whatever inauspiciousness arises becomes auspicious and good increases. Scope of targets (which faults) not enumerated — do not treat as blanket cancellation of nakshatra/tithi bans without a further source.
+
+- Citation: Vivahapatala (Varahamihira) VP_40
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “sutahibukaviyadvilagnadharmeṣv amaragurur yadi dānavārcito vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Cancellation: if Jupiter or Venus is in the 5th, 4th, 10th, lagna or 9th, whatever inauspiciousness arises becomes auspicious and good increases. Scope of targets (which faults) not enumerated — do not treat as blanket cancellation of nakshatra/tithi bans without a further source.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-002"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-065
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon in an unfavourable house still gives good results if in a benefic navamsha and aspected by a strong adhimitra. Target: the Moon-placement condition only.
+
+- Citation: Vivahapatala (Varahamihira) VP_41
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “aniṣṭasthānasaṃstho 'pi praśastaphaladaḥ śaśiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Moon in an unfavourable house still gives good results if in a benefic navamsha and aspected by a strong adhimitra. Target: the Moon-placement condition only.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-003"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-066
+
+- Factor/status/class: `lagna` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Lagna navamsha not aspected by its own lord at marriage: danger to the man; similarly the 7th navamsha for the woman.
+
+- Citation: Vivahapatala (Varahamihira) VP_44
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “vilagnāṃśaḥ svanāthena yady udvāhe na dṛśyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Lagna navamsha not aspected by its own lord at marriage: danger to the man; similarly the 7th navamsha for the woman.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-067
+
+- Factor/status/class: `chandra_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Satya: avoid Moon in a movable sign for marriage; VP says this contradicts the munis and the sutra does not state it, except for Svati (pavana) and Uttarashadha (vaishvadeva). Attributed conflict retained.
+
+- Citation: Vivahapatala (Varahamihira) VP_47
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “carabhavanagataṃ vihāya satyaḥ śaśinam uvāca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Satya: avoid Moon in a movable sign for marriage; VP says this contradicts the munis and the sutra does not state it, except for Svati (pavana) and Uttarashadha (vaishvadeva). Attributed conflict retained.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-068
+
+- Factor/status/class: `regional` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE: first consider the custom of the country (deshachara); whatever practice prevails in each country is to be done; the learned avoid what people detest, and the astrologer too follows the people's way. Source-local statement; it does not define any particular regional rule.
+
+- Citation: Vivahapatala (Varahamihira) VP_72
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “deśācāras tāvad ādau vicintyo deśe deśe yā sthiti saiva kāryā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "PRECEDENCE: first consider the custom of the country (deshachara); whatever practice prevails in each country is to be done; the learned avoid what people detest, and the astrologer too follows the people's way. Source-local statement; it does not define any particular regional rule.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-004"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-069
+
+- Factor/status/class: `regional` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Regional variant: Southerners (dakshinatyah) want Jupiter favourable in gochara for marriage; the Gaudas require the Sun favourable; in Malava gochara is not an authority.
+
+- Citation: Vivahapatala (Varahamihira) VP_73
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “bṛhaspatau gocaraśobhanasthe vivāham icchanti ca dakṣiṇātyāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Regional variant: Southerners (dakshinatyah) want Jupiter favourable in gochara for marriage; the Gaudas require the Sun favourable; in Malava gochara is not an authority.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-070
+
+- Factor/status/class: `chaturmas` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not while Hari sleeps (chaturmas), not in dakshinayana, not in Chaitra, not in the "pushya"-named month (Pausha? Interp. U), not on rikta tithi, not with waning Moon, and Sun/Mon/Mars/Sat days inauspicious.
+
+- Citation: Vivahapatala (Varahamihira) VP_74
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “harau prasupte na ca dakṣiṇāyane na caitramāse na ca puṣyasaṃjñite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not while Hari sleeps (chaturmas), not in dakshinayana, not in Chaitra, not in the \"pushya\"-named month (Pausha? Interp. U), not on rikta tithi, not with waning Moon, and Sun/Mon/Mars/Sat days inauspicious.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-004"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-071
+
+- Factor/status/class: `ayana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] No marriage in dakshinayana (same verse as chaturmas ban).
+
+- Citation: Vivahapatala (Varahamihira) VP_74
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “na ca dakṣiṇāyane”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "No marriage in dakshinayana (same verse as chaturmas ban).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-072
+
+- Factor/status/class: `yoga` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vyatipata spoils three days; Vaidhriti is equal to Vyatipata; doubled if the pata is actually observed or uncertain (reading). Which three days (before/after) not stated.
+
+- Citation: Vivahapatala (Varahamihira) VP_75
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “vyatipātahataṃ dinatrayaṃ vyatipātena samaṃ ca vaidhṛtim”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Vyatipata spoils three days; Vaidhriti is equal to Vyatipata; doubled if the pata is actually observed or uncertain (reading). Which three days (before/after) not stated.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-073
+
+- Factor/status/class: `yoga` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Further yoga cautions: Vyatipata, Vyaghata, and with the 6th and 10th asterism Vaidhriti; Vikshobhana(?), Gandanta, Atidhriti counted with Vyaghata (reading uncertain). People of the northern region call this vyatipata. Interp. U.
+
+- Citation: Vivahapatala (Varahamihira) VP_76
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “vyatipātavyāghātaḥ ṣaṣṭhe daśame ca vaidhṛtaṃ dhiṣṇye”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Further yoga cautions: Vyatipata, Vyaghata, and with the 6th and 10th asterism Vaidhriti; Vikshobhana(?), Gandanta, Atidhriti counted with Vyaghata (reading uncertain). People of the northern region call this vyatipata. Interp. U.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-074
+
+- Factor/status/class: `regional` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Regional limitation: Northerners near Sakala, and in Mandavya etc.; not among Khasha, Huna, Bahlika, Kana country, nor Gopa-Bhojas (application of preceding rule restricted by region; reading uncertain).
+
+- Citation: Vivahapatala (Varahamihira) VP_78
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “khaśeṣu hūṇeṣu na bāhlikeṣu vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Regional limitation: Northerners near Sakala, and in Mandavya etc.; not among Khasha, Huna, Bahlika, Kana country, nor Gopa-Bhojas (application of preceding rule restricted by region; reading uncertain).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-075
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Eleven stars are declared auspicious at marriage time, the rest inauspicious; there tara, Moon strength and the 30 muhurtas are to be considered.
+
+- Citation: Vivahapatala (Varahamihira) VP_79
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “ekādaśoktāni śubhāni bhāni śeṣāṇy aniṣṭāni vivāhakāle”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Eleven stars are declared auspicious at marriage time, the rest inauspicious; there tara, Moon strength and the 30 muhurtas are to be considered.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-076
+
+- Factor/status/class: `lagna` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Lagna: Libra, Virgo, Gemini (malefics placed in other lagnas give bad results — reading uncertain, U. "vihāya"); trimshamsha, dvadashamsha, drekkana, hora divisions to be considered.
+
+- Citation: Vivahapatala (Varahamihira) VP_80
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “tulādharastrīmithunād vivāha [U. vihāya] lagne”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Lagna: Libra, Virgo, Gemini (malefics placed in other lagnas give bad results — reading uncertain, U. \"vihāya\"); trimshamsha, dvadashamsha, drekkana, hora divisions to be considered.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-077
+
+- Factor/status/class: `karana` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vishti (bhadra) stars in the month; some say night and day; Vishti in the latter half of a tithi; lunar reckoning is the cause of Vishti. Reading obscure; Interp. U.
+
+- Citation: Vivahapatala (Varahamihira) VP_81
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “cāndraṃ mānaṃ viṣṭihetu na śeṣam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Vishti (bhadra) stars in the month; some say night and day; Vishti in the latter half of a tithi; lunar reckoning is the cause of Vishti. Reading obscure; Interp. U.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-078
+
+- Factor/status/class: `time_of_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Easterners, mostly of lower varnas with cowherds, call twilight (sandhya) auspicious, not the rest; while the cow-dust has not settled their mind-purity in marriage holds. Regional/class-attributed custom; historical category statement, not an operational caste rule.
+
+- Citation: Vivahapatala (Varahamihira) VP_82
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “prācyāḥ prāyoḥ nyūnavarṇāḥ sagopāḥ saṃdhyākālaṃ prāhur iṣṭaṃ na śeṣam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Easterners, mostly of lower varnas with cowherds, call twilight (sandhya) auspicious, not the rest; while the cow-dust has not settled their mind-purity in marriage holds. Regional/class-attributed custom; historical category statement, not an operational caste rule.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-079
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Godhuli: the dust raised by cows driven home at day's end gives brides wealth, sons, long life, health; at that time neither star, tithi, karana, lagna nor yoga is considered — the rising cow-dust removes faults. Explicit target list: nakshatra, tithi, karana, lagna, yoga.
+
+- Citation: Vivahapatala (Varahamihira) VP_83
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “tasmin kāle na ca rkṣaṃ na ca tithikaraṇaṃ naiva lagnaṃ na yogaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Godhuli: the dust raised by cows driven home at day's end gives brides wealth, sons, long life, health; at that time neither star, tithi, karana, lagna nor yoga is considered — the rising cow-dust removes faults. Explicit target list: nakshatra, tithi, karana, lagna, yoga.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-080
+
+- Factor/status/class: `regional` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE: the mental disposition (custom) of family and country should never be broken by the learned.
+
+- Citation: Vivahapatala (Varahamihira) VP_84
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “kulasya deśasya ca cittavṛttir na khaṇḍaniyā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "PRECEDENCE: the mental disposition (custom) of family and country should never be broken by the learned.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-004"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-081
+
+- Factor/status/class: `chandra_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gochara: Moon must be carefully seen auspicious for the bride, the Sun for the groom; marriage even with the others unfavourable (Interp.).
+
+- Citation: Vivahapatala (Varahamihira) VP_87
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “gocaraśuddhāv induṃ kanyāyā yatnataḥ śubhaṃ vīkṣya”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Gochara: Moon must be carefully seen auspicious for the bride, the Sun for the groom; marriage even with the others unfavourable (Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-082
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE: full set of qualities is not found in a few days; join a greater number of qualities; a fault does not prevail where qualities are abundant (like a water drop on blazing fire).
+
+- Citation: Vivahapatala (Varahamihira) VP_88
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “prabhavati na hi doṣo bhūribhāve guṇānāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "PRECEDENCE: full set of qualities is not found in a few days; join a greater number of qualities; a fault does not prevail where qualities are abundant (like a water drop on blazing fire).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-083
+
+- Factor/status/class: `apavada` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] COUNTER-PRECEDENCE: one strong fault destroys even a hundred qualities if there is no quality opposing it (like a drop of liquor spoiling a full pot of panchagavya). Kept with VP_88 as source-internal weighing, not a numerical rule.
+
+- Citation: Vivahapatala (Varahamihira) VP_89
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “guṇaśatam api doṣaḥ kaścid eko 'pi vṛddhaḥ kṣapayati yadi nānyat tadvirodhiguṇo 'sti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "COUNTER-PRECEDENCE: one strong fault destroys even a hundred qualities if there is no quality opposing it (like a drop of liquor spoiling a full pot of panchagavya). Kept with VP_88 as source-internal weighing, not a numerical rule.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-084
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Opening rule: give the girl on an auspicious tithi, day and star designated by the astrologer, after honouring Brahmins.
+
+- Citation: Vivahapatala (Varahamihira) VP_8
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “śubhatithidivasarkṣe daivavitsaṃpradiṣṭe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Opening rule: give the girl on an auspicious tithi, day and star designated by the astrologer, after honouring Brahmins.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-085
+
+- Factor/status/class: `procedure` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Indrani image: on Pushya day or muhurta or in marriage stars make a clay Indrani (pre-marriage rite of the bride); worshipped until the hand-taking.
+
+- Citation: Vivahapatala (Varahamihira) VP_9
+
+- Edition: GRETIL e-text (input M. Sugita 1997; TEI 2020) of Deviprasada Lamsala ed., Vivahapatalam, Rastriya Abhilekhalaya, VS 2035, with readings of Utpala marked U.; verse labels VP_n as in GRETIL. NOTE: from ca. VP_55 the e-text places labels between half-verses irregularly; verse numbers there are e-text labels, not independently collated.
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm
+
+- [VQ] “puṣye divase 'thavā kṣaṇe vaivāhyeṣu ca bheṣu kārayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e4cb80bd6b76",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Indrani image: on Pushya day or muhurta or in marriage stars make a clay Indrani (pre-marriage rite of the bride); worshipped until the hand-taking.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-086
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Manava: marriage proper (upayama/udvaha) under Rohini, Mrigashira, Shravana, Shravishtha (Dhanishtha) and the Uttaras, or whatever is declared puṇya.
+
+- Citation: Manava Grhyasutra ManGS_1,7.5
+
+- Edition: GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
+
+- [VQ] “rohiṇīmṛgaśiraḥ śravaṇāśraviṣṭhottarāṇītyupayame”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-5d7bf646cc6a",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Manava: marriage proper (upayama/udvaha) under Rohini, Mrigashira, Shravana, Shravishtha (Dhanishtha) and the Uttaras, or whatever is declared puṇya.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-087
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varaha: marry under Mrigashira, Shravishtha, the Uttaras (no Rohini/Shravana in this witness; differs from ManGS 1.7.5 — kept unmerged).
+
+- Citation: Varaha Grhyasutra VGrs_10.4
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “mṛgaśiraḥśraviṣṭhottarāṇīty upayamet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0ce9e94b7980",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Varaha: marry under Mrigashira, Shravishtha, the Uttaras (no Rohini/Shravana in this witness; differs from ManGS 1.7.5 — kept unmerged).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-088
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka: upayama under Rohini, Mrigashira, Shravishtha, Uttaras (TITUS variant note records a reading without the plural ending).
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_14,8
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “rohiṇīmṛgaśiraḥ śraviṣṭhā uttarāṇīty upayame”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-8af43d16f78a",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Kathaka: upayama under Rohini, Mrigashira, Shravishtha, Uttaras (TITUS variant note records a reading without the plural ending).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-089
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kathaka: one should take a wife in udagayana.
+
+- Citation: Kathaka Grhyasutra (Laugaksi) LGS_14,1
+
+- Edition: TITUS typed e-text, TITUS edition with variant notes (LGS numbering); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
+
+- [VQ] “udagayane bhāryāṃ vindeta”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-8af43d16f78a",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Kathaka: one should take a wife in udagayana.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-090
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: (marriage) under Svati, Mrigashira or Rohini.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.4.7
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “svātau mṛgaśirasi rohiṇyāṃ vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Paraskara: (marriage) under Svati, Mrigashira or Rohini.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-091
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: take the girl's hand in udagayana, waxing fortnight, on a puṇya day.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.4.5
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “udagayana āpūryamāṇapakṣe puṇyāhe kumāryāḥ pāṇiṃ gṛhṇīyāt”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Paraskara: take the girl's hand in udagayana, waxing fortnight, on a puṇya day.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-092
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Paraskara: waxing fortnight for panigrahana.
+
+- Citation: Paraskara Grhyasutra (with Parisista) 1.4.5
+
+- Edition: TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
+
+- [VQ] “āpūryamāṇapakṣe puṇyāhe kumāryāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0382985bea19",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Paraskara: waxing fortnight for panigrahana.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-093
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: hand-taking in udagayana, waxing fortnight, on a puṇya day.
+
+- Citation: Sankhayana Grhyasutra ŚGS_1.5.5
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “udag.ayana.āpūrya.māṇa.pakṣe.puṇya.ahe.kumāryai.pāṇim.gṛhṇīyāt”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Sankhayana: hand-taking in udagayana, waxing fortnight, on a puṇya day.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-094
+
+- Factor/status/class: `paksha` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: waxing fortnight for hand-taking.
+
+- Citation: Sankhayana Grhyasutra ŚGS_1.5.5
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “āpūrya.māṇa.pakṣe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Sankhayana: waxing fortnight for hand-taking.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-095
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kausitaki: hand-taking in udagayana, waxing fortnight, puṇya day; the bride should have auspicious marks.
+
+- Citation: Kausitaki Grhyasutra 1.1.8
+
+- Edition: TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
+
+- [VQ] “udagayana āpūryamāṇapakṣe puṇyāhe kumāryai pāṇiṃ gṛhṇīyāt”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-4496c16718ed",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Kausitaki: hand-taking in udagayana, waxing fortnight, puṇya day; the bride should have auspicious marks.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-096
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gobhila: take a wife (dārān kurvīta) under a puṇya nakshatra; list not given here.
+
+- Citation: Gobhila Grhyasutra 2.1.1
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “puṇye nakṣatre dārān kurvīta”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Gobhila: take a wife (dārān kurvīta) under a puṇya nakshatra; list not given here.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-097
+
+- Factor/status/class: `time_of_day` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gobhila general rule (paribhasha for grhya rites, not marriage-named): udagayana, waxing fortnight, auspicious day, before the turning of the day (forenoon); 1.1.4 adds "or as directed". Whether the marriage rite overrides this default is not stated in 1.1.3.
+
+- Citation: Gobhila Grhyasutra 1.1.3–4
+
+- Edition: TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
+
+- [VQ] “udagayane pūrvapakṣe puṇye 'hani prāg āvartanād ahnaḥ kālaṃ vidyāt”
+
+- source_activity_pair_support: general_grhya_paribhasha_not_activity_named
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-e07ecf7ef30f",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Gobhila general rule (paribhasha for grhya rites, not marriage-named): udagayana, waxing fortnight, auspicious day, before the turning of the day (forenoon); 1.1.4 adds \"or as directed\". Whether the marriage rite overrides this default is not stated in 1.1.3.",
+  "source_activity_pair_support": "general_grhya_paribhasha_not_activity_named",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-098
+
+- Factor/status/class: `ritu` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Apastamba: all seasons are for marriage except the two Shishira months and the last summer (naidagha) month.
+
+- Citation: Apastamba Grhyasutra 1.2.12
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “sarvaṛtavo vivāhasya śaiśirau māsau parihāpyottamaṃ ca naidāgham”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Apastamba: all seasons are for marriage except the two Shishira months and the last summer (naidagha) month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-099
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Apastamba: all nakshatras declared puṇya (are allowed for marriage).
+
+- Citation: Apastamba Grhyasutra 1.2.13
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “sarvāṇi puṇyoktāni nakṣatrāṇi”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Apastamba: all nakshatras declared puṇya (are allowed for marriage).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-100
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Apastamba: cows (the bride-gift) are taken under Magha; the bride is carried away (vyuhyate) under the Phalgunis (cf. RV 10.85.13).
+
+- Citation: Apastamba Grhyasutra 1.3.1–2
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “phalgunībhyāṃ vyūhyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Apastamba: cows (the bride-gift) are taken under Magha; the bride is carried away (vyuhyate) under the Phalgunis (cf. RV 10.85.13).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-101
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Apastamba: a daughter one wants to be dear is given under Nishtya (= Svati, 1.3.5); "she becomes dear but does not come back" — stated as a Brahmana-based rule.
+
+- Citation: Apastamba Grhyasutra 1.3.3,1.3.5
+
+- Edition: TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
+
+- [VQ] “tāṃ niṣṭyāyāṃ dadyāt priyaiva bhavati”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-977dcad9dcd1",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Apastamba: a daughter one wants to be dear is given under Nishtya (= Svati, 1.3.5); \"she becomes dear but does not come back\" — stated as a Brahmana-based rule.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-102
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Varaha: all seasons for marriage, excluding the months Magha and Chaitra and the latter summer month. CONFLICTS with ApGS 1.2.12 (excludes both Shishira months) and BGS 1.1.19 — kept unresolved.
+
+- Citation: Varaha Grhyasutra VGrs_3.13
+
+- Edition: GRETIL typed e-text, input O. Hellwig from Raghu Vira ed.; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
+
+- [VQ] “sarva ṛtavo vivāhe 'māghacaitrau māsau parihāpyottaraṃ ca naidāgham”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-0ce9e94b7980",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Varaha: all seasons for marriage, excluding the months Magha and Chaitra and the latter summer month. CONFLICTS with ApGS 1.2.12 (excludes both Shishira months) and BGS 1.1.19 — kept unresolved.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-103
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: all months are for marriage.
+
+- Citation: Baudhayana Grhyasutra 1.1.18
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “sarve māsā vivāhasya”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana: all months are for marriage.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-011"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-104
+
+- Factor/status/class: `masa` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: some (eke) exclude Shuci, Tapas and Tapasya (month names; month equivalents not stated in the sutra). Attributed alternative to 1.1.18; no winner.
+
+- Citation: Baudhayana Grhyasutra 1.1.19
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “śucitapastapasyavarjamityeke”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana: some (eke) exclude Shuci, Tapas and Tapasya (month names; month equivalents not stated in the sutra). Attributed alternative to 1.1.18; no winner.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-011"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-105
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: the marriage stars are Rohini, Mrigashira, Uttara Phalguni, Svati; Punarvasu, Tishya, Hasta, Shrona, Revati are for other prosperity rites (1.1.21).
+
+- Citation: Baudhayana Grhyasutra 1.1.20
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “rohiṇī mṛgaśīrṣamuttare phalgaunī svātīti vivāhasya nakṣatrāṇi”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana: the marriage stars are Rohini, Mrigashira, Uttara Phalguni, Svati; Punarvasu, Tishya, Hasta, Shrona, Revati are for other prosperity rites (1.1.21).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-106
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana: on the other puṇya stars, Brahmins (even number) are fed on the previous day for the prosperity rites (nandimukha/abhyudaya preliminary).
+
+- Citation: Baudhayana Grhyasutra 1.1.22
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “teṣu pūrvedyurevarddhipūrteṣu yugmān brāhmaṇān bhojayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-543dea48e843",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana: on the other puṇya stars, Brahmins (even number) are fed on the previous day for the prosperity rites (nandimukha/abhyudaya preliminary).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-107
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja: marriage in udagayana ("udagayana is the gods'"); 1.12.1 reports the alternative view dakshinayana ("of the fathers").
+
+- Citation: Bharadvaja Grhyasutra 1.11.2
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “udagayana upagṛhṇīta”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c2197d39f9c0",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Bharadvaja: marriage in udagayana (\"udagayana is the gods'\"); 1.12.1 reports the alternative view dakshinayana (\"of the fathers\").",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-010"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-108
+
+- Factor/status/class: `ayana` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Bharadvaja alternative: dakshinayana is also known (aparam vijñāyate) because the rite is connected with the fathers. CONFLICTS with 1.11.2 within the same text; both retained.
+
+- Citation: Bharadvaja Grhyasutra 1.12.1
+
+- Edition: TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
+
+- [VQ] “dakṣiṇāyana ityaparaṃ vijñāyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c2197d39f9c0",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Bharadvaja alternative: dakshinayana is also known (aparam vijñāyate) because the rite is connected with the fathers. CONFLICTS with 1.11.2 within the same text; both retained.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-010"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-109
+
+- Factor/status/class: `eclipses` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana Sesasutra: for marriage, chaula, upanayana, samavartana, simanta, agnyadhana and other auspicious rites, a shanti water (shantyudaka) is made; and on eclipse (grahoparaga) or planetary portent, one begins a shanti. Remedy, not a prohibition window; duration unstated.
+
+- Citation: Baudhayana Grhyasesasutra 1.14.2
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Sesasutra section of the same TITUS file); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “grahoparāge grahotpāte vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc645cc7d859",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana Sesasutra: for marriage, chaula, upanayana, samavartana, simanta, agnyadhana and other auspicious rites, a shanti water (shantyudaka) is made; and on eclipse (grahoparaga) or planetary portent, one begins a shanti. Remedy, not a prohibition window; duration unstated.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-110
+
+- Factor/status/class: `apavada` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Baudhayana Sesasutra: people marry in the dark fortnight, on an inauspicious day, or impure; if one thinks he does not prosper by that marriage, he should perform the marriage again (punarvivaha). Remedial branch, not a permission.
+
+- Citation: Baudhayana Grhyasesasutra 2.12.1
+
+- Edition: TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Sesasutra section of the same TITUS file); TITUS numbering; no print-page collation
+
+- URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm
+
+- [VQ] “vivāhaṃ kurvantyaparapakṣe 'śubhe dine vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-dc645cc7d859",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Baudhayana Sesasutra: people marry in the dark fortnight, on an inauspicious day, or impure; if one thinks he does not prosper by that marriage, he should perform the marriage again (punarvivaha). Remedial branch, not a permission.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-009"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-111
+
+- Factor/status/class: `nakshatra` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sankhayana: those who wish choose a nakshatra (kāmato nakṣatra eke) — attributed optionality.
+
+- Citation: Sankhayana Grhyasutra ŚGS_1.1.7
+
+- Edition: GRETIL typed e-text, from H. Oldenberg, Indische Studien XV; GRETIL labels (labels follow the sutra in the e-text)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “kāmato.nakṣatra”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-03fed3a248c3",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Sankhayana: those who wish choose a nakshatra (kāmato nakṣatra eke) — attributed optionality.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-112
+
+- Factor/status/class: `ayana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] House entry, marriage, installation and upanayana are to be done in uttarayana (the six solar months from Capricorn).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.125–126
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “gṛhapraveśavaivāhapratiṣṭāmaiñjibandhanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "House entry, marriage, installation and upanayana are to be done in uttarayana (the six solar months from Capricorn).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-113
+
+- Factor/status/class: `age` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage gives joy for women in an even year from birth, for men in an odd year; the reverse destroys both.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.415
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “yugme 'bde janmataḥ strīṇāṃ pītidaṃ pāṇipīḍanam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage gives joy for women in an even year from birth, for men in an odd year; the reverse destroys both.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-114
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Magha, Phalguna, Vaishakha, Jyeshtha auspicious; Kartika and Margashirsha middling; the rest condemned.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.416
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “madhyamā kārtiko mārgaśīrṣo vai ninditāḥ pare”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Magha, Phalguna, Vaishakha, Jyeshtha auspicious; Kartika and Margashirsha middling; the rest condemned.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-115
+
+- Factor/status/class: `chaturmas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] No auspicious rite (marriage context) while Hrishikesha (Vishnu) is not awakened; and on a festival day of Vasudeva no other mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.420
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “aprabuddho hṛṣīkeśo yāvattāvanna maṅgalam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "No auspicious rite (marriage context) while Hrishikesha (Vishnu) is not awakened; and on a festival day of Vasudeva no other mangala.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-116
+
+- Factor/status/class: `other_doshas` / `W` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage, deity installation and upanayana are never done in a star-window counted from the Sun's entry into Ardra. E-text reads "vaśarkṣeṣu" — the number of stars is UNVERIFIED (possibly a corrupt reading); do not compute.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.417
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “na kadācidvaśarkṣeṣu bhānorārdrāpraveśanāt”
+
+- verification_scope: UNVERIFIED reading (unclear or corrupt e-text); do not compute from this record
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage, deity installation and upanayana are never done in a star-window counted from the Sun's entry into Ardra. E-text reads \"vaśarkṣeṣu\" — the number of stars is UNVERIFIED (possibly a corrupt reading); do not compute.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-117
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not when Venus or Jupiter is set, nor in their infancy or old age.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “nāstaṅgate site jīve na tayorbālavṛddhayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not when Venus or Jupiter is set, nor in their infancy or old age.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-118
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not when Jupiter is in Leo, or in a Leo navamsha.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “na gurau siṃharāśisthe siṃhāṃśakagatepi vā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not when Jupiter is in Leo, or in a Leo navamsha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-119
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Infancy/old-age day counts: Venus risen in the west / east is "child" for 10 / 3 days; (old) 5 days / a fortnight; Jupiter a fortnight in all cases. Reading of "buddhaḥ" as vṛddhaḥ is Interp.; e-text unclear.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.419
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “paścātprāguditaḥ śukro daśatridivasaṃ śiśuḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Infancy/old-age day counts: Venus risen in the west / east is \"child\" for 10 / 3 days; (old) 5 days / a fortnight; Jupiter a fortnight in all cases. Reading of \"buddhaḥ\" as vṛddhaḥ is Interp.; e-text unclear.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-120
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not in the birth month, birth star or birth day of the first-born son or daughter (whose hand-taking).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.421
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “na janmamāse janmarkṣe na janmadivase”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not in the birth month, birth star or birth day of the first-born son or daughter (whose hand-taking).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-121
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] No mutual marriage of an eldest son and eldest daughter in Jyeshtha; with one eldest, Jyeshtha is best (reading of 422b is Interp.). CONFLICTS in part with 416 (Jyeshtha listed auspicious) — kept.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “naivodvāho jyeṣṭhaputrīputrayośca parasparam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "No mutual marriage of an eldest son and eldest daughter in Jyeshtha; with one eldest, Jyeshtha is best (reading of 422b is Interp.). CONFLICTS in part with 416 (Jyeshtha listed auspicious) — kept.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-122
+
+- Factor/status/class: `eclipses` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] After portents and a total eclipse avoid 7 days; for a partial eclipse 3 days; also the tithi touching three days and the kshaya tithi; 3 days before; eclipse at sunset/rise, twilight and midnight variants (424). Day-count anchors not otherwise defined.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “utpātagrahaṇādūrddhaṃ saptāhamakhilagrahe”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "After portents and a total eclipse avoid 7 days; for a partial eclipse 3 days; also the tithi touching three days and the kshaya tithi; 3 days before; eclipse at sunset/rise, twilight and midnight variants (424). Day-count anchors not otherwise defined.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-123
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid the last five days of the month (masante).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “māsānte pañca divasāṃstyajed”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid the last five days of the month (masante).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-124
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid rikta tithis and ashtami.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “riktāṃ tathāṣṭamīm”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid rikta tithis and ashtami.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-125
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid Vyatipata and Vaidhriti entirely and the (first) half of Parigha.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vyatīpātaṃ vaidhṛtiṃ ca saṃpūrṇaṃ parighārddhakam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid Vyatipata and Vaidhriti entirely and the (first) half of Parigha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-126
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage stars: Revati, three Uttaras, Anuradha, Svati, Mrigashira, Hasta, Magha, Mula, Rohini (compact deity names; decoding Interp.), when not afflicted (aviddha).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pauṣṇabhatryuttarāmaitramaruñcandrārkapitryabhaiḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage stars: Revati, three Uttaras, Anuradha, Svati, Mrigashira, Hasta, Magha, Mula, Rohini (compact deity names; decoding Interp.), when not afflicted (aviddha).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-012"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-127
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Pushya, even when afflicted by a malefic, is always good in all auspicious acts EXCEPT marriage (pāṇigraha).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vinā pāṇigrahaṃ sarvamaṅgaleṣviṣṭadaḥ sadā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Pushya, even when afflicted by a malefic, is always good in all auspicious acts EXCEPT marriage (pāṇigraha).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-012"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-128
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Strength of Jupiter (bride) and Sun (groom) is necessary; if weak, worship them carefully (remedy).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.427
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhe balamāvaśyaṃ daṃpatyorgurusūryayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Strength of Jupiter (bride) and Sun (groom) is necessary; if weak, worship them carefully (remedy).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-129
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] PRECEDENCE stated by source (NP-local): after Moon/tara strength, the panchanga strengths: tithi 1x, vara 2x, nakshatra 3x, yoga 4x, half-tithi (karana) 5x; then muhurta, lagna, hora, drekkana, navamsha, dvadashamsha, trimshamsha each stronger in turn.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.429–432
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “tithirekaguṇā vāro dviguṇastriguṇaṃ ca bham”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "PRECEDENCE stated by source (NP-local): after Moon/tara strength, the panchanga strengths: tithi 1x, vara 2x, nakshatra 3x, yoga 4x, half-tithi (karana) 5x; then muhurta, lagna, hora, drekkana, navamsha, dvadashamsha, trimshamsha each stronger in turn.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-130
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] A lagna with a panchanga defect is useless (nirarthaka) — panchanga purity is a precondition (NP-local).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.440
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “yasminpañcāṅgadoṣo 'sti tasmiṃllagne nirarthakam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "A lagna with a panchanga defect is useless (nirarthaka) — panchanga purity is a precondition (NP-local).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-131
+
+- Factor/status/class: `dur_muhurta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The 21 great doshas include durmuhurta and vara-dosha (and eclipse/utpata stars, krura-viddha stars, kunavamsha, mahapata, vaidhriti).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.438
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “durmuhīrto vāradoṣaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "The 21 great doshas include durmuhurta and vara-dosha (and eclipse/utpata stars, krura-viddha stars, kunavamsha, mahapata, vaidhriti).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-132
+
+- Factor/status/class: `dur_muhurta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The muhurtas condemned on the weekdays from Sunday are to be avoided in marriage etc., even with a lakh of merits.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.469
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhādiṣu te varjyā apilakṣaguṇairyutāḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "The muhurtas condemned on the weekdays from Sunday are to be avoided in marriage etc., even with a lakh of merits.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-133
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sun's sankranti: avoid 16 nadis before and after in marriage etc.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.443–444
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhādiṣu kāryeṣu nāḍyaḥ ṣoḍaśaṣoḍaśā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Sun's sankranti: avoid 16 nadis before and after in marriage etc.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-134
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Venus in the 6th from lagna (Bhrigu-shashtha dosha) — reject the lagna always, even if exalted and with benefics; Mars in the 8th is a great dosha, but a lagna with three benefics is not rejected if Mars is exalted (446).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.445–446
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “bhṛguṣaṣṭhāhvayo doṣo lagnātṣaṣṭhagate site”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Venus in the 6th from lagna (Bhrigu-shashtha dosha) — reject the lagna always, even if exalted and with benefics; Mars in the 8th is a great dosha, but a lagna with three benefics is not rejected if Mars is exalted (446).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-135
+
+- Factor/status/class: `ganda_moola` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Gandanta: two nadis at the junction of purna and nanda tithis; half-ghatika at Cancer/Leo, Scorpio/Sagittarius, Pisces/Aries lagna junctions; last quarters of Ashlesha, Jyeshtha, Revati and first quarters of the following stars — deadly in birth, travel, marriage, vrata.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447–449
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “gaṇḍāntaṃ mṛtyudaṃ janmayātrodvāhavratādiṣu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Gandanta: two nadis at the junction of purna and nanda tithis; half-ghatika at Cancer/Leo, Scorpio/Sagittarius, Pisces/Aries lagna junctions; last quarters of Ashlesha, Jyeshtha, Revati and first quarters of the following stars — deadly in birth, travel, marriage, vrata.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-136
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Kartari: malefics flanking the lagna (one direct, one retrograde) — reject even with benefics.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.450–451
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “kartarīyogaduṣṭaṃ yallagnaṃ tatparivarjayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Kartari: malefics flanking the lagna (one direct, one retrograde) — reject even with benefics.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-137
+
+- Factor/status/class: `chandra_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon in the 6th, 8th or 12th from the marriage lagna is a lagna dosha; reject even with Jupiter/Venus.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.452–453
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “ṣaḍaṣṭariṣphage candre lagnadoṣaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Moon in the 6th, 8th or 12th from the marriage lagna is a lagna dosha; reject even with Jupiter/Venus.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-138
+
+- Factor/status/class: `chandra_bala` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Moon conjunct a planet (sangraha dosha): do not perform marriage; results per planet (454–458); benefic-conjunct Moon in exaltation/friend sign is a stated exception (458–459) — internal exception retained with its text.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.454–455
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “tasminsaṃgrahadoṣe tu vivāhaṃ naiva kārayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Moon conjunct a planet (sangraha dosha): do not perform marriage; results per planet (454–458); benefic-conjunct Moon in exaltation/friend sign is a stated exception (458–459) — internal exception retained with its text.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-139
+
+- Factor/status/class: `varjyam` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vishaghati: from the listed ghatika per nakshatra (464–467), the following 4 ghatikas are poison; avoid in marriage etc.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.468
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhādiṣu kāryeṣu viṣanāḍīṃ vivarjayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Vishaghati: from the listed ghatika per nakshatra (464–467), the following 4 ghatikas are poison; avoid in marriage etc.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-140
+
+- Factor/status/class: `eclipses` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] In auspicious rites avoid the star of an eclipse or portent for three seasons (ritu-traya).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.472
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “grahaṇotpātabhaṃ tyājyaṃ maṅgaleṣu ṛtutrayam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "In auspicious rites avoid the star of an eclipse or portent for three seasons (ritu-traya).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-141
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] A single Jupiter, Venus or Mercury in a kendra removes the mass of doshas. Scope (all doshas vs. the minor doshas of 478–481) is not explicit — record as an unresolved scope question; do NOT treat as a blanket cancellation without Rule Architect review.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.482
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “eko 'pi doṣanicayaṃ haratyeva na saṃśayaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "A single Jupiter, Venus or Mercury in a kendra removes the mass of doshas. Scope (all doshas vs. the minor doshas of 478–481) is not explicit — record as an unresolved scope question; do NOT treat as a blanket cancellation without Rule Architect review.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P5-EDGE-017"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-142
+
+- Factor/status/class: `regional` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Regional doshas: latta star avoided in Saurashtra and Salva; pata-star not good in Kalinga and Vanga; no fault in Bahlika, Kuru and other lands; masa-dagdha tithis and dagdha lagnas avoided in Madhyadesha, not elsewhere; certain lagnas/sunya rashis avoided in Gauda and Malava only.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.486–489
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “saurāṣṭre sālvadeśe tu lattitaṃ bhaṃ vivarjayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Regional doshas: latta star avoided in Saurashtra and Salva; pata-star not good in Kalinga and Vanga; no fault in Bahlika, Kuru and other lands; masa-dagdha tithis and dagdha lagnas avoided in Madhyadesha, not elsewhere; certain lagnas/sunya rashis avoided in Gauda and Malava only.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-143
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] A time wholly free of doshas cannot be had; accept small fault with greater merit (NP-local weighting rule).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.490
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “doṣālpatvaṃ guṇādhikam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "A time wholly free of doshas cannot be had; accept small fault with greater merit (NP-local weighting rule).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-144
+
+- Factor/status/class: `apavada` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The four approved forms (Prajapatya, Brahma, Daiva, Arsha) are done at the stated time; Gandharva, Asura, Paishaca, Rakshasa "always" (sarvadā).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.510–511
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “gandharvāsurapaiśācarākṣasākhyāstu sarvadā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "The four approved forms (Prajapatya, Brahma, Daiva, Arsha) are done at the stated time; Gandharva, Asura, Paishaca, Rakshasa \"always\" (sarvadā).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-145
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Abhijit (4th lagna?) and godhulika (when the 7th from the rising star rises) — both give sons and grandsons in marriage; godhuli chief for Prachya and Kalinga; Abhijit chief in all lands (513). Reading of 512a is Interp.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.512–513
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “godhūlikaṃ tadubhayaṃ vivāhe putrapautradam”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Abhijit (4th lagna?) and godhulika (when the 7th from the rising star rises) — both give sons and grandsons in marriage; godhuli chief for Prachya and Kalinga; Abhijit chief in all lands (513). Reading of 512a is Interp.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-146
+
+- Factor/status/class: `sequence` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] After a son's marriage, no daughter's marriage within three seasons; after marriage no vrata (upanayana) of the two; no second mangala within a mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.515
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “putrodvāhātparaṃ putrīvivāho na ṛtutraye”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "After a son's marriage, no daughter's marriage within three seasons; after marriage no vrata (upanayana) of the two; no second mangala within a mangala.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-147
+
+- Factor/status/class: `sequence` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage of two of the same family/birth within six months — one becomes a widow within three years (source claim).
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.516
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “vivāhaścaikajanyānāṃ ṣaṇmāsābhyantare yadi”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage of two of the same family/birth within six months — one becomes a widow within three years (source claim).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-148
+
+- Factor/status/class: `deity` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Before marriage the maiden worships Shachi (Indrani) praying for fortune, health and sons in marriage.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.411–414
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “devīndrāṇi namastubhyāṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Before marriage the maiden worships Shachi (Indrani) praying for fortune, health and sons in marriage.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-149
+
+- Factor/status/class: `karana` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (auspicious acts): six karanas Bava…Vanija are good; Vishti is not desired in mangala.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.220–221
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “viṣyirneṣṭā tu maṅgale”
+
+- source_activity_pair_support: general_rule_auspicious_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "General (auspicious acts): six karanas Bava…Vanija are good; Vishti is not desired in mangala.",
+  "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-150
+
+- Factor/status/class: `bhadra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: Vishti (bhadra) parts — mouth 5, throat 1, chest 11, navel 4, waist 6, tail 3 ghatikas; work fails in mouth, death in throat…, victory in the tail (puccha). Ghatika unit of division is source-local.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.221–223
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “pucche dhruvaṃ jayaḥ”
+
+- source_activity_pair_support: general_rule_no_activity_scope_stated
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "General: Vishti (bhadra) parts — mouth 5, throat 1, chest 11, navel 4, waist 6, tail 3 ghatikas; work fails in mouth, death in throat…, victory in the tail (puccha). Ghatika unit of division is source-local.",
+  "source_activity_pair_support": "general_rule_no_activity_scope_stated",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-151
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General (all acts): first half of Parigha condemned in all acts; avoid first 3 ghatikas of Vishkambha and Vajra, 6 of Ganda/Atiganda, 9 of Vyaghata, 5 of Shula.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.214–215
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “parighasya ca pūrvārddhaṃ sarvakāryeṣu garhitam”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "General (all acts): first half of Parigha condemned in all acts; avoid first 3 ghatikas of Vishkambha and Vajra, 6 of Ganda/Atiganda, 9 of Vyaghata, 5 of Shula.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-152
+
+- Factor/status/class: `dwi_tri_pushkara` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: a bhadra tithi on Sun/Sat/Mars with a vishama-pada star is tripushkara (gives threefold); twin stars give twofold (dvipushkara); gifts of cows/price as remedy. Whether "threefold" is good or bad depends on the act — no activity scope stated.
+
+- Citation: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.198–200
+
+- Edition: GRETIL e-text sa_nAradapurANa (Sansknet input; GRETIL header source field is blank — imprint U); labels narp_1,56.n as in GRETIL; typos of the e-text retained; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
+
+- [VQ] “tripuṣkaraṃ triguṇadaṃ dviguṇaṃ yamalāhibham”
+
+- source_activity_pair_support: general_rule_no_activity_scope_stated
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-94c0054e8e8c",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "General: a bhadra tithi on Sun/Sat/Mars with a vishama-pada star is tripushkara (gives threefold); twin stars give twofold (dvipushkara); gifts of cows/price as remedy. Whether \"threefold\" is good or bad depends on the act — no activity scope stated.",
+  "source_activity_pair_support": "general_rule_no_activity_scope_stated",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-153
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] When Jupiter or Venus is set (at marriage) the man or woman dies.
+
+- Citation: Agni Purana 121.4cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “jīve bhṛgau cāstamite mriyate ca pumān striyā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "When Jupiter or Venus is set (at marriage) the man or woman dies.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-154
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage not praised when the Sun is in Jupiter's sign or Jupiter in the Sun's sign (Leo) — causes the girl's widowhood.
+
+- Citation: Agni Purana 121.5
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “gurukṣetragate sūrye sūryakṣetragate gurau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage not praised when the Sun is in Jupiter's sign or Jupiter in the Sun's sign (Leo) — causes the girl's widowhood.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-155
+
+- Factor/status/class: `other_doshas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Jupiter's aticara: three fortnights; retrograde: four months — no vrata or marriage (anchor of the windows not defined).
+
+- Citation: Agni Purana 121.6
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “vratodvāhau na kurvīta gurorvakrāticārayoḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Jupiter's aticara: three fortnights; retrograde: four months — no vrata or marriage (anchor of the windows not defined).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-156
+
+- Factor/status/class: `masa` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not in Chaitra or Pausha.
+
+- Citation: Agni Purana 121.7ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “caitre pauṣe na riktāsu harau supte kuje ravau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not in Chaitra or Pausha.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-157
+
+- Factor/status/class: `chaturmas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not while Hari sleeps.
+
+- Citation: Agni Purana 121.7ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “harau supte”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not while Hari sleeps.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-158
+
+- Factor/status/class: `vara` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not on Tuesday or Sunday.
+
+- Citation: Agni Purana 121.7ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “kuje ravau”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not on Tuesday or Sunday.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-159
+
+- Factor/status/class: `tithi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not on rikta tithis.
+
+- Citation: Agni Purana 121.7ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “na riktāsu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not on rikta tithis.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-160
+
+- Factor/status/class: `paksha` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Inauspicious at the waning/new Moon (candrakṣaya); exact phase limit not defined.
+
+- Citation: Agni Purana 121.7cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “candrakṣaye cāśubhaṃ syāt”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Inauspicious at the waning/new Moon (candrakṣaya); exact phase limit not defined.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-161
+
+- Factor/status/class: `time_of_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Twilight time (sandhyakala) is auspicious (for marriage, in this verse context).
+
+- Citation: Agni Purana 121.7cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “sandhyākālaḥ śubhāvahaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Twilight time (sandhyakala) is auspicious (for marriage, in this verse context).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-162
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Rohini, the Uttaras, Mula, Svati, Hasta, Revati.
+
+- Citation: Agni Purana 121.8ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “rohiṇī cottarā mūlaṃ svātī hasto 'tha revatī”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Rohini, the Uttaras, Mula, Svati, Hasta, Revati.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-163
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] 121.8cd "tule na mithune śasto vivāhaḥ" — either "in Libra and Gemini marriage is praised" or a negation; reading UNRESOLVED (possible e-text corruption of "tulena"?). Do not compute.
+
+- Citation: Agni Purana 121.8cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “tule na mithune śasto vivāhaḥ parikīrtitaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "121.8cd \"tule na mithune śasto vivāhaḥ\" — either \"in Libra and Gemini marriage is praised\" or a negation; reading UNRESOLVED (possible e-text corruption of \"tulena\"?). Do not compute.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-164
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Avoid a pierced (viddha) star in marriage, karnavedha, vrata, pumsavana, annaprashana and first chuda.
+
+- Citation: Agni Purana 121.9
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “biddharkṣañca vivarjayet”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Avoid a pierced (viddha) star in marriage, karnavedha, vrata, pumsavana, annaprashana and first chuda.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-165
+
+- Factor/status/class: `chaturmas` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] No marriage while Keshava sleeps.
+
+- Citation: Agni Purana 154.13ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “praśupte keśave naiva vivāhaḥ kārya eva hi”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "No marriage while Keshava sleeps.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-166
+
+- Factor/status/class: `bhadra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not in Pausha, Chaitra, on Tuesday, rikta, or Vishti.
+
+- Citation: Agni Purana 154.13cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “poṣe caitre kujadine riktāviṣṭitatho na ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not in Pausha, Chaitra, on Tuesday, rikta, or Vishti.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-167
+
+- Factor/status/class: `guru_shukra_asta` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not when Venus or Jupiter is set; not when the Moon is afflicted by a planet.
+
+- Citation: Agni Purana 154.14ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “na śukrajīve 'stamite na śaśāṅke grahārdite”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not when Venus or Jupiter is set; not when the Moon is afflicted by a planet.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-168
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Not in a star joined by Sun, Saturn or Mars, nor one struck by Vyatipata.
+
+- Citation: Agni Purana 154.14cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “vyatīpātahate na hi”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Not in a star joined by Sun, Saturn or Mars, nor one struck by Vyatipata.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-169
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Marriage stars: Mrigashira, Magha, Svati, Hasta, Rohini, three Uttaras, Mula, Anuradha, Revati (deity names; decoding Interp.). Differs from 121.8 (adds Mrigashira, Magha, Anuradha) — kept.
+
+- Citation: Agni Purana 154.15
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “uttarātritayaṃ mūlaṃ maitraṃ pauṣṇaṃ vivāhabhaṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Marriage stars: Mrigashira, Magha, Svati, Hasta, Rohini, three Uttaras, Mula, Anuradha, Revati (deity names; decoding Interp.). Differs from 121.8 (adds Mrigashira, Magha, Anuradha) — kept.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-170
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] A "human" (manusha) lagna and navamsha is auspicious (sign classes not enumerated here).
+
+- Citation: Agni Purana 154.16ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “mānuṣākhyas tathā lagno mānuṣākhyāṃśakaḥ śubhaḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "A \"human\" (manusha) lagna and navamsha is auspicious (sign classes not enumerated here).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-171
+
+- Factor/status/class: `lagna_shuddhi` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Sun, Saturn, Mercury praised in 3/6/10/11/8(?); Mars not in 8th; Venus in the 6th not praised.
+
+- Citation: Agni Purana 154.16cd–18ab
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “ṣaṣṭhaḥ śukro na śasyate”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Sun, Saturn, Mercury praised in 3/6/10/11/8(?); Mars not in 8th; Venus in the 6th not praised.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-172
+
+- Factor/status/class: `sequence` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] The fourth-day rite (caturthika) is likewise done under the marriage star.
+
+- Citation: Agni Purana 154.18cd
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “vaivāhike bhe kartavyā tathaiva ca caturthikā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "The fourth-day rite (caturthika) is likewise done under the marriage star.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-173
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] On the wedding day a (figure of a) woman made of potter's clay is worshipped at a water body with music etc. (reading of 154.12 Interp.).
+
+- Citation: Agni Purana 154.12
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “vaivāhike 'hni(1) kurvīta kumbhakāramṛdā śucīṃ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "On the wedding day a (figure of a) woman made of potter's clay is worshipped at a water body with music etc. (reading of 154.12 Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-174
+
+- Factor/status/class: `lagna` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Dual signs (Gemini, Virgo, Pisces, Sagittarius) are always good in all acts — travel, trade, battle, marriage, seeing the king.
+
+- Citation: Agni Purana 127.17–18
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “yātrāvāṇijyasaṅgrāme vivāhe rājadarśane”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Dual signs (Gemini, Virgo, Pisces, Sagittarius) are always good in all acts — travel, trade, battle, marriage, seeing the king.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-175
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Yoga ghatikas: avoid 3 of Vishkambha, 5 of Shula, 6 of Ganda/Atiganda, 9 of Vyaghata/Vajra; Parigha and Vyatipata the whole day; Vaidhriti the whole day — avoid travel, battle etc. CONFLICTS with Garuda 1.59.42 (5/7/6/9) and NP 1.56.214–215 — kept.
+
+- Citation: Agni Purana 127.1–2
+
+- Edition: GRETIL e-text sa_agnipurANa (data entry Jun Takashima; GRETIL source: Rajendralal Mitra ed., Bibliotheca Indica 65, Calcutta 1870–79; variant notes kha/ga/gha retained in e-text); labels ap_ch.verse+pada; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
+
+- [VQ] “viṣkumbhe ghaṭikāstisraḥ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-a9a840f554f8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Yoga ghatikas: avoid 3 of Vishkambha, 5 of Shula, 6 of Ganda/Atiganda, 9 of Vyaghata/Vajra; Parigha and Vyatipata the whole day; Vaidhriti the whole day — avoid travel, battle etc. CONFLICTS with Garuda 1.59.42 (5/7/6/9) and NP 1.56.214–215 — kept.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-176
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Auspicious always for giving the girl (kanyapradana), travel and installations: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta.
+
+- Citation: Garuda Purana 1,61.12
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “kanyāpradāne yātrāyāṃ pratiṣṭhādiṣu karmasu”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Auspicious always for giving the girl (kanyapradana), travel and installations: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-177
+
+- Factor/status/class: `yoga` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] General: avoid 5 ghatikas of Vishkambha, 7 of Shula, 6 of Ganda/Atiganda, 9 of Vyaghata/Vajra; Vyatipata, Parigha, Vaidhriti day by day — avoid all acts. CONFLICTS with Agni 127.1 (3/5) and NP 1.56.214 — kept.
+
+- Citation: Garuda Purana 1,59.42–43
+
+- Edition: GRETIL e-text sa_garuDapurANa (Sansknet input; GRETIL source: Bombay Venkatesvara Steam Press or reprint); labels garp_1,ch.verse; not print-collated
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm
+
+- [VQ] “viṣkambhe ghaṭikāḥ pañca śūle sapta prakīrtitāḥ”
+
+- source_activity_pair_support: general_rule_all_acts_scope_stated_by_source
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-c7bd790ca360",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "General: avoid 5 ghatikas of Vishkambha, 7 of Shula, 6 of Ganda/Atiganda, 9 of Vyaghata/Vajra; Vyatipata, Parigha, Vaidhriti day by day — avoid all acts. CONFLICTS with Agni 127.1 (3/5) and NP 1.56.214 — kept.",
+  "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-178
+
+- Factor/status/class: `nakshatra` / `P` / `shruti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Surya's wedding: the cows (bridal gift) are driven in the Aghas (= Magha), she is carried (to the husband's home) in the Arjunis (= Phalgunis; equation Interp. via AV 14.1.13). Mantra narrative.
+
+- Citation: Rgveda Samhita RV_10,085.13
+
+- Edition: GRETIL e-text of Th. Aufrecht ed. (2nd ed. 1877), labels RV_m,sss.vv
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm
+
+- [VQ] “aghāsu hanyante gāvo 'rjunyoḥ pary uhyate”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-1d47ed916757",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Surya's wedding: the cows (bridal gift) are driven in the Aghas (= Magha), she is carried (to the husband's home) in the Arjunis (= Phalgunis; equation Interp. via AV 14.1.13). Mantra narrative.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-179
+
+- Factor/status/class: `nakshatra` / `P` / `shruti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Atharvaveda parallel: cows driven in Magha, (the bride) carried away in the Phalgunis.
+
+- Citation: Atharvaveda Samhita (Saunaka) AVŚ_14,1.13
+
+- Edition: GRETIL 1_sanskr archive file avs___u.htm (Saunaka recension, unaccented; based on C. Orlandi transliteration, Pisa 1991, collated with Roth–Whitney 1856; input Petr/Vavrousek, rev. A. Griffiths 2009, per file header); labels AVŚ_k,s.v
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/1_sam/avs___u.htm
+
+- [VQ] “maghāsu hanyante gāvaḥ phalgunīṣu vy uhyate”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-6f6805fa863d",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Atharvaveda parallel: cows driven in Magha, (the bride) carried away in the Phalgunis.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-180
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vasishtha/Vishvamitra advise: today is Magha; on the third day, under Uttara Phalguni, perform the marriage rite.
+
+- Citation: Valmiki Ramayana R_1,070.024
+
+- Edition: GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm
+
+- [VQ] “phalgunyām uttare rājaṃs tasmin vaivāhikaṃ kuru”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-f6bfa14f5e23",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Vasishtha/Vishvamitra advise: today is Magha; on the third day, under Uttara Phalguni, perform the marriage rite.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-181
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Janaka: the wise praise marriage under the Uttara Phalgunis, whose deity is Bhaga (Prajapati).
+
+- Citation: Valmiki Ramayana R_1,071.012
+
+- Edition: GRETIL e-text (data entry Muneo Tokunaga; GRETIL source field blank — edition U), labels R_k,sss.vvv
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm
+
+- [VQ] “vaivāhikaṃ praśaṃsanti bhago yatra prajāpatiḥ”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-f6bfa14f5e23",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Janaka: the wise praise marriage under the Uttara Phalgunis, whose deity is Bhaga (Prajapati).",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-182
+
+- Factor/status/class: `nakshatra` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Vyasa to Yudhishthira: today is an auspicious day; the Moon joins Pushya; take Krishna's (Draupadi's) hand today first. CONFLICTS with NP 1.56.200–201 (Pushya excluded from marriage) — narrative vs rule, kept.
+
+- Citation: Mahabharata 1.190.5
+
+- Edition: GRETIL/BORI electronic text 1999 (Tokunaga et al., rev. J. Smith) of the Critical Edition; star-passages (*/@ numbers) are NOT constituted text
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/2_epic/mbh/mbh_01_u.htm
+
+- [VQ] “adya pauṣyaṃ yogam upaiti candramāḥ”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-d0ff95802a6f",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Vyasa to Yudhishthira: today is an auspicious day; the Moon joins Pushya; take Krishna's (Draupadi's) hand today first. CONFLICTS with NP 1.56.200–201 (Pushya excluded from marriage) — narrative vs rule, kept.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-183
+
+- Factor/status/class: `paksha` / `P` / `custom`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] Himavat began Parvati's marriage rites in the waxing of the Moon (lord of plants), on a tithi endowed with jamitra-guna.
+
+- Citation: Kumarasambhava (Kalidasa) Ks_7.1
+
+- Edition: GRETIL e-text sa_kAlidAsa-kumArasaMbhava, labels Ks_c.v
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-kumArasaMbhava.htm
+
+- [VQ] “athauṣadhīnām adhipasya vṛddhau tithau ca jāmitraguṇānvitāyām”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-545f5bf53856",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Himavat began Parvati's marriage rites in the waxing of the Moon (lord of plants), on a tithi endowed with jamitra-guna.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-184
+
+- Factor/status/class: `nakshatra` / `P` / `custom`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] In the Maitra muhurta, when the Moon had joined the Uttara Phalgunis, the kinswomen dressed her.
+
+- Citation: Kumarasambhava (Kalidasa) Ks_7.6
+
+- Edition: GRETIL e-text sa_kAlidAsa-kumArasaMbhava, labels Ks_c.v
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-kumArasaMbhava.htm
+
+- [VQ] “maitre muhūrte śaśalāñchanena yogaṃ gatāsūttaraphalgunīṣu”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-545f5bf53856",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "In the Maitra muhurta, when the Moon had joined the Uttara Phalgunis, the kinswomen dressed her.",
+  "source_activity_pair_support": "narrative_attestation_not_rule",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": true
+}
+```
+
+
+### VIVAH-185
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass5 / new_evidence_pass5
+
+- [Interp.] For marriage, all auspicious rites, travel and planetary transits the birth rashi is primary, not the name rashi.
+
+- Citation: Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.152, printed p.79
+
+- Edition: archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash"; imprint/date U (not title-page collated); Prakarana 5, vv.144-152, pdf 92-93 (printed 78 inferred / 79)
+
+- URL: https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal
+
+- [TRANSCRIBED] “विवाहे सर्वमांगल्ये यात्रादौ ग्रहगोचरे । जन्मराशेः प्रधानत्वं”
+
+- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass5):
+```json
+{
+  "source_profile_id": "WITNESS-cf45a3ba1c89",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "For marriage, all auspicious rites, travel and planetary transits the birth rashi is primary, not the name rashi.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass5_review": "selected_source_passage_read_pass5",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-chandra_bala, karana, lagna, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, bhadra, hora, choghadiya, rahu_kala, yamaganda, gulika, dur_muhurta, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, sequence, time_of_day; absence is not permission.
+adhika_masa, kharmas, holashtak, pitru_paksha, hora, choghadiya, rahu_kala, yamaganda, gulika, chandra_vasa, calendar_recording, disha_shool, event_relative_day, ritual_direction; absence is not permission.

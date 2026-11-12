@@ -1,0 +1,630 @@
+{
+  "revision": "pass5",
+  "timestamp": "2026-11-12 07:50 IST",
+  "statuses": {
+    "full_text_reviewed_for_timing": "complete typed e-text obtained locally; timing passages located by keyword/sutra sweep and read; records added (not a line-by-line read of the whole text)",
+    "full_text_obtained_not_reviewed": "complete e-text/scan obtained locally but NOT swept for timing in pass5",
+    "passage_only": "only selected passages/pages obtained or read",
+    "not_reviewed_inaccessible": "not obtained: no accessible primary witness found, or fetch blocked",
+    "not_reviewed": "not attempted in pass5 (out of time/scope); no claim about content"
+  },
+  "summary": {
+    "full_text_reviewed_for_timing": 23,
+    "full_text_obtained_not_reviewed": 13,
+    "passage_only": 12,
+    "not_reviewed_inaccessible": 8,
+    "not_reviewed": 5
+  },
+  "texts": [
+    {
+      "text": "Rgveda Samhita",
+      "group": "Jayesh list: Veda",
+      "status": "full_text_reviewed_for_timing",
+      "note": "Aufrecht e-text; only RV 10.85.13 (Agha/Arjuni wedding stars) used, as narrative attestation, not a rule.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_Rgveda-edAufrecht.htm",
+      "match": [
+        "Rgveda",
+        "Rig"
+      ],
+      "pass5_record_count": 1
+    },
+    {
+      "text": "Atharvaveda Samhita (Saunaka)",
+      "group": "Jayesh list: Veda",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Orlandi / Roth-Whitney); AVS 14.1.13 parallel used (narrative). TITUS copy failed (0 bytes). Paippalada obtained, not reviewed.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_atharvavedasaMhitA.htm",
+      "match": [
+        "Atharva"
+      ],
+      "pass5_record_count": 1
+    },
+    {
+      "text": "Asvalayana Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Stenzler); timing sutras; earlier passes already held 1.4.1–2, 1.14.1–2.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+      "match": [
+        "Asvalayana Grhya"
+      ],
+      "pass5_record_count": 4
+    },
+    {
+      "text": "Sankhayana Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Oldenberg).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+      "match": [
+        "Sankhayana Grhya"
+      ],
+      "pass5_record_count": 8
+    },
+    {
+      "text": "Kausitaki Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Chintamani).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+      "match": [
+        "Kausitaki"
+      ],
+      "pass5_record_count": 5
+    },
+    {
+      "text": "Gobhila Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Knauer).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+      "match": [
+        "Gobhila"
+      ],
+      "pass5_record_count": 4
+    },
+    {
+      "text": "Khadira Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Singh).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm",
+      "match": [
+        "Khadira"
+      ],
+      "pass5_record_count": 1
+    },
+    {
+      "text": "Jaiminiya Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (no edition stated; labels follow passage). TITUS copy failed.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm",
+      "match": [
+        "Jaiminiya"
+      ],
+      "pass5_record_count": 4
+    },
+    {
+      "text": "Paraskara Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Bakre).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+      "match": [
+        "Paraskara"
+      ],
+      "pass5_record_count": 22
+    },
+    {
+      "text": "Apastamba Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (U.C. Pandey); GRETIL with commentary also obtained.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm",
+      "match": [
+        "Apastamba Grhya"
+      ],
+      "pass5_record_count": 4
+    },
+    {
+      "text": "Baudhayana Grhyasutra + Grhyasesasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Srinivasachar/Sastri); Paribhasa section not separately swept.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+      "match": [
+        "Baudhayana Grhya"
+      ],
+      "pass5_record_count": 11
+    },
+    {
+      "text": "Bharadvaja Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Salomons).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+      "match": [
+        "Bharadvaja"
+      ],
+      "pass5_record_count": 8
+    },
+    {
+      "text": "Hiranyakesi Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Kirste).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm",
+      "match": [
+        "Hiranyakesi"
+      ],
+      "pass5_record_count": 3
+    },
+    {
+      "text": "Manava Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (R.H. Sastri ed., Sansknet).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+      "match": [
+        "Manava Grhya"
+      ],
+      "pass5_record_count": 7
+    },
+    {
+      "text": "Varaha Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Raghu Vira, input Hellwig).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm",
+      "match": [
+        "Varaha Grhya"
+      ],
+      "pass5_record_count": 7
+    },
+    {
+      "text": "Vaikhanasa Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Caland). Vaikhanasa Mantraprasna 5–8 obtained, not reviewed.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm",
+      "match": [
+        "Vaikhanasa"
+      ],
+      "pass5_record_count": 5
+    },
+    {
+      "text": "Agnivesya Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS (Ravi Varma).",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/agngs/agngs.htm",
+      "match": [
+        "Agnivesya"
+      ],
+      "pass5_record_count": 1
+    },
+    {
+      "text": "Kathaka (Laugaksi) Grhyasutra",
+      "group": "Jayesh list: Grhya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "TITUS, LGS numbering.",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm",
+      "match": [
+        "Kathaka"
+      ],
+      "pass5_record_count": 7
+    },
+    {
+      "text": "Kauthuma Grhyasutra",
+      "group": "Grhya (extra)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL copy in sources/pass5/gretil_txt; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Ramayana (Valmiki)",
+      "group": "Jayesh list: Itihasa",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Tokunaga input). 1.70.24, 1.71.12, 6.4.3–4 used (narrative attestations: Uttara Phalguni wedding; Vijaya muhurta departure).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_rAmAyaNa.htm",
+      "match": [
+        "Ramayana"
+      ],
+      "pass5_record_count": 4
+    },
+    {
+      "text": "Mahabharata",
+      "group": "Jayesh list: Itihasa",
+      "status": "passage_only",
+      "note": "BORI e-text (GRETIL) Adiparvan only: 1.190.5 and star passage after 1.199.22 (narrative). Other parvans not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mahAbhArata.htm",
+      "match": [
+        "Mahabharata"
+      ],
+      "pass5_record_count": 2
+    },
+    {
+      "text": "Brahma Purana",
+      "group": "Jayesh list: Purana",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL sa_brahmapurANa-1-246 obtained; not swept for timing in pass5.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmapurANa-1-246.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Kumarasambhava (Kalidasa)",
+      "group": "Jayesh list: Kavya",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL; 7.1 and 7.6 (wedding under Jamitra-guna day; narrative, source_class custom/kavya).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kAlidAsa-kumArasaMbhava.htm",
+      "match": [
+        "Kumarasambhava"
+      ],
+      "pass5_record_count": 2
+    },
+    {
+      "text": "Naishadhiyacharita with commentary (Mallinatha/Narayana)",
+      "group": "Jayesh list: Kavya",
+      "status": "not_reviewed_inaccessible",
+      "note": "Not on GRETIL; no typed witness located in pass5; scan not fetched.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Srauta Sutras",
+      "group": "Jayesh list: Srauta",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "Asvalayana and Sankhayana Srautasutra e-texts obtained (GRETIL); not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanazrautasUtra.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Brahmanas",
+      "group": "Jayesh list: Brahmana",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "Gopatha, Kausitaki (GRETIL) and Taittiriya Brahmana (TITUS) obtained; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gopathabrAhmaNa.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS)",
+      "group": "Jayesh list: Smriti",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL copies obtained; keyword sweep surfaced only garbhadhana-night rules (already in corpus), so no pass5 records. Not a full timing review.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Samskara Ganapati (Pandit Sri Rama Krsna 1938)",
+      "group": "Jayesh list: Samskara nibandha",
+      "status": "passage_only",
+      "note": "OCR searched; Shashthi-puja pp.454–460 page images checked (13 T records).",
+      "url": "https://archive.org/details/in.ernet.dli.2015.485512",
+      "match": [
+        "Samskara Ganapati"
+      ],
+      "pass5_record_count": 13
+    },
+    {
+      "text": "Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899)",
+      "group": "Jayesh list: Samskara nibandha",
+      "status": "passage_only",
+      "note": "OCR searched; Vagdanavidhi pp.529–530 page images checked (16 T records). Simanta/grihapravesha hits located (pdf 274–277, 575–587) but not read.",
+      "url": "https://archive.org/details/samskararatnamalabhattagopinathadikshitakasinathshastriagasebabashastriphadkepart1anandasram391_658_u",
+      "match": [
+        "Samskara Ratnamala"
+      ],
+      "pass5_record_count": 16
+    },
+    {
+      "text": "Samskara Kaustubha (Anantadeva, NSP 1916)",
+      "group": "Jayesh list: Samskara nibandha",
+      "status": "passage_only",
+      "note": "OCR obtained; pdf 244–245 checked: annual birthday (janmatithi) Shashthi worship, NOT neonatal chhathi — no record added. Vagdana hits (pdf 424–452) not read.",
+      "url": "https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Muhurta Prakasha (Chaturthi Lal)",
+      "group": "Muhurta (unswept list)",
+      "status": "passage_only",
+      "note": "OCR searched; 5.144–152 page images checked (10 T records). Grihapravesha hit pdf 162 not read.",
+      "url": "https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal",
+      "match": [
+        "Muhurta Prakasha"
+      ],
+      "pass5_record_count": 10
+    },
+    {
+      "text": "Shighrabodha",
+      "group": "Muhurta (unswept list)",
+      "status": "passage_only",
+      "note": "OCR searched; pdf 57 (simanta) and 65 (grihapravesha) page images checked (12 T records). Imprint/author U.",
+      "url": "https://archive.org/details/shighrabodha",
+      "match": [
+        "Shighrabodha"
+      ],
+      "pass5_record_count": 12
+    },
+    {
+      "text": "Muhurta Chintamani with Pramitakshara",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "DLI 2015.344819 scan + OCR obtained (1874); not read in pass5.",
+      "url": "https://archive.org/details/in.ernet.dli.2015.344819",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Jyotisha Ratnamala (Sripati) with Vivarana",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "OCR text obtained; PDF fetch 500 error; not read.",
+      "url": "https://archive.org/details/awwg-jyotisha-ratnamala-ratnamala-vivarana-mahadeva-shr",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Vivahapatala (Varahamihira)",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Lamsala ed.).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-vivAhapaTala.htm",
+      "match": [
+        "Vivahapatala"
+      ],
+      "pass5_record_count": 37
+    },
+    {
+      "text": "Brhadyatra (Varahamihira)",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL (Pingree ed.).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edpingree.htm",
+      "match": [
+        "Brhadyatra"
+      ],
+      "pass5_record_count": 29
+    },
+    {
+      "text": "Yogayatra (ed. Jha)",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL obtained; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edjha.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Tikanikayatra (Varahamihira)",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL obtained; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-tikanikayAtra.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Brhatsamhita (Varahamihira)",
+      "group": "Muhurta (unswept list)",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL obtained; not swept in pass5.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Narada Purana (Purvabhaga 1.56)",
+      "group": "Purana",
+      "status": "full_text_reviewed_for_timing",
+      "note": "GRETIL; chapter 1.56 (jyotisha) read for timing; other chapters not swept (1.115 Wikisource fetch 403).",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm",
+      "match": [
+        "Narada Purana"
+      ],
+      "pass5_record_count": 117
+    },
+    {
+      "text": "Agni Purana",
+      "group": "Purana",
+      "status": "passage_only",
+      "note": "GRETIL (Mitra ed.); chs.121, 126, 127, 154 read. Ch.233 Wikisource 403.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm",
+      "match": [
+        "Agni Purana"
+      ],
+      "pass5_record_count": 34
+    },
+    {
+      "text": "Garuda Purana",
+      "group": "Purana",
+      "status": "passage_only",
+      "note": "GRETIL (Venkatesvara); 1.59–1.61 read.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_garuDapurANa.htm",
+      "match": [
+        "Garuda Purana"
+      ],
+      "pass5_record_count": 9
+    },
+    {
+      "text": "Other Puranas (Bhagavata, Brahmanda, Kurma, Linga, Markandeya, Matsya, Narasimha, Skanda Reva/1–31, Vamana, Visnu, Visnudharmottara 2, Siva)",
+      "group": "Purana",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL copies obtained; not swept in pass5. Bhavishya Purana not obtained.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Atharvaveda Parisistas",
+      "group": "Veda ancillary",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL obtained; contains nakshatra/muhurta material; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_atharvavedapariziSTas.htm",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Vedanga Jyotisa (Lagadha), Rgvidhana, Kausika-paddhati (Kesava)",
+      "group": "Veda ancillary",
+      "status": "full_text_obtained_not_reviewed",
+      "note": "GRETIL obtained; not swept.",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Vishvakarma Prakasha",
+      "group": "Vastu (unswept list)",
+      "status": "passage_only",
+      "note": "TransLiteral Sanskrit chs.1–60 and ch.10 pages obtained; not converted to records in pass5.",
+      "url": "https://www.transliteral.org/pages/z100409052847/view",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Manasara ch.37 / Mayamata ch.28",
+      "group": "Vastu (unswept list)",
+      "status": "passage_only",
+      "note": "Passage pages obtained (TransLiteral / local); not converted to records.",
+      "url": "https://www.transliteral.org/pages/z221003230143/view",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Samarangana Sutradhara",
+      "group": "Vastu (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "sa.wikisource ch.42 fetch 403.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Dharmasindhu (full) / Nirnayasindhu (full)",
+      "group": "Dharma (unswept list)",
+      "status": "passage_only",
+      "note": "Dharmasindhu Sanskrit simanta passage obtained (TransLiteral); full texts not reviewed.",
+      "url": "https://www.transliteral.org/pages/z80513212746/view",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Muhurta Martanda",
+      "group": "Muhurta (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "No accessible full witness located in pass5.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Jyotirnibandha",
+      "group": "Muhurta (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "Original not located; only verses as quoted in Samskara Ratnamala (records carry quoted_authority).",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Vidyamadhaviya",
+      "group": "Muhurta (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "archive.org title search: 0 hits.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Vasistha Samhita / Brihaspati Samhita (jyotisha)",
+      "group": "Muhurta (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "No usable witness (Brihaspati search hit an unrelated item).",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Kasyapa Samhita (jyotisha)",
+      "group": "Muhurta",
+      "status": "not_reviewed_inaccessible",
+      "note": "Original not located; verses as quoted in Samskara Ratnamala only.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Viramitrodaya Samskara Prakasha",
+      "group": "Dharma (unswept list)",
+      "status": "not_reviewed_inaccessible",
+      "note": "archive.org title search 0 hits for Samskara Prakasha (other volumes exist).",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Hemadri Caturvargacintamani",
+      "group": "Dharma (unswept list)",
+      "status": "not_reviewed",
+      "note": "archive.org has volumes (60 hits); not fetched in pass5.",
+      "url": "https://archive.org/details/search?query=Chaturvarga+Chintamani",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Muhurta Darpana",
+      "group": "Muhurta (unswept list)",
+      "status": "not_reviewed",
+      "note": "archive.org Kannada item located; not fetched.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Regional paddhatis, bhashyas and tikas (general)",
+      "group": "Jayesh list",
+      "status": "passage_only",
+      "note": "Only Samskara Ganapati (Paraskara-based), Apastamba GS with commentary (obtained), Hindi tikas of Muhurta Prakasha/Shighrabodha; Gujarati chhathi/simant web leads saved but secondary.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "Kane, History of Dharmasastra",
+      "group": "Jayesh list: secondary",
+      "status": "not_reviewed",
+      "note": "Secondary; not fetched in pass5.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "SBE 29/30 (Oldenberg, Grhya-sutras)",
+      "group": "Jayesh list: secondary",
+      "status": "not_reviewed",
+      "note": "Secondary; primary Sanskrit witnesses used instead.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    },
+    {
+      "text": "A Dictionary of the Vedic Rituals (Sen)",
+      "group": "Jayesh list: secondary",
+      "status": "not_reviewed",
+      "note": "Secondary; not fetched.",
+      "url": "",
+      "match": [],
+      "pass5_record_count": 0
+    }
+  ]
+}
