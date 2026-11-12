@@ -32,16 +32,10 @@
   "circumstance.famine_realm_collapse_or_parental_danger": {
    "type": "boolean"
   },
-  "circumstance.parent_died": {
-   "type": "boolean"
-  },
   "circumstance.shanti_performed": {
    "type": "boolean"
   },
   "circumstance.vagdana_redone": {
-   "type": "boolean"
-  },
-  "circumstance.within_one_month_after_shanti": {
    "type": "boolean"
   },
   "custom.prescribes_candidate": {
@@ -95,9 +89,6 @@
     "Aquarius",
     "Pisces"
    ]
-  },
-  "masa.is_adhika": {
-   "type": "boolean"
   },
   "masa.name": {
    "type": "string",
@@ -202,9 +193,6 @@
    "minimum": 0,
    "maximum": 8
   },
-  "planet.jupiter_or_venus_combust": {
-   "type": "boolean"
-  },
   "pregnancy.delivered": {
    "type": "boolean"
   },
@@ -290,7 +278,6 @@
     "kanyapradana",
     "marriage",
     "marriage_after_vagdana",
-    "monthly_shashthi_not_neonatal",
     "neonatal_shashthi",
     "new_house_entry",
     "old_or_emergency_entry",
@@ -301,7 +288,6 @@
     "sapurva_return_entry",
     "selling_for_profit",
     "seventh_day_vighnesha_protection",
-    "shashthi_day21_observance",
     "simanta",
     "simanta_day_bath",
     "simanta_postpartum_missed",
@@ -467,6 +453,7 @@
     "Mrityu",
     "Parigha",
     "Shula",
+    "Vaidhriti",
     "Vajra",
     "Vishkambha",
     "Vyaghata",

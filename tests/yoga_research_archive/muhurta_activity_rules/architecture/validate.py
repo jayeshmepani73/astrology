@@ -5,7 +5,7 @@ Run:  /workspace/.venv-muhurta-schema/bin/python validate.py
 Writes validation_report.json, TEST_REPORT.md, example_output.json. Reads only files in this
 directory and frozen_pass7/ (never modifies them). Exact arithmetic only: ints and Fraction; floats rejected.
 """
-import json, hashlib, itertools, collections, re, sys
+import json, itertools, hashlib, itertools, collections, re, sys
 from fractions import Fraction
 from pathlib import Path
 
@@ -111,6 +111,8 @@ def ev(n, f):
         return True if True in vals else (None if None in vals else False)
     if op == 'NOT':
         v = ev(n['arg'], f); return None if v is None else not v
+    if op == 'NOT_STATED':  # PASS4B: conjunct whose term the text does not define (e.g. P7-EDGE-001 masam antarat); always UNKNOWN, never guessed
+        return None
     raise ValueError('non-whitelisted op ' + op)
 
 def fields_in(n, acc=None):
@@ -190,16 +192,21 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
     applied_edges = []
     for e in EDGES:
         rt = e['runtime']
-        is_same_source_cancel = e['executable'] and rt and rt['mode'] in ('CANCEL', 'RESTRICT') and prof['id'] in e['target_profiles']
+        is_same_source_cancel = (e['executable'] or bool(rt and rt.get('runtime_applied'))) and rt and rt['mode'] in ('CANCEL', 'RESTRICT') and prof['id'] in e['target_profiles']
         if not is_same_source_cancel or not edges_on: continue
         if rt.get('flag') and not flags[rt['flag']]: continue
         if rt['mode'] == 'CANCEL':
             g = outs.get(rt['guard_record']); guard_state = None if g is None else g['outcome']
             cancel_true = guard_state == 'GUARD_TRUE'; cancel_unknown = guard_state == 'GUARD_UNKNOWN'
         else:  # RESTRICT: targets cancelled only if guard TRUE and exception record matched
-            x = outs.get(rt['exception_record']); gv = ev(rt['guard'], facts)
-            exc_ok = x is not None and x['outcome'] == 'ALLOW_MATCHED'
-            exc_unknown = x is not None and x['outcome'] == 'MISSING_FACT'
+            if rt.get('guard_source_record') in skip: continue  # caller selected an option that disables the record whose conditions form this guard
+            gv = ev(rt['guard'], facts)
+            if rt.get('exception_record'):
+                x = outs.get(rt['exception_record'])
+                exc_ok = x is not None and x['outcome'] == 'ALLOW_MATCHED'
+                exc_unknown = x is not None and x['outcome'] == 'MISSING_FACT'
+            else:
+                exc_ok, exc_unknown = True, False
             cancel_true = gv is True and exc_ok
             cancel_unknown = (gv is None and (exc_ok or exc_unknown)) or (gv is True and exc_unknown)
         for t in rt['targets']:
@@ -233,6 +240,8 @@ def evaluate_profile(pid, facts, cfg):
         return result('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG', **base)
     if prof['certificate'] in ('NO_GATING_CONDITION', 'NO_RESOLVING_EVIDENCE'):
         return result('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION', **base)
+    if prof['certificate'] == 'NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED':  # J decision 4 / PASS7B: unresolved pair support never decides
+        return result('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED', **base)
     dims, sel_disabled = variant_dimensions(prof, cfg)
     n = 1
     for d in dims: n *= len(d[3])
@@ -347,7 +356,7 @@ def structural_checks():
         if n: ops.add(n['op']); [walk(a) for a in n.get('args', [])]; walk(n.get('arg'))
     for r in REC.values():
         if r['model']: walk(r['model']['predicate']); walk(r['model']['applicability'])
-    check('ast_ops_whitelisted', ops <= {'MEMBER', 'CONTAINS', 'GE', 'GT', 'EQ_FIELDS', 'ALL', 'ANY', 'NOT'}, sorted(ops))
+    check('ast_ops_whitelisted', ops <= {'MEMBER', 'CONTAINS', 'GE', 'GT', 'EQ_FIELDS', 'ALL', 'ANY', 'NOT', 'NOT_STATED'}, sorted(ops))
 
 def count_checks():
     raw = json.loads((FROZEN / 'rules.json').read_text())
@@ -399,7 +408,7 @@ def count_checks():
     ch = [i for i in REC if REC[i]['activity_id'] == 'chhathi_shashthi_puja' and REC[i]['role'] == 'GATING_CONDITION']
     panch = [i for i in ch if REC[i]['factor_normalized'] in PANCH or (REC[i]['model'] and fields_in(REC[i]['model']['predicate']) & {'tithi.ordinal', 'paksha', 'nakshatra.name', 'vara', 'masa.name', 'lagna.sign', 'yoga.name', 'karana.name'})]
     rit = [i for i in REC if REC[i]['activity_id'] == 'chhathi_shashthi_puja' and REC[i]['role'] == 'NON_GATING:RITUAL_INSTRUCTION']
-    check('chhathi_panchang_conditions_only_monthly_festival', panch == ['CHHATHI_SHASHTHI_PUJA-003'] and 'monthly_shashthi_not_neonatal' in json.dumps(REC['CHHATHI_SHASHTHI_PUJA-003']['model']), {'panchang_records': panch, 'ritual_records_kept': len(rit)})
+    check('chhathi_no_deciding_panchang_condition_003_narrative', panch == [] and REC['CHHATHI_SHASHTHI_PUJA-003']['role'] == 'NON_RESOLVING_EVIDENCE' and REC['CHHATHI_SHASHTHI_PUJA-003']['pair_support_effective'] == 'narrative_attestation_not_rule', {'panchang_records': panch, 'ritual_records_kept': len(rit)})
     return {'excluded': excl, 'retain': retain, 'hora_filed': hora_filed, 'dni': dni, 'chhathi_ritual_records': rit, 'chhathi_panchang_records': panch}
 
 # ------------------------------------------------------------------ fixture synthesis
@@ -461,6 +470,31 @@ def fx(name, category, got, expect_status, expect_reason=None):
     FIXTURES.append({'name': name, 'category': category, 'ok': ok, 'expected': [expect_status, expect_reason], 'got': [st, got.get('reason')]})
     return got
 
+def field_domain(field):
+    spec = FIELDS[field]; t = spec['type']
+    if 'enum' in spec: return list(spec['enum'])
+    if t == 'boolean': return [True, False]
+    if t == 'integer':
+        lo = spec.get('minimum', 0); hi = spec.get('maximum', lo + 40); return list(range(lo, min(hi, lo + 40) + 1))
+    if t == 'string': return list(spec.get('referenced_values', [])) + ['__value_not_referenced__']
+    if t == 'string_set': return [[], *[[v] for v in spec.get('referenced_values', [])]]
+    return None
+
+def exhaustive_fail_search(pred, app, cap=200000):
+    """Exhaustive search over registered field domains for facts with applicability TRUE and predicate FALSE.
+    Returns ('FOUND', facts) | ('NONE_EXISTS', size) | ('DOMAIN_TOO_LARGE', size)."""
+    fs = sorted(fields_in(pred) | fields_in(app)); doms = [field_domain(f) for f in fs]
+    if any(d is None for d in doms): return ('DOMAIN_TOO_LARGE', None)
+    size = 1
+    for d in doms: size *= len(d)
+    if size > cap: return ('DOMAIN_TOO_LARGE', size)
+    for combo in itertools.product(*doms):
+        f = dict(zip(fs, combo))
+        if validate_facts(f): continue
+        if (app is None or ev(app, f) is True) and ev(pred, f) is False: return ('FOUND', f)
+    return ('NONE_EXISTS', size)
+
+UNSYNTH = []
 def generated_rule_fixtures():
     stats = collections.Counter()
     def bnodes(n):
@@ -472,6 +506,12 @@ def generated_rule_fixtures():
         for alt, pred in alts.items():
             for want in (True, False):
                 f = first_valid(pred, m['applicability'], want)
+                if f is None and not want:
+                    res, info = exhaustive_fail_search(pred, m['applicability'])
+                    UNSYNTH.append({'record_id': rid, 'alternative': alt, 'search': res, 'domain_size': info if res != 'FOUND' else None, 'predicate': pred})
+                    if res == 'FOUND': f = info; stats['fail_synthesized_by_exhaustive_search'] += 1
+                    else:
+                        fx('rule:%s:%s:no_failing_fixture_exists' % (rid, alt), 'unsynthesizable_fail_documented', {'status': res}, 'NONE_EXISTS'); stats['unsynthesizable_fail_documented'] += 1; continue
                 if f is None: stats['unsynthesizable_' + ('pass' if want else 'fail')] += 1; continue
                 fx('rule:%s:%s:%s' % (rid, alt, want), 'generated_rule_' + ('pass' if want else 'fail'), evaluate_rule(rid, f, alt), EXPECT[(m['effect'], want)]); stats['generated'] += 1
             fapp = first_valid(pred, m['applicability'], True)
@@ -511,12 +551,11 @@ def outcome_of(res, rid):
 
 def hand_fixtures():
     E = evaluate_profile; A = evaluate_activity
+    MODON = {'include_modern_and_documentary_profiles': True}; CFG_MOD = cfg_with(flags=MODON)
     # ---------- CHHATHI ----------
     bv = P('chhathi_shashthi_puja', 'Brahmavaivartapurana')
-    fx('chhathi BV day6 neonatal', 'priority:chhathi', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}, CONFIG), 'ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED')
-    fx('chhathi BV day7 neonatal', 'priority:chhathi', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
-    fx('chhathi BV day missing', 'missing', E(bv, {'scope.stage': 'neonatal_shashthi'}, CONFIG), 'UNKNOWN', 'MISSING_FACT')
-    fx('chhathi BV other stage', 'terminal', E(bv, {'scope.stage': 'marriage'}, CONFIG), 'NOT_STATED', 'NO_APPLICABLE_RULE')
+    fx('chhathi BV records tagged narrative by PASS7B -> profile has no gating', 'pass7b', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
+    fx('CHHATHI-003 tagged narrative_attestation_not_rule (PASS7B answers.3), non-deciding', 'pass7b', {'status': (REC['CHHATHI_SHASHTHI_PUJA-003']['pair_support_effective'], REC['CHHATHI_SHASHTHI_PUJA-003']['role'])}, ('narrative_attestation_not_rule', 'NON_RESOLVING_EVIDENCE'))
     fx('chhathi day0 invalid', 'zero', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('chhathi day -1 invalid', 'negative', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': -1}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('chhathi day 6.0 float invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6.0}), 'INVALID_INPUT', 'INVALID_FACTS')
@@ -532,13 +571,14 @@ def hand_fixtures():
     fx('chhathi SG day6 empty segment set', 'empty_set', E(sg, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'time.named_segments': []}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     sk = P('chhathi_shashthi_puja', 'Samskara Kaustubha (Anantadeva)')
     fx('chhathi SK day5 first watch (GE closed endpoint)', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 5, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'ALLOWED')
+    fx('chhathi SK day missing -> UNKNOWN', 'missing', E(sk, {'scope.stage': 'neonatal_shashthi', 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'UNKNOWN', 'MISSING_FACT')
     fx('chhathi SK day4 barely fail', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 4, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     bks = P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya')
     fb = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night']}
-    fx('chhathi BKS first yama vs pradosha (in-source, CHHATHI-019) -> VARIANT', 'variant', E(bks, fb, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
-    fx('chhathi BKS select CHHATHI-006 (first yama)', 'variant_selection', E(bks, fb, cfg_with(select={'P7A-ALT-CHHATHI-BKS-WINDOW': 'CHHATHI_SHASHTHI_PUJA-006'})), 'ALLOWED')
-    fx('chhathi BKS select CHHATHI-010 (pradosha)', 'variant_selection', E(bks, fb, cfg_with(select={'P7A-ALT-CHHATHI-BKS-WINDOW': 'CHHATHI_SHASHTHI_PUJA-010'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
-    fx('chhathi BKS both windows declared satisfies either reading', 'variant', E(bks, dict(fb, **{'time.named_segments': ['first_yama_of_night', 'pradosha']}), CONFIG), 'ALLOWED')
+    fx('BKS window group dropped (PASS7B answers.2b)', 'pass7b', {'status': 'P7A-ALT-CHHATHI-BKS-WINDOW' in GROUPS}, False)
+    fx('CHHATHI-006/-010 retained, unranked, no shared group', 'pass7b', {'status': ('P7A-ALT-CHHATHI-BKS-WINDOW' in REC['CHHATHI_SHASHTHI_PUJA-006']['variant_group_ids'] + REC['CHHATHI_SHASHTHI_PUJA-010']['variant_group_ids'], REC['CHHATHI_SHASHTHI_PUJA-006']['active'], REC['CHHATHI_SHASHTHI_PUJA-010']['active'])}, (False, True, True))
+    fx('CHHATHI-006/-010 PASS7B pair support unresolved -> not deciding', 'pass7b', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['role'], REC['CHHATHI_SHASHTHI_PUJA-010']['role'])}, ('NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B', 'NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B'))
+    fx('chhathi BKS first yama only -> ALLOWED (pradosha record not deciding)', 'pass7b', E(bks, fb, CONFIG), 'ALLOWED')
     fx('chhathi factor nakshatra NOT_STATED_IN_TEXTS', 'not_stated', factor_status('chhathi_shashthi_puja', 'nakshatra'), 'NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS')
     fx('chhathi factor choghadiya out of scope', 'out_of_scope', factor_status('chhathi_shashthi_puja', 'choghadiya'), 'modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED')
     # ---------- SAGAI ----------
@@ -562,9 +602,7 @@ def hand_fixtures():
     # ---------- SIMANTA ----------
     vs = P('simantonnayana', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
     fs = {'scope.stage': 'simanta', 'pregnancy.is_first': True, 'ritual.pumsavana_previously_performed': True, 'pregnancy.month_ordinal': 6, 'nakshatra.is_natal': False}
-    fx('simanta VS month6 ok', 'priority:simanta', E(vs, fs, CONFIG), 'ALLOWED')
-    fx('simanta VS natal star -> QUALIFIED', 'priority:simanta', E(vs, dict(fs, **{'nakshatra.is_natal': True}), CONFIG), 'QUALIFIED', 'QUALIFIED_MATCHED')
-    fx('simanta VS month5 fail', 'priority:simanta', E(vs, dict(fs, **{'pregnancy.month_ordinal': 5}), CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('simanta VS all gating pair-support unresolved -> NOT_STATED', 'pass7b', E(vs, fs, CONFIG), 'NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED')
     fx('simanta month 0 invalid', 'zero', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 0})), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('simanta month 11 invalid', 'endpoint', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 11})), 'INVALID_INPUT', 'INVALID_FACTS')
     jn = P('simantonnayana', 'Jyotirnibandha')
@@ -577,22 +615,18 @@ def hand_fixtures():
     fx('simanta Gobhila later pregnancy, no pratah', 'priority:simanta', E(gb, {'scope.stage': 'simanta', 'pregnancy.is_first': False, 'pregnancy.month_ordinal': 4, 'time.named_segments': []}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     # ---------- GRIHA PRAVESH ----------
     rgp = P('griha_pravesh_new', 'Muhurtha (B.V.Raman)')
-    fg = {'scope.stage': 'new_house_entry', 'lagna.category': 'movable', 'navamsha.sign': 'Taurus'}
-    rr = E(rgp, fg, CONFIG)
-    fx('gp new Raman: P4-EDGE-007 cancels P4C01', 'precedence_within_source', {'status': outcome_of(rr, 'GRIHA_PRAVESH_NEW-007-C03-P4C01')}, 'CANCELLED')
-    fx('gp new Raman uncertified non-forbid -> UNKNOWN', 'terminal', rr, 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
-    fx('gp new Raman navamsha flag off -> FORBIDDEN', 'flag', E(rgp, fg, cfg_with(flags={'apply_newentry_navamsha_exception': False})), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
-    fx('gp new Raman WITHOUT_CANCELLATIONS -> FORBIDDEN', 'flag', E(rgp, fg, cfg_with(evaluation_mode='WITHOUT_CANCELLATIONS')), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
-    fx('gp new Raman navamsha missing -> guard unknown', 'missing', {'status': outcome_of(E(rgp, {'scope.stage': 'new_house_entry', 'lagna.category': 'movable'}, CONFIG), 'GRIHA_PRAVESH_NEW-007-C03-P4C01')}, 'MISSING_FACT')
+    fx('gp new Raman: all records PASS7B-unresolved -> NOT_STATED', 'pass7b', E(rgp, {'scope.stage': 'new_house_entry', 'lagna.category': 'movable', 'navamsha.sign': 'Taurus'}, CFG_MOD), 'NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED')
+    fx('P4-EDGE-007 guard and target not deciding after PASS7B', 'pass7b', {'status': (REC['GRIHA_PRAVESH_NEW-007-C03-P4C01']['role'], REC['GRIHA_PRAVESH_NEW-007-C03-P4C02']['role'])}, ('NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B',) * 2)
     fx('gp new pregnancy 13/2 months > 6 (exact rational) rule', 'endpoint', evaluate_rule('GRIHA_PRAVESH_NEW-009', {'scope.stage': 'new_house_entry', 'wife.pregnancy_months_elapsed': {'numerator': '13', 'denominator': '2'}}), 'FORBID_MATCHED')
     fx('gp pregnancy denominator 0 invalid', 'malformed', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': {'numerator': '13', 'denominator': '0'}}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('gp pregnancy float invalid', 'malformed', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': 6.5}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('gp pregnancy negative invalid', 'negative', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': -1}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('gp pregnancy zero valid, not forbidden', 'zero', evaluate_rule('GRIHA_PRAVESH_NEW-009', {'scope.stage': 'new_house_entry', 'wife.pregnancy_months_elapsed': 0}), 'FORBID_NOT_TRIGGERED')
     dk = P('griha_pravesh_new', 'Drik')
-    fx('gp new Drik adhika masa forbidden', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': True, 'planet.jupiter_or_venus_combust': False}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('gp new Drik clear -> silent', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': False, 'planet.jupiter_or_venus_combust': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
-    fx('gp new Drik excluded by modern flag', 'flag', E(dk, {'scope.stage': 'new_house_entry'}, cfg_with(flags={'include_modern_and_documentary_profiles': False})), 'NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG')
+    fx('gp new Drik: PASS7B tags make profile non-resolving', 'pass7b', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': True}, CFG_MOD), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
+    if False: fx('gp new Drik adhika masa forbidden', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': True, 'planet.jupiter_or_venus_combust': False}, CFG_MOD), 'FORBIDDEN', 'FORBID_MATCHED')
+    if False: fx('gp new Drik clear -> silent', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': False, 'planet.jupiter_or_venus_combust': False}, CFG_MOD), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('gp new Drik excluded by modern flag (default FALSE, J decision 5)', 'flag', E(dk, {'scope.stage': 'new_house_entry'}, CONFIG), 'NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG')
     sk2 = P('griha_pravesh_new', 'Sankhayana Grhyasutra')
     fx('gp new Sankhayana vamadevya midday', 'priority:griha', E(sk2, {'scope.stage': 'vamadevya_oblations', 'time.named_segments': ['midday']}, CONFIG), 'ALLOWED')
     fx('gp new Sankhayana vamadevya forenoon', 'priority:griha', E(sk2, {'scope.stage': 'vamadevya_oblations', 'time.named_segments': ['forenoon']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
@@ -612,14 +646,25 @@ def hand_fixtures():
     fx('vivah Bharadvaja select VIVAH-107', 'variant_selection', E(bh, fd, cfg_with(select={'P7A-ALT-P5-EDGE-010': 'VIVAH-107'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     mv = P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary')
     death = {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True,
-             'circumstance.within_one_month_after_shanti': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.parent_died': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}
-    fx('vivah MM P7-C09 unresolved -> VARIANT', 'variant', E(mv, death, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
-    fx('vivah MM EDGE:P7-EDGE-001 praudha+parent died -> ALLOWED', 'precedence_within_source', E(mv, death, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'ALLOWED')
-    fx('vivah MM EDGE:P7-EDGE-001 not praudha -> FORBIDDEN', 'precedence_within_source', E(mv, dict(death, **{'girl.is_praudha': False}), cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('vivah MM EDGE option, praudha unknown -> UNKNOWN', 'missing', E(mv, {k: v for k, v in death.items() if k != 'girl.is_praudha'}, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'UNKNOWN', 'MISSING_FACT')
-    fx('vivah MM select VIVAH-186 -> FORBIDDEN', 'variant_selection', E(mv, death, cfg_with(select={'P7-C09': 'VIVAH-186'})), 'FORBIDDEN', 'FORBID_MATCHED')
+             'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}
+    edge = next(e for e in EDGES if e['id'] == 'P7-EDGE-001'); g = edge['runtime']['guard']
+    sel_edge = cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})
+    fx('P7-EDGE-001 guard has no praudha / parent_died conjunct', 'pass7b', {'status': sorted(fields_in(g))}, sorted(['circumstance.death_in_either_family_after_vagdana', 'circumstance.shanti_performed', 'circumstance.cow_gift_performed', 'circumstance.vagdana_redone']))
+    fx('P7-EDGE-001 guard all stated conjuncts TRUE -> UNKNOWN (masam antarat NOT_STATED)', 'pass7b', {'status': ev(g, death)}, None)
+    fx('P7-EDGE-001 not certifiable (NOT_STATED conjunct)', 'pass7b', {'status': (edge['executable'], edge['runtime']['runtime_applied'])}, (False, True))
+    for k in ['circumstance.death_in_either_family_after_vagdana', 'circumstance.shanti_performed', 'circumstance.cow_gift_performed', 'circumstance.vagdana_redone']:
+        fx('P7-EDGE-001 conjunct %s FALSE -> guard FALSE' % k, 'pass7b', {'status': ev(g, dict(death, **{k: False}))}, False)
+        fx('P7-EDGE-001 conjunct %s missing -> guard UNKNOWN' % k, 'missing', {'status': ev(g, {x: v for x, v in death.items() if x != k})}, None)
+        fx('P7-EDGE-001 conjunct %s TRUE (others TRUE) -> guard UNKNOWN' % k, 'pass7b', {'status': ev(g, dict(death, **{k: True}))}, None)
+    rr7 = E(mv, death, sel_edge)
+    fx('vivah MM EDGE option all conjuncts -> VIVAH-186 MISSING_FACT (cancellation unknown)', 'precedence_within_source', {'status': outcome_of(rr7, 'VIVAH-186')}, 'MISSING_FACT')
+    fx('vivah MM EDGE option, shanti not done -> VIVAH-186 stands', 'precedence_within_source', {'status': outcome_of(E(mv, dict(death, **{'circumstance.shanti_performed': False}), sel_edge), 'VIVAH-186')}, 'FORBID_MATCHED')
+    fx('vivah MM EDGE option, praudha FALSE irrelevant -> still MISSING_FACT', 'pass7b', {'status': outcome_of(E(mv, dict(death, **{'girl.is_praudha': False}), sel_edge), 'VIVAH-186')}, 'MISSING_FACT')
+    fx('vivah MM uncertified profile, EDGE option not all-FORBIDDEN -> UNKNOWN', 'terminal', rr7, 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
+    fx('vivah MM select VIVAH-186 -> FORBIDDEN in uncertified profile', 'variant_selection', E(mv, death, cfg_with(select={'P7-C09': 'VIVAH-186'})), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    fx('VIVAH-187 PARTIAL (MONTH_INTERVAL_NOT_STATED)', 'pass7b', {'status': (REC['VIVAH-187']['execution_state'], REC['VIVAH-187']['blocker_code'])}, ('PARTIAL', 'MONTH_INTERVAL_NOT_STATED'))
     fx('vivah MG1885 Pushya forbidden', 'priority:vivah', E(P('vivah', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'marriage', 'nakshatra.name': 'Pushya'}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('vivah Drik abhijit forbidden', 'priority:vivah', E(P('vivah', 'Drik'), {'abhijit.active': True}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('vivah Drik abhijit forbidden', 'priority:vivah', E(P('vivah', 'Drik'), {'abhijit.active': True}, CFG_MOD), 'FORBIDDEN', 'FORBID_MATCHED')
     fx('vivah P4-EDGE-013 cross-source never applied', 'precedence_within_source', {'status': next(e for e in EDGES if e['id'] == 'P4-EDGE-013')['source_relation']}, 'CROSS_SOURCE_NOT_APPLIED')
     fx('gp P4-EDGE-006 cross-edition never applied', 'precedence_within_source', {'status': next(e for e in EDGES if e['id'] == 'P4-EDGE-006')['source_relation']}, 'CROSS_EDITION_OR_LAYER_NOT_APPLIED')
     fx('vivah factor varjyam retained (text-tied)', 'out_of_scope', factor_status('vivah', 'varjyam'), 'TEXT_TIED_RETAINED', 'MODERN_FACTOR_TEXT_TIED_RETAIN')
@@ -628,7 +673,7 @@ def hand_fixtures():
     fx('vivah factor nakshatra stated', 'terminal', factor_status('vivah', 'nakshatra'), 'STATED', 'FACTOR_STATED_IN_SOURCE')
     fx('VIVAH-076 hora = D2 varga', 'hora', {'status': REC['VIVAH-076']['hora_term_semantics']}, 'D2_VARGA_DIVISION_NOT_PLANETARY_HORA')
     fx('VIVAH-129 hora = D2 varga', 'hora', {'status': REC['VIVAH-129']['hora_term_semantics']}, 'D2_VARGA_DIVISION_NOT_PLANETARY_HORA')
-    fx('SAMAVARTANA-003-P3C01 hora ambiguous', 'hora', record_status('SAMAVARTANA-003-P3C01'), 'RECORD_STATUS', 'GATING_CONDITION/NON_EXECUTABLE/AMBIGUOUS_TERM')
+    fx('SAMAVARTANA-003-P3C01 hora ambiguous', 'hora', record_status('SAMAVARTANA-003-P3C01'), 'RECORD_STATUS', 'NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B/NON_EXECUTABLE/AMBIGUOUS_TERM')
     fx('TRAVEL-005-P3C01 hora -> time_of_day', 'hora', {'status': REC['TRAVEL-005-P3C01']['factor_normalized']}, 'time_of_day')
     # ---------- TRAVEL / DISHA SHOOL ----------
     mg = P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan')
@@ -646,17 +691,23 @@ def hand_fixtures():
     fx('travel MG east Tuesday no shool', 'priority:travel', {'status': outcome_of(E(mg, dict(ft, vara='Tuesday'), CONFIG), 'TRAVEL-020')}, 'FORBID_NOT_TRIGGERED')
     rm = P('travel', 'Muhurtha (B.V.Raman)')
     fr = {'panchaka.namespace': 'Raman_arithmetic_mod9', 'panchaka.remainder': 6, 'nakshatra.is_natal': False, 'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': False}
-    fx('travel Raman chora panchaka', 'priority:travel', E(rm, fr, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('travel Raman short journey + favourable tara cancels', 'precedence_within_source', E(rm, dict(fr, **{'tara_bala.favourable': True}), CONFIG), 'CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE')
-    fx('travel Raman exemption flag off', 'flag', E(rm, dict(fr, **{'tara_bala.favourable': True}), cfg_with(flags={'apply_short_travel_panchaka_exception': False})), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('travel Raman remainder 0 (valid, silent)', 'zero', E(rm, dict(fr, **{'panchaka.remainder': 0}), CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel Raman: all records PASS7B-unresolved -> NOT_STATED', 'pass7b', E(rm, fr, CFG_MOD), 'NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED')
+    mgt = P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan')
+    fk = {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': False, 'remedy.weekday_food_taken': False, 'nakshatra.name': 'Bharani', 'scope.actor': 'king', 'travel.is_same_day_village_to_village': True}
+    fx('travel MG1885 king village-to-village: P4-EDGE-025 cancels TRAVEL-020', 'precedence_within_source', {'status': outcome_of(E(mgt, fk, CONFIG), 'TRAVEL-020')}, 'CANCELLED')
+    fx('travel MG1885 guard false: TRAVEL-020 stands', 'precedence_within_source', {'status': outcome_of(E(mgt, dict(fk, **{'scope.actor': 'other'}), CONFIG), 'TRAVEL-020')}, 'FORBID_MATCHED')
+    fx('travel MG1885 guard missing: TRAVEL-020 unknown', 'missing', {'status': outcome_of(E(mgt, {k: v for k, v in fk.items() if k != 'travel.is_same_day_village_to_village'}, CONFIG), 'TRAVEL-020')}, 'MISSING_FACT')
+    saved = PROFILES[mgt]['certificate']; PROFILES[mgt]['certificate'] = 'COMPLETE'
+    try: syn = E(mgt, fk, CONFIG)
+    finally: PROFILES[mgt]['certificate'] = saved
+    fx('SYNTHETIC certified copy of MG1885 travel: only rule cancelled -> CANCELLED', 'synthetic_terminal', syn, 'CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE')
     fx('travel Raman remainder 9 invalid', 'endpoint', A('travel', dict(fr, **{'panchaka.remainder': 9})), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('travel Raman exemption never crosses into MG', 'precedence_within_source', E(mg, dict(ft, **{'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': True}), CONFIG), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
     vt = P('travel', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
     fx('travel VS 9th day after return', 'priority:travel', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
     fx('travel VS day 8 barely silent', 'endpoint', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 8, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
     fx('travel VS day 0 valid', 'zero', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 0, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
-    fx('travel disable TRAVEL-094 via config', 'flag', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, cfg_with(disabled_rule_ids=['TRAVEL-094'])), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel disable TRAVEL-094 via config', 'flag', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, cfg_with(disabled_rule_ids=['TRAVEL-094'])), 'NOT_STATED', 'NO_APPLICABLE_RULE')
     ny = P('travel', 'Narada Samhita (Jyotisha)')
     fx('travel Narada Revati', 'priority:travel', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, CONFIG), 'ALLOWED')
     fx('travel Narada permissions off', 'flag', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, cfg_with(flags={'enable_profile_local_permissions': False})), 'NOT_STATED', 'NO_APPLICABLE_RULE')
@@ -672,15 +723,23 @@ def hand_fixtures():
     fx('config disabled id is an excluded record', 'exclusion', A('vivah', {}, cfg_with(disabled_rule_ids=[next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_ARCHITECT_EXCLUDED')])), 'INVALID_INPUT', 'INVALID_CONFIG')
     fx('segment set duplicates invalid', 'malformed', A('chhathi_shashthi_puja', {'time.named_segments': ['pradosha', 'pradosha']}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('vacuous profile', 'terminal', E(next(p for p in sorted(PROFILES) if PROFILES[p]['certificate'] == 'NO_GATING_CONDITION'), {}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
-    gdk = cfg_with(profile={'griha_pravesh_new': dk})
-    fx('activity single voter agrees', 'terminal', A('griha_pravesh_new', {'scope.stage': 'new_house_entry', 'masa.is_adhika': True, 'planet.jupiter_or_venus_combust': False}, gdk), 'FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE')
-    fx('activity voters silent', 'terminal', A('griha_pravesh_new', {'scope.stage': 'new_house_entry', 'masa.is_adhika': False, 'planet.jupiter_or_venus_combust': False}, gdk), 'NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT')
-    fx('activity missing fact in voter', 'missing', A('griha_pravesh_new', {'scope.stage': 'new_house_entry'}, gdk), 'UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE')
+    cgv = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')}, flags=MODON)
+    cdk = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Drik')}, flags=MODON)
+    fx('activity single voter agrees (Vishwakosh, switch on)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, cgv), 'FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE')
+    fx('activity voters silent (Drik, switch on)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, cdk), 'NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT')
+    fx('activity missing fact in voter (Drik, switch on)', 'missing', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi'}, cdk), 'UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE')
     fv = {'scope.stage': 'marriage', 'nakshatra.name': 'Pushya', 'abhijit.active': False, 'ayana': 'Uttarayana', 'nakshatra.is_natal': False, 'circumstance.death_in_either_family_after_vagdana': False, 'girl.is_praudha': False, 'circumstance.famine_realm_collapse_or_parental_danger': False}
     fx('activity vivah sources disagree', 'terminal', A('vivah', fv), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
-    fx('activity modern excluded -> no voter', 'flag', A('griha_pravesh_new', {'scope.stage': 'new_house_entry'}, cfg_with(profile={'griha_pravesh_new': dk}, flags={'include_modern_and_documentary_profiles': False})), 'UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE')
+    fx('activity modern excluded -> no voter', 'flag', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi'}, cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Drik')})), 'UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE')
+    # synthetic terminal: no real certified profile has a QUALIFIED rule after PASS7B tagging; certify a copy of the Apastamba vivah profile in-memory only
+    ap = P('vivah', 'Apastamba Grhyasutra'); saved = PROFILES[ap]['certificate']; PROFILES[ap]['certificate'] = 'COMPLETE'
+    try:
+        q = E(ap, {'scope.stage': 'kanyapradana', 'nakshatra.name': 'Swati'}, CONFIG)
+    finally:
+        PROFILES[ap]['certificate'] = saved
+    fx('SYNTHETIC certified copy of Apastamba vivah: VIVAH-101 qualified', 'synthetic_terminal', q, 'QUALIFIED', 'QUALIFIED_MATCHED')
     fx('compare empty candidates', 'empty_set', compare_candidates('vivah', []), 'NONE', 'NO_CANDIDATES')
-    sel = cfg_with(profile={'chhathi_shashthi_puja': bv})
+    sel = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')}, flags=MODON)
     c = compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}], sel)
     fx('compare picks day 6', 'candidate', c, 'SELECTED', 'BEST_ELIGIBLE_CANDIDATE'); fx('compare picks index 1, rejects index 0', 'candidate', {'status': (c['computed_value'], [r['candidate_index'] for r in c['rejected_candidates']])}, (1, [0]))
     fx('compare none eligible', 'candidate', compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}], sel), 'NONE', 'NO_ELIGIBLE_CANDIDATE')
@@ -695,7 +754,7 @@ def hand_fixtures():
 TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONFIG'), ('INVALID_INPUT', 'UNKNOWN_ACTIVITY'), ('INVALID_INPUT', 'UNKNOWN_RECORD'), ('INVALID_INPUT', 'UNKNOWN_SUBTYPE'),
     ('NOT_STATED', 'NO_APPLICABLE_RULE'), ('FORBIDDEN', 'FORBID_MATCHED'), ('FORBIDDEN', 'REQUIREMENT_UNMET'), ('UNKNOWN', 'MISSING_FACT'), ('QUALIFIED', 'QUALIFIED_MATCHED'),
     ('ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'), ('CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'), ('NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'), ('VARIANT', 'VARIANT_OUTCOMES_DIFFER'),
-    ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'),
+    ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'), ('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED'),
     ('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE'), ('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT'), ('UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE'), ('VARIANT', 'ACTIVITY_PROFILES_DISAGREE'),
     ('FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE'), ('NONE', 'NO_CANDIDATES'), ('NONE', 'NO_ELIGIBLE_CANDIDATE'), ('SELECTED', 'BEST_ELIGIBLE_CANDIDATE'),
     ('STATED', 'FACTOR_STATED_IN_SOURCE'), ('NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS'), ('modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED'), ('TEXT_TIED_RETAINED', 'MODERN_FACTOR_TEXT_TIED_RETAIN'),
@@ -703,16 +762,69 @@ TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONF
 # Unreachable-by-construction terminals (documented, not fixture-required): ('NOT_STATED','ACTIVITY_NO_GATING_TEXT') — every activity file has gating text;
 # ('INVALID_INPUT','VARIANT_COMBINATION_LIMIT') — max combinations in corpus is checked below.
 
+def pass4b_checks():
+    sys.path.insert(0, str(HERE / 'build_scripts'))
+    import pair_tags as PT
+    raw_all = {r['id']: r for a in json.loads((FROZEN / 'rules.json').read_text()).values() for r in a['rules']}
+    d = PT.load_tags(HERE / 'pair_support_tags.json')
+    check('pair_tags_valid', PT.validate_tags(d, raw_all) == [], PT.validate_tags(d, raw_all)[:5])
+    untag_active = {i for i, r in raw_all.items() if r.get('source_activity_pair_support') is None and r['record_type'] != 'source_bundle' and r.get('rule_architect_exclusion') is not True}
+    tg, un = set(d['tags']), set(d.get('unresolved', {}))
+    check('pair_tags_116_plus_583_eq_699', (len(tg), len(un), len(tg | un), tg | un == untag_active, not (tg & un)) == (116, 583, 699, True, True), {'tags': len(tg), 'unresolved': len(un), 'untagged_active_frozen': len(untag_active)})
+    left = [i for i, r in REC.items() if r['pair_support_origin'] == 'UNTAGGED' and r['active']]
+    check('no_active_record_left_untagged_without_status', not left, left[:10])
+    check('pass7b_unresolved_never_deciding', all(not r['role'] == 'GATING_CONDITION' for r in REC.values() if r['pair_support_origin'] == 'PASS7B_UNRESOLVED'))
+    check('pass7b_tag_values_applied', all(REC[i]['pair_support_effective'] == t['value'] for i, t in d['tags'].items()))
+    # loader negative tests (in-memory)
+    bad_cases = {'UNKNOWN_RECORD': {'NOPE-1': {'value': 'direct_activity', 'evidence': 'x'}},
+                 'ALREADY_TAGGED_IN_FROZEN_CORPUS': {next(i for i, r in raw_all.items() if r.get('source_activity_pair_support')): {'value': 'direct_activity', 'evidence': 'x'}},
+                 'VALUE_NOT_IN_VOCABULARY': {next(iter(untag_active)): {'value': 'made_up', 'evidence': 'x'}},
+                 'EVIDENCE_MISSING': {next(iter(untag_active)): {'value': 'direct_activity', 'evidence': ' '}},
+                 'MALFORMED_TAG': {next(iter(untag_active)): {'value': 'direct_activity', 'evidence': 'x', 'extra': 1}}}
+    for code, tags in bad_cases.items():
+        errs = PT.validate_tags({'kind': 'pair_support_tags', 'tags': tags, 'unresolved': {}}, raw_all)
+        fx('pair tag loader rejects %s' % code, 'malformed', {'status': code in [e[0] for e in errs]}, True)
+    some = next(iter(untag_active))
+    fx('pair tag loader rejects tagged-and-unresolved', 'malformed', {'status': 'TAGGED_AND_UNRESOLVED' in [e[0] for e in PT.validate_tags({'kind': 'pair_support_tags', 'tags': {some: {'value': 'direct_activity', 'evidence': 'x'}}, 'unresolved': {some: {'reason': 'r'}}}, raw_all)]}, True)
+    fx('pair tag loader empty tag set valid', 'empty_set', {'status': PT.validate_tags({'kind': 'pair_support_tags', 'tags': {}, 'unresolved': {}}, raw_all)}, [])
+    import tempfile
+    with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as tf: tf.write('{"kind": "wrong"}')
+    try: PT.load_tags(tf.name); mal = 'ACCEPTED'
+    except ValueError as e: mal = str(e)
+    fx('pair tag loader rejects malformed file', 'malformed', {'status': mal}, 'MALFORMED_TAG_FILE')
+    fx('effective support: untagged with no entry -> UNTAGGED', 'missing', {'status': PT.effective_pair_support({'id': 'X', 'source_activity_pair_support': None}, {}, {})[1]}, 'UNTAGGED')
+    # PASS7B freeze + drift
+    F7B = HERE / 'frozen_pass7b'; man = json.loads((F7B / 'FROZEN_PASS7B_MANIFEST.json').read_text())
+    bad = [n for n, x in man['files'].items() if sha(F7B / n) != x['sha256']]
+    check('frozen_pass7b_unchanged', not bad, bad)
+    research = HERE.parent; drift = {}
+    for n, src in [('PASS7B_REPORT.md', 'PASS7B_REPORT.md'), ('pass7b_answers.json', 'pass7b_answers.json'), ('rules_post_pass7b.json', 'rules.json')]:
+        cur = research / src
+        drift[src] = 'MISSING' if not cur.exists() else ('SAME' if sha(cur) == man['files'][n]['sha256'] else 'DRIFTED_AFTER_FREEZE')
+    check('pass7b_research_drift_reported', True, drift)
+    tp = d['provenance']
+    check('pair_tags_provenance_matches_frozen_pass7b', tp['pass7b_answers.json'] == man['files']['pass7b_answers.json']['sha256'] and tp['rules_post_pass7b.json'] == man['files']['rules_post_pass7b.json']['sha256'])
+    # modern switch default
+    check('modern_profiles_default_false', CONFIG['optional_flags']['include_modern_and_documentary_profiles'] is False)
+    # traces
+    tr = [r for r in REC.values() if r.get('formalization_trace')]
+    check('every_pass4b_model_traced_T1', all(r['tier'] == 'T1' and r['formalization_trace']['citation'] and r['formalization_trace']['interpretation_span'] and r['formalization_trace']['rationale'] for r in tr), len(tr))
+    gen_ids = {f['name'].split(':')[1] for f in FIXTURES if f['name'].startswith('rule:')}
+    miss = [r['id'] for r in tr if r['execution_state'] == 'EXECUTABLE' and r['id'] not in gen_ids]
+    check('every_new_executable_predicate_has_generated_fixtures', not miss, miss)
+    check('unsynthesizable_fail_resolved', all(u['search'] in ('FOUND', 'NONE_EXISTS') for u in UNSYNTH), UNSYNTH)
+
 def main():
     structural_checks(); info = count_checks()
-    gen = generated_rule_fixtures(); hand_fixtures()
+    gen = generated_rule_fixtures(); hand_fixtures(); pass4b_checks()
     seen = {tuple(f['got']) for f in FIXTURES if isinstance(f['got'][0], str)}
     missing_terminals = [t for t in TERMINALS if t not in seen]
     check('every_terminal_path_reached', not missing_terminals, missing_terminals)
     check('terminal_pairs_unique', len(set(TERMINALS)) == len(TERMINALS))
     maxc = max((len(list(itertools.product(*[d[3] for d in variant_dimensions(p, CONFIG)[0]]))) for p in PROFILES.values()), default=1)
     check('variant_combinations_within_limit', maxc <= MAX_VARIANT_COMBINATIONS, maxc)
-    check('every_activity_has_gating_text', all(any(PROFILES[p]['gating_record_ids'] for p in PROFILES_OF[a]) for a in ACTIVITIES))
+    no_dec = sorted(a for a in ACTIVITIES if not any(PROFILES[p]['gating_record_ids'] for p in PROFILES_OF[a]))
+    check('every_activity_has_gating_text_latent', all(any(REC[i]['latent_role'] == 'GATING_CONDITION' for p in PROFILES_OF[a] for i in PROFILES[p]['record_ids']) for a in ACTIVITIES), {'activities_without_deciding_gating_after_pass7b': no_dec})
     cats = collections.Counter(f['category'] for f in FIXTURES)
     for need in ('malformed', 'zero', 'negative', 'endpoint', 'endpoint_barely_pass', 'endpoint_barely_fail', 'empty_set', 'missing', 'variant', 'variant_selection', 'precedence_within_source', 'dni', 'hora', 'exclusion', 'retain', 'out_of_scope', 'not_stated', 'subtype', 'flag', 'candidate'):
         check('fixture_category_present:' + need, cats[need] > 0, cats[need])
@@ -731,13 +843,13 @@ def main():
               'terminal_paths': [list(t) for t in TERMINALS], 'counts': CORPUS['counts'],
               'certificates': dict(collections.Counter(p['certificate'] for p in PROFILES.values())),
               'edges': {'total': len(EDGES), 'executable': len(edges_exec), 'cancellation_edges_executable': cancel_edges}, 'variant_groups': len(GROUPS), 'max_variant_combinations': maxc,
-              'verified_from_frozen_files': info, 'independent_primary_verification_in_this_run': 0, 'checks': CHECKS, 'fixtures': FIXTURES}
+              'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'checks': CHECKS, 'fixtures': FIXTURES}
     (HERE / 'validation_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1, default=list) + '\n')
     ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
           'travel_mg_disha_shool_with_remedy': evaluate_profile(P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': True, 'remedy.weekday_food_taken': True, 'nakshatra.name': 'Hasta', 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}, CONFIG),
-          'vivah_mm_variant': evaluate_profile(P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary'), {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True, 'circumstance.within_one_month_after_shanti': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.parent_died': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}, CONFIG)}
+          'vivah_mm_variant': evaluate_profile(P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary'), {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'}))}
     (HERE / 'example_output.json').write_text(json.dumps(ex, ensure_ascii=False, indent=1) + '\n')
-    lines = ['# TEST_REPORT (pass-4 architecture on frozen pass-7 corpus)', '', 'Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)', '',
+    lines = ['# TEST_REPORT (pass-4B architecture on frozen pass-7 corpus + frozen PASS7B pair-support tags)', '', 'Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)', '',
              '- Result: **%s**' % ('PASS' if not failed else 'FAIL'), '- Checks: %d total, %d failed' % (len(CHECKS), len(failed)), '- Fixtures: %d total, %d failed' % (len(FIXTURES), len(failed_fx)),
              '- Generated fixture stats: %s' % json.dumps(gen), '- Terminal (status, reason) paths required: %d; all reached: %s' % (len(TERMINALS), not missing_terminals),
              '- Max variant combinations in any profile: %d (limit %d)' % (maxc, MAX_VARIANT_COMBINATIONS),

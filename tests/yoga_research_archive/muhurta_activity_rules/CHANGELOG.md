@@ -2817,3 +2817,9 @@ Artifact changes: REGION-001–004 changed; WINDOW-008 provenance-note corrected
 - `SAGAI_VAGDANA-041` do_not_implement: MP 5.146 historical child-age rule (safety_scope already set in pass5/6); do not implement.
 - `SIMANTONNAYANA-092` do_not_implement: Visnu Smrti 27.3 GRETIL e-text line lacks the first month number (W). Do not implement from this record; Hemadri witness SIMANTONNAYANA-151 (Vishnu as quoted: 6th or 8th month) gives the reading.
 - New text-tied modern-factor records: TRAVEL-101, TRAVEL-102
+
+
+# Pass7b — pair-support backfill (2026-11-12 10:45 IST)
+- Backfilled source_activity_pair_support on 699 active untagged records (decided from own quote and citation; new fields: source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision, source_activity_pair_support_unresolved_reason). By tag: {"unresolved": 583, "direct_activity": 103, "narrative_attestation_not_rule": 5, "general_entry_rule_entry_type_not_specified": 5, "contextual_activity": 3}.
+- Verification: 2a CHHATHI-021 required 6th day: NO (two alternatives "पञ्चमे षष्ठे च दिने षष्ठे एव वा"); 2b CHHATHI-019 variant group of 006/010: NO (019 and 010 have no quote; 019 says precedence unstated); 2c P7-EDGE-001 guard incl. VIVAH-187 conditions: NO (guard is praudha + parent death only; text "मरणेपि" has no "only"); 3 CHHATHI-003 monthly Shukla-shashthi festival: YES ("प्रतिमासेषु शुक्लषष्ठ्यां महोत्सवम्").
+- Snapshot revisions/pass7_snapshot/. validation_ok=True. No architecture edits. No commits.

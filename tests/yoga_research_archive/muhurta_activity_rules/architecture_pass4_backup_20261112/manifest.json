@@ -1,0 +1,184 @@
+{
+ "kind": "manifest",
+ "version": "4.0.0",
+ "architecture_pass": "pass-4 architecture on frozen pass-7 corpus",
+ "frozen_manifest": "frozen_pass7/FROZEN_MANIFEST.json",
+ "frozen_manifest_sha256": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e",
+ "frozen_at_ist": "2026-11-12T09:59:53.473007",
+ "reported_revision": "UNREPORTED",
+ "revision_independently_verified": false,
+ "frozen_files": 1997,
+ "backup": "../architecture_pass3_backup_20261112/",
+ "superseded_artifacts": "superseded_pass3_artifacts/",
+ "owner_decisions": "relayed by J, 2026-11-12 (see SPEC.md \u00a70.1)",
+ "independent_primary_verification_in_this_run": 0,
+ "generator_policy": "No research input modified and no research generator run. Architecture build scripts (build_scripts/) read frozen_pass7 and write only architecture/ files; rebuild is byte-reproducible.",
+ "validate_command": "/workspace/.venv-muhurta-schema/bin/python validate.py",
+ "files": [
+  {
+   "path": "CRITERIA_AUDIT.json",
+   "bytes": 4239,
+   "sha256": "e838a4f8915560e5a1c99e01c37614c6ba3bb662ef40082160b6ca0fa2ad3fb6"
+  },
+  {
+   "path": "CRITERIA_AUDIT.md",
+   "bytes": 3375,
+   "sha256": "c0682bb794bc31d63f4c2eb866b5c5e7a9f27c596f6bf185c5d778493f530c36"
+  },
+  {
+   "path": "ENVIRONMENT.md",
+   "bytes": 626,
+   "sha256": "5989bd4b1d18496b4fda857ab0cbb6703c8cfe98ef4029f631118903aeb985ff"
+  },
+  {
+   "path": "EVALUATION_SPEC.md",
+   "bytes": 351359,
+   "sha256": "0bb8d8d40965f3585785c34e665b96f204a24b9ce9c2afaee137c28af0853aac"
+  },
+  {
+   "path": "PASS2_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 11805,
+   "sha256": "f7a6d3258fd95b2fd00d5dd579c02e1aaa84e6aa92d9c9a34fade8d417cb3c08"
+  },
+  {
+   "path": "PASS3_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 16226,
+   "sha256": "0522589ca601f2fd2f120781547916aa0d708ac671bb40ad4a3c7d4846f16243"
+  },
+  {
+   "path": "PASS4_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 4817,
+   "sha256": "7f0e59b9c6c64d6bc941af4c7e29d2a6e08bff185f58d494780f737233285996"
+  },
+  {
+   "path": "PRIORITY_BLOCKERS.json",
+   "bytes": 161120,
+   "sha256": "5a435a5a50c59e29b672d90824140894e1aaec38a17d09c20bfd13483cd7c76d"
+  },
+  {
+   "path": "PRIORITY_BLOCKERS.md",
+   "bytes": 88194,
+   "sha256": "cd311fa71cfd1e94aafcd8d71008a96e5c267981a44671c24934f791a92d4476"
+  },
+  {
+   "path": "PRIORITY_COVERAGE.md",
+   "bytes": 29271,
+   "sha256": "b2f5cd1fc47fc181abb2cb695bb570f8e20bdd6b1074d54283a332aed0a5a405"
+  },
+  {
+   "path": "SPEC.md",
+   "bytes": 29433,
+   "sha256": "a39ae462cb6753400e9a804a11a6f1ab6557dade2bb716a290631ac1b811b509"
+  },
+  {
+   "path": "TEST_REPORT.md",
+   "bytes": 4340,
+   "sha256": "0171aa41628c8a635ca67aebc2174d563db53e3d58d7209d10a636a11dd42f5e"
+  },
+  {
+   "path": "config.json",
+   "bytes": 5606,
+   "sha256": "954126f0a25e9cac506745c59a5e766b274ea9942f900ed91ee827deb4c649b3"
+  },
+  {
+   "path": "coverage.json",
+   "bytes": 594861,
+   "sha256": "0237455d7415dcb6b150ec9822cd6febf85af344788640ab265b8c80009d34d5"
+  },
+  {
+   "path": "criteria_audit.json",
+   "bytes": 4239,
+   "sha256": "e838a4f8915560e5a1c99e01c37614c6ba3bb662ef40082160b6ca0fa2ad3fb6"
+  },
+  {
+   "path": "evaluation_spec.json",
+   "bytes": 2105964,
+   "sha256": "8fb79ded22b3ce70ce73ba045c1b7832a9494f2b119412f9fdacf4122f46b34a"
+  },
+  {
+   "path": "example_output.json",
+   "bytes": 14291,
+   "sha256": "713cce6eb5092b6ef608235285d964f14c276704980e09afc93841df5b1ef9a0"
+  },
+  {
+   "path": "input_fields.json",
+   "bytes": 8949,
+   "sha256": "f56f730d14ad523ca2c831429113755d128fc32a66343a3567f69a70f6c8cd47"
+  },
+  {
+   "path": "normalized_corpus.json",
+   "bytes": 5478914,
+   "sha256": "cfc68d30af5fdaf49581f3a03a19b821e00fe102ef867adf399d301ef2315f75"
+  },
+  {
+   "path": "precedence.json",
+   "bytes": 63114,
+   "sha256": "5a53e47c4acd92409a11b361c4507e07fc3901f07826d2ef3fb5f9b094d0ffb1"
+  },
+  {
+   "path": "profiles.json",
+   "bytes": 831115,
+   "sha256": "c4906c419b32d1d5631e47cc053fafdef537ce56a0bbe6714b5a4c06c62c5fb1"
+  },
+  {
+   "path": "requirements.txt",
+   "bytes": 107,
+   "sha256": "5bf6d53930534ae6cbfe3242813b04d60c69599efe0b8bd7b8168ed6330615f0"
+  },
+  {
+   "path": "schema.json",
+   "bytes": 13160,
+   "sha256": "ca5af1a625933bc7d71e1dbfd7a1043d38db78d67ccdd73d9210b072e60664b2"
+  },
+  {
+   "path": "validate.py",
+   "bytes": 69109,
+   "sha256": "86c1503a9d30da9449e00235268db3ab13e077330ff0f94e3b59105ae2dc78b6"
+  },
+  {
+   "path": "validation_report.json",
+   "bytes": 212833,
+   "sha256": "ebd320d629c54f5b5d6a210f0ff0ec12b6e54bd3834e6e609a4bb24c1c0460ad"
+  },
+  {
+   "path": "variants.json",
+   "bytes": 111639,
+   "sha256": "5e5aa14d74d8b29eeb41ed63e63894c70e4a938fd87b0f9772cb7b6d8cba5f07"
+  },
+  {
+   "path": "build_scripts/build.py",
+   "bytes": 23641,
+   "sha256": "d62c9b8921c90d6df311e0979916d15f5222dd868f7938067a53f48a575a6434"
+  },
+  {
+   "path": "build_scripts/build2.py",
+   "bytes": 9896,
+   "sha256": "307791651799553aeddba9f2022e3803e8480e4ad9e5ab4a7c800767f03e88a7"
+  },
+  {
+   "path": "build_scripts/common.py",
+   "bytes": 3133,
+   "sha256": "77f3207c49d9df79eb0dcd06800049831889a9023e84668a723ceb36ae92b7fb"
+  },
+  {
+   "path": "build_scripts/docs.py",
+   "bytes": 35961,
+   "sha256": "3dee7a6e8df82048347377d7d8ee1d74af5d09a492c46eed0e5db9cdfe7dfab7"
+  },
+  {
+   "path": "build_scripts/models.py",
+   "bytes": 33884,
+   "sha256": "1082011173a7c1b9aeec4f2bdeb0b8a6bf1d8babf1a5d3c51c3cfb47b9dbc6a7"
+  },
+  {
+   "path": "build_scripts/schema_build.py",
+   "bytes": 8062,
+   "sha256": "474d1c287c23fcfc9b4f5944092c9cfb4373e9800019101d3261e131f77080bb"
+  },
+  {
+   "path": "build_scripts/show.py",
+   "bytes": 790,
+   "sha256": "9e0c25657f11c43258c1ffd6dac87faaccc75710561c54fe7cea2c736b694c22"
+  }
+ ]
+}

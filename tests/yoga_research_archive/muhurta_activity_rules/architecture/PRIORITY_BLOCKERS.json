@@ -4,13 +4,13 @@
  "activities": [
   {
    "activity_id": "sagai_vagdana",
-   "blocked_profiles": 6,
+   "blocked_profiles": 5,
    "blocker_code_counts": {
-    "UNDEFINED_CLASS_IN_SOURCE": 4,
-    "UNDEFINED_EVALUATIVE_TERM": 13,
-    "CROSS_REFERENCE_UNRESOLVED": 2,
+    "UNDEFINED_CLASS_IN_SOURCE": 3,
     "DO_NOT_IMPLEMENT": 1,
-    "TEXT_READING_UNCERTAIN": 3
+    "UNDEFINED_EVALUATIVE_TERM": 12,
+    "TEXT_READING_UNCERTAIN": 3,
+    "CROSS_REFERENCE_UNRESOLVED": 1
    },
    "profiles": [
     {
@@ -23,37 +23,6 @@
        "code": "UNDEFINED_CLASS_IN_SOURCE",
        "detail": "punya nakshatra; list not given in the sutra",
        "citation": "Baudhayana Grhyasutra 1.1.14",
-       "factor": "nakshatra"
-      }
-     ],
-     "non_executable_edges": []
-    },
-    {
-     "profile_id": "sagai_vagdana::Muhurta Chintamani::single::root",
-     "certificate": "UNRESOLVED",
-     "blockers": [
-      {
-       "record_id": "SAGAI_VAGDANA-002",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_EVALUATIVE_TERM",
-       "detail": "\"auspicious day\" with no weekday list",
-       "citation": "MC 6.11",
-       "factor": "vara"
-      },
-      {
-       "record_id": "SAGAI_VAGDANA-001-P3C01",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "CROSS_REFERENCE_UNRESOLVED",
-       "detail": "\"or marriage-appropriate stars\" not enumerated in the clause",
-       "citation": "MC 6.10–11",
-       "factor": "nakshatra"
-      },
-      {
-       "record_id": "SAGAI_VAGDANA-001-P3C02",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_CLASS_IN_SOURCE",
-       "detail": "dhruva stars: MC glossary binding exists (star_class_bindings_pass4) but the clause still pairs it with unresolved vara-varana mapping; kept PARTIAL as in pass3",
-       "citation": "MC 6.10–11",
        "factor": "nakshatra"
       }
      ],
@@ -243,15 +212,14 @@
   },
   {
    "activity_id": "simantonnayana",
-   "blocked_profiles": 22,
+   "blocked_profiles": 20,
    "blocker_code_counts": {
-    "UNDEFINED_CLASS_IN_SOURCE": 19,
+    "UNDEFINED_CLASS_IN_SOURCE": 17,
     "TEXT_SEMANTICS_NOT_SELECTION": 1,
     "CROSS_REFERENCE_UNRESOLVED": 2,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 57,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 39,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 5,
     "UNDEFINED_EVALUATIVE_TERM": 4,
-    "PASS3_PARTIAL": 2,
     "TEXT_READING_UNCERTAIN": 1,
     "IN_SOURCE_CROSS_REFERENCE": 1,
     "DO_NOT_IMPLEMENT": 1
@@ -274,7 +242,7 @@
     },
     {
      "profile_id": "simantonnayana::Apastamba Grhyasutra::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
       {
        "record_id": "SIMANTONNAYANA-104",
@@ -283,21 +251,6 @@
        "detail": "silence until star-rise: selection implication not stated",
        "citation": "Apastamba Grhyasutra 14.7–8",
        "factor": "time_of_day"
-      }
-     ],
-     "non_executable_edges": []
-    },
-    {
-     "profile_id": "simantonnayana::Asvalayana Grhyasutra::single::root",
-     "certificate": "PARTIAL",
-     "blockers": [
-      {
-       "record_id": "SIMANTONNAYANA-015",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_CLASS_IN_SOURCE",
-       "detail": "masculine star; no list",
-       "citation": "Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020",
-       "factor": "nakshatra"
       }
      ],
      "non_executable_edges": []
@@ -358,64 +311,8 @@
     },
     {
      "profile_id": "simantonnayana::Dharmasindhu::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
-      {
-       "record_id": "SIMANTONNAYANA-010-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "scope"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "paksha"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C05",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-011-P4C06",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Dharmasindhu, Simantakala",
-       "factor": "nakshatra"
-      },
       {
        "record_id": "SIMANTONNAYANA-048",
        "execution_state": "NOT_FORMALIZED",
@@ -543,22 +440,6 @@
      "certificate": "PARTIAL",
      "blockers": [
       {
-       "record_id": "SIMANTONNAYANA-003",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Dhruva-class alternative still not expanded.; MC2.2–8 glossary exists at frozen_pass3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary.",
-       "citation": "MC 5.8",
-       "factor": "nakshatra"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-012",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288",
-       "factor": "guru_shukra_asta"
-      },
-      {
        "record_id": "SIMANTONNAYANA-001-P3C02",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
@@ -581,38 +462,6 @@
        "detail": "markers: none",
        "citation": "MC 5.8–10",
        "factor": "lagna"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-005-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 5.9",
-       "factor": "chandra_bala"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-005-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 5.9",
-       "factor": "chandra_bala"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-006-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 5.8",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-006-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 5.8",
-       "factor": "lagna_shuddhi"
       }
      ],
      "non_executable_edges": []
@@ -681,32 +530,8 @@
     },
     {
      "profile_id": "simantonnayana::Muhurtha (B.V.Raman)::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
-      {
-       "record_id": "SIMANTONNAYANA-008",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.58",
-       "factor": "guru_shukra_asta"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-009",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Negative weekday clause complete; favourable weekday clause remains separate residual.",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.57",
-       "factor": "vara"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-007-C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58",
-       "factor": "apavada"
-      },
       {
        "record_id": "SIMANTONNAYANA-052",
        "execution_state": "NOT_FORMALIZED",
@@ -743,7 +568,7 @@
     },
     {
      "profile_id": "simantonnayana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "SIMANTONNAYANA-069",
@@ -776,14 +601,6 @@
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322",
        "factor": "tithi"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-073",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322",
-       "factor": "vara"
       },
       {
        "record_id": "SIMANTONNAYANA-074",
@@ -993,50 +810,11 @@
      "non_executable_edges": []
     },
     {
-     "profile_id": "simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root",
+     "profile_id": "simantonnayana::Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root",
      "certificate": "PARTIAL",
      "blockers": [
       {
-       "record_id": "SIMANTONNAYANA-130",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_CLASS_IN_SOURCE",
-       "detail": "\"the other group is auspicious\" not enumerated (FORBID part executable)",
-       "citation": "Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)",
-       "factor": "nakshatra"
-      }
-     ],
-     "non_executable_edges": []
-    },
-    {
-     "profile_id": "simantonnayana::Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root",
-     "certificate": "UNRESOLVED",
-     "blockers": [
-      {
        "record_id": "SIMANTONNAYANA-108",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173",
-       "factor": "masa"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-109",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173",
-       "factor": "masa"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-110",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173",
-       "factor": "masa"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-111",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
        "detail": "markers: none",
@@ -1126,7 +904,7 @@
       {
        "edge_id": "P6-EDGE-005",
        "code": "IN_SOURCE_EDGE_NOT_EXECUTABLE",
-       "detail": "guard/winner/target not formalized: SIMANTONNAYANA-108,SIMANTONNAYANA-109,SIMANTONNAYANA-110,SIMANTONNAYANA-111"
+       "detail": "guard/winner/target not formalized: SIMANTONNAYANA-108"
       }
      ],
      "non_executable_edges": [
@@ -1176,15 +954,15 @@
   },
   {
    "activity_id": "griha_pravesh_new",
-   "blocked_profiles": 17,
+   "blocked_profiles": 15,
    "blocker_code_counts": {
     "TEXT_SEMANTICS_AMBIGUOUS": 2,
-    "UNDEFINED_CLASS_IN_SOURCE": 5,
+    "UNDEFINED_CLASS_IN_SOURCE": 4,
     "CROSS_REFERENCE_UNRESOLVED": 4,
     "TEXT_READING_UNCERTAIN": 1,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 3,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 46,
-    "PASS3_PARTIAL": 4,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 31,
+    "PASS3_PARTIAL": 1,
     "UNDEFINED_EVALUATIVE_TERM": 1,
     "UNDEFINED_RANGE": 1,
     "PARTIAL_VARIANT_UNSPLIT": 1
@@ -1298,72 +1076,8 @@
     },
     {
      "profile_id": "griha_pravesh_new::Muhurta Chintamani::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-002-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.1",
-       "factor": "nakshatra"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-002-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.1",
-       "factor": "lagna"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-003-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.3–4",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-003-P3C02",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "The additional eighth reference has no resolved frame; natal-star subcondition only.",
-       "citation": "MC 13.3–4",
-       "factor": "tara_bala"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-004-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.5",
-       "factor": "tithi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-004-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.5",
-       "factor": "tithi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-004-P3C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.5",
-       "factor": "tithi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-004-P3C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.5",
-       "factor": "tithi"
-      },
       {
        "record_id": "GRIHA_PRAVESH_NEW-033",
        "execution_state": "NOT_FORMALIZED",
@@ -1433,14 +1147,6 @@
      "profile_id": "griha_pravesh_new::Muhurta Ganapati::1910_claimed_typed::root",
      "certificate": "PARTIAL",
      "blockers": [
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-016",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.",
-       "citation": "Muhurta Ganapati 22.4",
-       "factor": "nakshatra"
-      },
       {
        "record_id": "GRIHA_PRAVESH_NEW-018",
        "execution_state": "NOT_FORMALIZED",
@@ -1515,55 +1221,8 @@
      "non_executable_edges": []
     },
     {
-     "profile_id": "griha_pravesh_new::Muhurtha (B.V.Raman)::single::root",
-     "certificate": "PARTIAL",
-     "blockers": [
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-009",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Strict >6 comparison sourced; month-length/calendar/gestational counting convention unresolved. Known comparison signal only, not a complete source record verdict.",
-       "citation": "Raman Muhurtha first-edition1948, printed136/PDF129",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-007-C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-007-C05",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
-       "factor": "tara_bala"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-007-C06",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
-       "factor": "chandra_bala"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-007-C07",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
-       "factor": "lagna"
-      }
-     ],
-     "non_executable_edges": []
-    },
-    {
      "profile_id": "griha_pravesh_new::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "GRIHA_PRAVESH_NEW-048",
@@ -1604,14 +1263,6 @@
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715",
        "factor": "guru_shukra_asta"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-053",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716",
-       "factor": "vara"
       },
       {
        "record_id": "GRIHA_PRAVESH_NEW-054",
@@ -1665,32 +1316,9 @@
      "non_executable_edges": []
     },
     {
-     "profile_id": "griha_pravesh_new::Nirnayasindhu::single::root",
+     "profile_id": "griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root",
      "certificate": "PARTIAL",
      "blockers": [
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-005-P3C02",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_CLASS_IN_SOURCE",
-       "detail": "mridu+dhruva classes not defined in Nirnayasindhu",
-       "citation": "Nirnayasindhu III purvardha, Griha-pravesha",
-       "factor": "nakshatra"
-      }
-     ],
-     "non_executable_edges": []
-    },
-    {
-     "profile_id": "griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root",
-     "certificate": "UNRESOLVED",
-     "blockers": [
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-073",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Shighrabodha (with Hindi commentary) Grihapravesha v.41, printed p.53 (inferred)",
-       "factor": "nakshatra"
-      },
       {
        "record_id": "GRIHA_PRAVESH_NEW-074",
        "execution_state": "NOT_FORMALIZED",
@@ -1698,14 +1326,6 @@
        "detail": "markers: none",
        "citation": "Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)",
        "factor": "tithi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-075",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)",
-       "factor": "vara"
       },
       {
        "record_id": "GRIHA_PRAVESH_NEW-076",
@@ -1774,7 +1394,7 @@
     },
     {
      "profile_id": "griha_pravesh_new::Vidyamadhaviya (Vidyamadhava)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "GRIHA_PRAVESH_NEW-095",
@@ -1791,14 +1411,6 @@
        "detail": "markers: none",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)",
        "factor": "lagna"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_NEW-102",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)",
-       "factor": "masa"
       },
       {
        "record_id": "GRIHA_PRAVESH_NEW-103",
@@ -1857,7 +1469,7 @@
    "blocked_profiles": 11,
    "blocker_code_counts": {
     "UNDEFINED_EVALUATIVE_TERM": 4,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 33,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 32,
     "UNDEFINED_CLASS_IN_SOURCE": 2,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 1
    },
@@ -1964,7 +1576,7 @@
     },
     {
      "profile_id": "griha_pravesh_after_travel::Muhurta Chintamani::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-001",
@@ -2056,7 +1668,7 @@
     },
     {
      "profile_id": "griha_pravesh_after_travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-075",
@@ -2081,14 +1693,6 @@
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7",
        "factor": "tithi"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-080",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7",
-       "factor": "vara"
       },
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-081",
@@ -2268,8 +1872,7 @@
     "UNDEFINED_CLASS_IN_SOURCE": 2,
     "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 15,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 2,
-    "IN_SOURCE_CROSS_REFERENCE": 3,
-    "PASS3_PARTIAL": 1
+    "IN_SOURCE_CROSS_REFERENCE": 3
    },
    "profiles": [
     {
@@ -2375,7 +1978,7 @@
     },
     {
      "profile_id": "griha_pravesh_old::Muhurta Chintamani::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
       {
        "record_id": "GRIHA_PRAVESH_OLD-030",
@@ -2414,14 +2017,6 @@
        "detail": "same months as new-house verse 22.3 by cross-reference (months not restated)",
        "citation": "Muhurta Ganapati 22.3",
        "factor": "masa"
-      },
-      {
-       "record_id": "GRIHA_PRAVESH_OLD-006",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.",
-       "citation": "Muhurta Ganapati 22.5",
-       "factor": "nakshatra"
       }
      ],
      "non_executable_edges": []
@@ -2538,24 +2133,25 @@
   },
   {
    "activity_id": "vivah",
-   "blocked_profiles": 17,
+   "blocked_profiles": 18,
    "blocker_code_counts": {
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 117,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 97,
     "RITU_MONTH_MAPPING_NOT_STATED": 3,
-    "UNDEFINED_CLASS_IN_SOURCE": 3,
-    "UNDEFINED_EVALUATIVE_TERM": 7,
+    "UNDEFINED_EVALUATIVE_TERM": 6,
+    "UNDEFINED_CLASS_IN_SOURCE": 2,
     "SCOPE_NOTE_META": 1,
     "SUBJECT_NOT_STATED": 1,
     "QUANTITY_NOT_STATED": 2,
-    "TABLE_NOT_EXTRACTED": 4,
     "PASS3_PARTIAL": 1,
-    "IN_SOURCE_EDGE_NOT_EXECUTABLE": 13,
+    "IN_SOURCE_EDGE_NOT_EXECUTABLE": 14,
+    "MONTH_INTERVAL_NOT_STATED": 1,
+    "TABLE_NOT_EXTRACTED": 3,
     "TEXT_READING_UNCERTAIN": 1
    },
    "profiles": [
     {
      "profile_id": "vivah::Agni Purana::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "VIVAH-153",
@@ -2582,28 +2178,12 @@
        "factor": "other_doshas"
       },
       {
-       "record_id": "VIVAH-156",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Agni Purana 121.7ab",
-       "factor": "masa"
-      },
-      {
        "record_id": "VIVAH-157",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.7ab",
        "factor": "chaturmas"
-      },
-      {
-       "record_id": "VIVAH-158",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Agni Purana 121.7ab",
-       "factor": "vara"
       },
       {
        "record_id": "VIVAH-159",
@@ -2628,14 +2208,6 @@
        "detail": "markers: none",
        "citation": "Agni Purana 121.7cd",
        "factor": "time_of_day"
-      },
-      {
-       "record_id": "VIVAH-162",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Agni Purana 121.8ab",
-       "factor": "nakshatra"
       },
       {
        "record_id": "VIVAH-163",
@@ -2745,16 +2317,8 @@
     },
     {
      "profile_id": "vivah::Asvalayana Grhyasutra::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
-      {
-       "record_id": "VIVAH-018",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_CLASS_IN_SOURCE",
-       "detail": "auspicious star; no list",
-       "citation": "Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020",
-       "factor": "nakshatra"
-      },
       {
        "record_id": "VIVAH-019",
        "execution_state": "NON_EXECUTABLE",
@@ -2762,14 +2326,6 @@
        "detail": "\"some allow at all times\" attributed alternative without guard",
        "citation": "Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020",
        "factor": "apavada"
-      },
-      {
-       "record_id": "VIVAH-020",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "UNDEFINED_EVALUATIVE_TERM",
-       "detail": "local/village customs content unstated",
-       "citation": "Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020",
-       "factor": "regional"
       }
      ],
      "non_executable_edges": []
@@ -2867,64 +2423,8 @@
     },
     {
      "profile_id": "vivah::Muhurta Chintamani::single::root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "blockers": [
-      {
-       "record_id": "VIVAH-004",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.43–51,56–71,81–88,108–110",
-       "factor": "other_doshas"
-      },
-      {
-       "record_id": "VIVAH-005",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "TABLE_NOT_EXTRACTED",
-       "detail": "retained (text-tied) vishanadi; numeric table U in record",
-       "citation": "MC 6.49–51",
-       "factor": "varjyam"
-      },
-      {
-       "record_id": "VIVAH-006",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.68,88–91",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "VIVAH-009",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.100–102",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "VIVAH-003-C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.67,86–88",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "VIVAH-003-C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.67,86–88",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "VIVAH-003-C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.67,86–88",
-       "factor": "lagna_shuddhi"
-      },
       {
        "record_id": "VIVAH-001-P3C01",
        "execution_state": "PARTIAL",
@@ -2940,54 +2440,6 @@
        "detail": "markers: none",
        "citation": "MC 6.55–58",
        "factor": "other_doshas"
-      },
-      {
-       "record_id": "VIVAH-008-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.63,69",
-       "factor": "regional"
-      },
-      {
-       "record_id": "VIVAH-008-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.63,69",
-       "factor": "regional"
-      },
-      {
-       "record_id": "VIVAH-008-P3C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.63,69",
-       "factor": "regional"
-      },
-      {
-       "record_id": "VIVAH-008-P3C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.63,69",
-       "factor": "regional"
-      },
-      {
-       "record_id": "VIVAH-003-C04-P4C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.67,86–88",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "VIVAH-003-C04-P4C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 6.67,86–88",
-       "factor": "lagna_shuddhi"
       },
       {
        "record_id": "VIVAH-036",
@@ -3066,33 +2518,31 @@
      ]
     },
     {
-     "profile_id": "vivah::Muhurtha (B.V.Raman)::single::root",
+     "profile_id": "vivah::Muhurta Martanda (Narayana)::single::commentary",
      "certificate": "PARTIAL",
      "blockers": [
       {
-       "record_id": "VIVAH-010-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
-       "factor": "masa"
+       "record_id": "VIVAH-187",
+       "execution_state": "PARTIAL",
+       "code": "MONTH_INTERVAL_NOT_STATED",
+       "detail": "conjunct मासमंतरात् (\"within a month\") has no anchor/endpoint in the text; all other conjuncts executable; the record is PARTIAL and its conjunction can be FALSE or UNKNOWN, never TRUE",
+       "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)",
+       "factor": "apavada"
       },
       {
-       "record_id": "VIVAH-010-P3C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
-       "factor": "regional"
-      },
-      {
-       "record_id": "VIVAH-010-P3C05",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
-       "factor": "regional"
-      },
+       "edge_id": "P7-EDGE-001",
+       "code": "IN_SOURCE_EDGE_NOT_EXECUTABLE",
+       "detail": "guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable"
+      }
+     ],
+     "non_executable_edges": [
+      "P7-EDGE-001"
+     ]
+    },
+    {
+     "profile_id": "vivah::Muhurtha (B.V.Raman)::single::root",
+     "certificate": "UNRESOLVED",
+     "blockers": [
       {
        "record_id": "VIVAH-045",
        "execution_state": "NOT_FORMALIZED",
@@ -3119,16 +2569,8 @@
     },
     {
      "profile_id": "vivah::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
-      {
-       "record_id": "VIVAH-112",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.125–126",
-       "factor": "ayana"
-      },
       {
        "record_id": "VIVAH-113",
        "execution_state": "NOT_FORMALIZED",
@@ -3557,7 +2999,7 @@
     },
     {
      "profile_id": "vivah::Vivahapatala (Varahamihira)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "VIVAH-049",
@@ -3736,14 +3178,6 @@
        "factor": "chaturmas"
       },
       {
-       "record_id": "VIVAH-071",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Vivahapatala (Varahamihira) VP_74",
-       "factor": "ayana"
-      },
-      {
        "record_id": "VIVAH-072",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
@@ -3879,17 +3313,16 @@
   },
   {
    "activity_id": "travel",
-   "blocked_profiles": 11,
+   "blocked_profiles": 10,
    "blocker_code_counts": {
     "CROSS_REFERENCE_UNRESOLVED": 1,
     "UNDEFINED_CLASS_IN_SOURCE": 3,
-    "TEXT_READING_UNCERTAIN": 6,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 55,
+    "TEXT_READING_UNCERTAIN": 5,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 43,
     "UNDEFINED_EVALUATIVE_TERM": 5,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 10,
     "CYCLE_NOT_STATED": 1,
     "SUBJECT_SCOPE_INTERP": 1,
-    "PASS3_PARTIAL": 4,
     "SCOPE_RELATION_NOT_STATED": 1,
     "PARTIAL_GRADE_UNSPLIT": 1,
     "DEFINITION_INCOMPLETE": 1
@@ -3928,7 +3361,7 @@
     },
     {
      "profile_id": "travel::Brhadyatra (Varahamihira)::single::root",
-     "certificate": "UNRESOLVED",
+     "certificate": "PARTIAL",
      "blockers": [
       {
        "record_id": "TRAVEL-029",
@@ -4075,14 +3508,6 @@
        "factor": "lagna"
       },
       {
-       "record_id": "TRAVEL-047",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "Brhadyatra (Varahamihira) BY_8.5; 8.19",
-       "factor": "lagna"
-      },
-      {
        "record_id": "TRAVEL-048",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
@@ -4193,126 +3618,6 @@
      "profile_id": "travel::Muhurta Chintamani::single::root",
      "certificate": "PARTIAL",
      "blockers": [
-      {
-       "record_id": "TRAVEL-006-C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-006-C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-006-C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-006-C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-006-C05",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-006-C06",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.56",
-       "factor": "lagna_shuddhi"
-      },
-      {
-       "record_id": "TRAVEL-004-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.37–38",
-       "factor": "apavada"
-      },
-      {
-       "record_id": "TRAVEL-005-P3C01",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
-       "citation": "MC 11.54",
-       "factor": "time_of_day"
-      },
-      {
-       "record_id": "TRAVEL-005-P3C02",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
-       "citation": "MC 11.54",
-       "factor": "time_of_day"
-      },
-      {
-       "record_id": "TRAVEL-005-P3C03",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
-       "citation": "MC 11.54",
-       "factor": "time_of_day"
-      },
-      {
-       "record_id": "TRAVEL-005-P3C04",
-       "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
-       "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
-       "citation": "MC 11.54",
-       "factor": "abhijit"
-      },
-      {
-       "record_id": "TRAVEL-007-P3C01",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.93–95",
-       "factor": "regional"
-      },
-      {
-       "record_id": "TRAVEL-007-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.93–95",
-       "factor": "regional"
-      },
-      {
-       "record_id": "TRAVEL-007-P3C03",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.93–95",
-       "factor": "regional"
-      },
-      {
-       "record_id": "TRAVEL-007-P3C04",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 11.93–95",
-       "factor": "regional"
-      },
       {
        "record_id": "TRAVEL-018",
        "execution_state": "NOT_FORMALIZED",
@@ -4537,21 +3842,6 @@
       "P5-EDGE-015",
       "P5-EDGE-016"
      ]
-    },
-    {
-     "profile_id": "travel::Shri BhumaNiketan ShubhMuhurt::single::root",
-     "certificate": "UNRESOLVED",
-     "blockers": [
-      {
-       "record_id": "TRAVEL-010",
-       "execution_state": "NON_EXECUTABLE",
-       "code": "TEXT_READING_UNCERTAIN",
-       "detail": "web witness, status W",
-       "citation": "Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section",
-       "factor": "chandra_vasa"
-      }
-     ],
-     "non_executable_edges": []
     },
     {
      "profile_id": "travel::Unidentified travel compilation vv::single::root",

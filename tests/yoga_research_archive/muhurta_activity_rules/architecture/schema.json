@@ -152,6 +152,26 @@
        "$ref": "#/$defs/predicate"
       }
      }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "term",
+      "reason"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "NOT_STATED"
+      },
+      "term": {
+       "type": "string"
+      },
+      "reason": {
+       "type": "string"
+      }
+     }
     }
    ]
   },
@@ -280,7 +300,9 @@
         "NON_RESOLVING_EVIDENCE",
         "SUBTYPE_UNBOUND_EVIDENCE",
         "MODERN_FACTOR_OUT_OF_SCOPE",
-        "GATING_CONDITION"
+        "GATING_CONDITION",
+        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+        "NOT_DECIDING:UNTAGGED_PAIR_SUPPORT"
        ]
       },
       {
@@ -410,7 +432,8 @@
       "PARTIAL",
       "UNRESOLVED",
       "NO_GATING_CONDITION",
-      "NO_RESOLVING_EVIDENCE"
+      "NO_RESOLVING_EVIDENCE",
+      "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
      ]
     },
     "layer": {

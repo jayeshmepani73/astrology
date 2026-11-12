@@ -3956,35 +3956,6 @@
    ]
   },
   {
-   "id": "P7A-ALT-CHHATHI-BKS-WINDOW",
-   "origin": "architecture: in-source unstated precedence recorded verbatim by CHHATHI_SHASHTHI_PUJA-019",
-   "title_verbatim": "Within this paddhati, pradosha is quoted from Samskararatnamala and first yama appears in the operative procedure; precedence between the two named windows is unstated. Do not substitute a universal48-minute interval.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "options": [
-    {
-     "id": "CHHATHI_SHASHTHI_PUJA-006",
-     "label": "Brahmakarmasamuccaya Samskarakanda21 procedure",
-     "member_record_ids": [
-      "CHHATHI_SHASHTHI_PUJA-006"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "CHHATHI_SHASHTHI_PUJA-010",
-     "label": "Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U",
-     "member_record_ids": [
-      "CHHATHI_SHASHTHI_PUJA-010"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "IN_SOURCE",
-   "sources": [
-    "Baudhayaniya Brahmakarmasamuccaya::single::root"
-   ]
-  },
-  {
    "id": "P7A-ALT-CHHATHI-021",
    "origin": "architecture: two alternatives stated inside CHHATHI_SHASHTHI_PUJA-021",
    "title_verbatim": "Shashthi-puja after birth is done on the 5th and 6th days, or on the 6th day only (two stated alternatives).",

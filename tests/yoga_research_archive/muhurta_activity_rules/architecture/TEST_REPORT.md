@@ -1,12 +1,12 @@
-# TEST_REPORT (pass-4 architecture on frozen pass-7 corpus)
+# TEST_REPORT (pass-4B architecture on frozen pass-7 corpus + frozen PASS7B pair-support tags)
 
 Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)
 
 - Result: **PASS**
-- Checks: 76 total, 0 failed
-- Fixtures: 899 total, 0 failed
-- Generated fixture stats: {"generated": 761, "unsynthesizable_fail": 4, "endpoint_nodes": 1}
-- Terminal (status, reason) paths required: 35; all reached: True
+- Checks: 88 total, 0 failed
+- Fixtures: 1166 total, 0 failed
+- Generated fixture stats: {"generated": 1005, "fail_synthesized_by_exhaustive_search": 1, "endpoint_nodes": 1, "unsynthesizable_fail_documented": 3}
+- Terminal (status, reason) paths required: 36; all reached: True
 - Max variant combinations in any profile: 4 (limit 4096)
 - Independent primary-source verification in this run: 0 (all source claims are as recorded in the frozen corpus).
 
@@ -16,36 +16,38 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 |---|---|
 | candidate | 3 |
 | dni | 5 |
-| empty_set | 2 |
+| empty_set | 3 |
 | endpoint | 6 |
 | endpoint_barely_fail | 1 |
 | endpoint_barely_pass | 1 |
 | exclusion | 3 |
-| flag | 8 |
-| generated_rule_fail | 194 |
-| generated_rule_missing | 197 |
-| generated_rule_not_applicable | 172 |
-| generated_rule_pass | 198 |
+| flag | 5 |
+| generated_rule_fail | 275 |
+| generated_rule_missing | 277 |
+| generated_rule_not_applicable | 175 |
+| generated_rule_pass | 278 |
 | hora | 4 |
-| malformed | 15 |
-| missing | 6 |
+| malformed | 22 |
+| missing | 10 |
 | negative | 2 |
 | not_stated | 1 |
 | out_of_scope | 5 |
+| pass7b | 24 |
 | precedence_within_source | 10 |
-| priority:chhathi | 2 |
-| priority:griha | 6 |
+| priority:griha | 4 |
 | priority:sagai | 4 |
-| priority:simanta | 6 |
-| priority:travel | 6 |
+| priority:simanta | 3 |
+| priority:travel | 5 |
 | priority:vivah | 2 |
 | retain | 3 |
 | subtype | 5 |
 | support | 1 |
-| terminal | 9 |
-| variant | 7 |
-| variant_selection | 10 |
-| zero | 5 |
+| synthetic_terminal | 2 |
+| terminal | 8 |
+| unsynthesizable_fail_documented | 3 |
+| variant | 4 |
+| variant_selection | 8 |
+| zero | 4 |
 
 ## Checks
 
@@ -99,11 +101,23 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | non_resolving_support_never_gates | True |
 | certificates_recomputed | True |
 | applied_edges_are_same_source_only | True |
-| chhathi_panchang_conditions_only_monthly_festival | True |
+| chhathi_no_deciding_panchang_condition_003_narrative | True |
+| pair_tags_valid | True |
+| pair_tags_116_plus_583_eq_699 | True |
+| no_active_record_left_untagged_without_status | True |
+| pass7b_unresolved_never_deciding | True |
+| pass7b_tag_values_applied | True |
+| frozen_pass7b_unchanged | True |
+| pass7b_research_drift_reported | True |
+| pair_tags_provenance_matches_frozen_pass7b | True |
+| modern_profiles_default_false | True |
+| every_pass4b_model_traced_T1 | True |
+| every_new_executable_predicate_has_generated_fixtures | True |
+| unsynthesizable_fail_resolved | True |
 | every_terminal_path_reached | True |
 | terminal_pairs_unique | True |
 | variant_combinations_within_limit | True |
-| every_activity_has_gating_text | True |
+| every_activity_has_gating_text_latent | True |
 | fixture_category_present:malformed | True |
 | fixture_category_present:zero | True |
 | fixture_category_present:negative | True |

@@ -14,6 +14,6 @@
 | 10 | Branch by differing category/tier/jurisdiction/tradition. | PASS | Profiles split by work, edition family (Muhurta Ganapati 1885 vs 1910), layer (root/commentary); stages by scope.stage; variant groups IN_SOURCE vs CROSS_SOURCE; tiers T0–T4 recorded per record. |
 | 11 | Early RETURN when higher-priority terminal rule fires. | PASS | Each terminal RETURNs immediately (INVALID_* first, then profile/activity order). |
 | 12 | RESULT status/valid/computed_value/reason, rejected candidates/reasons. | PASS | result() always yields status, valid, computed_value, reason, rejected_candidates; FORBIDDEN carries rejected record ids + citations; candidate comparison lists rejected candidates. |
-| 13 | Unique status and reason per terminal path including rejection/null. | PASS | 35 (status, reason) pairs, uniqueness checked; all reached by fixtures. |
+| 13 | Unique status and reason per terminal path including rejection/null. | PASS | 36 (status, reason) pairs, uniqueness checked; all reached by fixtures. |
 | 14 | Name later overrides negating earlier qualification. | PASS | Edges in precedence.json named by id with runtime mode (CANCEL, RESTRICT, NON_CANCELLATION_ASSERTION, …); cancelled outcomes record cancelled_by. |
-| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PASS | Fixture categories: empty_set 2, endpoint 6, endpoint_barely_fail 1, endpoint_barely_pass 1, malformed 15, missing 6, negative 2, zero 5 |
+| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PASS | Fixture categories: empty_set 3, endpoint 6, endpoint_barely_fail 1, endpoint_barely_pass 1, malformed 22, missing 10, negative 2, zero 4 |

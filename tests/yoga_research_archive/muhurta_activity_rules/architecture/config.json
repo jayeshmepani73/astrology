@@ -9,7 +9,7 @@
   "apply_short_travel_panchaka_exception": true,
   "apply_dikshula_remedy_cancellations": true,
   "enable_profile_local_permissions": true,
-  "include_modern_and_documentary_profiles": true
+  "include_modern_and_documentary_profiles": false
  },
  "disabled_rule_ids": [],
  "tradition_selection": {
@@ -91,7 +91,6 @@
   "P7-C09": "ALL_UNRESOLVED",
   "P7-C10": "ALL_UNRESOLVED",
   "P7A-ALT-P5-EDGE-010": "ALL_UNRESOLVED",
-  "P7A-ALT-CHHATHI-BKS-WINDOW": "ALL_UNRESOLVED",
   "P7A-ALT-CHHATHI-021": "ALL_UNRESOLVED"
  },
  "profile_selection": {

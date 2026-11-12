@@ -1774,7 +1774,7 @@
    ],
    "runtime": null,
    "executable": false,
-   "not_executable_reason": "guard/winner/target not formalized: SIMANTONNAYANA-108,SIMANTONNAYANA-109,SIMANTONNAYANA-110,SIMANTONNAYANA-111",
+   "not_executable_reason": "guard/winner/target not formalized: SIMANTONNAYANA-108",
    "precedence_scope": "source_local_only",
    "tier": "T4"
   },
@@ -1865,14 +1865,33 @@
      "args": [
       {
        "op": "MEMBER",
-       "field": "girl.is_praudha",
+       "field": "circumstance.death_in_either_family_after_vagdana",
+       "values": [
+        true
+       ]
+      },
+      {
+       "op": "NOT_STATED",
+       "term": "मासमंतरात्",
+       "reason": "\"within a month\" (masam antarat): anchor and endpoint of the month interval are not defined in the text; never guessed"
+      },
+      {
+       "op": "MEMBER",
+       "field": "circumstance.shanti_performed",
        "values": [
         true
        ]
       },
       {
        "op": "MEMBER",
-       "field": "circumstance.parent_died",
+       "field": "circumstance.cow_gift_performed",
+       "values": [
+        true
+       ]
+      },
+      {
+       "op": "MEMBER",
+       "field": "circumstance.vagdana_redone",
        "values": [
         true
        ]
@@ -1883,12 +1902,14 @@
     "targets": [
      "VIVAH-186"
     ],
-    "partial": false,
-    "exception_record": "VIVAH-187",
-    "semantics": "Targets cancelled only when guard is TRUE and the exception record VIVAH-187 (Jyotishprakasha, quoted in the same commentary) evaluates TRUE; otherwise VIVAH-186 (Bhrigu) stands."
+    "partial": true,
+    "exception_record": null,
+    "guard_source_record": "VIVAH-187",
+    "runtime_applied": true,
+    "semantics": "PASS4B/PASS7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The \"within a month\" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. No praudha / single-parent condition."
    },
-   "executable": true,
-   "not_executable_reason": null,
+   "executable": false,
+   "not_executable_reason": "guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable",
    "precedence_scope": "source_local_only",
    "tier": "T4"
   },

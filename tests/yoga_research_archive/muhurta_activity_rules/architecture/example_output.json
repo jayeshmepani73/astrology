@@ -16,27 +16,18 @@
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
     "certificate": "COMPLETE",
-    "variant_outcomes": [
+    "variant_outcomes": [],
+    "rule_outcomes": [
      {
-      "selection": {
-       "P7A-ALT-CHHATHI-BKS-WINDOW": "CHHATHI_SHASHTHI_PUJA-006"
-      },
-      "status": "ALLOWED",
-      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
-      "rejected": [],
-      "applied_edges": []
-     },
-     {
-      "selection": {
-       "P7A-ALT-CHHATHI-BKS-WINDOW": "CHHATHI_SHASHTHI_PUJA-010"
-      },
-      "status": "ALLOWED",
-      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
-      "rejected": [],
-      "applied_edges": []
+      "record_id": "CHHATHI_SHASHTHI_PUJA-018",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Baudhayaniya Brahmakarmasamuccaya Samskarakanda21 opening/procedure",
+      "grade": null
      }
     ],
-    "rule_outcomes": null,
     "unevaluated_gating_record_ids": [],
     "disabled_by_selection": []
    },
@@ -50,114 +41,40 @@
     "certificate": "NO_RESOLVING_EVIDENCE"
    },
    {
-    "status": "ALLOWED",
+    "status": "NOT_STATED",
     "valid": true,
     "computed_value": null,
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Brahmavaivartapurana::single::root",
-    "certificate": "COMPLETE",
-    "variant_outcomes": [],
-    "rule_outcomes": [
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-001",
-      "effect": "REQUIRE",
-      "outcome": "REQUIREMENT_MET",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified",
-      "grade": null
-     },
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-002",
-      "effect": "REQUIRE",
-      "outcome": "NOT_APPLICABLE",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Brahmavaivartapurana2.43.46",
-      "grade": null
-     },
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-003",
-      "effect": "REQUIRE",
-      "outcome": "NOT_APPLICABLE",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Brahmavaivartapurana2.43.45",
-      "grade": null
-     }
-    ],
-    "unevaluated_gating_record_ids": [],
-    "disabled_by_selection": []
+    "certificate": "NO_GATING_CONDITION"
    },
    {
-    "status": "ALLOWED",
+    "status": "NOT_STATED",
     "valid": true,
     "computed_value": null,
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Devibhagavatapurana::single::root",
-    "certificate": "COMPLETE",
-    "variant_outcomes": [],
-    "rule_outcomes": [
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-004",
-      "effect": "REQUIRE",
-      "outcome": "REQUIREMENT_MET",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified",
-      "grade": null
-     }
-    ],
-    "unevaluated_gating_record_ids": [],
-    "disabled_by_selection": []
+    "certificate": "NO_RESOLVING_EVIDENCE"
    },
    {
-    "status": "ALLOWED",
+    "status": "NOT_STATED",
     "valid": true,
     "computed_value": null,
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "reason": "PROFILE_EXCLUDED_BY_FLAG",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Drik::single::root",
-    "certificate": "COMPLETE",
-    "variant_outcomes": [],
-    "rule_outcomes": [
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-007",
-      "effect": "ALLOW",
-      "outcome": "ALLOW_MATCHED",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Drik Shashthi-puja note; modern Hindi webpage",
-      "grade": null
-     }
-    ],
-    "unevaluated_gating_record_ids": [],
-    "disabled_by_selection": []
+    "certificate": "COMPLETE"
    },
    {
-    "status": "ALLOWED",
+    "status": "NOT_STATED",
     "valid": true,
     "computed_value": null,
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "reason": "PROFILE_EXCLUDED_BY_FLAG",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
-    "certificate": "COMPLETE",
-    "variant_outcomes": [],
-    "rule_outcomes": [
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-017",
-      "effect": "REQUIRE",
-      "outcome": "REQUIREMENT_MET",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Gujarati Vishwakosh, Samskara Chhathi subentry",
-      "grade": null
-     }
-    ],
-    "unevaluated_gating_record_ids": [],
-    "disabled_by_selection": []
+    "certificate": "COMPLETE"
    },
    {
     "status": "NOT_STATED",
@@ -357,10 +274,6 @@
   ],
   "voting_profile_ids": [
    "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
-   "chhathi_shashthi_puja::Brahmavaivartapurana::single::root",
-   "chhathi_shashthi_puja::Devibhagavatapurana::single::root",
-   "chhathi_shashthi_puja::Drik::single::root",
-   "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
    "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
    "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
    "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root"
@@ -452,65 +365,41 @@
   "disabled_by_selection": []
  },
  "vivah_mm_variant": {
-  "status": "VARIANT",
+  "status": "UNKNOWN",
   "valid": true,
   "computed_value": [
-   "ALLOWED",
-   "FORBIDDEN",
-   "NOT_STATED"
+   "UNKNOWN"
   ],
-  "reason": "VARIANT_OUTCOMES_DIFFER",
+  "reason": "PROFILE_NOT_CERTIFIED",
   "rejected_candidates": [],
   "profile_id": "vivah::Muhurta Martanda (Narayana)::single::commentary",
-  "certificate": "COMPLETE",
-  "variant_outcomes": [
+  "certificate": "PARTIAL",
+  "variant_outcomes": [],
+  "rule_outcomes": [
    {
-    "selection": {
-     "P7-C09": "VIVAH-186"
-    },
-    "status": "FORBIDDEN",
-    "reason": "FORBID_MATCHED",
-    "rejected": [
-     {
-      "record_id": "VIVAH-186",
-      "reason": "FORBID_MATCHED",
-      "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)"
-     }
+    "record_id": "VIVAH-186",
+    "effect": "FORBID",
+    "outcome": "MISSING_FACT",
+    "alternative": null,
+    "missing_fields": [
+     "cancellation guard of P7-EDGE-001"
     ],
-    "applied_edges": []
+    "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)",
+    "grade": null
    },
    {
-    "selection": {
-     "P7-C09": "VIVAH-187"
-    },
-    "status": "ALLOWED",
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
-    "rejected": [],
-    "applied_edges": []
-   },
-   {
-    "selection": {
-     "P7-C09": "VIVAH-189"
-    },
-    "status": "NOT_STATED",
-    "reason": "ALL_APPLICABLE_RULES_SILENT",
-    "rejected": [],
-    "applied_edges": []
-   },
-   {
-    "selection": {
-     "P7-C09": "EDGE:P7-EDGE-001"
-    },
-    "status": "ALLOWED",
-    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
-    "rejected": [],
-    "applied_edges": [
-     "P7-EDGE-001"
-    ]
+    "record_id": "VIVAH-189",
+    "effect": "ALLOW",
+    "outcome": "ALLOW_NOT_MATCHED",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)",
+    "grade": null
    }
   ],
-  "rule_outcomes": null,
-  "unevaluated_gating_record_ids": [],
+  "unevaluated_gating_record_ids": [
+   "VIVAH-187"
+  ],
   "disabled_by_selection": []
  }
 }

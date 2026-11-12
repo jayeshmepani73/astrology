@@ -2,49 +2,52 @@
  "kind": "validation_report",
  "version": "4.0.0",
  "ok": true,
- "checks_total": 76,
+ "checks_total": 88,
  "checks_failed": 0,
  "failed_checks": [],
- "fixtures_total": 899,
+ "fixtures_total": 1166,
  "fixtures_failed": 0,
  "fixture_categories": {
   "candidate": 3,
   "dni": 5,
-  "empty_set": 2,
+  "empty_set": 3,
   "endpoint": 6,
   "endpoint_barely_fail": 1,
   "endpoint_barely_pass": 1,
   "exclusion": 3,
-  "flag": 8,
-  "generated_rule_fail": 194,
-  "generated_rule_missing": 197,
-  "generated_rule_not_applicable": 172,
-  "generated_rule_pass": 198,
+  "flag": 5,
+  "generated_rule_fail": 275,
+  "generated_rule_missing": 277,
+  "generated_rule_not_applicable": 175,
+  "generated_rule_pass": 278,
   "hora": 4,
-  "malformed": 15,
-  "missing": 6,
+  "malformed": 22,
+  "missing": 10,
   "negative": 2,
   "not_stated": 1,
   "out_of_scope": 5,
+  "pass7b": 24,
   "precedence_within_source": 10,
-  "priority:chhathi": 2,
-  "priority:griha": 6,
+  "priority:griha": 4,
   "priority:sagai": 4,
-  "priority:simanta": 6,
-  "priority:travel": 6,
+  "priority:simanta": 3,
+  "priority:travel": 5,
   "priority:vivah": 2,
   "retain": 3,
   "subtype": 5,
   "support": 1,
-  "terminal": 9,
-  "variant": 7,
-  "variant_selection": 10,
-  "zero": 5
+  "synthetic_terminal": 2,
+  "terminal": 8,
+  "unsynthesizable_fail_documented": 3,
+  "variant": 4,
+  "variant_selection": 8,
+  "zero": 4
  },
  "generated_fixture_stats": {
-  "generated": 761,
-  "unsynthesizable_fail": 4,
-  "endpoint_nodes": 1
+  "generated": 1005,
+  "fail_synthesized_by_exhaustive_search": 1,
+  "endpoint_nodes": 1,
+  "unsynthesizable_fail_documented": 3
  },
  "terminal_paths": [
   [
@@ -118,6 +121,10 @@
   [
    "NOT_STATED",
    "PROFILE_EXCLUDED_BY_FLAG"
+  ],
+  [
+   "NOT_STATED",
+   "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
   ],
   [
    "UNKNOWN",
@@ -212,50 +219,51 @@
    "SIMANTONNAYANA-092"
   ],
   "role_counts_active": {
-   "GATING_CONDITION": 1456,
-   "NON_GATING:RITUAL_INSTRUCTION": 138,
-   "NON_RESOLVING_EVIDENCE": 133,
+   "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B": 559,
+   "GATING_CONDITION": 886,
+   "NON_GATING:RITUAL_INSTRUCTION": 137,
+   "NON_RESOLVING_EVIDENCE": 146,
    "NON_GATING:REMEDY_NOT_PERMISSION": 2,
    "NON_GATING:DEFINITION": 9,
-   "NON_GATING:SCOPE_NOTE": 7,
+   "NON_GATING:SCOPE_NOTE": 6,
    "SUBTYPE_UNBOUND_EVIDENCE": 3,
    "NON_GATING:NOTE_NEGATIVE_FINDING": 1,
    "NON_GATING:CALENDAR_RECORDING_NOT_SELECTION": 1,
    "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET": 3
   },
   "execution_state_counts_gating": {
-   "NON_EXECUTABLE": 124,
-   "EXECUTABLE": 197,
-   "PARTIAL": 17,
-   "NOT_FORMALIZED": 1118
+   "EXECUTABLE": 166,
+   "NON_EXECUTABLE": 109,
+   "PARTIAL": 8,
+   "NOT_FORMALIZED": 603
   },
   "support_class_counts_active": {
-   "LEGACY_ACTIVITY_FILED_UNTAGGED": 699,
-   "DIRECT_ACTIVITY": 921,
-   "NON_RESOLVING": 133
+   "PASS7B_UNRESOLVED_NOT_STATED": 583,
+   "DIRECT_ACTIVITY": 1024,
+   "NON_RESOLVING": 146
   }
  },
  "certificates": {
-  "UNRESOLVED": 279,
-  "NO_GATING_CONDITION": 39,
-  "NO_RESOLVING_EVIDENCE": 34,
-  "COMPLETE": 39,
-  "PARTIAL": 48
+  "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED": 96,
+  "UNRESOLVED": 171,
+  "PARTIAL": 61,
+  "NO_GATING_CONDITION": 40,
+  "NO_RESOLVING_EVIDENCE": 37,
+  "COMPLETE": 34
  },
  "edges": {
   "total": 52,
-  "executable": 17,
+  "executable": 16,
   "cancellation_edges_executable": [
    "P4-EDGE-007",
    "P4-EDGE-021",
    "P4-EDGE-022",
    "P4-EDGE-023",
    "P4-EDGE-025",
-   "P7-EDGE-001",
    "EX-RAMAN-SHORT-TRAVEL-PANCHAKA"
   ]
  },
- "variant_groups": 80,
+ "variant_groups": 79,
  "max_variant_combinations": 4,
  "verified_from_frozen_files": {
   "excluded": [
@@ -301,7 +309,6 @@
    "SIMANTONNAYANA-092"
   ],
   "chhathi_ritual_records": [
-   "CHHATHI_SHASHTHI_PUJA-008",
    "CHHATHI_SHASHTHI_PUJA-009",
    "CHHATHI_SHASHTHI_PUJA-011",
    "CHHATHI_SHASHTHI_PUJA-012",
@@ -324,10 +331,137 @@
    "CHHATHI_SHASHTHI_PUJA-052",
    "CHHATHI_SHASHTHI_PUJA-053"
   ],
-  "chhathi_panchang_records": [
-   "CHHATHI_SHASHTHI_PUJA-003"
-  ]
+  "chhathi_panchang_records": []
  },
+ "unsynthesizable_fail_analysis": [
+  {
+   "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+   "alternative": null,
+   "search": "FOUND",
+   "domain_size": null,
+   "predicate": {
+    "op": "ANY",
+    "args": [
+     {
+      "op": "ALL",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "scope.stage",
+        "values": [
+         "gold_gift"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "birth.relative_day",
+        "values": [
+         1,
+         6,
+         7
+        ]
+       }
+      ]
+     },
+     {
+      "op": "ALL",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "scope.stage",
+        "values": [
+         "bali_and_food_gift"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "birth.relative_day",
+        "values": [
+         10
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "record_id": "GRIHA_PRAVESH_OLD-003",
+   "alternative": null,
+   "search": "NONE_EXISTS",
+   "domain_size": 37,
+   "predicate": {
+    "op": "MEMBER",
+    "field": "scope.stage",
+    "values": [
+     "old_or_emergency_entry"
+    ]
+   }
+  },
+  {
+   "record_id": "VIVAH-099",
+   "alternative": null,
+   "search": "NONE_EXISTS",
+   "domain_size": 999,
+   "predicate": {
+    "op": "MEMBER",
+    "field": "nakshatra.name",
+    "values": [
+     "Ashvini",
+     "Bharani",
+     "Krittika",
+     "Rohini",
+     "Mrigashira",
+     "Ardra",
+     "Punarvasu",
+     "Pushya",
+     "Ashlesha",
+     "Magha",
+     "PurvaPhalguni",
+     "UttaraPhalguni",
+     "Hasta",
+     "Chitra",
+     "Swati",
+     "Vishakha",
+     "Anuradha",
+     "Jyeshtha",
+     "Mula",
+     "PurvaAshadha",
+     "UttaraAshadha",
+     "Shravana",
+     "Dhanishtha",
+     "Shatabhisha",
+     "PurvaBhadrapada",
+     "UttaraBhadrapada",
+     "Revati"
+    ]
+   }
+  },
+  {
+   "record_id": "VIVAH-103",
+   "alternative": null,
+   "search": "NONE_EXISTS",
+   "domain_size": 444,
+   "predicate": {
+    "op": "MEMBER",
+    "field": "masa.name",
+    "values": [
+     "Chaitra",
+     "Vaishakha",
+     "Jyeshtha",
+     "Ashadha",
+     "Shravana",
+     "Bhadrapada",
+     "Ashvina",
+     "Kartika",
+     "Margashirsha",
+     "Pausha",
+     "Magha",
+     "Phalguna"
+    ]
+   }
+  }
+ ],
  "independent_primary_verification_in_this_run": 0,
  "checks": [
   {
@@ -394,7 +528,8 @@
     "EQ_FIELDS",
     "GE",
     "GT",
-    "MEMBER"
+    "MEMBER",
+    "NOT_STATED"
    ]
   },
   {
@@ -643,14 +778,208 @@
    "detail": null
   },
   {
-   "name": "chhathi_panchang_conditions_only_monthly_festival",
+   "name": "chhathi_no_deciding_panchang_condition_003_narrative",
    "ok": true,
    "detail": {
-    "panchang_records": [
-     "CHHATHI_SHASHTHI_PUJA-003"
-    ],
-    "ritual_records_kept": 22
+    "panchang_records": [],
+    "ritual_records_kept": 21
    }
+  },
+  {
+   "name": "pair_tags_valid",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "pair_tags_116_plus_583_eq_699",
+   "ok": true,
+   "detail": {
+    "tags": 116,
+    "unresolved": 583,
+    "untagged_active_frozen": 699
+   }
+  },
+  {
+   "name": "no_active_record_left_untagged_without_status",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "pass7b_unresolved_never_deciding",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "pass7b_tag_values_applied",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "frozen_pass7b_unchanged",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "pass7b_research_drift_reported",
+   "ok": true,
+   "detail": {
+    "PASS7B_REPORT.md": "SAME",
+    "pass7b_answers.json": "SAME",
+    "rules.json": "SAME"
+   }
+  },
+  {
+   "name": "pair_tags_provenance_matches_frozen_pass7b",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "modern_profiles_default_false",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "every_pass4b_model_traced_T1",
+   "ok": true,
+   "detail": 87
+  },
+  {
+   "name": "every_new_executable_predicate_has_generated_fixtures",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "unsynthesizable_fail_resolved",
+   "ok": true,
+   "detail": [
+    {
+     "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+     "alternative": null,
+     "search": "FOUND",
+     "domain_size": null,
+     "predicate": {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "ALL",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "scope.stage",
+          "values": [
+           "gold_gift"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "birth.relative_day",
+          "values": [
+           1,
+           6,
+           7
+          ]
+         }
+        ]
+       },
+       {
+        "op": "ALL",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "scope.stage",
+          "values": [
+           "bali_and_food_gift"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "birth.relative_day",
+          "values": [
+           10
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_OLD-003",
+     "alternative": null,
+     "search": "NONE_EXISTS",
+     "domain_size": 37,
+     "predicate": {
+      "op": "MEMBER",
+      "field": "scope.stage",
+      "values": [
+       "old_or_emergency_entry"
+      ]
+     }
+    },
+    {
+     "record_id": "VIVAH-099",
+     "alternative": null,
+     "search": "NONE_EXISTS",
+     "domain_size": 999,
+     "predicate": {
+      "op": "MEMBER",
+      "field": "nakshatra.name",
+      "values": [
+       "Ashvini",
+       "Bharani",
+       "Krittika",
+       "Rohini",
+       "Mrigashira",
+       "Ardra",
+       "Punarvasu",
+       "Pushya",
+       "Ashlesha",
+       "Magha",
+       "PurvaPhalguni",
+       "UttaraPhalguni",
+       "Hasta",
+       "Chitra",
+       "Swati",
+       "Vishakha",
+       "Anuradha",
+       "Jyeshtha",
+       "Mula",
+       "PurvaAshadha",
+       "UttaraAshadha",
+       "Shravana",
+       "Dhanishtha",
+       "Shatabhisha",
+       "PurvaBhadrapada",
+       "UttaraBhadrapada",
+       "Revati"
+      ]
+     }
+    },
+    {
+     "record_id": "VIVAH-103",
+     "alternative": null,
+     "search": "NONE_EXISTS",
+     "domain_size": 444,
+     "predicate": {
+      "op": "MEMBER",
+      "field": "masa.name",
+      "values": [
+       "Chaitra",
+       "Vaishakha",
+       "Jyeshtha",
+       "Ashadha",
+       "Shravana",
+       "Bhadrapada",
+       "Ashvina",
+       "Kartika",
+       "Margashirsha",
+       "Pausha",
+       "Magha",
+       "Phalguna"
+      ]
+     }
+    }
+   ]
   },
   {
    "name": "every_terminal_path_reached",
@@ -668,19 +997,27 @@
    "detail": 4
   },
   {
-   "name": "every_activity_has_gating_text",
+   "name": "every_activity_has_gating_text_latent",
    "ok": true,
-   "detail": null
+   "detail": {
+    "activities_without_deciding_gating_after_pass7b": [
+     "bath_after_illness",
+     "coin_minting",
+     "gold_jewellery_purchase",
+     "jewellery_manufacture",
+     "vedarambha"
+    ]
+   }
   },
   {
    "name": "fixture_category_present:malformed",
    "ok": true,
-   "detail": 15
+   "detail": 22
   },
   {
    "name": "fixture_category_present:zero",
    "ok": true,
-   "detail": 5
+   "detail": 4
   },
   {
    "name": "fixture_category_present:negative",
@@ -705,22 +1042,22 @@
   {
    "name": "fixture_category_present:empty_set",
    "ok": true,
-   "detail": 2
+   "detail": 3
   },
   {
    "name": "fixture_category_present:missing",
    "ok": true,
-   "detail": 6
+   "detail": 10
   },
   {
    "name": "fixture_category_present:variant",
    "ok": true,
-   "detail": 7
+   "detail": 4
   },
   {
    "name": "fixture_category_present:variant_selection",
    "ok": true,
-   "detail": 10
+   "detail": 8
   },
   {
    "name": "fixture_category_present:precedence_within_source",
@@ -765,7 +1102,7 @@
   {
    "name": "fixture_category_present:flag",
    "ok": true,
-   "detail": 8
+   "detail": 5
   },
   {
    "name": "fixture_category_present:candidate",
@@ -790,33 +1127,33 @@
  ],
  "fixtures": [
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-001:None:True",
+   "name": "rule:ANNAPRASHANA-003:None:True",
    "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ],
    "got": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-001:None:False",
+   "name": "rule:ANNAPRASHANA-003:None:False",
    "category": "generated_rule_fail",
    "ok": true,
    "expected": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ],
    "got": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-001:None:missing",
+   "name": "rule:ANNAPRASHANA-003:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
    "expected": [
@@ -829,46 +1166,33 @@
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-001:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-002:None:True",
+   "name": "rule:ANNAPRASHANA-005-P3C02:None:True",
    "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ],
    "got": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-002:None:False",
+   "name": "rule:ANNAPRASHANA-005-P3C02:None:False",
    "category": "generated_rule_fail",
    "ok": true,
    "expected": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ],
    "got": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-002:None:missing",
+   "name": "rule:ANNAPRASHANA-005-P3C02:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
    "expected": [
@@ -881,46 +1205,33 @@
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-002:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-003:None:True",
+   "name": "rule:ANNAPRASHANA-023:None:True",
    "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ],
    "got": [
-    "REQUIREMENT_MET",
+    "FORBID_MATCHED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-003:None:False",
+   "name": "rule:ANNAPRASHANA-023:None:False",
    "category": "generated_rule_fail",
    "ok": true,
    "expected": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ],
    "got": [
-    "REQUIREMENT_UNMET",
+    "FORBID_NOT_TRIGGERED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-003:None:missing",
+   "name": "rule:ANNAPRASHANA-023:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
    "expected": [
@@ -933,46 +1244,33 @@
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-003:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-004:None:True",
+   "name": "rule:BOAT_BUILDING-001-P3C02:None:True",
    "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "REQUIREMENT_MET",
+    "ALLOW_MATCHED",
     null
    ],
    "got": [
-    "REQUIREMENT_MET",
+    "ALLOW_MATCHED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-004:None:False",
+   "name": "rule:BOAT_BUILDING-001-P3C02:None:False",
    "category": "generated_rule_fail",
    "ok": true,
    "expected": [
-    "REQUIREMENT_UNMET",
+    "ALLOW_NOT_MATCHED",
     null
    ],
    "got": [
-    "REQUIREMENT_UNMET",
+    "ALLOW_NOT_MATCHED",
     null
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-004:None:missing",
+   "name": "rule:BOAT_BUILDING-001-P3C02:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
    "expected": [
@@ -985,15 +1283,197 @@
    ]
   },
   {
-   "name": "rule:CHHATHI_SHASHTHI_PUJA-004:None:not_applicable",
-   "category": "generated_rule_not_applicable",
+   "name": "rule:BOAT_BUILDING-002-P3C01:None:True",
+   "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "NOT_APPLICABLE",
+    "ALLOW_MATCHED",
     null
    ],
    "got": [
-    "NOT_APPLICABLE",
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BOAT_BUILDING-002-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BOAT_BUILDING-002-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:BOAT_BUILDING-002-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BOAT_BUILDING-002-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BOAT_BUILDING-002-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:BRIDE_ENTRY-004:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BRIDE_ENTRY-004:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BRIDE_ENTRY-004:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C03:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C03:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C03:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C04:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C04:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:BUSINESS_SHOP_OPENING-001-P3C04:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
     null
    ]
   },
@@ -1739,6 +2219,19 @@
    ]
   },
   {
+   "name": "rule:CHHATHI_SHASHTHI_PUJA-040:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
    "name": "rule:CHHATHI_SHASHTHI_PUJA-040:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
@@ -2311,6 +2804,435 @@
    ]
   },
   {
+   "name": "rule:DIKSHA-003-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DIKSHA-003-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DIKSHA-003-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-001-P3C05:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-001-P3C05:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-001-P3C05:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-005:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-005:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:DVIRAGAMANA-005:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-001-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-001-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-001-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-003:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-003:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-003:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-004-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-004-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-004-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-009:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-009:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-009:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-016:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-016:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GARBHADHANA-016:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-001-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-001-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-001-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRAIN_STORAGE-002-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:GRIHA_PRAVESH_AFTER_TRAVEL-002:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -2411,6 +3333,45 @@
    ],
    "got": [
     "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_AFTER_TRAVEL-080:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_AFTER_TRAVEL-080:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_AFTER_TRAVEL-080:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
     null
    ]
   },
@@ -3065,110 +4026,6 @@
    ]
   },
   {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C01:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C01:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ],
-   "got": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C01:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C01:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C02:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C02:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ],
-   "got": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C02:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-008-P3C02:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
    "name": "rule:GRIHA_PRAVESH_NEW-011:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3365,6 +4222,58 @@
   },
   {
    "name": "rule:GRIHA_PRAVESH_NEW-015:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-016:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-016:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-016:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-016:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -3637,6 +4546,58 @@
    ]
   },
   {
+   "name": "rule:GRIHA_PRAVESH_NEW-053:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-053:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-053:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-053:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
    "name": "rule:GRIHA_PRAVESH_NEW-067:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3689,6 +4650,84 @@
    ]
   },
   {
+   "name": "rule:GRIHA_PRAVESH_NEW-073:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-073:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-073:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-075:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-075:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-075:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:GRIHA_PRAVESH_NEW-094:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3729,6 +4768,58 @@
   },
   {
    "name": "rule:GRIHA_PRAVESH_NEW-094:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-102:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-102:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-102:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-102:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -3858,6 +4949,19 @@
    ]
   },
   {
+   "name": "rule:GRIHA_PRAVESH_OLD-003:None:no_failing_fixture_exists",
+   "category": "unsynthesizable_fail_documented",
+   "ok": true,
+   "expected": [
+    "NONE_EXISTS",
+    null
+   ],
+   "got": [
+    "NONE_EXISTS",
+    null
+   ]
+  },
+  {
    "name": "rule:GRIHA_PRAVESH_OLD-003:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
@@ -3923,6 +5027,58 @@
    ]
   },
   {
+   "name": "rule:GRIHA_PRAVESH_OLD-006:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_OLD-006:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_OLD-006:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_OLD-006:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
    "name": "rule:GRIHA_PRAVESH_OLD-060:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3963,6 +5119,1345 @@
   },
   {
    "name": "rule:GRIHA_PRAVESH_OLD-060:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-001-P3C03:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-001-P3C03:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-001-P3C03:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:HARVEST-003-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C03:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C03:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-001-P3C03:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-002-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-002-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-002-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-004-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-011:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-011:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-011:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-015:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-015:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:IDOL_PRATISHTHA-015:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-001-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-001-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-001-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-002:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-002:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-002:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-007:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-007:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:KARNAVEDHA-007:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C03:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C03:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-001-P3C03:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-002-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-002-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-002-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-007-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-007-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-007-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-009:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-009:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-009:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-023:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-023:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-023:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-024:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-024:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-024:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-030:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-030:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-030:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-033:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-033:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:MUNDAN_CHUDAKARANA-033:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-004:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-004:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-004:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-005:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-005:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NAMKARANA-005:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C05:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C05:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C05:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C06:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C06:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-001-P3C06:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-003:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-003:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NEW_GRAIN_EATING-003:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:NISHKRAMANA-003-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NISHKRAMANA-003-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:NISHKRAMANA-003-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:PLOUGHING-001-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:PLOUGHING-001-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:PLOUGHING-001-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:PUMSAVANA-019:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:PUMSAVANA-019:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:PUMSAVANA-019:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C04:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C04:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C04:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C06:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C06:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:ROYAL_CORONATION-001-P3C06:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAGAI_VAGDANA-001-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAGAI_VAGDANA-001-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAGAI_VAGDANA-001-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAGAI_VAGDANA-001-P3C02:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -4599,6 +7094,45 @@
    ]
   },
   {
+   "name": "rule:SAMAVARTANA-009:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAMAVARTANA-009:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SAMAVARTANA-009:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:SIMANTONNAYANA-001-P3C01:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -4691,6 +7225,58 @@
   },
   {
    "name": "rule:SIMANTONNAYANA-002:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-003:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-003:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-003:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-003:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -6237,6 +8823,45 @@
    ]
   },
   {
+   "name": "rule:SIMANTONNAYANA-073:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-073:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-073:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:SIMANTONNAYANA-082:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -6653,6 +9278,162 @@
    ]
   },
   {
+   "name": "rule:SIMANTONNAYANA-109:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-109:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-109:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-109:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-110:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-110:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-110:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-110:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-111:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-111:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-111:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-111:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
    "name": "rule:SIMANTONNAYANA-123:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -6693,6 +9474,58 @@
   },
   {
    "name": "rule:SIMANTONNAYANA-123:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-130:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-130:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-130:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SIMANTONNAYANA-130:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -7533,6 +10366,279 @@
    ],
    "got": [
     "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SOWING-004-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-002-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-007:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-007:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:STARTING_MEDICINE-007:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C04:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C04:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C04:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C06:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C06:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-001-P3C06:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
     null
    ]
   },
@@ -8538,6 +11644,45 @@
    ]
   },
   {
+   "name": "rule:TRAVEL-047:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:TRAVEL-047:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:TRAVEL-047:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:TRAVEL-061:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -8794,6 +11939,123 @@
    ],
    "got": [
     "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:UPANAYANA-038:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:UPANAYANA-038:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:UPANAYANA-038:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-004-P3C02:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-004-P3C02:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-004-P3C02:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-008:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-008:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIDYARAMBHA-008:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
     null
    ]
   },
@@ -9851,6 +13113,45 @@
    ]
   },
   {
+   "name": "rule:VIVAH-071:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-071:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-071:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:VIVAH-087:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -10176,6 +13477,19 @@
    ]
   },
   {
+   "name": "rule:VIVAH-099:None:no_failing_fixture_exists",
+   "category": "unsynthesizable_fail_documented",
+   "ok": true,
+   "expected": [
+    "NONE_EXISTS",
+    null
+   ],
+   "got": [
+    "NONE_EXISTS",
+    null
+   ]
+  },
+  {
    "name": "rule:VIVAH-099:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
@@ -10315,6 +13629,19 @@
    ],
    "got": [
     "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-103:None:no_failing_fixture_exists",
+   "category": "unsynthesizable_fail_documented",
+   "ok": true,
+   "expected": [
+    "NONE_EXISTS",
+    null
+   ],
+   "got": [
+    "NONE_EXISTS",
     null
    ]
   },
@@ -10501,6 +13828,162 @@
    ]
   },
   {
+   "name": "rule:VIVAH-112:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "REQUIREMENT_MET",
+    null
+   ],
+   "got": [
+    "REQUIREMENT_MET",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-112:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "REQUIREMENT_UNMET",
+    null
+   ],
+   "got": [
+    "REQUIREMENT_UNMET",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-112:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-156:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-156:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-156:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-158:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-158:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ],
+   "got": [
+    "FORBID_NOT_TRIGGERED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-158:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-162:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-162:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:VIVAH-162:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:VIVAH-176:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -10605,58 +14088,6 @@
    ]
   },
   {
-   "name": "rule:VIVAH-187:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:VIVAH-187:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:VIVAH-187:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "rule:VIVAH-187:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
    "name": "rule:VIVAH-189:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -10709,55 +14140,152 @@
    ]
   },
   {
-   "name": "chhathi BV day6 neonatal",
-   "category": "priority:chhathi",
+   "name": "rule:WELL_DIGGING-003-P3C01:None:True",
+   "category": "generated_rule_pass",
    "ok": true,
    "expected": [
-    "ALLOWED",
-    "ALLOW_OR_REQUIREMENT_SATISFIED"
+    "ALLOW_MATCHED",
+    null
    ],
    "got": [
-    "ALLOWED",
-    "ALLOW_OR_REQUIREMENT_SATISFIED"
+    "ALLOW_MATCHED",
+    null
    ]
   },
   {
-   "name": "chhathi BV day7 neonatal",
-   "category": "priority:chhathi",
+   "name": "rule:WELL_DIGGING-003-P3C01:None:False",
+   "category": "generated_rule_fail",
    "ok": true,
    "expected": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    "ALLOW_NOT_MATCHED",
+    null
    ],
    "got": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    "ALLOW_NOT_MATCHED",
+    null
    ]
   },
   {
-   "name": "chhathi BV day missing",
-   "category": "missing",
+   "name": "rule:WELL_DIGGING-003-P3C01:None:missing",
+   "category": "generated_rule_missing",
    "ok": true,
    "expected": [
-    "UNKNOWN",
-    "MISSING_FACT"
+    "MISSING_FACT",
+    null
    ],
    "got": [
-    "UNKNOWN",
-    "MISSING_FACT"
+    "MISSING_FACT",
+    null
    ]
   },
   {
-   "name": "chhathi BV other stage",
-   "category": "terminal",
+   "name": "rule:WELL_DIGGING-003-P3C03:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:WELL_DIGGING-003-P3C03:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:WELL_DIGGING-003-P3C03:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:WELL_DIGGING-003-P3C05:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:WELL_DIGGING-003-P3C05:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:WELL_DIGGING-003-P3C05:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "chhathi BV records tagged narrative by PASS7B -> profile has no gating",
+   "category": "pass7b",
    "ok": true,
    "expected": [
     "NOT_STATED",
-    "NO_APPLICABLE_RULE"
+    "PROFILE_HAS_NO_GATING_CONDITION"
    ],
    "got": [
     "NOT_STATED",
-    "NO_APPLICABLE_RULE"
+    "PROFILE_HAS_NO_GATING_CONDITION"
+   ]
+  },
+  {
+   "name": "CHHATHI-003 tagged narrative_attestation_not_rule (PASS7B answers.3), non-deciding",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    [
+     "narrative_attestation_not_rule",
+     "NON_RESOLVING_EVIDENCE"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "narrative_attestation_not_rule",
+     "NON_RESOLVING_EVIDENCE"
+    ],
+    null
    ]
   },
   {
@@ -10917,6 +14445,19 @@
    ]
   },
   {
+   "name": "chhathi SK day missing -> UNKNOWN",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    "MISSING_FACT"
+   ],
+   "got": [
+    "UNKNOWN",
+    "MISSING_FACT"
+   ]
+  },
+  {
    "name": "chhathi SK day4 barely fail",
    "category": "endpoint",
    "ok": true,
@@ -10930,47 +14471,61 @@
    ]
   },
   {
-   "name": "chhathi BKS first yama vs pradosha (in-source, CHHATHI-019) -> VARIANT",
-   "category": "variant",
+   "name": "BKS window group dropped (PASS7B answers.2b)",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "VARIANT",
-    "VARIANT_OUTCOMES_DIFFER"
-   ],
-   "got": [
-    "VARIANT",
-    "VARIANT_OUTCOMES_DIFFER"
-   ]
-  },
-  {
-   "name": "chhathi BKS select CHHATHI-006 (first yama)",
-   "category": "variant_selection",
-   "ok": true,
-   "expected": [
-    "ALLOWED",
+    false,
     null
    ],
    "got": [
-    "ALLOWED",
-    "ALLOW_OR_REQUIREMENT_SATISFIED"
+    false,
+    null
    ]
   },
   {
-   "name": "chhathi BKS select CHHATHI-010 (pradosha)",
-   "category": "variant_selection",
+   "name": "CHHATHI-006/-010 retained, unranked, no shared group",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    [
+     false,
+     true,
+     true
+    ],
+    null
    ],
    "got": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    [
+     false,
+     true,
+     true
+    ],
+    null
    ]
   },
   {
-   "name": "chhathi BKS both windows declared satisfies either reading",
-   "category": "variant",
+   "name": "CHHATHI-006/-010 PASS7B pair support unresolved -> not deciding",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    [
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "chhathi BKS first yama only -> ALLOWED (pradosha record not deciding)",
+   "category": "pass7b",
    "ok": true,
    "expected": [
     "ALLOWED",
@@ -11164,42 +14719,16 @@
    ]
   },
   {
-   "name": "simanta VS month6 ok",
-   "category": "priority:simanta",
+   "name": "simanta VS all gating pair-support unresolved -> NOT_STATED",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "ALLOWED",
-    null
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
    ],
    "got": [
-    "ALLOWED",
-    "ALLOW_OR_REQUIREMENT_SATISFIED"
-   ]
-  },
-  {
-   "name": "simanta VS natal star -> QUALIFIED",
-   "category": "priority:simanta",
-   "ok": true,
-   "expected": [
-    "QUALIFIED",
-    "QUALIFIED_MATCHED"
-   ],
-   "got": [
-    "QUALIFIED",
-    "QUALIFIED_MATCHED"
-   ]
-  },
-  {
-   "name": "simanta VS month5 fail",
-   "category": "priority:simanta",
-   "ok": true,
-   "expected": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
-   ],
-   "got": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
    ]
   },
   {
@@ -11307,67 +14836,34 @@
    ]
   },
   {
-   "name": "gp new Raman: P4-EDGE-007 cancels P4C01",
-   "category": "precedence_within_source",
+   "name": "gp new Raman: all records PASS7B-unresolved -> NOT_STATED",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "CANCELLED",
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
+   ],
+   "got": [
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
+   ]
+  },
+  {
+   "name": "P4-EDGE-007 guard and target not deciding after PASS7B",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    [
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B"
+    ],
     null
    ],
    "got": [
-    "CANCELLED",
-    null
-   ]
-  },
-  {
-   "name": "gp new Raman uncertified non-forbid -> UNKNOWN",
-   "category": "terminal",
-   "ok": true,
-   "expected": [
-    "UNKNOWN",
-    "PROFILE_NOT_CERTIFIED"
-   ],
-   "got": [
-    "UNKNOWN",
-    "PROFILE_NOT_CERTIFIED"
-   ]
-  },
-  {
-   "name": "gp new Raman navamsha flag off -> FORBIDDEN",
-   "category": "flag",
-   "ok": true,
-   "expected": [
-    "FORBIDDEN",
-    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
-   ],
-   "got": [
-    "FORBIDDEN",
-    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
-   ]
-  },
-  {
-   "name": "gp new Raman WITHOUT_CANCELLATIONS -> FORBIDDEN",
-   "category": "flag",
-   "ok": true,
-   "expected": [
-    "FORBIDDEN",
-    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
-   ],
-   "got": [
-    "FORBIDDEN",
-    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
-   ]
-  },
-  {
-   "name": "gp new Raman navamsha missing -> guard unknown",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
+    [
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+     "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B"
+    ],
     null
    ]
   },
@@ -11437,33 +14933,20 @@
    ]
   },
   {
-   "name": "gp new Drik adhika masa forbidden",
-   "category": "priority:griha",
-   "ok": true,
-   "expected": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
-   ],
-   "got": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
-   ]
-  },
-  {
-   "name": "gp new Drik clear -> silent",
-   "category": "priority:griha",
+   "name": "gp new Drik: PASS7B tags make profile non-resolving",
+   "category": "pass7b",
    "ok": true,
    "expected": [
     "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
+    "PROFILE_HAS_NO_GATING_CONDITION"
    ],
    "got": [
     "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
+    "PROFILE_HAS_NO_GATING_CONDITION"
    ]
   },
   {
-   "name": "gp new Drik excluded by modern flag",
+   "name": "gp new Drik excluded by modern flag (default FALSE, J decision 5)",
    "category": "flag",
    "ok": true,
    "expected": [
@@ -11658,68 +15141,298 @@
    ]
   },
   {
-   "name": "vivah MM P7-C09 unresolved -> VARIANT",
-   "category": "variant",
+   "name": "P7-EDGE-001 guard has no praudha / parent_died conjunct",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "VARIANT",
-    "VARIANT_OUTCOMES_DIFFER"
-   ],
-   "got": [
-    "VARIANT",
-    "VARIANT_OUTCOMES_DIFFER"
-   ]
-  },
-  {
-   "name": "vivah MM EDGE:P7-EDGE-001 praudha+parent died -> ALLOWED",
-   "category": "precedence_within_source",
-   "ok": true,
-   "expected": [
-    "ALLOWED",
+    [
+     "circumstance.cow_gift_performed",
+     "circumstance.death_in_either_family_after_vagdana",
+     "circumstance.shanti_performed",
+     "circumstance.vagdana_redone"
+    ],
     null
    ],
    "got": [
-    "ALLOWED",
-    "ALLOW_OR_REQUIREMENT_SATISFIED"
+    [
+     "circumstance.cow_gift_performed",
+     "circumstance.death_in_either_family_after_vagdana",
+     "circumstance.shanti_performed",
+     "circumstance.vagdana_redone"
+    ],
+    null
    ]
   },
   {
-   "name": "vivah MM EDGE:P7-EDGE-001 not praudha -> FORBIDDEN",
-   "category": "precedence_within_source",
+   "name": "P7-EDGE-001 guard all stated conjuncts TRUE -> UNKNOWN (masam antarat NOT_STATED)",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
+    null,
+    null
    ],
    "got": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
+    null,
+    null
    ]
   },
   {
-   "name": "vivah MM EDGE option, praudha unknown -> UNKNOWN",
+   "name": "P7-EDGE-001 not certifiable (NOT_STATED conjunct)",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    [
+     false,
+     true
+    ],
+    null
+   ],
+   "got": [
+    [
+     false,
+     true
+    ],
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.death_in_either_family_after_vagdana FALSE -> guard FALSE",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.death_in_either_family_after_vagdana missing -> guard UNKNOWN",
    "category": "missing",
    "ok": true,
    "expected": [
-    "UNKNOWN",
-    "MISSING_FACT"
+    null,
+    null
    ],
    "got": [
-    "UNKNOWN",
-    "MISSING_FACT"
+    null,
+    null
    ]
   },
   {
-   "name": "vivah MM select VIVAH-186 -> FORBIDDEN",
+   "name": "P7-EDGE-001 conjunct circumstance.death_in_either_family_after_vagdana TRUE (others TRUE) -> guard UNKNOWN",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.shanti_performed FALSE -> guard FALSE",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.shanti_performed missing -> guard UNKNOWN",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.shanti_performed TRUE (others TRUE) -> guard UNKNOWN",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.cow_gift_performed FALSE -> guard FALSE",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.cow_gift_performed missing -> guard UNKNOWN",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.cow_gift_performed TRUE (others TRUE) -> guard UNKNOWN",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.vagdana_redone FALSE -> guard FALSE",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.vagdana_redone missing -> guard UNKNOWN",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "P7-EDGE-001 conjunct circumstance.vagdana_redone TRUE (others TRUE) -> guard UNKNOWN",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "vivah MM EDGE option all conjuncts -> VIVAH-186 MISSING_FACT (cancellation unknown)",
+   "category": "precedence_within_source",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "vivah MM EDGE option, shanti not done -> VIVAH-186 stands",
+   "category": "precedence_within_source",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "vivah MM EDGE option, praudha FALSE irrelevant -> still MISSING_FACT",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "vivah MM uncertified profile, EDGE option not all-FORBIDDEN -> UNKNOWN",
+   "category": "terminal",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "vivah MM select VIVAH-186 -> FORBIDDEN in uncertified profile",
    "category": "variant_selection",
    "ok": true,
    "expected": [
     "FORBIDDEN",
-    "FORBID_MATCHED"
+    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
    ],
    "got": [
     "FORBIDDEN",
-    "FORBID_MATCHED"
+    "FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE"
+   ]
+  },
+  {
+   "name": "VIVAH-187 PARTIAL (MONTH_INTERVAL_NOT_STATED)",
+   "category": "pass7b",
+   "ok": true,
+   "expected": [
+    [
+     "PARTIAL",
+     "MONTH_INTERVAL_NOT_STATED"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "PARTIAL",
+     "MONTH_INTERVAL_NOT_STATED"
+    ],
+    null
    ]
   },
   {
@@ -11858,11 +15571,11 @@
    "ok": true,
    "expected": [
     "RECORD_STATUS",
-    "GATING_CONDITION/NON_EXECUTABLE/AMBIGUOUS_TERM"
+    "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B/NON_EXECUTABLE/AMBIGUOUS_TERM"
    ],
    "got": [
     "RECORD_STATUS",
-    "GATING_CONDITION/NON_EXECUTABLE/AMBIGUOUS_TERM"
+    "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B/NON_EXECUTABLE/AMBIGUOUS_TERM"
    ]
   },
   {
@@ -11970,55 +15683,68 @@
    ]
   },
   {
-   "name": "travel Raman chora panchaka",
-   "category": "priority:travel",
+   "name": "travel Raman: all records PASS7B-unresolved -> NOT_STATED",
+   "category": "pass7b",
    "ok": true,
    "expected": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
    ],
    "got": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
    ]
   },
   {
-   "name": "travel Raman short journey + favourable tara cancels",
+   "name": "travel MG1885 king village-to-village: P4-EDGE-025 cancels TRAVEL-020",
    "category": "precedence_within_source",
    "ok": true,
    "expected": [
     "CANCELLED",
+    null
+   ],
+   "got": [
+    "CANCELLED",
+    null
+   ]
+  },
+  {
+   "name": "travel MG1885 guard false: TRAVEL-020 stands",
+   "category": "precedence_within_source",
+   "ok": true,
+   "expected": [
+    "FORBID_MATCHED",
+    null
+   ],
+   "got": [
+    "FORBID_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "travel MG1885 guard missing: TRAVEL-020 unknown",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "SYNTHETIC certified copy of MG1885 travel: only rule cancelled -> CANCELLED",
+   "category": "synthetic_terminal",
+   "ok": true,
+   "expected": [
+    "CANCELLED",
     "PROHIBITION_CANCELLED_IN_SOURCE"
    ],
    "got": [
     "CANCELLED",
     "PROHIBITION_CANCELLED_IN_SOURCE"
-   ]
-  },
-  {
-   "name": "travel Raman exemption flag off",
-   "category": "flag",
-   "ok": true,
-   "expected": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
-   ],
-   "got": [
-    "FORBIDDEN",
-    "FORBID_MATCHED"
-   ]
-  },
-  {
-   "name": "travel Raman remainder 0 (valid, silent)",
-   "category": "zero",
-   "ok": true,
-   "expected": [
-    "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
-   ],
-   "got": [
-    "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
    ]
   },
   {
@@ -12092,11 +15818,11 @@
    "ok": true,
    "expected": [
     "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
+    "NO_APPLICABLE_RULE"
    ],
    "got": [
     "NOT_STATED",
-    "ALL_APPLICABLE_RULES_SILENT"
+    "NO_APPLICABLE_RULE"
    ]
   },
   {
@@ -12269,7 +15995,7 @@
    ]
   },
   {
-   "name": "activity single voter agrees",
+   "name": "activity single voter agrees (Vishwakosh, switch on)",
    "category": "terminal",
    "ok": true,
    "expected": [
@@ -12282,7 +16008,7 @@
    ]
   },
   {
-   "name": "activity voters silent",
+   "name": "activity voters silent (Drik, switch on)",
    "category": "terminal",
    "ok": true,
    "expected": [
@@ -12295,7 +16021,7 @@
    ]
   },
   {
-   "name": "activity missing fact in voter",
+   "name": "activity missing fact in voter (Drik, switch on)",
    "category": "missing",
    "ok": true,
    "expected": [
@@ -12331,6 +16057,19 @@
    "got": [
     "UNKNOWN",
     "ACTIVITY_NO_CERTIFIED_PROFILE"
+   ]
+  },
+  {
+   "name": "SYNTHETIC certified copy of Apastamba vivah: VIVAH-101 qualified",
+   "category": "synthetic_terminal",
+   "ok": true,
+   "expected": [
+    "QUALIFIED",
+    "QUALIFIED_MATCHED"
+   ],
+   "got": [
+    "QUALIFIED",
+    "QUALIFIED_MATCHED"
    ]
   },
   {
@@ -12489,6 +16228,123 @@
    ],
    "got": [
     true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects UNKNOWN_RECORD",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects ALREADY_TAGGED_IN_FROZEN_CORPUS",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects VALUE_NOT_IN_VOCABULARY",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects EVIDENCE_MISSING",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects MALFORMED_TAG",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects tagged-and-unresolved",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader empty tag set valid",
+   "category": "empty_set",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader rejects malformed file",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    "MALFORMED_TAG_FILE",
+    null
+   ],
+   "got": [
+    "MALFORMED_TAG_FILE",
+    null
+   ]
+  },
+  {
+   "name": "effective support: untagged with no entry -> UNTAGGED",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    "UNTAGGED",
+    null
+   ],
+   "got": [
+    "UNTAGGED",
     null
    ]
   }

@@ -1,0 +1,405 @@
+{
+ "chhathi_activity_day6": {
+  "status": "ALLOWED",
+  "valid": true,
+  "computed_value": [
+   "ALLOWED"
+  ],
+  "reason": "ACTIVITY_VOTING_PROFILES_AGREE",
+  "rejected_candidates": [],
+  "profiles": [
+   {
+    "status": "ALLOWED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
+    "certificate": "COMPLETE",
+    "variant_outcomes": [],
+    "rule_outcomes": [
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-018",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Baudhayaniya Brahmakarmasamuccaya Samskarakanda21 opening/procedure",
+      "grade": null
+     }
+    ],
+    "unevaluated_gating_record_ids": [],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Brahma Purana::single::root",
+    "certificate": "NO_RESOLVING_EVIDENCE"
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Brahmavaivartapurana::single::root",
+    "certificate": "NO_GATING_CONDITION"
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Devibhagavatapurana::single::root",
+    "certificate": "NO_RESOLVING_EVIDENCE"
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_EXCLUDED_BY_FLAG",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Drik::single::root",
+    "certificate": "COMPLETE"
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_EXCLUDED_BY_FLAG",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
+    "certificate": "COMPLETE"
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Markandeya Purana::single::root",
+    "certificate": "NO_RESOLVING_EVIDENCE"
+   },
+   {
+    "status": "ALLOWED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
+    "certificate": "COMPLETE",
+    "variant_outcomes": [],
+    "rule_outcomes": [
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-013",
+      "effect": "REQUIRE",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Muhurta Ganapati 14.42",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-014",
+      "effect": "REQUIRE",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Muhurta Ganapati 14.42",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-015",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Muhurta Ganapati 14.42",
+      "grade": null
+     }
+    ],
+    "unevaluated_gating_record_ids": [],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root",
+    "certificate": "NO_RESOLVING_EVIDENCE"
+   },
+   {
+    "status": "UNKNOWN",
+    "valid": true,
+    "computed_value": [
+     "NOT_STATED"
+    ],
+    "reason": "PROFILE_NOT_CERTIFIED",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
+    "certificate": "PARTIAL",
+    "variant_outcomes": [],
+    "rule_outcomes": [
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-039",
+      "effect": "ALLOW",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+      "effect": "ALLOW",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-044",
+      "effect": "REQUIRE",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-046",
+      "effect": "REQUIRE",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-047",
+      "effect": "REQUIRE",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)",
+      "grade": null
+     }
+    ],
+    "unevaluated_gating_record_ids": [
+     "CHHATHI_SHASHTHI_PUJA-041"
+    ],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "ALLOWED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
+    "certificate": "COMPLETE",
+    "variant_outcomes": [
+     {
+      "selection": {
+       "P7A-ALT-CHHATHI-021": "FIVE_AND_SIX"
+      },
+      "status": "ALLOWED",
+      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+      "rejected": [],
+      "applied_edges": []
+     },
+     {
+      "selection": {
+       "P7A-ALT-CHHATHI-021": "SIX_ONLY"
+      },
+      "status": "ALLOWED",
+      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+      "rejected": [],
+      "applied_edges": []
+     }
+    ],
+    "rule_outcomes": null,
+    "unevaluated_gating_record_ids": [],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "ALLOWED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root",
+    "certificate": "COMPLETE",
+    "variant_outcomes": [],
+    "rule_outcomes": [
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-049",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Kaustubha (Anantadeva) pdf 144 (f.61)",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-050",
+      "effect": "ALLOW",
+      "outcome": "NOT_APPLICABLE",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Samskara Kaustubha (Anantadeva) pdf 144 (f.61)",
+      "grade": null
+     }
+    ],
+    "unevaluated_gating_record_ids": [],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "NOT_STATED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "PROFILE_HAS_NO_GATING_CONDITION",
+    "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Vishnu Purana::single::root",
+    "certificate": "NO_RESOLVING_EVIDENCE"
+   }
+  ],
+  "voting_profile_ids": [
+   "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
+   "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
+   "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
+   "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root"
+  ],
+  "activity_id": "chhathi_shashthi_puja"
+ },
+ "travel_mg_disha_shool_with_remedy": {
+  "status": "UNKNOWN",
+  "valid": true,
+  "computed_value": [
+   "ALLOWED"
+  ],
+  "reason": "PROFILE_NOT_CERTIFIED",
+  "rejected_candidates": [],
+  "profile_id": "travel::Muhurta Ganapati::1885_naval_kishore_scan::root",
+  "certificate": "PARTIAL",
+  "variant_outcomes": [],
+  "rule_outcomes": [
+   {
+    "record_id": "TRAVEL-015",
+    "effect": "RECOMMEND",
+    "outcome": "ALLOW_MATCHED",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 4.28",
+    "grade": null
+   },
+   {
+    "record_id": "TRAVEL-020",
+    "effect": "FORBID",
+    "outcome": "CANCELLED",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.35–36",
+    "grade": null,
+    "cancelled_by": "P4-EDGE-023"
+   },
+   {
+    "record_id": "TRAVEL-021",
+    "effect": "FORBID",
+    "outcome": "NOT_APPLICABLE",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.35–36",
+    "grade": null
+   },
+   {
+    "record_id": "TRAVEL-022",
+    "effect": "FORBID",
+    "outcome": "NOT_APPLICABLE",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.35–36",
+    "grade": null
+   },
+   {
+    "record_id": "TRAVEL-023",
+    "effect": "FORBID",
+    "outcome": "NOT_APPLICABLE",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.35–36",
+    "grade": null
+   },
+   {
+    "record_id": "TRAVEL-024",
+    "effect": "CANCEL_GUARD",
+    "outcome": "GUARD_TRUE",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.38–39",
+    "grade": null
+   },
+   {
+    "record_id": "TRAVEL-028",
+    "effect": "CANCEL_GUARD",
+    "outcome": "GUARD_FALSE",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Ganapati 20.208–209",
+    "grade": null
+   }
+  ],
+  "unevaluated_gating_record_ids": [
+   "TRAVEL-025",
+   "TRAVEL-026",
+   "TRAVEL-027"
+  ],
+  "disabled_by_selection": []
+ },
+ "vivah_mm_variant": {
+  "status": "UNKNOWN",
+  "valid": true,
+  "computed_value": [
+   "UNKNOWN"
+  ],
+  "reason": "PROFILE_NOT_CERTIFIED",
+  "rejected_candidates": [],
+  "profile_id": "vivah::Muhurta Martanda (Narayana)::single::commentary",
+  "certificate": "PARTIAL",
+  "variant_outcomes": [],
+  "rule_outcomes": [
+   {
+    "record_id": "VIVAH-186",
+    "effect": "FORBID",
+    "outcome": "MISSING_FACT",
+    "alternative": null,
+    "missing_fields": [
+     "cancellation guard of P7-EDGE-001"
+    ],
+    "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)",
+    "grade": null
+   },
+   {
+    "record_id": "VIVAH-189",
+    "effect": "ALLOW",
+    "outcome": "ALLOW_NOT_MATCHED",
+    "alternative": null,
+    "missing_fields": [],
+    "citation": "Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)",
+    "grade": null
+   }
+  ],
+  "unevaluated_gating_record_ids": [
+   "VIVAH-187"
+  ],
+  "disabled_by_selection": []
+ }
+}

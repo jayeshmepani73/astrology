@@ -1,0 +1,74 @@
+{
+ "kind": "backup_manifest",
+ "created_local": "2026-11-12 Asia/Calcutta",
+ "source": "architecture/",
+ "excluded_trees_hash_referenced": {
+  "frozen_pass7": {
+   "not_copied": true,
+   "file_count": 1998,
+   "manifests_sha256": {
+    "frozen_pass7/FROZEN_MANIFEST.json": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e"
+   }
+  },
+  "frozen_pass7b": {
+   "not_copied": true,
+   "file_count": 4,
+   "manifests_sha256": {
+    "frozen_pass7b/FROZEN_PASS7B_MANIFEST.json": "524af07754536174751a7eda6c1346e7c82c49783532e6e016648f2d42859db8"
+   }
+  }
+ },
+ "copied_files": 50,
+ "files": {
+  "CRITERIA_AUDIT.json": "498d9f6b6bda857d3308d32c0e15359e17c4d96e8adf69362253897e61f808a8",
+  "CRITERIA_AUDIT.md": "47f33fab21f57f9491077d6de6bdd2098b57fa44620512dca8759ada20f9f12c",
+  "ENVIRONMENT.md": "5989bd4b1d18496b4fda857ab0cbb6703c8cfe98ef4029f631118903aeb985ff",
+  "EVALUATION_SPEC.md": "9e3533124c0436fb72e82ecd3ca5a2d14f81ec793eaecf52738d8f08d8dddef6",
+  "PASS2_ARCHITECTURE_CHANGELOG.md": "f7a6d3258fd95b2fd00d5dd579c02e1aaa84e6aa92d9c9a34fade8d417cb3c08",
+  "PASS3_ARCHITECTURE_CHANGELOG.md": "0522589ca601f2fd2f120781547916aa0d708ac671bb40ad4a3c7d4846f16243",
+  "PASS4_ARCHITECTURE_CHANGELOG.md": "c40e0dbb4b4d3eb46e5ccd8f35d427a7039daa80d4455f1de01f4442aa0cd85f",
+  "PRIORITY_BLOCKERS.json": "dbd33f51114ee04f996a79af80fd3d06c3b7a74159a7e28efec79437a3d30c32",
+  "PRIORITY_BLOCKERS.md": "350e233d9d1f9589d21fd00449fe4e9dd10e943683a5faab2d9d3c745fbb6a7b",
+  "PRIORITY_COVERAGE.md": "9c446fac067262ed46c0c99e7feaf0afd7d089885f0bd8978c1b43c36c66f98b",
+  "SPEC.md": "b7b0bad02b3ef2ffcb8cac8590a49035e2275d163ca35d40a9ea6c04c839f4fa",
+  "TEST_REPORT.md": "f43c9c0bd5f4b7ede57e15a279c4002c5402dae6ee9634c9102c026bb743fb1a",
+  "build_scripts/build.py": "f1d3310148d1ce39e5d9a6c8c834555268ae5fe392612d74de752cdb2e7ed015",
+  "build_scripts/build2.py": "98857e0a0355dff53cb065bf851ba69edcb8050222715e92143520987eb3bee1",
+  "build_scripts/common.py": "77f3207c49d9df79eb0dcd06800049831889a9023e84668a723ceb36ae92b7fb",
+  "build_scripts/docs.py": "1fc11cecfc1f31ae0dc7ac2b9cf543cd2afd0548f225a84892f7bc2a308a0455",
+  "build_scripts/formalize.py": "33325816e5287494c4b7bcf0316c2eaf094114d7c8fc52847ada2a631579d5d0",
+  "build_scripts/models.py": "371ae8cf7bd444171d8433723afd83f30fd65eee2548b99a7c06bd059c2cfa65",
+  "build_scripts/models_4b.py": "a090e05bc567de90cdcb72208fc5d2364d5185b637870baadcee05707833813d",
+  "build_scripts/p3_models.json": "071af93dfbcce40933305e4445bfbff521145d8dd0907be0ecb0aecfa2e8b79f",
+  "build_scripts/pair_tags.py": "5a6041a414d80a7185b8e4703716d45fcc953629e376356507c5fcfb45d382a1",
+  "build_scripts/schema_build.py": "2d16a800ee218225fb63e3509715534a8aa23952cee06fa8f3338e37b7f4cd7d",
+  "build_scripts/show.py": "9e0c25657f11c43258c1ffd6dac87faaccc75710561c54fe7cea2c736b694c22",
+  "config.json": "66309991f8acb878c129530f9c709a42d3c80ddeeddbf5eebdc729bf8050d393",
+  "coverage.json": "9d20693379591aae914a7daa5237f649b4f698458cc0c9192d827911a44ce4be",
+  "criteria_audit.json": "498d9f6b6bda857d3308d32c0e15359e17c4d96e8adf69362253897e61f808a8",
+  "evaluation_spec.json": "d467ce2c01dc60975a9c4d6a90ace1b0e4a59271d68dd8de344bff00447f01a4",
+  "example_output.json": "3ed87b2494e4b763189192916318d8ba5292f679227d2978cbf41fb85e8ae7bd",
+  "input_fields.json": "c9aaa1ba8c22a77c30cf58ea72bd9619755b16b7afe7d427268249974c43f605",
+  "manifest.json": "80a30de6aad7a4afaed1bf889f5ef53f90c2bbd0d496ea58d4df74737d7d1fb0",
+  "normalized_corpus.json": "12c1a9127db2ba7b9666481d178306df9953bf8c534dfe234426ef82ab26e012",
+  "pair_support_tags.json": "a6c888f86c04e12722710b0822a312c62e4261cfdfc7a5130e185f285b7f36b4",
+  "precedence.json": "e1d722573004ce39b6e34d4f349c5412d948681d1a2d122b50c334d0e72c8166",
+  "profiles.json": "ce943086110ce5e11811ec2276537fe9934b014c22a3c1ed1ed268892c6bb354",
+  "requirements.txt": "5bf6d53930534ae6cbfe3242813b04d60c69599efe0b8bd7b8168ed6330615f0",
+  "schema.json": "e78a90174cdd4332e984eada920f9e956658bbf1f3ecd3784e21e0b0c6b0688f",
+  "superseded_pass3_artifacts/DECISION_TABLE.md": "6150160877a94e529781712fb3c3690d85352cd0c6983c1cb5be66594df6c538",
+  "superseded_pass3_artifacts/RULE_APPENDIX.md": "5fae110a943a3b6a7bdb4a3a0111b772129dc8a5ac9d9ee247c66273fdee9fec",
+  "superseded_pass3_artifacts/decision_table.json": "3ce382fc55b19824f7394bf0eb0217c0a3673d672e2a9f7f6db7b6c198da5446",
+  "superseded_pass3_artifacts/direction_diagnostics.json": "b6d5264ff0b149ca28103ab69b08a585159d9f94f94e3e09055879fab1c72cc2",
+  "superseded_pass3_artifacts/edition_registry.json": "182e82fba2e5a308bfdc8671637797f80f197da65ef2e2e4c66bdc9619460b12",
+  "superseded_pass3_artifacts/example_input.json": "560deab1a2df8728158c080c34fbc076d01ed91407a74083607c70faee195969",
+  "superseded_pass3_artifacts/fixtures.json": "13da00a43f51fe59108183c4a13786b240bde8b4d873b53fa7279f2ef3370de5",
+  "superseded_pass3_artifacts/observed_source_changes.json": "e5aec0a28b9b661ea0efc26101c0f3fae512d44905a8c43964cdf84652ab90fc",
+  "superseded_pass3_artifacts/pass2_inspection.txt": "5254126d82f80719cafc5b8a12cb27ca5b0b017d03c18e67f29db33291edb225",
+  "superseded_pass3_artifacts/pass3_priority_inspection.txt": "aec3760b6725b2523b98362c3c0fcdb38b9a276be9dbb984feb8f2ecdc39d0e0",
+  "superseded_pass3_artifacts/window_profiles.json": "886e954645e8593cfa0f09c622258ddccd072cd2fa45b78e31548b00041e2207",
+  "validate.py": "f8ea97911180966a57c0bd117e446d56273099144169488183b945f10ce8de1b",
+  "validation_report.json": "efab5537ac68e284ff98936543b34948b2f30b7fcbff086381bcf0c54f3caa89",
+  "variants.json": "c1f98a2932591e39eb3afb92d523982384279eed5f2fb181859c60e4931e4a1b"
+ }
+}
