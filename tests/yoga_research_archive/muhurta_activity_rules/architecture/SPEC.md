@@ -16,7 +16,7 @@
 | 1 | Exclude records with rule_architect_exclusion=true; keep them as provenance and count them. | 8 records excluded (SAGAI_VAGDANA-021, VIVAH-152, SIMANTONNAYANA-077, GRIHA_PRAVESH_NEW-063, GRIHA_PRAVESH_OLD-010, VEHICLE_PURCHASE-003, VEHICLE_PURCHASE-003-P3C01, CONTRACTS-002); VEHICLE_PURCHASE-003 is also a source bundle (overlap 1). Ledger PROVENANCE_ARCHITECT_EXCLUDED; never evaluated; config may not disable/enable them. |
 | 2 | Modern factors are computed only with text_tied_to_activity_retain; otherwise modern_factor_out_of_scope, distinct from NOT_STATED and unknown. | 12 retain-tagged records in files (11 active; DEBT_REPAYMENT-002 is a bundle). Retained records stay GATING; only VIVAH-007 (abhijit) is executable — the others lack an in-text definition and are NON_EXECUTABLE. Non-retained modern-factor records get role MODERN_FACTOR_OUT_OF_SCOPE; coverage status modern_factor_out_of_scope. |
 | 3 | The 9 hora-filed records become time_of_day; in VIVAH-076/129 hora = D2 varga; SAMAVARTANA-003 and -003-P3C01 stay ambiguous. | 12 records are filed factor=hora: the 9 reinterpreted (GARBHADHANA-002-P3C03, GARBHADHANA-004-P3C05, NAMKARANA-002-P3C10, UPANAYANA-002-P3C03, UPANAYANA-003-P3C03, TRAVEL-005-P3C01/02/03, ROYAL_CORONATION-001-P3C07) + SAMAVARTANA-003 (bundle) + SAMAVARTANA-003-P3C01 (AMBIGUOUS_TERM, non-executable) + CONTRACTS-002 (excluded). VIVAH-076 is filed lagna and VIVAH-129 apavada (not hora); both tagged D2_VARGA_DIVISION_NOT_PLANETARY_HORA, NOT_FORMALIZED. |
-| 4 | Use source_activity_pair_support; general, cross-reference and narrative records never resolve an activity condition. | After PASS4B/PASS7B: 146 active NON_RESOLVING_EVIDENCE; 699 formerly untagged active records: 116 tagged by PASS7B (applied via pair_support_tags.json), 583 PASS7B-unresolved → NOT_DECIDING (latent gating 559) — see 0.2b and discrepancies. |
+| 4 | Use source_activity_pair_support; general, cross-reference and narrative records never resolve an activity condition. | After PASS4B/PASS7B: 215 active NON_RESOLVING_EVIDENCE; 699 formerly untagged active records: 116 tagged by PASS7B (applied via pair_support_tags.json), 583 PASS7B-unresolved → NOT_DECIDING (latent gating 19) — see 0.2b and discrepancies. |
 | 5 | Keep DNI flags on SAGAI_VAGDANA-041 and SIMANTONNAYANA-092; use SIMANTONNAYANA-151. | Exactly these two records carry do_not_implement; both NON_EXECUTABLE/DO_NOT_IMPLEMENT and never evaluated. SIMANTONNAYANA-151 (Hemadri quoting Vishnu: 6th or 8th month) is EXECUTABLE. |
 | 6 | Griha pravesh apurva, sapurva, dvandva and jirna stay separate; P7-C01 becomes selectable variants. | Files hold 3 activities (griha_pravesh_new = apurva, griha_pravesh_after_travel = sapurva, griha_pravesh_old = old house incl. dvandva/jirna/dvyatmaka terms). They are never merged; dvandva vs jirna separation inside griha_pravesh_old is available only via the P7-C01 options (record/source-term level). |
 | 7 | All P6-C01..09 and P7-C01..10 kept verbatim as selectable variants; precedence only within the stating source; no cross-source precedence. | 19 groups carried with verbatim title/note/record list (validator check variant_verbatim:*). Edges apply only SAME_SOURCE (work+edition+layer); P4-EDGE-013 (cross-source) and P4-EDGE-006 (cross-edition) are recorded but never applied. |
@@ -37,7 +37,7 @@
 9. PASS7B answers.2c: P7-EDGE-001 as encoded in frozen precedence_pass7.json has winner VIVAH-188 only; VIVAH-187 is not a winner/guard term. The runtime guard is now the VIVAH-187 conjunction (guard_source_record VIVAH-187); the raw edge object is kept verbatim.
 10. Modern switch (J decision 5): the corpus types Muhurtha (B.V.Raman) as text_type modern_compilation (140 records), so the default-FALSE switch excludes Raman as well as Drik, Saam TV, Gujarati Vishwakosh and Shri BhumaNiketan. J named only Drik/Saam TV/Vishwakosh; files followed (J-10). After PASS7B most Raman records are pair-support unresolved anyway.
 11. CHHATHI_SHASHTHI_PUJA-021: PASS7B answers.2a quotes the full line ending पूर्वरात्रे, which the record quote omits; पूर्वरात्रे is already its own same-source record CHHATHI_SHASHTHI_PUJA-022 (REQUIRE purvaratra segment, extent NOT_STATED).
-12. PASS7_REPORT states full_activity_certificates 0; that is the old whole-activity rule. Under the per-source rule there are 34 COMPLETE profiles (after PASS4B/PASS7B), while  still 0 activities have every gating profile complete.
+12. PASS7_REPORT states full_activity_certificates 0; that is the old whole-activity rule. Under the per-source rule there are 39 COMPLETE profiles (after PASS4B/PASS7B), while  still 0 activities have every gating profile complete.
 13. Legacy edge EX-RAMAN-NEWENTRY-NAVAMSHA retired: pass4 split GRIHA_PRAVESH_NEW-007-C03 and P4-EDGE-007 now carries that exception (flag apply_newentry_navamsha_exception).
 14. GRIHA_PRAVESH_NEW-030/031/032 carried pass3 models, but their text says the entry type is unspecified; overridden to SUBTYPE_UNBOUND_EVIDENCE (not applied to apurva).
 15. TRAVEL-008 has source status W; its pass3 model is kept as PARTIAL (not certifying).
@@ -59,22 +59,68 @@
 ### 0.2c PASS4B formalization judgment calls for J to confirm
 
 - **J-1**: A bare list of values with no polarity word (e.g. "Vara-varana: dhruva stars, ...", "Rohini, the Uttaras, Mula ...") is read as ALLOW (permission when matched, silent otherwise), never REQUIRE. Positive evaluative words (auspicious/praised/recommended/prescribed) also -> ALLOW. Only explicit "only" -> REQUIRE.
+- **J-10**: CONFIRMED by J (relayed by J, PASS4C): Muhurtha (B.V. Raman) is a modern compilation, excluded by default behind include_modern_and_documentary_profiles.
+- **J-11**: NEW (PASS4C, for J): tithi classes nanda/bhadra/jaya/rikta/purna are cyclic over paksha ordinals 1..15 (nanda {1,6,11}, rikta {4,9,14} ...). Stated explicitly in NP 1.56.136 (त्रिरावृत्त्या क्रमात्); other witnesses list first-cycle names or the full ordinals.
+- **J-12**: NEW (PASS4C, for J): decoding of deity/abbreviated nakshatra names in definition quotes (e.g. मित्र=Anuradha, अज/अजपाद=Purva Bhadrapada, अहिर्बुध्न्य=Uttara Bhadrapada, हरि=Shravana) and of OCR-garbled tokens in the frozen scans; each decoding is listed per definition in definitions.json (members + quote).
+- **J-13**: NEW (PASS4C, for J): Abhijit in the MC kshipra list (MC 2.2-8) is carried as a NOT_STATED member (no span defined), so MC kshipra predicates are PARTIAL (DEFINITION_MEMBER_NOT_STATED); other kshipra definitions omit Abhijit → recorded conflict.
+- **J-14**: NEW (PASS4C, for J): Narada Samhita 6.33-34 class labels (chara/mridu/ugra) aligned to their star lists using the NP 1.56 structure and the clean parallel witness in the Vasishtha volume; NP chara/ugra stay READING_UNCERTAIN (not used).
+- **J-15**: NEW (PASS4C/PASS7C step, for J): after PASS7C tagged CHHATHI_SHASHTHI_PUJA-006 (first yama of night) and -010 (pradosha, Samskararatnamala quoted in BKS) direct_activity, both REQUIREs of the BKS profile apply conjunctively (the declared time must lie in both named segments). PASS7B answers.2b says no quote joins them; reading them as alternatives would need a stated "or". Before PASS7C first-yama-only was ALLOWED; now FORBIDDEN (REQUIREMENT_UNMET).
 - **J-2**: "three Uttaras"/"the Uttaras" and "three Purvas"/"Purvas" are read literally as the three Uttara/Purva nakshatras (as in the pass-7 hand models SAGAI-006..008, VIVAH-100); this upgrades pass-3 PARTIAL models GRIHA_PRAVESH_NEW-016 and GRIHA_PRAVESH_OLD-006 that left them unexpanded.
 - **J-3**: Applicability stage for new models whose text does not name a stage: inherit the single stage already used by every existing model of the same profile (or the activity stage named by the text, e.g. "new house"); otherwise no stage restriction.
-- **J-4**: Muhurta Chintamani star classes (dhruva, mridu, chara, ugra, mishra, tikshna) are expanded only for Muhurta Chintamani ROOT records, from the frozen same-source binding star_class_bindings_pass4.json (MC 2.2-8). "kshipra" is not used by the formalizer (binding includes Abhijit, which is not a 27-nakshatra name in nakshatra.name).
+- **J-4**: Muhurta Chintamani star classes (dhruva, mridu, chara, ugra, mishra, tikshna) are expanded only for Muhurta Chintamani ROOT records, from the frozen same-source binding star_class_bindings_pass4.json (MC 2.2-8). "kshipra" is not used by the formalizer (binding includes Abhijit, which is not a 27-nakshatra name in nakshatra.name). PASS4C: kept for MC root as same_text; class terms in other works now resolve only through build_scripts/definitions.py under J's PASS4C instruction (a) (same text first, then cited cross_source classical definition; modern never defines).
 - **J-5**: Leading authority attributions "X:", "X (quoted):", "Quoted X:" are stripped and the clause is attributed to the record source profile (as pass-3 did); any other prefix (stage/purpose such as "Enemy peace treaty:", "For that royal-service stage:") blocks auto-formalization.
 - **J-6**: Auto-formalized negative lists use FORBID; the record must contain no hedge/qualifier tokens (reading, Interp., ?, unless, except, middling, translation, time-of-day words, etc.) anywhere in its interpretation.
-- **J-7**: CHHATHI_SHASHTHI_PUJA-021 (PASS7B answers.2a): two within-source options (a) 5th and 6th days, (b) 6th only; no single required day. Each option is a day prescription inside its own option of P7A-ALT-CHHATHI-021. पूर्वरात्रे (early night) is carried by the separate same-source record CHHATHI_SHASHTHI_PUJA-022 (caller-declared purvaratra segment, extent NOT_STATED); whether पूर्वरात्रे governs option (a) as well as (b) is read as governing both (it ends the sentence).
-- **J-8**: P7-EDGE-001: guard = all VIVAH-187 conjuncts (parent instruction). The text of VIVAH-188 does contain प्रौढायां कन्यकायां ("for a grown girl"); PASS7B answers.2c says the allowance applies to the grown girl. The parent instruction drops praudha from the guard; J to confirm whether प्रौढायां should remain a scope conjunct (without "only").
+- **J-7**: REJECTED by J (relayed by J, PASS4C): the extent of पूर्वरात्रे is grammatically open. Reverted to NOT_STATED; modelled only as within-source variant P4C-ALT-CHHATHI-022-SCOPE with two readings (i) GOVERNS_SIX_ONLY_OPTION, (ii) GOVERNS_BOTH_OPTIONS; no default reading (ALL_UNRESOLVED).
+- **J-8**: CONFIRMED by J (relayed by J, PASS4C): praudha is a scope condition on the P7-EDGE-001 / VIVAH-188 allowance because VIVAH-188 states प्रौढायां कन्यकायां; no "only". Guard = VIVAH-187 conjunction AND girl.is_praudha=TRUE; FALSE → allowance does not apply; missing → MISSING_FACT.
 - **J-9**: Attributed month opinions quoted side by side in one nibandha without an alternative marker or winner (SIMANTONNAYANA-109/110/111) are encoded as ALLOW, not REQUIRE.
-- **J-10**: Raman (text_type modern_compilation in the corpus) falls under the modern/documentary switch; J named only Drik, Saam TV and Vishwakosh.
+- **J-10**: see M4B.JUDGMENT_CALLS (confirmed in PASS4C).
+
+### 0.2d PASS4C: J's answers (relayed by J, 2026-11-12 10:59 IST) and the definition registry
+
+| # | Status (relayed by J) | Implementation |
+|---|---|---|
+| J-1 | KEPT (relayed by J) | A bare list of values with no polarity word (e.g. "Vara-varana: dhruva stars, ...", "Rohini, the Uttaras, Mula ...") is read as ALLOW (permission when matched, silent otherwise), never REQUIRE. Positive evaluative words (auspicious/praised/recommended/prescribed) also -> ALLOW. Only explicit "only" -> REQUIRE. |
+| J-2 | KEPT (relayed by J) | "three Uttaras"/"the Uttaras" and "three Purvas"/"Purvas" are read literally as the three Uttara/Purva nakshatras (as in the pass-7 hand models SAGAI-006..008, VIVAH-100); this upgrades pass-3 PARTIAL models GRIHA_PRAVESH_NEW-016 and GRIHA_PRAVESH_OLD-006 that left them unexpanded. |
+| J-3 | KEPT (relayed by J) | Applicability stage for new models whose text does not name a stage: inherit the single stage already used by every existing model of the same profile (or the activity stage named by the text, e.g. "new house"); otherwise no stage restriction. |
+| J-4 | KEPT (relayed by J) | Muhurta Chintamani star classes (dhruva, mridu, chara, ugra, mishra, tikshna) are expanded only for Muhurta Chintamani ROOT records, from the frozen same-source binding star_class_bindings_pass4.json (MC 2.2-8). "kshipra" is not used by the formalizer (binding includes Abhijit, which is not a 27-nakshatra name in nakshatra.name). PASS4C: kept for MC root as same_text; class terms in other works no |
+| J-5 | KEPT (relayed by J); PASS4C bug fix: strip regex now accepts "X (quoted):" | Leading authority attributions "X:", "X (quoted):", "Quoted X:" are stripped and the clause is attributed to the record source profile (as pass-3 did); any other prefix (stage/purpose such as "Enemy peace treaty:", "For that royal-service stage:") blocks auto-formalization. |
+| J-6 | KEPT (relayed by J) | Auto-formalized negative lists use FORBID; the record must contain no hedge/qualifier tokens (reading, Interp., ?, unless, except, middling, translation, time-of-day words, etc.) anywhere in its interpretation. |
+| J-7 | REJECTED (relayed by J) → reverted | REJECTED by J (relayed by J, PASS4C): the extent of पूर्वरात्रे is grammatically open. Reverted to NOT_STATED; modelled only as within-source variant P4C-ALT-CHHATHI-022-SCOPE with two readings (i) GOVERNS_SIX_ONLY_OPTION, (ii) GOVERNS_BOTH_OPTIONS; no default reading (ALL_UNRESOLVED). |
+| J-8 | CONFIRMED (relayed by J) | CONFIRMED by J (relayed by J, PASS4C): praudha is a scope condition on the P7-EDGE-001 / VIVAH-188 allowance because VIVAH-188 states प्रौढायां कन्यकायां; no "only". Guard = VIVAH-187 conjunction AND girl.is_praudha=TRUE; FALSE → allowance does not apply; missing → MISSING_FACT. |
+| J-9 | KEPT (relayed by J) | Attributed month opinions quoted side by side in one nibandha without an alternative marker or winner (SIMANTONNAYANA-109/110/111) are encoded as ALLOW, not REQUIRE. |
+| J-10 | CONFIRMED (relayed by J) | CONFIRMED by J (relayed by J, PASS4C): Muhurtha (B.V. Raman) is a modern compilation, excluded by default behind include_modern_and_documentary_profiles. |
+| J-11 | OPEN for J | NEW (PASS4C, for J): tithi classes nanda/bhadra/jaya/rikta/purna are cyclic over paksha ordinals 1..15 (nanda {1,6,11}, rikta {4,9,14} ...). Stated explicitly in NP 1.56.136 (त्रिरावृत्त्या क्रमात्); other witnesses list first-cycle names or the full ordinals. |
+| J-12 | OPEN for J | NEW (PASS4C, for J): decoding of deity/abbreviated nakshatra names in definition quotes (e.g. मित्र=Anuradha, अज/अजपाद=Purva Bhadrapada, अहिर्बुध्न्य=Uttara Bhadrapada, हरि=Shravana) and of OCR-garbled tokens in the frozen scans; each decoding is listed per definition in definitions.json (members + quote). |
+| J-13 | OPEN for J | NEW (PASS4C, for J): Abhijit in the MC kshipra list (MC 2.2-8) is carried as a NOT_STATED member (no span defined), so MC kshipra predicates are PARTIAL (DEFINITION_MEMBER_NOT_STATED); other kshipra definitions omit Abhijit → recorded conflict. |
+| J-14 | OPEN for J | NEW (PASS4C, for J): Narada Samhita 6.33-34 class labels (chara/mridu/ugra) aligned to their star lists using the NP 1.56 structure and the clean parallel witness in the Vasishtha volume; NP chara/ugra stay READING_UNCERTAIN (not used). |
+| J-15 | OPEN for J | NEW (PASS4C/PASS7C step, for J): after PASS7C tagged CHHATHI_SHASHTHI_PUJA-006 (first yama of night) and -010 (pradosha, Samskararatnamala quoted in BKS) direct_activity, both REQUIREs of the BKS profile apply conjunctively (the declared time must lie in both named segments). PASS7B answers.2b says no quote joins them; reading them as alternatives would need a stated "or". Before PASS7C first-yama |
+
+**Class-term resolution policy (J's PASS4C instruction (a))**: a class term in a record resolves only from a definition stated in a classical text of the frozen corpus — the record's own text (and its commentary layer) first; else, only when the record's own text states none, a cited cross_source classical definition tagged with citation and tradition. Conflicting cross_source definitions become selectable DEFINITION_VARIANT groups (no default). Modern sources never define; a record of a modern text type never gets terms resolved. A same-text definition that is illegible in the frozen scan blocks the fallback (NOT_STATED). No definition → NOT_STATED (unknown is never allow).
+
+Registry: `definitions.json` (89 definitions: OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS 5, READING_UNCERTAIN 2, USABLE 82; 21 witnesses, every quote re-read from the frozen files and sha256-pinned in validate.py).
+
+Terms left undefined:
+
+- bhadra: ambiguous in the corpus between the tithi class and Vishti karana / Bhadrapada; not resolved
+- maitra: alias of mridu in MC 2.7 but also the name of Anuradha; not used as a class token
+- puṇya / punya nakshatra or day: no classical definition located in the frozen sources
+- male/female nakshatra (pum-nakshatra): no classical definition located in the frozen sources
+- Abhijit (as a 28th nakshatra): span not defined in any frozen classical witness; NOT_STATED member of MC kshipra
+- fulla: not a class name in any frozen definition
+- odd/even (tithi, year, day): not class terms; arithmetic predicates not introduced in PASS4C
+
+**PASS7C (separate step)**: PASS7C_REPORT.md appeared at 11:18 IST; frozen with its rules.json, precedence_pass7.json, validation.json, changes.json, CHANGELOG.md, sources/pass7c/* and pass7c_work/* in `frozen_pass7c/` (manifest sha256 `30fb954a7edbd7fef595c12db78f83f11eea152ea6193dbf65f48e7cd5cc67ca`). `build_scripts/apply_pass7c.py` transcribed 562 tags into pair_support_tags.json; 21 records stay unresolved (not deciding). Only direct_activity decides. Pre-step outputs kept in `pass4c_before_pass7c/`. PASS7C's P7-EDGE-001 fix (winners VIVAH-188 + VIVAH-187; guard = grown girl + VIVAH-187 conditions; मरणेपि "even", no "only") matches the J-8 runtime guard already in place; no runtime change. PASS7C's record-level notes (GRIHA_PRAVESH_NEW-002-P3C01/02 GE→direct, निन्द्यं quote, CRADLING-001-P3C01, ANNAPRASHANA-017, SIMANTONNAYANA-012, surgery polarity) are research-side and not applied; SURGERY_MEDICAL-001-P3C05 is already modelled ALLOW (J-1), consistent with PASS7C note 7.
+
+**Reference points (b)**: same text's general chapter only. Result: 0 conditions unlocked — tara/chandra bala name no person/count origin; Guru/Shukra asta spans are not stated (NP day counts in VIVAH-119 are READING_UNCERTAIN); "exclude birth star" does not say whose; VIVAH-137 states a lagna reference but needs a house-counting convention and a new input field → listed as a candidate for J, not unlocked.
+
+**Hedged rules (c)**: unchanged (QUALIFIER_OR_HEDGE stays NOT_FORMALIZED).
 
 ### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)
 
 - Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.
 - Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts.
 - Natal-star, circumstance and performer facts are caller-declared booleans/enums.
-- Class terms (rikta, dhruva, male stars, benefics, movable lagna…) are executable only where the same source defines them; "Purvas"/"Uttaras" read literally as the three nakshatras each.
+- Class terms (rikta, dhruva, kshipra, parva, movable/fixed/male lagna…) are executable only through `definitions.json` (§0.2d): same text first, else tagged cross_source classical definition, conflicts as variants; benefics, puṇya and other undefined terms stay NOT_STATED; "Purvas"/"Uttaras" read literally as the three nakshatras each.
 
 ## 1. Numbered justified priorities
 
@@ -106,30 +152,30 @@ Certification overlay: an uncertified profile (PARTIAL/UNRESOLVED) returns FORBI
 | Active records | 1753 |
 | text_tied_to_activity_retain | 12 (11 active) |
 | hora → time_of_day | 9 |
-| active role GATING_CONDITION | 886 |
+| active role GATING_CONDITION | 1363 |
 | active role NON_GATING:CALENDAR_RECORDING_NOT_SELECTION | 1 |
 | active role NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET | 3 |
 | active role NON_GATING:DEFINITION | 9 |
 | active role NON_GATING:NOTE_NEGATIVE_FINDING | 1 |
 | active role NON_GATING:REMEDY_NOT_PERMISSION | 2 |
-| active role NON_GATING:RITUAL_INSTRUCTION | 137 |
+| active role NON_GATING:RITUAL_INSTRUCTION | 131 |
 | active role NON_GATING:SCOPE_NOTE | 6 |
-| active role NON_RESOLVING_EVIDENCE | 146 |
-| active role NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B | 559 |
+| active role NON_RESOLVING_EVIDENCE | 215 |
+| active role NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B | 19 |
 | active role SUBTYPE_UNBOUND_EVIDENCE | 3 |
-| gating execution EXECUTABLE | 166 |
-| gating execution NON_EXECUTABLE | 109 |
-| gating execution NOT_FORMALIZED | 603 |
-| gating execution PARTIAL | 8 |
-| profiles COMPLETE | 34 |
-| profiles NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 96 |
-| profiles NO_GATING_CONDITION | 40 |
-| profiles NO_RESOLVING_EVIDENCE | 37 |
-| profiles PARTIAL | 61 |
-| profiles UNRESOLVED | 171 |
+| gating execution EXECUTABLE | 283 |
+| gating execution NON_EXECUTABLE | 116 |
+| gating execution NOT_FORMALIZED | 936 |
+| gating execution PARTIAL | 28 |
+| profiles COMPLETE | 39 |
+| profiles NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 6 |
+| profiles NO_GATING_CONDITION | 36 |
+| profiles NO_RESOLVING_EVIDENCE | 53 |
+| profiles PARTIAL | 95 |
+| profiles UNRESOLVED | 210 |
 | profiles total | 439 |
 | precedence edges (incl. legacy EX-RAMAN) | 52; executable 16; executable cancellation/restriction 6 |
-| variant groups | 79 (IN_SOURCE 20, CROSS_SOURCE 59) |
+| variant groups | 85 (IN_SOURCE 21, CROSS_SOURCE 59) |
 
 ## 3. Full universal PSEUDOCODE and algorithm contract
 
@@ -281,7 +327,7 @@ FUNCTION variant_dimensions(profile, config)
   IF statuses differ: profile VARIANT / VARIANT_OUTCOMES_DIFFER
 ```
 
-Default for all 79 groups: ALL_UNRESOLVED. Joint option EDGE:P7-EDGE-001 in P7-C09 enables all members with the in-source edge applied.
+Default for all 85 groups: ALL_UNRESOLVED. Joint option EDGE:P7-EDGE-001 in P7-C09 enables all members with the in-source edge applied.
 
 ### 3.6 Profile certification, activity aggregation and candidate comparison
 
@@ -332,7 +378,7 @@ Every terminal path has a unique (status, reason) pair; each is reached by at le
 | T34 | NOT_ACTIVE | SOURCE_BUNDLE_PROVENANCE |
 | T35 | RESOLVED | SUBTYPE_ACTIVITY_FILE |
 | T36 | RESOLVED | SUBTYPE_SHARES_ACTIVITY_FILE_NAMING_VARIANT |
-| — | NOT_STATED | ACTIVITY_NO_GATING_TEXT (reachable after PASS7B: bath_after_illness, coin_minting, gold_jewellery_purchase, jewellery_manufacture, vedarambha have no deciding gating record) |
+| — | NOT_STATED | ACTIVITY_NO_GATING_TEXT (reachable after PASS7B:  have no deciding gating record) |
 | — | INVALID_INPUT | VARIANT_COMBINATION_LIMIT (unreachable: max 4 ≤ 4096; checked) |
 
 ## 5. Exact 15 criteria audit
@@ -352,7 +398,7 @@ See CRITERIA_AUDIT.md / criteria_audit.json (all 15 listed verbatim with evidenc
 
 ## 7. EXTRACT GAPS / source-work next steps
 
-- 603 gating records NOT_FORMALIZED, 109 NON_EXECUTABLE, 8 PARTIAL (see PRIORITY_BLOCKERS.*).
+- 936 gating records NOT_FORMALIZED, 116 NON_EXECUTABLE, 28 PARTIAL (see PRIORITY_BLOCKERS.*).
 - 34 same-source edges not executable (guard/winner/target not formalized).
 - Class-term definitions (rikta, dhruva, male stars, benefics, movable lagna) missing from the stating sources; tables not extracted; cross-references unresolved; ritu–month mapping not stated.
 - Independent primary verification: 0 in this run.

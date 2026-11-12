@@ -2,13 +2,18 @@
 
 Every non-complete priority profile and the exact records/edges that block it. Codes: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE, UNDEFINED_CLASS_IN_SOURCE, UNDEFINED_EVALUATIVE_TERM, TEXT_READING_UNCERTAIN, CROSS_REFERENCE_UNRESOLVED, DO_NOT_IMPLEMENT, … (normalized_corpus.json blocker_code/detail).
 
-## sagai_vagdana — 5 blocked profiles
+## sagai_vagdana — 6 blocked profiles
 
-Code counts: UNDEFINED_EVALUATIVE_TERM 12, UNDEFINED_CLASS_IN_SOURCE 3, TEXT_READING_UNCERTAIN 3, DO_NOT_IMPLEMENT 1, CROSS_REFERENCE_UNRESOLVED 1
+Code counts: UNDEFINED_EVALUATIVE_TERM 13, UNDEFINED_CLASS_IN_SOURCE 3, TEXT_READING_UNCERTAIN 3, CROSS_REFERENCE_UNRESOLVED 2, DO_NOT_IMPLEMENT 1
 
 ### sagai_vagdana::Baudhayana Grhyasutra::single::root (PARTIAL)
 
 - SAGAI_VAGDANA-011 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — punya nakshatra; list not given in the sutra — Baudhayana Grhyasutra 1.1.14
+
+### sagai_vagdana::Muhurta Chintamani::single::root (PARTIAL)
+
+- SAGAI_VAGDANA-002 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=vara — "auspicious day" with no weekday list — MC 6.11
+- SAGAI_VAGDANA-001-P3C01 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — "or marriage-appropriate stars" not enumerated in the clause — MC 6.10–11
 
 ### sagai_vagdana::Muhurta Prakasha (Chaturthi Lal, with Bhashatika)::single::root (PARTIAL)
 
@@ -41,17 +46,21 @@ Code counts: UNDEFINED_EVALUATIVE_TERM 12, UNDEFINED_CLASS_IN_SOURCE 3, TEXT_REA
 - SAGAI_VAGDANA-052 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=nakshatra — sense of udaya not settled — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
 - SAGAI_VAGDANA-054 [PARTIAL/TEXT_READING_UNCERTAIN] factor=nakshatra — U.Bhadrapada decoding marked Interp. in record; model retained but not certifying — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
 
-## simantonnayana — 20 blocked profiles
+## simantonnayana — 21 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 17, IN_SOURCE_EDGE_NOT_EXECUTABLE 5, UNDEFINED_EVALUATIVE_TERM 4, CROSS_REFERENCE_UNRESOLVED 2, TEXT_SEMANTICS_NOT_SELECTION 1, TEXT_READING_UNCERTAIN 1, IN_SOURCE_CROSS_REFERENCE 1, DO_NOT_IMPLEMENT 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 15, IN_SOURCE_EDGE_NOT_EXECUTABLE 5, UNDEFINED_EVALUATIVE_TERM 4, CROSS_REFERENCE_UNRESOLVED 2, TEXT_SEMANTICS_NOT_SELECTION 1, TEXT_READING_UNCERTAIN 1, PASS3_PARTIAL 1, IN_SOURCE_CROSS_REFERENCE 1, DO_NOT_IMPLEMENT 1
 
 ### simantonnayana::Agnivesya Grhyasutra::single::root (UNRESOLVED)
 
 - SIMANTONNAYANA-064 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — punya nakshatra; list not given — Agnivesya Grhyasutra 2.1.2.2
 
-### simantonnayana::Apastamba Grhyasutra::single::root (UNRESOLVED)
+### simantonnayana::Apastamba Grhyasutra::single::root (PARTIAL)
 
 - SIMANTONNAYANA-104 [NON_EXECUTABLE/TEXT_SEMANTICS_NOT_SELECTION] factor=time_of_day — silence until star-rise: selection implication not stated — Apastamba Grhyasutra 14.7–8
+
+### simantonnayana::Asvalayana Grhyasutra::single::root (PARTIAL)
+
+- SIMANTONNAYANA-015 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — masculine star; no list — Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
 ### simantonnayana::Bharadvaja Grhyasutra::single::root (UNRESOLVED)
 
@@ -64,8 +73,15 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 - SIMANTONNAYANA-146 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — male sign/navamsha — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
 - SIMANTONNAYANA-147 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna_shuddhi — benefics/malefics, month-lord strength — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
 
-### simantonnayana::Dharmasindhu::single::root (UNRESOLVED)
+### simantonnayana::Dharmasindhu::single::root (PARTIAL)
 
+- SIMANTONNAYANA-010-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Dharmasindhu, Simantakala
 - SIMANTONNAYANA-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: CROSS_REF_MARK — Dharmasindhu Simantakala opening cross-reference + Pumsavana tithi paragraph
 - SIMANTONNAYANA-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Dharmasindhu Simantakala cross-reference + Pumsavana star paragraph
 - SIMANTONNAYANA-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Dharmasindhu Simantakala frequency sentences
@@ -93,9 +109,10 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 
 ### simantonnayana::Muhurta Chintamani::single::root (PARTIAL)
 
+- SIMANTONNAYANA-012 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288
 - SIMANTONNAYANA-001-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8–10
-- SIMANTONNAYANA-001-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 5.8–10
-- SIMANTONNAYANA-001-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 5.8–10
+- SIMANTONNAYANA-006-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8
+- SIMANTONNAYANA-006-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8
 
 ### simantonnayana::Muhurta Ganapati::1910_claimed_typed::root (PARTIAL)
 
@@ -103,14 +120,16 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 
 ### simantonnayana::Muhurta Martanda (Narayana)::single::root (PARTIAL)
 
-- SIMANTONNAYANA-124 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — parvan and rikta not defined in verse — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - SIMANTONNAYANA-125 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna_shuddhi — benefics not enumerated — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - SIMANTONNAYANA-126 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — male stars not listed — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - SIMANTONNAYANA-127 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=lagna — lagna and planetary strength — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - SIMANTONNAYANA-128 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=paksha — "first" fortnight undefined — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 
-### simantonnayana::Muhurtha (B.V.Raman)::single::root (UNRESOLVED)
+### simantonnayana::Muhurtha (B.V.Raman)::single::root (PARTIAL)
 
+- SIMANTONNAYANA-008 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Raman, Muhurtha, 1948 first-edition witness, VII p.58
+- SIMANTONNAYANA-009 [PARTIAL/PASS3_PARTIAL] factor=vara — Negative weekday clause complete; favourable weekday clause remains separate residual. — Raman, Muhurtha, 1948 first-edition witness, VII p.57
+- SIMANTONNAYANA-007-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58
 - SIMANTONNAYANA-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurtha (B.V.Raman) VII printed58/PDF63
 - SIMANTONNAYANA-053 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Muhurtha (B.V.Raman) VII printed57/PDF62
 - SIMANTONNAYANA-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: NOT_LISTED_MARK — Muhurtha (B.V.Raman) VII printed57/PDF62
@@ -121,7 +140,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 - SIMANTONNAYANA-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321
 - SIMANTONNAYANA-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
 - SIMANTONNAYANA-071 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
-- SIMANTONNAYANA-072 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - SIMANTONNAYANA-074 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - SIMANTONNAYANA-075 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - SIMANTONNAYANA-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325
@@ -133,7 +151,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 - SIMANTONNAYANA-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Narada Samhita (Jyotisha) 18.1
 - SIMANTONNAYANA-039 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 root
 - SIMANTONNAYANA-040 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 Hindi tika
-- SIMANTONNAYANA-041 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Samhita (Jyotisha) 18.2
 - SIMANTONNAYANA-042 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.3
 - SIMANTONNAYANA-043 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
 - SIMANTONNAYANA-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
@@ -143,7 +160,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 
 - SIMANTONNAYANA-083 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=nakshatra — v.5 applies all pumsavana rules to simanta; triad expansions also required — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
 - SIMANTONNAYANA-085 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta not defined in source — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
-- SIMANTONNAYANA-086 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — movable (cara) lagna class not defined in source — Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
 
 ### simantonnayana::Vaikhanasa Grhyasutra::single::root (UNRESOLVED)
 
@@ -153,7 +169,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 ### simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::commentary (PARTIAL)
 
 - SIMANTONNAYANA-132 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=nakshatra — auspicious navamsha and lagna conjoined to the star list — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
-- SIMANTONNAYANA-134 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta not defined in this source — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - SIMANTONNAYANA-136 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta/vishti/pakshacchidra not enumerated (15th exclusion executable separately) — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - SIMANTONNAYANA-137 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=bhadra — vishti tithi-halves need karana computation definition not in source — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 
@@ -166,7 +181,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 39, UNDEFINED_CLASS_IN_SOURCE 
 - SIMANTONNAYANA-116 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
 - SIMANTONNAYANA-117 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - SIMANTONNAYANA-118 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
-- SIMANTONNAYANA-119 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - SIMANTONNAYANA-120 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: UNCERTAIN_MARK — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - SIMANTONNAYANA-121 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - SIMANTONNAYANA-122 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
@@ -184,9 +198,9 @@ Code counts: TEXT_READING_UNCERTAIN 1
 
 - CHHATHI_SHASHTHI_PUJA-041 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=time_of_day — "on the sixth of the first five(?) days" — day phrase marked uncertain in the record — Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
 
-## griha_pravesh_new — 15 blocked profiles
+## griha_pravesh_new — 16 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 31, UNDEFINED_CLASS_IN_SOURCE 4, CROSS_REFERENCE_UNRESOLVED 4, IN_SOURCE_EDGE_NOT_EXECUTABLE 3, TEXT_SEMANTICS_AMBIGUOUS 2, TEXT_READING_UNCERTAIN 1, PASS3_PARTIAL 1, UNDEFINED_EVALUATIVE_TERM 1, UNDEFINED_RANGE 1, PARTIAL_VARIANT_UNSPLIT 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 32, UNDEFINED_CLASS_IN_SOURCE 4, CROSS_REFERENCE_UNRESOLVED 4, IN_SOURCE_EDGE_NOT_EXECUTABLE 3, TEXT_SEMANTICS_AMBIGUOUS 2, PASS3_PARTIAL 2, TEXT_READING_UNCERTAIN 1, UNDEFINED_EVALUATIVE_TERM 1, UNDEFINED_RANGE 1, PARTIAL_VARIANT_UNSPLIT 1
 
 ### griha_pravesh_new::Agni Purana::single::root (PARTIAL)
 
@@ -212,7 +226,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 31, UNDEFINED_CLASS_IN_SOURCE 
 - GRIHA_PRAVESH_NEW-093 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — uttarayana months / construction months not enumerated here — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 - edge P7-EDGE-002 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_OLD-068,GRIHA_PRAVESH_NEW-093
 
-### griha_pravesh_new::Muhurta Chintamani::single::root (UNRESOLVED)
+### griha_pravesh_new::Muhurta Chintamani::single::root (PARTIAL)
 
 - GRIHA_PRAVESH_NEW-033 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Chintamani 5.26–28 +13.2
 - edge P4-EDGE-005 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_NEW-033
@@ -239,6 +253,14 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 31, UNDEFINED_CLASS_IN_SOURCE 
 
 - GRIHA_PRAVESH_NEW-089 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — stars stated for starting construction — Muhurta Martanda (Narayana) 6.20 (p.197, n214)
 
+### griha_pravesh_new::Muhurtha (B.V.Raman)::single::root (PARTIAL)
+
+- GRIHA_PRAVESH_NEW-009 [PARTIAL/PASS3_PARTIAL] factor=apavada — Strict >6 comparison sourced; month-length/calendar/gestational counting convention unresolved. Known comparison signal only, not a complete source record verdict. — Raman Muhurtha first-edition1948, printed136/PDF129
+- GRIHA_PRAVESH_NEW-007-C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C07 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+
 ### griha_pravesh_new::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (PARTIAL)
 
 - GRIHA_PRAVESH_NEW-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
@@ -246,7 +268,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 31, UNDEFINED_CLASS_IN_SOURCE 
 - GRIHA_PRAVESH_NEW-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714
 - GRIHA_PRAVESH_NEW-051 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
 - GRIHA_PRAVESH_NEW-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
-- GRIHA_PRAVESH_NEW-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
 - GRIHA_PRAVESH_NEW-055 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
 - GRIHA_PRAVESH_NEW-056 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
 - GRIHA_PRAVESH_NEW-057 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
@@ -255,9 +276,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 31, UNDEFINED_CLASS_IN_SOURCE 
 
 ### griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root (PARTIAL)
 
-- GRIHA_PRAVESH_NEW-074 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
 - GRIHA_PRAVESH_NEW-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
-- GRIHA_PRAVESH_NEW-077 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 - GRIHA_PRAVESH_NEW-078 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 
 ### griha_pravesh_new::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root (UNRESOLVED)
@@ -379,7 +398,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 15, CROSS_REFERENCE_UNRESOLVED
 - GRIHA_PRAVESH_OLD-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)
 - edge P6-EDGE-004 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_OLD-046,GRIHA_PRAVESH_OLD-044,GRIHA_PRAVESH_OLD-045
 
-### griha_pravesh_old::Muhurta Chintamani::single::root (UNRESOLVED)
+### griha_pravesh_old::Muhurta Chintamani::single::root (PARTIAL)
 
 - GRIHA_PRAVESH_OLD-030 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=ayana — whether MC 13.1 uttarayana clause still applies is not stated in 13.2 — Muhurta Chintamani 13.2
 
@@ -413,7 +432,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 15, CROSS_REFERENCE_UNRESOLVED
 
 ## vivah — 18 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTABLE 14, UNDEFINED_EVALUATIVE_TERM 6, RITU_MONTH_MAPPING_NOT_STATED 3, TABLE_NOT_EXTRACTED 3, UNDEFINED_CLASS_IN_SOURCE 2, QUANTITY_NOT_STATED 2, SCOPE_NOTE_META 1, SUBJECT_NOT_STATED 1, PASS3_PARTIAL 1, MONTH_INTERVAL_NOT_STATED 1, TEXT_READING_UNCERTAIN 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 109, IN_SOURCE_EDGE_NOT_EXECUTABLE 14, UNDEFINED_EVALUATIVE_TERM 7, TABLE_NOT_EXTRACTED 4, RITU_MONTH_MAPPING_NOT_STATED 3, UNDEFINED_CLASS_IN_SOURCE 2, QUANTITY_NOT_STATED 2, SCOPE_NOTE_META 1, SUBJECT_NOT_STATED 1, PASS3_PARTIAL 1, MONTH_INTERVAL_NOT_STATED 1, TEXT_READING_UNCERTAIN 1
 
 ### vivah::Agni Purana::single::root (PARTIAL)
 
@@ -421,7 +440,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 - VIVAH-154 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Agni Purana 121.5
 - VIVAH-155 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: NOT_LISTED_MARK — Agni Purana 121.6
 - VIVAH-157 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chaturmas — markers: none — Agni Purana 121.7ab
-- VIVAH-159 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Agni Purana 121.7ab
 - VIVAH-160 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: NOT_LISTED_MARK — Agni Purana 121.7cd
 - VIVAH-161 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Agni Purana 121.7cd
 - VIVAH-163 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: UNCERTAIN_MARK — Agni Purana 121.8cd
@@ -443,6 +461,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 ### vivah::Asvalayana Grhyasutra::single::root (UNRESOLVED)
 
 - VIVAH-019 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=apavada — "some allow at all times" attributed alternative without guard — Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- VIVAH-020 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=regional — local/village customs content unstated — Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
 ### vivah::Baudhayana Grhyasutra::single::root (PARTIAL)
 
@@ -466,10 +485,22 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 - VIVAH-043 [NON_EXECUTABLE/SUBJECT_NOT_STATED] factor=lagna_shuddhi — Moon houses counted from whose rashi not stated — Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
 - VIVAH-044 [NON_EXECUTABLE/QUANTITY_NOT_STATED] factor=vara — ardhayama/kulika endpoints not supplied — Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
 
-### vivah::Muhurta Chintamani::single::root (UNRESOLVED)
+### vivah::Muhurta Chintamani::single::root (PARTIAL)
 
+- VIVAH-004 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — MC 6.43–51,56–71,81–88,108–110
+- VIVAH-005 [NON_EXECUTABLE/TABLE_NOT_EXTRACTED] factor=varjyam — retained (text-tied) vishanadi; numeric table U in record — MC 6.49–51
+- VIVAH-006 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — MC 6.68,88–91
+- VIVAH-003-C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
 - VIVAH-001-P3C01 [PARTIAL/PASS3_PARTIAL] factor=nakshatra — Three Uttaras mapping and parent vedha qualification remain unresolved; star subset only. — MC 6.55–58
 - VIVAH-001-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — MC 6.55–58
+- VIVAH-008-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-003-C04-P4C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C04-P4C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
 - VIVAH-036 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.88
 - VIVAH-037 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.88
 - VIVAH-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: INTERP_MARK — Muhurta Chintamani 6.88
@@ -486,8 +517,11 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 - VIVAH-187 [PARTIAL/MONTH_INTERVAL_NOT_STATED] factor=apavada — conjunct मासमंतरात् ("within a month") has no anchor/endpoint in the text; all other conjuncts executable; the record is PARTIAL and its conjunction can be FALSE or UNKNOWN, never TRUE — Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
 - edge P7-EDGE-001 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable
 
-### vivah::Muhurtha (B.V.Raman)::single::root (UNRESOLVED)
+### vivah::Muhurtha (B.V.Raman)::single::root (PARTIAL)
 
+- VIVAH-010-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- VIVAH-010-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- VIVAH-010-P3C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
 - VIVAH-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurtha (B.V.Raman) IX printed101/PDF94
 - edge P4-EDGE-014 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-045
 - edge P4-EDGE-015 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-045
@@ -505,7 +539,6 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 - VIVAH-121 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422
 - VIVAH-122 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=eclipses — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424
 - VIVAH-123 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
-- VIVAH-124 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
 - VIVAH-125 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
 - VIVAH-126 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426
 - VIVAH-127 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201
@@ -603,7 +636,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 97, IN_SOURCE_EDGE_NOT_EXECUTA
 
 ## travel — 10 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 43, IN_SOURCE_EDGE_NOT_EXECUTABLE 10, TEXT_READING_UNCERTAIN 5, UNDEFINED_EVALUATIVE_TERM 5, UNDEFINED_CLASS_IN_SOURCE 3, CROSS_REFERENCE_UNRESOLVED 1, CYCLE_NOT_STATED 1, SUBJECT_SCOPE_INTERP 1, SCOPE_RELATION_NOT_STATED 1, PARTIAL_GRADE_UNSPLIT 1, DEFINITION_INCOMPLETE 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 54, IN_SOURCE_EDGE_NOT_EXECUTABLE 10, TEXT_READING_UNCERTAIN 5, UNDEFINED_EVALUATIVE_TERM 5, PASS3_PARTIAL 4, UNDEFINED_CLASS_IN_SOURCE 3, CROSS_REFERENCE_UNRESOLVED 1, CYCLE_NOT_STATED 1, SUBJECT_SCOPE_INTERP 1, SCOPE_RELATION_NOT_STATED 1, PARTIAL_GRADE_UNSPLIT 1, DEFINITION_INCOMPLETE 1
 
 ### travel::Agni Purana::single::root (PARTIAL)
 
@@ -650,6 +683,21 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 43, IN_SOURCE_EDGE_NOT_EXECUTA
 
 ### travel::Muhurta Chintamani::single::root (PARTIAL)
 
+- TRAVEL-006-C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-004-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — MC 11.37–38
+- TRAVEL-005-P3C01 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C02 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C03 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C04 [PARTIAL/PASS3_PARTIAL] factor=abhijit — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-007-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
 - TRAVEL-018 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 11.37
 
 ### travel::Muhurta Ganapati::1885_naval_kishore_scan::root (PARTIAL)

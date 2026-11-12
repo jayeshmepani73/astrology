@@ -1,0 +1,17 @@
+{
+ "kind": "pass4c_pre_pass7c_snapshot",
+ "taken_at_ist": "2026-11-12T11:19:58.544613",
+ "purpose": "before-state for the separate PASS7C apply step",
+ "files": {
+  "normalized_corpus.json": "0f999164835e4555c7de85674a3e1a1e86b9efcc73129585946d5bac99b5b5dd",
+  "profiles.json": "5d4f6d12ee3a4200a5501da607055b98319539d802dff8874c71768f36d48ba6",
+  "coverage.json": "296103e69a7ae9cdac9f82acf73e8fb62dc79dc86cd275b99a3c0e1f935e8f6b",
+  "precedence.json": "bb9ce38f48fa91bf7c64d42c9c9ddf85143fef4e8fc64d0d13cf7e0d7f1c023a",
+  "variants.json": "e3858e89c487b5c0bd1953606041bd67142ef9db5f37aa86564cad2e7f3d52e0",
+  "evaluation_spec.json": "fe4d57ecdceb79e0b7572e2db7f7df628e157075693e02dc9d99bde378e1d823",
+  "definitions.json": "daee9cd42afb226596cd037fc3625020be32b050662cc3498628f7fd6ee92980",
+  "input_fields.json": "14fa12ed699b89525b83d6550f5d34f971c00c22c370f25a29b680f704ce5ddb",
+  "validation_report.json": "df4f9aab9688e8217f485aa25d3dea6928fc04655631ba2b85e3c899d3cfd247",
+  "pair_support_tags.json": "a6c888f86c04e12722710b0822a312c62e4261cfdfc7a5130e185f285b7f36b4"
+ }
+}

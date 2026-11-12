@@ -293,6 +293,8 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "SAGAI_VAGDANA-001-P3C01",
+     "SAGAI_VAGDANA-001-P3C02",
      "SAGAI_VAGDANA-006",
      "SAGAI_VAGDANA-007",
      "SAGAI_VAGDANA-008",
@@ -304,6 +306,7 @@
      "SAGAI_VAGDANA-054"
     ],
     "executable": [
+     "SAGAI_VAGDANA-001-P3C02",
      "SAGAI_VAGDANA-006",
      "SAGAI_VAGDANA-007",
      "SAGAI_VAGDANA-008",
@@ -311,8 +314,6 @@
      "SAGAI_VAGDANA-053"
     ],
     "non_resolving_or_nongating_ids": [
-     "SAGAI_VAGDANA-001-P3C01",
-     "SAGAI_VAGDANA-001-P3C02",
      "SAGAI_VAGDANA-030"
     ],
     "provenance_only_ids": [
@@ -461,6 +462,7 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "SAGAI_VAGDANA-002",
      "SAGAI_VAGDANA-031",
      "SAGAI_VAGDANA-043"
     ],
@@ -468,9 +470,7 @@
      "SAGAI_VAGDANA-031",
      "SAGAI_VAGDANA-043"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SAGAI_VAGDANA-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -505,18 +505,18 @@
    "abhijit": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-007",
      "VIVAH-014",
      "VIVAH-015",
      "VIVAH-032",
      "VIVAH-034"
     ],
     "executable": [
+     "VIVAH-007",
      "VIVAH-014",
      "VIVAH-032"
     ],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-007"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "adhika_masa": {
@@ -538,7 +538,10 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-006",
      "VIVAH-019",
+     "VIVAH-010-P3C02",
+     "VIVAH-010-P3C03",
      "VIVAH-036",
      "VIVAH-037",
      "VIVAH-038",
@@ -562,13 +565,12 @@
      "VIVAH-189"
     ],
     "executable": [
+     "VIVAH-010-P3C02",
+     "VIVAH-010-P3C03",
      "VIVAH-189"
     ],
     "non_resolving_or_nongating_ids": [
-     "VIVAH-006",
      "VIVAH-009",
-     "VIVAH-010-P3C02",
-     "VIVAH-010-P3C03",
      "VIVAH-110"
     ],
     "provenance_only_ids": []
@@ -794,6 +796,11 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-003-C01",
+     "VIVAH-003-C02",
+     "VIVAH-003-C03",
+     "VIVAH-003-C04-P4C01",
+     "VIVAH-003-C04-P4C02",
      "VIVAH-043",
      "VIVAH-063",
      "VIVAH-134",
@@ -801,13 +808,7 @@
      "VIVAH-171"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-003-C01",
-     "VIVAH-003-C02",
-     "VIVAH-003-C03",
-     "VIVAH-003-C04-P4C01",
-     "VIVAH-003-C04-P4C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIVAH-003",
      "VIVAH-003-C04"
@@ -816,6 +817,7 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-010-P3C01",
      "VIVAH-027",
      "VIVAH-028",
      "VIVAH-031",
@@ -834,9 +836,7 @@
      "VIVAH-103",
      "VIVAH-156"
     ],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-010-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIVAH-010"
     ]
@@ -896,6 +896,7 @@
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-004",
      "VIVAH-001-P3C02",
      "VIVAH-060",
      "VIVAH-062",
@@ -909,25 +910,24 @@
      "VIVAH-155"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-004"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-011-C01",
      "VIVAH-051",
      "VIVAH-092",
      "VIVAH-094",
      "VIVAH-160"
     ],
     "executable": [
+     "VIVAH-011-C01",
      "VIVAH-092",
      "VIVAH-094"
     ],
     "non_resolving_or_nongating_ids": [
-     "VIVAH-011-C01",
      "VIVAH-017",
      "VIVAH-183"
     ],
@@ -970,6 +970,13 @@
    "regional": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-020",
+     "VIVAH-008-P3C01",
+     "VIVAH-008-P3C02",
+     "VIVAH-008-P3C03",
+     "VIVAH-008-P3C04",
+     "VIVAH-010-P3C04",
+     "VIVAH-010-P3C05",
      "VIVAH-033",
      "VIVAH-068",
      "VIVAH-069",
@@ -978,15 +985,7 @@
      "VIVAH-142"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-020",
-     "VIVAH-008-P3C01",
-     "VIVAH-008-P3C02",
-     "VIVAH-008-P3C03",
-     "VIVAH-008-P3C04",
-     "VIVAH-010-P3C04",
-     "VIVAH-010-P3C05"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIVAH-008"
     ]
@@ -1070,18 +1069,24 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-002",
+     "VIVAH-011-C02",
+     "VIVAH-011-C03",
+     "VIVAH-011-C04",
      "VIVAH-052",
      "VIVAH-084",
      "VIVAH-124",
      "VIVAH-159"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "VIVAH-002",
      "VIVAH-011-C02",
      "VIVAH-011-C03",
-     "VIVAH-011-C04"
+     "VIVAH-011-C04",
+     "VIVAH-124",
+     "VIVAH-159"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIVAH-011"
     ]
@@ -1089,18 +1094,20 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-012-C01",
+     "VIVAH-012-C02",
+     "VIVAH-012-C03",
      "VIVAH-044",
      "VIVAH-054",
      "VIVAH-158"
     ],
     "executable": [
-     "VIVAH-158"
-    ],
-    "non_resolving_or_nongating_ids": [
      "VIVAH-012-C01",
      "VIVAH-012-C02",
-     "VIVAH-012-C03"
+     "VIVAH-012-C03",
+     "VIVAH-158"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIVAH-012"
     ]
@@ -1108,12 +1115,11 @@
    "varjyam": {
     "status": "TEXT_TIED_RETAINED",
     "gating_record_ids": [
+     "VIVAH-005",
      "VIVAH-139"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "VIVAH-005"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "yamaganda": {
@@ -1126,15 +1132,17 @@
    "yoga": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIVAH-013",
      "VIVAH-072",
      "VIVAH-073",
      "VIVAH-125",
      "VIVAH-168",
      "VIVAH-175"
     ],
-    "executable": [],
+    "executable": [
+     "VIVAH-013"
+    ],
     "non_resolving_or_nongating_ids": [
-     "VIVAH-013",
      "VIVAH-151",
      "VIVAH-177"
     ],
@@ -1166,20 +1174,21 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-007-C03",
+     "SIMANTONNAYANA-010-P3C02",
+     "SIMANTONNAYANA-010-P3C03",
+     "SIMANTONNAYANA-011-P4C03",
+     "SIMANTONNAYANA-011-P4C04",
+     "SIMANTONNAYANA-011-P4C05",
      "SIMANTONNAYANA-052",
      "SIMANTONNAYANA-150"
     ],
     "executable": [
+     "SIMANTONNAYANA-010-P3C03",
      "SIMANTONNAYANA-150"
     ],
     "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-007-C03",
-     "SIMANTONNAYANA-010-P3C02",
-     "SIMANTONNAYANA-010-P3C03",
-     "SIMANTONNAYANA-033",
-     "SIMANTONNAYANA-011-P4C03",
-     "SIMANTONNAYANA-011-P4C04",
-     "SIMANTONNAYANA-011-P4C05"
+     "SIMANTONNAYANA-033"
     ],
     "provenance_only_ids": [
      "SIMANTONNAYANA-011"
@@ -1322,13 +1331,13 @@
     "provenance_only_ids": []
    },
    "guru_shukra_asta": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SIMANTONNAYANA-008",
      "SIMANTONNAYANA-012"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "holashtak": {
@@ -1373,6 +1382,9 @@
      "SIMANTONNAYANA-146"
     ],
     "executable": [
+     "SIMANTONNAYANA-001-P3C03",
+     "SIMANTONNAYANA-001-P3C04",
+     "SIMANTONNAYANA-086",
      "SIMANTONNAYANA-131"
     ],
     "non_resolving_or_nongating_ids": [],
@@ -1382,6 +1394,8 @@
     "status": "STATED",
     "gating_record_ids": [
      "SIMANTONNAYANA-001-P3C02",
+     "SIMANTONNAYANA-006-P3C01",
+     "SIMANTONNAYANA-006-P3C02",
      "SIMANTONNAYANA-036",
      "SIMANTONNAYANA-042",
      "SIMANTONNAYANA-043",
@@ -1391,10 +1405,7 @@
      "SIMANTONNAYANA-147"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-006-P3C01",
-     "SIMANTONNAYANA-006-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SIMANTONNAYANA-006"
     ]
@@ -1402,9 +1413,14 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-007-C01",
      "SIMANTONNAYANA-013",
+     "SIMANTONNAYANA-017",
+     "SIMANTONNAYANA-019",
+     "SIMANTONNAYANA-021",
      "SIMANTONNAYANA-023",
      "SIMANTONNAYANA-001-P3C01",
+     "SIMANTONNAYANA-010-P3C01",
      "SIMANTONNAYANA-028",
      "SIMANTONNAYANA-030",
      "SIMANTONNAYANA-031",
@@ -1443,9 +1459,14 @@
      "SIMANTONNAYANA-154"
     ],
     "executable": [
+     "SIMANTONNAYANA-007-C01",
      "SIMANTONNAYANA-013",
+     "SIMANTONNAYANA-017",
+     "SIMANTONNAYANA-019",
+     "SIMANTONNAYANA-021",
      "SIMANTONNAYANA-023",
      "SIMANTONNAYANA-001-P3C01",
+     "SIMANTONNAYANA-010-P3C01",
      "SIMANTONNAYANA-028",
      "SIMANTONNAYANA-030",
      "SIMANTONNAYANA-031",
@@ -1475,13 +1496,7 @@
      "SIMANTONNAYANA-153",
      "SIMANTONNAYANA-154"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-007-C01",
-     "SIMANTONNAYANA-017",
-     "SIMANTONNAYANA-019",
-     "SIMANTONNAYANA-021",
-     "SIMANTONNAYANA-010-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SIMANTONNAYANA-001",
      "SIMANTONNAYANA-007",
@@ -1491,10 +1506,13 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-003",
+     "SIMANTONNAYANA-015",
      "SIMANTONNAYANA-032",
      "SIMANTONNAYANA-041",
      "SIMANTONNAYANA-046",
      "SIMANTONNAYANA-047",
+     "SIMANTONNAYANA-011-P4C06",
      "SIMANTONNAYANA-049",
      "SIMANTONNAYANA-053",
      "SIMANTONNAYANA-066",
@@ -1507,47 +1525,47 @@
      "SIMANTONNAYANA-145"
     ],
     "executable": [
+     "SIMANTONNAYANA-003",
+     "SIMANTONNAYANA-041",
      "SIMANTONNAYANA-046",
      "SIMANTONNAYANA-047",
      "SIMANTONNAYANA-130"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-003",
-     "SIMANTONNAYANA-015",
-     "SIMANTONNAYANA-011-P4C06"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-007-C02",
+     "SIMANTONNAYANA-018",
      "SIMANTONNAYANA-050",
      "SIMANTONNAYANA-051"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "SIMANTONNAYANA-007-C02",
      "SIMANTONNAYANA-018"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-014",
      "SIMANTONNAYANA-027",
+     "SIMANTONNAYANA-011-P4C02",
      "SIMANTONNAYANA-060",
      "SIMANTONNAYANA-116",
      "SIMANTONNAYANA-128",
      "SIMANTONNAYANA-140"
     ],
     "executable": [
+     "SIMANTONNAYANA-014",
      "SIMANTONNAYANA-027",
      "SIMANTONNAYANA-140"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-014",
-     "SIMANTONNAYANA-011-P4C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "panchaka": {
@@ -1622,6 +1640,7 @@
    "scope": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-011-P4C01",
      "SIMANTONNAYANA-148",
      "SIMANTONNAYANA-149"
     ],
@@ -1629,9 +1648,7 @@
      "SIMANTONNAYANA-148",
      "SIMANTONNAYANA-149"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-011-P4C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "sequence": {
@@ -1678,6 +1695,7 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-004",
      "SIMANTONNAYANA-048",
      "SIMANTONNAYANA-054",
      "SIMANTONNAYANA-072",
@@ -1691,16 +1709,21 @@
      "SIMANTONNAYANA-138"
     ],
     "executable": [
+     "SIMANTONNAYANA-004",
+     "SIMANTONNAYANA-072",
+     "SIMANTONNAYANA-119",
+     "SIMANTONNAYANA-124",
+     "SIMANTONNAYANA-134",
      "SIMANTONNAYANA-138"
     ],
-    "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-004"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "SIMANTONNAYANA-002",
+     "SIMANTONNAYANA-009",
      "SIMANTONNAYANA-024",
      "SIMANTONNAYANA-025",
      "SIMANTONNAYANA-026",
@@ -1711,6 +1734,7 @@
      "SIMANTONNAYANA-122"
     ],
     "executable": [
+     "SIMANTONNAYANA-002",
      "SIMANTONNAYANA-024",
      "SIMANTONNAYANA-025",
      "SIMANTONNAYANA-026",
@@ -1718,8 +1742,6 @@
      "SIMANTONNAYANA-084"
     ],
     "non_resolving_or_nongating_ids": [
-     "SIMANTONNAYANA-002",
-     "SIMANTONNAYANA-009",
      "SIMANTONNAYANA-129"
     ],
     "provenance_only_ids": []
@@ -1775,12 +1797,11 @@
     "status": "STATED",
     "gating_record_ids": [
      "PUMSAVANA-001-P3C02",
+     "PUMSAVANA-003-P3C02",
      "PUMSAVANA-029"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PUMSAVANA-003-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -1924,26 +1945,28 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PUMSAVANA-007",
      "PUMSAVANA-019"
     ],
+    "executable": [
+     "PUMSAVANA-019"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PUMSAVANA-008-C01",
      "PUMSAVANA-008-C02",
      "PUMSAVANA-008-C03",
      "PUMSAVANA-008-C04",
      "PUMSAVANA-021"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PUMSAVANA-008"
     ]
@@ -1951,7 +1974,11 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "PUMSAVANA-011",
+     "PUMSAVANA-014",
+     "PUMSAVANA-017",
      "PUMSAVANA-001-P3C01",
+     "PUMSAVANA-003-P3C01",
      "PUMSAVANA-009-P3C01",
      "PUMSAVANA-009-P3C02",
      "PUMSAVANA-009-P3C03",
@@ -1962,12 +1989,7 @@
      "PUMSAVANA-032"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PUMSAVANA-011",
-     "PUMSAVANA-014",
-     "PUMSAVANA-017",
-     "PUMSAVANA-003-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PUMSAVANA-001",
      "PUMSAVANA-003",
@@ -1977,19 +1999,18 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "PUMSAVANA-002",
+     "PUMSAVANA-015",
      "PUMSAVANA-016",
+     "PUMSAVANA-018",
+     "PUMSAVANA-006-P3C01",
+     "PUMSAVANA-006-P3C02",
      "PUMSAVANA-024",
      "PUMSAVANA-030",
      "PUMSAVANA-031"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PUMSAVANA-002",
-     "PUMSAVANA-015",
-     "PUMSAVANA-018",
-     "PUMSAVANA-006-P3C01",
-     "PUMSAVANA-006-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PUMSAVANA-006"
     ]
@@ -2002,12 +2023,12 @@
     "provenance_only_ids": []
    },
    "paksha": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PUMSAVANA-004-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PUMSAVANA-004"
     ]
@@ -2097,30 +2118,31 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PUMSAVANA-012",
      "PUMSAVANA-020",
      "PUMSAVANA-004-P3C02"
     ],
+    "executable": [
+     "PUMSAVANA-020"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
-     "PUMSAVANA-025",
-     "PUMSAVANA-026"
-    ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
      "PUMSAVANA-010",
      "PUMSAVANA-013",
      "PUMSAVANA-022",
      "PUMSAVANA-005-P3C01",
-     "PUMSAVANA-005-P3C02"
+     "PUMSAVANA-005-P3C02",
+     "PUMSAVANA-025",
+     "PUMSAVANA-026"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PUMSAVANA-005"
     ]
@@ -2188,12 +2210,11 @@
    "bhadra": {
     "status": "STATED",
     "gating_record_ids": [
+     "GARBHADHANA-002-P3C01",
      "GARBHADHANA-014"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "calendar_recording": {
@@ -2206,12 +2227,11 @@
    "chandra_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "GARBHADHANA-005-P3C04",
      "GARBHADHANA-018"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-005-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -2264,12 +2284,12 @@
     "provenance_only_ids": []
    },
    "eclipses": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-004-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "GARBHADHANA-004"
     ]
@@ -2337,34 +2357,34 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-005-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-005-P3C01",
      "GARBHADHANA-005-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "GARBHADHANA-005"
     ]
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-002-P3C04",
      "GARBHADHANA-005-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
@@ -2372,6 +2392,7 @@
     "gating_record_ids": [
      "GARBHADHANA-001-P3C01",
      "GARBHADHANA-001-P3C02",
+     "GARBHADHANA-004-P3C07",
      "GARBHADHANA-008",
      "GARBHADHANA-016",
      "GARBHADHANA-019",
@@ -2381,9 +2402,7 @@
      "GARBHADHANA-001-P3C01",
      "GARBHADHANA-016"
     ],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-004-P3C07"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "GARBHADHANA-001"
     ]
@@ -2391,14 +2410,13 @@
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "GARBHADHANA-004-P3C04",
+     "GARBHADHANA-004-P3C06",
      "GARBHADHANA-011",
      "GARBHADHANA-015"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-004-P3C04",
-     "GARBHADHANA-004-P3C06"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -2490,34 +2508,37 @@
    "time_of_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "GARBHADHANA-007",
+     "GARBHADHANA-002-P3C03",
+     "GARBHADHANA-004-P3C05",
      "GARBHADHANA-012"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-007",
-     "GARBHADHANA-002-P3C03",
-     "GARBHADHANA-004-P3C05"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-002-P3C02"
     ],
+    "executable": [
+     "GARBHADHANA-002-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "GARBHADHANA-002"
     ]
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GARBHADHANA-003"
     ],
+    "executable": [
+     "GARBHADHANA-003"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -2537,16 +2558,16 @@
    "yoga": {
     "status": "STATED",
     "gating_record_ids": [
+     "GARBHADHANA-004-P3C02",
+     "GARBHADHANA-004-P3C03",
      "GARBHADHANA-009",
      "GARBHADHANA-010"
     ],
     "executable": [
+     "GARBHADHANA-004-P3C02",
      "GARBHADHANA-009"
     ],
-    "non_resolving_or_nongating_ids": [
-     "GARBHADHANA-004-P3C02",
-     "GARBHADHANA-004-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    }
   },
@@ -2573,11 +2594,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "JATAKARMA-003"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "JATAKARMA-003",
      "JATAKARMA-004-P3C01",
      "JATAKARMA-004-P3C02",
      "JATAKARMA-004-P3C03"
@@ -2757,12 +2779,11 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "JATAKARMA-002-P3C02",
      "JATAKARMA-011"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "JATAKARMA-002-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -2872,12 +2893,12 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "JATAKARMA-002-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "JATAKARMA-002"
     ]
@@ -3041,6 +3062,7 @@
    "event_relative_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "CHHATHI_SHASHTHI_PUJA-005",
      "CHHATHI_SHASHTHI_PUJA-013",
      "CHHATHI_SHASHTHI_PUJA-015",
      "CHHATHI_SHASHTHI_PUJA-017",
@@ -3051,6 +3073,7 @@
      "CHHATHI_SHASHTHI_PUJA-050"
     ],
     "executable": [
+     "CHHATHI_SHASHTHI_PUJA-005",
      "CHHATHI_SHASHTHI_PUJA-013",
      "CHHATHI_SHASHTHI_PUJA-015",
      "CHHATHI_SHASHTHI_PUJA-017",
@@ -3064,7 +3087,6 @@
      "CHHATHI_SHASHTHI_PUJA-001",
      "CHHATHI_SHASHTHI_PUJA-002",
      "CHHATHI_SHASHTHI_PUJA-004",
-     "CHHATHI_SHASHTHI_PUJA-005",
      "CHHATHI_SHASHTHI_PUJA-034",
      "CHHATHI_SHASHTHI_PUJA-035"
     ],
@@ -3270,6 +3292,8 @@
    "time_of_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "CHHATHI_SHASHTHI_PUJA-006",
+     "CHHATHI_SHASHTHI_PUJA-010",
      "CHHATHI_SHASHTHI_PUJA-014",
      "CHHATHI_SHASHTHI_PUJA-022",
      "CHHATHI_SHASHTHI_PUJA-041",
@@ -3278,16 +3302,15 @@
      "CHHATHI_SHASHTHI_PUJA-049"
     ],
     "executable": [
+     "CHHATHI_SHASHTHI_PUJA-006",
+     "CHHATHI_SHASHTHI_PUJA-010",
      "CHHATHI_SHASHTHI_PUJA-014",
      "CHHATHI_SHASHTHI_PUJA-022",
      "CHHATHI_SHASHTHI_PUJA-044",
      "CHHATHI_SHASHTHI_PUJA-047",
      "CHHATHI_SHASHTHI_PUJA-049"
     ],
-    "non_resolving_or_nongating_ids": [
-     "CHHATHI_SHASHTHI_PUJA-006",
-     "CHHATHI_SHASHTHI_PUJA-010"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "tithi": {
@@ -3461,6 +3484,7 @@
    "event_relative_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "NAMKARANA-013",
      "NAMKARANA-014",
      "NAMKARANA-016",
      "NAMKARANA-017",
@@ -3469,9 +3493,7 @@
      "NAMKARANA-026"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NAMKARANA-013"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ganda_moola": {
@@ -3527,44 +3549,47 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NAMKARANA-005"
     ],
+    "executable": [
+     "NAMKARANA-005"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "NAMKARANA-008",
      "NAMKARANA-025"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NAMKARANA-008"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NAMKARANA-001",
      "NAMKARANA-006"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "NAMKARANA-004",
      "NAMKARANA-022"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NAMKARANA-004"
+    "executable": [
+     "NAMKARANA-004",
+     "NAMKARANA-022"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -3680,21 +3705,20 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "NAMKARANA-007",
      "NAMKARANA-002-P3C06"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NAMKARANA-007"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NAMKARANA-003"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -3747,12 +3771,11 @@
     "status": "STATED",
     "gating_record_ids": [
      "NISHKRAMANA-001-P3C02",
+     "NISHKRAMANA-002-P3C04",
      "NISHKRAMANA-008"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NISHKRAMANA-002-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -3777,12 +3800,12 @@
     "provenance_only_ids": []
    },
    "chandra_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NISHKRAMANA-003-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -3918,27 +3941,28 @@
     "gating_record_ids": [
      "NISHKRAMANA-005",
      "NISHKRAMANA-001-P3C01",
+     "NISHKRAMANA-002-P3C01",
+     "NISHKRAMANA-002-P3C02",
+     "NISHKRAMANA-002-P3C03",
      "NISHKRAMANA-006",
      "NISHKRAMANA-009"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NISHKRAMANA-002-P3C01",
-     "NISHKRAMANA-002-P3C02",
-     "NISHKRAMANA-002-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "NISHKRAMANA-001",
      "NISHKRAMANA-002"
     ]
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NISHKRAMANA-003-P3C01"
     ],
+    "executable": [
+     "NISHKRAMANA-003-P3C01"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "NISHKRAMANA-003"
     ]
@@ -4028,12 +4052,12 @@
     "provenance_only_ids": []
    },
    "tara_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NISHKRAMANA-003-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "time_of_day": {
@@ -4051,12 +4075,12 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NISHKRAMANA-004"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -4104,12 +4128,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ANNAPRASHANA-007-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -4136,12 +4160,11 @@
    "chandra_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-006-P3C04",
      "ANNAPRASHANA-033"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-006-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -4224,12 +4247,11 @@
    "guru_shukra_asta": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-009",
      "ANNAPRASHANA-021"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-009"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "holashtak": {
@@ -4263,15 +4285,15 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-005-P3C01",
+     "ANNAPRASHANA-005-P3C02",
      "ANNAPRASHANA-023"
     ],
     "executable": [
+     "ANNAPRASHANA-005-P3C02",
      "ANNAPRASHANA-023"
     ],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-005-P3C01",
-     "ANNAPRASHANA-005-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ANNAPRASHANA-005"
     ]
@@ -4279,15 +4301,14 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
-     "ANNAPRASHANA-032"
-    ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
      "ANNAPRASHANA-011",
      "ANNAPRASHANA-006-P3C01",
      "ANNAPRASHANA-006-P3C02",
-     "ANNAPRASHANA-006-P3C03"
+     "ANNAPRASHANA-006-P3C03",
+     "ANNAPRASHANA-032"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ANNAPRASHANA-006"
     ]
@@ -4295,9 +4316,18 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-010",
      "ANNAPRASHANA-012",
+     "ANNAPRASHANA-014",
      "ANNAPRASHANA-015",
      "ANNAPRASHANA-016",
+     "ANNAPRASHANA-017",
+     "ANNAPRASHANA-018",
+     "ANNAPRASHANA-001-P3C01",
+     "ANNAPRASHANA-001-P3C02",
+     "ANNAPRASHANA-007-P3C01",
+     "ANNAPRASHANA-007-P3C03",
+     "ANNAPRASHANA-007-P3C04",
      "ANNAPRASHANA-024",
      "ANNAPRASHANA-025",
      "ANNAPRASHANA-027",
@@ -4306,17 +4336,7 @@
      "ANNAPRASHANA-035"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-010",
-     "ANNAPRASHANA-014",
-     "ANNAPRASHANA-017",
-     "ANNAPRASHANA-018",
-     "ANNAPRASHANA-001-P3C01",
-     "ANNAPRASHANA-001-P3C02",
-     "ANNAPRASHANA-007-P3C01",
-     "ANNAPRASHANA-007-P3C03",
-     "ANNAPRASHANA-007-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ANNAPRASHANA-001",
      "ANNAPRASHANA-007"
@@ -4325,26 +4345,27 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-004-P3C01",
+     "ANNAPRASHANA-004-P3C02",
      "ANNAPRASHANA-022",
      "ANNAPRASHANA-026",
      "ANNAPRASHANA-031"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-004-P3C01",
-     "ANNAPRASHANA-004-P3C02"
+    "executable": [
+     "ANNAPRASHANA-031"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ANNAPRASHANA-004"
     ]
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ANNAPRASHANA-013"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -4452,25 +4473,26 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "ANNAPRASHANA-002-C01",
+     "ANNAPRASHANA-002-C02",
+     "ANNAPRASHANA-002-C03",
      "ANNAPRASHANA-030"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "ANNAPRASHANA-002-C01",
-     "ANNAPRASHANA-002-C02",
-     "ANNAPRASHANA-002-C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ANNAPRASHANA-002"
     ]
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ANNAPRASHANA-003"
     ],
+    "executable": [
+     "ANNAPRASHANA-003"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -4504,42 +4526,40 @@
     "provenance_only_ids": []
    },
    "adhika_masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MUNDAN_CHUDAKARANA-007-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "age": {
     "status": "STATED",
     "gating_record_ids": [
      "MUNDAN_CHUDAKARANA-013",
+     "MUNDAN_CHUDAKARANA-015",
+     "MUNDAN_CHUDAKARANA-019",
      "MUNDAN_CHUDAKARANA-029"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-015",
-     "MUNDAN_CHUDAKARANA-019"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-006-P3C01",
+     "MUNDAN_CHUDAKARANA-006-P3C02",
+     "MUNDAN_CHUDAKARANA-006-P3C03",
+     "MUNDAN_CHUDAKARANA-006-P3C04",
+     "MUNDAN_CHUDAKARANA-007-P3C05",
      "MUNDAN_CHUDAKARANA-026",
      "MUNDAN_CHUDAKARANA-027",
      "MUNDAN_CHUDAKARANA-028"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-006-P3C01",
-     "MUNDAN_CHUDAKARANA-006-P3C02",
-     "MUNDAN_CHUDAKARANA-006-P3C03",
-     "MUNDAN_CHUDAKARANA-006-P3C04",
-     "MUNDAN_CHUDAKARANA-007-P3C05"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MUNDAN_CHUDAKARANA-006"
     ]
@@ -4547,17 +4567,18 @@
    "ayana": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-001-P3C03",
      "MUNDAN_CHUDAKARANA-023",
      "MUNDAN_CHUDAKARANA-030",
      "MUNDAN_CHUDAKARANA-037"
     ],
     "executable": [
+     "MUNDAN_CHUDAKARANA-001-P3C03",
      "MUNDAN_CHUDAKARANA-023",
      "MUNDAN_CHUDAKARANA-030"
     ],
     "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-010",
-     "MUNDAN_CHUDAKARANA-001-P3C03"
+     "MUNDAN_CHUDAKARANA-010"
     ],
     "provenance_only_ids": []
    },
@@ -4699,25 +4720,24 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MUNDAN_CHUDAKARANA-002-P3C02",
      "MUNDAN_CHUDAKARANA-005-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-005-P3C02",
+     "MUNDAN_CHUDAKARANA-005-P3C03",
      "MUNDAN_CHUDAKARANA-034"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-005-P3C02",
-     "MUNDAN_CHUDAKARANA-005-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MUNDAN_CHUDAKARANA-005"
     ]
@@ -4725,19 +4745,20 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
-     "MUNDAN_CHUDAKARANA-022",
-     "MUNDAN_CHUDAKARANA-024"
-    ],
-    "executable": [
-     "MUNDAN_CHUDAKARANA-024"
-    ],
-    "non_resolving_or_nongating_ids": [
      "MUNDAN_CHUDAKARANA-001-P3C01",
      "MUNDAN_CHUDAKARANA-001-P3C02",
      "MUNDAN_CHUDAKARANA-007-P3C01",
      "MUNDAN_CHUDAKARANA-007-P3C02",
-     "MUNDAN_CHUDAKARANA-007-P3C03"
+     "MUNDAN_CHUDAKARANA-007-P3C03",
+     "MUNDAN_CHUDAKARANA-022",
+     "MUNDAN_CHUDAKARANA-024"
     ],
+    "executable": [
+     "MUNDAN_CHUDAKARANA-001-P3C02",
+     "MUNDAN_CHUDAKARANA-007-P3C02",
+     "MUNDAN_CHUDAKARANA-024"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MUNDAN_CHUDAKARANA-001",
      "MUNDAN_CHUDAKARANA-007"
@@ -4747,12 +4768,12 @@
     "status": "STATED",
     "gating_record_ids": [
      "MUNDAN_CHUDAKARANA-016",
+     "MUNDAN_CHUDAKARANA-004-P3C01",
      "MUNDAN_CHUDAKARANA-021"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-012",
-     "MUNDAN_CHUDAKARANA-004-P3C01"
+     "MUNDAN_CHUDAKARANA-012"
     ],
     "provenance_only_ids": [
      "MUNDAN_CHUDAKARANA-004"
@@ -4766,11 +4787,12 @@
     "provenance_only_ids": []
    },
    "paksha": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-008"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-008",
      "MUNDAN_CHUDAKARANA-011"
     ],
     "provenance_only_ids": []
@@ -4804,13 +4826,13 @@
     "provenance_only_ids": []
    },
    "regional": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MUNDAN_CHUDAKARANA-014",
      "MUNDAN_CHUDAKARANA-017"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ritu": {
@@ -4853,12 +4875,12 @@
    "tara_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-004-P3C02",
      "MUNDAN_CHUDAKARANA-036"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-020",
-     "MUNDAN_CHUDAKARANA-004-P3C02"
+     "MUNDAN_CHUDAKARANA-020"
     ],
     "provenance_only_ids": []
    },
@@ -4872,29 +4894,31 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-003",
+     "MUNDAN_CHUDAKARANA-009",
      "MUNDAN_CHUDAKARANA-032",
      "MUNDAN_CHUDAKARANA-038",
      "MUNDAN_CHUDAKARANA-039"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "MUNDAN_CHUDAKARANA-003",
      "MUNDAN_CHUDAKARANA-009"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "MUNDAN_CHUDAKARANA-002-P3C01",
      "MUNDAN_CHUDAKARANA-025",
      "MUNDAN_CHUDAKARANA-033"
     ],
     "executable": [
+     "MUNDAN_CHUDAKARANA-002-P3C01",
      "MUNDAN_CHUDAKARANA-033"
     ],
-    "non_resolving_or_nongating_ids": [
-     "MUNDAN_CHUDAKARANA-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MUNDAN_CHUDAKARANA-002"
     ]
@@ -4988,12 +5012,11 @@
    "chaturmas": {
     "status": "STATED",
     "gating_record_ids": [
+     "KARNAVEDHA-001-P3C04",
      "KARNAVEDHA-011"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "KARNAVEDHA-001-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "choghadiya": {
@@ -5104,15 +5127,15 @@
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "KARNAVEDHA-004-C01",
      "KARNAVEDHA-004-C02",
      "KARNAVEDHA-004-C03",
      "KARNAVEDHA-004-C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "KARNAVEDHA-004"
     ]
@@ -5120,16 +5143,17 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
-     "KARNAVEDHA-009",
-     "KARNAVEDHA-010"
-    ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
      "KARNAVEDHA-001-P3C01",
      "KARNAVEDHA-001-P3C02",
      "KARNAVEDHA-001-P3C05",
-     "KARNAVEDHA-001-P3C06"
+     "KARNAVEDHA-001-P3C06",
+     "KARNAVEDHA-009",
+     "KARNAVEDHA-010"
     ],
+    "executable": [
+     "KARNAVEDHA-001-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "KARNAVEDHA-001"
     ]
@@ -5138,25 +5162,24 @@
     "status": "STATED",
     "gating_record_ids": [
      "KARNAVEDHA-005",
+     "KARNAVEDHA-003-P3C01",
      "KARNAVEDHA-007"
     ],
     "executable": [
      "KARNAVEDHA-007"
     ],
-    "non_resolving_or_nongating_ids": [
-     "KARNAVEDHA-003-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "KARNAVEDHA-003"
     ]
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "KARNAVEDHA-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -5239,21 +5262,20 @@
    "tara_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "KARNAVEDHA-003-P3C02",
      "KARNAVEDHA-012"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "KARNAVEDHA-003-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "time_of_day": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "KARNAVEDHA-006"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "tithi": {
@@ -5264,12 +5286,14 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "KARNAVEDHA-002"
     ],
+    "executable": [
+     "KARNAVEDHA-002"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -5328,13 +5352,14 @@
    "ayana": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIDYARAMBHA-001-P3C02",
+     "VIDYARAMBHA-004-P3C02",
      "VIDYARAMBHA-007"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "VIDYARAMBHA-001-P3C02",
+    "executable": [
      "VIDYARAMBHA-004-P3C02"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "bhadra": {
@@ -5473,12 +5498,12 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VIDYARAMBHA-003"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
@@ -5489,14 +5514,14 @@
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VIDYARAMBHA-001-P3C01",
      "VIDYARAMBHA-004-P3C01",
      "VIDYARAMBHA-004-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VIDYARAMBHA-001",
      "VIDYARAMBHA-004"
@@ -5505,15 +5530,14 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "VIDYARAMBHA-002",
      "VIDYARAMBHA-008",
      "VIDYARAMBHA-011"
     ],
     "executable": [
      "VIDYARAMBHA-008"
     ],
-    "non_resolving_or_nongating_ids": [
-     "VIDYARAMBHA-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -5619,12 +5643,12 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VIDYARAMBHA-005"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
@@ -5674,32 +5698,31 @@
     "provenance_only_ids": []
    },
    "age": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPANAYANA-013",
      "UPANAYANA-017",
      "UPANAYANA-018",
      "UPANAYANA-019",
      "UPANAYANA-020"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
-     "UPANAYANA-035",
-     "UPANAYANA-036"
-    ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
      "UPANAYANA-007",
      "UPANAYANA-005-P3C05",
      "UPANAYANA-005-P3C06",
      "UPANAYANA-008-P3C03",
-     "UPANAYANA-008-P3C04"
+     "UPANAYANA-008-P3C04",
+     "UPANAYANA-035",
+     "UPANAYANA-036"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -5730,12 +5753,12 @@
     "provenance_only_ids": []
    },
    "chandra_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPANAYANA-005-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -5862,14 +5885,13 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-005-P3C01",
+     "UPANAYANA-005-P3C02",
+     "UPANAYANA-005-P3C04",
      "UPANAYANA-049"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPANAYANA-005-P3C01",
-     "UPANAYANA-005-P3C02",
-     "UPANAYANA-005-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "UPANAYANA-005"
     ]
@@ -5877,18 +5899,18 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-001",
      "UPANAYANA-043",
      "UPANAYANA-044"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPANAYANA-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-004",
      "UPANAYANA-028",
      "UPANAYANA-040",
      "UPANAYANA-047",
@@ -5896,30 +5918,29 @@
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "UPANAYANA-004",
      "UPANAYANA-012"
     ],
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPANAYANA-003-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-002-P3C02",
      "UPANAYANA-029",
      "UPANAYANA-032"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "UPANAYANA-011",
-     "UPANAYANA-002-P3C02"
+     "UPANAYANA-011"
     ],
     "provenance_only_ids": []
    },
@@ -5964,14 +5985,14 @@
     "provenance_only_ids": []
    },
    "ritu": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPANAYANA-021",
      "UPANAYANA-022",
      "UPANAYANA-023"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ritual_direction": {
@@ -6009,12 +6030,12 @@
    "tara_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-006",
      "UPANAYANA-039",
      "UPANAYANA-048"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "UPANAYANA-006",
      "UPANAYANA-024",
      "UPANAYANA-027"
     ],
@@ -6023,29 +6044,27 @@
    "time_of_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-009",
+     "UPANAYANA-002-P3C03",
+     "UPANAYANA-003-P3C03",
      "UPANAYANA-034"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPANAYANA-009",
-     "UPANAYANA-002-P3C03",
-     "UPANAYANA-003-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-002-P3C01",
+     "UPANAYANA-008-P3C01",
+     "UPANAYANA-008-P3C02",
      "UPANAYANA-030",
      "UPANAYANA-031",
      "UPANAYANA-045"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPANAYANA-002-P3C01",
-     "UPANAYANA-008-P3C01",
-     "UPANAYANA-008-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "UPANAYANA-002",
      "UPANAYANA-008"
@@ -6054,14 +6073,13 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPANAYANA-003-P3C01",
+     "UPANAYANA-003-P3C02",
      "UPANAYANA-033",
      "UPANAYANA-046"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPANAYANA-003-P3C01",
-     "UPANAYANA-003-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "UPANAYANA-003"
     ]
@@ -6106,27 +6124,25 @@
    "age": {
     "status": "STATED",
     "gating_record_ids": [
+     "KESHANTA-006",
+     "KESHANTA-007",
      "KESHANTA-001-P3C01",
      "KESHANTA-010"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "KESHANTA-006",
-     "KESHANTA-007"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "KESHANTA-002",
+     "KESHANTA-008",
      "KESHANTA-001-P3C02",
      "KESHANTA-011"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "KESHANTA-002",
-     "KESHANTA-008"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -6467,13 +6483,12 @@
     "status": "STATED",
     "gating_record_ids": [
      "SAMAVARTANA-001",
+     "SAMAVARTANA-003-P3C02",
      "SAMAVARTANA-004",
      "SAMAVARTANA-010"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "SAMAVARTANA-003-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -6481,7 +6496,9 @@
     "gating_record_ids": [
      "SAMAVARTANA-007"
     ],
-    "executable": [],
+    "executable": [
+     "SAMAVARTANA-007"
+    ],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
@@ -6603,11 +6620,11 @@
    },
    "hora": {
     "status": "modern_factor_out_of_scope",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "gating_record_ids": [
      "SAMAVARTANA-003-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SAMAVARTANA-003"
     ]
@@ -6834,30 +6851,31 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-009",
      "GRIHA_PRAVESH_NEW-023",
+     "GRIHA_PRAVESH_NEW-007-C03-P4C02",
      "GRIHA_PRAVESH_NEW-037"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-009",
+    "executable": [
      "GRIHA_PRAVESH_NEW-007-C03-P4C02"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-001-P3C02",
      "GRIHA_PRAVESH_NEW-012",
      "GRIHA_PRAVESH_NEW-048",
      "GRIHA_PRAVESH_NEW-085",
      "GRIHA_PRAVESH_NEW-087"
     ],
     "executable": [
+     "GRIHA_PRAVESH_NEW-001-P3C02",
      "GRIHA_PRAVESH_NEW-012"
     ],
-    "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-001-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "bhadra": {
@@ -6880,11 +6898,11 @@
    "chandra_bala": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-007-C06",
      "GRIHA_PRAVESH_NEW-104"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-007-C06",
      "GRIHA_PRAVESH_NEW-072",
      "GRIHA_PRAVESH_NEW-079"
     ],
@@ -7023,7 +7041,11 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-007-C01",
+     "GRIHA_PRAVESH_NEW-007-C02",
+     "GRIHA_PRAVESH_NEW-007-C07",
      "GRIHA_PRAVESH_NEW-022",
+     "GRIHA_PRAVESH_NEW-007-C03-P4C01",
      "GRIHA_PRAVESH_NEW-038",
      "GRIHA_PRAVESH_NEW-039",
      "GRIHA_PRAVESH_NEW-057",
@@ -7031,15 +7053,15 @@
      "GRIHA_PRAVESH_NEW-096"
     ],
     "executable": [
-     "GRIHA_PRAVESH_NEW-022"
-    ],
-    "non_resolving_or_nongating_ids": [
      "GRIHA_PRAVESH_NEW-007-C01",
      "GRIHA_PRAVESH_NEW-007-C02",
-     "GRIHA_PRAVESH_NEW-007-C07",
+     "GRIHA_PRAVESH_NEW-022",
+     "GRIHA_PRAVESH_NEW-007-C03-P4C01",
+     "GRIHA_PRAVESH_NEW-077"
+    ],
+    "non_resolving_or_nongating_ids": [
      "GRIHA_PRAVESH_NEW-002-P3C02",
-     "GRIHA_PRAVESH_NEW-003-P3C05",
-     "GRIHA_PRAVESH_NEW-007-C03-P4C01"
+     "GRIHA_PRAVESH_NEW-003-P3C05"
     ],
     "provenance_only_ids": [
      "GRIHA_PRAVESH_NEW-007",
@@ -7049,6 +7071,7 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-007-C04",
      "GRIHA_PRAVESH_NEW-024",
      "GRIHA_PRAVESH_NEW-025",
      "GRIHA_PRAVESH_NEW-026",
@@ -7056,7 +7079,6 @@
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-007-C04",
      "GRIHA_PRAVESH_NEW-003-P3C01"
     ],
     "provenance_only_ids": [
@@ -7066,6 +7088,7 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-001-P3C01",
      "GRIHA_PRAVESH_NEW-014",
      "GRIHA_PRAVESH_NEW-015",
      "GRIHA_PRAVESH_NEW-019",
@@ -7078,6 +7101,7 @@
      "GRIHA_PRAVESH_NEW-102"
     ],
     "executable": [
+     "GRIHA_PRAVESH_NEW-001-P3C01",
      "GRIHA_PRAVESH_NEW-014",
      "GRIHA_PRAVESH_NEW-015",
      "GRIHA_PRAVESH_NEW-019",
@@ -7085,7 +7109,6 @@
      "GRIHA_PRAVESH_NEW-102"
     ],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-001-P3C01",
      "GRIHA_PRAVESH_NEW-003-P3C06"
     ],
     "provenance_only_ids": [
@@ -7245,11 +7268,12 @@
     "provenance_only_ids": []
    },
    "tara_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "GRIHA_PRAVESH_NEW-007-C05"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_NEW-007-C05",
      "GRIHA_PRAVESH_NEW-003-P3C02"
     ],
     "provenance_only_ids": []
@@ -7278,7 +7302,10 @@
      "GRIHA_PRAVESH_NEW-054",
      "GRIHA_PRAVESH_NEW-074"
     ],
-    "executable": [],
+    "executable": [
+     "GRIHA_PRAVESH_NEW-054",
+     "GRIHA_PRAVESH_NEW-074"
+    ],
     "non_resolving_or_nongating_ids": [
      "GRIHA_PRAVESH_NEW-003-P3C04",
      "GRIHA_PRAVESH_NEW-004-P3C01",
@@ -7495,15 +7522,16 @@
    "guru_shukra_asta": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_OLD-003",
      "GRIHA_PRAVESH_OLD-005",
      "GRIHA_PRAVESH_OLD-016",
      "GRIHA_PRAVESH_OLD-070"
     ],
     "executable": [
+     "GRIHA_PRAVESH_OLD-003",
      "GRIHA_PRAVESH_OLD-005"
     ],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_OLD-003",
      "GRIHA_PRAVESH_OLD-054"
     ],
     "provenance_only_ids": []
@@ -7561,6 +7589,7 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_OLD-001",
      "GRIHA_PRAVESH_OLD-004",
      "GRIHA_PRAVESH_OLD-013",
      "GRIHA_PRAVESH_OLD-044",
@@ -7568,9 +7597,10 @@
      "GRIHA_PRAVESH_OLD-067",
      "GRIHA_PRAVESH_OLD-069"
     ],
-    "executable": [],
+    "executable": [
+     "GRIHA_PRAVESH_OLD-001"
+    ],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_OLD-001",
      "GRIHA_PRAVESH_OLD-028",
      "GRIHA_PRAVESH_OLD-055"
     ],
@@ -7579,6 +7609,7 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRIHA_PRAVESH_OLD-002",
      "GRIHA_PRAVESH_OLD-006",
      "GRIHA_PRAVESH_OLD-008",
      "GRIHA_PRAVESH_OLD-015",
@@ -7589,10 +7620,10 @@
      "GRIHA_PRAVESH_OLD-063"
     ],
     "executable": [
+     "GRIHA_PRAVESH_OLD-002",
      "GRIHA_PRAVESH_OLD-006"
     ],
     "non_resolving_or_nongating_ids": [
-     "GRIHA_PRAVESH_OLD-002",
      "GRIHA_PRAVESH_OLD-041",
      "GRIHA_PRAVESH_OLD-066"
     ],
@@ -8267,12 +8298,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BHOOMI_PUJAN_SHILANYAS-006"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -8425,32 +8456,31 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "BHOOMI_PUJAN_SHILANYAS-002",
      "BHOOMI_PUJAN_SHILANYAS-013",
      "BHOOMI_PUJAN_SHILANYAS-015"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BHOOMI_PUJAN_SHILANYAS-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "BHOOMI_PUJAN_SHILANYAS-003",
      "BHOOMI_PUJAN_SHILANYAS-005",
      "BHOOMI_PUJAN_SHILANYAS-012",
      "BHOOMI_PUJAN_SHILANYAS-021",
      "BHOOMI_PUJAN_SHILANYAS-023"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BHOOMI_PUJAN_SHILANYAS-003"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "BHOOMI_PUJAN_SHILANYAS-001",
      "BHOOMI_PUJAN_SHILANYAS-010",
      "BHOOMI_PUJAN_SHILANYAS-011",
      "BHOOMI_PUJAN_SHILANYAS-018",
@@ -8458,18 +8488,16 @@
      "BHOOMI_PUJAN_SHILANYAS-024"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BHOOMI_PUJAN_SHILANYAS-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BHOOMI_PUJAN_SHILANYAS-004"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -8482,13 +8510,13 @@
     "provenance_only_ids": []
    },
    "panchaka": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BHOOMI_PUJAN_SHILANYAS-008",
      "BHOOMI_PUJAN_SHILANYAS-009"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "pitru_paksha": {
@@ -8636,12 +8664,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VASTU_SHANTI-003"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -8792,13 +8820,13 @@
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VASTU_SHANTI-002-P3C01",
      "VASTU_SHANTI-002-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "VASTU_SHANTI-002"
     ]
@@ -9131,24 +9159,25 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PROPERTY_PURCHASE-004-C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PROPERTY_PURCHASE-004-C02",
      "PROPERTY_PURCHASE-004-C03",
      "PROPERTY_PURCHASE-004-C04",
      "PROPERTY_PURCHASE-004-C05",
-     "PROPERTY_PURCHASE-004-C06",
+     "PROPERTY_PURCHASE-004-C06"
+    ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [
      "PROPERTY_PURCHASE-001-P3C02"
     ],
     "provenance_only_ids": [
@@ -9165,12 +9194,11 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "PROPERTY_PURCHASE-003-C01",
      "PROPERTY_PURCHASE-009"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PROPERTY_PURCHASE-003-C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PROPERTY_PURCHASE-003"
     ]
@@ -9278,25 +9306,24 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "PROPERTY_PURCHASE-003-C02",
      "PROPERTY_PURCHASE-008"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PROPERTY_PURCHASE-003-C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "PROPERTY_PURCHASE-002-P3C01",
+     "PROPERTY_PURCHASE-002-P3C02",
      "PROPERTY_PURCHASE-007"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
      "PROPERTY_PURCHASE-005",
-     "PROPERTY_PURCHASE-001-P3C01",
-     "PROPERTY_PURCHASE-002-P3C01",
-     "PROPERTY_PURCHASE-002-P3C02"
+     "PROPERTY_PURCHASE-001-P3C01"
     ],
     "provenance_only_ids": [
      "PROPERTY_PURCHASE-001",
@@ -9879,13 +9906,13 @@
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GOLD_JEWELLERY_PURCHASE-001-C01",
      "GOLD_JEWELLERY_PURCHASE-001-C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -10200,16 +10227,15 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "BUSINESS_SHOP_OPENING-002-C05",
+     "BUSINESS_SHOP_OPENING-002-C06",
+     "BUSINESS_SHOP_OPENING-002-C07",
      "BUSINESS_SHOP_OPENING-001-P3C05",
      "BUSINESS_SHOP_OPENING-001-P3C06",
      "BUSINESS_SHOP_OPENING-001-P3C07"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BUSINESS_SHOP_OPENING-002-C05",
-     "BUSINESS_SHOP_OPENING-002-C06",
-     "BUSINESS_SHOP_OPENING-002-C07"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -10222,11 +10248,11 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "BUSINESS_SHOP_OPENING-002-C03",
      "BUSINESS_SHOP_OPENING-001-P3C01"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "BUSINESS_SHOP_OPENING-002-C03",
      "BUSINESS_SHOP_OPENING-003"
     ],
     "provenance_only_ids": [
@@ -10234,12 +10260,12 @@
     ]
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BUSINESS_SHOP_OPENING-002-C08"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -10336,26 +10362,26 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "BUSINESS_SHOP_OPENING-002-C02",
      "BUSINESS_SHOP_OPENING-001-P3C02"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BUSINESS_SHOP_OPENING-002-C02"
+    "executable": [
+     "BUSINESS_SHOP_OPENING-001-P3C02"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "BUSINESS_SHOP_OPENING-002-C01",
+     "BUSINESS_SHOP_OPENING-002-C04",
      "BUSINESS_SHOP_OPENING-001-P3C03"
     ],
     "executable": [
      "BUSINESS_SHOP_OPENING-001-P3C03"
     ],
-    "non_resolving_or_nongating_ids": [
-     "BUSINESS_SHOP_OPENING-002-C01",
-     "BUSINESS_SHOP_OPENING-002-C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -10550,21 +10576,21 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_JOB-002-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_JOB-002-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -10577,21 +10603,20 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "NEW_JOB-001",
      "NEW_JOB-004"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NEW_JOB-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_JOB-002-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -10602,12 +10627,12 @@
     "provenance_only_ids": []
    },
    "panchaka": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_JOB-003"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "pitru_paksha": {
@@ -10697,12 +10722,11 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "NEW_JOB-002-P3C01",
      "NEW_JOB-005"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NEW_JOB-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "NEW_JOB-002"
     ]
@@ -10891,12 +10915,14 @@
    "karana": {
     "status": "STATED",
     "gating_record_ids": [
+     "CONTRACTS-005",
      "CONTRACTS-024"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "CONTRACTS-001",
+    "executable": [
      "CONTRACTS-005"
+    ],
+    "non_resolving_or_nongating_ids": [
+     "CONTRACTS-001"
     ],
     "provenance_only_ids": []
    },
@@ -10917,12 +10943,11 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "CONTRACTS-007",
      "CONTRACTS-025"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "CONTRACTS-007"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -10935,13 +10960,15 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "CONTRACTS-003",
      "CONTRACTS-022",
      "CONTRACTS-023",
      "CONTRACTS-027"
     ],
-    "executable": [],
+    "executable": [
+     "CONTRACTS-003"
+    ],
     "non_resolving_or_nongating_ids": [
-     "CONTRACTS-003",
      "CONTRACTS-008",
      "CONTRACTS-009",
      "CONTRACTS-020"
@@ -11057,20 +11084,22 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "CONTRACTS-004",
      "CONTRACTS-026"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "CONTRACTS-004"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "CONTRACTS-006"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "CONTRACTS-006",
      "CONTRACTS-011",
      "CONTRACTS-017",
      "CONTRACTS-018",
@@ -11104,13 +11133,12 @@
    "abhijit": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-005-P3C04",
      "TRAVEL-042",
      "TRAVEL-069"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "TRAVEL-005-P3C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "TRAVEL-005"
     ]
@@ -11134,6 +11162,7 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-004-P3C02",
      "TRAVEL-008-P3C02",
      "TRAVEL-008-P3C03",
      "TRAVEL-018",
@@ -11158,7 +11187,6 @@
     ],
     "non_resolving_or_nongating_ids": [
      "TRAVEL-014",
-     "TRAVEL-004-P3C02",
      "TRAVEL-095",
      "TRAVEL-096",
      "TRAVEL-097"
@@ -11244,6 +11272,10 @@
    "disha_shool": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-003-C01",
+     "TRAVEL-003-C02",
+     "TRAVEL-003-C03",
+     "TRAVEL-003-C04",
      "TRAVEL-020",
      "TRAVEL-021",
      "TRAVEL-022",
@@ -11255,18 +11287,17 @@
      "TRAVEL-086"
     ],
     "executable": [
+     "TRAVEL-003-C01",
+     "TRAVEL-003-C02",
+     "TRAVEL-003-C03",
+     "TRAVEL-003-C04",
      "TRAVEL-020",
      "TRAVEL-021",
      "TRAVEL-022",
      "TRAVEL-023",
      "TRAVEL-061"
     ],
-    "non_resolving_or_nongating_ids": [
-     "TRAVEL-003-C01",
-     "TRAVEL-003-C02",
-     "TRAVEL-003-C03",
-     "TRAVEL-003-C04"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "dur_muhurta": {
@@ -11379,10 +11410,8 @@
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "TRAVEL-006-C01",
      "TRAVEL-006-C02",
      "TRAVEL-006-C03",
@@ -11390,6 +11419,8 @@
      "TRAVEL-006-C05",
      "TRAVEL-006-C06"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "TRAVEL-006"
     ]
@@ -11406,6 +11437,8 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-001",
+     "TRAVEL-004-P3C01",
      "TRAVEL-015",
      "TRAVEL-016",
      "TRAVEL-017",
@@ -11416,6 +11449,8 @@
      "TRAVEL-085"
     ],
     "executable": [
+     "TRAVEL-001",
+     "TRAVEL-004-P3C01",
      "TRAVEL-015",
      "TRAVEL-016",
      "TRAVEL-017",
@@ -11423,8 +11458,6 @@
      "TRAVEL-085"
     ],
     "non_resolving_or_nongating_ids": [
-     "TRAVEL-001",
-     "TRAVEL-004-P3C01",
      "TRAVEL-090"
     ],
     "provenance_only_ids": []
@@ -11456,12 +11489,13 @@
    "panchaka": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-012",
      "TRAVEL-068"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "TRAVEL-012"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "pitru_paksha": {
@@ -11491,15 +11525,15 @@
     "provenance_only_ids": []
    },
    "regional": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "TRAVEL-007-P3C01",
      "TRAVEL-007-P3C02",
      "TRAVEL-007-P3C03",
      "TRAVEL-007-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "TRAVEL-007"
     ]
@@ -11563,15 +11597,15 @@
    "time_of_day": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-005-P3C01",
+     "TRAVEL-005-P3C02",
+     "TRAVEL-005-P3C03",
      "TRAVEL-036",
      "TRAVEL-037",
      "TRAVEL-079"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "TRAVEL-005-P3C01",
-     "TRAVEL-005-P3C02",
-     "TRAVEL-005-P3C03",
      "TRAVEL-089"
     ],
     "provenance_only_ids": []
@@ -11579,14 +11613,15 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "TRAVEL-002",
      "TRAVEL-029",
      "TRAVEL-031",
      "TRAVEL-058"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "TRAVEL-002"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
@@ -11677,12 +11712,12 @@
     "provenance_only_ids": []
    },
    "chandra_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-002-C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -11798,24 +11833,26 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-001-P3C06"
     ],
+    "executable": [
+     "SURGERY_MEDICAL-001-P3C06"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-003-C01",
      "SURGERY_MEDICAL-003-C03",
      "SURGERY_MEDICAL-001-P3C02",
      "SURGERY_MEDICAL-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SURGERY_MEDICAL-003"
     ]
@@ -11830,33 +11867,34 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "SURGERY_MEDICAL-006",
+     "SURGERY_MEDICAL-001-P3C04",
      "SURGERY_MEDICAL-007"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "SURGERY_MEDICAL-006",
+    "executable": [
      "SURGERY_MEDICAL-001-P3C04"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-002-C04",
      "SURGERY_MEDICAL-003-C02",
      "SURGERY_MEDICAL-003-C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-002-C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SURGERY_MEDICAL-002"
     ]
@@ -11946,27 +11984,28 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SURGERY_MEDICAL-005",
      "SURGERY_MEDICAL-002-C02",
      "SURGERY_MEDICAL-001-P3C05"
     ],
+    "executable": [
+     "SURGERY_MEDICAL-001-P3C05"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "SURGERY_MEDICAL-004",
+     "SURGERY_MEDICAL-001-P3C01",
      "SURGERY_MEDICAL-008",
      "SURGERY_MEDICAL-009"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "SURGERY_MEDICAL-004",
-     "SURGERY_MEDICAL-001-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "SURGERY_MEDICAL-001"
     ]
@@ -12168,7 +12207,10 @@
      "STARTING_MEDICINE-001-P3C02",
      "STARTING_MEDICINE-006"
     ],
-    "executable": [],
+    "executable": [
+     "STARTING_MEDICINE-001-P3C02",
+     "STARTING_MEDICINE-006"
+    ],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
@@ -12192,13 +12234,15 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "STARTING_MEDICINE-003",
      "STARTING_MEDICINE-001-P3C01",
+     "STARTING_MEDICINE-002-P3C01",
      "STARTING_MEDICINE-004"
     ],
-    "executable": [],
+    "executable": [
+     "STARTING_MEDICINE-002-P3C01"
+    ],
     "non_resolving_or_nongating_ids": [
-     "STARTING_MEDICINE-003",
-     "STARTING_MEDICINE-002-P3C01",
      "STARTING_MEDICINE-009"
     ],
     "provenance_only_ids": [
@@ -12318,14 +12362,14 @@
     "status": "STATED",
     "gating_record_ids": [
      "STARTING_MEDICINE-001-P3C03",
+     "STARTING_MEDICINE-002-P3C02",
      "STARTING_MEDICINE-007"
     ],
     "executable": [
+     "STARTING_MEDICINE-002-P3C02",
      "STARTING_MEDICINE-007"
     ],
-    "non_resolving_or_nongating_ids": [
-     "STARTING_MEDICINE-002-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -12547,13 +12591,13 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "SOWING-001-P3C01",
      "SOWING-005",
      "SOWING-006",
      "SOWING-008"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "SOWING-001-P3C01",
      "SOWING-004-P3C01"
     ],
     "provenance_only_ids": [
@@ -12564,12 +12608,11 @@
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "SOWING-002",
      "SOWING-007"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "SOWING-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -12671,11 +12714,12 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "SOWING-001-P3C02"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "SOWING-001-P3C02",
      "SOWING-004-P3C02"
     ],
     "provenance_only_ids": []
@@ -12872,12 +12916,15 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "HARVEST-002",
-     "HARVEST-001-P3C02",
+     "HARVEST-001-P3C02"
+    ],
+    "executable": [
+     "HARVEST-001-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [
      "HARVEST-003-P3C03"
     ],
     "provenance_only_ids": []
@@ -12897,11 +12944,12 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "HARVEST-001-P3C01"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "HARVEST-001-P3C01",
      "HARVEST-003-P3C01"
     ],
     "provenance_only_ids": [
@@ -13010,22 +13058,25 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "HARVEST-001-P3C04",
      "HARVEST-005"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "HARVEST-001-P3C04"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "HARVEST-001-P3C03",
      "HARVEST-004"
     ],
-    "executable": [],
+    "executable": [
+     "HARVEST-001-P3C03"
+    ],
     "non_resolving_or_nongating_ids": [
-     "HARVEST-001-P3C03",
      "HARVEST-003-P3C02"
     ],
     "provenance_only_ids": []
@@ -13105,12 +13156,12 @@
     "provenance_only_ids": []
    },
    "chandra_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "WELL_DIGGING-002-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -13226,24 +13277,26 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "WELL_DIGGING-003-P3C05"
     ],
+    "executable": [
+     "WELL_DIGGING-003-P3C05"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "WELL_DIGGING-002-P3C01",
      "WELL_DIGGING-002-P3C02",
      "WELL_DIGGING-002-P3C03",
      "WELL_DIGGING-003-P3C06"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "WELL_DIGGING-002"
     ]
@@ -13258,16 +13311,17 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "WELL_DIGGING-001",
+     "WELL_DIGGING-003-P3C01",
+     "WELL_DIGGING-003-P3C02",
      "WELL_DIGGING-005",
      "WELL_DIGGING-006",
      "WELL_DIGGING-007"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "WELL_DIGGING-001",
-     "WELL_DIGGING-003-P3C01",
-     "WELL_DIGGING-003-P3C02"
+    "executable": [
+     "WELL_DIGGING-003-P3C01"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "WELL_DIGGING-003"
     ]
@@ -13371,21 +13425,23 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "WELL_DIGGING-003-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "WELL_DIGGING-003-P3C03"
     ],
+    "executable": [
+     "WELL_DIGGING-003-P3C03"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -13435,6 +13491,7 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "IDOL_PRATISHTHA-005",
      "IDOL_PRATISHTHA-004-P3C03",
      "IDOL_PRATISHTHA-012",
      "IDOL_PRATISHTHA-021",
@@ -13442,9 +13499,7 @@
      "IDOL_PRATISHTHA-053"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "IDOL_PRATISHTHA-005"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -13605,15 +13660,14 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "IDOL_PRATISHTHA-003",
      "IDOL_PRATISHTHA-013",
      "IDOL_PRATISHTHA-026",
      "IDOL_PRATISHTHA-033",
      "IDOL_PRATISHTHA-051"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "IDOL_PRATISHTHA-003"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
@@ -13794,13 +13848,13 @@
    "tithi": {
     "status": "STATED",
     "gating_record_ids": [
+     "IDOL_PRATISHTHA-006",
      "IDOL_PRATISHTHA-017",
      "IDOL_PRATISHTHA-025",
      "IDOL_PRATISHTHA-045"
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "IDOL_PRATISHTHA-006",
      "IDOL_PRATISHTHA-002-P3C01"
     ],
     "provenance_only_ids": [
@@ -13865,21 +13919,20 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
+     "YAJNA_HAVAN-002",
      "YAJNA_HAVAN-004"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "YAJNA_HAVAN-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "YAJNA_HAVAN-003-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "YAJNA_HAVAN-003"
     ]
@@ -14025,12 +14078,12 @@
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "YAJNA_HAVAN-003-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -14041,25 +14094,24 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "YAJNA_HAVAN-003-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "YAJNA_HAVAN-001-P3C01",
+     "YAJNA_HAVAN-001-P3C02",
      "YAJNA_HAVAN-007",
      "YAJNA_HAVAN-008"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "YAJNA_HAVAN-001-P3C01",
-     "YAJNA_HAVAN-001-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "YAJNA_HAVAN-001"
     ]
@@ -14165,12 +14217,12 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "YAJNA_HAVAN-003-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
@@ -14225,12 +14277,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-003-P3C06"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -14376,53 +14428,52 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-003-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-003-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-001",
      "DIKSHA-004"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "DIKSHA-002-P3C01",
      "DIKSHA-005"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "DIKSHA-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "DIKSHA-002"
     ]
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-002-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -14489,12 +14540,12 @@
     "provenance_only_ids": []
    },
    "scope": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-003-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "sequence": {
@@ -14505,12 +14556,12 @@
     "provenance_only_ids": []
    },
    "tara_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-002-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "time_of_day": {
@@ -14521,12 +14572,12 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DIKSHA-003-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "DIKSHA-003"
     ]
@@ -14534,12 +14585,13 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "DIKSHA-003-P3C02",
      "DIKSHA-007"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "DIKSHA-003-P3C02"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -14734,22 +14786,22 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LOANS-005",
      "LOANS-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LOANS-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -14762,16 +14814,15 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "LOANS-003-C01",
+     "LOANS-003-C02",
+     "LOANS-001-P3C01",
      "LOANS-002-P3C04",
      "LOANS-007",
      "LOANS-010"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "LOANS-003-C01",
-     "LOANS-003-C02",
-     "LOANS-001-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "LOANS-001",
      "LOANS-003"
@@ -14780,13 +14831,12 @@
    "other_doshas": {
     "status": "STATED",
     "gating_record_ids": [
+     "LOANS-004-C03",
      "LOANS-002-P3C02",
      "LOANS-008"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "LOANS-004-C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -14881,27 +14931,26 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LOANS-004-C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "LOANS-006",
+     "LOANS-004-C01",
      "LOANS-002-P3C01",
      "LOANS-002-P3C05",
      "LOANS-011",
      "LOANS-012"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "LOANS-006",
-     "LOANS-004-C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "LOANS-002",
      "LOANS-004"
@@ -14955,12 +15004,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LEGAL_MATTERS-002-C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -15104,23 +15153,23 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LEGAL_MATTERS-002-C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LEGAL_MATTERS-002-C01",
      "LEGAL_MATTERS-002-C02",
      "LEGAL_MATTERS-002-C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "LEGAL_MATTERS-002"
     ]
@@ -15135,12 +15184,11 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "LEGAL_MATTERS-001-C01",
      "LEGAL_MATTERS-003"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "LEGAL_MATTERS-001-C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "LEGAL_MATTERS-001"
     ]
@@ -15251,12 +15299,12 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "LEGAL_MATTERS-001-C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -15467,23 +15515,23 @@
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "CRADLING-001-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "CRADLING-001"
     ]
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "CRADLING-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -15559,12 +15607,12 @@
     "provenance_only_ids": []
    },
    "scope": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "CRADLING-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "sequence": {
@@ -15803,34 +15851,32 @@
    "lagna_shuddhi": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPAVESHANA-001-P3C03",
      "UPAVESHANA-003"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPAVESHANA-001-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPAVESHANA-001-P3C01",
      "UPAVESHANA-002"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPAVESHANA-001-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "UPAVESHANA-001"
     ]
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPAVESHANA-001-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -15935,12 +15981,14 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "UPAVESHANA-001-P3C04"
     ],
+    "executable": [
+     "UPAVESHANA-001-P3C04"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
@@ -16165,14 +16213,13 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "TREE_PLANTING-001",
+     "TREE_PLANTING-002",
      "TREE_PLANTING-003",
      "TREE_PLANTING-004"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "TREE_PLANTING-001",
-     "TREE_PLANTING-002"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -16360,12 +16407,12 @@
     "provenance_only_ids": []
    },
    "chandra_bala": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PLOUGHING-001-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "chandra_vasa": {
@@ -16483,24 +16530,23 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "PLOUGHING-002-P3C01",
      "PLOUGHING-005"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PLOUGHING-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PLOUGHING-002"
     ]
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PLOUGHING-001-P3C03",
      "PLOUGHING-001-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -16513,6 +16559,7 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "PLOUGHING-001-P3C01",
      "PLOUGHING-003",
      "PLOUGHING-004",
      "PLOUGHING-006",
@@ -16520,9 +16567,7 @@
      "PLOUGHING-008"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "PLOUGHING-001-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "PLOUGHING-001"
     ]
@@ -16626,21 +16671,25 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PLOUGHING-002-P3C02"
     ],
+    "executable": [
+     "PLOUGHING-002-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "PLOUGHING-001-P3C02"
     ],
+    "executable": [
+     "PLOUGHING-001-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -16835,13 +16884,16 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GRAIN_STORAGE-001-P3C02",
      "GRAIN_STORAGE-002-P3C03"
     ],
+    "executable": [
+     "GRAIN_STORAGE-001-P3C02",
+     "GRAIN_STORAGE-002-P3C03"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
@@ -16861,13 +16913,14 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRAIN_STORAGE-001-P3C01",
+     "GRAIN_STORAGE-002-P3C01",
      "GRAIN_STORAGE-003"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "GRAIN_STORAGE-001-P3C01",
+    "executable": [
      "GRAIN_STORAGE-002-P3C01"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "GRAIN_STORAGE-001",
      "GRAIN_STORAGE-002"
@@ -16944,12 +16997,12 @@
     "provenance_only_ids": []
    },
    "scope": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "GRAIN_STORAGE-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "sequence": {
@@ -16983,12 +17036,13 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "GRAIN_STORAGE-002-P3C02",
      "GRAIN_STORAGE-004"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "executable": [
      "GRAIN_STORAGE-002-P3C02"
     ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -17183,12 +17237,12 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_GRAIN_EATING-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
@@ -17199,25 +17253,26 @@
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_GRAIN_EATING-001-P3C05"
     ],
+    "executable": [
+     "NEW_GRAIN_EATING-001-P3C05"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "NEW_GRAIN_EATING-001-P3C01",
      "NEW_GRAIN_EATING-003"
     ],
     "executable": [
      "NEW_GRAIN_EATING-003"
     ],
-    "non_resolving_or_nongating_ids": [
-     "NEW_GRAIN_EATING-001-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "NEW_GRAIN_EATING-001"
     ]
@@ -17323,30 +17378,34 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_GRAIN_EATING-001-P3C03"
     ],
+    "executable": [
+     "NEW_GRAIN_EATING-001-P3C03"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "NEW_GRAIN_EATING-001-P3C06"
     ],
+    "executable": [
+     "NEW_GRAIN_EATING-001-P3C06"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
     "status": "TEXT_TIED_RETAINED",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "gating_record_ids": [
      "NEW_GRAIN_EATING-001-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "yamaganda": {
@@ -17559,12 +17618,11 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "NEW_CLOTHES-001",
      "NEW_CLOTHES-003"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "NEW_CLOTHES-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -17724,12 +17782,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "JEWELLERY_WEARING-001"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -18228,12 +18286,12 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "JEWELLERY_MANUFACTURE-001"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -18563,14 +18621,13 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "CATTLE_TRADE-001",
      "CATTLE_TRADE-004",
      "CATTLE_TRADE-005",
      "CATTLE_TRADE-006"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "CATTLE_TRADE-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -18751,12 +18808,12 @@
     "provenance_only_ids": []
    },
    "bhadra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DEBT_REPAYMENT-002-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "calendar_recording": {
@@ -18845,11 +18902,11 @@
    },
    "gulika": {
     "status": "TEXT_TIED_RETAINED",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "gating_record_ids": [
      "DEBT_REPAYMENT-002-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "DEBT_REPAYMENT-002"
     ]
@@ -19029,12 +19086,11 @@
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
-     "DEBT_REPAYMENT-001"
-    ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+     "DEBT_REPAYMENT-001",
      "DEBT_REPAYMENT-003"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -19359,12 +19415,12 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "SHAVING-001"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
@@ -19433,12 +19489,12 @@
     "provenance_only_ids": []
    },
    "bhadra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-001-P3C08"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "calendar_recording": {
@@ -19554,12 +19610,12 @@
     "provenance_only_ids": []
    },
    "karana": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-001-P3C06"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "kharmas": {
@@ -19570,26 +19626,26 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-002-C01",
      "MEDICINE_PREPARATION-002-C02",
      "MEDICINE_PREPARATION-001-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MEDICINE_PREPARATION-002"
     ]
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-003",
      "MEDICINE_PREPARATION-001-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -19709,26 +19765,26 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-005",
      "MEDICINE_PREPARATION-001-P3C01",
      "MEDICINE_PREPARATION-001-P3C02",
      "MEDICINE_PREPARATION-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "MEDICINE_PREPARATION-001"
     ]
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-004"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -19746,12 +19802,12 @@
     "provenance_only_ids": []
    },
    "yoga": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "MEDICINE_PREPARATION-001-P3C07"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    }
   },
@@ -19946,12 +20002,12 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BATH_AFTER_ILLNESS-001-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "BATH_AFTER_ILLNESS-001"
     ]
@@ -19964,12 +20020,12 @@
     "provenance_only_ids": []
    },
    "paksha": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BATH_AFTER_ILLNESS-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "panchaka": {
@@ -20064,12 +20120,12 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BATH_AFTER_ILLNESS-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -20117,12 +20173,12 @@
     "provenance_only_ids": []
    },
    "apavada": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BRIDE_ENTRY-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "ayana": {
@@ -20283,13 +20339,13 @@
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BRIDE_ENTRY-001-P3C01",
      "BRIDE_ENTRY-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "BRIDE_ENTRY-001"
     ]
@@ -20297,14 +20353,13 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
+     "BRIDE_ENTRY-002-P3C01",
      "BRIDE_ENTRY-007",
      "BRIDE_ENTRY-008",
      "BRIDE_ENTRY-010"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BRIDE_ENTRY-002-P3C01"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "BRIDE_ENTRY-002"
     ]
@@ -20414,26 +20469,27 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BRIDE_ENTRY-002-P3C02"
     ],
+    "executable": [
+     "BRIDE_ENTRY-002-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
     "status": "STATED",
     "gating_record_ids": [
+     "BRIDE_ENTRY-002-P3C03",
      "BRIDE_ENTRY-004",
      "BRIDE_ENTRY-005"
     ],
     "executable": [
      "BRIDE_ENTRY-004"
     ],
-    "non_resolving_or_nongating_ids": [
-     "BRIDE_ENTRY-002-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -20633,56 +20689,55 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "DVIRAGAMANA-001-P3C05",
      "DVIRAGAMANA-005"
     ],
     "executable": [
+     "DVIRAGAMANA-001-P3C05",
      "DVIRAGAMANA-005"
     ],
-    "non_resolving_or_nongating_ids": [
-     "DVIRAGAMANA-001-P3C05"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DVIRAGAMANA-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "DVIRAGAMANA-001-P3C01",
+     "DVIRAGAMANA-001-P3C02",
      "DVIRAGAMANA-003",
      "DVIRAGAMANA-004"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "DVIRAGAMANA-001-P3C01",
-     "DVIRAGAMANA-001-P3C02"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "DVIRAGAMANA-001"
     ]
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DVIRAGAMANA-001-P3C06"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DVIRAGAMANA-002"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "paksha": {
@@ -20784,12 +20839,12 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "DVIRAGAMANA-001-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -20823,12 +20878,12 @@
     "provenance_only_ids": []
    },
    "adhika_masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C08"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "age": {
@@ -20846,12 +20901,14 @@
     "provenance_only_ids": []
    },
    "ayana": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C01"
     ],
+    "executable": [
+     "ROYAL_CORONATION-001-P3C01"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "ROYAL_CORONATION-001"
     ]
@@ -20955,12 +21012,12 @@
     "provenance_only_ids": []
    },
    "guru_shukra_asta": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "holashtak": {
@@ -20992,40 +21049,43 @@
     "provenance_only_ids": []
    },
    "lagna": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-002-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C03",
      "ROYAL_CORONATION-002-P3C03",
      "ROYAL_CORONATION-002-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C04"
     ],
+    "executable": [
+     "ROYAL_CORONATION-001-P3C04"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "ROYAL_CORONATION-002-P3C01"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
-     "ROYAL_CORONATION-002-P3C01",
      "ROYAL_CORONATION-005"
     ],
     "provenance_only_ids": [
@@ -21129,30 +21189,34 @@
     "provenance_only_ids": []
    },
    "time_of_day": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C07"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C05"
     ],
+    "executable": [
+     "ROYAL_CORONATION-001-P3C05"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "ROYAL_CORONATION-001-P3C06"
     ],
+    "executable": [
+     "ROYAL_CORONATION-001-P3C06"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -21368,12 +21432,12 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "VEDARAMBHA-001"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "other_doshas": {
@@ -21716,14 +21780,13 @@
    "masa": {
     "status": "STATED",
     "gating_record_ids": [
+     "UPAKARMA-001",
      "UPAKARMA-003",
      "UPAKARMA-009",
      "UPAKARMA-019"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "UPAKARMA-001"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "nakshatra": {
@@ -22062,12 +22125,11 @@
    "lagna": {
     "status": "STATED",
     "gating_record_ids": [
+     "BOAT_BUILDING-001-P3C03",
      "BOAT_BUILDING-004"
     ],
     "executable": [],
-    "non_resolving_or_nongating_ids": [
-     "BOAT_BUILDING-001-P3C03"
-    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
@@ -22085,12 +22147,15 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BOAT_BUILDING-001-P3C01",
-     "BOAT_BUILDING-002-P3C01",
+     "BOAT_BUILDING-002-P3C01"
+    ],
+    "executable": [
+     "BOAT_BUILDING-002-P3C01"
+    ],
+    "non_resolving_or_nongating_ids": [
      "BOAT_BUILDING-003"
     ],
     "provenance_only_ids": [
@@ -22204,13 +22269,16 @@
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "BOAT_BUILDING-001-P3C02",
      "BOAT_BUILDING-002-P3C02"
     ],
+    "executable": [
+     "BOAT_BUILDING-001-P3C02",
+     "BOAT_BUILDING-002-P3C02"
+    ],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -22370,12 +22438,12 @@
     "provenance_only_ids": []
    },
    "guru_shukra_asta": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "COIN_MINTING-001-P3C04"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "holashtak": {
@@ -22414,12 +22482,12 @@
     "provenance_only_ids": []
    },
    "lagna_shuddhi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "COIN_MINTING-001-P3C05"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "masa": {
@@ -22430,12 +22498,12 @@
     "provenance_only_ids": []
    },
    "nakshatra": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "COIN_MINTING-001-P3C01"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "COIN_MINTING-001"
     ]
@@ -22539,22 +22607,22 @@
     "provenance_only_ids": []
    },
    "tithi": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "COIN_MINTING-001-P3C03"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "vara": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [
+    "status": "STATED",
+    "gating_record_ids": [
      "COIN_MINTING-002",
      "COIN_MINTING-001-P3C02"
     ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
    "varjyam": {
@@ -22587,10 +22655,10 @@
    "records_total": 59,
    "provenance_only": 2,
    "active": 57,
-   "gating": 32,
-   "models_complete": 12,
+   "gating": 35,
+   "models_complete": 13,
    "models_partial": 2,
-   "models_unresolved": 18,
+   "models_unresolved": 20,
    "non_gating": 13,
    "non_resolving": 9,
    "profiles": 14,
@@ -22602,11 +22670,11 @@
     "sagai_vagdana::Nirnayasindhu::single::root",
     "sagai_vagdana::Varaha Grhyasutra::single::root"
    ],
-   "profiles_partial": 4,
+   "profiles_partial": 5,
    "profiles_unresolved": 1,
    "profiles_no_gating": 2,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "simantonnayana",
@@ -22614,15 +22682,14 @@
    "records_total": 174,
    "provenance_only": 7,
    "active": 167,
-   "gating": 116,
-   "models_complete": 50,
-   "models_partial": 0,
-   "models_unresolved": 66,
-   "non_gating": 17,
-   "non_resolving": 5,
+   "gating": 142,
+   "models_complete": 70,
+   "models_partial": 1,
+   "models_unresolved": 71,
+   "non_gating": 16,
+   "non_resolving": 7,
    "profiles": 35,
    "profiles_complete": [
-    "simantonnayana::Asvalayana Grhyasutra::single::root",
     "simantonnayana::Baudhayana Grhyasutra::single::root",
     "simantonnayana::Garuda Purana::single::root",
     "simantonnayana::Gobhila Grhyasutra::single::root",
@@ -22632,14 +22699,16 @@
     "simantonnayana::Khadira Grhyasutra::single::root",
     "simantonnayana::Paraskara Grhyasutra (with Parisista)::single::root",
     "simantonnayana::Saam TV: Dohale Jevan History::single::root",
+    "simantonnayana::Sankhayana Grhyasutra::single::root",
+    "simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root",
     "simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root",
     "simantonnayana::Yajnavalkya Smrti::single::root"
    ],
-   "profiles_partial": 11,
-   "profiles_unresolved": 9,
+   "profiles_partial": 15,
+   "profiles_unresolved": 6,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 29
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 2
   },
   {
    "id": "chhathi_shashthi_puja",
@@ -22647,8 +22716,8 @@
    "records_total": 53,
    "provenance_only": 0,
    "active": 53,
-   "gating": 17,
-   "models_complete": 16,
+   "gating": 20,
+   "models_complete": 19,
    "models_partial": 0,
    "models_unresolved": 1,
    "non_gating": 23,
@@ -22666,7 +22735,7 @@
    "profiles_unresolved": 0,
    "profiles_no_gating": 6,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 3
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "griha_pravesh_new",
@@ -22674,21 +22743,21 @@
    "records_total": 136,
    "provenance_only": 10,
    "active": 126,
-   "gating": 62,
-   "models_complete": 16,
-   "models_partial": 3,
-   "models_unresolved": 43,
+   "gating": 73,
+   "models_complete": 25,
+   "models_partial": 4,
+   "models_unresolved": 44,
    "non_gating": 18,
-   "non_resolving": 21,
+   "non_resolving": 35,
    "profiles": 29,
    "profiles_complete": [
     "griha_pravesh_new::Sankhayana Grhyasutra::single::root"
    ],
-   "profiles_partial": 7,
-   "profiles_unresolved": 8,
-   "profiles_no_gating": 11,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 25
+   "profiles_partial": 9,
+   "profiles_unresolved": 7,
+   "profiles_no_gating": 12,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "griha_pravesh_after_travel",
@@ -22701,7 +22770,7 @@
    "models_partial": 0,
    "models_unresolved": 38,
    "non_gating": 10,
-   "non_resolving": 44,
+   "non_resolving": 45,
    "profiles": 27,
    "profiles_complete": [
     "griha_pravesh_after_travel::Muhurta Ganapati::1910_claimed_typed::root"
@@ -22710,7 +22779,7 @@
    "profiles_unresolved": 10,
    "profiles_no_gating": 15,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 1
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "griha_pravesh_old",
@@ -22718,19 +22787,19 @@
    "records_total": 70,
    "provenance_only": 1,
    "active": 69,
-   "gating": 26,
-   "models_complete": 3,
+   "gating": 29,
+   "models_complete": 6,
    "models_partial": 0,
    "models_unresolved": 23,
    "non_gating": 4,
    "non_resolving": 36,
    "profiles": 14,
    "profiles_complete": [],
-   "profiles_partial": 2,
-   "profiles_unresolved": 6,
+   "profiles_partial": 3,
+   "profiles_unresolved": 5,
    "profiles_no_gating": 6,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 3
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "vivah",
@@ -22738,12 +22807,12 @@
    "records_total": 213,
    "provenance_only": 8,
    "active": 205,
-   "gating": 145,
-   "models_complete": 27,
+   "gating": 173,
+   "models_complete": 41,
    "models_partial": 2,
-   "models_unresolved": 116,
-   "non_gating": 12,
-   "non_resolving": 12,
+   "models_unresolved": 130,
+   "non_gating": 11,
+   "non_resolving": 21,
    "profiles": 31,
    "profiles_complete": [
     "vivah::Bharadvaja Grhyasutra::single::root",
@@ -22752,11 +22821,11 @@
     "vivah::Kathaka Grhyasutra (Laugaksi)::single::root",
     "vivah::Muhurta Ganapati::1885_naval_kishore_scan::root"
    ],
-   "profiles_partial": 11,
-   "profiles_unresolved": 7,
-   "profiles_no_gating": 7,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 36
+   "profiles_partial": 13,
+   "profiles_unresolved": 5,
+   "profiles_no_gating": 8,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "travel",
@@ -22764,22 +22833,23 @@
    "records_total": 126,
    "provenance_only": 6,
    "active": 120,
-   "gating": 78,
-   "models_complete": 16,
-   "models_partial": 1,
-   "models_unresolved": 61,
+   "gating": 101,
+   "models_complete": 24,
+   "models_partial": 5,
+   "models_unresolved": 72,
    "non_gating": 11,
-   "non_resolving": 4,
+   "non_resolving": 7,
    "profiles": 20,
    "profiles_complete": [
+    "travel::Muhurtha (B.V.Raman)::single::root",
     "travel::Narada Samhita (Jyotisha)::single::root",
     "travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root"
    ],
    "profiles_partial": 7,
    "profiles_unresolved": 3,
    "profiles_no_gating": 6,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 27
+   "profiles_pair_support_unresolved_only": 1,
+   "not_deciding_gating_latent": 1
   },
   {
    "id": "pumsavana",
@@ -22787,19 +22857,19 @@
    "records_total": 50,
    "provenance_only": 7,
    "active": 43,
-   "gating": 17,
-   "models_complete": 0,
+   "gating": 43,
+   "models_complete": 2,
    "models_partial": 0,
-   "models_unresolved": 17,
+   "models_unresolved": 41,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 13,
    "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 10,
+   "profiles_partial": 1,
+   "profiles_unresolved": 12,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 3,
-   "not_deciding_gating_latent": 26
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "garbhadhana",
@@ -22807,19 +22877,19 @@
    "records_total": 41,
    "provenance_only": 4,
    "active": 37,
-   "gating": 18,
-   "models_complete": 3,
+   "gating": 36,
+   "models_complete": 6,
    "models_partial": 0,
-   "models_unresolved": 15,
+   "models_unresolved": 30,
    "non_gating": 1,
    "non_resolving": 0,
    "profiles": 5,
    "profiles_complete": [],
    "profiles_partial": 2,
-   "profiles_unresolved": 2,
+   "profiles_unresolved": 3,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 18
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "jatakarma",
@@ -22827,19 +22897,19 @@
    "records_total": 20,
    "provenance_only": 2,
    "active": 18,
-   "gating": 6,
+   "gating": 9,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 6,
+   "models_unresolved": 9,
    "non_gating": 6,
    "non_resolving": 0,
    "profiles": 10,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 4,
+   "profiles_unresolved": 5,
    "profiles_no_gating": 4,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 6
+   "profiles_pair_support_unresolved_only": 1,
+   "not_deciding_gating_latent": 3
   },
   {
    "id": "namkarana",
@@ -22847,19 +22917,19 @@
    "records_total": 36,
    "provenance_only": 1,
    "active": 35,
-   "gating": 22,
-   "models_complete": 0,
+   "gating": 30,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 22,
+   "models_unresolved": 27,
    "non_gating": 5,
    "non_resolving": 0,
    "profiles": 11,
    "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_partial": 2,
    "profiles_unresolved": 7,
    "profiles_no_gating": 2,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 8
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "nishkramana",
@@ -22867,19 +22937,19 @@
    "records_total": 18,
    "provenance_only": 3,
    "active": 15,
-   "gating": 7,
-   "models_complete": 0,
+   "gating": 15,
+   "models_complete": 1,
    "models_partial": 0,
-   "models_unresolved": 7,
+   "models_unresolved": 14,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 5,
    "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_partial": 1,
    "profiles_unresolved": 4,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 8
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "annaprashana",
@@ -22887,19 +22957,19 @@
    "records_total": 55,
    "provenance_only": 7,
    "active": 48,
-   "gating": 19,
-   "models_complete": 1,
+   "gating": 44,
+   "models_complete": 4,
    "models_partial": 0,
-   "models_unresolved": 18,
+   "models_unresolved": 40,
    "non_gating": 0,
-   "non_resolving": 2,
+   "non_resolving": 4,
    "profiles": 13,
    "profiles_complete": [],
-   "profiles_partial": 1,
-   "profiles_unresolved": 7,
+   "profiles_partial": 3,
+   "profiles_unresolved": 10,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 5,
-   "not_deciding_gating_latent": 27
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "mundan_chudakarana",
@@ -22907,19 +22977,19 @@
    "records_total": 58,
    "provenance_only": 6,
    "active": 52,
-   "gating": 21,
-   "models_complete": 4,
-   "models_partial": 0,
-   "models_unresolved": 17,
-   "non_gating": 1,
-   "non_resolving": 0,
+   "gating": 47,
+   "models_complete": 10,
+   "models_partial": 1,
+   "models_unresolved": 36,
+   "non_gating": 0,
+   "non_resolving": 5,
    "profiles": 14,
    "profiles_complete": [],
-   "profiles_partial": 2,
-   "profiles_unresolved": 7,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 4,
-   "not_deciding_gating_latent": 30
+   "profiles_partial": 4,
+   "profiles_unresolved": 8,
+   "profiles_no_gating": 2,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "karnavedha",
@@ -22927,19 +22997,19 @@
    "records_total": 24,
    "provenance_only": 3,
    "active": 21,
-   "gating": 7,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 6,
+   "gating": 21,
+   "models_complete": 3,
+   "models_partial": 1,
+   "models_unresolved": 17,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 4,
    "profiles_complete": [],
-   "profiles_partial": 1,
-   "profiles_unresolved": 1,
+   "profiles_partial": 2,
+   "profiles_unresolved": 2,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 14
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "vidyarambha",
@@ -22947,19 +23017,19 @@
    "records_total": 17,
    "provenance_only": 2,
    "active": 15,
-   "gating": 5,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 4,
+   "gating": 13,
+   "models_complete": 2,
+   "models_partial": 1,
+   "models_unresolved": 10,
    "non_gating": 1,
-   "non_resolving": 0,
+   "non_resolving": 1,
    "profiles": 6,
    "profiles_complete": [],
-   "profiles_partial": 1,
-   "profiles_unresolved": 2,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 3,
-   "not_deciding_gating_latent": 9
+   "profiles_partial": 2,
+   "profiles_unresolved": 3,
+   "profiles_no_gating": 1,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "upanayana",
@@ -22967,19 +23037,19 @@
    "records_total": 67,
    "provenance_only": 4,
    "active": 63,
-   "gating": 23,
+   "gating": 53,
    "models_complete": 1,
    "models_partial": 0,
-   "models_unresolved": 22,
-   "non_gating": 3,
-   "non_resolving": 0,
+   "models_unresolved": 52,
+   "non_gating": 2,
+   "non_resolving": 8,
    "profiles": 10,
    "profiles_complete": [],
    "profiles_partial": 1,
-   "profiles_unresolved": 2,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 6,
-   "not_deciding_gating_latent": 37
+   "profiles_unresolved": 7,
+   "profiles_no_gating": 2,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "keshanta",
@@ -22987,19 +23057,19 @@
    "records_total": 13,
    "provenance_only": 1,
    "active": 12,
-   "gating": 4,
+   "gating": 8,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 4,
-   "non_gating": 1,
-   "non_resolving": 0,
+   "models_unresolved": 8,
+   "non_gating": 0,
+   "non_resolving": 4,
    "profiles": 5,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 2,
+   "profiles_unresolved": 4,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 7
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "samavartana",
@@ -23007,10 +23077,10 @@
    "records_total": 18,
    "provenance_only": 2,
    "active": 16,
-   "gating": 13,
-   "models_complete": 1,
+   "gating": 15,
+   "models_complete": 2,
    "models_partial": 0,
-   "models_unresolved": 12,
+   "models_unresolved": 13,
    "non_gating": 1,
    "non_resolving": 0,
    "profiles": 5,
@@ -23019,7 +23089,7 @@
    "profiles_unresolved": 4,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 2
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "bhoomi_pujan_shilanyas",
@@ -23027,19 +23097,19 @@
    "records_total": 25,
    "provenance_only": 0,
    "active": 25,
-   "gating": 14,
+   "gating": 21,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 14,
+   "models_unresolved": 21,
    "non_gating": 4,
    "non_resolving": 0,
    "profiles": 12,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 8,
+   "profiles_unresolved": 10,
    "profiles_no_gating": 2,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 7
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "vastu_shanti",
@@ -23047,19 +23117,19 @@
    "records_total": 10,
    "provenance_only": 1,
    "active": 9,
-   "gating": 3,
+   "gating": 6,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 3,
-   "non_gating": 3,
-   "non_resolving": 0,
+   "models_unresolved": 6,
+   "non_gating": 2,
+   "non_resolving": 1,
    "profiles": 6,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 3,
+   "profiles_unresolved": 4,
    "profiles_no_gating": 2,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "property_purchase",
@@ -23067,19 +23137,19 @@
    "records_total": 21,
    "provenance_only": 4,
    "active": 17,
-   "gating": 3,
+   "gating": 13,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 3,
+   "models_unresolved": 13,
    "non_gating": 0,
-   "non_resolving": 0,
+   "non_resolving": 4,
    "profiles": 3,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 14
+   "profiles_unresolved": 2,
+   "profiles_no_gating": 1,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "vehicle_purchase",
@@ -23107,19 +23177,19 @@
    "records_total": 4,
    "provenance_only": 1,
    "active": 3,
-   "gating": 0,
+   "gating": 2,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 0,
+   "models_unresolved": 2,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 2,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 1,
+   "not_deciding_gating_latent": 1
   },
   {
    "id": "business_shop_opening",
@@ -23127,19 +23197,19 @@
    "records_total": 18,
    "provenance_only": 2,
    "active": 16,
-   "gating": 7,
-   "models_complete": 2,
-   "models_partial": 0,
-   "models_unresolved": 5,
+   "gating": 15,
+   "models_complete": 3,
+   "models_partial": 1,
+   "models_unresolved": 11,
    "non_gating": 0,
    "non_resolving": 1,
    "profiles": 3,
    "profiles_complete": [],
    "profiles_partial": 1,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 8
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "new_job",
@@ -23147,19 +23217,19 @@
    "records_total": 9,
    "provenance_only": 1,
    "active": 8,
-   "gating": 2,
+   "gating": 8,
    "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
+   "models_partial": 1,
+   "models_unresolved": 7,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 1,
+   "profiles_unresolved": 3,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 6
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "contracts",
@@ -23167,19 +23237,19 @@
    "records_total": 27,
    "provenance_only": 1,
    "active": 26,
-   "gating": 6,
-   "models_complete": 0,
+   "gating": 11,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 6,
+   "models_unresolved": 8,
    "non_gating": 6,
-   "non_resolving": 0,
+   "non_resolving": 1,
    "profiles": 9,
    "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_partial": 1,
    "profiles_unresolved": 3,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 5,
-   "not_deciding_gating_latent": 14
+   "profiles_no_gating": 2,
+   "profiles_pair_support_unresolved_only": 3,
+   "not_deciding_gating_latent": 8
   },
   {
    "id": "surgery_medical",
@@ -23187,19 +23257,19 @@
    "records_total": 23,
    "provenance_only": 3,
    "active": 20,
-   "gating": 3,
-   "models_complete": 0,
+   "gating": 20,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 3,
+   "models_unresolved": 17,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 1,
+   "profiles_partial": 1,
+   "profiles_unresolved": 2,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 17
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "starting_medicine",
@@ -23207,19 +23277,21 @@
    "records_total": 16,
    "provenance_only": 2,
    "active": 14,
-   "gating": 10,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 9,
+   "gating": 13,
+   "models_complete": 5,
+   "models_partial": 1,
+   "models_unresolved": 7,
    "non_gating": 0,
    "non_resolving": 1,
    "profiles": 6,
-   "profiles_complete": [],
-   "profiles_partial": 1,
+   "profiles_complete": [
+    "starting_medicine::Nirnayasindhu::single::root"
+   ],
+   "profiles_partial": 2,
    "profiles_unresolved": 2,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "sowing",
@@ -23227,19 +23299,19 @@
    "records_total": 13,
    "provenance_only": 2,
    "active": 11,
-   "gating": 4,
+   "gating": 7,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 4,
+   "models_unresolved": 7,
    "non_gating": 0,
-   "non_resolving": 1,
+   "non_resolving": 4,
    "profiles": 6,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 3,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 6
+   "profiles_unresolved": 4,
+   "profiles_no_gating": 2,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "harvest",
@@ -23247,19 +23319,19 @@
    "records_total": 12,
    "provenance_only": 2,
    "active": 10,
-   "gating": 2,
-   "models_complete": 0,
+   "gating": 7,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 2,
+   "models_unresolved": 4,
    "non_gating": 0,
-   "non_resolving": 0,
+   "non_resolving": 3,
    "profiles": 3,
    "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_partial": 1,
    "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 8
+   "profiles_no_gating": 1,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "well_digging",
@@ -23267,19 +23339,19 @@
    "records_total": 17,
    "provenance_only": 2,
    "active": 15,
-   "gating": 3,
-   "models_complete": 0,
+   "gating": 14,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 3,
+   "models_unresolved": 11,
    "non_gating": 0,
-   "non_resolving": 0,
+   "non_resolving": 1,
    "profiles": 5,
    "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 3,
+   "profiles_partial": 1,
+   "profiles_unresolved": 4,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 12
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "idol_pratishtha",
@@ -23287,19 +23359,19 @@
    "records_total": 66,
    "provenance_only": 3,
    "active": 63,
-   "gating": 46,
+   "gating": 49,
    "models_complete": 6,
    "models_partial": 0,
-   "models_unresolved": 40,
+   "models_unresolved": 43,
    "non_gating": 10,
-   "non_resolving": 0,
+   "non_resolving": 4,
    "profiles": 9,
    "profiles_complete": [],
    "profiles_partial": 4,
    "profiles_unresolved": 5,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 7
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "yajna_havan",
@@ -23307,19 +23379,19 @@
    "records_total": 17,
    "provenance_only": 2,
    "active": 15,
-   "gating": 4,
+   "gating": 11,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 4,
+   "models_unresolved": 11,
    "non_gating": 3,
-   "non_resolving": 0,
+   "non_resolving": 1,
    "profiles": 7,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 3,
-   "profiles_no_gating": 2,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 8
+   "profiles_unresolved": 4,
+   "profiles_no_gating": 3,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "diksha",
@@ -23327,6 +23399,190 @@
    "records_total": 16,
    "provenance_only": 2,
    "active": 14,
+   "gating": 14,
+   "models_complete": 1,
+   "models_partial": 0,
+   "models_unresolved": 13,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 2,
+   "profiles_complete": [],
+   "profiles_partial": 1,
+   "profiles_unresolved": 1,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "loans",
+   "priority": false,
+   "records_total": 25,
+   "provenance_only": 4,
+   "active": 21,
+   "gating": 21,
+   "models_complete": 0,
+   "models_partial": 0,
+   "models_unresolved": 21,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 5,
+   "profiles_complete": [],
+   "profiles_partial": 0,
+   "profiles_unresolved": 5,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "legal_matters",
+   "priority": false,
+   "records_total": 10,
+   "provenance_only": 2,
+   "active": 8,
+   "gating": 8,
+   "models_complete": 0,
+   "models_partial": 0,
+   "models_unresolved": 8,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 2,
+   "profiles_complete": [],
+   "profiles_partial": 0,
+   "profiles_unresolved": 2,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "cradling",
+   "priority": false,
+   "records_total": 6,
+   "provenance_only": 1,
+   "active": 5,
+   "gating": 5,
+   "models_complete": 0,
+   "models_partial": 0,
+   "models_unresolved": 5,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 2,
+   "profiles_complete": [],
+   "profiles_partial": 0,
+   "profiles_unresolved": 2,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "upaveshana",
+   "priority": false,
+   "records_total": 9,
+   "provenance_only": 1,
+   "active": 8,
+   "gating": 6,
+   "models_complete": 1,
+   "models_partial": 1,
+   "models_unresolved": 4,
+   "non_gating": 2,
+   "non_resolving": 0,
+   "profiles": 2,
+   "profiles_complete": [],
+   "profiles_partial": 1,
+   "profiles_unresolved": 1,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "tree_planting",
+   "priority": false,
+   "records_total": 4,
+   "provenance_only": 0,
+   "active": 4,
+   "gating": 4,
+   "models_complete": 0,
+   "models_partial": 1,
+   "models_unresolved": 3,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 4,
+   "profiles_complete": [],
+   "profiles_partial": 0,
+   "profiles_unresolved": 4,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "ploughing",
+   "priority": false,
+   "records_total": 15,
+   "provenance_only": 2,
+   "active": 13,
+   "gating": 13,
+   "models_complete": 2,
+   "models_partial": 1,
+   "models_unresolved": 10,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 6,
+   "profiles_complete": [],
+   "profiles_partial": 1,
+   "profiles_unresolved": 5,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "grain_storage",
+   "priority": false,
+   "records_total": 10,
+   "provenance_only": 2,
+   "active": 8,
+   "gating": 8,
+   "models_complete": 4,
+   "models_partial": 0,
+   "models_unresolved": 4,
+   "non_gating": 0,
+   "non_resolving": 0,
+   "profiles": 3,
+   "profiles_complete": [
+    "grain_storage::Nirnayasindhu::single::root"
+   ],
+   "profiles_partial": 1,
+   "profiles_unresolved": 1,
+   "profiles_no_gating": 0,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "new_grain_eating",
+   "priority": false,
+   "records_total": 9,
+   "provenance_only": 1,
+   "active": 8,
+   "gating": 7,
+   "models_complete": 4,
+   "models_partial": 1,
+   "models_unresolved": 2,
+   "non_gating": 1,
+   "non_resolving": 0,
+   "profiles": 3,
+   "profiles_complete": [
+    "new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root"
+   ],
+   "profiles_partial": 1,
+   "profiles_unresolved": 0,
+   "profiles_no_gating": 1,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
+  },
+  {
+   "id": "new_clothes",
+   "priority": false,
+   "records_total": 3,
+   "provenance_only": 0,
+   "active": 3,
    "gating": 3,
    "models_complete": 0,
    "models_partial": 0,
@@ -23339,189 +23595,7 @@
    "profiles_unresolved": 2,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 11
-  },
-  {
-   "id": "loans",
-   "priority": false,
-   "records_total": 25,
-   "provenance_only": 4,
-   "active": 21,
-   "gating": 11,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 11,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 5,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 2,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 3,
-   "not_deciding_gating_latent": 10
-  },
-  {
-   "id": "legal_matters",
-   "priority": false,
-   "records_total": 10,
-   "provenance_only": 2,
-   "active": 8,
-   "gating": 1,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 1,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 2,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 7
-  },
-  {
-   "id": "cradling",
-   "priority": false,
-   "records_total": 6,
-   "provenance_only": 1,
-   "active": 5,
-   "gating": 2,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 2,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 3
-  },
-  {
-   "id": "upaveshana",
-   "priority": false,
-   "records_total": 9,
-   "provenance_only": 1,
-   "active": 8,
-   "gating": 2,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
-   "non_gating": 2,
-   "non_resolving": 0,
-   "profiles": 2,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 4
-  },
-  {
-   "id": "tree_planting",
-   "priority": false,
-   "records_total": 4,
-   "provenance_only": 0,
-   "active": 4,
-   "gating": 2,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 4,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 2,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 2
-  },
-  {
-   "id": "ploughing",
-   "priority": false,
-   "records_total": 15,
-   "provenance_only": 2,
-   "active": 13,
-   "gating": 6,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 6,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 6,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 5,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 7
-  },
-  {
-   "id": "grain_storage",
-   "priority": false,
-   "records_total": 10,
-   "provenance_only": 2,
-   "active": 8,
-   "gating": 2,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 3,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 1,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 6
-  },
-  {
-   "id": "new_grain_eating",
-   "priority": false,
-   "records_total": 9,
-   "provenance_only": 1,
-   "active": 8,
-   "gating": 1,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 0,
-   "non_gating": 1,
-   "non_resolving": 0,
-   "profiles": 3,
-   "profiles_complete": [
-    "new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root"
-   ],
-   "profiles_partial": 0,
-   "profiles_unresolved": 0,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 6
-  },
-  {
-   "id": "new_clothes",
-   "priority": false,
-   "records_total": 3,
-   "provenance_only": 0,
-   "active": 3,
-   "gating": 2,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 2,
-   "non_gating": 0,
-   "non_resolving": 0,
-   "profiles": 2,
-   "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 2,
-   "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 1
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "jewellery_wearing",
@@ -23529,19 +23603,19 @@
    "records_total": 3,
    "provenance_only": 0,
    "active": 3,
-   "gating": 2,
+   "gating": 3,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 2,
+   "models_unresolved": 3,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 2,
+   "profiles_unresolved": 3,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 1
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "jewellery_manufacture",
@@ -23549,19 +23623,19 @@
    "records_total": 1,
    "provenance_only": 0,
    "active": 1,
-   "gating": 0,
+   "gating": 1,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 0,
+   "models_unresolved": 1,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 1,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 1
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "cattle_trade",
@@ -23569,19 +23643,19 @@
    "records_total": 7,
    "provenance_only": 0,
    "active": 7,
-   "gating": 6,
+   "gating": 7,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 6,
+   "models_unresolved": 7,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 5,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 4,
+   "profiles_unresolved": 5,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 1
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "debt_repayment",
@@ -23589,19 +23663,19 @@
    "records_total": 8,
    "provenance_only": 1,
    "active": 7,
-   "gating": 4,
+   "gating": 7,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 4,
+   "models_unresolved": 7,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 4,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 3,
+   "profiles_unresolved": 4,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "shaving",
@@ -23609,19 +23683,19 @@
    "records_total": 3,
    "provenance_only": 0,
    "active": 3,
-   "gating": 2,
+   "gating": 3,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 2,
+   "models_unresolved": 3,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 2,
+   "profiles_unresolved": 3,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 1
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "medicine_preparation",
@@ -23629,19 +23703,19 @@
    "records_total": 17,
    "provenance_only": 2,
    "active": 15,
-   "gating": 2,
+   "gating": 15,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 2,
+   "models_unresolved": 15,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 4,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 2,
+   "profiles_unresolved": 4,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 13
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "bath_after_illness",
@@ -23649,19 +23723,19 @@
    "records_total": 4,
    "provenance_only": 1,
    "active": 3,
-   "gating": 0,
+   "gating": 3,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 0,
+   "models_unresolved": 3,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 1,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 3
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "bride_entry",
@@ -23669,19 +23743,19 @@
    "records_total": 19,
    "provenance_only": 2,
    "active": 17,
-   "gating": 10,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 9,
+   "gating": 16,
+   "models_complete": 2,
+   "models_partial": 1,
+   "models_unresolved": 13,
    "non_gating": 0,
    "non_resolving": 1,
    "profiles": 7,
    "profiles_complete": [],
-   "profiles_partial": 1,
+   "profiles_partial": 2,
    "profiles_unresolved": 4,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 6
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "dviragamana",
@@ -23689,19 +23763,19 @@
    "records_total": 13,
    "provenance_only": 1,
    "active": 12,
-   "gating": 5,
-   "models_complete": 1,
-   "models_partial": 0,
-   "models_unresolved": 4,
+   "gating": 12,
+   "models_complete": 2,
+   "models_partial": 1,
+   "models_unresolved": 9,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
-   "profiles_partial": 1,
+   "profiles_partial": 2,
    "profiles_unresolved": 1,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 7
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "royal_coronation",
@@ -23709,19 +23783,19 @@
    "records_total": 18,
    "provenance_only": 2,
    "active": 16,
-   "gating": 1,
-   "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 1,
+   "gating": 13,
+   "models_complete": 4,
+   "models_partial": 1,
+   "models_unresolved": 8,
    "non_gating": 0,
-   "non_resolving": 1,
+   "non_resolving": 3,
    "profiles": 5,
    "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_partial": 1,
    "profiles_unresolved": 1,
-   "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 3,
-   "not_deciding_gating_latent": 14
+   "profiles_no_gating": 3,
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "vedarambha",
@@ -23729,19 +23803,19 @@
    "records_total": 1,
    "provenance_only": 0,
    "active": 1,
-   "gating": 0,
+   "gating": 1,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 0,
+   "models_unresolved": 1,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 1,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 1,
-   "not_deciding_gating_latent": 1
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "upakarma",
@@ -23749,10 +23823,10 @@
    "records_total": 36,
    "provenance_only": 0,
    "active": 36,
-   "gating": 32,
+   "gating": 33,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 32,
+   "models_unresolved": 33,
    "non_gating": 3,
    "non_resolving": 0,
    "profiles": 2,
@@ -23761,7 +23835,7 @@
    "profiles_unresolved": 2,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 1
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "boat_building",
@@ -23769,19 +23843,21 @@
    "records_total": 9,
    "provenance_only": 2,
    "active": 7,
-   "gating": 1,
-   "models_complete": 0,
+   "gating": 6,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 1,
+   "models_unresolved": 3,
    "non_gating": 0,
    "non_resolving": 1,
    "profiles": 4,
-   "profiles_complete": [],
-   "profiles_partial": 0,
+   "profiles_complete": [
+    "boat_building::Nirnayasindhu::single::root"
+   ],
+   "profiles_partial": 1,
    "profiles_unresolved": 1,
    "profiles_no_gating": 1,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 5
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   },
   {
    "id": "coin_minting",
@@ -23789,19 +23865,19 @@
    "records_total": 7,
    "provenance_only": 1,
    "active": 6,
-   "gating": 0,
+   "gating": 6,
    "models_complete": 0,
-   "models_partial": 0,
-   "models_unresolved": 0,
+   "models_partial": 1,
+   "models_unresolved": 5,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 2,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 0,
+   "profiles_unresolved": 2,
    "profiles_no_gating": 0,
-   "profiles_pair_support_unresolved_only": 2,
-   "not_deciding_gating_latent": 6
+   "profiles_pair_support_unresolved_only": 0,
+   "not_deciding_gating_latent": 0
   }
  ]
 }

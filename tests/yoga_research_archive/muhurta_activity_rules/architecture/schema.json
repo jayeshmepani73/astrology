@@ -779,6 +779,163 @@
      "type": "array"
     }
    }
+  },
+  "definition": {
+   "type": "object",
+   "required": [
+    "id",
+    "term",
+    "kind",
+    "field",
+    "members",
+    "predicate",
+    "not_stated_members",
+    "status",
+    "judgment_calls",
+    "source",
+    "scope_rule",
+    "conflicts_with",
+    "unlocks"
+   ],
+   "properties": {
+    "kind": {
+     "enum": [
+      "tithi",
+      "nak",
+      "sign"
+     ]
+    },
+    "status": {
+     "enum": [
+      "USABLE",
+      "READING_UNCERTAIN",
+      "OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS"
+     ]
+    },
+    "members": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": [
+         "integer",
+         "string"
+        ]
+       }
+      }
+     ]
+    },
+    "predicate": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "#/$defs/predicate"
+      }
+     ]
+    },
+    "source": {
+     "type": "object",
+     "required": [
+      "witness_id",
+      "work",
+      "same_text_works",
+      "author_group",
+      "tradition",
+      "citation",
+      "file",
+      "line_start",
+      "line_end",
+      "quote_span",
+      "quote_sha256",
+      "file_sha256",
+      "classical"
+     ],
+     "properties": {
+      "classical": {
+       "const": true
+      },
+      "quote_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "file_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "quote_span": {
+       "type": "string",
+       "minLength": 1
+      },
+      "line_start": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "line_end": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "conflicts_with": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "unlocks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "record_id",
+       "scope"
+      ],
+      "properties": {
+       "scope": {
+        "enum": [
+         "same_text",
+         "same_tradition",
+         "cross_source"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "definitions": {
+   "type": "object",
+   "required": [
+    "kind",
+    "version",
+    "policy",
+    "token_map",
+    "excluded_tokens",
+    "witnesses",
+    "definitions",
+    "terms_not_stated_in_records"
+   ],
+   "properties": {
+    "kind": {
+     "const": "definitions_registry"
+    },
+    "definitions": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/definition"
+     }
+    }
+   }
   }
  }
 }

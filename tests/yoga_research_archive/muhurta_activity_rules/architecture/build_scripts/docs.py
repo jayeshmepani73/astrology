@@ -74,12 +74,27 @@ L+=['','### 0.2b PASS4B decisions (relayed by J) and PASS7B application','',
 '| PASS7B 2b | No quote joins CHHATHI-006/-010. | P7A-ALT-CHHATHI-BKS-WINDOW dropped; both retained; precedence NOT_STATED; both PASS7B-unresolved (not deciding). |',
 '| PASS7B 2c | P7-EDGE-001 guard as text. | guard = VIVAH-187 conjunction (death after vagdana, मासमंतरात् NOT_STATED, shanti, cow, vagdana redone); never TRUE; edge applied three-state, not certifiable. |',
 '| PASS7B 3 | CHHATHI-003 monthly Shukla shashthi festival, narrative. | tag narrative_attestation_not_rule → NON_RESOLVING_EVIDENCE. |','',
-'### 0.2c PASS4B formalization judgment calls for J to confirm','']+['- **%s**: %s'%kv for kv in sorted(M4B.JUDGMENT_CALLS.items())]+['- **J-10**: Raman (text_type modern_compilation in the corpus) falls under the modern/documentary switch; J named only Drik, Saam TV and Vishwakosh.']
+'### 0.2c PASS4B formalization judgment calls for J to confirm','']+['- **%s**: %s'%kv for kv in sorted(M4B.JUDGMENT_CALLS.items())]+['- **J-10**: see M4B.JUDGMENT_CALLS (confirmed in PASS4C).']
+_DEF=json.loads((A/'definitions.json').read_text(encoding='utf-8')) if (A/'definitions.json').exists() else None
+L+=['','### 0.2d PASS4C: J\'s answers (relayed by J, 2026-11-12 10:59 IST) and the definition registry','',
+'| # | Status (relayed by J) | Implementation |','|---|---|---|']+['| %s | %s | %s |'%(k,M4B.J_STATUS[k],M4B.JUDGMENT_CALLS[k].replace('|','/')[:400]) for k in sorted(M4B.J_STATUS,key=lambda k:int(k[2:]))]
+if _DEF:
+    import collections as _c
+    _st=_c.Counter(d['status'] for d in _DEF['definitions'])
+    L+=['','**Class-term resolution policy (J\'s PASS4C instruction (a))**: a class term in a record resolves only from a definition stated in a classical text of the frozen corpus — the record\'s own text (and its commentary layer) first; else, only when the record\'s own text states none, a cited cross_source classical definition tagged with citation and tradition. Conflicting cross_source definitions become selectable DEFINITION_VARIANT groups (no default). Modern sources never define; a record of a modern text type never gets terms resolved. A same-text definition that is illegible in the frozen scan blocks the fallback (NOT_STATED). No definition → NOT_STATED (unknown is never allow).',
+    '','Registry: `definitions.json` (%d definitions: %s; %d witnesses, every quote re-read from the frozen files and sha256-pinned in validate.py).'%(len(_DEF['definitions']),', '.join('%s %d'%kv for kv in sorted(_st.items())),len(_DEF['witnesses'])),
+    '','Terms left undefined:','']+['- %s: %s'%kv for kv in _DEF['excluded_tokens'].items()]
+    _T=json.loads((A/'pair_support_tags.json').read_text())
+    if 'pass7c' in _T.get('provenance',{}):
+        _p=_T['provenance']['pass7c']
+        L+=['','**PASS7C (separate step)**: PASS7C_REPORT.md appeared at 11:18 IST; frozen with its rules.json, precedence_pass7.json, validation.json, changes.json, CHANGELOG.md, sources/pass7c/* and pass7c_work/* in `frozen_pass7c/` (manifest sha256 `%s`). `build_scripts/apply_pass7c.py` transcribed %d tags into pair_support_tags.json; %d records stay unresolved (not deciding). Only direct_activity decides. Pre-step outputs kept in `pass4c_before_pass7c/`. PASS7C\'s P7-EDGE-001 fix (winners VIVAH-188 + VIVAH-187; guard = grown girl + VIVAH-187 conditions; मरणेपि "even", no "only") matches the J-8 runtime guard already in place; no runtime change. PASS7C\'s record-level notes (GRIHA_PRAVESH_NEW-002-P3C01/02 GE→direct, निन्द्यं quote, CRADLING-001-P3C01, ANNAPRASHANA-017, SIMANTONNAYANA-012, surgery polarity) are research-side and not applied; SURGERY_MEDICAL-001-P3C05 is already modelled ALLOW (J-1), consistent with PASS7C note 7.'%(_p['frozen_manifest_sha256'],_p['moved_to_tags'],_p['still_unresolved'])]
+    L+=['','**Reference points (b)**: same text\'s general chapter only. Result: 0 conditions unlocked — tara/chandra bala name no person/count origin; Guru/Shukra asta spans are not stated (NP day counts in VIVAH-119 are READING_UNCERTAIN); "exclude birth star" does not say whose; VIVAH-137 states a lagna reference but needs a house-counting convention and a new input field → listed as a candidate for J, not unlocked.',
+    '','**Hedged rules (c)**: unchanged (QUALIFIER_OR_HEDGE stays NOT_FORMALIZED).']
 L+=['','### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)','',
 '- Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.',
 '- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts.',
 '- Natal-star, circumstance and performer facts are caller-declared booleans/enums.',
-'- Class terms (rikta, dhruva, male stars, benefics, movable lagna…) are executable only where the same source defines them; "Purvas"/"Uttaras" read literally as the three nakshatras each.','',
+'- Class terms (rikta, dhruva, kshipra, parva, movable/fixed/male lagna…) are executable only through `definitions.json` (§0.2d): same text first, else tagged cross_source classical definition, conflicts as variants; benefics, puṇya and other undefined terms stay NOT_STATED; "Purvas"/"Uttaras" read literally as the three nakshatras each.','',
 '## 1. Numbered justified priorities','',
 'Evaluation is a single deterministic top-down pass; each priority is checked once, with early RETURN.','',
 '| # | Priority | Why N before N+1 |','|---|---|---|',

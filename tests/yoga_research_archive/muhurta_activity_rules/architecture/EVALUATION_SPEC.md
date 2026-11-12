@@ -59,6 +59,15 @@ Variant groups: P5-C08 (CROSS_SOURCE), P7-C05 (CROSS_SOURCE)
 - BLOCKED SAGAI_VAGDANA-011 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=nakshatra — cite: Baudhayana Grhyasutra 1.1.14
 - Non-gating (kept, not evaluated): SAGAI_VAGDANA-012
 
+### sagai_vagdana::Muhurta Chintamani::single::root — PARTIAL
+Stages: vara_varana
+Variant groups: P7-C05 (CROSS_SOURCE)
+
+- P8 SAGAI_VAGDANA-001-P3C02 EXECUTABLE: IF nakshatra.name ∈ {Rohini, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Krittika, PurvaPhalguni, PurvaAshadha, PurvaBhadrapada} THEN ALLOW — applies when scope.stage ∈ {vara_varana} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 6.10–11
+- BLOCKED SAGAI_VAGDANA-001-P3C01 NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED factor=nakshatra — cite: MC 6.10–11
+- BLOCKED SAGAI_VAGDANA-002 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=vara — cite: MC 6.11
+- Non-gating (kept, not evaluated): SAGAI_VAGDANA-004, SAGAI_VAGDANA-005
+
 ### sagai_vagdana::Muhurta Prakasha (Chaturthi Lal, with Bhashatika)::single::root — PARTIAL
 Stages: kanya_varana, vagdana
 
@@ -106,26 +115,15 @@ Variant groups: P7-C05 (CROSS_SOURCE)
 
 - Non-resolving evidence (never resolves): SAGAI_VAGDANA-024
 
-### sagai_vagdana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): SAGAI_VAGDANA-004, SAGAI_VAGDANA-005
-
 ### sagai_vagdana::Sankhayana Grhyasutra::single::root — NO_GATING_CONDITION
 
 - Non-gating (kept, not evaluated): SAGAI_VAGDANA-055, SAGAI_VAGDANA-056, SAGAI_VAGDANA-057
 
 ## simantonnayana (PRIORITY)
 
-- Inputs used by executable checks: custom.prescribes_candidate, lagna.sign, nakshatra.name, paksha, pregnancy.delivered, pregnancy.is_first, pregnancy.month_ordinal, pregnancy.month_system, pregnancy.quickening_occurred, rite.omitted_before_birth, ritual.holding_son, ritual.nandimukha_on_previous_day, scope.stage, simanta.performed_in_earlier_pregnancy, simanta.samskara_view, time.named_segments, tithi.ordinal, vara
-- Complete profiles: simantonnayana::Asvalayana Grhyasutra::single::root, simantonnayana::Baudhayana Grhyasutra::single::root, simantonnayana::Garuda Purana::single::root, simantonnayana::Gobhila Grhyasutra::single::root, simantonnayana::Jyotirnibandha::single::root, simantonnayana::Kausitaki Grhyasutra::single::root, simantonnayana::Kauthuma Grhyasutra::single::root, simantonnayana::Khadira Grhyasutra::single::root, simantonnayana::Paraskara Grhyasutra (with Parisista)::single::root, simantonnayana::Saam TV: Dohale Jevan History::single::root, simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root, simantonnayana::Yajnavalkya Smrti::single::root
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, yoga | STATED: apavada, bhadra, calendar_recording, chandra_bala, event_relative_day, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, scope, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
-
-### simantonnayana::Asvalayana Grhyasutra::single::root — COMPLETE
-Stages: simanta
-Variant groups: P2-C07 (CROSS_SOURCE)
-
-- P6 SIMANTONNAYANA-013 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
-- Non-gating (kept, not evaluated): SIMANTONNAYANA-016, SIMANTONNAYANA-093, SIMANTONNAYANA-094, SIMANTONNAYANA-095
+- Inputs used by executable checks: custom.prescribes_candidate, lagna.sign, nakshatra.name, navamsha.sign, paksha, pregnancy.delivered, pregnancy.is_first, pregnancy.month_ordinal, pregnancy.month_system, pregnancy.quickening_occurred, rite.omitted_before_birth, ritual.holding_son, ritual.nandimukha_on_previous_day, ritual.pumsavana_previously_performed, scope.stage, simanta.performed_in_earlier_pregnancy, simanta.samskara_view, time.named_segments, tithi.is_amavasya, tithi.ordinal, vara
+- Complete profiles: simantonnayana::Baudhayana Grhyasutra::single::root, simantonnayana::Garuda Purana::single::root, simantonnayana::Gobhila Grhyasutra::single::root, simantonnayana::Jyotirnibandha::single::root, simantonnayana::Kausitaki Grhyasutra::single::root, simantonnayana::Kauthuma Grhyasutra::single::root, simantonnayana::Khadira Grhyasutra::single::root, simantonnayana::Paraskara Grhyasutra (with Parisista)::single::root, simantonnayana::Saam TV: Dohale Jevan History::single::root, simantonnayana::Sankhayana Grhyasutra::single::root, simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root, simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root, simantonnayana::Yajnavalkya Smrti::single::root
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, karana, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, yoga | STATED: apavada, bhadra, calendar_recording, chandra_bala, event_relative_day, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, scope, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### simantonnayana::Baudhayana Grhyasutra::single::root — COMPLETE
 Stages: simanta
@@ -192,6 +190,19 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - P8 SIMANTONNAYANA-034 EXECUTABLE: IF pregnancy.month_ordinal ∈ {7} THEN ALLOW — applies when scope.stage ∈ {dohale_jevan_as_described} — endpoints: INTEGER_EQUALITY on caller-supplied pregnancy month ordinal; month system/counting NOT_STATED_IN_TEXTS unless the profile states it — cite: Saam TV: Dohale Jevan History Dohale Jevan custom timing paragraph
 
+### simantonnayana::Sankhayana Grhyasutra::single::root — COMPLETE
+Stages: simanta
+Variant groups: P2-C07 (CROSS_SOURCE)
+
+- P6 SIMANTONNAYANA-019 EXECUTABLE: IF pregnancy.month_ordinal ∈ {7} THEN REQUIRE — applies when (scope.stage ∈ {simanta} AND pregnancy.is_first ∈ {True}) — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)
+- Non-resolving evidence (never resolves): SIMANTONNAYANA-020
+
+### simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — COMPLETE
+Variant groups: P2-C07 (CROSS_SOURCE)
+
+- P6 SIMANTONNAYANA-021 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 6, 8} THEN REQUIRE — applies when ((scope.stage ∈ {simanta} AND pregnancy.is_first ∈ {True}) AND ritual.pumsavana_previously_performed ∈ {True}) — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34
+- Non-resolving evidence (never resolves): SIMANTONNAYANA-022
+
 ### simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root — COMPLETE
 Stages: simanta
 
@@ -203,6 +214,24 @@ Stages: simanta
 Variant groups: P6-C08 (CROSS_SOURCE)
 
 - P6 SIMANTONNAYANA-091 EXECUTABLE: IF pregnancy.month_ordinal ∈ {6, 8} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: INTEGER_EQUALITY on caller-supplied pregnancy month ordinal; month system/counting NOT_STATED_IN_TEXTS unless the profile states it — cite: Yajnavalkya Smrti YajñS_1.11
+
+### simantonnayana::Apastamba Grhyasutra::single::root — PARTIAL
+Stages: simanta
+Variant groups: P2-C07 (CROSS_SOURCE), P6-C09 (CROSS_SOURCE)
+
+- P6 SIMANTONNAYANA-017 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4} THEN REQUIRE — applies when (scope.stage ∈ {simanta} AND pregnancy.is_first ∈ {True}) — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- P6 SIMANTONNAYANA-018 EXECUTABLE: IF pregnancy.is_first ∈ {True} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- BLOCKED SIMANTONNAYANA-104 NON_EXECUTABLE/TEXT_SEMANTICS_NOT_SELECTION factor=time_of_day — cite: Apastamba Grhyasutra 14.7–8
+- Non-gating (kept, not evaluated): SIMANTONNAYANA-102, SIMANTONNAYANA-103, SIMANTONNAYANA-105
+
+### simantonnayana::Asvalayana Grhyasutra::single::root — PARTIAL
+Stages: simanta
+Variant groups: P2-C07 (CROSS_SOURCE)
+
+- P6 SIMANTONNAYANA-013 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- P6 SIMANTONNAYANA-014 EXECUTABLE: IF paksha ∈ {Shukla} THEN REQUIRE — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- BLOCKED SIMANTONNAYANA-015 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=nakshatra — cite: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Non-gating (kept, not evaluated): SIMANTONNAYANA-016, SIMANTONNAYANA-093, SIMANTONNAYANA-094, SIMANTONNAYANA-095
 
 ### simantonnayana::Chaturvarga Chintamani (Hemadri), Kalanirnaya portion::single::root — PARTIAL
 Stages: simanta, simanta_postpartum_missed
@@ -226,6 +255,25 @@ Edges: P7-EDGE-003
 - BLOCKED SIMANTONNAYANA-146 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=lagna — cite: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
 - BLOCKED SIMANTONNAYANA-147 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=lagna_shuddhi — cite: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
 
+### simantonnayana::Dharmasindhu::single::root — PARTIAL
+Stages: simanta, simanta_postpartum_missed
+Variant groups: P4-C01 (IN_SOURCE), P7-C06 (CROSS_SOURCE), SIMANTA_MONTHS (CROSS_SOURCE)
+Edges: P4-EDGE-001, P4-EDGE-002, P4-EDGE-003
+
+- P6 SIMANTONNAYANA-010-P3C01 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 8, 6, 5, 9} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Simantakala
+- P8 SIMANTONNAYANA-010-P3C03 EXECUTABLE: IF (rite.omitted_before_birth ∈ {True} AND ritual.holding_son ∈ {True}) THEN ALLOW — applies when scope.stage ∈ {simanta_postpartum_missed} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-010-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=scope — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-011-P4C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Dharmasindhu, Simantakala
+- BLOCKED SIMANTONNAYANA-048 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Dharmasindhu Simantakala opening cross-reference + Pumsavana tithi paragraph
+- BLOCKED SIMANTONNAYANA-049 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Dharmasindhu Simantakala cross-reference + Pumsavana star paragraph
+- BLOCKED SIMANTONNAYANA-050 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Dharmasindhu Simantakala frequency sentences
+- BLOCKED SIMANTONNAYANA-051 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Dharmasindhu Simantakala Katyayana sentence
+
 ### simantonnayana::Gujarati Vishwakosh, Samskara::single::root — PARTIAL
 Stages: simanta
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
@@ -243,12 +291,18 @@ Variant groups: P5-C01 (CROSS_SOURCE)
 
 ### simantonnayana::Muhurta Chintamani::single::root — PARTIAL
 Stages: simanta
-Variant groups: SIMANTA_MONTHS (CROSS_SOURCE)
+Variant groups: P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE), SIMANTA_MONTHS (CROSS_SOURCE), SIMANTA_WEEKDAYS (CROSS_SOURCE)
 
+- P5 SIMANTONNAYANA-004 EXECUTABLE: IF (tithi.ordinal ∈ {4, 9, 14, 12, 6, 8} OR tithi.is_amavasya ∈ {True}) THEN FORBID — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8
 - P6 SIMANTONNAYANA-001-P3C01 EXECUTABLE: IF pregnancy.month_ordinal ∈ {6, 8} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8–10
+- P8 SIMANTONNAYANA-001-P3C03 EXECUTABLE: IF lagna.sign ∈ {Aries, Gemini, Leo, Libra, Sagittarius, Aquarius} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8–10
+- P8 SIMANTONNAYANA-001-P3C04 EXECUTABLE: IF navamsha.sign ∈ {Aries, Gemini, Leo, Libra, Sagittarius, Aquarius} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8–10
+- P8 SIMANTONNAYANA-002 EXECUTABLE: IF vara ∈ {Thursday, Sunday, Tuesday} THEN RECOMMEND — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8
+- P8 SIMANTONNAYANA-003 EXECUTABLE: IF nakshatra.name ∈ {Mrigashira, Pushya, Mula, Shravana, Punarvasu, Hasta, Revati, Rohini, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada} THEN RECOMMEND — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.8
 - BLOCKED SIMANTONNAYANA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.8–10
-- BLOCKED SIMANTONNAYANA-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.8–10
-- BLOCKED SIMANTONNAYANA-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.8–10
+- BLOCKED SIMANTONNAYANA-006-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.8
+- BLOCKED SIMANTONNAYANA-006-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.8
+- BLOCKED SIMANTONNAYANA-012 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288
 
 ### simantonnayana::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 Stages: simanta
@@ -258,23 +312,38 @@ Stages: simanta
 
 ### simantonnayana::Muhurta Martanda (Narayana)::single::root — PARTIAL
 Stages: simanta
-Variant groups: P7-C06 (CROSS_SOURCE), P7-C07 (CROSS_SOURCE)
+Variant groups: P4C-DEFVAR-SIMANTONNAYANA-124 (DEFINITION_VARIANT), P7-C06 (CROSS_SOURCE), P7-C07 (CROSS_SOURCE)
 
+- P5 SIMANTONNAYANA-124 EXECUTABLE: IF NOT_STATED[parva: DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative] THEN FORBID — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41) — alternatives: parva=MP: (tithi.ordinal ∈ {4, 9, 14} OR (tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True})); parva=VP: (tithi.ordinal ∈ {4, 9, 14} OR (tithi.ordinal ∈ {8, 14} OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True})); parva=VVS: (tithi.ordinal ∈ {4, 9, 14} OR ((paksha ∈ {Krishna} AND tithi.ordinal ∈ {8, 14}) OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True}))
 - P6 SIMANTONNAYANA-123 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 6, 8} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: INTEGER_EQUALITY on caller-supplied pregnancy month ordinal; month system/counting NOT_STATED_IN_TEXTS unless the profile states it — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
-- BLOCKED SIMANTONNAYANA-124 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=tithi — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - BLOCKED SIMANTONNAYANA-125 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=lagna_shuddhi — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - BLOCKED SIMANTONNAYANA-126 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=nakshatra — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - BLOCKED SIMANTONNAYANA-127 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=lagna — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 - BLOCKED SIMANTONNAYANA-128 NON_EXECUTABLE/TEXT_READING_UNCERTAIN factor=paksha — cite: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 
-### simantonnayana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root — PARTIAL
-Variant groups: P5-C01 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE)
+### simantonnayana::Muhurtha (B.V.Raman)::single::root — PARTIAL
+Stages: simanta
+Variant groups: P2-C07 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE), SIMANTA_MONTHS (CROSS_SOURCE), SIMANTA_WEEKDAYS (CROSS_SOURCE)
+Edges: P4-EDGE-004
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- P5 SIMANTONNAYANA-009 PARTIAL: IF vara ∈ {Sunday, Tuesday, Saturday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, VII p.57
+- P6 SIMANTONNAYANA-007-C01 EXECUTABLE: IF pregnancy.month_ordinal ∈ {5, 7} THEN REQUIRE — applies when (scope.stage ∈ {simanta} AND pregnancy.is_first ∈ {True}) — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58
+- P6 SIMANTONNAYANA-007-C02 EXECUTABLE: IF pregnancy.is_first ∈ {True} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58
+- BLOCKED SIMANTONNAYANA-007-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58
+- BLOCKED SIMANTONNAYANA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Raman, Muhurtha, 1948 first-edition witness, VII p.58
+- BLOCKED SIMANTONNAYANA-052 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurtha (B.V.Raman) VII printed58/PDF63
+- BLOCKED SIMANTONNAYANA-053 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurtha (B.V.Raman) VII printed57/PDF62
+- BLOCKED SIMANTONNAYANA-054 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Muhurtha (B.V.Raman) VII printed57/PDF62
+
+### simantonnayana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root — PARTIAL
+Variant groups: P4C-DEFVAR-SIMANTONNAYANA-072 (DEFINITION_VARIANT), P5-C01 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE)
+
+- P5 SIMANTONNAYANA-072 EXECUTABLE: IF NOT_STATED[parva: DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative] THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322 — alternatives: parva=MP: (tithi.ordinal ∈ {4, 9, 14} OR (tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True})); parva=VP: (tithi.ordinal ∈ {4, 9, 14} OR (tithi.ordinal ∈ {8, 14} OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True})); parva=VVS: (tithi.ordinal ∈ {4, 9, 14} OR ((paksha ∈ {Krishna} AND tithi.ordinal ∈ {8, 14}) OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True}))
 - P8 SIMANTONNAYANA-073 EXECUTABLE: IF vara ∈ {Tuesday, Thursday, Sunday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - BLOCKED SIMANTONNAYANA-069 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321
 - BLOCKED SIMANTONNAYANA-070 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
 - BLOCKED SIMANTONNAYANA-071 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
-- BLOCKED SIMANTONNAYANA-072 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - BLOCKED SIMANTONNAYANA-074 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - BLOCKED SIMANTONNAYANA-075 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
 - BLOCKED SIMANTONNAYANA-076 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325
@@ -284,6 +353,7 @@ Variant groups: P5-C01 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOUR
 Stages: simanta
 Variant groups: P3-C02 (IN_SOURCE), P7-C10 (CROSS_SOURCE)
 
+- P5 SIMANTONNAYANA-041 EXECUTABLE: IF nakshatra.name ∈ {Mula, Jyeshtha, Ardra, Ashlesha, Vishakha, Krittika, PurvaPhalguni, PurvaAshadha, PurvaBhadrapada, Bharani, Magha} THEN FORBID — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 18.2
 - P6 SIMANTONNAYANA-035 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 6, 8} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 18.1
 - P8 SIMANTONNAYANA-046 EXECUTABLE: IF nakshatra.name ∈ {Punarvasu} THEN RECOMMEND — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 6.9
 - P8 SIMANTONNAYANA-047 EXECUTABLE: IF nakshatra.name ∈ {Dhanishtha, Shatabhisha, Revati} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82
@@ -292,7 +362,6 @@ Variant groups: P3-C02 (IN_SOURCE), P7-C10 (CROSS_SOURCE)
 - BLOCKED SIMANTONNAYANA-038 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 18.1
 - BLOCKED SIMANTONNAYANA-039 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Narada Samhita (Jyotisha) 18.2 root
 - BLOCKED SIMANTONNAYANA-040 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Narada Samhita (Jyotisha) 18.2 Hindi tika
-- BLOCKED SIMANTONNAYANA-041 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 18.2
 - BLOCKED SIMANTONNAYANA-042 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 18.3
 - BLOCKED SIMANTONNAYANA-043 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 18.5
 - BLOCKED SIMANTONNAYANA-044 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 18.5
@@ -302,21 +371,21 @@ Variant groups: P3-C02 (IN_SOURCE), P7-C10 (CROSS_SOURCE)
 Stages: simanta
 Variant groups: P5-C01 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE)
 
+- P5 SIMANTONNAYANA-086 EXECUTABLE: IF lagna.sign ∈ {Aries, Cancer, Libra, Capricorn} THEN FORBID — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
 - P6 SIMANTONNAYANA-082 EXECUTABLE: IF pregnancy.month_ordinal ∈ {8} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: INTEGER_EQUALITY on caller-supplied pregnancy month ordinal; month system/counting NOT_STATED_IN_TEXTS unless the profile states it — cite: Shighrabodha (with Hindi commentary) Pumsavana-simanta muhurta v.5, printed p.45 (inferred)
 - P8 SIMANTONNAYANA-084 EXECUTABLE: IF vara ∈ {Tuesday, Sunday, Thursday} THEN RECOMMEND — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
 - BLOCKED SIMANTONNAYANA-083 NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE factor=nakshatra — cite: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
 - BLOCKED SIMANTONNAYANA-085 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=tithi — cite: Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
-- BLOCKED SIMANTONNAYANA-086 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=lagna — cite: Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
 
 ### simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::commentary — PARTIAL
 Stages: simanta
 Variant groups: P7-C06 (CROSS_SOURCE), P7-C07 (CROSS_SOURCE)
 
+- P5 SIMANTONNAYANA-134 EXECUTABLE: IF (tithi.is_amavasya ∈ {True} OR tithi.ordinal ∈ {4, 9, 14}) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - P6 SIMANTONNAYANA-133 EXECUTABLE: IF (pregnancy.month_ordinal ∈ {4, 6, 8} AND pregnancy.month_system ∈ {solar}) THEN REQUIRE — applies when (scope.stage ∈ {simanta} AND pregnancy.is_first ∈ {True}) — endpoints: INTEGER_EQUALITY on solar pregnancy month ordinal (source states solar) — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - P6 SIMANTONNAYANA-135 EXECUTABLE: IF pregnancy.month_system ∈ {solar} THEN REQUIRE — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - P8 SIMANTONNAYANA-138 EXECUTABLE: IF tithi.ordinal ∈ {15} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - BLOCKED SIMANTONNAYANA-132 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=nakshatra — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
-- BLOCKED SIMANTONNAYANA-134 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=tithi — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - BLOCKED SIMANTONNAYANA-136 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=tithi — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 - BLOCKED SIMANTONNAYANA-137 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=bhadra — cite: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 
@@ -325,6 +394,7 @@ Stages: simanta
 Variant groups: P6-C08 (CROSS_SOURCE), P6-C09 (CROSS_SOURCE), P7-C06 (CROSS_SOURCE), P7-C10 (CROSS_SOURCE)
 Edges: P6-EDGE-005
 
+- P5 SIMANTONNAYANA-119 EXECUTABLE: IF tithi.ordinal ∈ {8, 6, 4, 9, 14} THEN FORBID — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - P8 SIMANTONNAYANA-109 EXECUTABLE: IF pregnancy.month_ordinal ∈ {3} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
 - P8 SIMANTONNAYANA-110 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 5, 6} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
 - P8 SIMANTONNAYANA-111 EXECUTABLE: IF pregnancy.month_ordinal ∈ {4, 6, 7, 8} THEN ALLOW — applies when scope.stage ∈ {simanta} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
@@ -335,7 +405,6 @@ Edges: P6-EDGE-005
 - BLOCKED SIMANTONNAYANA-116 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
 - BLOCKED SIMANTONNAYANA-117 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - BLOCKED SIMANTONNAYANA-118 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
-- BLOCKED SIMANTONNAYANA-119 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - BLOCKED SIMANTONNAYANA-120 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - BLOCKED SIMANTONNAYANA-121 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
 - BLOCKED SIMANTONNAYANA-122 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
@@ -346,25 +415,10 @@ Variant groups: P5-C01 (CROSS_SOURCE)
 
 - BLOCKED SIMANTONNAYANA-064 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=masa — cite: Agnivesya Grhyasutra 2.1.2.2
 
-### simantonnayana::Apastamba Grhyasutra::single::root — UNRESOLVED
-Variant groups: P6-C09 (CROSS_SOURCE)
-
-- BLOCKED SIMANTONNAYANA-104 NON_EXECUTABLE/TEXT_SEMANTICS_NOT_SELECTION factor=time_of_day — cite: Apastamba Grhyasutra 14.7–8
-- Non-gating (kept, not evaluated): SIMANTONNAYANA-102, SIMANTONNAYANA-103, SIMANTONNAYANA-105
-
 ### simantonnayana::Bharadvaja Grhyasutra::single::root — UNRESOLVED
 Variant groups: P5-C01 (CROSS_SOURCE)
 
 - BLOCKED SIMANTONNAYANA-062 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=masa — cite: Bharadvaja Grhyasutra 1.21.1
-
-### simantonnayana::Dharmasindhu::single::root — UNRESOLVED
-Variant groups: P4-C01 (IN_SOURCE), P7-C06 (CROSS_SOURCE)
-Edges: P4-EDGE-001, P4-EDGE-002, P4-EDGE-003
-
-- BLOCKED SIMANTONNAYANA-048 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Dharmasindhu Simantakala opening cross-reference + Pumsavana tithi paragraph
-- BLOCKED SIMANTONNAYANA-049 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Dharmasindhu Simantakala cross-reference + Pumsavana star paragraph
-- BLOCKED SIMANTONNAYANA-050 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Dharmasindhu Simantakala frequency sentences
-- BLOCKED SIMANTONNAYANA-051 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Dharmasindhu Simantakala Katyayana sentence
 
 ### simantonnayana::Hiranyakesi Grhyasutra::single::root — UNRESOLVED
 Variant groups: P5-C01 (CROSS_SOURCE)
@@ -377,15 +431,6 @@ Variant groups: P5-C01 (CROSS_SOURCE)
 
 - BLOCKED SIMANTONNAYANA-065 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=masa — cite: Jaiminiya Grhyasutra JaimGS_1.7
 - BLOCKED SIMANTONNAYANA-066 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=nakshatra — cite: Jaiminiya Grhyasutra JaimGS_1.7
-
-### simantonnayana::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
-Variant groups: P7-C06 (CROSS_SOURCE)
-Edges: P4-EDGE-004
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-- BLOCKED SIMANTONNAYANA-052 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurtha (B.V.Raman) VII printed58/PDF63
-- BLOCKED SIMANTONNAYANA-053 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurtha (B.V.Raman) VII printed57/PDF62
-- BLOCKED SIMANTONNAYANA-054 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Muhurtha (B.V.Raman) VII printed57/PDF62
 
 ### simantonnayana::Vaikhanasa Grhyasutra::single::root — UNRESOLVED
 Variant groups: P5-C01 (CROSS_SOURCE)
@@ -402,13 +447,6 @@ Variant groups: P6-C08 (CROSS_SOURCE)
 
 - Non-resolving evidence (never resolves): SIMANTONNAYANA-129
 
-### simantonnayana::Sankhayana Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): SIMANTONNAYANA-020
-
-### simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## chhathi_shashthi_puja (PRIORITY)
 
 - Inputs used by executable checks: birth.relative_day, child.sex, custom.selected_relative_day, gift.is_food, scope.performer, scope.stage, time.day_or_night, time.named_segments
@@ -417,8 +455,12 @@ Variant groups: P6-C08 (CROSS_SOURCE)
 
 ### chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root — COMPLETE
 Stages: neonatal_shashthi
+Variant groups: P2-C01 (CROSS_SOURCE), P5-C09 (CROSS_SOURCE), P6-C01 (CROSS_SOURCE)
 
+- P6 CHHATHI_SHASHTHI_PUJA-006 EXECUTABLE: IF "first_yama_of_night" ∈ time.named_segments THEN REQUIRE — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: CALLER_DECLARED named segment membership; segment boundaries NOT_STATED_IN_TEXTS — cite: Brahmakarmasamuccaya Samskarakanda21 procedure
+- P6 CHHATHI_SHASHTHI_PUJA-010 EXECUTABLE: IF "pradosha" ∈ time.named_segments THEN REQUIRE — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: CALLER_DECLARED named segment membership; segment boundaries NOT_STATED_IN_TEXTS — cite: Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U
 - P6 CHHATHI_SHASHTHI_PUJA-018 EXECUTABLE: IF (birth.relative_day ∈ {6, 7} AND birth.relative_day = custom.selected_relative_day AND scope.performer ∈ {father, other_pure_performer}) THEN REQUIRE — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: INTEGER_EQUALITY on caller-supplied birth-relative day ordinal; day-counting convention (sunrise/elapsed) NOT_STATED_IN_TEXTS — cite: Baudhayaniya Brahmakarmasamuccaya Samskarakanda21 opening/procedure
+- P8 CHHATHI_SHASHTHI_PUJA-005 EXECUTABLE: IF (birth.relative_day ∈ {6, 7} AND birth.relative_day = custom.selected_relative_day) THEN ALLOW — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: INTEGER_EQUALITY on caller-supplied birth-relative day ordinal; day-counting convention (sunrise/elapsed) NOT_STATED_IN_TEXTS — cite: Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U
 - Non-gating (kept, not evaluated): CHHATHI_SHASHTHI_PUJA-019
 
 ### chhathi_shashthi_puja::Drik::single::root — COMPLETE
@@ -446,7 +488,7 @@ Variant groups: P5-C09 (CROSS_SOURCE), P6-C01 (CROSS_SOURCE)
 
 ### chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root — COMPLETE
 Stages: birth_impurity_gift_exchange, neonatal_shashthi
-Variant groups: P5-C09 (CROSS_SOURCE), P6-C01 (CROSS_SOURCE), P7A-ALT-CHHATHI-021 (IN_SOURCE)
+Variant groups: P4C-ALT-CHHATHI-022-SCOPE (IN_SOURCE), P5-C09 (CROSS_SOURCE), P6-C01 (CROSS_SOURCE), P7A-ALT-CHHATHI-021 (IN_SOURCE)
 
 - P6 CHHATHI_SHASHTHI_PUJA-021 EXECUTABLE: IF birth.relative_day ∈ {5, 6} THEN REQUIRE — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: INTEGER_EQUALITY on caller-supplied birth-relative day ordinal; day-counting convention (sunrise/elapsed) NOT_STATED_IN_TEXTS — cite: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16 (Shashthi-puja), printed p.454 — alternatives: FIVE_AND_SIX: birth.relative_day ∈ {5, 6}; SIX_ONLY: birth.relative_day ∈ {6}
 - P6 CHHATHI_SHASHTHI_PUJA-022 EXECUTABLE: IF "purvaratra" ∈ time.named_segments THEN REQUIRE — applies when scope.stage ∈ {neonatal_shashthi} — endpoints: CALLER_DECLARED named segment membership; segment boundaries NOT_STATED_IN_TEXTS — cite: Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga) Prathama kanda 16, printed p.454
@@ -501,9 +543,9 @@ Variant groups: P6-C01 (CROSS_SOURCE), P6-C02 (CROSS_SOURCE)
 ## griha_pravesh_new (PRIORITY)
 
 - Griha pravesh subtype: apurva
-- Inputs used by executable checks: ayana, lagna.category, masa.name, nakshatra.name, navamsha.category, scope.actor, scope.stage, sun.sign, time.named_segments, vara
+- Inputs used by executable checks: ayana, lagna.category, lagna.sign, masa.name, nakshatra.name, navamsha.category, navamsha.sign, scope.actor, scope.stage, sun.sign, time.named_segments, tithi.is_amavasya, tithi.ordinal, vara
 - Complete profiles: griha_pravesh_new::Sankhayana Grhyasutra::single::root
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, ganda_moola, karana, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, tara_bala, yoga | STATED: adhika_masa, apavada, ayana, chandra_bala, eclipses, event_relative_day, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, scope, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, ganda_moola, karana, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, yoga | STATED: adhika_masa, apavada, ayana, chandra_bala, eclipses, event_relative_day, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, scope, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### griha_pravesh_new::Sankhayana Grhyasutra::single::root — COMPLETE
 Stages: brhat_oblations, rathantara_oblations, vamadevya_oblations
@@ -529,6 +571,16 @@ Edges: P7-EDGE-002
 - P7 GRIHA_PRAVESH_NEW-094 EXECUTABLE grade=middling_as_stated: IF masa.name ∈ {Margashirsha, Kartika} THEN QUALIFIED — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 - BLOCKED GRIHA_PRAVESH_NEW-085 NON_EXECUTABLE/TEXT_READING_UNCERTAIN factor=ayana — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
 - BLOCKED GRIHA_PRAVESH_NEW-093 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=masa — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+### griha_pravesh_new::Muhurta Chintamani::single::root — PARTIAL
+Stages: new_house_entry
+Variant groups: P7-C04 (CROSS_SOURCE)
+Edges: P4-EDGE-005
+
+- P8 GRIHA_PRAVESH_NEW-001-P3C01 EXECUTABLE: IF masa.name ∈ {Jyeshtha, Magha, Phalguna, Vaishakha} THEN RECOMMEND — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 13.1
+- P8 GRIHA_PRAVESH_NEW-001-P3C02 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN RECOMMEND — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 13.1
+- BLOCKED GRIHA_PRAVESH_NEW-033 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Muhurta Chintamani 5.26–28 +13.2
+- Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-002-P3C01, GRIHA_PRAVESH_NEW-002-P3C02, GRIHA_PRAVESH_NEW-003-P3C01, GRIHA_PRAVESH_NEW-003-P3C02, GRIHA_PRAVESH_NEW-003-P3C03, GRIHA_PRAVESH_NEW-003-P3C04, GRIHA_PRAVESH_NEW-003-P3C05, GRIHA_PRAVESH_NEW-003-P3C06, GRIHA_PRAVESH_NEW-004-P3C01, GRIHA_PRAVESH_NEW-004-P3C02, GRIHA_PRAVESH_NEW-004-P3C03, GRIHA_PRAVESH_NEW-004-P3C04
 
 ### griha_pravesh_new::Muhurta Ganapati::1885_naval_kishore_scan::root — PARTIAL
 Stages: new_house_entry
@@ -563,17 +615,33 @@ Edges: P4-EDGE-008
 - BLOCKED GRIHA_PRAVESH_NEW-026 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Muhurta Ganapati 22.12
 - Non-gating (kept, not evaluated): GRIHA_PRAVESH_NEW-013, GRIHA_PRAVESH_NEW-027, GRIHA_PRAVESH_NEW-028, GRIHA_PRAVESH_NEW-029
 
+### griha_pravesh_new::Muhurtha (B.V.Raman)::single::root — PARTIAL
+Stages: new_house_entry
+Variant groups: NEW_ENTRY_LAGNA (CROSS_SOURCE)
+Edges: P4-EDGE-007
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- P4 GRIHA_PRAVESH_NEW-007-C03-P4C02 EXECUTABLE: IF navamsha.sign ∈ {Taurus} THEN CANCEL_GUARD — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- P5 GRIHA_PRAVESH_NEW-007-C03-P4C01 EXECUTABLE: IF lagna.category ∈ {movable} THEN FORBID — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- P5 GRIHA_PRAVESH_NEW-009 PARTIAL: IF wife.pregnancy_months_elapsed > 6 (open) THEN FORBID — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman Muhurtha first-edition1948, printed136/PDF129
+- P7 GRIHA_PRAVESH_NEW-007-C02 EXECUTABLE grade=ordinary_as_stated: IF lagna.category ∈ {dual} THEN QUALIFIED — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- P8 GRIHA_PRAVESH_NEW-007-C01 EXECUTABLE: IF lagna.category ∈ {fixed} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- BLOCKED GRIHA_PRAVESH_NEW-007-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- BLOCKED GRIHA_PRAVESH_NEW-007-C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- BLOCKED GRIHA_PRAVESH_NEW-007-C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- BLOCKED GRIHA_PRAVESH_NEW-007-C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+
 ### griha_pravesh_new::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root — PARTIAL
 Stages: new_house_entry
 Variant groups: P5-C04 (IN_SOURCE), P5-C06 (CROSS_SOURCE), P7-C02 (CROSS_SOURCE), P7-C03 (CROSS_SOURCE), P7-C04 (CROSS_SOURCE)
 
 - P5 GRIHA_PRAVESH_NEW-053 EXECUTABLE: IF vara ∈ {Sunday, Tuesday} THEN FORBID — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- P5 GRIHA_PRAVESH_NEW-054 EXECUTABLE: IF (tithi.is_amavasya ∈ {True} OR tithi.ordinal ∈ {4, 9, 14}) THEN FORBID — applies when scope.stage ∈ {new_house_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
 - BLOCKED GRIHA_PRAVESH_NEW-048 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
 - BLOCKED GRIHA_PRAVESH_NEW-049 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
 - BLOCKED GRIHA_PRAVESH_NEW-050 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714
 - BLOCKED GRIHA_PRAVESH_NEW-051 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
 - BLOCKED GRIHA_PRAVESH_NEW-052 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
-- BLOCKED GRIHA_PRAVESH_NEW-054 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
 - BLOCKED GRIHA_PRAVESH_NEW-055 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
 - BLOCKED GRIHA_PRAVESH_NEW-056 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
 - BLOCKED GRIHA_PRAVESH_NEW-057 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
@@ -586,10 +654,10 @@ Variant groups: P5-C04 (IN_SOURCE), P5-C06 (CROSS_SOURCE), P7-C02 (CROSS_SOURCE)
 Variant groups: P5-C06 (CROSS_SOURCE), P7-C02 (CROSS_SOURCE), P7-C04 (CROSS_SOURCE)
 
 - P5 GRIHA_PRAVESH_NEW-073 EXECUTABLE: IF nakshatra.name ∈ {Vishakha, Bharani, Ashlesha, Mrigashira} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) Grihapravesha v.41, printed p.53 (inferred)
+- P5 GRIHA_PRAVESH_NEW-074 EXECUTABLE: IF (tithi.is_amavasya ∈ {True} OR tithi.ordinal ∈ {4, 9, 14}) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
 - P5 GRIHA_PRAVESH_NEW-075 EXECUTABLE: IF vara ∈ {Tuesday, Sunday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
-- BLOCKED GRIHA_PRAVESH_NEW-074 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+- P8 GRIHA_PRAVESH_NEW-077 EXECUTABLE: IF lagna.sign ∈ {Taurus, Leo, Scorpio, Aquarius} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 - BLOCKED GRIHA_PRAVESH_NEW-076 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
-- BLOCKED GRIHA_PRAVESH_NEW-077 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 - BLOCKED GRIHA_PRAVESH_NEW-078 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 - Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-079
 
@@ -618,12 +686,6 @@ Variant groups: P7-C02 (CROSS_SOURCE)
 Variant groups: P7-C02 (CROSS_SOURCE)
 
 - BLOCKED GRIHA_PRAVESH_NEW-086 NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED factor=nakshatra — cite: Jyotirnibandha (Shivaraja) p.177 v.15
-
-### griha_pravesh_new::Muhurta Chintamani::single::root — UNRESOLVED
-Edges: P4-EDGE-005
-
-- BLOCKED GRIHA_PRAVESH_NEW-033 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Muhurta Chintamani 5.26–28 +13.2
-- Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-002-P3C01, GRIHA_PRAVESH_NEW-002-P3C02
 
 ### griha_pravesh_new::Muhurta Martanda (Narayana)::single::root — UNRESOLVED
 Variant groups: P7-C02 (CROSS_SOURCE)
@@ -690,17 +752,13 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-072
 
-### griha_pravesh_new::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Edges: P4-EDGE-007
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ### griha_pravesh_new::Narada Samhita (Jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
 - Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-030, GRIHA_PRAVESH_NEW-031, GRIHA_PRAVESH_NEW-032
 
-### griha_pravesh_new::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### griha_pravesh_new::Nirnayasindhu::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): GRIHA_PRAVESH_NEW-005-P3C01, GRIHA_PRAVESH_NEW-005-P3C02, GRIHA_PRAVESH_NEW-006-P3C01, GRIHA_PRAVESH_NEW-006-P3C02
 
 ### griha_pravesh_new::Paraskara Grhyasutra (with Parisista)::single::root — NO_GATING_CONDITION
 
@@ -765,7 +823,7 @@ Variant groups: P6-C04 (CROSS_SOURCE), P6-C05 (CROSS_SOURCE), P7-C02 (CROSS_SOUR
 - BLOCKED GRIHA_PRAVESH_AFTER_TRAVEL-032 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Muhurta Chintamani 13.1
 - BLOCKED GRIHA_PRAVESH_AFTER_TRAVEL-033 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Muhurta Chintamani 13.1
 - BLOCKED GRIHA_PRAVESH_AFTER_TRAVEL-034 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=scope — cite: Muhurta Chintamani 13.1
-- Non-resolving evidence (never resolves): GRIHA_PRAVESH_AFTER_TRAVEL-035, GRIHA_PRAVESH_AFTER_TRAVEL-036, GRIHA_PRAVESH_AFTER_TRAVEL-037, GRIHA_PRAVESH_AFTER_TRAVEL-038, GRIHA_PRAVESH_AFTER_TRAVEL-039, GRIHA_PRAVESH_AFTER_TRAVEL-040, GRIHA_PRAVESH_AFTER_TRAVEL-041, GRIHA_PRAVESH_AFTER_TRAVEL-042, GRIHA_PRAVESH_AFTER_TRAVEL-043
+- Non-resolving evidence (never resolves): GRIHA_PRAVESH_AFTER_TRAVEL-002, GRIHA_PRAVESH_AFTER_TRAVEL-035, GRIHA_PRAVESH_AFTER_TRAVEL-036, GRIHA_PRAVESH_AFTER_TRAVEL-037, GRIHA_PRAVESH_AFTER_TRAVEL-038, GRIHA_PRAVESH_AFTER_TRAVEL-039, GRIHA_PRAVESH_AFTER_TRAVEL-040, GRIHA_PRAVESH_AFTER_TRAVEL-041, GRIHA_PRAVESH_AFTER_TRAVEL-042, GRIHA_PRAVESH_AFTER_TRAVEL-043
 
 ### griha_pravesh_after_travel::Muhurta Martanda (Narayana)::single::root — UNRESOLVED
 Variant groups: P7-C02 (CROSS_SOURCE)
@@ -871,9 +929,19 @@ Variant groups: P6-C06 (CROSS_SOURCE), P7-C02 (CROSS_SOURCE)
 ## griha_pravesh_old (PRIORITY)
 
 - Griha pravesh subtype: dvandva / jirna (and source terms dvyatmaka, purva-apurva) — naming conflict P7-C01
-- Inputs used by executable checks: entry.is_urgent, nakshatra.name, scope.stage, vara
+- Inputs used by executable checks: entry.is_urgent, masa.name, nakshatra.name, scope.stage, vara
 - Complete profiles: none
 - Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, event_relative_day, ganda_moola, karana, lagna, lagna_shuddhi, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, tara_bala, time_of_day, yoga | STATED: apavada, ayana, eclipses, guru_shukra_asta, masa, nakshatra, other_doshas, scope, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### griha_pravesh_old::Muhurta Chintamani::single::root — PARTIAL
+Stages: old_or_emergency_entry
+Variant groups: ENTRY_ASTA_SCOPE (CROSS_SOURCE), P6-C03 (CROSS_SOURCE)
+
+- P4 GRIHA_PRAVESH_OLD-003 EXECUTABLE: IF scope.stage ∈ {old_or_emergency_entry} THEN CANCEL_GUARD — applies when scope.stage ∈ {old_or_emergency_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 13.2
+- P8 GRIHA_PRAVESH_OLD-001 EXECUTABLE: IF masa.name ∈ {Margashirsha, Kartika, Shravana} THEN RECOMMEND — applies when scope.stage ∈ {old_or_emergency_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 13.2
+- P8 GRIHA_PRAVESH_OLD-002 EXECUTABLE: IF nakshatra.name ∈ {Shatabhisha, Pushya, Swati, Dhanishtha} THEN RECOMMEND — applies when scope.stage ∈ {old_or_emergency_entry} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 13.2
+- BLOCKED GRIHA_PRAVESH_OLD-030 NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE factor=ayana — cite: Muhurta Chintamani 13.2
+- Non-resolving evidence (never resolves): GRIHA_PRAVESH_OLD-031, GRIHA_PRAVESH_OLD-032, GRIHA_PRAVESH_OLD-033, GRIHA_PRAVESH_OLD-034, GRIHA_PRAVESH_OLD-035, GRIHA_PRAVESH_OLD-036, GRIHA_PRAVESH_OLD-037, GRIHA_PRAVESH_OLD-038
 
 ### griha_pravesh_old::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 Stages: rebuilt_old_house
@@ -912,12 +980,6 @@ Edges: P6-EDGE-004
 - BLOCKED GRIHA_PRAVESH_OLD-068 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 - BLOCKED GRIHA_PRAVESH_OLD-069 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 - BLOCKED GRIHA_PRAVESH_OLD-070 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)
-
-### griha_pravesh_old::Muhurta Chintamani::single::root — UNRESOLVED
-Variant groups: P6-C03 (CROSS_SOURCE)
-
-- BLOCKED GRIHA_PRAVESH_OLD-030 NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE factor=ayana — cite: Muhurta Chintamani 13.2
-- Non-resolving evidence (never resolves): GRIHA_PRAVESH_OLD-031, GRIHA_PRAVESH_OLD-032, GRIHA_PRAVESH_OLD-033, GRIHA_PRAVESH_OLD-034, GRIHA_PRAVESH_OLD-035, GRIHA_PRAVESH_OLD-036, GRIHA_PRAVESH_OLD-037, GRIHA_PRAVESH_OLD-038
 
 ### griha_pravesh_old::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 Variant groups: P4-C03 (CROSS_SOURCE)
@@ -970,7 +1032,7 @@ Edges: P6-EDGE-002
 
 ## vivah (PRIORITY)
 
-- Inputs used by executable checks: abhijit.active, ayana, circumstance.death_in_either_family_after_vagdana, circumstance.famine_realm_collapse_or_parental_danger, girl.is_praudha, godhuli.active, masa.name, nakshatra.name, named_window.source_profile, paksha, ritu, scope.stage, source.authority_branch, vara
+- Inputs used by executable checks: abhijit.active, ayana, circumstance.death_in_either_family_after_vagdana, circumstance.famine_realm_collapse_or_parental_danger, girl.is_praudha, godhuli.active, masa.name, nakshatra.name, named_window.source_profile, paksha, ritu, scope.stage, source.authority_branch, sun.sign, tithi.is_amavasya, tithi.ordinal, vara, yoga.name, yoga.namespace
 - Complete profiles: vivah::Bharadvaja Grhyasutra::single::root, vivah::Drik::single::root, vivah::Garuda Purana::single::root, vivah::Kathaka Grhyasutra (Laugaksi)::single::root, vivah::Muhurta Ganapati::1885_naval_kishore_scan::root
 - Factor status: NOT_STATED_IN_TEXTS: adhika_masa, calendar_recording, chandra_vasa, deity, disha_shool, panchaka, pitru_paksha, procedure, ritual_direction, ritual_location, sequence | STATED: abhijit, age, apavada, ayana, bhadra, chandra_bala, chaturmas, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, regional, ritu, scope, tara_bala, time_of_day, tithi, vara, yoga | TEXT_TIED_RETAINED: dur_muhurta, varjyam | modern_factor_out_of_scope: choghadiya, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, yamaganda
 
@@ -1010,12 +1072,12 @@ Variant groups: P5-C02 (CROSS_SOURCE)
 
 - P5 VIVAH-156 EXECUTABLE: IF masa.name ∈ {Chaitra, Pausha} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Agni Purana 121.7ab
 - P5 VIVAH-158 EXECUTABLE: IF vara ∈ {Tuesday, Sunday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Agni Purana 121.7ab
+- P5 VIVAH-159 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Agni Purana 121.7ab
 - P8 VIVAH-162 EXECUTABLE: IF nakshatra.name ∈ {Rohini, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Mula, Swati, Hasta, Revati} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Agni Purana 121.8ab
 - BLOCKED VIVAH-153 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Agni Purana 121.4cd
 - BLOCKED VIVAH-154 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Agni Purana 121.5
 - BLOCKED VIVAH-155 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Agni Purana 121.6
 - BLOCKED VIVAH-157 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chaturmas — cite: Agni Purana 121.7ab
-- BLOCKED VIVAH-159 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Agni Purana 121.7ab
 - BLOCKED VIVAH-160 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Agni Purana 121.7cd
 - BLOCKED VIVAH-161 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Agni Purana 121.7cd
 - BLOCKED VIVAH-163 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Agni Purana 121.8cd
@@ -1050,6 +1112,34 @@ Edges: P5-EDGE-011
 - BLOCKED VIVAH-104 NON_EXECUTABLE/RITU_MONTH_MAPPING_NOT_STATED factor=masa — cite: Baudhayana Grhyasutra 1.1.19
 - Non-gating (kept, not evaluated): VIVAH-106
 
+### vivah::Muhurta Chintamani::single::root — PARTIAL
+Variant groups: VIVAH_ABHIJIT (CROSS_SOURCE), VIVAH_TITHI (CROSS_SOURCE)
+Edges: P4-EDGE-009, P4-EDGE-010, P4-EDGE-011, P4-EDGE-012, P4-EDGE-013
+
+- P5 VIVAH-002 EXECUTABLE: IF (tithi.ordinal ∈ {4, 9, 14} OR tithi.is_amavasya ∈ {True}) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 6.55
+- P5 VIVAH-007 EXECUTABLE: IF (vara ∈ {Wednesday} AND abhijit.active ∈ {True}) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 6.52–55
+- P8 VIVAH-001-P3C01 PARTIAL: IF nakshatra.name ∈ {Mrigashira, Hasta, Mula, Anuradha, Magha, Rohini, Revati, Swati} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 6.55–58
+- BLOCKED VIVAH-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 6.55–58
+- BLOCKED VIVAH-003-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 6.67,86–88
+- BLOCKED VIVAH-003-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 6.67,86–88
+- BLOCKED VIVAH-003-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 6.67,86–88
+- BLOCKED VIVAH-003-C04-P4C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 6.67,86–88
+- BLOCKED VIVAH-003-C04-P4C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 6.67,86–88
+- BLOCKED VIVAH-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 6.43–51,56–71,81–88,108–110
+- BLOCKED VIVAH-005 NON_EXECUTABLE/TABLE_NOT_EXTRACTED factor=varjyam — cite: MC 6.49–51
+- BLOCKED VIVAH-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 6.68,88–91
+- BLOCKED VIVAH-008-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 6.63,69
+- BLOCKED VIVAH-008-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 6.63,69
+- BLOCKED VIVAH-008-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 6.63,69
+- BLOCKED VIVAH-008-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 6.63,69
+- BLOCKED VIVAH-036 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
+- BLOCKED VIVAH-037 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
+- BLOCKED VIVAH-038 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
+- BLOCKED VIVAH-039 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.68
+- BLOCKED VIVAH-040 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.89
+- BLOCKED VIVAH-041 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.90–91
+- Non-resolving evidence (never resolves): VIVAH-009
+
 ### vivah::Muhurta Martanda (Narayana)::single::commentary — PARTIAL
 Stages: marriage
 Variant groups: P7-C09 (IN_SOURCE)
@@ -1060,10 +1150,32 @@ Edges: P7-EDGE-001
 - P8 VIVAH-189 EXECUTABLE: IF (girl.is_praudha ∈ {True} AND circumstance.famine_realm_collapse_or_parental_danger ∈ {True}) THEN ALLOW — applies when scope.stage ∈ {marriage} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
 - Non-gating (kept, not evaluated): VIVAH-188
 
+### vivah::Muhurtha (B.V.Raman)::single::root — PARTIAL
+Variant groups: P2-C03 (IN_SOURCE), P4-C05 (CROSS_SOURCE), VIVAH_TITHI (CROSS_SOURCE)
+Edges: P4-EDGE-014, P4-EDGE-015
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- P5 VIVAH-011-C01 EXECUTABLE: IF (paksha ∈ {Krishna} AND (tithi.ordinal ∈ {11, 12, 13, 14} OR tithi.is_amavasya ∈ {True})) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P5 VIVAH-011-C02 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P5 VIVAH-011-C03 EXECUTABLE: IF tithi.ordinal ∈ {8, 12, 6} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P5 VIVAH-012-C03 EXECUTABLE: IF vara ∈ {Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P5 VIVAH-013 EXECUTABLE: IF yoga.name ∈ {Vyatipata, Dhruva, Mrityu, Ganda, Vajra, Shula, Vishkambha, Atiganda, Vyaghata, Parigha} THEN FORBID — applies when yoga.namespace ∈ {Raman_printed_marriage_yoga_list} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX p.102
+- P7 VIVAH-012-C02 EXECUTABLE grade=ordinary_as_stated: IF vara ∈ {Sunday, Saturday} THEN QUALIFIED — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P8 VIVAH-010-P3C02 EXECUTABLE: IF (masa.name ∈ {Pausha} AND sun.sign ∈ {Capricorn}) THEN ALLOW — applies when source.authority_branch ∈ {Raman_some_Pausha_authorities} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- P8 VIVAH-010-P3C03 EXECUTABLE: IF (masa.name ∈ {Chaitra} AND sun.sign ∈ {Aries}) THEN ALLOW — applies when source.authority_branch ∈ {Raman_some_Chaitra_authorities} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- P8 VIVAH-011-C04 EXECUTABLE: IF (paksha ∈ {Shukla} AND tithi.ordinal ∈ {2, 3, 5, 7, 10, 11, 13}) THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- P8 VIVAH-012-C01 EXECUTABLE: IF vara ∈ {Monday, Wednesday, Thursday, Friday} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102
+- BLOCKED VIVAH-010-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- BLOCKED VIVAH-010-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- BLOCKED VIVAH-010-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- BLOCKED VIVAH-045 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Muhurtha (B.V.Raman) IX printed101/PDF94
+- Non-resolving evidence (never resolves): VIVAH-023, VIVAH-024, VIVAH-025
+
 ### vivah::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root — PARTIAL
 Variant groups: P5-C02 (CROSS_SOURCE), P5-C03 (CROSS_SOURCE), P5-C05 (CROSS_SOURCE)
 Edges: P5-EDGE-012, P5-EDGE-017
 
+- P5 VIVAH-124 EXECUTABLE: IF tithi.ordinal ∈ {8, 4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
 - P6 VIVAH-112 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN REQUIRE — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.125–126
 - BLOCKED VIVAH-113 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.415
 - BLOCKED VIVAH-114 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.416
@@ -1076,7 +1188,6 @@ Edges: P5-EDGE-012, P5-EDGE-017
 - BLOCKED VIVAH-121 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422
 - BLOCKED VIVAH-122 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=eclipses — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424
 - BLOCKED VIVAH-123 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
-- BLOCKED VIVAH-124 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
 - BLOCKED VIVAH-125 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=yoga — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
 - BLOCKED VIVAH-126 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426
 - BLOCKED VIVAH-127 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201
@@ -1136,7 +1247,7 @@ Stages: marriage
 - P6 VIVAH-094 EXECUTABLE: IF paksha ∈ {Shukla} THEN REQUIRE — applies when scope.stage ∈ {marriage} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Sankhayana Grhyasutra ŚGS_1.5.5
 - BLOCKED VIVAH-093 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=ayana — cite: Sankhayana Grhyasutra ŚGS_1.5.5
 - BLOCKED VIVAH-111 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=nakshatra — cite: Sankhayana Grhyasutra ŚGS_1.1.7
-- Non-gating (kept, not evaluated): VIVAH-021
+- Non-resolving evidence (never resolves): VIVAH-021
 
 ### vivah::Varaha Grhyasutra::single::root — PARTIAL
 Stages: marriage
@@ -1190,6 +1301,8 @@ Edges: P5-EDGE-001, P5-EDGE-002, P5-EDGE-003, P5-EDGE-004
 Variant groups: P2-C06 (IN_SOURCE)
 
 - BLOCKED VIVAH-019 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=apavada — cite: Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- BLOCKED VIVAH-020 NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM factor=regional — cite: Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Non-resolving evidence (never resolves): VIVAH-016, VIVAH-017, VIVAH-018
 
 ### vivah::Gobhila Grhyasutra::single::root — UNRESOLVED
 
@@ -1210,25 +1323,6 @@ Variant groups: P4-C06 (CROSS_SOURCE)
 - BLOCKED VIVAH-042 NON_EXECUTABLE/SCOPE_NOTE_META factor=apavada — cite: Muhurta Chintamani with Piyushadhara and Pitambara 6.102 commentary printed418–419/PDF472–473
 - BLOCKED VIVAH-043 NON_EXECUTABLE/SUBJECT_NOT_STATED factor=lagna_shuddhi — cite: Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
 - BLOCKED VIVAH-044 NON_EXECUTABLE/QUANTITY_NOT_STATED factor=vara — cite: Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
-
-### vivah::Muhurta Chintamani::single::root — UNRESOLVED
-Edges: P4-EDGE-009, P4-EDGE-010, P4-EDGE-011, P4-EDGE-012, P4-EDGE-013
-
-- P8 VIVAH-001-P3C01 PARTIAL: IF nakshatra.name ∈ {Mrigashira, Hasta, Mula, Anuradha, Magha, Rohini, Revati, Swati} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 6.55–58
-- BLOCKED VIVAH-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 6.55–58
-- BLOCKED VIVAH-036 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
-- BLOCKED VIVAH-037 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
-- BLOCKED VIVAH-038 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.88
-- BLOCKED VIVAH-039 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.68
-- BLOCKED VIVAH-040 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.89
-- BLOCKED VIVAH-041 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 6.90–91
-
-### vivah::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
-Variant groups: P4-C05 (CROSS_SOURCE)
-Edges: P4-EDGE-014, P4-EDGE-015
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-- BLOCKED VIVAH-045 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Muhurtha (B.V.Raman) IX printed101/PDF94
 
 ### vivah::Atharvaveda Samhita (Saunaka)::single::root — NO_RESOLVING_EVIDENCE
 
@@ -1258,14 +1352,22 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Non-resolving evidence (never resolves): VIVAH-180, VIVAH-181
 
-### vivah::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### vivah::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): VIVAH-022
 
 ## travel (PRIORITY)
 
-- Inputs used by executable checks: lagna.sign, nakshatra.name, navamsha.sign, remedy.weekday_food_taken, scope.actor, scope.stage, travel.days_since_previous_departure, travel.days_since_return_entry, travel.direction, travel.is_necessary, travel.is_same_day_town_to_town, travel.is_same_day_village_to_village, travel.months_since_previous_departure, travel.years_since_previous_departure, vara
-- Complete profiles: travel::Narada Samhita (Jyotisha)::single::root, travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root
-- Factor status: NOT_STATED_IN_TEXTS: age, calendar_recording, chaturmas, deity, eclipses, lagna_shuddhi, pitru_paksha, procedure, regional, ritual_direction, ritual_location, sequence | STATED: abhijit, adhika_masa, apavada, ayana, bhadra, chandra_bala, chandra_vasa, disha_shool, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, masa, nakshatra, other_doshas, paksha, panchaka, ritu, scope, tara_bala, time_of_day, tithi, vara, yoga | TEXT_TIED_RETAINED: gulika | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Inputs used by executable checks: lagna.sign, nakshatra.name, navamsha.sign, paksha, panchaka.namespace, panchaka.remainder, remedy.weekday_food_taken, scope.actor, scope.stage, tithi.is_amavasya, tithi.is_purnima, tithi.ordinal, travel.days_since_previous_departure, travel.days_since_return_entry, travel.direction, travel.is_necessary, travel.is_same_day_town_to_town, travel.is_same_day_village_to_village, travel.months_since_previous_departure, travel.years_since_previous_departure, vara
+- Complete profiles: travel::Muhurtha (B.V.Raman)::single::root, travel::Narada Samhita (Jyotisha)::single::root, travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root
+- Factor status: NOT_STATED_IN_TEXTS: age, calendar_recording, chaturmas, deity, eclipses, pitru_paksha, procedure, ritual_direction, ritual_location, sequence | STATED: abhijit, adhika_masa, apavada, ayana, bhadra, chandra_bala, chandra_vasa, disha_shool, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, regional, ritu, scope, tara_bala, time_of_day, tithi, vara, yoga | TEXT_TIED_RETAINED: gulika | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### travel::Muhurtha (B.V.Raman)::single::root — COMPLETE
+Edges: EX-RAMAN-SHORT-TRAVEL-PANCHAKA
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- P5 TRAVEL-012 EXECUTABLE: IF panchaka.remainder ∈ {6} THEN FORBID — applies when panchaka.namespace ∈ {Raman_arithmetic_mod9} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Raman MuhurthaIII printed21/PDF26
+- Non-resolving evidence (never resolves): TRAVEL-013, TRAVEL-014
 
 ### travel::Narada Samhita (Jyotisha)::single::root — COMPLETE
 Stages: departure
@@ -1277,6 +1379,7 @@ Stages: departure
 Stages: departure
 
 - P5 TRAVEL-094 EXECUTABLE: IF travel.days_since_return_entry ∈ {9} THEN FORBID — applies when scope.stage ∈ {departure} — endpoints: INTEGER_EQUALITY on caller-supplied day count; counting convention NOT_STATED_IN_TEXTS — cite: Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.24
+- Non-resolving evidence (never resolves): TRAVEL-011
 
 ### travel::Agni Purana::single::root — PARTIAL
 Stages: departure
@@ -1327,9 +1430,32 @@ Stages: departure
 
 ### travel::Muhurta Chintamani::single::root — PARTIAL
 Stages: departure
+Variant groups: TRAVEL_DEPARTURE (IN_SOURCE)
 Edges: P4-EDGE-017, P4-EDGE-018, P4-EDGE-019, P4-EDGE-020, P4-EDGE-021, P4-EDGE-022
 
 - P4 TRAVEL-019 EXECUTABLE: IF (scope.actor ∈ {king} AND travel.is_same_day_town_to_town ∈ {True}) THEN CANCEL_GUARD — applies when scope.stage ∈ {departure} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Chintamani 11.80–81
+- P5 TRAVEL-002 EXECUTABLE: IF (tithi.ordinal ∈ {6, 12, 8, 4, 9, 14} OR (paksha ∈ {Shukla} AND tithi.ordinal ∈ {1}) OR tithi.is_purnima ∈ {True} OR tithi.is_amavasya ∈ {True}) THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.9
+- P5 TRAVEL-003-C01 EXECUTABLE: IF (vara ∈ {Monday, Saturday} OR nakshatra.name ∈ {Jyeshtha}) THEN FORBID — applies when travel.direction ∈ {east} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.10
+- P5 TRAVEL-003-C02 EXECUTABLE: IF (vara ∈ {Thursday} OR nakshatra.name ∈ {PurvaBhadrapada}) THEN FORBID — applies when travel.direction ∈ {south} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.10
+- P5 TRAVEL-003-C03 EXECUTABLE: IF (vara ∈ {Sunday, Friday} OR nakshatra.name ∈ {Rohini}) THEN FORBID — applies when travel.direction ∈ {west} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.10
+- P5 TRAVEL-003-C04 EXECUTABLE: IF (vara ∈ {Tuesday, Wednesday} OR nakshatra.name ∈ {UttaraPhalguni}) THEN FORBID — applies when travel.direction ∈ {north} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.10
+- P5 TRAVEL-005-P3C01 PARTIAL: IF travel.direction ∈ {east} THEN FORBID — applies when travel.named_departure_period ∈ {dawn} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.54
+- P5 TRAVEL-005-P3C02 PARTIAL: IF travel.direction ∈ {west} THEN FORBID — applies when travel.named_departure_period ∈ {godhuli} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.54
+- P5 TRAVEL-005-P3C03 PARTIAL: IF travel.direction ∈ {north} THEN FORBID — applies when travel.named_departure_period ∈ {midnight} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.54
+- P5 TRAVEL-005-P3C04 PARTIAL: IF travel.direction ∈ {south} THEN FORBID — applies when travel.named_departure_period ∈ {abhijit} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.54
+- P8 TRAVEL-001 EXECUTABLE: IF nakshatra.name ∈ {Ashvini, Punarvasu, Anuradha, Mrigashira, Pushya, Revati, Hasta, Shravana, Dhanishtha} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.9
+- P8 TRAVEL-004-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Anuradha, Hasta, Pushya, Ashvini} THEN RECOMMEND — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 11.37–38
+- BLOCKED TRAVEL-004-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 11.37–38
+- BLOCKED TRAVEL-006-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-006-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-006-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-006-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-006-C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-006-C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 11.56
+- BLOCKED TRAVEL-007-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 11.93–95
+- BLOCKED TRAVEL-007-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 11.93–95
+- BLOCKED TRAVEL-007-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 11.93–95
+- BLOCKED TRAVEL-007-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: MC 11.93–95
 - BLOCKED TRAVEL-018 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Chintamani 11.37
 
 ### travel::Muhurta Ganapati::1885_naval_kishore_scan::root — PARTIAL
@@ -1416,11 +1542,6 @@ Stages: departure
 
 - Non-gating (kept, not evaluated): TRAVEL-091
 
-### travel::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Edges: EX-RAMAN-SHORT-TRAVEL-PANCHAKA
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ### travel::Sankhayana Grhyasutra::single::root — NO_GATING_CONDITION
 
 - Non-gating (kept, not evaluated): TRAVEL-056
@@ -1435,13 +1556,27 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 ## pumsavana
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: lagna.sign, tithi.ordinal
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: apavada, masa, nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: apavada, lagna, lagna_shuddhi, masa, nakshatra, paksha, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### pumsavana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — PARTIAL
+
+- P5 PUMSAVANA-019 EXECUTABLE: IF lagna.sign ∈ {Cancer, Gemini, Virgo} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
+- P5 PUMSAVANA-020 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
+- BLOCKED PUMSAVANA-017 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
+- BLOCKED PUMSAVANA-018 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
+- BLOCKED PUMSAVANA-021 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
+- BLOCKED PUMSAVANA-022 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: VrddhaVasisthaSamhita25.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed19/PDF33
 
 ### pumsavana::Apastamba Grhyasutra::single::root — UNRESOLVED
 
 - BLOCKED PUMSAVANA-016 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Apastamba Grhyasutra14.9; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+
+### pumsavana::Asvalayana Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED PUMSAVANA-014 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Asvalayana Grhyasutra1.13.1–2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- BLOCKED PUMSAVANA-015 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Asvalayana Grhyasutra1.13.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
 ### pumsavana::Bharadvaja Grhyasutra::single::root — UNRESOLVED
 
@@ -1449,6 +1584,14 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 ### pumsavana::Dharmasindhu::single::root — UNRESOLVED
 
+- BLOCKED PUMSAVANA-003-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-004-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-004-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-005-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-005-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-006-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Dharmasindhu, Pumsavana
+- BLOCKED PUMSAVANA-006-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Dharmasindhu, Pumsavana
 - BLOCKED PUMSAVANA-029 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu Pumsavana ranked-star paragraph
 
 ### pumsavana::Garuda Purana::single::root — UNRESOLVED
@@ -1459,6 +1602,7 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED PUMSAVANA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.10
 - BLOCKED PUMSAVANA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.10
+- BLOCKED PUMSAVANA-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.8–10
 
 ### pumsavana::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
@@ -1466,6 +1610,18 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED PUMSAVANA-024 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 14.16
 - BLOCKED PUMSAVANA-025 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 14.16
 - BLOCKED PUMSAVANA-026 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 14.17
+
+### pumsavana::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED PUMSAVANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, VII p.56
+- BLOCKED PUMSAVANA-008-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.56–57
+- BLOCKED PUMSAVANA-008-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.56–57
+- BLOCKED PUMSAVANA-008-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.56–57
+- BLOCKED PUMSAVANA-008-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, VII pp.56–57
+- BLOCKED PUMSAVANA-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Raman Muhurtha first-edition1948, printed56/PDF61
+- BLOCKED PUMSAVANA-012 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman Muhurtha first-edition1948, printed56/PDF61
+- BLOCKED PUMSAVANA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman Muhurtha first-edition1948, printed56/PDF61
 
 ### pumsavana::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
@@ -1477,6 +1633,7 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED PUMSAVANA-009-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Pumsavana, named quotations
 - BLOCKED PUMSAVANA-009-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Pumsavana, named quotations
 - BLOCKED PUMSAVANA-009-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Pumsavana, named quotations
+- BLOCKED PUMSAVANA-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Nirnayasindhu III purvardha, Vasishtha via Jyotirnibandha
 
 ### pumsavana::Sankhayana Grhyasutra::single::root — UNRESOLVED
 
@@ -1486,26 +1643,34 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED PUMSAVANA-032 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Vaikhanasa Grhyasutra 1.3.11
 
-### pumsavana::Asvalayana Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### pumsavana::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
-### pumsavana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## garbhadhana
 
-- Inputs used by executable checks: nakshatra.name, yoga.name
+- Inputs used by executable checks: nakshatra.name, vara, yoga.name
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, apavada, ayana, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, karana, lagna, lagna_shuddhi, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, tithi, vara | STATED: adhika_masa, bhadra, chandra_bala, event_relative_day, guru_shukra_asta, nakshatra, other_doshas, time_of_day, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, apavada, ayana, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, ganda_moola, karana, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala | STATED: adhika_masa, bhadra, chandra_bala, eclipses, event_relative_day, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### garbhadhana::Muhurta Chintamani::single::root — PARTIAL
+Variant groups: P4C-DEFVAR-GARBHADHANA-002-P3C02 (DEFINITION_VARIANT)
 
+- P5 GARBHADHANA-002-P3C02 EXECUTABLE: IF NOT_STATED[parva: DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative] THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.5–7 — alternatives: parva=MP: (tithi.ordinal ∈ {6, 4, 9, 14} OR (tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True})); parva=VP: (tithi.ordinal ∈ {6, 4, 9, 14} OR (tithi.ordinal ∈ {8, 14} OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True})); parva=VVS: (tithi.ordinal ∈ {6, 4, 9, 14} OR ((paksha ∈ {Krishna} AND tithi.ordinal ∈ {8, 14}) OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True}))
+- P5 GARBHADHANA-003 EXECUTABLE: IF vara ∈ {Tuesday, Sunday, Saturday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.6
+- P5 GARBHADHANA-004-P3C02 EXECUTABLE: IF yoga.name ∈ {Vyatipata, Vaidhriti} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.5–6
 - P8 GARBHADHANA-001-P3C01 EXECUTABLE: IF nakshatra.name ∈ {UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Mrigashira, Hasta, Anuradha, Rohini, Swati, Shravana, Dhanishtha, Shatabhisha} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.5–7
 - BLOCKED GARBHADHANA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.5–7
+- BLOCKED GARBHADHANA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=bhadra — cite: MC 5.5–7
+- BLOCKED GARBHADHANA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: MC 5.5–7
+- BLOCKED GARBHADHANA-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.5–7
+- BLOCKED GARBHADHANA-004-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=eclipses — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-004-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=yoga — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-004-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-004-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-004-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-004-P3C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.5–6
+- BLOCKED GARBHADHANA-005-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.7
+- BLOCKED GARBHADHANA-005-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.7
+- BLOCKED GARBHADHANA-005-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.7
+- BLOCKED GARBHADHANA-005-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: MC 5.7
+- BLOCKED GARBHADHANA-005-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.7
 
 ### garbhadhana::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -1524,6 +1689,11 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED GARBHADHANA-020 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Muhurta Ganapati 14.20
 - BLOCKED GARBHADHANA-021 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=adhika_masa — cite: Muhurta Ganapati 14.20
 
+### garbhadhana::BrhadaranyakaUpanisad::single::root — UNRESOLVED
+
+- BLOCKED GARBHADHANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: BrhadaranyakaUpanisad6.4.19; Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+- Non-gating (kept, not evaluated): GARBHADHANA-006
+
 ### garbhadhana::Garuda Purana::single::root — UNRESOLVED
 
 - BLOCKED GARBHADHANA-022 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Garuda Purana 93.11
@@ -1532,15 +1702,11 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED GARBHADHANA-023 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 16.3
 
-### garbhadhana::BrhadaranyakaUpanisad::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): GARBHADHANA-006
-
 ## jatakarma
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: event_relative_day, masa, nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: apavada, event_relative_day, masa, nakshatra, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### jatakarma::Garuda Purana::single::root — UNRESOLVED
 
@@ -1549,6 +1715,8 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 ### jatakarma::Muhurta Chintamani::single::root — UNRESOLVED
 
 - BLOCKED JATAKARMA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.11
+- BLOCKED JATAKARMA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.11
+- BLOCKED JATAKARMA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.11
 
 ### jatakarma::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
@@ -1560,6 +1728,10 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED JATAKARMA-014 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Narada Samhita (Jyotisha) 19.1
 - Non-gating (kept, not evaluated): JATAKARMA-015
+
+### jatakarma::Nirnayasindhu::single::root — UNRESOLVED
+
+- BLOCKED JATAKARMA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Jatakarma
 
 ### jatakarma::Asvalayana Grhyasutra::single::root — NO_GATING_CONDITION
 
@@ -1576,22 +1748,22 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Non-gating (kept, not evaluated): JATAKARMA-006
 
-### jatakarma::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ### jatakarma::Vishnu Purana::single::root — NO_GATING_CONDITION
 
 - Non-gating (kept, not evaluated): JATAKARMA-013
 
 ## namkarana
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: lagna.sign, nakshatra.name
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, ganda_moola, karana, lagna, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, vara | STATED: adhika_masa, apavada, ayana, bhadra, chandra_bala, eclipses, event_relative_day, guru_shukra_asta, lagna_shuddhi, nakshatra, other_doshas, tara_bala, time_of_day, tithi, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, ganda_moola, karana, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence | STATED: adhika_masa, apavada, ayana, bhadra, chandra_bala, eclipses, event_relative_day, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### namkarana::Dharmasindhu::single::root — UNRESOLVED
+### namkarana::Dharmasindhu::single::root — PARTIAL
 Variant groups: P3-C09 (CROSS_SOURCE)
 
+- P8 NAMKARANA-004 EXECUTABLE: IF nakshatra.name ∈ {Ashvini, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Punarvasu, Pushya, Hasta, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, Revati} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Namakarana
+- P8 NAMKARANA-005 EXECUTABLE: IF lagna.sign ∈ {Taurus, Leo, Scorpio} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Namakarana
+- BLOCKED NAMKARANA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Dharmasindhu, Namakarana
 - BLOCKED NAMKARANA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Namakarana
 - BLOCKED NAMKARANA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Namakarana
 - BLOCKED NAMKARANA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=yoga — cite: Dharmasindhu, Namakarana
@@ -1602,6 +1774,23 @@ Variant groups: P3-C09 (CROSS_SOURCE)
 - BLOCKED NAMKARANA-002-P3C08 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=adhika_masa — cite: Dharmasindhu, Namakarana
 - BLOCKED NAMKARANA-002-P3C09 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Dharmasindhu, Namakarana
 - BLOCKED NAMKARANA-002-P3C10 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Dharmasindhu, Namakarana
+- BLOCKED NAMKARANA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Dharmasindhu, Namakarana
+
+### namkarana::Narada Samhita (Jyotisha)::single::root — PARTIAL
+Variant groups: P3-C09 (CROSS_SOURCE)
+
+- P8 NAMKARANA-022 EXECUTABLE: IF nakshatra.name ∈ {Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Revati, Chitra, Anuradha, Hasta, Ashvini, Pushya} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 20.3
+- BLOCKED NAMKARANA-019 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Narada Samhita (Jyotisha) 20.1
+- BLOCKED NAMKARANA-020 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Narada Samhita (Jyotisha) 20.2
+- BLOCKED NAMKARANA-021 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Narada Samhita (Jyotisha) 20.2
+- BLOCKED NAMKARANA-023 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Samhita (Jyotisha) 20.3
+- BLOCKED NAMKARANA-024 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 20.3
+- BLOCKED NAMKARANA-025 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 20.4
+
+### namkarana::Apastamba Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED NAMKARANA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Apastamba Grhyasutra15.8; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Non-gating (kept, not evaluated): NAMKARANA-011, NAMKARANA-012
 
 ### namkarana::Garuda Purana::single::root — UNRESOLVED
 Variant groups: P3-C04 (CROSS_SOURCE)
@@ -1621,25 +1810,17 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED NAMKARANA-014 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Manusmrti2.30; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
 
-### namkarana::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
-Variant groups: P3-C09 (CROSS_SOURCE)
+### namkarana::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
-- BLOCKED NAMKARANA-019 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Narada Samhita (Jyotisha) 20.1
-- BLOCKED NAMKARANA-020 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Narada Samhita (Jyotisha) 20.2
-- BLOCKED NAMKARANA-021 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Narada Samhita (Jyotisha) 20.2
-- BLOCKED NAMKARANA-022 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 20.3
-- BLOCKED NAMKARANA-023 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Samhita (Jyotisha) 20.3
-- BLOCKED NAMKARANA-024 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 20.3
-- BLOCKED NAMKARANA-025 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 20.4
+- BLOCKED NAMKARANA-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Raman, Muhurtha, 1948 first-edition witness, VIII pp.58–59
+- BLOCKED NAMKARANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman Muhurtha first-edition1948, printed58/PDF63
+- BLOCKED NAMKARANA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman Muhurtha first-edition1948, printed58/PDF63
 
 ### namkarana::Vishnu Purana::single::root — UNRESOLVED
 Variant groups: P3-C04 (CROSS_SOURCE)
 
 - BLOCKED NAMKARANA-017 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Vishnu Purana 3.10.8
-
-### namkarana::Apastamba Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): NAMKARANA-011, NAMKARANA-012
 
 ### namkarana::Asvalayana Grhyasutra::single::root — NO_GATING_CONDITION
 
@@ -1649,15 +1830,22 @@ Variant groups: P3-C04 (CROSS_SOURCE)
 
 - Non-gating (kept, not evaluated): NAMKARANA-015
 
-### namkarana::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ## nishkramana
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: nakshatra.name
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: apavada, event_relative_day, masa | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, tithi, yoga | STATED: apavada, chandra_bala, event_relative_day, masa, nakshatra, tara_bala, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### nishkramana::Nirnayasindhu::single::root — PARTIAL
+
+- P8 NISHKRAMANA-003-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Vyasa
+- BLOCKED NISHKRAMANA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna
+- BLOCKED NISHKRAMANA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna
+- BLOCKED NISHKRAMANA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna
+- BLOCKED NISHKRAMANA-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Nishkramana, Yama / Vyasa / Madanaratna
+- BLOCKED NISHKRAMANA-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Nirnayasindhu III purvardha, Vyasa
+- BLOCKED NISHKRAMANA-003-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Nirnayasindhu III purvardha, Vyasa
+- BLOCKED NISHKRAMANA-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Nirnayasindhu III purvardha, Vyasa
 
 ### nishkramana::Garuda Purana::single::root — UNRESOLVED
 
@@ -1678,14 +1866,29 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED NISHKRAMANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Muhurta Ganapati 14.56
 - BLOCKED NISHKRAMANA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Ganapati 14.56
 
-### nishkramana::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## annaprashana
 
-- Inputs used by executable checks: lagna.sign
+- Inputs used by executable checks: lagna.sign, nakshatra.name, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, vara, yoga | STATED: chandra_bala, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, paksha, tara_bala, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, yoga | STATED: apavada, chandra_bala, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, tara_bala, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### annaprashana::Muhurta Chintamani::single::root — PARTIAL
+Variant groups: C04_ANNAPRASHANA_JANMA (CROSS_SOURCE)
+
+- P5 ANNAPRASHANA-003 EXECUTABLE: IF vara ∈ {Saturday, Tuesday, Sunday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.17
+- P5 ANNAPRASHANA-005-P3C02 EXECUTABLE: IF lagna.sign ∈ {Pisces, Aries, Scorpio} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.17
+- BLOCKED ANNAPRASHANA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.17–18
+- BLOCKED ANNAPRASHANA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.17–18
+- BLOCKED ANNAPRASHANA-002-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.17
+- BLOCKED ANNAPRASHANA-002-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.17
+- BLOCKED ANNAPRASHANA-002-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.17
+- BLOCKED ANNAPRASHANA-004-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.17–18
+- BLOCKED ANNAPRASHANA-004-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.17–18
+- BLOCKED ANNAPRASHANA-005-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.17
+- BLOCKED ANNAPRASHANA-006-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.18
+- BLOCKED ANNAPRASHANA-006-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.18
+- BLOCKED ANNAPRASHANA-006-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.18
+- BLOCKED ANNAPRASHANA-006-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: MC 5.18
 
 ### annaprashana::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -1696,9 +1899,24 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED ANNAPRASHANA-025 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Muhurta Ganapati 14.62
 - BLOCKED ANNAPRASHANA-026 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 14.63
 
+### annaprashana::Narada Samhita (Jyotisha)::single::root — PARTIAL
+
+- P8 ANNAPRASHANA-031 EXECUTABLE: IF nakshatra.name ∈ {Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Revati, Chitra, Anuradha, Hasta, Ashvini, Pushya} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 21.3
+- BLOCKED ANNAPRASHANA-028 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Samhita (Jyotisha) 21.1
+- BLOCKED ANNAPRASHANA-029 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Samhita (Jyotisha) 21.1
+- BLOCKED ANNAPRASHANA-030 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Samhita (Jyotisha) 21.2
+- BLOCKED ANNAPRASHANA-032 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 21.3
+- BLOCKED ANNAPRASHANA-033 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Samhita (Jyotisha) 21.5–6
+- BLOCKED ANNAPRASHANA-034 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 22.4; printed126/PDF136
+
+### annaprashana::Apastamba Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED ANNAPRASHANA-014 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Apastamba Grhyasutra16.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+
 ### annaprashana::Asvalayana Grhyasutra::single::root — UNRESOLVED
 
 - BLOCKED ANNAPRASHANA-012 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Asvalayana Grhyasutra1.16.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- BLOCKED ANNAPRASHANA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Asvalayana Grhyasutra1.16.6; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
 ### annaprashana::Garuda Purana::single::root — UNRESOLVED
 
@@ -1712,15 +1930,21 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED ANNAPRASHANA-016 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Manusmrti2.34; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
 
-### annaprashana::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
+### annaprashana::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
-- BLOCKED ANNAPRASHANA-028 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Samhita (Jyotisha) 21.1
-- BLOCKED ANNAPRASHANA-029 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Narada Samhita (Jyotisha) 21.1
-- BLOCKED ANNAPRASHANA-030 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Samhita (Jyotisha) 21.2
-- BLOCKED ANNAPRASHANA-031 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 21.3
-- BLOCKED ANNAPRASHANA-032 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 21.3
-- BLOCKED ANNAPRASHANA-033 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Samhita (Jyotisha) 21.5–6
-- BLOCKED ANNAPRASHANA-034 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 22.4; printed126/PDF136
+- BLOCKED ANNAPRASHANA-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Raman, Muhurtha, 1948 first-edition witness, VIII p.60
+- BLOCKED ANNAPRASHANA-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Raman Muhurtha first-edition1948, printed59/PDF64
+- BLOCKED ANNAPRASHANA-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman Muhurtha first-edition1948, printed59/PDF64
+- Non-resolving evidence (never resolves): ANNAPRASHANA-020
+
+### annaprashana::Nirnayasindhu::single::root — UNRESOLVED
+
+- BLOCKED ANNAPRASHANA-007-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Annaprashana
+- BLOCKED ANNAPRASHANA-007-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Annaprashana
+- BLOCKED ANNAPRASHANA-007-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Annaprashana
+- BLOCKED ANNAPRASHANA-007-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Annaprashana
+- Non-resolving evidence (never resolves): ANNAPRASHANA-008-P3C01, ANNAPRASHANA-008-P3C02
 
 ### annaprashana::Sankhayana Grhyasutra::single::root — UNRESOLVED
 
@@ -1730,28 +1954,46 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED ANNAPRASHANA-036 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Vaikhanasa Grhyasutra 1.3.22
 
-### annaprashana::Apastamba Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### annaprashana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — UNRESOLVED
 
-
-### annaprashana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### annaprashana::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
-### annaprashana::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-resolving evidence (never resolves): ANNAPRASHANA-008-P3C01, ANNAPRASHANA-008-P3C02
-
-### annaprashana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- BLOCKED ANNAPRASHANA-017 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: VrddhaVasisthaSamhita27.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed27/PDF41
+- BLOCKED ANNAPRASHANA-018 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: VrddhaVasisthaSamhita27.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed27/PDF41
+- Non-resolving evidence (never resolves): ANNAPRASHANA-019
 
 ## mundan_chudakarana
 
-- Inputs used by executable checks: ayana, masa.name, vara
+- Inputs used by executable checks: ayana, masa.name, tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, lagna, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, yoga | STATED: age, apavada, ayana, chandra_bala, guru_shukra_asta, lagna_shuddhi, masa, nakshatra, tara_bala, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, other_doshas, panchaka, pitru_paksha, procedure, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, yoga | STATED: adhika_masa, age, apavada, ayana, chandra_bala, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, paksha, regional, tara_bala, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### mundan_chudakarana::Dharmasindhu::single::root — PARTIAL
+
+- P8 MUNDAN_CHUDAKARANA-007-P3C02 EXECUTABLE: IF masa.name ∈ {Magha, Phalguna, Vaishakha, Jyeshtha} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Atha chaulam
+- P8 MUNDAN_CHUDAKARANA-009 EXECUTABLE: IF tithi.ordinal ∈ {2, 3, 5, 7, 10, 11, 13} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Dharmasindhu, Atha chaulam
+- BLOCKED MUNDAN_CHUDAKARANA-007-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Dharmasindhu, Atha chaulam
+- BLOCKED MUNDAN_CHUDAKARANA-007-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Dharmasindhu, Atha chaulam
+- BLOCKED MUNDAN_CHUDAKARANA-007-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=adhika_masa — cite: Dharmasindhu, Atha chaulam
+- BLOCKED MUNDAN_CHUDAKARANA-007-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Dharmasindhu, Atha chaulam
+- BLOCKED MUNDAN_CHUDAKARANA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Dharmasindhu, Atha chaulam
+
+### mundan_chudakarana::Muhurta Chintamani::single::root — PARTIAL
+Variant groups: P3-C03 (CROSS_SOURCE), P4C-DEFVAR-MUNDAN_CHUDAKARANA-003 (DEFINITION_VARIANT)
+
+- P5 MUNDAN_CHUDAKARANA-001-P3C02 EXECUTABLE: IF masa.name ∈ {Chaitra} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.29
+- P5 MUNDAN_CHUDAKARANA-003 EXECUTABLE: IF NOT_STATED[parva: DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative] THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.29 — alternatives: parva=MP: (tithi.ordinal ∈ {8, 12, 1, 6, 4, 9, 14} OR (tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True})); parva=VP: (tithi.ordinal ∈ {8, 12, 1, 6, 4, 9, 14} OR (tithi.ordinal ∈ {8, 14} OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True})); parva=VVS: (tithi.ordinal ∈ {8, 12, 1, 6, 4, 9, 14} OR ((paksha ∈ {Krishna} AND tithi.ordinal ∈ {8, 14}) OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True}))
+- P8 MUNDAN_CHUDAKARANA-001-P3C03 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.29
+- P8 MUNDAN_CHUDAKARANA-002-P3C01 EXECUTABLE: IF vara ∈ {Wednesday, Monday, Friday, Thursday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.29
+- BLOCKED MUNDAN_CHUDAKARANA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.29
+- BLOCKED MUNDAN_CHUDAKARANA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.29
+- BLOCKED MUNDAN_CHUDAKARANA-004-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.29
+- BLOCKED MUNDAN_CHUDAKARANA-004-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: MC 5.29
+- BLOCKED MUNDAN_CHUDAKARANA-005-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.29–30
+- BLOCKED MUNDAN_CHUDAKARANA-005-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.29–30
+- BLOCKED MUNDAN_CHUDAKARANA-005-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.29–30
+- BLOCKED MUNDAN_CHUDAKARANA-006-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.31–33
+- BLOCKED MUNDAN_CHUDAKARANA-006-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.31–33
+- BLOCKED MUNDAN_CHUDAKARANA-006-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.31–33
+- BLOCKED MUNDAN_CHUDAKARANA-006-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.31–33
 
 ### mundan_chudakarana::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -1763,24 +2005,28 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED MUNDAN_CHUDAKARANA-027 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Ganapati 14.85
 
 ### mundan_chudakarana::Narada Samhita (Jyotisha)::single::root — PARTIAL
-Variant groups: P3-C03 (CROSS_SOURCE)
+Variant groups: P3-C03 (CROSS_SOURCE), P4C-DEFVAR-MUNDAN_CHUDAKARANA-032 (DEFINITION_VARIANT)
 
+- P5 MUNDAN_CHUDAKARANA-032 PARTIAL: IF NOT_STATED[parva: DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative] THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 22.2 — alternatives: parva=MP: (NOT_STATED[rikta: DEFINITION_NOT_STATED:SAME_TEXT_DEFINITION_NOT_LEGIBLE:DEF-TITHI-RIKTA-NS(OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS)] OR (tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True})); parva=VP: (NOT_STATED[rikta: DEFINITION_NOT_STATED:SAME_TEXT_DEFINITION_NOT_LEGIBLE:DEF-TITHI-RIKTA-NS(OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS)] OR (tithi.ordinal ∈ {8, 14} OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True})); parva=VVS: (NOT_STATED[rikta: DEFINITION_NOT_STATED:SAME_TEXT_DEFINITION_NOT_LEGIBLE:DEF-TITHI-RIKTA-NS(OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS)] OR ((paksha ∈ {Krishna} AND tithi.ordinal ∈ {8, 14}) OR tithi.is_amavasya ∈ {True} OR tithi.is_purnima ∈ {True} OR day.is_surya_sankranti ∈ {True}))
 - P8 MUNDAN_CHUDAKARANA-030 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 22.2
 - P8 MUNDAN_CHUDAKARANA-033 EXECUTABLE: IF vara ∈ {Friday, Wednesday, Thursday, Monday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 22.2
 - BLOCKED MUNDAN_CHUDAKARANA-029 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Narada Samhita (Jyotisha) 22.1
 - BLOCKED MUNDAN_CHUDAKARANA-031 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Narada Samhita (Jyotisha) 22.2
-- BLOCKED MUNDAN_CHUDAKARANA-032 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Samhita (Jyotisha) 22.2
 - BLOCKED MUNDAN_CHUDAKARANA-034 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 22.5
 - BLOCKED MUNDAN_CHUDAKARANA-035 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Narada Samhita (Jyotisha) 22.5
 - BLOCKED MUNDAN_CHUDAKARANA-036 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 22.4; printed126/PDF136
 
 ### mundan_chudakarana::Apastamba Grhyasutra::single::root — UNRESOLVED
 
+- BLOCKED MUNDAN_CHUDAKARANA-015 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Apastamba Grhyasutra16.3; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
 - BLOCKED MUNDAN_CHUDAKARANA-016 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Apastamba Grhyasutra16.3; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- BLOCKED MUNDAN_CHUDAKARANA-017 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: Apastamba Grhyasutra16.6–7; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
 
 ### mundan_chudakarana::Asvalayana Grhyasutra::single::root — UNRESOLVED
 
 - BLOCKED MUNDAN_CHUDAKARANA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Asvalayana Grhyasutra1.17.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- BLOCKED MUNDAN_CHUDAKARANA-014 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=regional — cite: Asvalayana Grhyasutra1.17.18; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Non-resolving evidence (never resolves): MUNDAN_CHUDAKARANA-010, MUNDAN_CHUDAKARANA-011, MUNDAN_CHUDAKARANA-012
 
 ### mundan_chudakarana::Garuda Purana::single::root — UNRESOLVED
 
@@ -1789,6 +2035,10 @@ Variant groups: P3-C03 (CROSS_SOURCE)
 ### mundan_chudakarana::Manava Grhyasutra::single::root — UNRESOLVED
 
 - BLOCKED MUNDAN_CHUDAKARANA-038 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Manava Grhyasutra ManGS_1,21.1
+
+### mundan_chudakarana::Manusmrti::single::root — UNRESOLVED
+
+- BLOCKED MUNDAN_CHUDAKARANA-019 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Manusmrti2.35; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
 
 ### mundan_chudakarana::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -1802,27 +2052,35 @@ Variant groups: P3-C03 (CROSS_SOURCE)
 
 - BLOCKED MUNDAN_CHUDAKARANA-039 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Varaha Grhyasutra VGrs_3.13
 
-### mundan_chudakarana::Dharmasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### mundan_chudakarana::Sankhayana Grhyasutra::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): MUNDAN_CHUDAKARANA-018
 
-### mundan_chudakarana::Manusmrti::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### mundan_chudakarana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
-
-### mundan_chudakarana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### mundan_chudakarana::Sankhayana Grhyasutra::single::root — NO_GATING_CONDITION
-
-- Non-gating (kept, not evaluated): MUNDAN_CHUDAKARANA-018
-
-### mundan_chudakarana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- Non-resolving evidence (never resolves): MUNDAN_CHUDAKARANA-020
 
 ## karnavedha
 
-- Inputs used by executable checks: nakshatra.name
+- Inputs used by executable checks: masa.name, nakshatra.name, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, tithi, vara, yoga | STATED: chaturmas, event_relative_day, masa, nakshatra, tara_bala | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tithi, yoga | STATED: chaturmas, event_relative_day, lagna_shuddhi, masa, nakshatra, other_doshas, tara_bala, time_of_day, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### karnavedha::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 KARNAVEDHA-001-P3C02 EXECUTABLE: IF masa.name ∈ {Chaitra, Pausha} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.24
+- P8 KARNAVEDHA-002 EXECUTABLE: IF vara ∈ {Wednesday, Thursday, Friday, Monday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.24
+- P8 KARNAVEDHA-003-P3C01 PARTIAL: IF (nakshatra.name ∈ {Shravana, Dhanishtha, Punarvasu, Mrigashira, Revati, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.24
+- BLOCKED KARNAVEDHA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.24
+- BLOCKED KARNAVEDHA-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 5.24
+- BLOCKED KARNAVEDHA-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chaturmas — cite: MC 5.24
+- BLOCKED KARNAVEDHA-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.24
+- BLOCKED KARNAVEDHA-001-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.24
+- BLOCKED KARNAVEDHA-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: MC 5.24
+- BLOCKED KARNAVEDHA-004-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.25
+- BLOCKED KARNAVEDHA-004-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.25
+- BLOCKED KARNAVEDHA-004-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.25
+- BLOCKED KARNAVEDHA-004-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.25
 
 ### karnavedha::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -1837,18 +2095,16 @@ Variant groups: P3-C03 (CROSS_SOURCE)
 
 - BLOCKED KARNAVEDHA-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: BS 99.6 and apparatus at 97
 
-### karnavedha::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### karnavedha::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### karnavedha::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED KARNAVEDHA-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Raman Muhurtha first-edition1948, printed60/PDF65
 
 ## vidyarambha
 
-- Inputs used by executable checks: nakshatra.name
+- Inputs used by executable checks: ayana, nakshatra.name
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, apavada, bhadra, calendar_recording, chandra_bala, chandra_vasa, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: age, ayana, chaturmas, nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, apavada, bhadra, calendar_recording, chandra_bala, chandra_vasa, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: age, ayana, chaturmas, lagna, masa, nakshatra, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### vidyarambha::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -1856,31 +2112,40 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED VIDYARAMBHA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Muhurta Ganapati 14.86
 - BLOCKED VIDYARAMBHA-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Muhurta Ganapati 14.88
 
+### vidyarambha::Nirnayasindhu::single::root — PARTIAL
+
+- P8 VIDYARAMBHA-004-P3C02 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Vidyarambha
+- BLOCKED VIDYARAMBHA-004-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Vidyarambha
+- BLOCKED VIDYARAMBHA-004-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Vidyarambha
+- BLOCKED VIDYARAMBHA-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Nirnayasindhu III purvardha, Shridhara / Dipika
+
 ### vidyarambha::Gujarati Vishwakosh, Samskara::single::root — UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED VIDYARAMBHA-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chaturmas — cite: Gujarati Vishwakosh, Samskara Vidyarambha subentry
 
+### vidyarambha::Muhurta Chintamani::single::root — UNRESOLVED
+
+- P8 VIDYARAMBHA-002 PARTIAL: IF (nakshatra.name ∈ {Shravana, Swati, Revati, Punarvasu, Ardra, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.37
+- BLOCKED VIDYARAMBHA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.37
+- BLOCKED VIDYARAMBHA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: MC 5.37
+- BLOCKED VIDYARAMBHA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 5.37
+- Non-gating (kept, not evaluated): VIDYARAMBHA-001-P3C03
+
 ### vidyarambha::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED VIDYARAMBHA-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.24; printed72/PDF82
 
-### vidyarambha::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): VIDYARAMBHA-001-P3C03
-
-### vidyarambha::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### vidyarambha::Muhurtha (B.V.Raman)::single::root — NO_RESOLVING_EVIDENCE
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
-
-### vidyarambha::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- Non-resolving evidence (never resolves): VIDYARAMBHA-006
 
 ## upanayana
 
 - Inputs used by executable checks: ayana
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: adhika_masa, age, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, lagna, other_doshas, panchaka, pitru_paksha, procedure, ritu, ritual_direction, ritual_location, scope, sequence, yoga | STATED: abhijit, apavada, ayana, guru_shukra_asta, lagna_shuddhi, masa, nakshatra, paksha, regional, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: adhika_masa, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, lagna, panchaka, pitru_paksha, procedure, ritual_direction, ritual_location, scope, sequence, yoga | STATED: abhijit, age, apavada, ayana, chandra_bala, guru_shukra_asta, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, regional, ritu, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### upanayana::Narada Samhita (Jyotisha)::single::root — PARTIAL
 Variant groups: P3-C01 (CROSS_SOURCE)
@@ -1901,6 +2166,46 @@ Variant groups: P3-C01 (CROSS_SOURCE)
 - BLOCKED UPANAYANA-049 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Narada Samhita (Jyotisha) 24.12; printed131/PDF141
 - BLOCKED UPANAYANA-050 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82
 
+### upanayana::Asvalayana Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED UPANAYANA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Asvalayana Grhyasutra1.19.1–2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Non-gating (kept, not evaluated): UPANAYANA-014, UPANAYANA-015
+- Non-resolving evidence (never resolves): UPANAYANA-010, UPANAYANA-011, UPANAYANA-012
+
+### upanayana::BaudhayanaDharmasutra::single::root — UNRESOLVED
+
+- BLOCKED UPANAYANA-020 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: BaudhayanaDharmasutra1.2.3.7–9; GRETIL Fujii/Kajihara/Yagi1992, Hultzsch1922 and U.C.Pandeya1972 editions
+- BLOCKED UPANAYANA-021 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ritu — cite: BaudhayanaDharmasutra1.2.3.10; GRETIL Fujii/Kajihara/Yagi1992, Hultzsch1922 and U.C.Pandeya1972 editions
+- BLOCKED UPANAYANA-022 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ritu — cite: BaudhayanaDharmasutra1.2.3.10; GRETIL Fujii/Kajihara/Yagi1992, Hultzsch1922 and U.C.Pandeya1972 editions
+- BLOCKED UPANAYANA-023 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ritu — cite: BaudhayanaDharmasutra1.2.3.10; GRETIL Fujii/Kajihara/Yagi1992, Hultzsch1922 and U.C.Pandeya1972 editions
+
+### upanayana::Manusmrti::single::root — UNRESOLVED
+
+- BLOCKED UPANAYANA-017 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Manusmrti2.36; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+- BLOCKED UPANAYANA-018 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Manusmrti2.36; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+- BLOCKED UPANAYANA-019 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Manusmrti2.36; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+
+### upanayana::Muhurta Chintamani::single::root — UNRESOLVED
+Variant groups: P2-C05 (CROSS_SOURCE)
+
+- BLOCKED UPANAYANA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.39
+- BLOCKED UPANAYANA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.40
+- BLOCKED UPANAYANA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: MC 5.40
+- BLOCKED UPANAYANA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: MC 5.40
+- BLOCKED UPANAYANA-003-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 5.40,48
+- BLOCKED UPANAYANA-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 5.40,48
+- BLOCKED UPANAYANA-003-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: MC 5.40,48
+- BLOCKED UPANAYANA-003-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 5.40,48
+- BLOCKED UPANAYANA-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.40
+- BLOCKED UPANAYANA-005-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.41–47
+- BLOCKED UPANAYANA-005-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.41–47
+- BLOCKED UPANAYANA-005-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: MC 5.41–47
+- BLOCKED UPANAYANA-005-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.41–47
+- BLOCKED UPANAYANA-005-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.41–47
+- BLOCKED UPANAYANA-005-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.41–47
+- BLOCKED UPANAYANA-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: MC 5.45
+- BLOCKED UPANAYANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.56
+
 ### upanayana::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
 - BLOCKED UPANAYANA-028 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 4.27
@@ -1916,29 +2221,24 @@ Variant groups: P3-C05 (IN_SOURCE)
 - BLOCKED UPANAYANA-034 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Muhurta Ganapati 14.106
 - BLOCKED UPANAYANA-035 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Ganapati 14.115
 
-### upanayana::Asvalayana Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): UPANAYANA-014, UPANAYANA-015
-
-### upanayana::BaudhayanaDharmasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### upanayana::Manusmrti::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### upanayana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### upanayana::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### upanayana::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Variant groups: P2-C05 (CROSS_SOURCE)
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED UPANAYANA-008-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, VIII pp.64–65
+- BLOCKED UPANAYANA-008-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, VIII pp.64–65
+- BLOCKED UPANAYANA-008-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Raman, Muhurtha, 1948 first-edition witness, VIII pp.64–65
+- BLOCKED UPANAYANA-008-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Raman, Muhurtha, 1948 first-edition witness, VIII pp.64–65
+- BLOCKED UPANAYANA-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Raman Muhurtha first-edition1948, printed65/PDF68
+- Non-resolving evidence (never resolves): UPANAYANA-025, UPANAYANA-026, UPANAYANA-027
 
-### upanayana::Sankhayana Grhyasutra::single::root — NO_GATING_CONDITION
+### upanayana::Sankhayana Grhyasutra::single::root — NO_RESOLVING_EVIDENCE
 
-- Non-gating (kept, not evaluated): UPANAYANA-016
+- Non-resolving evidence (never resolves): UPANAYANA-016
 
-### upanayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### upanayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): UPANAYANA-024
 
 ## keshanta
 
@@ -1946,37 +2246,42 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - Complete profiles: none
 - Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: age, apavada | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
+### keshanta::Apastamba Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED KESHANTA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- BLOCKED KESHANTA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Apastamba Grhyasutra16.12; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+
+### keshanta::Asvalayana Grhyasutra::single::root — UNRESOLVED
+
+- BLOCKED KESHANTA-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Asvalayana Grhyasutra1.18.1–3; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Non-resolving evidence (never resolves): KESHANTA-003, KESHANTA-004, KESHANTA-005
+
 ### keshanta::Muhurta Chintamani::single::root — UNRESOLVED
 
 - BLOCKED KESHANTA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: MC 5.60
 - BLOCKED KESHANTA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.60
+- BLOCKED KESHANTA-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 5.60
 
 ### keshanta::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED KESHANTA-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=age — cite: Muhurta Ganapati 14.116
 - BLOCKED KESHANTA-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Ganapati 14.116
 
-### keshanta::Apastamba Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### keshanta::Sankhayana Grhyasutra::single::root — NO_RESOLVING_EVIDENCE
 
-
-### keshanta::Asvalayana Grhyasutra::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### keshanta::Sankhayana Grhyasutra::single::root — NO_GATING_CONDITION
-
-- Non-gating (kept, not evaluated): KESHANTA-009
+- Non-resolving evidence (never resolves): KESHANTA-009
 
 ## samavartana
 
-- Inputs used by executable checks: vara
+- Inputs used by executable checks: ayana, vara
 - Complete profiles: none
 - Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, yoga | STATED: apavada, ayana, chandra_bala, guru_shukra_asta, nakshatra, tara_bala, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### samavartana::Narada Samhita (Jyotisha)::single::root — PARTIAL
 
+- P8 SAMAVARTANA-007 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
 - P8 SAMAVARTANA-009 EXECUTABLE: IF vara ∈ {Sunday, Monday, Thursday, Friday, Wednesday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Narada Samhita (Jyotisha) 26.2; printed140/PDF150
 - BLOCKED SAMAVARTANA-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
-- BLOCKED SAMAVARTANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: Narada Samhita (Jyotisha) 26.1; printed140/PDF150
 - BLOCKED SAMAVARTANA-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 26.2; printed140/PDF150
 - BLOCKED SAMAVARTANA-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Narada Samhita (Jyotisha) 26.3; printed140/PDF150
 - BLOCKED SAMAVARTANA-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Samhita (Jyotisha) 26.3–4; printed140/PDF150
@@ -2002,12 +2307,14 @@ Variant groups: C03_SAMAVARTANA (CROSS_SOURCE)
 - BLOCKED SAMAVARTANA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Nirnayasindhu III purvardha, Samavartana, Sureshvara
 - BLOCKED SAMAVARTANA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Nirnayasindhu III purvardha, Samavartana, Sureshvara
 - BLOCKED SAMAVARTANA-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Nirnayasindhu III purvardha, Samavartana, Sureshvara
+- BLOCKED SAMAVARTANA-003-P3C01 NON_EXECUTABLE/AMBIGUOUS_TERM factor=hora — cite: Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- BLOCKED SAMAVARTANA-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Vasishtha / Sudarshana
 
 ## bhoomi_pujan_shilanyas
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: adhika_masa, lagna_shuddhi, masa, nakshatra, paksha, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: adhika_masa, apavada, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### bhoomi_pujan_shilanyas::Agni Purana::single::root — UNRESOLVED
 
@@ -2023,9 +2330,22 @@ Variant groups: C03_SAMAVARTANA (CROSS_SOURCE)
 
 - BLOCKED BHOOMI_PUJAN_SHILANYAS-018 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Hiranyakesi Grhyasutra 1.8.27.1
 
+### bhoomi_pujan_shilanyas::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 12.15
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 12.18
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 12.15–17
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 12.13–14,19
+
 ### bhoomi_pujan_shilanyas::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
 - BLOCKED BHOOMI_PUJAN_SHILANYAS-010 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 4.27
+
+### bhoomi_pujan_shilanyas::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=panchaka — cite: Raman MuhurthaIII printed21/PDF26
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=panchaka — cite: Raman MuhurthaIII printed21/PDF26
 
 ### bhoomi_pujan_shilanyas::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root — UNRESOLVED
 
@@ -2043,6 +2363,7 @@ Variant groups: C03_SAMAVARTANA (CROSS_SOURCE)
 ### bhoomi_pujan_shilanyas::Nirnayasindhu::single::root — UNRESOLVED
 
 - BLOCKED BHOOMI_PUJAN_SHILANYAS-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Nirnayasindhu III purvardha, Grharambha, named quotations
+- BLOCKED BHOOMI_PUJAN_SHILANYAS-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Kaladarsha / Karanatantra
 
 ### bhoomi_pujan_shilanyas::Paraskara Grhyasutra (with Parisista)::single::root — UNRESOLVED
 
@@ -2056,18 +2377,11 @@ Variant groups: C03_SAMAVARTANA (CROSS_SOURCE)
 
 - Non-gating (kept, not evaluated): BHOOMI_PUJAN_SHILANYAS-020
 
-### bhoomi_pujan_shilanyas::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### bhoomi_pujan_shilanyas::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ## vastu_shanti
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra, paksha | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, masa, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: apavada, lagna_shuddhi, nakshatra, paksha | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### vastu_shanti::Jaiminiya Grhyasutra::single::root — UNRESOLVED
 
@@ -2076,28 +2390,31 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 ### vastu_shanti::Muhurta Chintamani::single::root — UNRESOLVED
 
 - BLOCKED VASTU_SHANTI-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 13.3
+- BLOCKED VASTU_SHANTI-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 13.3
+- BLOCKED VASTU_SHANTI-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 13.3
 
 ### vastu_shanti::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED VASTU_SHANTI-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 22.26–27
 - Non-gating (kept, not evaluated): VASTU_SHANTI-006
 
-### vastu_shanti::Apastamba Grhyasutra::single::root — NO_GATING_CONDITION
+### vastu_shanti::Nirnayasindhu::single::root — UNRESOLVED
 
-- Non-gating (kept, not evaluated): VASTU_SHANTI-004
+- BLOCKED VASTU_SHANTI-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Matsya quote
+
+### vastu_shanti::Apastamba Grhyasutra::single::root — NO_RESOLVING_EVIDENCE
+
+- Non-resolving evidence (never resolves): VASTU_SHANTI-004
 
 ### vastu_shanti::Kamika Agama, Purva::single::root — NO_GATING_CONDITION
 
 - Non-gating (kept, not evaluated): VASTU_SHANTI-007
 
-### vastu_shanti::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## property_purchase
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: lagna, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### property_purchase::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 Variant groups: P3-C10 (CROSS_SOURCE)
@@ -2106,12 +2423,25 @@ Variant groups: P3-C10 (CROSS_SOURCE)
 - BLOCKED PROPERTY_PURCHASE-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Muhurta Ganapati 11.120
 - BLOCKED PROPERTY_PURCHASE-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 11.121
 
-### property_purchase::Kalaprakasika::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### property_purchase::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### property_purchase::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Variant groups: C11_TUESDAY_LAND (CROSS_SOURCE)
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED PROPERTY_PURCHASE-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-003-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-003-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- BLOCKED PROPERTY_PURCHASE-004-C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XII p.137
+- Non-resolving evidence (never resolves): PROPERTY_PURCHASE-006
+
+### property_purchase::Kalaprakasika::single::root — NO_RESOLVING_EVIDENCE
+
+- Non-resolving evidence (never resolves): PROPERTY_PURCHASE-005, PROPERTY_PURCHASE-001-P3C01, PROPERTY_PURCHASE-001-P3C02
 
 ## vehicle_purchase
 
@@ -2134,62 +2464,88 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: other_doshas | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### gold_jewellery_purchase::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED GOLD_JEWELLERY_PURCHASE-001-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, X p.110–111
+- BLOCKED GOLD_JEWELLERY_PURCHASE-001-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, X p.110–111
 
 ### gold_jewellery_purchase::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
 
 
-### gold_jewellery_purchase::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ## business_shop_opening
 
-- Inputs used by executable checks: lagna.sign, vara
+- Inputs used by executable checks: lagna.sign, tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: lagna, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: lagna, lagna_shuddhi, nakshatra, other_doshas, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### business_shop_opening::Muhurta Chintamani::single::root — PARTIAL
 
+- P5 BUSINESS_SHOP_OPENING-001-P3C02 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.17
 - P5 BUSINESS_SHOP_OPENING-001-P3C03 EXECUTABLE: IF vara ∈ {Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.17
 - P5 BUSINESS_SHOP_OPENING-001-P3C04 EXECUTABLE: IF lagna.sign ∈ {Aquarius} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.17
-- BLOCKED BUSINESS_SHOP_OPENING-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.17
-- BLOCKED BUSINESS_SHOP_OPENING-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 2.17
+- P8 BUSINESS_SHOP_OPENING-001-P3C01 PARTIAL: IF (nakshatra.name ∈ {Anuradha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.17
 - BLOCKED BUSINESS_SHOP_OPENING-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.17
 - BLOCKED BUSINESS_SHOP_OPENING-001-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.17
 - BLOCKED BUSINESS_SHOP_OPENING-001-P3C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.17
+
+### business_shop_opening::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED BUSINESS_SHOP_OPENING-002-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
+- BLOCKED BUSINESS_SHOP_OPENING-002-C08 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, X p.112
 
 ### business_shop_opening::Muhurta Ganapati::1910_claimed_typed::root — NO_RESOLVING_EVIDENCE
 
 - Non-resolving evidence (never resolves): BUSINESS_SHOP_OPENING-003
 
-### business_shop_opening::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ## new_job
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, paksha, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: lagna, lagna_shuddhi, nakshatra, other_doshas, panchaka, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### new_job::Muhurta Chintamani::single::root — UNRESOLVED
+
+- P8 NEW_JOB-001 PARTIAL: IF (nakshatra.name ∈ {Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.26
+- BLOCKED NEW_JOB-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 2.26
+- BLOCKED NEW_JOB-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.26
+- BLOCKED NEW_JOB-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.26
+- BLOCKED NEW_JOB-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 2.26
 
 ### new_job::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED NEW_JOB-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 11.70
 - BLOCKED NEW_JOB-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.70
 
-### new_job::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### new_job::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### new_job::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED NEW_JOB-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=panchaka — cite: Raman MuhurthaIII printed21/PDF26
 
 ## contracts
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: karana.name, nakshatra.name, scope.stage, tithi.ordinal
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, lagna, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: karana, lagna_shuddhi, nakshatra, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, lagna, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: karana, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### contracts::Muhurta Chintamani::single::root — PARTIAL
+Stages: sandhana_friendship_alliance
+
+- P8 CONTRACTS-003 EXECUTABLE: IF nakshatra.name ∈ {Pushya, Anuradha, PurvaPhalguni} THEN RECOMMEND — applies when scope.stage ∈ {sandhana_friendship_alliance} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162
+- P8 CONTRACTS-004 EXECUTABLE: IF tithi.ordinal ∈ {8, 12} THEN RECOMMEND — applies when scope.stage ∈ {sandhana_friendship_alliance} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162
+- P8 CONTRACTS-005 EXECUTABLE: IF karana.name ∈ {Taitila} THEN RECOMMEND — applies when scope.stage ∈ {sandhana_friendship_alliance} — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162
+- BLOCKED CONTRACTS-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162
+- BLOCKED CONTRACTS-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC Nakshatraprakarana2.42 with Govinda Piyushadhara; Joshi Pitambara edition, printed107–108 / PDF161–162
+- Non-gating (kept, not evaluated): CONTRACTS-021
 
 ### contracts::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2212,16 +2568,13 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 ### contracts::Editorial disambiguation based on MC::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
 
 
-### contracts::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): CONTRACTS-021
-
 ### contracts::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 
-### contracts::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### contracts::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): CONTRACTS-020
 
 ### contracts::Yajnavalkya Smrti::single::root — NO_GATING_CONDITION
 
@@ -2229,9 +2582,18 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 ## surgery_medical
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: lagna.sign, nakshatra.name, tithi.ordinal
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: chandra_bala, lagna, lagna_shuddhi, nakshatra, other_doshas, paksha, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### surgery_medical::Kalaprakasika::single::root — PARTIAL
+
+- P8 SURGERY_MEDICAL-001-P3C04 EXECUTABLE: IF nakshatra.name ∈ {Ardra, Jyeshtha, Ashlesha, Mula} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
+- P8 SURGERY_MEDICAL-001-P3C05 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
+- P8 SURGERY_MEDICAL-001-P3C06 EXECUTABLE: IF lagna.sign ∈ {Aries, Cancer, Virgo, Taurus} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
+- BLOCKED SURGERY_MEDICAL-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
+- BLOCKED SURGERY_MEDICAL-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
+- BLOCKED SURGERY_MEDICAL-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.162
 
 ### surgery_medical::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
@@ -2239,53 +2601,70 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED SURGERY_MEDICAL-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.165 bloodletting
 - BLOCKED SURGERY_MEDICAL-009 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.165 purging/vomiting
 
-### surgery_medical::Kalaprakasika::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### surgery_medical::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### surgery_medical::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED SURGERY_MEDICAL-002-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.167
+- BLOCKED SURGERY_MEDICAL-002-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.167
+- BLOCKED SURGERY_MEDICAL-002-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.167
+- BLOCKED SURGERY_MEDICAL-002-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.167
+- BLOCKED SURGERY_MEDICAL-003-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XV pp.167–168
+- BLOCKED SURGERY_MEDICAL-003-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, XV pp.167–168
+- BLOCKED SURGERY_MEDICAL-003-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XV pp.167–168
+- BLOCKED SURGERY_MEDICAL-003-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, XV pp.167–168
+- BLOCKED SURGERY_MEDICAL-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman Muhurtha first-edition1948, printed167/PDF155
+- BLOCKED SURGERY_MEDICAL-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman Muhurtha first-edition1948, printed167/PDF155
+- BLOCKED SURGERY_MEDICAL-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman Muhurtha first-edition1948, printed167/PDF155
 
 ## starting_medicine
 
-- Inputs used by executable checks: vara
-- Complete profiles: none
+- Inputs used by executable checks: lagna.sign, nakshatra.name, vara
+- Complete profiles: starting_medicine::Nirnayasindhu::single::root
 - Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, tithi, yoga | STATED: lagna, lagna_shuddhi, nakshatra, tara_bala, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### starting_medicine::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
+### starting_medicine::Nirnayasindhu::single::root — COMPLETE
 
-- P8 STARTING_MEDICINE-007 EXECUTABLE: IF vara ∈ {Wednesday, Monday, Friday, Thursday, Sunday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Ganapati 11.160
-- BLOCKED STARTING_MEDICINE-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Muhurta Ganapati 11.159
-- BLOCKED STARTING_MEDICINE-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Muhurta Ganapati 11.160
-- BLOCKED STARTING_MEDICINE-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Muhurta Ganapati 11.160
+- P8 STARTING_MEDICINE-002-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Mula, Anuradha, Mrigashira, Pushya, Punarvasu, Revati, Ashvini, Shravana, Jyeshtha, Hasta, Chitra, Swati} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Bheshaja, Candeshvara
+- P8 STARTING_MEDICINE-002-P3C02 EXECUTABLE: IF vara ∈ {Thursday, Friday, Monday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Bheshaja, Candeshvara
 
-### starting_medicine::Muhurta Chintamani::single::root — UNRESOLVED
+### starting_medicine::Muhurta Chintamani::single::root — PARTIAL
 
-- BLOCKED STARTING_MEDICINE-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.15
-- BLOCKED STARTING_MEDICINE-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.15
+- P8 STARTING_MEDICINE-001-P3C01 PARTIAL: IF (nakshatra.name ∈ {Mula, Mrigashira, Revati, Chitra, Anuradha, Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.15
+- P8 STARTING_MEDICINE-001-P3C02 EXECUTABLE: IF lagna.sign ∈ {Gemini, Virgo, Sagittarius, Pisces} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.15
 - BLOCKED STARTING_MEDICINE-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 2.15
 - BLOCKED STARTING_MEDICINE-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.15
 - BLOCKED STARTING_MEDICINE-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: MC 2.15
+
+### starting_medicine::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
+
+- P8 STARTING_MEDICINE-006 EXECUTABLE: IF lagna.sign ∈ {Gemini, Virgo, Sagittarius, Pisces} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Ganapati 11.160
+- P8 STARTING_MEDICINE-007 EXECUTABLE: IF vara ∈ {Wednesday, Monday, Friday, Thursday, Sunday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Ganapati 11.160
+- BLOCKED STARTING_MEDICINE-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Muhurta Ganapati 11.159
+- BLOCKED STARTING_MEDICINE-008 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Muhurta Ganapati 11.160
+
+### starting_medicine::Kalaprakasika::single::root — UNRESOLVED
+
+- BLOCKED STARTING_MEDICINE-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI pp.160–162
 
 ### starting_medicine::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
 - BLOCKED STARTING_MEDICINE-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 4.31
 
-### starting_medicine::Kalaprakasika::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ### starting_medicine::Narada Samhita (Jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
 - Non-resolving evidence (never resolves): STARTING_MEDICINE-009
-
-### starting_medicine::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## sowing
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra, other_doshas | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: nakshatra, other_doshas, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### sowing::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED SOWING-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.28–29
+- BLOCKED SOWING-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 2.28–29
+- BLOCKED SOWING-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 2.29
 
 ### sowing::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2304,34 +2683,56 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Non-resolving evidence (never resolves): SOWING-003
 
-### sowing::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### sowing::Nirnayasindhu::single::root — NO_RESOLVING_EVIDENCE
 
-
-### sowing::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- Non-resolving evidence (never resolves): SOWING-004-P3C01, SOWING-004-P3C02, SOWING-004-P3C03
 
 ## harvest
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: lagna.sign, tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: lagna, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### harvest::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 HARVEST-001-P3C03 EXECUTABLE: IF vara ∈ {Saturday, Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.31
+- P5 HARVEST-001-P3C04 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.31
+- P8 HARVEST-001-P3C02 EXECUTABLE: IF lagna.sign ∈ {Taurus, Leo, Scorpio, Aquarius} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.31
+- BLOCKED HARVEST-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.31
+- BLOCKED HARVEST-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.31–33
 
 ### harvest::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED HARVEST-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.139
 - BLOCKED HARVEST-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Muhurta Ganapati 11.139
 
-### harvest::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### harvest::Nirnayasindhu::single::root — NO_RESOLVING_EVIDENCE
 
-
-### harvest::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- Non-resolving evidence (never resolves): HARVEST-003-P3C01, HARVEST-003-P3C02, HARVEST-003-P3C03
 
 ## well_digging
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: lagna.sign, nakshatra.name, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: chandra_bala, lagna, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### well_digging::Nirnayasindhu::single::root — PARTIAL
+
+- P8 WELL_DIGGING-003-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Hasta, Shatabhisha, Revati, Shravana, Magha, Anuradha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Pushya} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- P8 WELL_DIGGING-003-P3C03 EXECUTABLE: IF vara ∈ {Monday, Wednesday, Thursday, Friday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- P8 WELL_DIGGING-003-P3C05 EXECUTABLE: IF lagna.sign ∈ {Taurus, Capricorn, Cancer, Aquarius, Pisces} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- BLOCKED WELL_DIGGING-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- BLOCKED WELL_DIGGING-003-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- BLOCKED WELL_DIGGING-003-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Nirnayasindhu III purvardha, Kshudrakala, Varaha
+- Non-resolving evidence (never resolves): WELL_DIGGING-004
+
+### well_digging::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED WELL_DIGGING-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.25
+- BLOCKED WELL_DIGGING-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.25
+- BLOCKED WELL_DIGGING-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.25
+- BLOCKED WELL_DIGGING-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.25
+- BLOCKED WELL_DIGGING-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: MC 2.25
 
 ### well_digging::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2344,12 +2745,6 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 ### well_digging::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED WELL_DIGGING-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.4; printed68/PDF78
-
-### well_digging::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### well_digging::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## idol_pratishtha
 
@@ -2374,6 +2769,8 @@ Variant groups: C13_INSTALLATION_AYANA (CROSS_SOURCE)
 - P8 IDOL_PRATISHTHA-001-P3C03 EXECUTABLE: IF paksha ∈ {Shukla} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.61
 - BLOCKED IDOL_PRATISHTHA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: MC 2.61
 - BLOCKED IDOL_PRATISHTHA-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.61
+- BLOCKED IDOL_PRATISHTHA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.62–63
+- Non-resolving evidence (never resolves): IDOL_PRATISHTHA-002-P3C01, IDOL_PRATISHTHA-002-P3C02, IDOL_PRATISHTHA-002-P3C03, IDOL_PRATISHTHA-002-P3C04
 
 ### idol_pratishtha::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 Variant groups: P3-C08 (CROSS_SOURCE)
@@ -2386,11 +2783,13 @@ Variant groups: P3-C08 (CROSS_SOURCE)
 - BLOCKED IDOL_PRATISHTHA-013 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Muhurta Ganapati 23.10
 
 ### idol_pratishtha::Nirnayasindhu::single::root — PARTIAL
-Variant groups: C12_CHAITRA_INSTALLATION (IN_SOURCE)
+Variant groups: C12_CHAITRA_INSTALLATION (IN_SOURCE), C13_INSTALLATION_AYANA (CROSS_SOURCE)
 
 - P5 IDOL_PRATISHTHA-004-P3C02 EXECUTABLE: IF masa.name ∈ {Chaitra} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Murtipratishtha, Matsya/Narada/Hemadri
 - P8 IDOL_PRATISHTHA-004-P3C01 EXECUTABLE: IF masa.name ∈ {Chaitra, Phalguna, Jyeshtha, Vaishakha, Magha} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Murtipratishtha, Matsya/Narada/Hemadri
 - BLOCKED IDOL_PRATISHTHA-004-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Murtipratishtha, Matsya/Narada/Hemadri
+- BLOCKED IDOL_PRATISHTHA-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Nirnayasindhu III purvardha, Vaikhanasa via Madhaviya
+- BLOCKED IDOL_PRATISHTHA-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Nirnayasindhu III purvardha, Matsya quoted
 
 ### idol_pratishtha::Agni Purana::single::root — UNRESOLVED
 
@@ -2442,11 +2841,21 @@ Variant groups: P3-C08 (CROSS_SOURCE)
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, tithi, vara, yoga | STATED: apavada, other_doshas, time_of_day | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, vara, yoga | STATED: apavada, ayana, lagna_shuddhi, nakshatra, other_doshas, time_of_day, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### yajna_havan::Asvalayana Grhyasutra::single::root — UNRESOLVED
 
 - BLOCKED YAJNA_HAVAN-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: Asvalayana Grhyasutra1.2.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+
+### yajna_havan::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED YAJNA_HAVAN-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 2.35–36
+- BLOCKED YAJNA_HAVAN-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 2.35–36
+- BLOCKED YAJNA_HAVAN-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 2.34–36
+- BLOCKED YAJNA_HAVAN-003-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=ayana — cite: MC 9.1–3
+- BLOCKED YAJNA_HAVAN-003-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 9.1–3
+- BLOCKED YAJNA_HAVAN-003-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 9.1–3
+- BLOCKED YAJNA_HAVAN-003-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 9.1–3
 
 ### yajna_havan::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
@@ -2465,21 +2874,31 @@ Variant groups: P3-C08 (CROSS_SOURCE)
 
 - Non-gating (kept, not evaluated): YAJNA_HAVAN-011
 
-### yajna_havan::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### yajna_havan::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### yajna_havan::Muhurtha (B.V.Raman)::single::root — NO_RESOLVING_EVIDENCE
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- Non-resolving evidence (never resolves): YAJNA_HAVAN-006
 
 ## diksha
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: eclipses, nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, event_relative_day, ganda_moola, guru_shukra_asta, karana, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, time_of_day, yoga | STATED: apavada, eclipses, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, scope, tara_bala, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### diksha::Kalaprakasika::single::root — UNRESOLVED
+### diksha::Kalaprakasika::single::root — PARTIAL
+Variant groups: C10_MAGHA_DIKSHA (IN_SOURCE)
 
+- P5 DIKSHA-003-P3C02 EXECUTABLE: IF vara ∈ {Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- BLOCKED DIKSHA-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- BLOCKED DIKSHA-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- BLOCKED DIKSHA-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–62
+- BLOCKED DIKSHA-003-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-003-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-003-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-003-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=scope — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-003-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Kalaprakasika, N. P. Subramonia Iyer translation, X pp.61–64
+- BLOCKED DIKSHA-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Kalaprakasika X printed61 / PDF91
 - BLOCKED DIKSHA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Kalaprakasika X printed62/PDF92
 
 ### diksha::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
@@ -2491,10 +2910,13 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi | STATED: nakshatra, other_doshas, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day | STATED: lagna, lagna_shuddhi, nakshatra, other_doshas, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### loans::Muhurta Chintamani::single::root — UNRESOLVED
 
+- BLOCKED LOANS-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.27
+- BLOCKED LOANS-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.27
+- BLOCKED LOANS-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.27
 - BLOCKED LOANS-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 2.27
 - BLOCKED LOANS-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 2.27
 - BLOCKED LOANS-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=yoga — cite: MC 2.27
@@ -2510,49 +2932,74 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED LOANS-011 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.126
 - BLOCKED LOANS-012 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.127
 
-### loans::Muhurta Martanda (Narayana)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### loans::Muhurta Martanda (Narayana)::single::root — UNRESOLVED
 
+- BLOCKED LOANS-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Muhurta Martanda, commentary to miscellaneous v14, printed128/PDF132
 
-### loans::Muhurta Martanda miscellaneous v14 commentary::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### loans::Muhurta Martanda miscellaneous v14 commentary::single::root — UNRESOLVED
 
+- BLOCKED LOANS-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Martanda miscellaneous v14 commentary, printed128/PDF132
 
-### loans::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### loans::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- BLOCKED LOANS-003-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman, Muhurtha, 1948 first-edition witness, X p.111
+- BLOCKED LOANS-003-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman, Muhurtha, 1948 first-edition witness, X p.111
+- BLOCKED LOANS-004-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, X p.111
+- BLOCKED LOANS-004-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman, Muhurtha, 1948 first-edition witness, X p.111
+- BLOCKED LOANS-004-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Raman, Muhurtha, 1948 first-edition witness, X p.111
 
 ## legal_matters
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: apavada, lagna, lagna_shuddhi, nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### legal_matters::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED LEGAL_MATTERS-001-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-001-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-002-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-002-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-002-C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-002-C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
+- BLOCKED LEGAL_MATTERS-002-C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Raman, Muhurtha, 1948 first-edition witness, XVII p.176
 
 ### legal_matters::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED LEGAL_MATTERS-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.11
 
-### legal_matters::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
-
 ## cradling
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: event_relative_day, other_doshas | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: event_relative_day, masa, nakshatra, other_doshas, scope | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### cradling::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED CRADLING-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.14–15
+- BLOCKED CRADLING-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.14–15
+- BLOCKED CRADLING-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=scope — cite: MC 5.14–15
 
 ### cradling::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED CRADLING-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Muhurta Ganapati 14.52
 - BLOCKED CRADLING-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Muhurta Ganapati 14.53
 
-### cradling::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## upaveshana
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: tithi.ordinal
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: lagna_shuddhi, masa | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: lagna_shuddhi, masa, nakshatra, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### upaveshana::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 UPAVESHANA-001-P3C04 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.21
+- P8 UPAVESHANA-001-P3C05 PARTIAL: IF (nakshatra.name ∈ {Mrigashira, Jyeshtha, Anuradha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 5.21
+- BLOCKED UPAVESHANA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 5.21
+- BLOCKED UPAVESHANA-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 5.21
+- Non-gating (kept, not evaluated): UPAVESHANA-001-P3C02
 
 ### upaveshana::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
@@ -2560,15 +3007,15 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED UPAVESHANA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Muhurta Ganapati 14.59
 - Non-gating (kept, not evaluated): UPAVESHANA-004
 
-### upaveshana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-- Non-gating (kept, not evaluated): UPAVESHANA-001-P3C02
-
 ## tree_planting
 
 - Inputs used by executable checks: none
 - Complete profiles: none
 - Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### tree_planting::Muhurta Chintamani::single::root — UNRESOLVED
+
+- P8 TREE_PLANTING-001 PARTIAL: IF (nakshatra.name ∈ {Vishakha, Mula, Shatabhisha, Mrigashira, Revati, Chitra, Anuradha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.13
 
 ### tree_planting::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2578,17 +3025,25 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED TREE_PLANTING-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 11.108
 
-### tree_planting::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### tree_planting::Nirnayasindhu::single::root — UNRESOLVED
 
-
-### tree_planting::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
+- BLOCKED TREE_PLANTING-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Nirnayasindhu III purvardha, Vrksaropana
 
 ## ploughing
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: lagna, nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: chandra_bala, lagna, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### ploughing::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 PLOUGHING-001-P3C02 EXECUTABLE: IF vara ∈ {Sunday, Saturday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.28
+- P5 PLOUGHING-002-P3C02 EXECUTABLE: IF tithi.ordinal ∈ {6, 4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.28
+- P8 PLOUGHING-001-P3C01 PARTIAL: IF (nakshatra.name ∈ {Mula, Vishakha, Magha, Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Revati, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.28
+- BLOCKED PLOUGHING-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.28
+- BLOCKED PLOUGHING-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=chandra_bala — cite: MC 2.28
+- BLOCKED PLOUGHING-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.28
+- BLOCKED PLOUGHING-002-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.28
 
 ### ploughing::Asvalayana Grhyasutra::single::root — UNRESOLVED
 
@@ -2611,42 +3066,51 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED PLOUGHING-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Paraskara Grhyasutra (with Parisista) 2.13.1
 
-### ploughing::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## grain_storage
 
-- Inputs used by executable checks: none
-- Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Inputs used by executable checks: lagna.sign, nakshatra.name, vara
+- Complete profiles: grain_storage::Nirnayasindhu::single::root
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, sequence, tara_bala, time_of_day, tithi, yoga | STATED: lagna, nakshatra, scope, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### grain_storage::Nirnayasindhu::single::root — COMPLETE
+
+- P8 GRAIN_STORAGE-002-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Hasta, Chitra, Punarvasu, Swati, Revati, Shravana, Dhanishtha, Shatabhisha} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Candeshvara
+- P8 GRAIN_STORAGE-002-P3C02 EXECUTABLE: IF vara ∈ {Thursday, Wednesday, Friday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Candeshvara
+- P8 GRAIN_STORAGE-002-P3C03 EXECUTABLE: IF lagna.sign ∈ {Taurus, Leo, Scorpio, Aquarius} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Candeshvara
+
+### grain_storage::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 GRAIN_STORAGE-001-P3C02 EXECUTABLE: IF lagna.sign ∈ {Cancer, Aries, Libra} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.33
+- BLOCKED GRAIN_STORAGE-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.33
+- BLOCKED GRAIN_STORAGE-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=scope — cite: MC 2.33
 
 ### grain_storage::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED GRAIN_STORAGE-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Muhurta Ganapati 11.145
 - BLOCKED GRAIN_STORAGE-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Ganapati 11.146
 
-### grain_storage::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### grain_storage::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## new_grain_eating
 
-- Inputs used by executable checks: nakshatra.name
+- Inputs used by executable checks: masa.name, nakshatra.name, tithi.ordinal, vara
 - Complete profiles: new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | TEXT_TIED_RETAINED: varjyam | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: lagna, masa, nakshatra, tithi, vara | TEXT_TIED_RETAINED: varjyam | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, yamaganda
 
 ### new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root — COMPLETE
 
 - P8 NEW_GRAIN_EATING-003 EXECUTABLE: IF nakshatra.name ∈ {Hasta, Chitra, Anuradha, Revati, Rohini, Shravana, Dhanishtha, Mrigashira, Ashvini, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Muhurta Ganapati 11.144
 
+### new_grain_eating::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 NEW_GRAIN_EATING-001-P3C03 EXECUTABLE: IF tithi.ordinal ∈ {1, 6, 11} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.37
+- P5 NEW_GRAIN_EATING-001-P3C05 EXECUTABLE: IF masa.name ∈ {Chaitra, Pausha} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.37
+- P5 NEW_GRAIN_EATING-001-P3C06 EXECUTABLE: IF vara ∈ {Saturday, Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.37
+- P8 NEW_GRAIN_EATING-001-P3C01 PARTIAL: IF (nakshatra.name ∈ {Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha, Mrigashira, Revati, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.37
+- BLOCKED NEW_GRAIN_EATING-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.37
+- BLOCKED NEW_GRAIN_EATING-001-P3C04 NON_EXECUTABLE/TABLE_NOT_EXTRACTED factor=varjyam — cite: MC 2.37
+
 ### new_grain_eating::Apastamba Grhyasutra::single::root — NO_GATING_CONDITION
 
 - Non-gating (kept, not evaluated): NEW_GRAIN_EATING-002
-
-### new_grain_eating::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## new_clothes
 
@@ -2656,6 +3120,7 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 ### new_clothes::Muhurta Chintamani::single::root — UNRESOLVED
 
+- BLOCKED NEW_CLOTHES-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.10
 - BLOCKED NEW_CLOTHES-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 2.12
 
 ### new_clothes::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
@@ -2666,7 +3131,11 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: apavada, nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### jewellery_wearing::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED JEWELLERY_WEARING-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 2.10
 
 ### jewellery_wearing::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2676,17 +3145,15 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED JEWELLERY_WEARING-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.15
 
-### jewellery_wearing::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## jewellery_manufacture
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### jewellery_manufacture::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### jewellery_manufacture::Muhurta Chintamani::single::root — UNRESOLVED
 
+- BLOCKED JEWELLERY_MANUFACTURE-001 NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE factor=nakshatra — cite: MC 2.19
 
 ## cattle_trade
 
@@ -2698,6 +3165,10 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED CATTLE_TRADE-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Jyotirnibandha Go-kraya-vikraya-adi section v2, printed228/PDF253; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U
 - BLOCKED CATTLE_TRADE-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: Jyotirnibandha Go-kraya-vikraya-adi section v2, printed228/PDF253; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U
+
+### cattle_trade::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED CATTLE_TRADE-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.13–17
 
 ### cattle_trade::Muhurta Ganapati::1885_naval_kishore_scan::root — UNRESOLVED
 
@@ -2712,17 +3183,16 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 - BLOCKED CATTLE_TRADE-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.38
 - BLOCKED CATTLE_TRADE-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Narada Samhita (Jyotisha) 6.38
 
-### cattle_trade::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## debt_repayment
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: apavada, lagna, nakshatra, vara | TEXT_TIED_RETAINED: gulika | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: apavada, bhadra, lagna, nakshatra, vara | TEXT_TIED_RETAINED: gulika | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### debt_repayment::Kalaprakasika::single::root — UNRESOLVED
 
+- BLOCKED DEBT_REPAYMENT-002-P3C01 NON_EXECUTABLE/DEFINITION_NOT_IN_RECORD factor=gulika — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165
+- BLOCKED DEBT_REPAYMENT-002-P3C02 NON_EXECUTABLE/DEFINITION_NOT_IN_RECORD factor=bhadra — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165
 - BLOCKED DEBT_REPAYMENT-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Kalaprakasika XXXII printed165/PDF195
 - BLOCKED DEBT_REPAYMENT-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Kalaprakasika XXXII printed165/PDF195
 
@@ -2730,65 +3200,94 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED DEBT_REPAYMENT-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Muhurta Ganapati 11.127
 
+### debt_repayment::Muhurta Martanda miscellaneous v14 commentary::single::root — UNRESOLVED
+
+- BLOCKED DEBT_REPAYMENT-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Muhurta Martanda miscellaneous v14 commentary, printed128/PDF132
+
 ### debt_repayment::Nirnayasindhu::single::root — UNRESOLVED
 
 - BLOCKED DEBT_REPAYMENT-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Nirnayasindhu III purvardha, Rnamoksha
-
-### debt_repayment::Muhurta Martanda miscellaneous v14 commentary::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## shaving
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: apavada, nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, vara, yoga | STATED: apavada, nakshatra, tithi | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
 ### shaving::Brhat Samhita (Varahamihira)::single::root — UNRESOLVED
 
 - BLOCKED SHAVING-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: BS97.14
 
+### shaving::Muhurta Chintamani::single::root — UNRESOLVED
+
+- BLOCKED SHAVING-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 5.34–36
+
 ### shaving::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED SHAVING-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82
-
-### shaving::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## medicine_preparation
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, tithi, vara, yoga | STATED: nakshatra, tara_bala | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day | STATED: bhadra, karana, lagna, lagna_shuddhi, nakshatra, tara_bala, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### medicine_preparation::Kalaprakasika::single::root — UNRESOLVED
+
+- BLOCKED MEDICINE_PREPARATION-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C06 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=karana — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=yoga — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+- BLOCKED MEDICINE_PREPARATION-001-P3C08 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=bhadra — cite: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
 
 ### medicine_preparation::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED MEDICINE_PREPARATION-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Muhurta Ganapati 11.159
 
+### medicine_preparation::Muhurtha (B.V.Raman)::single::root — UNRESOLVED
+Variant groups: P2-C04 (IN_SOURCE)
+Modern/documentary profile (flag include_modern_and_documentary_profiles).
+
+- BLOCKED MEDICINE_PREPARATION-002-C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.168
+- BLOCKED MEDICINE_PREPARATION-002-C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Raman, Muhurtha, 1948 first-edition witness, XV p.168
+- BLOCKED MEDICINE_PREPARATION-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: Raman Muhurtha first-edition1948, printed168/PDF156
+- BLOCKED MEDICINE_PREPARATION-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Raman Muhurtha first-edition1948, printed168/PDF156
+- BLOCKED MEDICINE_PREPARATION-005 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: Raman Muhurtha first-edition1948, printed168/PDF156
+
 ### medicine_preparation::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED MEDICINE_PREPARATION-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Narada Samhita (Jyotisha) 6.6; printed68/PDF78
-
-### medicine_preparation::Kalaprakasika::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
-### medicine_preparation::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-Modern/documentary profile (flag include_modern_and_documentary_profiles).
-
 
 ## bath_after_illness
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: nakshatra, paksha, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### bath_after_illness::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### bath_after_illness::Nirnayasindhu::single::root — UNRESOLVED
+Variant groups: C06_RECOVERY_PAKSHA (IN_SOURCE)
 
+- BLOCKED BATH_AFTER_ILLNESS-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Nirnayasindhu III purvardha, Arogya-snana
+- BLOCKED BATH_AFTER_ILLNESS-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Nirnayasindhu III purvardha, Arogya-snana
+- BLOCKED BATH_AFTER_ILLNESS-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=paksha — cite: Nirnayasindhu III purvardha, Arogya-snana
 
 ## bride_entry
 
-- Inputs used by executable checks: vara
+- Inputs used by executable checks: tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, tithi, yoga | STATED: event_relative_day, nakshatra, time_of_day, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, yoga | STATED: apavada, event_relative_day, masa, nakshatra, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### bride_entry::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 BRIDE_ENTRY-002-P3C02 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 7.2
+- P8 BRIDE_ENTRY-002-P3C01 PARTIAL: IF (nakshatra.name ∈ {Shravana, Dhanishtha, Mula, Magha, Swati, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Revati, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 7.2
+- BLOCKED BRIDE_ENTRY-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 7.1
+- BLOCKED BRIDE_ENTRY-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 7.1
+- BLOCKED BRIDE_ENTRY-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: MC 7.1
+- BLOCKED BRIDE_ENTRY-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 7.2
 
 ### bride_entry::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -2819,14 +3318,21 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - Non-resolving evidence (never resolves): BRIDE_ENTRY-013
 
-### bride_entry::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## dviragamana
 
 - Inputs used by executable checks: lagna.sign
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: apavada, lagna, masa | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: apavada, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### dviragamana::Muhurta Chintamani::single::root — PARTIAL
+
+- P8 DVIRAGAMANA-001-P3C05 EXECUTABLE: IF lagna.sign ∈ {Gemini, Pisces, Virgo, Libra, Taurus} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 8.1
+- P8 DVIRAGAMANA-001-P3C06 PARTIAL: IF (nakshatra.name ∈ {Mrigashira, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha, Revati, Chitra, Anuradha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 8.1
+- BLOCKED DVIRAGAMANA-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 8.1
+- BLOCKED DVIRAGAMANA-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: MC 8.1
+- BLOCKED DVIRAGAMANA-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 8.1
+- BLOCKED DVIRAGAMANA-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 8.1
+- BLOCKED DVIRAGAMANA-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=other_doshas — cite: MC 8.2–4
 
 ### dviragamana::Muhurta Ganapati::1910_claimed_typed::root — PARTIAL
 
@@ -2839,41 +3345,53 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
 - BLOCKED DVIRAGAMANA-007 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=apavada — cite: Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.523
 
-### dviragamana::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ## royal_coronation
 
-- Inputs used by executable checks: none
+- Inputs used by executable checks: ayana, masa.name, tithi.ordinal, vara
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, time_of_day, tithi, vara, yoga | STATED: tara_bala | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, age, apavada, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, yoga | STATED: adhika_masa, ayana, guru_shukra_asta, lagna, lagna_shuddhi, masa, nakshatra, tara_bala, time_of_day, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### royal_coronation::Muhurta Chintamani::single::root — PARTIAL
+
+- P5 ROYAL_CORONATION-001-P3C04 EXECUTABLE: IF masa.name ∈ {Chaitra} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 10.1–4
+- P5 ROYAL_CORONATION-001-P3C05 EXECUTABLE: IF tithi.ordinal ∈ {4, 9, 14} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 10.1–4
+- P5 ROYAL_CORONATION-001-P3C06 EXECUTABLE: IF vara ∈ {Tuesday} THEN FORBID — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 10.1–4
+- P8 ROYAL_CORONATION-001-P3C01 EXECUTABLE: IF ayana ∈ {Uttarayana} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 10.1–4
+- P8 ROYAL_CORONATION-002-P3C01 PARTIAL: IF (nakshatra.name ∈ {Jyeshtha, Shravana, Mrigashira, Revati, Chitra, Anuradha, UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 10.2
+- BLOCKED ROYAL_CORONATION-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: MC 10.1–4
+- BLOCKED ROYAL_CORONATION-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 10.1–4
+- BLOCKED ROYAL_CORONATION-001-P3C07 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=time_of_day — cite: MC 10.1–4
+- BLOCKED ROYAL_CORONATION-001-P3C08 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=adhika_masa — cite: MC 10.1–4
+- BLOCKED ROYAL_CORONATION-002-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 10.2
+- BLOCKED ROYAL_CORONATION-002-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 10.2
+- BLOCKED ROYAL_CORONATION-002-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 10.2
 
 ### royal_coronation::Narada Samhita (Jyotisha)::single::root — UNRESOLVED
 
 - BLOCKED ROYAL_CORONATION-006 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tara_bala — cite: Narada Samhita (Jyotisha) 22.4; printed126/PDF136
 
-### royal_coronation::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ### royal_coronation::Muhurta Ganapati::1885_naval_kishore_scan::root — NO_RESOLVING_EVIDENCE
 
 - Non-resolving evidence (never resolves): ROYAL_CORONATION-005
 
-### royal_coronation::Muhurtha (B.V.Raman)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### royal_coronation::Muhurtha (B.V.Raman)::single::root — NO_RESOLVING_EVIDENCE
 Modern/documentary profile (flag include_modern_and_documentary_profiles).
 
+- Non-resolving evidence (never resolves): ROYAL_CORONATION-004
 
-### royal_coronation::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### royal_coronation::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root — NO_RESOLVING_EVIDENCE
 
+- Non-resolving evidence (never resolves): ROYAL_CORONATION-003
 
 ## vedarambha
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: nakshatra | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### vedarambha::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### vedarambha::Muhurta Chintamani::single::root — UNRESOLVED
 
+- BLOCKED VEDARAMBHA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 5.38,54–57
 
 ## upakarma
 
@@ -2884,6 +3402,7 @@ Modern/documentary profile (flag include_modern_and_documentary_profiles).
 ### upakarma::Kalaprakasika::single::root — UNRESOLVED
 Variant groups: P3-C06 (IN_SOURCE), P3-C07 (IN_SOURCE)
 
+- BLOCKED UPAKARMA-001 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Kalaprakasika, N. P. Subramonia Iyer translation, IX pp.57–60
 - BLOCKED UPAKARMA-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=event_relative_day — cite: Kalaprakasika IX printed p57; PDF p87
 - BLOCKED UPAKARMA-003 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=masa — cite: Kalaprakasika IX printed p57; PDF p87
 - BLOCKED UPAKARMA-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: Kalaprakasika IX printed p57; PDF p87
@@ -2923,33 +3442,44 @@ Variant groups: P3-C06 (IN_SOURCE), P3-C07 (IN_SOURCE)
 
 ## boat_building
 
-- Inputs used by executable checks: none
-- Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | STATED: lagna | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Inputs used by executable checks: nakshatra.name, vara
+- Complete profiles: boat_building::Nirnayasindhu::single::root
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna_shuddhi, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, yoga | STATED: lagna, nakshatra, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+
+### boat_building::Nirnayasindhu::single::root — COMPLETE
+
+- P8 BOAT_BUILDING-002-P3C01 EXECUTABLE: IF nakshatra.name ∈ {Revati, Ashvini, Shatabhisha, Anuradha, Chitra, Mrigashira, Hasta, Dhanishtha, Krittika} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Candeshvara, nauka
+- P8 BOAT_BUILDING-002-P3C02 EXECUTABLE: IF vara ∈ {Thursday, Friday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: Nirnayasindhu III purvardha, Candeshvara, nauka
+
+### boat_building::Muhurta Chintamani::single::root — PARTIAL
+
+- P8 BOAT_BUILDING-001-P3C02 EXECUTABLE: IF vara ∈ {Thursday, Friday, Sunday} THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.38
+- BLOCKED BOAT_BUILDING-001-P3C01 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=nakshatra — cite: MC 2.38
+- BLOCKED BOAT_BUILDING-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: MC 2.38
 
 ### boat_building::Muhurta Ganapati::1910_claimed_typed::root — UNRESOLVED
 
 - BLOCKED BOAT_BUILDING-004 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna — cite: Muhurta Ganapati 11.110
 
-### boat_building::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
-
 ### boat_building::Muhurta Ganapati::1885_naval_kishore_scan::root — NO_RESOLVING_EVIDENCE
 
 - Non-resolving evidence (never resolves): BOAT_BUILDING-003
-
-### boat_building::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
-
 
 ## coin_minting
 
 - Inputs used by executable checks: none
 - Complete profiles: none
-- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, guru_shukra_asta, karana, lagna, lagna_shuddhi, masa, nakshatra, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, tithi, vara, yoga | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
+- Factor status: NOT_STATED_IN_TEXTS: abhijit, adhika_masa, age, apavada, ayana, bhadra, calendar_recording, chandra_bala, chandra_vasa, chaturmas, deity, disha_shool, eclipses, event_relative_day, ganda_moola, karana, lagna, masa, other_doshas, paksha, panchaka, pitru_paksha, procedure, regional, ritu, ritual_direction, ritual_location, scope, sequence, tara_bala, time_of_day, yoga | STATED: guru_shukra_asta, lagna_shuddhi, nakshatra, tithi, vara | modern_factor_out_of_scope: choghadiya, dur_muhurta, dwi_tri_pushkara, gulika, holashtak, hora, kharmas, rahu_kala, varjyam, yamaganda
 
-### coin_minting::Muhurta Chintamani::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### coin_minting::Muhurta Chintamani::single::root — UNRESOLVED
 
+- P8 COIN_MINTING-001-P3C01 PARTIAL: IF (nakshatra.name ∈ {UttaraPhalguni, UttaraAshadha, UttaraBhadrapada, Rohini, Mrigashira, Revati, Chitra, Anuradha, Swati, Punarvasu, Shravana, Dhanishtha, Shatabhisha} OR (nakshatra.name ∈ {Hasta, Ashvini, Pushya} OR NOT_STATED[Abhijit: DEFINITION_MEMBER_SPAN_NOT_STATED:DEF-STAR-KSHIPRA-MC lists Abhijit; its span is not defined and it is not a nakshatra.name value])) THEN ALLOW — applies when — — endpoints: CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS — cite: MC 2.20
+- BLOCKED COIN_MINTING-001-P3C02 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: MC 2.20
+- BLOCKED COIN_MINTING-001-P3C03 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=tithi — cite: MC 2.20
+- BLOCKED COIN_MINTING-001-P3C04 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=guru_shukra_asta — cite: MC 2.20
+- BLOCKED COIN_MINTING-001-P3C05 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=lagna_shuddhi — cite: MC 2.20
 
-### coin_minting::Nirnayasindhu::single::root — NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED
+### coin_minting::Nirnayasindhu::single::root — UNRESOLVED
 
+- BLOCKED COIN_MINTING-002 NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE factor=vara — cite: Nirnayasindhu III purvardha, Rajamudra
 

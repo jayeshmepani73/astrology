@@ -6,7 +6,7 @@ mc('SIMANTONNAYANA-003',D,'जीवार्कारदिने मृगे�
 mc('SIMANTONNAYANA-004',D,'रिक्तामार्करसाष्टवर्ज्यतिथिभिर्मासाधिपे पीवरे',5,'MC 5.8',named='सीमन्तोऽष्टमषष्ठमासि')
 mc('SIMANTONNAYANA-006-P3C01',D,S8,5,'MC 5.8',named='सीमन्तोऽष्टमषष्ठमासि')
 mc('SIMANTONNAYANA-006-P3C02',D,'र्लाभारित्रिषु वा ध्रुवान्त्यसदहे लग्ने च पुंभांशके',5,'MC 5.8',named='सीमन्तोऽष्टमषष्ठमासि',note='"खलै-र्लाभारित्रिषु": malefics in 11/6/3')
-unres('SIMANTONNAYANA-005-P3C01 SIMANTONNAYANA-005-P3C02','re-read MC 5.9 (typed e-text): "स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव" names marriage and the CLASS "गर्भसंस्कार", not simanta by name; the verse does not say which rites the class contains')
+unres('SIMANTONNAYANA-005-P3C01 SIMANTONNAYANA-005-P3C02','activity_not_named: re-read MC 5.9 (typed e-text): "स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव" names marriage and the CLASS "गर्भसंस्कार", not simanta by name; the verse does not say which rites the class contains')
 SR='SEEMANTHA'
 BS='Raman running head and sentence name the activity ("SEEMANTHA"; "ceremony named Seemantha")'
 ram('SIMANTONNAYANA-007-C01',D,'There is another ceremony named Seemantha immediately following Pumsavanam, being performed in the 5th or 7th month.',62,57,BS,ev=SR)

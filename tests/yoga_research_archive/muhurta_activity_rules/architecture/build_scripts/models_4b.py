@@ -33,3 +33,24 @@ JUDGMENT_CALLS={
  'J-9':'Attributed month opinions quoted side by side in one nibandha without an alternative marker or winner (SIMANTONNAYANA-109/110/111) are encoded as ALLOW, not REQUIRE.',
  'J-6':'Auto-formalized negative lists use FORBID; the record must contain no hedge/qualifier tokens (reading, Interp., ?, unless, except, middling, translation, time-of-day words, etc.) anywhere in its interpretation.',
 }
+
+# ---- PASS4C: J's answers (relayed by J, 2026-11-12 10:59 IST) ----
+JUDGMENT_CALLS['J-4'] += (' PASS4C: kept for MC root as same_text; class terms in other works now resolve only through'
+    ' build_scripts/definitions.py under J\'s PASS4C instruction (a) (same text first, then cited cross_source classical definition; modern never defines).')
+JUDGMENT_CALLS['J-7'] = ('REJECTED by J (relayed by J, PASS4C): the extent of पूर्वरात्रे is grammatically open. Reverted to NOT_STATED;'
+    ' modelled only as within-source variant P4C-ALT-CHHATHI-022-SCOPE with two readings (i) GOVERNS_SIX_ONLY_OPTION, (ii) GOVERNS_BOTH_OPTIONS; no default reading (ALL_UNRESOLVED).')
+JUDGMENT_CALLS['J-8'] = ('CONFIRMED by J (relayed by J, PASS4C): praudha is a scope condition on the P7-EDGE-001 / VIVAH-188 allowance because VIVAH-188 states'
+    ' प्रौढायां कन्यकायां; no "only". Guard = VIVAH-187 conjunction AND girl.is_praudha=TRUE; FALSE → allowance does not apply; missing → MISSING_FACT.')
+JUDGMENT_CALLS['J-10'] = ('CONFIRMED by J (relayed by J, PASS4C): Muhurtha (B.V. Raman) is a modern compilation, excluded by default behind include_modern_and_documentary_profiles.')
+JUDGMENT_CALLS['J-11'] = ('NEW (PASS4C, for J): tithi classes nanda/bhadra/jaya/rikta/purna are cyclic over paksha ordinals 1..15 (nanda {1,6,11}, rikta {4,9,14} ...).'
+    ' Stated explicitly in NP 1.56.136 (त्रिरावृत्त्या क्रमात्); other witnesses list first-cycle names or the full ordinals.')
+JUDGMENT_CALLS['J-12'] = ('NEW (PASS4C, for J): decoding of deity/abbreviated nakshatra names in definition quotes (e.g. मित्र=Anuradha, अज/अजपाद=Purva Bhadrapada, अहिर्बुध्न्य=Uttara Bhadrapada, हरि=Shravana) and of'
+    ' OCR-garbled tokens in the frozen scans; each decoding is listed per definition in definitions.json (members + quote).')
+JUDGMENT_CALLS['J-13'] = ('NEW (PASS4C, for J): Abhijit in the MC kshipra list (MC 2.2-8) is carried as a NOT_STATED member (no span defined), so MC kshipra predicates are PARTIAL (DEFINITION_MEMBER_NOT_STATED); other kshipra definitions omit Abhijit → recorded conflict.')
+JUDGMENT_CALLS['J-14'] = ('NEW (PASS4C, for J): Narada Samhita 6.33-34 class labels (chara/mridu/ugra) aligned to their star lists using the NP 1.56 structure and the clean parallel witness in the Vasishtha volume; NP chara/ugra stay READING_UNCERTAIN (not used).')
+J_STATUS = {'J-1':'KEPT (relayed by J)','J-2':'KEPT (relayed by J)','J-3':'KEPT (relayed by J)','J-4':'KEPT (relayed by J)','J-5':'KEPT (relayed by J); PASS4C bug fix: strip regex now accepts "X (quoted):"',
+ 'J-6':'KEPT (relayed by J)','J-7':'REJECTED (relayed by J) → reverted','J-8':'CONFIRMED (relayed by J)','J-9':'KEPT (relayed by J)','J-10':'CONFIRMED (relayed by J)',
+ 'J-11':'OPEN for J','J-12':'OPEN for J','J-13':'OPEN for J','J-14':'OPEN for J'}
+JUDGMENT_CALLS['J-15'] = ('NEW (PASS4C/PASS7C step, for J): after PASS7C tagged CHHATHI_SHASHTHI_PUJA-006 (first yama of night) and -010 (pradosha, Samskararatnamala quoted in BKS) direct_activity, both REQUIREs of the BKS profile apply'
+    ' conjunctively (the declared time must lie in both named segments). PASS7B answers.2b says no quote joins them; reading them as alternatives would need a stated "or". Before PASS7C first-yama-only was ALLOWED; now FORBIDDEN (REQUIREMENT_UNMET).')
+J_STATUS['J-15']='OPEN for J'

@@ -168,7 +168,7 @@
     {
       "id": "P7-C09",
       "status": "UNRESOLVED",
-      "title": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary restricts JP to praudha on parent death",
+      "title": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary: JP applies to a grown girl (praudha), even on the death of the parents (पित्रोर्मरणेपि)",
       "record_ids": [
         "SAGAI_VAGDANA-047",
         "SAGAI_VAGDANA-048",
@@ -176,7 +176,16 @@
         "VIVAH-187",
         "VIVAH-189"
       ],
-      "note": "Readings kept verbatim in their records; no winner, union or intersection imposed."
+      "note": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
+      "pass7d_history": [
+        {
+          "revision": "pass7d",
+          "field": "title",
+          "before": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary restricts JP to praudha on parent death",
+          "after": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary: JP applies to a grown girl (praudha), even on the death of the parents (पित्रोर्मरणेपि)",
+          "basis": "text wins: पित्रोः = mother and father; मरणेपि = even on"
+        }
+      ]
     },
     {
       "id": "P7-C10",

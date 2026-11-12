@@ -3984,6 +3984,259 @@
    "sources": [
     "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root"
    ]
+  },
+  {
+   "id": "P4C-DEFVAR-GARBHADHANA-002-P3C02",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GARBHADHANA-002-P3C02",
+   "title_verbatim": "Avoid sixth, parva and rikta tithis.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "GARBHADHANA-002-P3C02",
+   "definition_terms": [
+    "parva"
+   ],
+   "options": [
+    {
+     "id": "parva=MP",
+     "label": "definition reading parva=MP",
+     "member_record_ids": [
+      "GARBHADHANA-002-P3C02"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VP",
+     "label": "definition reading parva=VP",
+     "member_record_ids": [
+      "GARBHADHANA-002-P3C02"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VVS",
+     "label": "definition reading parva=VVS",
+     "member_record_ids": [
+      "GARBHADHANA-002-P3C02"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Muhurta Chintamani::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-MUNDAN_CHUDAKARANA-003",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-003",
+   "title_verbatim": "Avoid 8,12,rikta,pratipada,6,parva.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "MUNDAN_CHUDAKARANA-003",
+   "definition_terms": [
+    "parva"
+   ],
+   "options": [
+    {
+     "id": "parva=MP",
+     "label": "definition reading parva=MP",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-003"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VP",
+     "label": "definition reading parva=VP",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-003"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VVS",
+     "label": "definition reading parva=VVS",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-003"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Muhurta Chintamani::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-MUNDAN_CHUDAKARANA-032",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-032",
+   "title_verbatim": "No parva/rikta.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "MUNDAN_CHUDAKARANA-032",
+   "definition_terms": [
+    "parva"
+   ],
+   "options": [
+    {
+     "id": "parva=MP",
+     "label": "definition reading parva=MP",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-032"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VP",
+     "label": "definition reading parva=VP",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-032"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VVS",
+     "label": "definition reading parva=VVS",
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-032"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Narada Samhita (Jyotisha)::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-SIMANTONNAYANA-072",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-072",
+   "title_verbatim": "On a non-rikta, non-parva day.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "SIMANTONNAYANA-072",
+   "definition_terms": [
+    "parva"
+   ],
+   "options": [
+    {
+     "id": "parva=MP",
+     "label": "definition reading parva=MP",
+     "member_record_ids": [
+      "SIMANTONNAYANA-072"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VP",
+     "label": "definition reading parva=VP",
+     "member_record_ids": [
+      "SIMANTONNAYANA-072"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VVS",
+     "label": "definition reading parva=VVS",
+     "member_record_ids": [
+      "SIMANTONNAYANA-072"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Narada Purana (Purvabhaga 1.56, jyotisha)::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-SIMANTONNAYANA-124",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-124",
+   "title_verbatim": "Simanta on a tithi other than parvan and rikta tithis.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "SIMANTONNAYANA-124",
+   "definition_terms": [
+    "parva"
+   ],
+   "options": [
+    {
+     "id": "parva=MP",
+     "label": "definition reading parva=MP",
+     "member_record_ids": [
+      "SIMANTONNAYANA-124"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VP",
+     "label": "definition reading parva=VP",
+     "member_record_ids": [
+      "SIMANTONNAYANA-124"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "parva=VVS",
+     "label": "definition reading parva=VVS",
+     "member_record_ids": [
+      "SIMANTONNAYANA-124"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Muhurta Martanda (Narayana)::single::root"
+   ]
+  },
+  {
+   "id": "P4C-ALT-CHHATHI-022-SCOPE",
+   "origin": "PASS4C J-7 rejected (relayed by J): the extent of पूर्वरात्रे over the two CHHATHI-021 options is grammatically open; NOT_STATED; optional within-source readings, no default",
+   "title_verbatim": "The puja is done in the first part of the night (pūrvarātra); the sankalpa says \"this night\". The extent of pūrvarātra is not defined here.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "CONDITIONAL_SCOPE_READING",
+   "conditional_scope": {
+    "record": "CHHATHI_SHASHTHI_PUJA-022",
+    "depends_on_group": "P7A-ALT-CHHATHI-021",
+    "applies_when": {
+     "GOVERNS_SIX_ONLY_OPTION": [
+      "SIX_ONLY"
+     ],
+     "GOVERNS_BOTH_OPTIONS": [
+      "FIVE_AND_SIX",
+      "SIX_ONLY"
+     ]
+    }
+   },
+   "options": [
+    {
+     "id": "GOVERNS_SIX_ONLY_OPTION",
+     "label": "(i) पूर्वरात्रे governs only the 6th-only option",
+     "member_record_ids": [
+      "CHHATHI_SHASHTHI_PUJA-022"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "GOVERNS_BOTH_OPTIONS",
+     "label": "(ii) पूर्वरात्रे governs both options",
+     "member_record_ids": [
+      "CHHATHI_SHASHTHI_PUJA-022"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "IN_SOURCE",
+   "sources": [
+    "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root"
+   ]
   }
  ],
  "default_policy": "ALL_UNRESOLVED. IN_SOURCE groups (all members from one source/edition/layer, or architecture P7A-ALT groups for alternatives a single record or source states) are expanded inside the profile; differing outcomes give profile VARIANT. CROSS_SOURCE groups are never resolved inside a profile: each source keeps its own reading and disagreement surfaces as activity-level VARIANT (no cross-source precedence). Selecting an option (caller choice, never automatic) disables the member records of the other options of that group for that evaluation."

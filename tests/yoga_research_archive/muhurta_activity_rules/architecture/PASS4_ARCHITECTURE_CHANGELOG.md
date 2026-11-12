@@ -141,4 +141,105 @@ gained: ['new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root', 'simant
 edges 52 Counter({('SAME_SOURCE', False): 34, ('SAME_SOURCE', True): 16, ('CROSS_EDITION_OR_LAYER_NOT_APPLIED', False): 1, ('CROSS_SOURCE_NOT_APPLIED', False): 1}) exec ['P4-EDGE-007', 'P4-EDGE-017', 'P4-EDGE-018', 'P4-EDGE-019', 'P4-EDGE-020', 'P4-EDGE-021', 'P4-EDGE-022', 'P4-EDGE-023', 'P4-EDGE-025', 'P5-EDGE-009', 'P5-EDGE-010', 'P5-EDGE-011', 'P6-EDGE-003', 'P6-EDGE-006', 'P7-EDGE-003', 'EX-RAMAN-SHORT-TRAVEL-PANCHAKA']
 groups 79 Counter({'CROSS_SOURCE': 59, 'IN_SOURCE': 20})
 
+## PASS4C (2026-11-12, local only; no repo writes, no messages)
 
+Backup of pass-4B outputs: `../architecture_pass4b_backup_20261112/` (frozen_* trees hash-referenced, not copied). Deltas below are 4B → 4C (definitions, J answers) → 4C+PASS7C (separate step). Independent primary-source verification in this run: 0.
+
+### Step 1: J's answers (relayed by J) and the definitions registry
+
+- J-1..J-6, J-9 kept; J-7 REJECTED → पूर्वरात्रे extent reverted to NOT_STATED, modelled as within-source variant `P4C-ALT-CHHATHI-022-SCOPE` ((i) governs SIX_ONLY option only, (ii) governs both), default ALL_UNRESOLVED; J-8 confirmed → P7-EDGE-001 guard = VIVAH-187 conjunction AND girl.is_praudha (TRUE→guard UNKNOWN because मासमंतरात् NOT_STATED, FALSE→guard FALSE, missing→MISSING_FACT); J-10 confirmed (Raman modern, off by default).
+- New `definitions.json` + `build_scripts/definitions.py`: 89 definitions (82 USABLE, 2 READING_UNCERTAIN, 5 OCR_LACUNA) from 21 frozen witnesses; every quote re-read and sha-pinned by validate.py (tamper and missing-file tests). Modern sources never define. Conflicts kept as selectable DEFINITION_VARIANT groups (5).
+- J-5 bug fix: strip of "X (quoted):" prefixes now matches the agreed rule.
+- Reference points (b): 0 unlocked (see SPEC §0.2d). Hedged rules (c): unchanged.
+- New judgment calls for J: J-11 (cyclic tithi classes), J-12 (deity-name/OCR decoding), J-13 (Abhijit NOT_STATED member of MC kshipra), J-14 (NS 6.33-34 label alignment).
+
+### Step 2: PASS7C (separate step)
+
+- PASS7C_REPORT.md appeared 11:18 IST; frozen with its files into `frozen_pass7c/` (FROZEN_PASS7C_MANIFEST sha256 `30fb954a7edbd7fef595c12db78f83f11eea152ea6193dbf65f48e7cd5cc67ca`). `build_scripts/apply_pass7c.py` moved 562 of the 583 PASS7B-unresolved records into tags (493 direct_activity, 51 contextual, 14 GE, 3 RR, 1 GA); 21 stay unresolved. Pre-step outputs in `pass4c_before_pass7c/`.
+- New judgment call J-15 (CHHATHI-006/-010 conjunctive REQUIREs).
+
+### Counts (4B → 4C → 4C+PASS7C)
+
+| quantity | value |
+|---|---|
+| records | 1886 |
+| deciding | 886→886→1363 |
+| latent | 559→559→19 |
+| profiles | 439 |
+| edges | 52 |
+| edges_exec | 16 |
+| groups | 79→85→85 |
+| deciding EXECUTABLE | 166→185→283 |
+| latent EXECUTABLE | 111→124→2 |
+| deciding PARTIAL | 8→11→28 |
+| latent PARTIAL | 7→18→0 |
+| deciding NON_EXECUTABLE | 109→106→116 |
+| latent NON_EXECUTABLE | 13→13→1 |
+| deciding NOT_FORMALIZED | 603→584→936 |
+| latent NOT_FORMALIZED | 428→404→16 |
+| certificate COMPLETE | 34→34→39 |
+| certificate PARTIAL | 61→64→95 |
+| certificate UNRESOLVED | 171→168→210 |
+| certificate NO_GATING_CONDITION | 40→40→36 |
+| certificate NO_RESOLVING_EVIDENCE | 37→37→53 |
+| certificate NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 96→96→6 |
+| COMPLETE, default (modern off) | 30→30→34 |
+
+| activity | gating | exec | partial | unres | profiles | complete | partial | unres | no-gating | pair-unres-only | latent |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sagai_vagdana | 32→32→35 | 12→12→13 | 2 | 18→18→20 | 14 | 6 | 4→4→5 | 1 | 2 | 1→1→0 | 3→3→0 |
+| simantonnayana | 116→116→142 | 50→58→70 | 0→0→1 | 66→58→71 | 35 | 12→12→13 | 11→11→15 | 9→9→6 | 1 | 2→2→0 | 29→29→2 |
+| chhathi_shashthi_puja | 17→17→20 | 16→16→19 | 0 | 1 | 13 | 6 | 1 | 0 | 6 | 0 | 3→3→0 |
+| griha_pravesh_new | 62→62→73 | 16→19→25 | 3→3→4 | 43→40→44 | 29 | 1 | 7→7→9 | 8→8→7 | 11→11→12 | 2→2→0 | 25→25→0 |
+| griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 | 0 | 1→1→0 |
+| griha_pravesh_old | 26→26→29 | 3→3→6 | 0 | 23 | 14 | 0 | 2→2→3 | 6→6→5 | 6 | 0 | 3→3→0 |
+| vivah | 145→145→173 | 27→29→41 | 2 | 116→114→130 | 31 | 5 | 11→11→13 | 7→7→5 | 7→7→8 | 1→1→0 | 36→36→0 |
+| travel | 78→78→101 | 16→16→24 | 1→1→5 | 61→61→72 | 20 | 2→2→3 | 7 | 3 | 6 | 2→2→1 | 27→27→1 |
+| **all 59** | 886→886→1363 | 166→185→283 | 8→11→28 | 712→690→1052 | 439 | 34→34→39 | 61→64→95 | 171→168→210 | 77→77→89 | 96→96→6 | 559→559→19 |
+
+COMPLETE profiles after PASS7C (39; 34 with modern switch off):
+
+- boat_building::Nirnayasindhu::single::root
+- chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root
+- chhathi_shashthi_puja::Drik::single::root (modern/documentary: excluded by default)
+- chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root (modern/documentary: excluded by default)
+- chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root
+- chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root
+- chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root
+- grain_storage::Nirnayasindhu::single::root
+- griha_pravesh_after_travel::Muhurta Ganapati::1910_claimed_typed::root
+- griha_pravesh_new::Sankhayana Grhyasutra::single::root
+- new_grain_eating::Muhurta Ganapati::1910_claimed_typed::root
+- sagai_vagdana::Kathaka Grhyasutra (Laugaksi)::single::root
+- sagai_vagdana::Manava Grhyasutra::single::root
+- sagai_vagdana::Muhurta Martanda (Narayana)::single::commentary
+- sagai_vagdana::Muhurta Prakasha (Chaturthi Lal, with Bhashatika)::single::commentary
+- sagai_vagdana::Nirnayasindhu::single::root
+- sagai_vagdana::Varaha Grhyasutra::single::root
+- simantonnayana::Baudhayana Grhyasutra::single::root
+- simantonnayana::Garuda Purana::single::root
+- simantonnayana::Gobhila Grhyasutra::single::root
+- simantonnayana::Jyotirnibandha::single::root
+- simantonnayana::Kausitaki Grhyasutra::single::root
+- simantonnayana::Kauthuma Grhyasutra::single::root
+- simantonnayana::Khadira Grhyasutra::single::root
+- simantonnayana::Paraskara Grhyasutra (with Parisista)::single::root
+- simantonnayana::Saam TV: Dohale Jevan History::single::root (modern/documentary: excluded by default)
+- simantonnayana::Sankhayana Grhyasutra::single::root
+- simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root
+- simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root
+- simantonnayana::Yajnavalkya Smrti::single::root
+- starting_medicine::Nirnayasindhu::single::root
+- travel::Muhurtha (B.V.Raman)::single::root (modern/documentary: excluded by default)
+- travel::Narada Samhita (Jyotisha)::single::root
+- travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root
+- vivah::Bharadvaja Grhyasutra::single::root
+- vivah::Drik::single::root (modern/documentary: excluded by default)
+- vivah::Garuda Purana::single::root
+- vivah::Kathaka Grhyasutra (Laugaksi)::single::root
+- vivah::Muhurta Ganapati::1885_naval_kishore_scan::root
+
+Added by PASS7C: boat_building::Nirnayasindhu::single::root, grain_storage::Nirnayasindhu::single::root, simantonnayana::Sankhayana Grhyasutra::single::root, simantonnayana::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root, starting_medicine::Nirnayasindhu::single::root, travel::Muhurtha (B.V.Raman)::single::root
+Removed by PASS7C: simantonnayana::Asvalayana Grhyasutra::single::root (SIMANTONNAYANA-015 "masculine star" now deciding; male nakshatra undefined → NON_EXECUTABLE).
+
+Validation: 96 checks, 1446 fixtures, 0 failed (`/workspace/.venv-muhurta-schema/bin/python validate.py`). Rebuild byte-reproducible.

@@ -5,9 +5,14 @@ import models as MD
 import models_4b as M4B
 import formalize as FZ
 import pair_tags as PT
+import definitions as DEFS
 TAGS_DOC=PT.load_tags();TAG_ERRS=PT.validate_tags(TAGS_DOC,ALL);assert not TAG_ERRS,TAG_ERRS;TAGS=TAGS_DOC['tags'];UNRES=TAGS_DOC.get('unresolved',{})
 MCB={k.lower():[FZ.NAK_AL[v.lower()] for v in vs] for k,vs in json.loads((S/'star_class_bindings_pass4.json').read_text())['groups'].items() if k.lower()!='kshipra'}
-AUTO_LOG=[]
+AUTO_LOG=[];DEFVAR={}
+def has_not_stated(n):
+    if not n:return False
+    if n['op']=='NOT_STATED':return True
+    return any(has_not_stated(a) for a in n.get('args',[])) or has_not_stated(n.get('arg'))
 P=ROOT;BK=ROOT.parent/'architecture_pass3_backup_20261112';V='4.0.0'
 def dump(n,x):(P/n).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
 def jl(p):return json.loads(Path(p).read_text())
@@ -54,7 +59,7 @@ for act,a in RAW.items():
                 state='EXECUTABLE' if r['status']!='W' else 'PARTIAL'
                 if state=='PARTIAL':code,detail='TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
                 trace={'origin':'PASS4B_HAND','record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':h['rationale'],'judgment_calls':h['judgment_calls'],'tier':'T1','superseded_state':h['supersedes_state']}
-            elif rid in MD.NONEXEC and not (MD.NONEXEC[rid]['code']=='UNDEFINED_CLASS_IN_SOURCE' and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0] and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]['classes']):state,code,detail='NON_EXECUTABLE',MD.NONEXEC[rid]['code'],MD.NONEXEC[rid]['detail'];fz_attempt=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[1]
+            elif rid in MD.NONEXEC and not (MD.NONEXEC[rid]['code']=='UNDEFINED_CLASS_IN_SOURCE' and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0] and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]['class_resolutions']):state,code,detail='NON_EXECUTABLE',MD.NONEXEC[rid]['code'],MD.NONEXEC[rid]['detail'];fz_attempt=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[1]
             elif rid in P3 and rid not in P3_DROP:
                 model=p3model(rid)
                 if model['effect']=='ALLOW' and P3[rid]['effect']=='ALLOW' and False:pass
@@ -63,11 +68,19 @@ for act,a in RAW.items():
                 else:state='EXECUTABLE'
             elif FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]:
                 core,_=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])
-                model={'effect':core['effect'],'predicate':{'op':'MEMBER','field':core['field'],'values':core['values']},'applicability':None,'grade':None,'limitations':[],'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':'COMPLETE_CLAUSE','model_origin':'pass4b_text_formalizer'}
+                model={'effect':core['effect'],'predicate':core['predicate'],'applicability':None,'grade':None,'limitations':[],'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':'COMPLETE_CLAUSE','model_origin':'pass4c_text_formalizer_with_definitions_registry' if core['class_resolutions'] else 'pass4b_text_formalizer'}
+                if core['alternatives']:model['alternatives']=core['alternatives'];model['alternative_group']='P4C-DEFVAR-'+rid;DEFVAR[rid]=core
+                ns_in=has_not_stated(model['predicate']) if not core['alternatives'] else any(has_not_stated(a) for a in core['alternatives'].values())
                 state='EXECUTABLE' if r['status']!='W' else 'PARTIAL'
                 if state=='PARTIAL':code,detail='TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
+                elif ns_in:
+                    state='PARTIAL';model['formalization']='PARTIAL'
+                    nsr=[x for x in core['class_resolutions'] if x['status']!='RESOLVED']
+                    code='DEFINITION_NOT_STATED' if nsr else 'DEFINITION_MEMBER_NOT_STATED'
+                    detail='; '.join('%s: %s'%(x['term'],x['reason']) for x in nsr) if nsr else 'a resolved definition lists a member whose span is not defined (Abhijit in MC kshipra)'
+                    model['limitations'].append(detail)
                 prev='NON_EXECUTABLE:'+MD.NONEXEC[rid]['code'] if rid in MD.NONEXEC else 'NOT_FORMALIZED'
-                trace={'origin':'PASS4B_TEXT_FORMALIZER','record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':'Interpretation fully parsed: %s of %s values %s (polarity %s)%s.'%(core['effect'],core['field'],core['values'],core['polarity_words'],'; same-source MC 2.2-8 class(es) '+','.join(core['classes']) if core['classes'] else ''),'judgment_calls':FZ.calls(core),'tier':'T1','superseded_state':prev}
+                trace={'origin':'PASS4B_TEXT_FORMALIZER','record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':'Interpretation fully parsed: %s of %s values %s (polarity %s)%s.'%(core['effect'],core['field'],core['values'],core['polarity_words'],'; class term(s) via definitions registry: '+'; '.join('%s->%s[%s]'%(x['token'],x['status'],x.get('scope')) for x in core['class_resolutions']) if core['class_resolutions'] else ''),'judgment_calls':FZ.calls(core),'tier':'T1','superseded_state':prev,'formalizer_pass':'PASS4C' if core['class_resolutions'] else 'PASS4B','definitions':[{k:v for k,v in x.items() if k not in ('predicate','variants')} for x in core['class_resolutions']]}
                 AUTO_LOG.append(rid)
             else:
                 fz_attempt=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[1]
@@ -116,7 +129,8 @@ for f in ['precedence_pass4.json','precedence_pass5.json','precedence_pass6.json
 RUNTIME={'P4-EDGE-007':('CANCEL','GRIHA_PRAVESH_NEW-007-C03-P4C02','apply_newentry_navamsha_exception'),'P4-EDGE-021':('CANCEL','TRAVEL-019',None),'P4-EDGE-022':('CANCEL','TRAVEL-019',None),
  'P4-EDGE-023':('CANCEL','TRAVEL-024','apply_dikshula_remedy_cancellations'),'P4-EDGE-025':('CANCEL','TRAVEL-028',None)}
 for k in ['P4-EDGE-017','P4-EDGE-018','P4-EDGE-019','P4-EDGE-020']:RUNTIME[k]=('NON_CANCELLATION_ASSERTION',None,None)
-RUNTIME.update({'P7-EDGE-001':('RESTRICT',MD.V187_CONDS,None),
+P7_GUARD={'op':'ALL','args':[MD.V187_CONDS,{'op':'MEMBER','field':'girl.is_praudha','values':[True]}]}  # PASS4C J-8 (relayed by J): praudha is a scope condition of the VIVAH-188 allowance
+RUNTIME.update({'P7-EDGE-001':('RESTRICT',P7_GUARD,None),
  'P7-EDGE-003':('ENCODED_IN_APPLICABILITY',None,None),'P5-EDGE-010':('ATTRIBUTED_ALTERNATIVE_VARIANT',None,None),'P5-EDGE-011':('ATTRIBUTED_ALTERNATIVE_VARIANT',None,None),
  'P5-EDGE-009':('NO_TARGET_REMEDY',None,None),'P6-EDGE-003':('NO_TARGET_CUSTOM_DEFERENCE',None,None)})
 def pkey(rid):x=REC[rid];return (x['work_key'],x['edition_family'],x['layer'])
@@ -142,7 +156,7 @@ for eid,lst in raw_edges.items():
         if {ACT_OF[i] for i in e['target_record_ids']}-{ACT_OF[i] for i in e['winner_record_ids']} and eid=='P6-EDGE-006':runtime={'mode':'CROSS_ACTIVITY_SCOPE_CONFIRMATION','targets':e['target_record_ids']};reason='targets lie in the apurva profile; winners scope sapurva/dvandva — no runtime effect needed'
     if eid=='P7-EDGE-001' and runtime:
         runtime['exception_record']=None;runtime['guard_source_record']='VIVAH-187';runtime['runtime_applied']=True
-        runtime['semantics']='PASS4B/PASS7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The "within a month" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. No praudha / single-parent condition.'
+        runtime['semantics']='PASS4B/PASS7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The "within a month" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. PASS4C J-8 (relayed by J): girl.is_praudha==True is an added scope conjunct because VIVAH-188 states प्रौढायां कन्यकायां (no "only"); no single-parent condition.'
         runtime['partial']=True;reason='guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable'
     EDGES.append({'id':eid,'raw':e,'source_file':f,'source_section':where,'superseded_versions':superseded,'source_relation':cls,'target_profiles':sorted({REC[t]['profile_id'] for t in e['target_record_ids']}),'runtime':runtime,'executable':bool(runtime) and not (runtime or {}).get('partial'),'not_executable_reason':reason,'precedence_scope':e.get('precedence_scope'),'tier':'T4'})
 EDGES.append({'id':'EX-RAMAN-SHORT-TRAVEL-PANCHAKA','raw':{'winner_record_ids':['TRAVEL-014'],'target_record_ids':['TRAVEL-012'],'origin':'pass1-3 architecture exception edge (TRAVEL-014 explicitly scopes ordinary short journey with favourable tara)'},'source_file':'architecture_pass3_backup_20261112/normalized_corpus.json','source_section':'exception_edges','superseded_versions':[],'source_relation':'SAME_SOURCE','target_profiles':[REC['TRAVEL-012']['profile_id']],'runtime':{'mode':'CANCEL','guard_record':'TRAVEL-014','guard':None,'flag':'apply_short_travel_panchaka_exception','targets':['TRAVEL-012'],'partial':False},'executable':True,'not_executable_reason':None,'precedence_scope':'source_local_only','tier':'T2'})
@@ -168,6 +182,12 @@ for eid,(a,b) in {'P5-EDGE-010':('VIVAH-107','VIVAH-108'),'P5-EDGE-011':('VIVAH-
     if not shared:groups.append({'id':'P7A-ALT-'+eid,'origin':'architecture: in-source attributed alternative with no winner ('+eid+')','title_verbatim':raw_edges[eid][-1][2]['guard'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','options':[{'id':a,'label':REC[a]['raw']['citation'],'member_record_ids':[a],'dropped_inactive_ids':[]},{'id':b,'label':REC[b]['raw']['citation'],'member_record_ids':[b],'dropped_inactive_ids':[]}]})
 # P7A-ALT-CHHATHI-BKS-WINDOW dropped in PASS4B (PASS7B answers.2b: no quote joins CHHATHI-006/-010 as alternatives; precedence NOT_STATED)
 groups.append({'id':'P7A-ALT-CHHATHI-021','origin':'architecture: two alternatives stated inside CHHATHI_SHASHTHI_PUJA-021','title_verbatim':REC['CHHATHI_SHASHTHI_PUJA-021']['raw']['interpretation'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','record_alternatives':'CHHATHI_SHASHTHI_PUJA-021','options':[{'id':'FIVE_AND_SIX','label':'5th and 6th days','member_record_ids':['CHHATHI_SHASHTHI_PUJA-021'],'dropped_inactive_ids':[]},{'id':'SIX_ONLY','label':'6th day only','member_record_ids':['CHHATHI_SHASHTHI_PUJA-021'],'dropped_inactive_ids':[]}]})
+for rid,core in sorted(DEFVAR.items()):
+    groups.append({'id':'P4C-DEFVAR-'+rid,'origin':'PASS4C definitions registry: conflicting classical definitions of a class term used by '+rid,'title_verbatim':REC[rid]['raw']['interpretation'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','kind':'DEFINITION_VARIANT','record_alternatives':rid,
+      'definition_terms':sorted({x['term'] for x in core['class_resolutions'] if x.get('variants')}),'options':[{'id':k,'label':'definition reading '+k,'member_record_ids':[rid],'dropped_inactive_ids':[]} for k in sorted(core['alternatives'])]})
+groups.append({'id':'P4C-ALT-CHHATHI-022-SCOPE','origin':'PASS4C J-7 rejected (relayed by J): the extent of पूर्वरात्रे over the two CHHATHI-021 options is grammatically open; NOT_STATED; optional within-source readings, no default','title_verbatim':REC['CHHATHI_SHASHTHI_PUJA-022']['raw']['interpretation'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','kind':'CONDITIONAL_SCOPE_READING',
+  'conditional_scope':{'record':'CHHATHI_SHASHTHI_PUJA-022','depends_on_group':'P7A-ALT-CHHATHI-021','applies_when':{'GOVERNS_SIX_ONLY_OPTION':['SIX_ONLY'],'GOVERNS_BOTH_OPTIONS':['FIVE_AND_SIX','SIX_ONLY']}},
+  'options':[{'id':'GOVERNS_SIX_ONLY_OPTION','label':'(i) पूर्वरात्रे governs only the 6th-only option','member_record_ids':['CHHATHI_SHASHTHI_PUJA-022'],'dropped_inactive_ids':[]},{'id':'GOVERNS_BOTH_OPTIONS','label':'(ii) पूर्वरात्रे governs both options','member_record_ids':['CHHATHI_SHASHTHI_PUJA-022'],'dropped_inactive_ids':[]}]})
 # edge-joint options where an in-source edge links members of a group
 for g in groups:
     mem={i for o in g['options'] for i in o['member_record_ids']}
@@ -230,9 +250,30 @@ dump('profiles.json',{'kind':'profiles','version':V,'profiles':profiles,'policy'
 dump('precedence.json',{'kind':'precedence','version':V,'edges':EDGES,'retired':retired,'policy':'Edges apply only when winner and target share source work, edition family and layer (owner decision relayed by J). Raw edge objects are copied verbatim from frozen precedence_pass4-7.json; p6_edge_fixes supersede pass6 P6-EDGE-003/006.'})
 for g in groups:
     srcs={(REC[i]['work_key'],REC[i]['edition_family'],REC[i]['layer']) for o in g['options'] for i in o['member_record_ids']}
-    g['scope']='IN_SOURCE' if (g['id'].startswith('P7A-ALT') or len(srcs)==1) else 'CROSS_SOURCE'
+    g['scope']='DEFINITION_VARIANT' if g.get('kind')=='DEFINITION_VARIANT' else ('IN_SOURCE' if (g['id'].startswith(('P7A-ALT','P4C-ALT')) or len(srcs)==1) else 'CROSS_SOURCE')
     g['sources']=sorted('::'.join(x) for x in srcs)
 dump('variants.json',{'kind':'variants','version':V,'groups':groups,'default_policy':'ALL_UNRESOLVED. IN_SOURCE groups (all members from one source/edition/layer, or architecture P7A-ALT groups for alternatives a single record or source states) are expanded inside the profile; differing outcomes give profile VARIANT. CROSS_SOURCE groups are never resolved inside a profile: each source keeps its own reading and disagreement surfaces as activity-level VARIANT (no cross-source precedence). Selecting an option (caller choice, never automatic) disables the member records of the other options of that group for that evaluation.'})
+# ---------------- PASS4C definitions registry ----------------
+uses=collections.defaultdict(list);ns_terms=collections.defaultdict(list)
+for x in records:
+    for d in ((x['formalization_trace'] or {}).get('definitions') or []):
+        if d['status']=='RESOLVED':
+            for i in d['definition_ids']:uses[i].append({'record_id':x['id'],'scope':d['scope'],'token':d['token'],'execution_state':x['execution_state'],'role':x['role']})
+        else:ns_terms[d['term']].append({'record_id':x['id'],'reason':d['reason'],'role':x['role']})
+wit={w:DEFS.witness_info(w) for w in DEFS.ALL_W}
+dd=[]
+for d in DEFS.D:
+    w=wit[d['witness']];sigs={DEFS.sig(y,DEFS.FIELD[y['kind']]) for y in DEFS.D if y['term']==d['term'] and y['kind']==d['kind'] and y['status']=='USABLE'}
+    conf=sorted(y['id'] for y in DEFS.D if y['term']==d['term'] and y['kind']==d['kind'] and y['status']=='USABLE' and DEFS.sig(y,DEFS.FIELD[y['kind']])!=DEFS.sig(d,DEFS.FIELD[d['kind']])) if d['status']=='USABLE' else []
+    dd.append({'id':d['id'],'term':d['term'],'kind':d['kind'],'field':DEFS.FIELD[d['kind']],'members':d['members'],'predicate':d['predicate'] or (DEFS.frag(d,DEFS.FIELD[d['kind']]) if d['members'] else None),'not_stated_members':d['not_stated_members'],
+      'names_in_quote':d['names_in_quote'],'member_decoding':d['member_decoding'],'status':d['status'],'judgment_calls':d['judgment_calls'],'note':d['note'],
+      'source':{'witness_id':d['witness'],'work':w['work'],'same_text_works':w['same_text_works'],'author_group':w['author_group'],'tradition':w['tradition'],'citation':w['citation'],'file':'frozen_pass7/sources/'+w['file'],
+                'line_start':w.get('line_start'),'line_end':w.get('line_end'),'pdf_page':w.get('pdf_page'),'quote_span':w['quote_span'],'quote_sha256':w['quote_sha256'],'file_sha256':w['file_sha256'],'classical':True},
+      'scope_rule':'same_text for records of source.same_text_works; same_tradition for other works of the same author_group or (MM) commentary-layer definitions used by root records; cross_source otherwise',
+      'conflicts_with':conf,'unlocks':uses.get(d['id'],[])})
+dump('definitions.json',{'kind':'definitions_registry','version':V,'pass':'PASS4C','policy':'Class terms resolve only from a definition stated in a classical text present in frozen_pass7/sources: same text (its own definitional chapter or verse) first; then same tradition (same author / commentary of the same printed work); otherwise cross_source (all usable classical definitions; tagged cross_source with citations and traditions). Conflicting definitions are kept as selectable variants (record alternatives in variant groups P4C-DEFVAR-*, default ALL_UNRESOLVED). A same-text definition that exists but is illegible blocks fallback (term NOT_STATED). Modern/documentary sources, Hindi bhashatika glosses and translator notes never supply members. No textual definition -> NOT_STATED. Every quote_span is re-read from the frozen file and re-hashed by validate.py.',
+  'token_map':DEFS.TOKENS,'excluded_tokens':{'bhadra':'ambiguous in the corpus between the tithi class and Vishti karana / Bhadrapada; not resolved','maitra':'alias of mridu in MC 2.7 but also the name of Anuradha; not used as a class token','puṇya / punya nakshatra or day':'no classical definition located in the frozen sources','male/female nakshatra (pum-nakshatra)':'no classical definition located in the frozen sources','Abhijit (as a 28th nakshatra)':'span not defined in any frozen classical witness; NOT_STATED member of MC kshipra','fulla':'not a class name in any frozen definition','odd/even (tithi, year, day)':'not class terms; arithmetic predicates not introduced in PASS4C'},
+  'witnesses':wit,'definitions':dd,'terms_not_stated_in_records':{k:v for k,v in sorted(ns_terms.items())}})
 dump('coverage.json',{'kind':'coverage','version':V,'factors':FACTORS,'modern_factors':sorted(MODERN),'activities':coverage,'activity_table':acts})
 print(json.dumps(counts,indent=1));print('profiles',C(p['certificate'] for p in profiles));print('edges',len(EDGES),C((e['source_relation'],e['executable']) for e in EDGES));print('groups',len(groups))
 for a in acts[:8]:print(a['id'],a['gating'],a['models_complete'],a['models_partial'],a['models_unresolved'],len(a['profiles_complete']),a['profiles_partial'],a['profiles_unresolved'],a['profiles_no_gating'])

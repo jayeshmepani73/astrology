@@ -11,7 +11,10 @@ def norm(s):
     s=unicodedata.normalize('NFC',s);return re.sub(r'\s+',' ',s).strip()
 _c={}
 def txt(lc):
-    if lc not in _c:_c[lc]=norm((P/lc).read_text(errors='ignore'))
+    if lc not in _c:
+        t=(P/lc).read_text(errors='ignore')
+        if lc==MC:t=re.sub(r'(?m)^:+','',t)  # Wikisource indentation markup ':' at line start is not text
+        _c[lc]=norm(t)
     return _c[lc]
 def found(q,lc):
     T=txt(lc);qq=norm(q);return qq in T or qq.replace(' ','') in T.replace(' ','')

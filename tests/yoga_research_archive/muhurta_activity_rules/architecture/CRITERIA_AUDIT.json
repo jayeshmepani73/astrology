@@ -90,7 +90,7 @@
    "n": 15,
    "criterion": "Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets.",
    "status": "PASS",
-   "evidence": "Fixture categories: empty_set 3, endpoint 6, endpoint_barely_fail 1, endpoint_barely_pass 1, malformed 22, missing 10, negative 2, zero 4"
+   "evidence": "Fixture categories: empty_set 4, endpoint 6, endpoint_barely_fail 5, endpoint_barely_pass 5, malformed 27, missing 52, negative 3, zero 5"
   }
  ]
 }

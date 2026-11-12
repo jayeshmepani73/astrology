@@ -45,6 +45,9 @@
    "type": "integer",
    "minimum": 1
   },
+  "day.is_surya_sankranti": {
+   "type": "boolean"
+  },
   "entry.is_urgent": {
    "type": "boolean"
   },
@@ -106,9 +109,6 @@
     "Magha",
     "Phalguna"
    ]
-  },
-  "nakshatra.is_natal": {
-   "type": "boolean"
   },
   "nakshatra.name": {
    "type": "string",
@@ -336,9 +336,6 @@
     "Pisces"
    ]
   },
-  "tara_bala.favourable": {
-   "type": "boolean"
-  },
   "time.day_or_night": {
    "type": "string",
    "enum": [
@@ -394,21 +391,11 @@
   "travel.is_necessary": {
    "type": "boolean"
   },
-  "travel.is_same_day_return": {
-   "type": "boolean"
-  },
   "travel.is_same_day_town_to_town": {
    "type": "boolean"
   },
   "travel.is_same_day_village_to_village": {
    "type": "boolean"
-  },
-  "travel.kind": {
-   "type": "string",
-   "referenced_values": [
-    "ordinary_short_journey"
-   ],
-   "open_domain": true
   },
   "travel.months_since_previous_departure": {
    "type": "integer",

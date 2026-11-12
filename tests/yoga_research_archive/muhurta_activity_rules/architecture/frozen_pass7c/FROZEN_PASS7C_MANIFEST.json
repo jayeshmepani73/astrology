@@ -1,0 +1,148 @@
+{
+ "kind": "frozen_pass7c_manifest",
+ "frozen_at_ist": "2026-11-12T11:19:58.598520",
+ "source_dir": "/workspace/research/muhurta_activity_rules",
+ "note": "Copied read-only from the research dir after PASS7C_REPORT.md appeared (11:18 IST). Research files not modified.",
+ "files": {
+  "PASS7C_REPORT.md": {
+   "sha256": "dd5dcd7d133d50ba27d62f723d730a71c1cb6d03775d1c527d93b06d460b801b",
+   "bytes": 23967,
+   "mtime_ist": "2026-11-12T11:18:19.006646"
+  },
+  "rules.json": {
+   "sha256": "3c5c4d89d3d040763bcc647ed57a51ef8a894e034bcac308de8166a68ec44585",
+   "bytes": 4581581,
+   "mtime_ist": "2026-11-12T11:17:20.601299"
+  },
+  "precedence_pass7.json": {
+   "sha256": "4825ade3f2970706b5249dc813975f7bed60159db873c75828aa4eac8a3dda3a",
+   "bytes": 10547,
+   "mtime_ist": "2026-11-12T11:17:20.605300"
+  },
+  "validation.json": {
+   "sha256": "7b287015f1bb7240cd827b310ac98372b1bb8ca2e7085918dafa7b50e60a6911",
+   "bytes": 37355,
+   "mtime_ist": "2026-11-12T11:17:20.605300"
+  },
+  "changes.json": {
+   "sha256": "fa740b9ae940d454958fe5a8ccb8d522d14a0f0bd3215af75004055dfe0018d7",
+   "bytes": 10542592,
+   "mtime_ist": "2026-11-12T11:17:20.733338"
+  },
+  "CHANGELOG.md": {
+   "sha256": "2c60436788a4e3b4fe59e756cb7d4117a40b22e7972f3f9291cd1000f499c755",
+   "bytes": 667892,
+   "mtime_ist": "2026-11-12T11:18:19.010648"
+  },
+  "sources/pass7c/transcriptions_pass7c.txt": {
+   "sha256": "481d80929074f04d637ea2bd71b890194b227c7498379615beb8bf6b295f6b57",
+   "bytes": 20873,
+   "mtime_ist": "2026-11-12T11:13:52.835588"
+  },
+  "sources/pass7c/architecture_manifest_at_start.json": {
+   "sha256": "38f360e1395f3edb8eefd53a822836d12e5d1f2ab5d179ada746656216aebfd4",
+   "bytes": 345551,
+   "mtime_ist": "2026-11-12T11:16:00.925633"
+  },
+  "pass7c_work/report_data.json": {
+   "sha256": "930334911bdcbb527e0617aded7c21fe9a9214024543126e98766d50819d1216",
+   "bytes": 382447,
+   "mtime_ist": "2026-11-12T11:17:20.761346"
+  },
+  "pass7c_work/apply7c.py": {
+   "sha256": "08b366a3ff4b7faa966825e12b72599f007a66667cfec3c43b6749aef29758e2",
+   "bytes": 1814,
+   "mtime_ist": "2026-11-12T10:58:13.380552"
+  },
+  "pass7c_work/d10_raman.py": {
+   "sha256": "4a25660e9856e9ba91dccab426722316b98cdf1e49795c6ec96970b7ec9019ed",
+   "bytes": 11818,
+   "mtime_ist": "2026-11-12T11:09:47.418695"
+  },
+  "pass7c_work/d11_rest.py": {
+   "sha256": "44c710e161ff640796d8c05996ac52ef0ffb19031ee0ffad52770e308b3eaa75",
+   "bytes": 12132,
+   "mtime_ist": "2026-11-12T11:14:52.021168"
+  },
+  "pass7c_work/d1_vivah.py": {
+   "sha256": "c1ac23521f7edf2247b4ec8e6599cb9b9789cd6f75b4eba0bd5a9005c46409c6",
+   "bytes": 7286,
+   "mtime_ist": "2026-11-12T10:57:04.171996"
+  },
+  "pass7c_work/d2_simant.py": {
+   "sha256": "e50b3a7fc38af182605419b535526243d5908390b739926ba372f58a219c3c19",
+   "bytes": 9437,
+   "mtime_ist": "2026-11-12T11:17:18.704735"
+  },
+  "pass7c_work/d3_griha.py": {
+   "sha256": "27b8f9b042da36c09a2b1ecd95a0ebe0e3995bfa1571f9129f22db8b8faf97e8",
+   "bytes": 7623,
+   "mtime_ist": "2026-11-12T10:57:04.175997"
+  },
+  "pass7c_work/d4_travel.py": {
+   "sha256": "960ec3bd856c129290559873da90f4fba9e9585521e0eb5adf3ef4acde07fcea",
+   "bytes": 5559,
+   "mtime_ist": "2026-11-12T10:58:01.372985"
+  },
+  "pass7c_work/d5_sagai_chhathi.py": {
+   "sha256": "a75865830f2feea0aff5036fa02b5d840cfe76ebec76f5234122315dab0d2196",
+   "bytes": 3889,
+   "mtime_ist": "2026-11-12T10:59:01.234766"
+  },
+  "pass7c_work/d6_mc.py": {
+   "sha256": "92441ed29e0924184170d334c43da86ff71cdbdca007939693d6b22529acc13e",
+   "bytes": 14461,
+   "mtime_ist": "2026-11-12T11:03:16.194494"
+  },
+  "pass7c_work/d7_grhya.py": {
+   "sha256": "af7947e708af31b683dc8c811ccf18e737cd9e24def11b50738a32fb3322eff8",
+   "bytes": 6816,
+   "mtime_ist": "2026-11-12T11:04:31.952995"
+  },
+  "pass7c_work/d8_ds.py": {
+   "sha256": "396f69c8f16d16dfd94d829ee7833a85700e153af80bdf9f188265321021e0f9",
+   "bytes": 6122,
+   "mtime_ist": "2026-11-12T11:05:13.141229"
+  },
+  "pass7c_work/d9_ns.py": {
+   "sha256": "e3154a9abf6650bb945a24c3dd21941417744ae60672d1834efd3acb909c0ca2",
+   "bytes": 14403,
+   "mtime_ist": "2026-11-12T11:07:35.567532"
+  },
+  "pass7c_work/dump.py": {
+   "sha256": "bd98d52775d2d7cfcdcc6c35171c147600b198f5f74ac600f09628670551cadc",
+   "bytes": 614,
+   "mtime_ist": "2026-11-12T10:48:15.915093"
+  },
+  "pass7c_work/dumprest.py": {
+   "sha256": "696615d1c750433cdd7b6f2dfaee54e2f81f07687672c53bc2642f15a9bfaefb",
+   "bytes": 706,
+   "mtime_ist": "2026-11-12T10:59:16.815393"
+  },
+  "pass7c_work/finalize_pass7c.py": {
+   "sha256": "4ecd5970520cb4db511e6db1502ff01ec1595900c548ef7a8980d3cb95349b6c",
+   "bytes": 13516,
+   "mtime_ist": "2026-11-12T11:16:57.882551"
+  },
+  "pass7c_work/lib7c.py": {
+   "sha256": "6d81a8d95aeb78b99cc6ffa3444ee8af7e025d63ba7162e5abf2551188ee7ef5",
+   "bytes": 2867,
+   "mtime_ist": "2026-11-12T11:02:41.152085"
+  },
+  "pass7c_work/ls.py": {
+   "sha256": "ea6d21e225114729f3342089a5db1d527e75271d55caa0dbdf1fe3a1f4cb82f6",
+   "bytes": 289,
+   "mtime_ist": "2026-11-12T10:53:03.360470"
+  },
+  "pass7c_work/mc.py": {
+   "sha256": "0a2d1ba0d0da347ce0ce73f05c12e7272df0a2e852266a710720029cac126939",
+   "bytes": 1388,
+   "mtime_ist": "2026-11-12T10:49:21.590600"
+  },
+  "pass7c_work/mcauto.py": {
+   "sha256": "012f8a7ef1ea0ed18ff00bc9f5540f5ce1d2b23f64544e5c0ad47bb8d0b0acb6",
+   "bytes": 3932,
+   "mtime_ist": "2026-11-12T10:59:54.966725"
+  }
+ }
+}

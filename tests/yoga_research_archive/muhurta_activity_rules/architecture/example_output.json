@@ -19,6 +19,33 @@
     "variant_outcomes": [],
     "rule_outcomes": [
      {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-005",
+      "effect": "ALLOW",
+      "outcome": "ALLOW_MATCHED",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-006",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Brahmakarmasamuccaya Samskarakanda21 procedure",
+      "grade": null
+     },
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-010",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U",
+      "grade": null
+     },
+     {
       "record_id": "CHHATHI_SHASHTHI_PUJA-018",
       "effect": "REQUIRE",
       "outcome": "REQUIREMENT_MET",
@@ -209,6 +236,7 @@
     "variant_outcomes": [
      {
       "selection": {
+       "P4C-ALT-CHHATHI-022-SCOPE": "GOVERNS_SIX_ONLY_OPTION",
        "P7A-ALT-CHHATHI-021": "FIVE_AND_SIX"
       },
       "status": "ALLOWED",
@@ -218,6 +246,27 @@
      },
      {
       "selection": {
+       "P4C-ALT-CHHATHI-022-SCOPE": "GOVERNS_SIX_ONLY_OPTION",
+       "P7A-ALT-CHHATHI-021": "SIX_ONLY"
+      },
+      "status": "ALLOWED",
+      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+      "rejected": [],
+      "applied_edges": []
+     },
+     {
+      "selection": {
+       "P4C-ALT-CHHATHI-022-SCOPE": "GOVERNS_BOTH_OPTIONS",
+       "P7A-ALT-CHHATHI-021": "FIVE_AND_SIX"
+      },
+      "status": "ALLOWED",
+      "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+      "rejected": [],
+      "applied_edges": []
+     },
+     {
+      "selection": {
+       "P4C-ALT-CHHATHI-022-SCOPE": "GOVERNS_BOTH_OPTIONS",
        "P7A-ALT-CHHATHI-021": "SIX_ONLY"
       },
       "status": "ALLOWED",

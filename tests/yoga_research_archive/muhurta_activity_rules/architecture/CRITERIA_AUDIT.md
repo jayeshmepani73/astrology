@@ -16,4 +16,4 @@
 | 12 | RESULT status/valid/computed_value/reason, rejected candidates/reasons. | PASS | result() always yields status, valid, computed_value, reason, rejected_candidates; FORBIDDEN carries rejected record ids + citations; candidate comparison lists rejected candidates. |
 | 13 | Unique status and reason per terminal path including rejection/null. | PASS | 36 (status, reason) pairs, uniqueness checked; all reached by fixtures. |
 | 14 | Name later overrides negating earlier qualification. | PASS | Edges in precedence.json named by id with runtime mode (CANCEL, RESTRICT, NON_CANCELLATION_ASSERTION, …); cancelled outcomes record cancelled_by. |
-| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PASS | Fixture categories: empty_set 3, endpoint 6, endpoint_barely_fail 1, endpoint_barely_pass 1, malformed 22, missing 10, negative 2, zero 4 |
+| 15 | Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets. | PASS | Fixture categories: empty_set 4, endpoint 6, endpoint_barely_fail 5, endpoint_barely_pass 5, malformed 27, missing 52, negative 3, zero 5 |

@@ -4,23 +4,77 @@
     {
       "id": "P7-EDGE-001",
       "winner_record_ids": [
-        "VIVAH-188"
+        "VIVAH-188",
+        "VIVAH-187"
       ],
       "target_record_ids": [
         "VIVAH-186"
       ],
-      "guard": "Grown girl (praudha) when a parent has died",
+      "guard": "Grown girl (प्रौढायां कन्यकायां), the adverse event after vagdana including even the death of the parents (पित्रोर्मरणेपि: पित्रोः = मातापित्रोः, mother and father; मरणेपि = \"even on the death\", no \"only\"), AND all VIVAH-187 conditions: marriage within a month (मासमंतरात्), after performing a shanti (शान्तिंविधाय), after giving a cow (गांदत्त्वा), with the vagdana etc. performed again (वाग्दानादिचरेत्पुनः)",
       "relation": "commentary_restriction_source_local",
       "citation_record_ids": [
-        "VIVAH-188"
+        "VIVAH-188",
+        "VIVAH-187"
       ],
       "target_clause_selector": null,
       "source_status": "Interp.",
       "precedence_scope": "source_local_only",
-      "limitations": "Martandavallabha states that the Jyotishprakasha exception (V3) applies to a praudha girl on a parent's death; Bhrigu (V1) stands otherwise. Source-local only.",
+      "limitations": "Martandavallabha on 4.51: \"इत्येतत्\" (this) refers back to the Jyotishprakasha allowance (VIVAH-187), which is said to apply to a grown girl, even on the death of the parents. Where the guard holds, the VIVAH-187 allowance (with all its conditions) displaces the Bhrigu prohibition (VIVAH-186); otherwise VIVAH-186 stands. The text has no \"only\" and names both parents (gloss \"मातापित्रोः\"). Source-local only.",
       "unresolved_target_placeholders": [],
       "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
-      "batch": "ev7_batch1_muhurta_martanda"
+      "batch": "ev7_batch1_muhurta_martanda",
+      "guard_conditions": [
+        {
+          "term": "प्रौढायांकन्यकायां",
+          "reading": "the girl is grown (praudha)",
+          "record": "VIVAH-188"
+        },
+        {
+          "term": "पित्रोर्मरणेपि",
+          "reading": "even on the death of the parents (mother and father); \"अपि\" = even, not \"only\"",
+          "record": "VIVAH-188"
+        },
+        {
+          "term": "मासमंतरात्",
+          "reading": "within a month",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "शान्तिंविधाय",
+          "reading": "after performing a shanti",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "गांदत्त्वा",
+          "reading": "after giving a cow",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "वाग्दानादिचरेत्पुनः",
+          "reading": "the vagdana etc. performed again",
+          "record": "VIVAH-187"
+        }
+      ],
+      "guard_source_lines": [
+        "प्रतिकूलेपिकर्तव्योविवाहोमासमंतरात् शान्तिंविधायगांदत्त्वावाग्दानादिचरेत्पुनः",
+        "इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्"
+      ],
+      "guard_source_local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt (lines 15–16; Muhurta Martanda 4.51 comm., printed p.144, n161)",
+      "pass7c_fix": {
+        "revision": "pass7c",
+        "timestamp": "2026-11-12 11:17 IST",
+        "previous": {
+          "winner_record_ids": [
+            "VIVAH-188"
+          ],
+          "citation_record_ids": [
+            "VIVAH-188"
+          ],
+          "guard": "Grown girl (praudha) when a parent has died",
+          "limitations": "Martandavallabha states that the Jyotishprakasha exception (V3) applies to a praudha girl on a parent's death; Bhrigu (V1) stands otherwise. Source-local only."
+        },
+        "reason": "pass7b check 2c: guard omitted VIVAH-187 conditions and over-read \"मरणेपि\" as \"only … a parent\""
+      }
     },
     {
       "id": "P7-EDGE-002",
@@ -68,8 +122,17 @@
   "source_stated_precedence_statements": [
     {
       "record_id": "VIVAH-188",
-      "statement": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti) applies to a grown girl on a parent's death; Bhrigu's bar stands otherwise (commentary-local)",
-      "precedence_scope": "source_local_only"
+      "statement": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti and gift of a cow, vagdana redone) applies to a grown girl, even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\"); Bhrigu's bar stands otherwise (commentary-local)",
+      "precedence_scope": "source_local_only",
+      "pass7d_history": [
+        {
+          "revision": "pass7d",
+          "field": "statement",
+          "before": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti) applies to a grown girl on a parent's death; Bhrigu's bar stands otherwise (commentary-local)",
+          "after": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti and gift of a cow, vagdana redone) applies to a grown girl, even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\"); Bhrigu's bar stands otherwise (commentary-local)",
+          "basis": "\"a parent's death\" → even on the death of the parents (mother and father)"
+        }
+      ]
     },
     {
       "record_id": "TRAVEL-095",
