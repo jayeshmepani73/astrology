@@ -1869,3 +1869,11 @@ Artifact changes: REGION-001–004 changed; WINDOW-008 provenance-note corrected
 - `TRAVEL-028` [new_evidence_pass4]; fields: atomicity, change_status, chapter_verse, citation, edition, execution_status, factor, id, interpretation, interpretation_kind, pass4_scope, quote, quote_kind, record_type, revision, source_activity_pair_support, source_class, source_witness_id, source_work, status, text_type, url, witness; New bounded primary/source-witness reading; no cross-work default hierarchy inferred. Add bounded applicability/precedence/target contract; unspecified parameters remain explicit unknowns.
 
 610 blocker mappings and25 source-local exception/precedence edges added. No architecture edits. Every record field delta is in changes.json → pass4.record_changes.
+
+## Pass 5 — work in progress (batch log)
+
+### Pass5 batch 1–2 (drafted 2026-11-12, IST) — evidence staged, not yet merged into rules.json
+- Batch 1 `pass5_work/ev_batch1_vp_by.py`: 66 VQ readings from Varahamihira's Vivahapatala (GRETIL, Lamsala ed.) for vivah and Brhadyatra (GRETIL, Pingree ed.) for travel / royal return / captured-city entry; 8 source-local edges.
+- Batch 2 `pass5_work/ev_batch2_grhya.py`: 88 VQ readings from 17 Grhya Sutra witnesses (GRETIL: Asvalayana, Sankhayana, Manava, Varaha, Jaiminiya; TITUS: Paraskara, Gobhila, Khadira, Kausitaki, Apastamba, Baudhayana (+Sesasutra), Bharadvaja, Hiranyakesin, Kathaka, Vaikhanasa, Agnivesya). Covers varana stars (sagai, scope-guarded), marriage season/month/star/ayana variants, simanta month conflicts (3rd/4th/6th/7th/8th kept unresolved), house building/entry, return-from-journey procedures, bride-entry time and stars, plus other samskaras.
+- Quote validation (`pass5_work/validate_quotes.py`, TITUS ʰ/r̥ normalisation): 154/154 quotes found in local copies.
+- Earlier interrupted attempt (Nov 7, 10:24 IST) had only downloaded sources into `sources/pass5/`; those files are reused, nothing deleted.
