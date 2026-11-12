@@ -1,0 +1,1807 @@
+{
+  "reviewed_original_records": 192,
+  "review": [
+    {
+      "id": "SAGAI_VAGDANA-001",
+      "activity": "sagai_vagdana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SAGAI_VAGDANA-001-P3C01",
+        "SAGAI_VAGDANA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SAGAI_VAGDANA-002",
+      "activity": "sagai_vagdana",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "VIVAH-001",
+      "activity": "vivah",
+      "resolution": "split_parent",
+      "split_children": [
+        "VIVAH-001-P3C01",
+        "VIVAH-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VIVAH-002",
+      "activity": "vivah",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "VIVAH-004",
+      "activity": "vivah",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Several named doshas remain an unexpanded source index; commentary and precise predicate scope missing."
+    },
+    {
+      "id": "VIVAH-005",
+      "activity": "vivah",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Varjyam scaling and cryptogram not losslessly decoded in this witness; not an executable condition."
+    },
+    {
+      "id": "VIVAH-006",
+      "activity": "vivah",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Several apavada target groups and verses not yet individually collated; do not flatten to universal cancellation."
+    },
+    {
+      "id": "VIVAH-007",
+      "activity": "vivah",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "VIVAH-008",
+      "activity": "vivah",
+      "resolution": "split_parent",
+      "split_children": [
+        "VIVAH-008-P3C01",
+        "VIVAH-008-P3C02",
+        "VIVAH-008-P3C03",
+        "VIVAH-008-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VIVAH-009",
+      "activity": "vivah",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Godhuli allowance and restrictions need full clause-to-clause extraction."
+    },
+    {
+      "id": "VIVAH-010",
+      "activity": "vivah",
+      "resolution": "split_parent",
+      "split_children": [
+        "VIVAH-010-P3C01",
+        "VIVAH-010-P3C02",
+        "VIVAH-010-P3C03",
+        "VIVAH-010-P3C04",
+        "VIVAH-010-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VIVAH-013",
+      "activity": "vivah",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "VIVAH-014",
+      "activity": "vivah",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "VIVAH-015",
+      "activity": "vivah",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Blog witness is secondary; pass3 adds direct Narada evidence under new IDs, without erasing blog provenance."
+    },
+    {
+      "id": "SIMANTONNAYANA-001",
+      "activity": "simantonnayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SIMANTONNAYANA-001-P3C01",
+        "SIMANTONNAYANA-001-P3C02",
+        "SIMANTONNAYANA-001-P3C03",
+        "SIMANTONNAYANA-001-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SIMANTONNAYANA-002",
+      "activity": "simantonnayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SIMANTONNAYANA-003",
+      "activity": "simantonnayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SIMANTONNAYANA-004",
+      "activity": "simantonnayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SIMANTONNAYANA-005",
+      "activity": "simantonnayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SIMANTONNAYANA-005-P3C01",
+        "SIMANTONNAYANA-005-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SIMANTONNAYANA-006",
+      "activity": "simantonnayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SIMANTONNAYANA-006-P3C01",
+        "SIMANTONNAYANA-006-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SIMANTONNAYANA-008",
+      "activity": "simantonnayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SIMANTONNAYANA-009",
+      "activity": "simantonnayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SIMANTONNAYANA-010",
+      "activity": "simantonnayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SIMANTONNAYANA-010-P3C01",
+        "SIMANTONNAYANA-010-P3C02",
+        "SIMANTONNAYANA-010-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SIMANTONNAYANA-011",
+      "activity": "simantonnayana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Multiple difficult-time fallback timings and exclusions; exact ordering and prerequisites still require specialist review."
+    },
+    {
+      "id": "PUMSAVANA-001",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-001-P3C01",
+        "PUMSAVANA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-002",
+      "activity": "pumsavana",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "PUMSAVANA-003",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-003-P3C01",
+        "PUMSAVANA-003-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-004",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-004-P3C01",
+        "PUMSAVANA-004-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-005",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-005-P3C01",
+        "PUMSAVANA-005-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-006",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-006-P3C01",
+        "PUMSAVANA-006-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-007",
+      "activity": "pumsavana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "PUMSAVANA-009",
+      "activity": "pumsavana",
+      "resolution": "split_parent",
+      "split_children": [
+        "PUMSAVANA-009-P3C01",
+        "PUMSAVANA-009-P3C02",
+        "PUMSAVANA-009-P3C03",
+        "PUMSAVANA-009-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PUMSAVANA-010",
+      "activity": "pumsavana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "GARBHADHANA-001",
+      "activity": "garbhadhana",
+      "resolution": "split_parent",
+      "split_children": [
+        "GARBHADHANA-001-P3C01",
+        "GARBHADHANA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GARBHADHANA-002",
+      "activity": "garbhadhana",
+      "resolution": "split_parent",
+      "split_children": [
+        "GARBHADHANA-002-P3C01",
+        "GARBHADHANA-002-P3C02",
+        "GARBHADHANA-002-P3C03",
+        "GARBHADHANA-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GARBHADHANA-004",
+      "activity": "garbhadhana",
+      "resolution": "split_parent",
+      "split_children": [
+        "GARBHADHANA-004-P3C01",
+        "GARBHADHANA-004-P3C02",
+        "GARBHADHANA-004-P3C03",
+        "GARBHADHANA-004-P3C04",
+        "GARBHADHANA-004-P3C05",
+        "GARBHADHANA-004-P3C06",
+        "GARBHADHANA-004-P3C07"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GARBHADHANA-005",
+      "activity": "garbhadhana",
+      "resolution": "split_parent",
+      "split_children": [
+        "GARBHADHANA-005-P3C01",
+        "GARBHADHANA-005-P3C02",
+        "GARBHADHANA-005-P3C03",
+        "GARBHADHANA-005-P3C04",
+        "GARBHADHANA-005-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "JATAKARMA-001",
+      "activity": "jatakarma",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "JATAKARMA-002",
+      "activity": "jatakarma",
+      "resolution": "split_parent",
+      "split_children": [
+        "JATAKARMA-002-P3C01",
+        "JATAKARMA-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "JATAKARMA-003",
+      "activity": "jatakarma",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "JATAKARMA-004",
+      "activity": "jatakarma",
+      "resolution": "split_parent",
+      "split_children": [
+        "JATAKARMA-004-P3C01",
+        "JATAKARMA-004-P3C02",
+        "JATAKARMA-004-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NAMKARANA-001",
+      "activity": "namkarana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Historical category-specific main/secondary time table not normalized; preserving source table avoids guessing boundaries."
+    },
+    {
+      "id": "NAMKARANA-002",
+      "activity": "namkarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "NAMKARANA-002-P3C01",
+        "NAMKARANA-002-P3C02",
+        "NAMKARANA-002-P3C03",
+        "NAMKARANA-002-P3C04",
+        "NAMKARANA-002-P3C05",
+        "NAMKARANA-002-P3C06",
+        "NAMKARANA-002-P3C07",
+        "NAMKARANA-002-P3C08",
+        "NAMKARANA-002-P3C09",
+        "NAMKARANA-002-P3C10"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NAMKARANA-003",
+      "activity": "namkarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "NAMKARANA-004",
+      "activity": "namkarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "NAMKARANA-005",
+      "activity": "namkarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "NAMKARANA-006",
+      "activity": "namkarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "NISHKRAMANA-001",
+      "activity": "nishkramana",
+      "resolution": "split_parent",
+      "split_children": [
+        "NISHKRAMANA-001-P3C01",
+        "NISHKRAMANA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NISHKRAMANA-002",
+      "activity": "nishkramana",
+      "resolution": "split_parent",
+      "split_children": [
+        "NISHKRAMANA-002-P3C01",
+        "NISHKRAMANA-002-P3C02",
+        "NISHKRAMANA-002-P3C03",
+        "NISHKRAMANA-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NISHKRAMANA-003",
+      "activity": "nishkramana",
+      "resolution": "split_parent",
+      "split_children": [
+        "NISHKRAMANA-003-P3C01",
+        "NISHKRAMANA-003-P3C02",
+        "NISHKRAMANA-003-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NISHKRAMANA-004",
+      "activity": "nishkramana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Several factors plus unresolved sign cryptogram; not split into a falsely complete lagna list."
+    },
+    {
+      "id": "ANNAPRASHANA-001",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-001-P3C01",
+        "ANNAPRASHANA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-003",
+      "activity": "annaprashana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "ANNAPRASHANA-004",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-004-P3C01",
+        "ANNAPRASHANA-004-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-005",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-005-P3C01",
+        "ANNAPRASHANA-005-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-006",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-006-P3C01",
+        "ANNAPRASHANA-006-P3C02",
+        "ANNAPRASHANA-006-P3C03",
+        "ANNAPRASHANA-006-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-007",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-007-P3C01",
+        "ANNAPRASHANA-007-P3C02",
+        "ANNAPRASHANA-007-P3C03",
+        "ANNAPRASHANA-007-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-008",
+      "activity": "annaprashana",
+      "resolution": "split_parent",
+      "split_children": [
+        "ANNAPRASHANA-008-P3C01",
+        "ANNAPRASHANA-008-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ANNAPRASHANA-009",
+      "activity": "annaprashana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-001",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-001-P3C01",
+        "MUNDAN_CHUDAKARANA-001-P3C02",
+        "MUNDAN_CHUDAKARANA-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-002",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-002-P3C01",
+        "MUNDAN_CHUDAKARANA-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-003",
+      "activity": "mundan_chudakarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-004",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-004-P3C01",
+        "MUNDAN_CHUDAKARANA-004-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-005",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-005-P3C01",
+        "MUNDAN_CHUDAKARANA-005-P3C02",
+        "MUNDAN_CHUDAKARANA-005-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-006",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-006-P3C01",
+        "MUNDAN_CHUDAKARANA-006-P3C02",
+        "MUNDAN_CHUDAKARANA-006-P3C03",
+        "MUNDAN_CHUDAKARANA-006-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-007",
+      "activity": "mundan_chudakarana",
+      "resolution": "split_parent",
+      "split_children": [
+        "MUNDAN_CHUDAKARANA-007-P3C01",
+        "MUNDAN_CHUDAKARANA-007-P3C02",
+        "MUNDAN_CHUDAKARANA-007-P3C03",
+        "MUNDAN_CHUDAKARANA-007-P3C04",
+        "MUNDAN_CHUDAKARANA-007-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-008",
+      "activity": "mundan_chudakarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "MUNDAN_CHUDAKARANA-009",
+      "activity": "mundan_chudakarana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "KARNAVEDHA-001",
+      "activity": "karnavedha",
+      "resolution": "split_parent",
+      "split_children": [
+        "KARNAVEDHA-001-P3C01",
+        "KARNAVEDHA-001-P3C02",
+        "KARNAVEDHA-001-P3C03",
+        "KARNAVEDHA-001-P3C04",
+        "KARNAVEDHA-001-P3C05",
+        "KARNAVEDHA-001-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "KARNAVEDHA-002",
+      "activity": "karnavedha",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "KARNAVEDHA-003",
+      "activity": "karnavedha",
+      "resolution": "split_parent",
+      "split_children": [
+        "KARNAVEDHA-003-P3C01",
+        "KARNAVEDHA-003-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "KARNAVEDHA-005",
+      "activity": "karnavedha",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "VIDYARAMBHA-001",
+      "activity": "vidyarambha",
+      "resolution": "split_parent",
+      "split_children": [
+        "VIDYARAMBHA-001-P3C01",
+        "VIDYARAMBHA-001-P3C02",
+        "VIDYARAMBHA-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VIDYARAMBHA-002",
+      "activity": "vidyarambha",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "VIDYARAMBHA-003",
+      "activity": "vidyarambha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Exact tithi cryptogram unresolved; retain alongside known lagna assertion pending dedicated extraction."
+    },
+    {
+      "id": "VIDYARAMBHA-004",
+      "activity": "vidyarambha",
+      "resolution": "split_parent",
+      "split_children": [
+        "VIDYARAMBHA-004-P3C01",
+        "VIDYARAMBHA-004-P3C02",
+        "VIDYARAMBHA-004-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VIDYARAMBHA-005",
+      "activity": "vidyarambha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Several attributed clauses, amsha restrictions and unclear full-Moon phrase need a closer source reading."
+    },
+    {
+      "id": "UPANAYANA-001",
+      "activity": "upanayana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Category-specific age and upper-limit table; historical counting epochs need explicit formal representation."
+    },
+    {
+      "id": "UPANAYANA-002",
+      "activity": "upanayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "UPANAYANA-002-P3C01",
+        "UPANAYANA-002-P3C02",
+        "UPANAYANA-002-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "UPANAYANA-003",
+      "activity": "upanayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "UPANAYANA-003-P3C01",
+        "UPANAYANA-003-P3C02",
+        "UPANAYANA-003-P3C03",
+        "UPANAYANA-003-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "UPANAYANA-004",
+      "activity": "upanayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "UPANAYANA-005",
+      "activity": "upanayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "UPANAYANA-005-P3C01",
+        "UPANAYANA-005-P3C02",
+        "UPANAYANA-005-P3C03",
+        "UPANAYANA-005-P3C04",
+        "UPANAYANA-005-P3C05",
+        "UPANAYANA-005-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "UPANAYANA-006",
+      "activity": "upanayana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "First-born/category qualifiers not fully disaggregated; cannot safely make a general janma-tara permission."
+    },
+    {
+      "id": "UPANAYANA-007",
+      "activity": "upanayana",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "UPANAYANA-008",
+      "activity": "upanayana",
+      "resolution": "split_parent",
+      "split_children": [
+        "UPANAYANA-008-P3C01",
+        "UPANAYANA-008-P3C02",
+        "UPANAYANA-008-P3C03",
+        "UPANAYANA-008-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "KESHANTA-001",
+      "activity": "keshanta",
+      "resolution": "split_parent",
+      "split_children": [
+        "KESHANTA-001-P3C01",
+        "KESHANTA-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "KESHANTA-002",
+      "activity": "keshanta",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "SAMAVARTANA-001",
+      "activity": "samavartana",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "SAMAVARTANA-002",
+      "activity": "samavartana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SAMAVARTANA-002-P3C01",
+        "SAMAVARTANA-002-P3C02",
+        "SAMAVARTANA-002-P3C03",
+        "SAMAVARTANA-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SAMAVARTANA-003",
+      "activity": "samavartana",
+      "resolution": "split_parent",
+      "split_children": [
+        "SAMAVARTANA-003-P3C01",
+        "SAMAVARTANA-003-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-001",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-001-P3C01",
+        "GRIHA_PRAVESH_NEW-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-002",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-002-P3C01",
+        "GRIHA_PRAVESH_NEW-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-003",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-003-P3C01",
+        "GRIHA_PRAVESH_NEW-003-P3C02",
+        "GRIHA_PRAVESH_NEW-003-P3C03",
+        "GRIHA_PRAVESH_NEW-003-P3C04",
+        "GRIHA_PRAVESH_NEW-003-P3C05",
+        "GRIHA_PRAVESH_NEW-003-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-004",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-004-P3C01",
+        "GRIHA_PRAVESH_NEW-004-P3C02",
+        "GRIHA_PRAVESH_NEW-004-P3C03",
+        "GRIHA_PRAVESH_NEW-004-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-005",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-005-P3C01",
+        "GRIHA_PRAVESH_NEW-005-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-006",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-006-P3C01",
+        "GRIHA_PRAVESH_NEW-006-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_NEW-008",
+      "activity": "griha_pravesh_new",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRIHA_PRAVESH_NEW-008-P3C01",
+        "GRIHA_PRAVESH_NEW-008-P3C02",
+        "GRIHA_PRAVESH_NEW-008-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRIHA_PRAVESH_OLD-001",
+      "activity": "griha_pravesh_old",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "GRIHA_PRAVESH_OLD-002",
+      "activity": "griha_pravesh_old",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "GRIHA_PRAVESH_OLD-003",
+      "activity": "griha_pravesh_old",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "GRIHA_PRAVESH_AFTER_TRAVEL-001",
+      "activity": "griha_pravesh_after_travel",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Return/departure and feared-result subclauses need exact source punctuation before further splitting."
+    },
+    {
+      "id": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "activity": "griha_pravesh_after_travel",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Royal same-day exemption conjunction must be preserved; direction-specific cancellation subjects need exact text."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-001",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "General and sutikagriha-special star clauses still require source boundary collation."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-002",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Compound 12.18 and panchaka meaning not fully collated; do not generate a universal panchaka ban."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-003",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Door/solar/lunar-month table and differing authorities must be expanded from source, not a month whitelist."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-004",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Diagram/index arithmetic unresolved; descriptive index only."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-005",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Authority-specific lunar/solar month mappings need a table with source-level guards, not string splitting."
+    },
+    {
+      "id": "BHOOMI_PUJAN_SHILANYAS-006",
+      "activity": "bhoomi_pujan_shilanyas",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Building-use exceptions and room-specific months not fully transcribed; retain as scoped bundle."
+    },
+    {
+      "id": "VASTU_SHANTI-001",
+      "activity": "vastu_shanti",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "VASTU_SHANTI-002",
+      "activity": "vastu_shanti",
+      "resolution": "split_parent",
+      "split_children": [
+        "VASTU_SHANTI-002-P3C01",
+        "VASTU_SHANTI-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VASTU_SHANTI-003",
+      "activity": "vastu_shanti",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "PROPERTY_PURCHASE-001",
+      "activity": "property_purchase",
+      "resolution": "split_parent",
+      "split_children": [
+        "PROPERTY_PURCHASE-001-P3C01",
+        "PROPERTY_PURCHASE-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PROPERTY_PURCHASE-002",
+      "activity": "property_purchase",
+      "resolution": "split_parent",
+      "split_children": [
+        "PROPERTY_PURCHASE-002-P3C01",
+        "PROPERTY_PURCHASE-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PROPERTY_PURCHASE-005",
+      "activity": "property_purchase",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "VEHICLE_PURCHASE-001",
+      "activity": "vehicle_purchase",
+      "resolution": "split_parent",
+      "split_children": [
+        "VEHICLE_PURCHASE-001-P3C01",
+        "VEHICLE_PURCHASE-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VEHICLE_PURCHASE-002",
+      "activity": "vehicle_purchase",
+      "resolution": "split_parent",
+      "split_children": [
+        "VEHICLE_PURCHASE-002-P3C01",
+        "VEHICLE_PURCHASE-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VEHICLE_PURCHASE-003",
+      "activity": "vehicle_purchase",
+      "resolution": "split_parent",
+      "split_children": [
+        "VEHICLE_PURCHASE-003-P3C01",
+        "VEHICLE_PURCHASE-003-P3C02",
+        "VEHICLE_PURCHASE-003-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VEHICLE_PURCHASE-004",
+      "activity": "vehicle_purchase",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "GOLD_JEWELLERY_PURCHASE-002",
+      "activity": "gold_jewellery_purchase",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "BUSINESS_SHOP_OPENING-001",
+      "activity": "business_shop_opening",
+      "resolution": "split_parent",
+      "split_children": [
+        "BUSINESS_SHOP_OPENING-001-P3C01",
+        "BUSINESS_SHOP_OPENING-001-P3C02",
+        "BUSINESS_SHOP_OPENING-001-P3C03",
+        "BUSINESS_SHOP_OPENING-001-P3C04",
+        "BUSINESS_SHOP_OPENING-001-P3C05",
+        "BUSINESS_SHOP_OPENING-001-P3C06",
+        "BUSINESS_SHOP_OPENING-001-P3C07"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NEW_JOB-001",
+      "activity": "new_job",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "NEW_JOB-002",
+      "activity": "new_job",
+      "resolution": "split_parent",
+      "split_children": [
+        "NEW_JOB-002-P3C01",
+        "NEW_JOB-002-P3C02",
+        "NEW_JOB-002-P3C03",
+        "NEW_JOB-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "CONTRACTS-001",
+      "activity": "contracts",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "TRAVEL-001",
+      "activity": "travel",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "TRAVEL-002",
+      "activity": "travel",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "TRAVEL-004",
+      "activity": "travel",
+      "resolution": "split_parent",
+      "split_children": [
+        "TRAVEL-004-P3C01",
+        "TRAVEL-004-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "TRAVEL-005",
+      "activity": "travel",
+      "resolution": "split_parent",
+      "split_children": [
+        "TRAVEL-005-P3C01",
+        "TRAVEL-005-P3C02",
+        "TRAVEL-005-P3C03",
+        "TRAVEL-005-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "TRAVEL-007",
+      "activity": "travel",
+      "resolution": "split_parent",
+      "split_children": [
+        "TRAVEL-007-P3C01",
+        "TRAVEL-007-P3C02",
+        "TRAVEL-007-P3C03",
+        "TRAVEL-007-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "TRAVEL-008",
+      "activity": "travel",
+      "resolution": "split_parent",
+      "split_children": [
+        "TRAVEL-008-P3C01",
+        "TRAVEL-008-P3C02",
+        "TRAVEL-008-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SURGERY_MEDICAL-001",
+      "activity": "surgery_medical",
+      "resolution": "split_parent",
+      "split_children": [
+        "SURGERY_MEDICAL-001-P3C01",
+        "SURGERY_MEDICAL-001-P3C02",
+        "SURGERY_MEDICAL-001-P3C03",
+        "SURGERY_MEDICAL-001-P3C04",
+        "SURGERY_MEDICAL-001-P3C05",
+        "SURGERY_MEDICAL-001-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "STARTING_MEDICINE-001",
+      "activity": "starting_medicine",
+      "resolution": "split_parent",
+      "split_children": [
+        "STARTING_MEDICINE-001-P3C01",
+        "STARTING_MEDICINE-001-P3C02",
+        "STARTING_MEDICINE-001-P3C03",
+        "STARTING_MEDICINE-001-P3C04",
+        "STARTING_MEDICINE-001-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "STARTING_MEDICINE-002",
+      "activity": "starting_medicine",
+      "resolution": "split_parent",
+      "split_children": [
+        "STARTING_MEDICINE-002-P3C01",
+        "STARTING_MEDICINE-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "STARTING_MEDICINE-003",
+      "activity": "starting_medicine",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SOWING-001",
+      "activity": "sowing",
+      "resolution": "split_parent",
+      "split_children": [
+        "SOWING-001-P3C01",
+        "SOWING-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SOWING-002",
+      "activity": "sowing",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "SOWING-003",
+      "activity": "sowing",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "SOWING-004",
+      "activity": "sowing",
+      "resolution": "split_parent",
+      "split_children": [
+        "SOWING-004-P3C01",
+        "SOWING-004-P3C02",
+        "SOWING-004-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "HARVEST-001",
+      "activity": "harvest",
+      "resolution": "split_parent",
+      "split_children": [
+        "HARVEST-001-P3C01",
+        "HARVEST-001-P3C02",
+        "HARVEST-001-P3C03",
+        "HARVEST-001-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "HARVEST-002",
+      "activity": "harvest",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "HARVEST-003",
+      "activity": "harvest",
+      "resolution": "split_parent",
+      "split_children": [
+        "HARVEST-003-P3C01",
+        "HARVEST-003-P3C02",
+        "HARVEST-003-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "WELL_DIGGING-001",
+      "activity": "well_digging",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "WELL_DIGGING-002",
+      "activity": "well_digging",
+      "resolution": "split_parent",
+      "split_children": [
+        "WELL_DIGGING-002-P3C01",
+        "WELL_DIGGING-002-P3C02",
+        "WELL_DIGGING-002-P3C03",
+        "WELL_DIGGING-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "WELL_DIGGING-003",
+      "activity": "well_digging",
+      "resolution": "split_parent",
+      "split_children": [
+        "WELL_DIGGING-003-P3C01",
+        "WELL_DIGGING-003-P3C02",
+        "WELL_DIGGING-003-P3C03",
+        "WELL_DIGGING-003-P3C04",
+        "WELL_DIGGING-003-P3C05",
+        "WELL_DIGGING-003-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "WELL_DIGGING-004",
+      "activity": "well_digging",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Reservoir consecration versus digging, water-event cause and alternative seasonal authority need separate exact locators."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-001",
+      "activity": "idol_pratishtha",
+      "resolution": "split_parent",
+      "split_children": [
+        "IDOL_PRATISHTHA-001-P3C01",
+        "IDOL_PRATISHTHA-001-P3C02",
+        "IDOL_PRATISHTHA-001-P3C03",
+        "IDOL_PRATISHTHA-001-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-002",
+      "activity": "idol_pratishtha",
+      "resolution": "split_parent",
+      "split_children": [
+        "IDOL_PRATISHTHA-002-P3C01",
+        "IDOL_PRATISHTHA-002-P3C02",
+        "IDOL_PRATISHTHA-002-P3C03",
+        "IDOL_PRATISHTHA-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-003",
+      "activity": "idol_pratishtha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Deity-sign/star compact table has punctuation ambiguity; no guessed deity mapping."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-004",
+      "activity": "idol_pratishtha",
+      "resolution": "split_parent",
+      "split_children": [
+        "IDOL_PRATISHTHA-004-P3C01",
+        "IDOL_PRATISHTHA-004-P3C02",
+        "IDOL_PRATISHTHA-004-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-005",
+      "activity": "idol_pratishtha",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "IDOL_PRATISHTHA-006",
+      "activity": "idol_pratishtha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Tithi fruits and deity-specific exceptions require source table before splitting."
+    },
+    {
+      "id": "YAJNA_HAVAN-001",
+      "activity": "yajna_havan",
+      "resolution": "split_parent",
+      "split_children": [
+        "YAJNA_HAVAN-001-P3C01",
+        "YAJNA_HAVAN-001-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "YAJNA_HAVAN-002",
+      "activity": "yajna_havan",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "YAJNA_HAVAN-003",
+      "activity": "yajna_havan",
+      "resolution": "split_parent",
+      "split_children": [
+        "YAJNA_HAVAN-003-P3C01",
+        "YAJNA_HAVAN-003-P3C02",
+        "YAJNA_HAVAN-003-P3C03",
+        "YAJNA_HAVAN-003-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "YAJNA_HAVAN-004",
+      "activity": "yajna_havan",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "DIKSHA-001",
+      "activity": "diksha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Twelve-month effects plus internal Magha prohibition: preserved as conflicting table, not a scalar whitelist."
+    },
+    {
+      "id": "DIKSHA-002",
+      "activity": "diksha",
+      "resolution": "split_parent",
+      "split_children": [
+        "DIKSHA-002-P3C01",
+        "DIKSHA-002-P3C02",
+        "DIKSHA-002-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "DIKSHA-003",
+      "activity": "diksha",
+      "resolution": "split_parent",
+      "split_children": [
+        "DIKSHA-003-P3C01",
+        "DIKSHA-003-P3C02",
+        "DIKSHA-003-P3C03",
+        "DIKSHA-003-P3C04",
+        "DIKSHA-003-P3C05",
+        "DIKSHA-003-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "DIKSHA-004",
+      "activity": "diksha",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "LOANS-001",
+      "activity": "loans",
+      "resolution": "split_parent",
+      "split_children": [
+        "LOANS-001-P3C01",
+        "LOANS-001-P3C02",
+        "LOANS-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "LOANS-002",
+      "activity": "loans",
+      "resolution": "split_parent",
+      "split_children": [
+        "LOANS-002-P3C01",
+        "LOANS-002-P3C02",
+        "LOANS-002-P3C03",
+        "LOANS-002-P3C04",
+        "LOANS-002-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "CRADLING-001",
+      "activity": "cradling",
+      "resolution": "split_parent",
+      "split_children": [
+        "CRADLING-001-P3C01",
+        "CRADLING-001-P3C02",
+        "CRADLING-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "UPAVESHANA-001",
+      "activity": "upaveshana",
+      "resolution": "split_parent",
+      "split_children": [
+        "UPAVESHANA-001-P3C01",
+        "UPAVESHANA-001-P3C02",
+        "UPAVESHANA-001-P3C03",
+        "UPAVESHANA-001-P3C04",
+        "UPAVESHANA-001-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "TREE_PLANTING-001",
+      "activity": "tree_planting",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "TREE_PLANTING-002",
+      "activity": "tree_planting",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "PLOUGHING-001",
+      "activity": "ploughing",
+      "resolution": "split_parent",
+      "split_children": [
+        "PLOUGHING-001-P3C01",
+        "PLOUGHING-001-P3C02",
+        "PLOUGHING-001-P3C03",
+        "PLOUGHING-001-P3C04",
+        "PLOUGHING-001-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "PLOUGHING-002",
+      "activity": "ploughing",
+      "resolution": "split_parent",
+      "split_children": [
+        "PLOUGHING-002-P3C01",
+        "PLOUGHING-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRAIN_STORAGE-001",
+      "activity": "grain_storage",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRAIN_STORAGE-001-P3C01",
+        "GRAIN_STORAGE-001-P3C02",
+        "GRAIN_STORAGE-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "GRAIN_STORAGE-002",
+      "activity": "grain_storage",
+      "resolution": "split_parent",
+      "split_children": [
+        "GRAIN_STORAGE-002-P3C01",
+        "GRAIN_STORAGE-002-P3C02",
+        "GRAIN_STORAGE-002-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NEW_GRAIN_EATING-001",
+      "activity": "new_grain_eating",
+      "resolution": "split_parent",
+      "split_children": [
+        "NEW_GRAIN_EATING-001-P3C01",
+        "NEW_GRAIN_EATING-001-P3C02",
+        "NEW_GRAIN_EATING-001-P3C03",
+        "NEW_GRAIN_EATING-001-P3C04",
+        "NEW_GRAIN_EATING-001-P3C05",
+        "NEW_GRAIN_EATING-001-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "NEW_CLOTHES-001",
+      "activity": "new_clothes",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Panchaka/vasava compact expression, red-cloth exception and weekday exclusions require separate source collation."
+    },
+    {
+      "id": "NEW_CLOTHES-002",
+      "activity": "new_clothes",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "JEWELLERY_WEARING-001",
+      "activity": "jewellery_wearing",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "JEWELLERY_MANUFACTURE-001",
+      "activity": "jewellery_manufacture",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Material-specific star/weekday/lagna branches not fully transcribed; no broad intersection/union invented."
+    },
+    {
+      "id": "CATTLE_TRADE-001",
+      "activity": "cattle_trade",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    },
+    {
+      "id": "DEBT_REPAYMENT-001",
+      "activity": "debt_repayment",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "AND/OR grouping remains explicitly unverified; blind splitting would invent a conjunction."
+    },
+    {
+      "id": "DEBT_REPAYMENT-002",
+      "activity": "debt_repayment",
+      "resolution": "split_parent",
+      "split_children": [
+        "DEBT_REPAYMENT-002-P3C01",
+        "DEBT_REPAYMENT-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "SHAVING-001",
+      "activity": "shaving",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Day-nine and ritual-context antecedents require exact source disambiguation."
+    },
+    {
+      "id": "SHAVING-002",
+      "activity": "shaving",
+      "resolution": "single_predicate",
+      "split_children": [],
+      "note": "One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope."
+    },
+    {
+      "id": "MEDICINE_PREPARATION-001",
+      "activity": "medicine_preparation",
+      "resolution": "split_parent",
+      "split_children": [
+        "MEDICINE_PREPARATION-001-P3C01",
+        "MEDICINE_PREPARATION-001-P3C02",
+        "MEDICINE_PREPARATION-001-P3C03",
+        "MEDICINE_PREPARATION-001-P3C04",
+        "MEDICINE_PREPARATION-001-P3C05",
+        "MEDICINE_PREPARATION-001-P3C06",
+        "MEDICINE_PREPARATION-001-P3C07",
+        "MEDICINE_PREPARATION-001-P3C08"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "BATH_AFTER_ILLNESS-001",
+      "activity": "bath_after_illness",
+      "resolution": "split_parent",
+      "split_children": [
+        "BATH_AFTER_ILLNESS-001-P3C01",
+        "BATH_AFTER_ILLNESS-001-P3C02",
+        "BATH_AFTER_ILLNESS-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "BRIDE_ENTRY-001",
+      "activity": "bride_entry",
+      "resolution": "split_parent",
+      "split_children": [
+        "BRIDE_ENTRY-001-P3C01",
+        "BRIDE_ENTRY-001-P3C02",
+        "BRIDE_ENTRY-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "BRIDE_ENTRY-002",
+      "activity": "bride_entry",
+      "resolution": "split_parent",
+      "split_children": [
+        "BRIDE_ENTRY-002-P3C01",
+        "BRIDE_ENTRY-002-P3C02",
+        "BRIDE_ENTRY-002-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "DVIRAGAMANA-001",
+      "activity": "dviragamana",
+      "resolution": "split_parent",
+      "split_children": [
+        "DVIRAGAMANA-001-P3C01",
+        "DVIRAGAMANA-001-P3C02",
+        "DVIRAGAMANA-001-P3C03",
+        "DVIRAGAMANA-001-P3C04",
+        "DVIRAGAMANA-001-P3C05",
+        "DVIRAGAMANA-001-P3C06"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "DVIRAGAMANA-002",
+      "activity": "dviragamana",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Several person/stage/lineage exemptions; exact author-to-clause boundaries still open."
+    },
+    {
+      "id": "ROYAL_CORONATION-001",
+      "activity": "royal_coronation",
+      "resolution": "split_parent",
+      "split_children": [
+        "ROYAL_CORONATION-001-P3C01",
+        "ROYAL_CORONATION-001-P3C02",
+        "ROYAL_CORONATION-001-P3C03",
+        "ROYAL_CORONATION-001-P3C04",
+        "ROYAL_CORONATION-001-P3C05",
+        "ROYAL_CORONATION-001-P3C06",
+        "ROYAL_CORONATION-001-P3C07",
+        "ROYAL_CORONATION-001-P3C08"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "ROYAL_CORONATION-002",
+      "activity": "royal_coronation",
+      "resolution": "split_parent",
+      "split_children": [
+        "ROYAL_CORONATION-002-P3C01",
+        "ROYAL_CORONATION-002-P3C02",
+        "ROYAL_CORONATION-002-P3C03",
+        "ROYAL_CORONATION-002-P3C04"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "VEDARAMBHA-001",
+      "activity": "vedarambha",
+      "resolution": "reviewed_unresolved",
+      "split_children": [],
+      "note": "Veda-specific cryptogram expansions remain unknown."
+    },
+    {
+      "id": "UPAKARMA-001",
+      "activity": "upakarma",
+      "resolution": "source_index",
+      "split_children": [],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "BOAT_BUILDING-001",
+      "activity": "boat_building",
+      "resolution": "split_parent",
+      "split_children": [
+        "BOAT_BUILDING-001-P3C01",
+        "BOAT_BUILDING-001-P3C02",
+        "BOAT_BUILDING-001-P3C03"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "BOAT_BUILDING-002",
+      "activity": "boat_building",
+      "resolution": "split_parent",
+      "split_children": [
+        "BOAT_BUILDING-002-P3C01",
+        "BOAT_BUILDING-002-P3C02"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "COIN_MINTING-001",
+      "activity": "coin_minting",
+      "resolution": "split_parent",
+      "split_children": [
+        "COIN_MINTING-001-P3C01",
+        "COIN_MINTING-001-P3C02",
+        "COIN_MINTING-001-P3C03",
+        "COIN_MINTING-001-P3C04",
+        "COIN_MINTING-001-P3C05"
+      ],
+      "note": "Retained parent and explicitly linked child clauses."
+    },
+    {
+      "id": "COIN_MINTING-002",
+      "activity": "coin_minting",
+      "resolution": "scope_reference",
+      "split_children": [],
+      "note": "A scope/reference/attribution assertion rather than an independent executable condition; retain original wording."
+    }
+  ],
+  "policy": "Manual condition/scope review. Lists and named guarded conjunctions may remain one predicate;30 old compounds remain unresolved."
+}

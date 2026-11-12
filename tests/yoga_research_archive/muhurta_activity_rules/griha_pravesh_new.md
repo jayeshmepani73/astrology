@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_NEW-001
@@ -4980,6 +4980,762 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
   "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
   "exception_relations": [],
   "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-089
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Apurva (new) entry in the stars stated for starting construction.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “प्रारंभोदितभैःप्रवेश उदितोऽपूर्वः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Apurva (new) entry in the stars stated for starting construction.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-090
+
+- Factor/status/class: `scope` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Martandavallabha: apurva = the first entry into a new house.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “अपूर्वोनामनूतनगृहेप्रथमःप्रवेश”
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Martandavallabha: apurva = the first entry into a new house.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-091
+
+- Factor/status/class: `time_of_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] House-related acts are prescribed by day only; entry at night only "in some cases" (kvacit; which cases is not stated in the root).
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “कृत्यं वेश्मभवं दिवैव विहितं रात्रौ प्रवेशः क्वचित्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "House-related acts are prescribed by day only; entry at night only \"in some cases\" (kvacit; which cases is not stated in the root).",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-092
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Kalasha-chakra type exclusion: five stars from the Sun's star, and eight counted from the 14th, are not good for entry.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Kalasha-chakra type exclusion: five stars from the Sun's star, and eight counted from the 14th, are not good for entry.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-093
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Pramitakshara: "with the construction months" lays down the rule for all three kinds of entry; the uttarayana months are auspicious for the three-fold entry.
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “विधानादुत्तरायणीयमासास्त्रिविधगृहप्रवेशे शुभाः”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Pramitakshara: \"with the construction months\" lays down the rule for all three kinds of entry; the uttarayana months are auspicious for the three-fold entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-002"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-094
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Narada (as reported by Pramitakshara) calls Margashirsha and Kartika "middling" for new-house entry.
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “नारदो मार्गशीर्षकार्तिकयोर्नूतनप्रवेशे मध्यमत्वमाह”
+
+- quoted_authority: Narada (as reported)
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Narada (as reported by Pramitakshara) calls Margashirsha and Kartika \"middling\" for new-house entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-095
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root 18: fixed and mridu stars are approved for house entry; kshipra and cara stars bring renewed absence (pravasa). Commentary: for a new house the 8 fixed/mridu stars; kshipra/cara (8) make the doer travel again; the remaining 11 avoided.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “शस्तास्स्थिराश्च मृदवश्च गृहप्रवेशे”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root 18: fixed and mridu stars are approved for house entry; kshipra and cara stars bring renewed absence (pravasa). Commentary: for a new house the 8 fixed/mridu stars; kshipra/cara (8) make the doer travel again; the remaining 11 avoided.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-096
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root 18: Taurus best; fixed signs with benefics good; movable signs avoided; even among them a Taurus navamsha is better.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “श्रेष्ठो वृषास्स्थिरगृहास्सशुभाश्च सर्वे वर्ज्याश्चरा”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root 18: Taurus best; fixed signs with benefics good; movable signs avoided; even among them a Taurus navamsha is better.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-097
+
+- Factor/status/class: `scope` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary on v.18 states the rule for a new house (navagṛha); no other entry type is defined here.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II v.18 comm. (p.283, n297)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “नवगृहस्य प्रवेशे स्थिराख्या मृद्वाख्याश्चाष्टौ ताराश्शस्ताः”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Commentary on v.18 states the rule for a new house (navagṛha); no other entry type is defined here.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-098
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: for house acts Saturday is approved by some (it gives stability), middling by others; Tuesday and Sunday to be avoided, Saturday middling.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “त्याज्यौ कुजार्कयोर्वारौ शनेर्मध्यम इष्यते”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Commentary: for house acts Saturday is approved by some (it gives stability), middling by others; Tuesday and Sunday to be avoided, Saturday middling.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-099
+
+- Factor/status/class: `time_of_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: entry by day is auspicious, by night middling; Guru (quoted): day entry for prosperity, night also good if the lagna lord is a strong benefic aspected by benefics.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “दिवैव प्रवेशश्शुभः । निशि मध्यमः”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Commentary: entry by day is auspicious, by night middling; Guru (quoted): day entry for prosperity, night also good if the lagna lord is a strong benefic aspected by benefics.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-100
+
+- Factor/status/class: `time_of_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Jyotisharnava (quoted): some praise night entry with a benefic rising; at night with Moon strength, by day with Sun strength; by day or night with a very auspicious rising. CONFLICT with MM "kvacit" and NP 717 forenoon (P7-C03).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “रात्रौ चन्द्रबले कुर्याद्दिवा सूर्यबले सति”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- quoted_authority: Jyotisharnava
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Jyotisharnava (quoted): some praise night entry with a benefic rising; at night with Moon strength, by day with Sun strength; by day or night with a very auspicious rising. CONFLICT with MM \"kvacit\" and NP 717 forenoon (P7-C03).",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-101
+
+- Factor/status/class: `yoga` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: amrita-siddhi combinations of tithi, weekday and star are very auspicious at entry.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “वरा अमृतसिद्धाख्याः तिथिवारर्क्षयोगाश्च प्रवेशे अतिशुभाः”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Commentary: amrita-siddhi combinations of tithi, weekday and star are very auspicious at entry.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-102
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: do not enter a new house when the Sun is in Aquarius (ghaṭa), Virgo (vadhū) or Cancer (karki).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “गेहं न प्रविशेन्नवं घटवधूकर्किस्थिते भास्करे”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root: do not enter a new house when the Sun is in Aquarius (ghaṭa), Virgo (vadhū) or Cancer (karki).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-103
+
+- Factor/status/class: `other_doshas` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: Venus best when to the right or behind the entrant; elsewhere (left/front) avoided. (Venus position, not combustion.)
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “श्रेष्ठो दक्षिणपृष्ठभागनिरतः शुक्रोऽत्र वर्ज्योऽन्यगः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root: Venus best when to the right or behind the entrant; elsewhere (left/front) avoided. (Venus position, not combustion.)",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-104
+
+- Factor/status/class: `chandra_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: upachaya places (from the doer's birth sign/lagna) are auspicious for entry.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “कर्तुस्तत्र शुभप्रदान्युपचयस्थानान्यथो नूतने”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root: upachaya places (from the doer's birth sign/lagna) are auspicious for entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-105
+
+- Factor/status/class: `event_relative_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: for a new house avoid the 9th month and the 9th day counted from the departure etc. (reference point "nirgamana" = leaving; Interp.).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “त्याज्यो निर्गमनादिकोऽत्र नवमो मासस्तथा वासरः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Root: for a new house avoid the 9th month and the 9th day counted from the departure etc. (reference point \"nirgamana\" = leaving; Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_NEW-106
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same quote, entry into a house (entry type not specified).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “पुरग्रामगृहादीनां प्रवेशे शुभमिच्छता”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "ordinary first/new entry unless explicit subtype guard",
+  "predicate_as_indexed": "Same quote, entry into a house (entry type not specified).",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
   "narrative_only": false
 }
 ```

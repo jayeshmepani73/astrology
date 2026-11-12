@@ -1,0 +1,2809 @@
+{
+  "kind": "validation_report",
+  "version": "3.0.0",
+  "interpreter": "/workspace/.venv-muhurta-schema/bin/python",
+  "python_version": "3.13.5",
+  "jsonschema_version": "4.26.0",
+  "counts": {
+    "activities": 59,
+    "source_records": 1173,
+    "excluded_bundles": 123,
+    "active_ledger": 1050,
+    "declared_atomic_conditions": 957,
+    "other_active_records": 93,
+    "split_children": 437,
+    "factors": 47,
+    "cells": 2773,
+    "window_profiles": 18,
+    "complete_clause_models": 112,
+    "partial_models": 20,
+    "fully_unresolved_active": 918,
+    "exception_edges": 2,
+    "primary_verified_this_run": 0,
+    "full_activity_classifiers": 0,
+    "universal_full_activity_classifiers": 0,
+    "local_allow_clause_models": 7,
+    "local_forbid_clause_models": 34,
+    "priority_active_records": 223,
+    "priority_complete_clause_models": 106,
+    "priority_partial_models": 20,
+    "priority_fully_unresolved_records": 97,
+    "fixtures": 325,
+    "fixtures_passed": 325,
+    "consistency_checks": 92,
+    "profile_local_classifiers": 112,
+    "window_models_with_execution": 14,
+    "live_changed_files": 0,
+    "live_added_files": 0,
+    "live_missing_files": 0
+  },
+  "all_consistency_checks_passed": true,
+  "checks": [
+    {
+      "name": "schema_meta",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:PRIORITY_BLOCKERS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:PRIORITY_BLOCKERS.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:config.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:config.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:coverage.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:coverage.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:criteria_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:criteria_audit.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:decision_table.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:decision_table.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:direction_diagnostics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:direction_diagnostics.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:edition_registry.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:edition_registry.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:example_input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:example_input.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:fixtures.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:fixtures.json",
+      "passed": true,
+      "detail": "Fixture inputs intentionally include malformed transport to test rejection."
+    },
+    {
+      "name": "schema:input_fields.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:input_fields.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:manifest.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:normalized_corpus.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:normalized_corpus.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:profiles.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:profiles.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:variants.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:variants.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema:window_profiles.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_transport:window_profiles.json",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_roundtrip",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "unique_source_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "bundle_active_disjoint",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_child_lists",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "parent_child_reverse_links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_pointer_reversibility",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "parent_context_exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_active_bundle_predicates",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "active_type_counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "formalization_partition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "original_baseline_ids_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "source_class_counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_independent_primary_claim",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "supplied_scan_links_exist",
+      "passed": true,
+      "detail": "256 record-to-image links; no visual re-verification claim"
+    },
+    {
+      "name": "coverage_cartesian",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "coverage_exact_active_links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_bundle_active_cell_links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "chhathi_and_contracts_counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_18_window_raw_payloads_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_always_gated",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_gated_despite_mislabel",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "window018_gated_despite_raw_status",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edition_registry_exact_partition",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edition_registry_matches_raw",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "ganapati_editions_separate",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "kamika_text_type_preserved",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema_rejects_kamika_retyping",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "schema_rejects_cross_edition_laundering",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_bundles_evaluation_excluded",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "supporting_definition_ids_valid",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_delta_462_ids_retained",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_changed_records_actual",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_change_event_count",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_exact_event_id_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "pass3_field_change_payloads_match",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "priority_blockers_exact_47_factors",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "priority_blockers_each_active_record",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blocker_crosslinks_citations",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "no_full_activity_certificate_invented",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "blocker_counts_exact",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edge_targets_active",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "optional_flags_boolean",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "edge_flags_exist",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "variant_refs_not_bundles",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "profile_complete_clause_exact_links",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "all_factors_in_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "frozen_hashes",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "manifest_self_hash",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "fixtures",
+      "passed": true,
+      "detail": "325/325"
+    },
+    {
+      "name": "terminal_table_unique",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal_root_identity_all_outputs",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal_paths_in_table",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal_status_matches_path",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "valid_status_contract",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "terminal_path_fixture_coverage",
+      "passed": true,
+      "detail": "Covered 32/32 terminal paths; uncovered=[]"
+    },
+    {
+      "name": "all_59_full_activity_unknown",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "model_witness_fixture_coverage",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "full_and_local_classifier_counts",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_criteria_ids",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "criteria_verbatim_matches_supplied_parent_list",
+      "passed": true,
+      "detail": ""
+    },
+    {
+      "name": "exact_criteria_in_spec",
+      "passed": true,
+      "detail": ""
+    }
+  ],
+  "fixture_results": [
+    {
+      "id": "logic_ALL_True_True",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_True_True",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_True_False",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_True_False",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_True_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_True_None",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_False_True",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_False_True",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_False_False",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_False_False",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_False_None",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_False_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_None_True",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_None_True",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_None_False",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_None_False",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ALL_None_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "logic_ANY_None_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_3_<class 'int'>",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_4_<class 'int'>",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_9_<class 'int'>",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_14_<class 'int'>",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_15_<class 'int'>",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_0_<class 'int'>",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_-1_<class 'int'>",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_16_<class 'int'>",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_4_<class 'str'>",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "vivah_ordinal_True_<class 'bool'>",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "missing_input",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "null_input",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "known_disjunct_unknown_child",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "empty_weekday",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "not_wednesday_unknown_window",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "wednesday_active",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_predicate_34",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_predicate_35",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_predicate_36",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_predicate_37",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "bundle_TRAVEL-003",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "bundle_VIVAH-011",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "bundle_GRIHA_PRAVESH_NEW-007",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_remains_unknown",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_no_longer_zero_record",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_custom_6_6",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_custom_7_7",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_custom_7_6",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_custom_8_7",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_missing_custom",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "monthly_not_neonatal",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "monthly_prescription",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_yama_no_numeric_rule",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_permission_boolean_off",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "profile_explicit_permission",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_53",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_54",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_55",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_56",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_no_parent_double_count",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_without",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_with",
+      "expected_status": "CANCELLED",
+      "actual_status": "CANCELLED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_exception_boolean_off",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_unknown_exception",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_nonmatching_exception",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_real_modes_difference",
+      "expected_status": "DIFFERENT",
+      "actual_status": "DIFFERENT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_panchaka_without",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_panchaka_with",
+      "expected_status": "CANCELLED",
+      "actual_status": "CANCELLED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_real_modes_difference",
+      "expected_status": "DIFFERENT",
+      "actual_status": "DIFFERENT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_no_tarabal_suppression",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_wrong_namespace",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_unrelated_shula_survives",
+      "expected_status": "DIFFERENT",
+      "actual_status": "DIFFERENT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "explicit_optional_rule_disabled",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "invalid_optional_flag_type",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "tradition_masks_mc_tithi",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "unknown_tradition_rejected",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "simanta_first_fourth",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "simanta_not_first_scope",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "simanta_fifth_not_forbidden_complement",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "written_agreement_mercury_recommended",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "written_agreement_not_universal_allow",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_1",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_2",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_3",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_4",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_5",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_6",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window_7",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_sunday_exact_bounds",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_endpoint_or_near_87",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_endpoint_or_near_88",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_endpoint_or_near_89",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_endpoint_or_near_90",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_barely_inside",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "rahu_barely_outside",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "explicit_t3_half_open_start",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "explicit_t3_half_open_end",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_exact_bounds",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_arbitrary_rational_day",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "varjyam_mula_exact",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "varjyam_endpoint_unknown",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "varjyam_unknown_alias_not_repaired",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "durmuhurta_default_disabled",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "durmuhurta_sun_opt_in",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "durmuhurta_thursday_not_guessed",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "choghadiya_saturday_two_kaalvelas",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "hora_continues_at_sunset",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disha_window_absolute_markers",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "unresolved_window_11",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "unresolved_window_15",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "unresolved_window_16",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "moon_abode_not_natal_strength",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "bhadra_loka_mapping_only",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "tripushkara_classifier",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "dwipushkara_classifier",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pushkara_no_combination_not_allow",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "panchaka_source_example",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "panchaka_zero_index_invalid",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "zero_sunrise_present",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "negative_epoch_origin_allowed",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "negative_duration_invalid",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "zero_duration_invalid",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "bad_next_sunrise",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "zero_denominator",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "float_even_integral_invalid",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "large_integer_transport_invalid",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "modern_window_flag_off",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "full_vivah_not_global_allow",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "unknown_activity",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "candidates_no_invented_ranking",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_start_source_unknown",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_end_source_unknown",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_barely_inside_exact",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "abhijit_barely_outside_exact",
+      "expected_status": "COMPUTED",
+      "actual_status": "COMPUTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "positive_representation_no_complement",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "chhathi_day7_not_full_activity_allow",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "zero_night_length_rejected",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "ordinary_not_permission",
+      "expected_status": "ORDINARY",
+      "actual_status": "ORDINARY",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disfavour_not_forbid",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "exemption_declared_not_global_cancel",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "partial_clause_keeps_known_forbid",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "profile_local_forbid_not_full_activity",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "profile_missing_fact_unknown",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "no_edge_modes_identical",
+      "expected_status": "UNCHANGED",
+      "actual_status": "UNCHANGED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_at_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_barely_above_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_barely_below_six",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_zero_elapsed",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_negative_elapsed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_malformed_elapsed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_null_elapsed",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "pregnancy_absent",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_None",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_False",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_True",
+      "expected_status": "CANCELLED",
+      "actual_status": "CANCELLED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "travel_trigger_absent",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "newentry_trigger_null",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_parent_now_excluded",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_sagai_parent_excluded",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_excluded_month",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_other_month_not_full_permission",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sagai_no_modern_stage_inference",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "edition_day_5",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "edition_day_6",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "fifth_day_not_sixth_stage",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_chhathi_vigil_scope",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_chhathi_vigil_missing",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "scan1885_not_typed1910",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "ganapati_movable_and_both",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "ganapati_not_unconditional_movable_ban",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "roofless_explicit_forbid",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "roof_present_not_full_allow",
+      "expected_status": "PASS",
+      "actual_status": "PASS",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_emergency_exemption_not_cancellation",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "old_entry_not_new_stage",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "sapurva_return_subset_not_new",
+      "expected_status": "NOT_APPLICABLE",
+      "actual_status": "NOT_APPLICABLE",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_month_permission",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_missing_binding",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "some_authority_wrong_sign_not_forbid",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "narada_named_window_recommendation",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "narada_window_binding_missing",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "select_narada_does_not_cancel_drik",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "select_drik_masks_narada",
+      "expected_status": "NOT_SELECTED",
+      "actual_status": "NOT_SELECTED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disputed_root_tika_A",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "disputed_root_tika_B",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "conflicts_preserved_not_global_allow",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window018_gate_0",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "window018_gate_3",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "empty_new_stage",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "new_boolean_malformed",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-003",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-002",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-007",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-013",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-014",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C01",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-011-C04",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C02",
+      "expected_status": "ORDINARY",
+      "actual_status": "ORDINARY",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-012-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-016",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-023",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-024",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-025",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-001-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C02",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C03",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-026",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-029",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-030",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-032",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_VIVAH-035",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-003",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-004",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-009",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C02",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-014",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-018",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-019",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-021",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-023",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-024",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-025",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-026",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-027",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-001-P3C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C01",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C03",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-028",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-030",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-031",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-035",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-046",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-047",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-001",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-002",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-003",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-004",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-005",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-007",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-008",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-009",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-014",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-015",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-016",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-017",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-009",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C02",
+      "expected_status": "ORDINARY",
+      "actual_status": "ORDINARY",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C02",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C04",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C05",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C06",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-005-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-006-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-008-P3C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-011",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-012",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-013",
+      "expected_status": "SATISFIED",
+      "actual_status": "SATISFIED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-014",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-015",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-016",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-017",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-019",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-020",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-021",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-022",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-027",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-028",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-029",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-030",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-031",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-032",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-001",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-003",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-004",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-005",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-006",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "expected_status": "EXEMPTION_DECLARED",
+      "actual_status": "EXEMPTION_DECLARED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-003",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-002",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-003",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-004",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-005",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-008",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_CONTRACTS-011",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-001",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-002",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C01",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C02",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C03",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C04",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-011",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-012",
+      "expected_status": "FORBID",
+      "actual_status": "FORBID",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-013",
+      "expected_status": "DISFAVOURED",
+      "actual_status": "DISFAVOURED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-004-P3C01",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C01",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C03",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C04",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C02",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C03",
+      "expected_status": "UNKNOWN",
+      "actual_status": "UNKNOWN",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-015",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-016",
+      "expected_status": "RECOMMENDED",
+      "actual_status": "RECOMMENDED",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "model_witness_TRAVEL-017",
+      "expected_status": "ALLOW",
+      "actual_status": "ALLOW",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_0",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_1",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_gt_threshold_2",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_0",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_1",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    },
+    {
+      "id": "malformed_config_2",
+      "expected_status": "INVALID_INPUT",
+      "actual_status": "INVALID_INPUT",
+      "passed": true,
+      "schema_errors": []
+    }
+  ],
+  "criteria_all_ideals_satisfied": false,
+  "criteria_remaining_gaps": [
+    2,
+    4,
+    5,
+    6,
+    8,
+    10,
+    14,
+    15
+  ],
+  "source_snapshot_drift": {
+    "kind": "source_drift",
+    "version": "3.0.0",
+    "frozen_at_ist": "2026-11-07T09:08:50.410507",
+    "reported_revision": "bd0354c",
+    "revision_independently_verified": false,
+    "changed_live_paths": [],
+    "missing_live_paths": [],
+    "added_live_paths": [],
+    "policy": "All model/fixture evaluation uses frozen_pass3 only. Live differences never imported."
+  },
+  "limitations": [
+    "Zero independent primary verification this run; supplied source assertions retained.",
+    "1050 active records:957 tagged atomic conditions/evidence plus93 other evidence. Tags do not prove semantic completeness.",
+    "No complete 47-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.",
+    "Windows are definitions, not executable activity approval merely by code existence.",
+    "Exact source endpoints unknown; optional half-open convention is T3 only."
+  ]
+}

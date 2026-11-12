@@ -1,0 +1,46 @@
+{
+  "activities": 59,
+  "activity_records": 1173,
+  "pass2_baseline_records": 462,
+  "existing_ids_retained": 462,
+  "new_evidence_records": 356,
+  "new_split_children": 355,
+  "new_records": 711,
+  "changed_existing_records": 192,
+  "record_change_events_pass3": 903,
+  "originals_reviewed": 192,
+  "original_review_outcomes": {
+    "split_parent": 102,
+    "scope_reference": 16,
+    "single_predicate": 43,
+    "reviewed_unresolved": 30,
+    "source_index": 1
+  },
+  "original_O_to_T_upgrades": 9,
+  "remaining_O_records": 0,
+  "selected_source_activity_cells": 86,
+  "scan_supported_source_activity_cells": 55,
+  "source_activity_cells_total": 354,
+  "fully_collated_cells": 0,
+  "new_conflicts": 11,
+  "source_bundle_parents_total": 123,
+  "window_profiles": 18,
+  "regional_presets": 4,
+  "regional_presets_complete": 0,
+  "source_classes": {
+    "jyotisha": 900,
+    "smriti": 84,
+    "nibandha": 140,
+    "shruti": 5,
+    "purana": 36,
+    "custom": 8
+  },
+  "validation_errors": [],
+  "validation_ok": true,
+  "limitations": [
+    "Schema/provenance integrity validation only, not philological correctness or production astrology testing.",
+    "Not an exhaustive corpus.30 original compounds still unresolved; additional new unresolved readings explicitly labelled.",
+    "No ephemeris, Swiss Ephemeris or GPL/AGPL astrological code used; research scripts do not convey rights to third-party source texts.",
+    "architecture/ and architecture_pass1_backup_20261107/ are excluded from writes and current inventory; owned by Rule Architect."
+  ]
+}

@@ -2,11 +2,11 @@
 
 Modern engagement is not automatically identical to kanya-varana or vara-varana. Separate stages; no rule transfer without explicit mapping.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SAGAI_VAGDANA-001
@@ -2042,6 +2042,478 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
 ```
 
 
+### SAGAI_VAGDANA-047
+
+- Factor/status/class: `event_relative_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same Bhrigu quote: a death in either family after vagdana blocks the marriage (betrothal-relative condition).
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “वाग्दानानंतरंयत्रकुलयोःकस्यचिन्मृतिः”
+
+- quoted_authority: Bhrigu
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same Bhrigu quote: a death in either family after vagdana blocks the marriage (betrothal-relative condition).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-048
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same Jyotishprakasha quote: after shanti and gift of a cow, the vagdana etc. are performed again (re-betrothal).
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “शान्तिंविधायगांदत्त्वावाग्दानादिचरेत्पुनः”
+
+- quoted_authority: Jyotishprakasha
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Same Jyotishprakasha quote: after shanti and gift of a cow, the vagdana etc. are performed again (re-betrothal).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-049
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Saptarshis (quoted): for the acts preceding marriage — enquiry, omen, varana (choosing), giving, Shachi worship etc. — the lagna at performance must be auspicious.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “प्रयोगलग्नं शुभं कार्यम्”
+
+- quoted_authority: Saptarshi
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Saptarshis (quoted): for the acts preceding marriage — enquiry, omen, varana (choosing), giving, Shachi worship etc. — the lagna at performance must be auspicious.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-050
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Narada (quoted): kanya-varana on a day pure in the five limbs (panchanga-shuddha).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “पञ्चाङ्गशुद्धदिवसे चन्द्रताराबलान्विते”
+
+- quoted_authority: Narada
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Narada (quoted): kanya-varana on a day pure in the five limbs (panchanga-shuddha).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-051
+
+- Factor/status/class: `tara_bala` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Narada (quoted): with Moon and tara strength.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “पञ्चाङ्गशुद्धदिवसे चन्द्रताराबलान्विते”
+
+- quoted_authority: Narada
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Narada (quoted): with Moon and tara strength.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-052
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Narada (quoted): "vivāhabhasyodaye vā" — in a marriage star or at its rising (exact sense of udaya here not settled; Interp.).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “विवाहभस्योदये वा कन्यावरणमुच्यते”
+
+- quoted_authority: Narada
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Narada (quoted): \"vivāhabhasyodaye vā\" — in a marriage star or at its rising (exact sense of udaya here not settled; Interp.).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-053
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Saptarshi view (as reported): for kanya-varana avoid Dhanishtha, Shravana, Ashvini; Purvashadha (apya), Ardra and the three Purvas are approved. CONFLICTS with Yavaneshvara (V6).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “सप्तर्षिमतेन कन्यावरणे वसुविष्ण्वश्विभानि त्याज्यर्क्षाणि”
+
+- quoted_authority: Saptarshi
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Saptarshi view (as reported): for kanya-varana avoid Dhanishtha, Shravana, Ashvini; Purvashadha (apya), Ardra and the three Purvas are approved. CONFLICTS with Yavaneshvara (V6).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-054
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Yavaneshvara (quoted): kanya-varana in Dhanishtha (vasu), Uttarashadha (vishva), Ardra (ishvara), the Purvas, U.Bhadrapada (ahir[budhnya]; decoding Interp.), Anuradha, Ashvini, Svati. Names Dhanishtha and Ashvini which the Saptarshi view avoids.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “वसुविश्वेश्वरपूर्वाहिर्मैत्रचश्वानिलेषु ऋक्षेषु”
+
+- quoted_authority: Yavaneshvara
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "Yavaneshvara (quoted): kanya-varana in Dhanishtha (vasu), Uttarashadha (vishva), Ardra (ishvara), the Purvas, U.Bhadrapada (ahir[budhnya]; decoding Interp.), Anuradha, Ashvini, Svati. Names Dhanishtha and Ashvini which the Saptarshi view avoids.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-055
+
+- Factor/status/class: `ritual_direction` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] SGS 1.6.4: when the words are uttered they ask for the girl, the householders facing east and the visitors facing west.
+
+- Citation: Sankhayana Grhyasutra 1.6.4
+
+- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “prān.mukhā.gṛhyāḥ.pratyan.mukhā.āvahamānā”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-8cd02c23b664",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "SGS 1.6.4: when the words are uttered they ask for the girl, the householders facing east and the visitors facing west.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-056
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] SGS 1.6.2: on arrival they carry flowers, fruit, barley and a water-pot.
+
+- Citation: Sankhayana Grhyasutra 1.6.2
+
+- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “abhigamane.puṣpa.phala.yavān.ādāya.uda.kumbhaś.ca”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-8cd02c23b664",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "SGS 1.6.2: on arrival they carry flowers, fruit, barley and a water-pot.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SAGAI_VAGDANA-057
+
+- Factor/status/class: `procedure` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] SGS 1.6.5: when both sides agree they touch a full vessel mixed with flowers, unhusked grain, barley and gold.
+
+- Citation: Sankhayana Grhyasutra 1.6.5
+
+- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
+
+- [VQ] “ubhayato.rucite.pūrṇa.pātrīm.abhimṛśanti”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-8cd02c23b664",
+  "activity_scope": "selection/betrothal rite (varana, vagdana, kanya-varana); not automatically a modern ring engagement",
+  "predicate_as_indexed": "SGS 1.6.5: when both sides agree they touch a full vessel mixed with flowers, unhusked grain, barley and gold.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-lagna_shuddhi, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, calendar_recording, disha_shool, event_relative_day, scope; absence is not permission.
+lagna_shuddhi, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, regional, chandra_vasa, calendar_recording, disha_shool, scope; absence is not permission.

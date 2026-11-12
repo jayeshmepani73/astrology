@@ -2,11 +2,11 @@
 
 Godh bharai is a modern regional label; identity with Vedic simanta must be a setting, not presumed.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SIMANTONNAYANA-001
@@ -6006,6 +6006,1348 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
   "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-123
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Simanta (the second rite, "aparam") in the 4th, 6th or 8th month (pumsavana, the first, in the 2nd/3rd).
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “प्रथमकमपरं तुर्यषष्ठाष्टमेषु”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta (the second rite, \"aparam\") in the 4th, 6th or 8th month (pumsavana, the first, in the 2nd/3rd).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-124
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Simanta on a tithi other than parvan and rikta tithis.
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “पर्वरिक्तोनतिथ्याम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta on a tithi other than parvan and rikta tithis.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-125
+
+- Factor/status/class: `lagna_shuddhi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Simanta with benefics in the 12th and 5th houses.
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सीमंताख्यंच सत्सुव्ययसुतगृहयोः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Simanta with benefics in the 12th and 5th houses.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-126
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] For both rites a male (pum-) star is stated (pumbha); which stars are male is not listed in this verse.
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “प्रोक्तंपुङ्भलग्नं ग्रहबलमनयोर्योज्यमाद्यश्च पक्षः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "For both rites a male (pum-) star is stated (pumbha); which stars are male is not listed in this verse.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-127
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] For both rites (anayoḥ) lagna and planetary strength are to be applied (lagna sign class not further stated in this verse).
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “प्रोक्तंपुङ्भलग्नं ग्रहबलमनयोर्योज्यमाद्यश्च पक्षः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "For both rites (anayoḥ) lagna and planetary strength are to be applied (lagna sign class not further stated in this verse).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-128
+
+- Factor/status/class: `paksha` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] For both rites the "first" (ādya) fortnight; which fortnight is first is not defined in the verse (Interp. left open).
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “योज्यमाद्यश्च पक्षः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "For both rites the \"first\" (ādya) fortnight; which fortnight is first is not defined in the verse (Interp. left open).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-129
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root names Sun, Thursday, Tuesday with the male star in the pumsavana clause; extension to simanta rests on the Martandavallabha reading of "anayoḥ" (commentary layer; agrees with MC SIMANTONNAYANA-002, sides against Raman/Narada-in-JN).
+
+- Citation: Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “पुंभेऽर्केज्यारवारे”
+
+- source_activity_pair_support: cross_reference_interp
+
+- commentary_layer: Martandavallabha (scope extension)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Root names Sun, Thursday, Tuesday with the male star in the pumsavana clause; extension to simanta rests on the Martandavallabha reading of \"anayoḥ\" (commentary layer; agrees with MC SIMANTONNAYANA-002, sides against Raman/Narada-in-JN).",
+  "source_activity_pair_support": "cross_reference_interp",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-130
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: for simanta avoid the group Chitra, Ashvini, Svati (vayu), Dhanishtha (vasu), Shatabhisha (varuna), Anuradha (maitra); the other group is auspicious.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “चित्राश्विवायुवसुवारुणमैत्रयुक्तं त्याज्यं गणं च परिहृत्य गणश्शुभोऽन्यः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Root: for simanta avoid the group Chitra, Ashvini, Svati (vayu), Dhanishtha (vasu), Shatabhisha (varuna), Anuradha (maitra); the other group is auspicious.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-131
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root: Scorpio (kita) and Leo (hari) are not approved for simanta.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)
+
+- Edition: DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “सीमन्तकर्माणि न कीटहरी प्रशस्तौ”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Root: Scorpio (kita) and Leo (hari) are not approved for simanta.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-132
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Vasishtha (quoted): Rohini, Pushya, Hasta, Punarvasu, the Uttaras, Shravana, Revati, Mrigashira; in an auspicious navamsha and lagna.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “रोहिण्यां चैव तिष्ये च हस्तादित्युत्तरासु च”
+
+- quoted_authority: Vasishtha
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vasishtha (quoted): Rohini, Pushya, Hasta, Punarvasu, the Uttaras, Shravana, Revati, Mrigashira; in an auspicious navamsha and lagna.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-133
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Atri (quoted): for the first pregnancy in the 4th month, or the 6th or 8th, counted by solar months.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “चतुर्थे चाद्यगर्भाया मासि सीमन्तमुन्नयेत्”
+
+- quoted_authority: Atri
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Atri (quoted): for the first pregnancy in the 4th month, or the 6th or 8th, counted by solar months.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-134
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Atri (quoted): avoid rikta tithis and amavasya (darsha).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “रिक्तां दर्शं च वर्जयेत्”
+
+- quoted_authority: Atri
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Atri (quoted): avoid rikta tithis and amavasya (darsha).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-135
+
+- Factor/status/class: `calendar_recording` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: here and elsewhere, rites prescribed by month use the solar (saura) month; Guru (quoted): all month-prescribed rites by solar months.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “अत्र अन्यत्र च मासप्रोक्तकर्मणि सर्वत्र सौरेण व्यवहारः”
+
+- quoted_authority: Guru
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Commentary: here and elsewhere, rites prescribed by month use the solar (saura) month; Guru (quoted): all month-prescribed rites by solar months.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-136
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: here the 15th (purnima) is not auspicious; Guru (quoted): twenty tithis, excluding rikta, vishti and pakshacchidra, and excluding the 15th, are auspicious. A further quote allows the 15th — CONFLICT kept (P7-C06).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “अत्र पञ्चदशी चेन्न शुभा”
+
+- quoted_authority: Guru
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Commentary: here the 15th (purnima) is not auspicious; Guru (quoted): twenty tithis, excluding rikta, vishti and pakshacchidra, and excluding the 15th, are auspicious. A further quote allows the 15th — CONFLICT kept (P7-C06).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-137
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Guru (quoted): vishti (bhadra) tithi-halves excluded from the twenty acceptable tithis.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “तिथीनां विंशतिः प्रोक्ता रिक्ताविष्टिविवर्जिताः”
+
+- quoted_authority: Guru
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Guru (quoted): vishti (bhadra) tithi-halves excluded from the twenty acceptable tithis.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-138
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Unnamed quote (introduced by kah): the 15th is stated for auspicious acts (Moon-related) — the variant against S7.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+
+- Edition: DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485552
+
+- [TRANSCRIBED] “पञ्चदश्यां च संप्रोक्तं चन्द्रे तु शुभकर्मणि”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-2a38a3f5223d",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Unnamed quote (introduced by kah): the 15th is stated for auspicious acts (Moon-related) — the variant against S7.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-139
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Shaunaka (quoted): simanta in the 4th month of pregnancy, or the 6th or 8th.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “चतुर्थे गर्भमासे सीमन्तोन्नयनं षष्ठाष्टमयोर्वा”
+
+- quoted_authority: Shaunaka
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Shaunaka (quoted): simanta in the 4th month of pregnancy, or the 6th or 8th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-140
+
+- Factor/status/class: `paksha` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Shaunaka (quoted): in the waxing fortnight (pūryamāṇa-pakṣa).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “पूर्यमाणपक्षे”
+
+- quoted_authority: Shaunaka
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Shaunaka (quoted): in the waxing fortnight (pūryamāṇa-pakṣa).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-141
+
+- Factor/status/class: `nakshatra` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Shaunaka (quoted): when the Moon is joined with a male nakshatra; Hemadri: the male stars were shown under pumsavana (cross-reference, not repeated here).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “यदा पुंसा नक्षत्रेण चन्द्रमा युक्तः स्यात्”
+
+- quoted_authority: Shaunaka
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Shaunaka (quoted): when the Moon is joined with a male nakshatra; Hemadri: the male stars were shown under pumsavana (cross-reference, not repeated here).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-142
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Gobhila (quoted): simanta in the first pregnancy, in the 4th month, or 6th or 8th.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “अथ सीमन्तकरणं प्रथमे गर्भे चतुर्थे मासि षष्ठेऽष्टमे वा”
+
+- quoted_authority: Gobhila
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Gobhila (quoted): simanta in the first pregnancy, in the 4th month, or 6th or 8th.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-143
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Shankha (quoted): from the quickening of the foetus until delivery (Kane's "Sankha via Smrticandrika" now located in Hemadri). CONFLICTS with fixed-month rules (P7-C07).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “गर्भस्पन्दने सीमन्तोन्नयनं यावद्वा न प्रसवः”
+
+- quoted_authority: Shankha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Shankha (quoted): from the quickening of the foetus until delivery (Kane's \"Sankha via Smrticandrika\" now located in Hemadri). CONFLICTS with fixed-month rules (P7-C07).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-144
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Jyotihshastra (quoted): in the 6th or 8th month.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “सीमन्तोन्नयनं कुर्यान्मासे षष्ठेऽष्टमेऽपि वा”
+
+- quoted_authority: Jyotihshastra
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Jyotihshastra (quoted): in the 6th or 8th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-145
+
+- Factor/status/class: `nakshatra` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Jyotihshastra (quoted): with the Moon in a male-named star.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “पुन्नामर्क्षगते चन्द्रे”
+
+- quoted_authority: Jyotihshastra
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Jyotihshastra (quoted): with the Moon in a male-named star.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-146
+
+- Factor/status/class: `lagna` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Unattributed jyotisha verse: rising of a male sign/navamsha (nara-bhavana-navāṃśa-udaya).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “नरभवननवांशोदये कामिनीनाम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Unattributed jyotisha verse: rising of a male sign/navamsha (nara-bhavana-navāṃśa-udaya).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-147
+
+- Factor/status/class: `lagna_shuddhi` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same verse: Jupiter in a kendra or trikona; malefics outside kendra, trikona, 12th and 8th; month-lord strong; Moon aspected by benefics.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “क्रूरैः केन्द्र-त्रिकोण-व्यय-निधनबहिर्गर्भपुष्टिं करोति”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Same verse: Jupiter in a kendra or trikona; malefics outside kendra, trikona, 12th and 8th; month-lord strong; Moon aspected by benefics.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-148
+
+- Factor/status/class: `scope` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Harita (quoted): if simanta is a samskara of the woman it is done once only — the woman once purified, every child she bears is purified.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “सकृत्संस्कृतसंस्काराः सीमन्तेन द्विजस्त्रियः”
+
+- quoted_authority: Harita
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Harita (quoted): if simanta is a samskara of the woman it is done once only — the woman once purified, every child she bears is purified.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-003"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-149
+
+- Factor/status/class: `scope` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Vishnu (quoted): simanta is not a samskara of the woman; some, as a samskara of the foetus, repeat it in each pregnancy. CONFLICT with H10 (P7-C08); Hemadri states the vyavastha: once under the woman-samskara view, every pregnancy under the foetus-samskara view.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “केचिद्गर्भस्य संस्काराद्गर्भे गर्भे प्रयुञ्जते”
+
+- quoted_authority: Vishnu
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vishnu (quoted): simanta is not a samskara of the woman; some, as a samskara of the foetus, repeat it in each pregnancy. CONFLICT with H10 (P7-C08); Hemadri states the vyavastha: once under the woman-samskara view, every pregnancy under the foetus-samskara view.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-003"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-150
+
+- Factor/status/class: `apavada` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Satyavrata (quoted): if a woman delivers without simanta, she is to have the rite later, holding the child.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “स्त्री यदाऽकृतसीमन्ता प्रसूयेत कथञ्चन”
+
+- quoted_authority: Satyavrata
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Satyavrata (quoted): if a woman delivers without simanta, she is to have the rite later, holding the child.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-151
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Vishnu (as quoted by Hemadri): simanta in the 6th or 8th month. Hemadri witness for the number missing from the GRETIL e-text of ViS 27.3 (SIMANTONNAYANA-092 stays W / do-not-implement; use this record for the reading).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “विष्णुः । षष्ठेऽष्टमे मासि सीमन्तोन्नयनं”
+
+- quoted_authority: Vishnu
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Vishnu (as quoted by Hemadri): simanta in the 6th or 8th month. Hemadri witness for the number missing from the GRETIL e-text of ViS 27.3 (SIMANTONNAYANA-092 stays W / do-not-implement; use this record for the reading).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-152
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Brihaspati (quoted): simanta in the 6th or 8th month.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “सीमा षष्ठेऽष्टमे मासि”
+
+- quoted_authority: Brihaspati
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Brihaspati (quoted): simanta in the 6th or 8th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-153
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Baijavapa (quoted): in the 4th, 5th or 6th month — the 5th month is not in other lists (P7-C07).
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “अथ सीमन्तोन्नयनं मासि चतुर्थे पञ्चमे षष्ठे वा”
+
+- quoted_authority: Baijavapa
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Baijavapa (quoted): in the 4th, 5th or 6th month — the 5th month is not in other lists (P7-C07).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### SIMANTONNAYANA-154
+
+- Factor/status/class: `masa` / `T` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Soma (as printed; attribution as in the edition): in the 6th month.
+
+- Citation: Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+
+- Edition: DLI scan 2015.405504 "Chaturvarga Chintamani Vol-iii-part-ii" (IA date 1895); leaves n768-769, header p.715; low-resolution scan
+
+- URL: https://archive.org/details/in.ernet.dli.2015.405504
+
+- [TRANSCRIBED] “सोमः । षष्ठे सीमन्तोन्नयनं”
+
+- quoted_authority: Soma (as printed)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-655a210ed459",
+  "activity_scope": "Vedic simanta; regional celebration not automatically equivalent",
+  "predicate_as_indexed": "Soma (as printed; attribution as in the edition): in the 6th month.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
   "exception_relations": [],
   "general_scope_only": false,
   "narrative_only": false

@@ -2,11 +2,11 @@
 
 Election for the ceremony; matching/kuta is a separate dependency, not a substitute for election.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### VIVAH-001
@@ -8668,6 +8668,184 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
 ```
 
 
+### VIVAH-186
+
+- Factor/status/class: `event_relative_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Bhrigu (quoted in Martandavallabha on 4.51): if a death occurs in either family after the vagdana, the marriage should not be performed (fault of loss to one's side). Period not stated in this quote.
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “वाग्दानानंतरंयत्रकुलयोःकस्यचिन्मृतिः तदोद्वाहोनैवकार्यःस्वपक्षक्षयदोषतः”
+
+- quoted_authority: Bhrigu
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Bhrigu (quoted in Martandavallabha on 4.51): if a death occurs in either family after the vagdana, the marriage should not be performed (fault of loss to one's side). Period not stated in this quote.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-187
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Jyotishprakasha (quoted): even in an adverse event (pratikula) the marriage may be done within a month after performing a shanti and giving a cow, the vagdana etc. being done again; the commentator restricts this to a grown girl (praudha) when a parent dies.
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “प्रतिकूलेपिकर्तव्योविवाहोमासमंतरात्”
+
+- quoted_authority: Jyotishprakasha
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Jyotishprakasha (quoted): even in an adverse event (pratikula) the marriage may be done within a month after performing a shanti and giving a cow, the vagdana etc. being done again; the commentator restricts this to a grown girl (praudha) when a parent dies.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-188
+
+- Factor/status/class: `scope` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentator's restriction of the Jyotishprakasha exception: to a grown girl when a parent has died.
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्”
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Commentator's restriction of the Jyotishprakasha exception: to a grown girl when a parent has died.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-001"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### VIVAH-189
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Jyotihsagara (quoted): in famine, collapse of the realm or danger to the parents' life, for a grown girl one does not wait out the adverse event.
+
+- Citation: Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “दुर्भिक्षेराष्ट्रभंगेचपित्रोर्वाप्राणसंशये”
+
+- quoted_authority: Jyotihsagara
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "marriage; matching vs election vs godhuli stages separate",
+  "predicate_as_indexed": "Jyotihsagara (quoted): in famine, collapse of the realm or danger to the parents' life, for a grown girl one does not wait out the adverse event.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-adhika_masa, kharmas, holashtak, pitru_paksha, hora, choghadiya, rahu_kala, yamaganda, gulika, chandra_vasa, calendar_recording, disha_shool, event_relative_day, ritual_direction; absence is not permission.
+adhika_masa, kharmas, holashtak, pitru_paksha, hora, choghadiya, rahu_kala, yamaganda, gulika, chandra_vasa, calendar_recording, disha_shool, ritual_direction; absence is not permission.

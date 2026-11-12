@@ -1,18 +1,17 @@
 {
   "activities": 59,
-  "activity_records": 1797,
-  "pass5_baseline_records": 1603,
-  "existing_ids_retained": 1603,
-  "new_evidence_records_pass6": 194,
+  "activity_records": 1886,
+  "pass6_baseline_records": 1797,
+  "existing_ids_retained": 1797,
+  "new_evidence_records_pass7": 89,
   "new_status_counts": {
-    "P": 110,
-    "W": 1,
-    "T": 83
+    "T": 86,
+    "P": 3
   },
-  "changed_existing_records": 0,
-  "precedence_edges_pass6": 6,
-  "source_activity_cells": 229,
-  "scan_supported_source_activity_cells": 77,
+  "changed_existing_records": 33,
+  "precedence_edges_pass7": 3,
+  "source_activity_cells": 245,
+  "scan_supported_source_activity_cells": 92,
   "full_activity_certificates": 0,
   "validation_ok": true,
   "validation_errors": [],
@@ -22,14 +21,14 @@
     "implementation_items": 11,
     "total_items": 610,
     "previous_research_status_counts": {
-      "partial": 302,
-      "not found": 224,
+      "partial": 337,
+      "not found": 189,
       "unstated in the sources": 68,
       "resolved": 5
     },
     "new_research_status_counts": {
-      "partial": 337,
-      "not found": 189,
+      "partial": 339,
+      "not found": 187,
       "unstated in the sources": 68,
       "resolved": 5
     },
@@ -42,14 +41,14 @@
           "resolved": 0
         },
         "new": {
-          "partial": 23,
-          "not found": 26,
+          "partial": 24,
+          "not found": 25,
           "unstated in the sources": 2,
           "resolved": 0
         },
-        "not_found_to_partial": 0,
+        "not_found_to_partial": 2,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 0,
+        "partial_with_new_pass7_evidence": 6,
         "still_not_found": [
           "lagna_shuddhi",
           "ritu",
@@ -66,35 +65,34 @@
           "rahu_kala",
           "yamaganda",
           "gulika",
+          "dur_muhurta",
           "varjyam",
           "dwi_tri_pushkara",
           "ganda_moola",
           "eclipses",
-          "apavada",
           "regional",
           "chandra_vasa",
           "calendar_recording",
           "disha_shool",
-          "event_relative_day",
           "scope"
         ]
       },
       "simantonnayana": {
         "previous": {
-          "partial": 67,
-          "not found": 27,
-          "unstated in the sources": 7,
-          "resolved": 2
-        },
-        "new": {
           "partial": 73,
           "not found": 21,
           "unstated in the sources": 7,
           "resolved": 2
         },
-        "not_found_to_partial": 6,
+        "new": {
+          "partial": 72,
+          "not found": 22,
+          "unstated in the sources": 7,
+          "resolved": 2
+        },
+        "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 6,
+        "partial_with_new_pass7_evidence": 11,
         "still_not_found": [
           "ayana",
           "ritu",
@@ -110,6 +108,7 @@
           "rahu_kala",
           "yamaganda",
           "gulika",
+          "dur_muhurta",
           "varjyam",
           "dwi_tri_pushkara",
           "ganda_moola",
@@ -134,7 +133,7 @@
         },
         "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 5,
+        "partial_with_new_pass7_evidence": 0,
         "still_not_found": [
           "paksha",
           "vara",
@@ -175,20 +174,20 @@
       },
       "griha_pravesh_new": {
         "previous": {
-          "partial": 58,
-          "not found": 21,
-          "unstated in the sources": 19,
-          "resolved": 1
-        },
-        "new": {
           "partial": 59,
           "not found": 20,
           "unstated in the sources": 19,
           "resolved": 1
         },
-        "not_found_to_partial": 1,
+        "new": {
+          "partial": 58,
+          "not found": 21,
+          "unstated in the sources": 19,
+          "resolved": 1
+        },
+        "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 4,
+        "partial_with_new_pass7_evidence": 11,
         "still_not_found": [
           "ritu",
           "kharmas",
@@ -201,6 +200,7 @@
           "rahu_kala",
           "yamaganda",
           "gulika",
+          "dur_muhurta",
           "varjyam",
           "dwi_tri_pushkara",
           "ganda_moola",
@@ -214,20 +214,20 @@
       },
       "griha_pravesh_old": {
         "previous": {
-          "not found": 39,
-          "partial": 12,
-          "unstated in the sources": 2,
-          "resolved": 0
-        },
-        "new": {
           "partial": 26,
           "not found": 25,
           "unstated in the sources": 2,
           "resolved": 0
         },
-        "not_found_to_partial": 14,
-        "not_found_to_partial_general_scope_only": 8,
-        "partial_with_new_pass6_evidence": 6,
+        "new": {
+          "partial": 25,
+          "not found": 26,
+          "unstated in the sources": 2,
+          "resolved": 0
+        },
+        "not_found_to_partial": 0,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_pass7_evidence": 6,
         "still_not_found": [
           "karana",
           "ritu",
@@ -243,6 +243,7 @@
           "rahu_kala",
           "yamaganda",
           "gulika",
+          "dur_muhurta",
           "varjyam",
           "dwi_tri_pushkara",
           "ganda_moola",
@@ -258,20 +259,20 @@
       },
       "griha_pravesh_after_travel": {
         "previous": {
-          "not found": 40,
-          "partial": 10,
-          "resolved": 0,
-          "unstated in the sources": 0
-        },
-        "new": {
           "partial": 24,
           "not found": 26,
           "resolved": 0,
           "unstated in the sources": 0
         },
-        "not_found_to_partial": 14,
-        "not_found_to_partial_general_scope_only": 3,
-        "partial_with_new_pass6_evidence": 7,
+        "new": {
+          "partial": 25,
+          "not found": 25,
+          "resolved": 0,
+          "unstated in the sources": 0
+        },
+        "not_found_to_partial": 1,
+        "not_found_to_partial_general_scope_only": 1,
+        "partial_with_new_pass7_evidence": 5,
         "still_not_found": [
           "karana",
           "ritu",
@@ -281,7 +282,6 @@
           "pitru_paksha",
           "chaturmas",
           "panchaka",
-          "bhadra",
           "hora",
           "choghadiya",
           "abhijit",
@@ -314,9 +314,9 @@
           "unstated in the sources": 21,
           "resolved": 2
         },
-        "not_found_to_partial": 0,
+        "not_found_to_partial": 1,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 0,
+        "partial_with_new_pass7_evidence": 2,
         "still_not_found": [
           "adhika_masa",
           "kharmas",
@@ -327,10 +327,10 @@
           "rahu_kala",
           "yamaganda",
           "gulika",
+          "dwi_tri_pushkara",
           "chandra_vasa",
           "calendar_recording",
           "disha_shool",
-          "event_relative_day",
           "ritual_direction",
           "abhijit"
         ]
@@ -343,29 +343,26 @@
           "resolved": 0
         },
         "new": {
-          "partial": 52,
-          "not found": 21,
+          "partial": 55,
+          "not found": 18,
           "unstated in the sources": 8,
           "resolved": 0
         },
-        "not_found_to_partial": 0,
+        "not_found_to_partial": 3,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass6_evidence": 2,
+        "partial_with_new_pass7_evidence": 2,
         "still_not_found": [
           "kharmas",
           "holashtak",
           "pitru_paksha",
           "chaturmas",
-          "bhadra",
           "choghadiya",
           "rahu_kala",
           "yamaganda",
-          "gulika",
           "dur_muhurta",
           "varjyam",
           "dwi_tri_pushkara",
           "eclipses",
-          "chandra_vasa",
           "age",
           "calendar_recording",
           "ritual_location",
@@ -375,6 +372,323 @@
           "apavada"
         ]
       }
+    },
+    "by_activity_research_only_excluding_modern_factors": {
+      "sagai_vagdana": {
+        "previous": {
+          "partial": 22,
+          "not found": 17,
+          "unstated in the sources": 2
+        },
+        "new": {
+          "partial": 24,
+          "not found": 15,
+          "unstated in the sources": 2
+        },
+        "modern_factor_blockers": 10
+      },
+      "simantonnayana": {
+        "previous": {
+          "partial": 72,
+          "not found": 12,
+          "unstated in the sources": 7,
+          "resolved": 2
+        },
+        "new": {
+          "partial": 72,
+          "not found": 12,
+          "unstated in the sources": 7,
+          "resolved": 2
+        },
+        "modern_factor_blockers": 10
+      },
+      "chhathi_shashthi_puja": {
+        "previous": {
+          "partial": 20,
+          "not found": 25,
+          "unstated in the sources": 9
+        },
+        "new": {
+          "partial": 20,
+          "not found": 25,
+          "unstated in the sources": 9
+        },
+        "modern_factor_blockers": 10
+      },
+      "griha_pravesh_new": {
+        "previous": {
+          "partial": 58,
+          "not found": 11,
+          "unstated in the sources": 19,
+          "resolved": 1
+        },
+        "new": {
+          "partial": 58,
+          "not found": 11,
+          "unstated in the sources": 19,
+          "resolved": 1
+        },
+        "modern_factor_blockers": 10
+      },
+      "griha_pravesh_old": {
+        "previous": {
+          "partial": 25,
+          "not found": 16,
+          "unstated in the sources": 2
+        },
+        "new": {
+          "partial": 25,
+          "not found": 16,
+          "unstated in the sources": 2
+        },
+        "modern_factor_blockers": 10
+      },
+      "griha_pravesh_after_travel": {
+        "previous": {
+          "partial": 24,
+          "not found": 16
+        },
+        "new": {
+          "partial": 25,
+          "not found": 15
+        },
+        "modern_factor_blockers": 10
+      },
+      "vivah": {
+        "previous": {
+          "partial": 57,
+          "not found": 8,
+          "unstated in the sources": 20,
+          "resolved": 2
+        },
+        "new": {
+          "partial": 58,
+          "not found": 7,
+          "unstated in the sources": 20,
+          "resolved": 2
+        },
+        "modern_factor_blockers": 11
+      },
+      "travel": {
+        "previous": {
+          "partial": 48,
+          "not found": 12,
+          "unstated in the sources": 8
+        },
+        "new": {
+          "partial": 50,
+          "not found": 10,
+          "unstated in the sources": 8
+        },
+        "modern_factor_blockers": 13
+      }
+    },
+    "modern_factor_audit": {
+      "by_class": {
+        "text_tied_to_activity_retain": 10,
+        "general_scope_not_activity_named_exclude_from_activity_rules": 4,
+        "no_activity_scope_exclude_from_activity_rules": 1,
+        "modern_website_not_a_text_exclude": 3,
+        "mislabelled_classical_time_of_day_not_planetary_hora": 9,
+        "ambiguous_hora_term_flag": 2,
+        "hora_term_is_varga_division_not_modern_hora": 2
+      },
+      "records": {
+        "VIVAH-131": {
+          "factor": "dur_muhurta",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "NP 1.56.438 lists durmuhurta among the great doshas in the marriage context (record direct_activity)."
+        },
+        "VIVAH-132": {
+          "factor": "dur_muhurta",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "NP 1.56.469 \"vivāhādiṣu te varjyāḥ\": weekday-condemned muhurtas explicitly for marriage etc."
+        },
+        "VIVAH-139": {
+          "factor": "varjyam",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "NP 1.56.468 \"vivāhādiṣu kāryeṣu viṣanāḍīṃ vivarjayet\": vishanadi explicitly for marriage etc. (filed under varjyam)."
+        },
+        "VIVAH-005": {
+          "factor": "varjyam",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "MC 6.49-51 vishanadi in the marriage chapter; no quote on record; numeric table already U."
+        },
+        "VIVAH-007": {
+          "factor": "abhijit",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "MC 6.52-55 (marriage chapter) weekday durmuhurtas incl. Wednesday abhijit; text-tied; factor label abhijit (mention only)."
+        },
+        "NEW_GRAIN_EATING-001-P3C04": {
+          "factor": "varjyam",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "MC 2.37 visha-ghati for new-grain eating (activity-named verse)."
+        },
+        "JEWELLERY_MANUFACTURE-001": {
+          "factor": "nakshatra",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "MC 2.19 names tri-pushkara for making ornaments (mention only; factor label nakshatra)."
+        },
+        "DEBT_REPAYMENT-002": {
+          "factor": "gulika",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "Kalaprakasika (translation-based record) ties gulika explicitly to repayment; translation-only, Sanskrit not checked."
+        },
+        "DEBT_REPAYMENT-002-P3C01": {
+          "factor": "gulika",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "Same Kalaprakasika repayment clause (translation-only)."
+        },
+        "DEBT_REPAYMENT-002-P3C02": {
+          "factor": "bhadra",
+          "audit": "text_tied_to_activity_retain",
+          "rule_architect_exclusion": false,
+          "note": "Same Kalaprakasika: vishti + gulika adverse for repayment (translation-only; factor label bhadra)."
+        },
+        "SAGAI_VAGDANA-021": {
+          "factor": "dur_muhurta",
+          "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
+          "rule_architect_exclusion": true,
+          "note": "NP 1.56.227-228 \"śubhakarmasu\": general auspicious-acts scope only; betrothal not named."
+        },
+        "SIMANTONNAYANA-077": {
+          "factor": "dur_muhurta",
+          "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
+          "rule_architect_exclusion": true,
+          "note": "NP 1.56.227-228 general auspicious-acts scope only; simanta not named."
+        },
+        "GRIHA_PRAVESH_NEW-063": {
+          "factor": "dur_muhurta",
+          "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
+          "rule_architect_exclusion": true,
+          "note": "NP 1.56.227-228 general auspicious-acts scope only; entry not named."
+        },
+        "GRIHA_PRAVESH_OLD-010": {
+          "factor": "dur_muhurta",
+          "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
+          "rule_architect_exclusion": true,
+          "note": "NP 1.56.227-228 general auspicious-acts scope only; entry not named."
+        },
+        "VIVAH-152": {
+          "factor": "dwi_tri_pushkara",
+          "audit": "no_activity_scope_exclude_from_activity_rules",
+          "rule_architect_exclusion": true,
+          "note": "NP 1.56.198-200 tri/dvi-pushkara stated with no activity scope."
+        },
+        "VEHICLE_PURCHASE-003": {
+          "factor": "rahu_kala",
+          "audit": "modern_website_not_a_text_exclude",
+          "rule_architect_exclusion": true,
+          "note": "Drik Panchang web notes (rahu-kala); not an in-scope text."
+        },
+        "VEHICLE_PURCHASE-003-P3C01": {
+          "factor": "rahu_kala",
+          "audit": "modern_website_not_a_text_exclude",
+          "rule_architect_exclusion": true,
+          "note": "Drik Panchang web notes (rahu-kala); not an in-scope text."
+        },
+        "CONTRACTS-002": {
+          "factor": "hora",
+          "audit": "modern_website_not_a_text_exclude",
+          "rule_architect_exclusion": true,
+          "note": "Drik hora page; not an in-scope text."
+        },
+        "GARBHADHANA-002-P3C03": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 5.5-7 sandhya avoidance: time-of-day, filed under hora. Treat as time_of_day."
+        },
+        "GARBHADHANA-004-P3C05": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 5.5-6 daytime avoidance: time-of-day. Treat as time_of_day."
+        },
+        "NAMKARANA-002-P3C10": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "Dharmasindhu afternoon/night prohibition: time-of-day. Treat as time_of_day."
+        },
+        "UPANAYANA-002-P3C03": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 5.40 not afternoon: time-of-day. Treat as time_of_day."
+        },
+        "UPANAYANA-003-P3C03": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 5.48 night/afternoon/pradosha: time-of-day. Treat as time_of_day."
+        },
+        "ROYAL_CORONATION-001-P3C07": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 10.1-4 no night: time-of-day. Treat as time_of_day."
+        },
+        "TRAVEL-005-P3C01": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 11.54 dawn journey except east: time-of-day/direction. Treat as time_of_day."
+        },
+        "TRAVEL-005-P3C02": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 11.54 godhuli journey except west: time-of-day/direction. Treat as time_of_day."
+        },
+        "TRAVEL-005-P3C03": {
+          "factor": "hora",
+          "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
+          "rule_architect_exclusion": false,
+          "note": "MC 11.54 midnight journey except north: time-of-day/direction. Treat as time_of_day."
+        },
+        "SAMAVARTANA-003": {
+          "factor": "hora",
+          "audit": "ambiguous_hora_term_flag",
+          "rule_architect_exclusion": false,
+          "note": "Nirnayasindhu quoting Vasishtha \"midday auspicious hora\": whether planetary hora or time-portion is not settled; no implementation of planetary hora from this record."
+        },
+        "SAMAVARTANA-003-P3C01": {
+          "factor": "hora",
+          "audit": "ambiguous_hora_term_flag",
+          "rule_architect_exclusion": false,
+          "note": "Same Vasishtha clause (fallback forenoon); ambiguous hora term."
+        },
+        "VIVAH-076": {
+          "factor": "lagna",
+          "audit": "hora_term_is_varga_division_not_modern_hora",
+          "rule_architect_exclusion": false,
+          "note": "Vivahapatala: \"hora\" here is the half-sign varga division; no modern hora."
+        },
+        "VIVAH-129": {
+          "factor": "apavada",
+          "audit": "hora_term_is_varga_division_not_modern_hora",
+          "rule_architect_exclusion": false,
+          "note": "NP 1.56.429-432: hora as a varga in the strength series; no modern hora."
+        }
+      },
+      "new_text_tied_records": [
+        "TRAVEL-101",
+        "TRAVEL-102"
+      ],
+      "do_not_implement": [
+        "SAGAI_VAGDANA-041",
+        "SIMANTONNAYANA-092"
+      ]
     },
     "implementation_status_counts": {
       "partial": 11

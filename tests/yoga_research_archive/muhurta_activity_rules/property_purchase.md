@@ -2,7 +2,7 @@
 
 Separate negotiation, purchase, possession, registration, disputed possession; no automatic equation.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### PROPERTY_PURCHASE-001

@@ -2593,3 +2593,227 @@ Artifact changes: REGION-001–004 changed; WINDOW-008 provenance-note corrected
 - `TRAVEL-094` [new_evidence_pass6] Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.24
 
 610 blocker mappings (previous/new status) in blocker_resolution_pass6.*; 6 source-local P5 edges. No architecture edits. No commits.
+
+# Pass7 — work in progress (2026-11-12 IST)
+- Snapshot revisions/pass6_snapshot/ (125 files). Batches pass7_work/ev7_batch1_muhurta_martanda (29, T) and ev7_batch2_pramitakshara (7, T) written; transcriptions in sources/pass7/scan_checks/transcriptions_pass7.txt.
+- Modern-factor audit pending (user decision Nov 12: exclude choghadiya, rahu kaal, yamaganda, gulika, hora, holashtak, varjyam, dur muhurta, dwi/tri pushkar, kharmas from activity rules unless an in-scope text ties them to the activity).
+
+
+
+
+
+# Pass7 — final (2026-11-12 09:57 IST)
+
+```json
+{
+  "activities": 59,
+  "activity_records": 1886,
+  "pass6_baseline_records": 1797,
+  "existing_ids_retained": 1797,
+  "new_evidence_records_pass7": 89,
+  "new_status_counts": {
+    "T": 86,
+    "P": 3
+  },
+  "changed_existing_records": 33,
+  "precedence_edges_pass7": 3,
+  "source_activity_cells": 245,
+  "scan_supported_source_activity_cells": 92,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "sagai_vagdana": {
+      "not_found": "26->25",
+      "partial": "23->24"
+    },
+    "simantonnayana": {
+      "not_found": "21->22",
+      "partial": "73->72"
+    },
+    "chhathi_shashthi_puja": {
+      "not_found": "35->35",
+      "partial": "20->20"
+    },
+    "griha_pravesh_new": {
+      "not_found": "20->21",
+      "partial": "59->58"
+    },
+    "griha_pravesh_old": {
+      "not_found": "25->26",
+      "partial": "26->25"
+    },
+    "griha_pravesh_after_travel": {
+      "not_found": "26->25",
+      "partial": "24->25"
+    },
+    "vivah": {
+      "not_found": "15->15",
+      "partial": "60->60"
+    },
+    "travel": {
+      "not_found": "21->18",
+      "partial": "52->55"
+    }
+  }
+}
+```
+
+- `SAGAI_VAGDANA-021` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `SAGAI_VAGDANA-041` [new_evidence_pass5] Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.146, printed p.78 (inferred)
+- `SAGAI_VAGDANA-047` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)
+- `SAGAI_VAGDANA-048` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+- `SAGAI_VAGDANA-049` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- `SAGAI_VAGDANA-050` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- `SAGAI_VAGDANA-051` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- `SAGAI_VAGDANA-052` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- `SAGAI_VAGDANA-053` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
+- `SAGAI_VAGDANA-054` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
+- `SAGAI_VAGDANA-055` [new_evidence_pass7] Sankhayana Grhyasutra 1.6.4
+- `SAGAI_VAGDANA-056` [new_evidence_pass7] Sankhayana Grhyasutra 1.6.2
+- `SAGAI_VAGDANA-057` [new_evidence_pass7] Sankhayana Grhyasutra 1.6.5
+- `VIVAH-005` [changed_pass4] MC 6.49–51
+- `VIVAH-007` [changed_pass4] MC 6.52–55
+- `VIVAH-076` [new_evidence_pass5] Vivahapatala (Varahamihira) VP_80
+- `VIVAH-129` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.429–432
+- `VIVAH-131` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.438
+- `VIVAH-132` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.469
+- `VIVAH-139` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.468
+- `VIVAH-152` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.198–200
+- `VIVAH-186` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.142, n159)
+- `VIVAH-187` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+- `VIVAH-188` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+- `VIVAH-189` [new_evidence_pass7] Muhurta Martanda (Narayana) 4.51 comm. (p.144, n161)
+- `SIMANTONNAYANA-077` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `SIMANTONNAYANA-092` [new_evidence_pass6] Visnu Smrti ViS_27.3
+- `SIMANTONNAYANA-123` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-124` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-125` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-126` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-127` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-128` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-129` [new_evidence_pass7] Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- `SIMANTONNAYANA-130` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)
+- `SIMANTONNAYANA-131` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)
+- `SIMANTONNAYANA-132` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-133` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-134` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-135` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-136` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-137` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-138` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- `SIMANTONNAYANA-139` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-140` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-141` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-142` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-143` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-144` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-145` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-146` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-147` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-148` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-149` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-150` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- `SIMANTONNAYANA-151` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-152` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-153` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `SIMANTONNAYANA-154` [new_evidence_pass7] Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- `GARBHADHANA-002-P3C03` [new_split_child_pass3] MC 5.5–7
+- `GARBHADHANA-004-P3C05` [new_split_child_pass3] MC 5.5–6
+- `NAMKARANA-002-P3C10` [new_split_child_pass3] Dharmasindhu, Namakarana
+- `UPANAYANA-002-P3C03` [new_split_child_pass3] MC 5.40
+- `UPANAYANA-003-P3C03` [new_split_child_pass3] MC 5.40,48
+- `SAMAVARTANA-003` [changed_pass3] Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- `SAMAVARTANA-003-P3C01` [new_split_child_pass3] Nirnayasindhu III purvardha, Vasishtha / Sudarshana
+- `GRIHA_PRAVESH_NEW-063` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `GRIHA_PRAVESH_NEW-089` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_NEW-090` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_NEW-091` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_NEW-092` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_NEW-093` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_NEW-094` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_NEW-095` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+- `GRIHA_PRAVESH_NEW-096` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+- `GRIHA_PRAVESH_NEW-097` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II v.18 comm. (p.283, n297)
+- `GRIHA_PRAVESH_NEW-098` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+- `GRIHA_PRAVESH_NEW-099` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+- `GRIHA_PRAVESH_NEW-100` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+- `GRIHA_PRAVESH_NEW-101` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
+- `GRIHA_PRAVESH_NEW-102` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- `GRIHA_PRAVESH_NEW-103` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- `GRIHA_PRAVESH_NEW-104` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- `GRIHA_PRAVESH_NEW-105` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- `GRIHA_PRAVESH_NEW-106` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+- `GRIHA_PRAVESH_OLD-010` [new_evidence_pass5] Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.227–228
+- `GRIHA_PRAVESH_OLD-063` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_OLD-064` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_OLD-065` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_OLD-066` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_OLD-067` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_OLD-068` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_OLD-069` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_OLD-070` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-089` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-090` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-091` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-092` [new_evidence_pass7] Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-093` [new_evidence_pass7] Muhurta Martanda (Narayana) 7.13 comm. (p.218, n235)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-094` [new_evidence_pass7] Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- `GRIHA_PRAVESH_AFTER_TRAVEL-095` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+- `VEHICLE_PURCHASE-003` [changed_pass3] Drik vehicle purchase notes
+- `VEHICLE_PURCHASE-003-P3C01` [new_split_child_pass3] Drik vehicle purchase notes
+- `CONTRACTS-002` [new] Drik Hora, Mercury Hora subsection
+- `TRAVEL-005-P3C01` [changed_pass4] MC 11.54
+- `TRAVEL-005-P3C02` [changed_pass4] MC 11.54
+- `TRAVEL-005-P3C03` [changed_pass4] MC 11.54
+- `TRAVEL-095` [new_evidence_pass7] Muhurta Martanda (Narayana) 7.12 (p.216, n233)
+- `TRAVEL-096` [new_evidence_pass7] Muhurta Martanda (Narayana) 7.13 (p.218, n235)
+- `TRAVEL-097` [new_evidence_pass7] Muhurta Martanda (Narayana) 7.13 (p.218, n235)
+- `TRAVEL-098` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+- `TRAVEL-099` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+- `TRAVEL-100` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.75, n92)
+- `TRAVEL-101` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III (p.75, n92)
+- `TRAVEL-102` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.76, n93)
+- `TRAVEL-103` [new_evidence_pass7] Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+- `NEW_GRAIN_EATING-001-P3C04` [new_split_child_pass3] MC 2.37
+- `JEWELLERY_MANUFACTURE-001` [changed_pass3] MC 2.19
+- `DEBT_REPAYMENT-002` [changed_pass3] Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165
+- `DEBT_REPAYMENT-002-P3C01` [new_split_child_pass3] Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165
+- `DEBT_REPAYMENT-002-P3C02` [new_split_child_pass3] Kalaprakasika, N. P. Subramonia Iyer translation, XXXII p.165
+- `ROYAL_CORONATION-001-P3C07` [new_split_child_pass3] MC 10.1–4
+
+610 blocker mappings (previous/new status) in blocker_resolution_pass7.*; 3 source-local P7 edges; P6-EDGE-003/006 fixed (precedence_pass7.json p6_edge_fixes). No architecture edits. No commits.
+
+## Pass7 modern-factor audit (user decision 2026-11-12; audit fields only, IDs unchanged)
+- `VIVAH-131` dur_muhurta: text_tied_to_activity_retain — retained. NP 1.56.438 lists durmuhurta among the great doshas in the marriage context (record direct_activity).
+- `VIVAH-132` dur_muhurta: text_tied_to_activity_retain — retained. NP 1.56.469 "vivāhādiṣu te varjyāḥ": weekday-condemned muhurtas explicitly for marriage etc.
+- `VIVAH-139` varjyam: text_tied_to_activity_retain — retained. NP 1.56.468 "vivāhādiṣu kāryeṣu viṣanāḍīṃ vivarjayet": vishanadi explicitly for marriage etc. (filed under varjyam).
+- `VIVAH-005` varjyam: text_tied_to_activity_retain — retained. MC 6.49-51 vishanadi in the marriage chapter; no quote on record; numeric table already U.
+- `VIVAH-007` abhijit: text_tied_to_activity_retain — retained. MC 6.52-55 (marriage chapter) weekday durmuhurtas incl. Wednesday abhijit; text-tied; factor label abhijit (mention only).
+- `NEW_GRAIN_EATING-001-P3C04` varjyam: text_tied_to_activity_retain — retained. MC 2.37 visha-ghati for new-grain eating (activity-named verse).
+- `JEWELLERY_MANUFACTURE-001` nakshatra: text_tied_to_activity_retain — retained. MC 2.19 names tri-pushkara for making ornaments (mention only; factor label nakshatra).
+- `DEBT_REPAYMENT-002` gulika: text_tied_to_activity_retain — retained. Kalaprakasika (translation-based record) ties gulika explicitly to repayment; translation-only, Sanskrit not checked.
+- `DEBT_REPAYMENT-002-P3C01` gulika: text_tied_to_activity_retain — retained. Same Kalaprakasika repayment clause (translation-only).
+- `DEBT_REPAYMENT-002-P3C02` bhadra: text_tied_to_activity_retain — retained. Same Kalaprakasika: vishti + gulika adverse for repayment (translation-only; factor label bhadra).
+- `SAGAI_VAGDANA-021` dur_muhurta: general_scope_not_activity_named_exclude_from_activity_rules — EXCLUDED from activity rules. NP 1.56.227-228 "śubhakarmasu": general auspicious-acts scope only; betrothal not named.
+- `SIMANTONNAYANA-077` dur_muhurta: general_scope_not_activity_named_exclude_from_activity_rules — EXCLUDED from activity rules. NP 1.56.227-228 general auspicious-acts scope only; simanta not named.
+- `GRIHA_PRAVESH_NEW-063` dur_muhurta: general_scope_not_activity_named_exclude_from_activity_rules — EXCLUDED from activity rules. NP 1.56.227-228 general auspicious-acts scope only; entry not named.
+- `GRIHA_PRAVESH_OLD-010` dur_muhurta: general_scope_not_activity_named_exclude_from_activity_rules — EXCLUDED from activity rules. NP 1.56.227-228 general auspicious-acts scope only; entry not named.
+- `VIVAH-152` dwi_tri_pushkara: no_activity_scope_exclude_from_activity_rules — EXCLUDED from activity rules. NP 1.56.198-200 tri/dvi-pushkara stated with no activity scope.
+- `VEHICLE_PURCHASE-003` rahu_kala: modern_website_not_a_text_exclude — EXCLUDED from activity rules. Drik Panchang web notes (rahu-kala); not an in-scope text.
+- `VEHICLE_PURCHASE-003-P3C01` rahu_kala: modern_website_not_a_text_exclude — EXCLUDED from activity rules. Drik Panchang web notes (rahu-kala); not an in-scope text.
+- `CONTRACTS-002` hora: modern_website_not_a_text_exclude — EXCLUDED from activity rules. Drik hora page; not an in-scope text.
+- `GARBHADHANA-002-P3C03` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 5.5-7 sandhya avoidance: time-of-day, filed under hora. Treat as time_of_day.
+- `GARBHADHANA-004-P3C05` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 5.5-6 daytime avoidance: time-of-day. Treat as time_of_day.
+- `NAMKARANA-002-P3C10` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. Dharmasindhu afternoon/night prohibition: time-of-day. Treat as time_of_day.
+- `UPANAYANA-002-P3C03` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 5.40 not afternoon: time-of-day. Treat as time_of_day.
+- `UPANAYANA-003-P3C03` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 5.48 night/afternoon/pradosha: time-of-day. Treat as time_of_day.
+- `ROYAL_CORONATION-001-P3C07` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 10.1-4 no night: time-of-day. Treat as time_of_day.
+- `TRAVEL-005-P3C01` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 11.54 dawn journey except east: time-of-day/direction. Treat as time_of_day.
+- `TRAVEL-005-P3C02` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 11.54 godhuli journey except west: time-of-day/direction. Treat as time_of_day.
+- `TRAVEL-005-P3C03` hora: mislabelled_classical_time_of_day_not_planetary_hora — retained. MC 11.54 midnight journey except north: time-of-day/direction. Treat as time_of_day.
+- `SAMAVARTANA-003` hora: ambiguous_hora_term_flag — retained. Nirnayasindhu quoting Vasishtha "midday auspicious hora": whether planetary hora or time-portion is not settled; no implementation of planetary hora from this record.
+- `SAMAVARTANA-003-P3C01` hora: ambiguous_hora_term_flag — retained. Same Vasishtha clause (fallback forenoon); ambiguous hora term.
+- `VIVAH-076` lagna: hora_term_is_varga_division_not_modern_hora — retained. Vivahapatala: "hora" here is the half-sign varga division; no modern hora.
+- `VIVAH-129` apavada: hora_term_is_varga_division_not_modern_hora — retained. NP 1.56.429-432: hora as a varga in the strength series; no modern hora.
+- `SAGAI_VAGDANA-041` do_not_implement: MP 5.146 historical child-age rule (safety_scope already set in pass5/6); do not implement.
+- `SIMANTONNAYANA-092` do_not_implement: Visnu Smrti 27.3 GRETIL e-text line lacks the first month number (W). Do not implement from this record; Hemadri witness SIMANTONNAYANA-151 (Vishnu as quoted: 6th or 8th month) gives the reading.
+- New text-tied modern-factor records: TRAVEL-101, TRAVEL-102

@@ -1,0 +1,493 @@
+{
+  "revision": "pass4",
+  "edges": [
+    {
+      "id": "P4-EDGE-001",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-011-P4C03"
+      ],
+      "target_record_ids": [
+        "SIMANTONNAYANA-048"
+      ],
+      "guard": "Difficulty; stated tithi is6/8/12/14/full Moon; omitted-duration proviso retained",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-011-P4C03",
+        "SIMANTONNAYANA-011-P4C04",
+        "SIMANTONNAYANA-048"
+      ],
+      "target_clause_selector": "Only exclusions/window constraints addressed by this hardship clause; no weekday/Moon/lagna blanket waiver.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-002",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-011-P4C05"
+      ],
+      "target_record_ids": [
+        "SIMANTONNAYANA-049"
+      ],
+      "guard": "Masculine stars unavailable",
+      "relation": "fallback_star_class",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-011-P4C05",
+        "SIMANTONNAYANA-049"
+      ],
+      "target_clause_selector": "Imported masculine-star requirement only; middle-pada proviso remains.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-003",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-010-P3C03"
+      ],
+      "target_record_ids": [
+        "SIMANTONNAYANA-010-P3C02"
+      ],
+      "guard": "Rite omitted before birth; perform holding the source-described putra",
+      "relation": "postpartum_exception",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-010-P3C03",
+        "SIMANTONNAYANA-010-P3C02"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Does not cancel other muhurta conditions. Sex-inclusive application of literal putra is unstated."
+    },
+    {
+      "id": "P4-EDGE-004",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-007-C03"
+      ],
+      "target_record_ids": [
+        "SIMANTONNAYANA-007-C01"
+      ],
+      "guard": "Raman/Shankha attribution: prescribed5th/7th-month schedule missed; still before delivery",
+      "relation": "timing_fallback",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-007-C03",
+        "SIMANTONNAYANA-007-C01"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-005",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_OLD-003"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-033"
+      ],
+      "guard": "MC13.2: old house, or new entry after fire/like danger",
+      "relation": "asta_check_waiver",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_OLD-003",
+        "GRIHA_PRAVESH_NEW-033"
+      ],
+      "target_clause_selector": "Asta explicitly; extent of adi to balya/vrddha or other defects UNSTATED.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Not a waiver of all procedure/tithi/roof/door/Vastu rules; not Drik policy override."
+    },
+    {
+      "id": "P4-EDGE-006",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_OLD-005"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-034"
+      ],
+      "guard": "Ganapati22.3 urgent entry; exact extension from adjacent rebuilt-house context to all new-house emergencies requires collation",
+      "relation": "asta_check_waiver",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_OLD-005",
+        "GRIHA_PRAVESH_NEW-034"
+      ],
+      "target_clause_selector": "Only asta inquiry; balya/vrddha not explicitly named by waiver.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-007",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_NEW-007-C03-P4C02"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-007-C03-P4C01"
+      ],
+      "guard": "Raman house-entry; navamsha lagna=Taurus",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_NEW-007-C03-P4C02",
+        "GRIHA_PRAVESH_NEW-007-C03-P4C01"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cancellation of eighth-house vacancy, pregnancy restriction or other factors."
+    },
+    {
+      "id": "P4-EDGE-008",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_NEW-023"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-022"
+      ],
+      "guard": "Ganapati22.11: good navamsha AND upachaya placement",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_NEW-023",
+        "GRIHA_PRAVESH_NEW-022"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Birth/reference frame and source-local good-navamsa definition remain unstated in this verse; not a Taurus-only rule."
+    },
+    {
+      "id": "P4-EDGE-009",
+      "winner_record_ids": [
+        "VIVAH-036"
+      ],
+      "target_record_ids": [
+        "VIVAH-003-C02"
+      ],
+      "guard": "MC6.88 weakening alternatives specified in winner",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "VIVAH-036",
+        "VIVAH-003-C02"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-010",
+      "winner_record_ids": [
+        "VIVAH-037"
+      ],
+      "target_record_ids": [
+        "VIVAH-003-C03"
+      ],
+      "guard": "Venus in enemy/debilitated sign",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "VIVAH-037",
+        "VIVAH-003-C03"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-011",
+      "winner_record_ids": [
+        "VIVAH-038"
+      ],
+      "target_record_ids": [
+        "VIVAH-003-C04-P4C01"
+      ],
+      "guard": "Moon debilitated/debilitated navamsha",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "VIVAH-038",
+        "VIVAH-003-C04-P4C01"
+      ],
+      "target_clause_selector": "Moon6/8 portion; Moon12 is separately named by6.88; lagna-lord sibling is NOT cancelled.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-012",
+      "winner_record_ids": [
+        "VIVAH-039"
+      ],
+      "target_record_ids": [
+        "VIVAH-003-C01",
+        "VIVAH-004"
+      ],
+      "guard": "Moon/Sun-strength lagna; thresholds unresolved",
+      "relation": "named_defect_group_cancellation",
+      "citation_record_ids": [
+        "VIVAH-039"
+      ],
+      "target_clause_selector": "Only named jamitra/kartari/upagraha/udaya/asta portions; not entire VIVAH-004 (e.g.gandanta).",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-013",
+      "winner_record_ids": [
+        "VIVAH-042",
+        "VIVAH-043",
+        "VIVAH-044"
+      ],
+      "target_record_ids": [
+        "VIVAH-009"
+      ],
+      "guard": "Piyushadhara/Pitambara godhuli commentary profile; stated Moon/Mars/weekday guards",
+      "relation": "specific_over_general",
+      "citation_record_ids": [
+        "VIVAH-042",
+        "VIVAH-043",
+        "VIVAH-044"
+      ],
+      "target_clause_selector": "Only general6.100 exemption component, not every part of source bundle VIVAH-009.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Original root/commentary and cross-source conflicts retained unresolved; this is the commentator’s stated local hierarchy."
+    },
+    {
+      "id": "P4-EDGE-014",
+      "winner_record_ids": [
+        "VIVAH-010-P3C02"
+      ],
+      "target_record_ids": [
+        "VIVAH-045"
+      ],
+      "guard": "Some sages’ Raman alternative: lunar Pausha with Sun in Capricorn",
+      "relation": "authority_qualified_exception",
+      "citation_record_ids": [
+        "VIVAH-010-P3C02",
+        "VIVAH-045"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No compulsory adoption over the main authority. Does not cancel every dosha in that month."
+    },
+    {
+      "id": "P4-EDGE-015",
+      "winner_record_ids": [
+        "VIVAH-010-P3C03"
+      ],
+      "target_record_ids": [
+        "VIVAH-045"
+      ],
+      "guard": "Some sages’ Raman alternative: lunar Chaitra with Sun in Aries",
+      "relation": "authority_qualified_exception",
+      "citation_record_ids": [
+        "VIVAH-010-P3C03",
+        "VIVAH-045"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No compulsory adoption over the main authority. Does not cancel every dosha in that month."
+    },
+    {
+      "id": "P4-EDGE-016",
+      "winner_record_ids": [
+        "VIVAH-046"
+      ],
+      "target_record_ids": [
+        "VIVAH-031",
+        "VIVAH-029"
+      ],
+      "guard": "Nirnayasindhu’s own historically classified dvija month-discussion; applicable Grhyasutra school must be separately identified",
+      "relation": "authority_hierarchy_in_nibandha",
+      "citation_record_ids": [
+        "VIVAH-046"
+      ],
+      "target_clause_selector": "Differing Jyotisha month/ayana opinions in this discussion; no cross-activity caste/region default.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-017",
+      "winner_record_ids": [
+        "TRAVEL-003-C01"
+      ],
+      "target_record_ids": [
+        "TRAVEL-004-P3C02"
+      ],
+      "guard": "Urgent parigha crossing11.37",
+      "relation": "explicit_non_cancellation_guard",
+      "citation_record_ids": [
+        "TRAVEL-018",
+        "TRAVEL-003-C01"
+      ],
+      "target_clause_selector": "Shula remains a veto in THIS urgent-parigha branch, not a universal cross-profile priority.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-018",
+      "winner_record_ids": [
+        "TRAVEL-003-C02"
+      ],
+      "target_record_ids": [
+        "TRAVEL-004-P3C02"
+      ],
+      "guard": "Urgent parigha crossing11.37",
+      "relation": "explicit_non_cancellation_guard",
+      "citation_record_ids": [
+        "TRAVEL-018",
+        "TRAVEL-003-C02"
+      ],
+      "target_clause_selector": "Shula remains a veto in THIS urgent-parigha branch, not a universal cross-profile priority.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-019",
+      "winner_record_ids": [
+        "TRAVEL-003-C03"
+      ],
+      "target_record_ids": [
+        "TRAVEL-004-P3C02"
+      ],
+      "guard": "Urgent parigha crossing11.37",
+      "relation": "explicit_non_cancellation_guard",
+      "citation_record_ids": [
+        "TRAVEL-018",
+        "TRAVEL-003-C03"
+      ],
+      "target_clause_selector": "Shula remains a veto in THIS urgent-parigha branch, not a universal cross-profile priority.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-020",
+      "winner_record_ids": [
+        "TRAVEL-003-C04"
+      ],
+      "target_record_ids": [
+        "TRAVEL-004-P3C02"
+      ],
+      "guard": "Urgent parigha crossing11.37",
+      "relation": "explicit_non_cancellation_guard",
+      "citation_record_ids": [
+        "TRAVEL-018",
+        "TRAVEL-003-C04"
+      ],
+      "target_clause_selector": "Shula remains a veto in THIS urgent-parigha branch, not a universal cross-profile priority.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-021",
+      "winner_record_ids": [
+        "TRAVEL-019"
+      ],
+      "target_record_ids": [
+        "TRAVEL-003-C01",
+        "TRAVEL-003-C02",
+        "TRAVEL-003-C03",
+        "TRAVEL-003-C04"
+      ],
+      "guard": "King; town-to-town departure and arrival on same day",
+      "relation": "named_factor_check_waiver",
+      "citation_record_ids": [
+        "TRAVEL-019"
+      ],
+      "target_clause_selector": "Weekday/star shula predicates. Pratishukra/yogini families named too, but no verified MC-specific atomic yogini model indexed.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-022",
+      "winner_record_ids": [
+        "TRAVEL-019"
+      ],
+      "target_record_ids": [
+        "TRAVEL-001",
+        "TRAVEL-002"
+      ],
+      "guard": "Same-day royal departure+arrival",
+      "relation": "entry_time_over_departure_time",
+      "citation_record_ids": [
+        "TRAVEL-019"
+      ],
+      "target_clause_selector": "Departure-time selection; entry rules still apply, not automatic ALLOW.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-023",
+      "winner_record_ids": [
+        "TRAVEL-024"
+      ],
+      "target_record_ids": [
+        "TRAVEL-020",
+        "TRAVEL-021",
+        "TRAVEL-022",
+        "TRAVEL-023"
+      ],
+      "guard": "Necessary travel AND source-specified weekday-food rite",
+      "relation": "dikshula_exception",
+      "citation_record_ids": [
+        "TRAVEL-024"
+      ],
+      "target_clause_selector": "Dikshula only; does not cancel yogini, lagna or unsafe conditions.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    },
+    {
+      "id": "P4-EDGE-024",
+      "winner_record_ids": [
+        "TRAVEL-025"
+      ],
+      "target_record_ids": [
+        "TRAVEL-020",
+        "TRAVEL-021",
+        "TRAVEL-022",
+        "TRAVEL-023"
+      ],
+      "guard": "Source weekday-object practice; exact inheritance of preceding necessity guard UNSTATED",
+      "relation": "dikshula_exception",
+      "citation_record_ids": [
+        "TRAVEL-025"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Historical alternatives are not instructions to ingest harmful materials. Not a general cancellation of other travel factors."
+    },
+    {
+      "id": "P4-EDGE-025",
+      "winner_record_ids": [
+        "TRAVEL-028"
+      ],
+      "target_record_ids": [
+        "TRAVEL-020",
+        "TRAVEL-021",
+        "TRAVEL-022",
+        "TRAVEL-023"
+      ],
+      "guard": "Royal village-to-village journey on same day; both departure and entry same day for time-substitution branch",
+      "relation": "named_factor_check_waiver",
+      "citation_record_ids": [
+        "TRAVEL-028"
+      ],
+      "target_clause_selector": "Weekday/star shula only; pratishukra also expressly named. Yogini not explicitly named; do not import MC expansion.",
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "No cross-source precedence established."
+    }
+  ],
+  "policy": "Edges are research readings with exact targets/selectors, not automatic AST rules. UNSTATED does not mean unrestricted permission. Family-only/unverified guards require further work."
+}

@@ -1,0 +1,17 @@
+{
+  "activities": 59,
+  "activity_records": 214,
+  "factors": 36,
+  "matrix_rows": 59,
+  "status_counts": {
+    "P": 176,
+    "O": 34,
+    "W": 2,
+    "T": 2
+  },
+  "zero_record_activities": [
+    "chhathi_shashthi_puja"
+  ],
+  "structural_errors": [],
+  "textual_verification": "Not exhaustive; full print/source collation unresolved"
+}

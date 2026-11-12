@@ -1,0 +1,1238 @@
+{
+  "kind": "profiles",
+  "version": "3.0.0",
+  "profiles": [
+    {
+      "id": "PROFILE.SAGAI_VAGDANA-003",
+      "activity_id": "sagai_vagdana",
+      "rule_ids": [
+        "SAGAI_VAGDANA-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-002",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-007",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-007"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-013",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled yoga clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-014",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C01",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-011-C04",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-011-C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C01",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-012-C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-012-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-016",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-017",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-022",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-023",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-023"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-024",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-024"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-025",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-025"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-010-P3C02",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-010-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-010-P3C03",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-010-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-026",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-026"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-029",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-029"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-030",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ritu clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-032",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-032"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled abhijit clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.VIVAH-035",
+      "activity_id": "vivah",
+      "rule_ids": [
+        "VIVAH-035"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-002",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-004",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-007-C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-007-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-007-C02",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-007-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled other_doshas clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-013",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-014",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-017",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-018",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-018"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled other_doshas clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-019",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-019"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-021",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-021"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-022",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-023",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-023"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-024",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-024"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-025",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-025"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-026",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-026"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-027",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-027"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled paksha clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-001-P3C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-001-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-010-P3C01",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-010-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-010-P3C03",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-010-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-028",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-028"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-030",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-035",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-035"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-046",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-046"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.SIMANTONNAYANA-047",
+      "activity_id": "simantonnayana",
+      "rule_ids": [
+        "SIMANTONNAYANA-047"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-001",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-002",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-003",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-004",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-005",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-007",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-007"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-008",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-008"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ritual_location clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-009",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-009"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-013",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-015",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-016",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CHHATHI_SHASHTHI_PUJA-017",
+      "activity_id": "chhathi_shashthi_puja",
+      "rule_ids": [
+        "CHHATHI_SHASHTHI_PUJA-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled event_relative_day clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-007-C03",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-007-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-001-P3C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-001-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-001-P3C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-001-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C03",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C05",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C05"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C06",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C06"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-006-P3C01",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-006-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-008-P3C02",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-008-P3C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled adhika_masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-011",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-012",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-012"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled ayana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-013",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-014",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-014"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-015",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-017",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-019",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-019"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-020",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-020"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-022",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-022"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled lagna clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-027",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-027"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-028",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-028"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-029",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-029"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled procedure clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-030",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-030"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-031",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-031"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-032",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-032"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-001",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-002",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-003",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled guru_shukra_asta clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-004",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled masa clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_OLD-005",
+      "activity_id": "griha_pravesh_old",
+      "rule_ids": [
+        "GRIHA_PRAVESH_OLD-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled guru_shukra_asta clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "activity_id": "griha_pravesh_after_travel",
+      "rule_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled apavada clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-002",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled hora clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-003",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-003"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-004",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-004"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-005",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-005"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled karana clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-008",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-008"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.CONTRACTS-011",
+      "activity_id": "contracts",
+      "rule_ids": [
+        "CONTRACTS-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled vara clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-001",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-001"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-002",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-002"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tithi clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C01",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C02",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C02"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C03",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C03"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-003-C04",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-003-C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled disha_shool clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-011",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-011"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-012",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-012"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled panchaka clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-013",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-013"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled tara_bala clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-004-P3C01",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-004-P3C01"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-015",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-015"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-016",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-016"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.TRAVEL-017",
+      "activity_id": "travel",
+      "rule_ids": [
+        "TRAVEL-017"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only the explicitly modeled nakshatra clause; raw context, witnesses and unmodeled sibling requirements remain. NOT complete bounded activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    },
+    {
+      "id": "PROFILE.GRIHA_PRAVESH_NEW-003-P3C04",
+      "activity_id": "griha_pravesh_new",
+      "rule_ids": [
+        "GRIHA_PRAVESH_NEW-003-P3C04"
+      ],
+      "complete_within_declared_scope": true,
+      "full_activity_complete": false,
+      "verdict_scope": "Only explicit MC rikta/amavasya prohibition; in-corpus numeric definition cited. Not complete activity.",
+      "allow_is_explicit_positive_evidence_only": true
+    }
+  ]
+}

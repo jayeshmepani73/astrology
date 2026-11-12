@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_AFTER_TRAVEL-001
@@ -3653,6 +3653,304 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
 ```
 
 
+### GRIHA_PRAVESH_AFTER_TRAVEL-089
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Sapurva entry in fixed (dhruva) and maitra (Anuradha) stars (agrees with Jyotirnibandha GRIHA_PRAVESH_AFTER_TRAVEL-061).
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सपूर्वःस्थिरैर्मैत्रैश्च”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Sapurva entry in fixed (dhruva) and maitra (Anuradha) stars (agrees with Jyotirnibandha GRIHA_PRAVESH_AFTER_TRAVEL-061).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-090
+
+- Factor/status/class: `scope` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Martandavallabha: sapurva = the entry made at the end of a journey.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सपूर्वोनामयात्रावसानेयःक्रियते”
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Martandavallabha: sapurva = the entry made at the end of a journey.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-091
+
+- Factor/status/class: `time_of_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same day-only / night-entry-sometimes clause.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “कृत्यं वेश्मभवं दिवैव विहितं रात्रौ प्रवेशः क्वचित्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Same day-only / night-entry-sometimes clause.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-092
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same Sun-star-counted exclusion for entry.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Same Sun-star-counted exclusion for entry.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-093
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Garga (quoted): while the Moon is from Revati to the first quarter of Krittika Venus is blind, auspicious for entry and departure (entry type not specified).
+
+- Citation: Muhurta Martanda (Narayana) 7.13 comm. (p.218, n235)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “तावदंधोभवेच्छुक्रःप्रवेशेनिर्गमेशुभः”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- quoted_authority: Garga
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Garga (quoted): while the Moon is from Revati to the first quarter of Krittika Venus is blind, auspicious for entry and departure (entry type not specified).",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-094
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same: uttarayana months auspicious for all three kinds of entry (includes the return/sapurva entry by the commentator's "three-fold").
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “विधानादुत्तरायणीयमासास्त्रिविधगृहप्रवेशे शुभाः”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Same: uttarayana months auspicious for all three kinds of entry (includes the return/sapurva entry by the commentator's \"three-fold\").",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_AFTER_TRAVEL-095
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same quote: also for entry into a town, village, house etc. (entry type not specified).
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “पुरग्रामगृहादीनां प्रवेशे शुभमिच्छता”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "return-entry, not ordinary first/new entry",
+  "predicate_as_indexed": "Same quote: also for entry into a town, village, house etc. (entry type not specified).",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-karana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, ritual_location; absence is not permission.
+karana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, ritual_location; absence is not permission.

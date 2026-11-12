@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_OLD-001
@@ -2628,6 +2628,342 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
   "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6 edge cites it; no inferred hierarchy",
   "exception_relations": [],
   "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-063
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Dvyatmaka entry in the construction stars together with Shravana (acyuta), Mula and Ashvini (dasra). Subtype: dvyatmaka = re-entry into a house destroyed by fire etc. (MM name; JN/VVS call it dvandva).
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “च्युतमूलदस्रसहितैरारंभभैर्द्व्यात्मकः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Dvyatmaka entry in the construction stars together with Shravana (acyuta), Mula and Ashvini (dasra). Subtype: dvyatmaka = re-entry into a house destroyed by fire etc. (MM name; JN/VVS call it dvandva).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-064
+
+- Factor/status/class: `scope` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Martandavallabha: dvyatmaka = the entry made again into a house destroyed by fire etc.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “द्व्यात्मकोनाम अग्न्यादिनानष्टगृहे पुनर्यःक्रियते”
+
+- commentary_layer: Martandavallabha
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Martandavallabha: dvyatmaka = the entry made again into a house destroyed by fire etc.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-065
+
+- Factor/status/class: `time_of_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same day-only / night-entry-sometimes clause.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “कृत्यं वेश्मभवं दिवैव विहितं रात्रौ प्रवेशः क्वचित्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Same day-only / night-entry-sometimes clause.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-066
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same Sun-star-counted exclusion for entry.
+
+- Citation: Muhurta Martanda (Narayana) 6.20 (p.197, n214)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Same Sun-star-counted exclusion for entry.",
+  "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": true,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-067
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Same: uttarayana months auspicious for all three kinds of entry.
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “विधानादुत्तरायणीयमासास्त्रिविधगृहप्रवेशे शुभाः”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Same: uttarayana months auspicious for all three kinds of entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-068
+
+- Factor/status/class: `ayana` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes pass6 P4 (rows 5-6).
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “दक्षिणायनीयमासाः श्रावणादयस्तु जीर्णगृहप्रवेशविषयाः”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes pass6 P4 (rows 5-6).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [
+    "P7-EDGE-002"
+  ],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-069
+
+- Factor/status/class: `masa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Pramitakshara inference from Narada: by implication (arthāt) Margashirsha and Kartika are excellent for old-house entry.
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “अर्थाज्जीर्णगृहप्रवेशे उत्कृष्टत्व”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Pramitakshara inference from Narada: by implication (arthāt) Margashirsha and Kartika are excellent for old-house entry.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### GRIHA_PRAVESH_OLD-070
+
+- Factor/status/class: `guru_shukra_asta` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root 13.2 as embedded in this lithograph: for the old house there is no necessary consideration of (planetary) setting etc.
+
+- Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)
+
+- Edition: Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9
+
+- URL: https://archive.org/details/in.ernet.dli.2015.344819
+
+- [TRANSCRIBED] “नावश्यमस्तादिविचारणात्र”
+
+- commentary_layer: Pramitakshara
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-a018fe589794",
+  "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
+  "predicate_as_indexed": "Root 13.2 as embedded in this lithograph: for the old house there is no necessary consideration of (planetary) setting etc.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
   "narrative_only": false
 }
 ```

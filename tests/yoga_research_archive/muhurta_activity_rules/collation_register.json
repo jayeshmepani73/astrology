@@ -1,5 +1,5 @@
 {
-  "revision": "pass6",
+  "revision": "pass7",
   "cells": [
     {
       "activity": "sagai_vagdana",
@@ -35209,11 +35209,15 @@
       "witness": "mc_pramitakshara_dli",
       "status": "selected_passage_verified_NOT_full_collation",
       "verified_record_ids": [
-        "GRIHA_PRAVESH_NEW-085"
+        "GRIHA_PRAVESH_NEW-085",
+        "GRIHA_PRAVESH_NEW-093",
+        "GRIHA_PRAVESH_NEW-094"
       ],
       "added_revision": "pass6",
       "scan_verified_record_ids": [
-        "GRIHA_PRAVESH_NEW-085"
+        "GRIHA_PRAVESH_NEW-085",
+        "GRIHA_PRAVESH_NEW-093",
+        "GRIHA_PRAVESH_NEW-094"
       ],
       "typed_witness_record_ids": []
     },
@@ -35329,14 +35333,22 @@
         "GRIHA_PRAVESH_OLD-043",
         "GRIHA_PRAVESH_OLD-044",
         "GRIHA_PRAVESH_OLD-045",
-        "GRIHA_PRAVESH_OLD-046"
+        "GRIHA_PRAVESH_OLD-046",
+        "GRIHA_PRAVESH_OLD-067",
+        "GRIHA_PRAVESH_OLD-068",
+        "GRIHA_PRAVESH_OLD-069",
+        "GRIHA_PRAVESH_OLD-070"
       ],
       "added_revision": "pass6",
       "scan_verified_record_ids": [
         "GRIHA_PRAVESH_OLD-043",
         "GRIHA_PRAVESH_OLD-044",
         "GRIHA_PRAVESH_OLD-045",
-        "GRIHA_PRAVESH_OLD-046"
+        "GRIHA_PRAVESH_OLD-046",
+        "GRIHA_PRAVESH_OLD-067",
+        "GRIHA_PRAVESH_OLD-068",
+        "GRIHA_PRAVESH_OLD-069",
+        "GRIHA_PRAVESH_OLD-070"
       ],
       "typed_witness_record_ids": []
     },
@@ -35770,12 +35782,354 @@
         "TRAVEL-094"
       ],
       "typed_witness_record_ids": []
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "gretil_sgs",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-055",
+        "SAGAI_VAGDANA-056",
+        "SAGAI_VAGDANA-057"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [],
+      "typed_witness_record_ids": [
+        "SAGAI_VAGDANA-055",
+        "SAGAI_VAGDANA-056",
+        "SAGAI_VAGDANA-057"
+      ]
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-047",
+        "SAGAI_VAGDANA-048"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "SAGAI_VAGDANA-047",
+        "SAGAI_VAGDANA-048"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "sagai_vagdana",
+      "witness": "vidyamadhaviya_dli_485552",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SAGAI_VAGDANA-049",
+        "SAGAI_VAGDANA-050",
+        "SAGAI_VAGDANA-051",
+        "SAGAI_VAGDANA-052",
+        "SAGAI_VAGDANA-053",
+        "SAGAI_VAGDANA-054"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "SAGAI_VAGDANA-049",
+        "SAGAI_VAGDANA-050",
+        "SAGAI_VAGDANA-051",
+        "SAGAI_VAGDANA-052",
+        "SAGAI_VAGDANA-053",
+        "SAGAI_VAGDANA-054"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "vivah",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "VIVAH-186",
+        "VIVAH-187",
+        "VIVAH-188",
+        "VIVAH-189"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "VIVAH-186",
+        "VIVAH-187",
+        "VIVAH-188",
+        "VIVAH-189"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "hemadri_cc_dli_405504",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-139",
+        "SIMANTONNAYANA-140",
+        "SIMANTONNAYANA-141",
+        "SIMANTONNAYANA-142",
+        "SIMANTONNAYANA-143",
+        "SIMANTONNAYANA-144",
+        "SIMANTONNAYANA-145",
+        "SIMANTONNAYANA-146",
+        "SIMANTONNAYANA-147",
+        "SIMANTONNAYANA-148",
+        "SIMANTONNAYANA-149",
+        "SIMANTONNAYANA-150",
+        "SIMANTONNAYANA-151",
+        "SIMANTONNAYANA-152",
+        "SIMANTONNAYANA-153",
+        "SIMANTONNAYANA-154"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "SIMANTONNAYANA-139",
+        "SIMANTONNAYANA-140",
+        "SIMANTONNAYANA-141",
+        "SIMANTONNAYANA-142",
+        "SIMANTONNAYANA-143",
+        "SIMANTONNAYANA-144",
+        "SIMANTONNAYANA-145",
+        "SIMANTONNAYANA-146",
+        "SIMANTONNAYANA-147",
+        "SIMANTONNAYANA-148",
+        "SIMANTONNAYANA-149",
+        "SIMANTONNAYANA-150",
+        "SIMANTONNAYANA-151",
+        "SIMANTONNAYANA-152",
+        "SIMANTONNAYANA-153",
+        "SIMANTONNAYANA-154"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-123",
+        "SIMANTONNAYANA-124",
+        "SIMANTONNAYANA-125",
+        "SIMANTONNAYANA-126",
+        "SIMANTONNAYANA-127",
+        "SIMANTONNAYANA-128",
+        "SIMANTONNAYANA-129"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "SIMANTONNAYANA-123",
+        "SIMANTONNAYANA-124",
+        "SIMANTONNAYANA-125",
+        "SIMANTONNAYANA-126",
+        "SIMANTONNAYANA-127",
+        "SIMANTONNAYANA-128",
+        "SIMANTONNAYANA-129"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "simantonnayana",
+      "witness": "vidyamadhaviya_dli_485552",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "SIMANTONNAYANA-130",
+        "SIMANTONNAYANA-131",
+        "SIMANTONNAYANA-132",
+        "SIMANTONNAYANA-133",
+        "SIMANTONNAYANA-134",
+        "SIMANTONNAYANA-135",
+        "SIMANTONNAYANA-136",
+        "SIMANTONNAYANA-137",
+        "SIMANTONNAYANA-138"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "SIMANTONNAYANA-130",
+        "SIMANTONNAYANA-131",
+        "SIMANTONNAYANA-132",
+        "SIMANTONNAYANA-133",
+        "SIMANTONNAYANA-134",
+        "SIMANTONNAYANA-135",
+        "SIMANTONNAYANA-136",
+        "SIMANTONNAYANA-137",
+        "SIMANTONNAYANA-138"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-089",
+        "GRIHA_PRAVESH_NEW-090",
+        "GRIHA_PRAVESH_NEW-091",
+        "GRIHA_PRAVESH_NEW-092"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-089",
+        "GRIHA_PRAVESH_NEW-090",
+        "GRIHA_PRAVESH_NEW-091",
+        "GRIHA_PRAVESH_NEW-092"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "vidyamadhaviya_dli_485552",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-095",
+        "GRIHA_PRAVESH_NEW-096",
+        "GRIHA_PRAVESH_NEW-097",
+        "GRIHA_PRAVESH_NEW-098",
+        "GRIHA_PRAVESH_NEW-099",
+        "GRIHA_PRAVESH_NEW-100",
+        "GRIHA_PRAVESH_NEW-101",
+        "GRIHA_PRAVESH_NEW-102",
+        "GRIHA_PRAVESH_NEW-103",
+        "GRIHA_PRAVESH_NEW-104",
+        "GRIHA_PRAVESH_NEW-105"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-095",
+        "GRIHA_PRAVESH_NEW-096",
+        "GRIHA_PRAVESH_NEW-097",
+        "GRIHA_PRAVESH_NEW-098",
+        "GRIHA_PRAVESH_NEW-099",
+        "GRIHA_PRAVESH_NEW-100",
+        "GRIHA_PRAVESH_NEW-101",
+        "GRIHA_PRAVESH_NEW-102",
+        "GRIHA_PRAVESH_NEW-103",
+        "GRIHA_PRAVESH_NEW-104",
+        "GRIHA_PRAVESH_NEW-105"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "witness": "vidyamadhaviya_dli_485553",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-106"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_NEW-106"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_OLD-063",
+        "GRIHA_PRAVESH_OLD-064",
+        "GRIHA_PRAVESH_OLD-065",
+        "GRIHA_PRAVESH_OLD-066"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_OLD-063",
+        "GRIHA_PRAVESH_OLD-064",
+        "GRIHA_PRAVESH_OLD-065",
+        "GRIHA_PRAVESH_OLD-066"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "mc_pramitakshara_dli",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-094"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-094"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-089",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-090",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-091",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-092",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-093"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-089",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-090",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-091",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-092",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-093"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "witness": "vidyamadhaviya_dli_485553",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-095"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-095"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "travel",
+      "witness": "muhurta_martanda_ia_202112",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-095",
+        "TRAVEL-096",
+        "TRAVEL-097"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "TRAVEL-095",
+        "TRAVEL-096",
+        "TRAVEL-097"
+      ],
+      "typed_witness_record_ids": []
+    },
+    {
+      "activity": "travel",
+      "witness": "vidyamadhaviya_dli_485553",
+      "status": "selected_passage_verified_NOT_full_collation",
+      "verified_record_ids": [
+        "TRAVEL-098",
+        "TRAVEL-099",
+        "TRAVEL-100",
+        "TRAVEL-101",
+        "TRAVEL-102",
+        "TRAVEL-103"
+      ],
+      "added_revision": "pass7",
+      "scan_verified_record_ids": [
+        "TRAVEL-098",
+        "TRAVEL-099",
+        "TRAVEL-100",
+        "TRAVEL-101",
+        "TRAVEL-102",
+        "TRAVEL-103"
+      ],
+      "typed_witness_record_ids": []
     }
   ],
   "expected_cells": 354,
   "full_collation_completed": false,
-  "verified_work_activity_cells": 229,
-  "scan_supported_work_activity_cells": 77,
+  "verified_work_activity_cells": 245,
+  "scan_supported_work_activity_cells": 92,
   "baseline_selected_passage_cells": 15,
   "counting_note": "354 fixed work/activity cells, not354 editions. Selected-passage coverage only. Quoted Narada in Nirnayasindhu does not count as direct Narada."
 }

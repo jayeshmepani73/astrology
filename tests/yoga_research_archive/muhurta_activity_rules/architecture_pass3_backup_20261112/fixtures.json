@@ -1,0 +1,4033 @@
+{
+  "kind": "fixtures",
+  "version": "3.0.0",
+  "tests": [
+    {
+      "id": "logic_ALL_True_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": true
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ANY_True_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": true
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ALL_True_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": false
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ANY_True_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": false
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ALL_True_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": null
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "logic_ANY_True_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": true,
+        "b": null
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ALL_False_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": true
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ANY_False_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": true
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ALL_False_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": false
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ANY_False_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": false
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ALL_False_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": null
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ANY_False_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": false,
+        "b": null
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "logic_ALL_None_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": true
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "logic_ANY_None_True",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": true
+      },
+      "expected_status": "SATISFIED",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": true
+      }
+    },
+    {
+      "id": "logic_ALL_None_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": false
+      },
+      "expected_status": "PASS",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": false
+      }
+    },
+    {
+      "id": "logic_ANY_None_False",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": false
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "logic_ALL_None_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": null
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ALL",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "logic_ANY_None_None",
+      "level": "predicate",
+      "target": "logic",
+      "facts": {
+        "a": null,
+        "b": null
+      },
+      "expected_status": "UNKNOWN",
+      "predicate": {
+        "op": "ANY",
+        "args": [
+          {
+            "op": "MEMBER",
+            "field": "a",
+            "values": [
+              true
+            ]
+          },
+          {
+            "op": "MEMBER",
+            "field": "b",
+            "values": [
+              true
+            ]
+          }
+        ]
+      },
+      "expected_values": {
+        "computed_value/values/truth": null
+      }
+    },
+    {
+      "id": "vivah_ordinal_3_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 3,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "PASS"
+    },
+    {
+      "id": "vivah_ordinal_4_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "vivah_ordinal_9_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 9,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "vivah_ordinal_14_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 14,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "vivah_ordinal_15_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 15,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "PASS"
+    },
+    {
+      "id": "vivah_ordinal_0_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 0,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "vivah_ordinal_-1_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": -1,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "vivah_ordinal_16_<class 'int'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 16,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "vivah_ordinal_4_<class 'str'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": "4",
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "vivah_ordinal_True_<class 'bool'>",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": true,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "missing_input",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "expected_status": "UNKNOWN",
+      "require_diagnostics": true
+    },
+    {
+      "id": "null_input",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": null,
+        "tithi.is_amavasya": null
+      },
+      "expected_status": "UNKNOWN",
+      "require_diagnostics": true
+    },
+    {
+      "id": "known_disjunct_unknown_child",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID",
+      "require_diagnostics": true
+    },
+    {
+      "id": "empty_weekday",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "facts": {
+        "vara": ""
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "not_wednesday_unknown_window",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "facts": {
+        "vara": "Monday",
+        "abhijit.active": null
+      },
+      "expected_status": "PASS",
+      "require_diagnostics": true
+    },
+    {
+      "id": "wednesday_active",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "facts": {
+        "vara": "Wednesday",
+        "abhijit.active": true
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "malformed_predicate_34",
+      "level": "malformed_predicate",
+      "target": "malformed",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "predicate": {
+        "op": "ALL",
+        "args": []
+      }
+    },
+    {
+      "id": "malformed_predicate_35",
+      "level": "malformed_predicate",
+      "target": "malformed",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "predicate": {
+        "op": "ANY",
+        "args": []
+      }
+    },
+    {
+      "id": "malformed_predicate_36",
+      "level": "malformed_predicate",
+      "target": "malformed",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "predicate": {
+        "op": "MEMBER",
+        "field": "a",
+        "values": []
+      }
+    },
+    {
+      "id": "malformed_predicate_37",
+      "level": "malformed_predicate",
+      "target": "malformed",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "predicate": {
+        "op": "PYTHON_EVAL",
+        "code": "1"
+      }
+    },
+    {
+      "id": "bundle_TRAVEL-003",
+      "level": "rule",
+      "target": "TRAVEL-003",
+      "facts": {},
+      "expected_status": "NOT_SELECTED"
+    },
+    {
+      "id": "bundle_VIVAH-011",
+      "level": "rule",
+      "target": "VIVAH-011",
+      "facts": {},
+      "expected_status": "NOT_SELECTED"
+    },
+    {
+      "id": "bundle_GRIHA_PRAVESH_NEW-007",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007",
+      "facts": {},
+      "expected_status": "NOT_SELECTED"
+    },
+    {
+      "id": "sagai_remains_unknown",
+      "level": "activity",
+      "target": "sagai_vagdana",
+      "facts": {},
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "chhathi_no_longer_zero_record",
+      "level": "activity",
+      "target": "chhathi_shashthi_puja",
+      "facts": {},
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/local_results/0/computed_value/entity_id": "CHHATHI_SHASHTHI_PUJA-001"
+      }
+    },
+    {
+      "id": "chhathi_custom_6_6",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6,
+        "custom.selected_relative_day": 6
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "chhathi_custom_7_7",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "chhathi_custom_7_6",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 6
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "chhathi_custom_8_7",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 8,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "chhathi_missing_custom",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "monthly_not_neonatal",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-003",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "tithi.ordinal": 6,
+        "paksha": "Shukla"
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "monthly_prescription",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-003",
+      "facts": {
+        "scope.stage": "monthly_shashthi_not_neonatal",
+        "tithi.ordinal": 6,
+        "paksha": "Shukla"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "chhathi_yama_no_numeric_rule",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-006",
+      "facts": {},
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "chhathi_permission_boolean_off",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6,
+        "custom.selected_relative_day": 6
+      },
+      "expected_status": "NOT_SELECTED",
+      "flag_overrides": {
+        "enable_profile_local_permissions": false
+      }
+    },
+    {
+      "id": "profile_explicit_permission",
+      "level": "profile",
+      "target": "PROFILE.CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "disha_53",
+      "level": "rule",
+      "target": "TRAVEL-003-C01",
+      "facts": {
+        "travel.direction": "east",
+        "vara": "Monday",
+        "nakshatra.name": "Rohini"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "disha_54",
+      "level": "rule",
+      "target": "TRAVEL-003-C01",
+      "facts": {
+        "travel.direction": "east",
+        "vara": "Tuesday",
+        "nakshatra.name": "Jyeshtha"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "disha_55",
+      "level": "rule",
+      "target": "TRAVEL-003-C01",
+      "facts": {
+        "travel.direction": "east",
+        "vara": "Tuesday",
+        "nakshatra.name": "Rohini"
+      },
+      "expected_status": "PASS"
+    },
+    {
+      "id": "disha_56",
+      "level": "rule",
+      "target": "TRAVEL-003-C01",
+      "facts": {
+        "travel.direction": "west",
+        "vara": "Monday",
+        "nakshatra.name": "Jyeshtha"
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "disha_no_parent_double_count",
+      "level": "activity",
+      "target": "travel",
+      "facts": {
+        "travel.direction": "east",
+        "vara": "Monday"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": true
+      }
+    },
+    {
+      "id": "newentry_without",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Taurus"
+      },
+      "expected_status": "FORBID",
+      "mode": "WITHOUT_CANCELLATIONS"
+    },
+    {
+      "id": "newentry_with",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Taurus"
+      },
+      "expected_status": "CANCELLED",
+      "expected_values": {
+        "computed_value/active_forbid": false,
+        "computed_value/applied_edge_ids": [
+          "EX-RAMAN-NEWENTRY-NAVAMSHA"
+        ]
+      }
+    },
+    {
+      "id": "newentry_exception_boolean_off",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Taurus"
+      },
+      "expected_status": "FORBID",
+      "flag_overrides": {
+        "apply_newentry_navamsha_exception": false
+      }
+    },
+    {
+      "id": "newentry_unknown_exception",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/active_forbid": true,
+        "computed_value/pending_edge_ids": [
+          "EX-RAMAN-NEWENTRY-NAVAMSHA"
+        ]
+      }
+    },
+    {
+      "id": "newentry_nonmatching_exception",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Aries"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "newentry_real_modes_difference",
+      "level": "modes",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Taurus"
+      },
+      "expected_status": "DIFFERENT"
+    },
+    {
+      "id": "travel_panchaka_without",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true
+      },
+      "expected_status": "FORBID",
+      "mode": "WITHOUT_CANCELLATIONS"
+    },
+    {
+      "id": "travel_panchaka_with",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true
+      },
+      "expected_status": "CANCELLED"
+    },
+    {
+      "id": "travel_real_modes_difference",
+      "level": "modes",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true
+      },
+      "expected_status": "DIFFERENT"
+    },
+    {
+      "id": "travel_no_tarabal_suppression",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "travel_wrong_namespace",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "funeral_five_stars",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "travel_unrelated_shula_survives",
+      "level": "modes",
+      "target": "travel",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true,
+        "travel.direction": "east",
+        "vara": "Monday",
+        "nakshatra.name": "Jyeshtha"
+      },
+      "expected_status": "DIFFERENT",
+      "comparison_level": "activity",
+      "expected_values": {
+        "computed_value/local_results/1/computed_value/active_forbid": true
+      }
+    },
+    {
+      "id": "explicit_optional_rule_disabled",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "NOT_SELECTED",
+      "disabled_rule_ids": [
+        "VIVAH-002"
+      ]
+    },
+    {
+      "id": "invalid_optional_flag_type",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "flag_overrides": {
+        "apply_newentry_navamsha_exception": "yes"
+      }
+    },
+    {
+      "id": "tradition_masks_mc_tithi",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "NOT_SELECTED",
+      "selection_overrides": {
+        "VIVAH_TITHI": "VIVAH-011"
+      }
+    },
+    {
+      "id": "unknown_tradition_rejected",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "expected_status": "INVALID_INPUT",
+      "selection_overrides": {
+        "VIVAH_TITHI": "UNSOURCED_GUJARATI"
+      }
+    },
+    {
+      "id": "simanta_first_fourth",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-017",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "simanta_not_first_scope",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-017",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": false,
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "simanta_fifth_not_forbidden_complement",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-013",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 5
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "written_agreement_mercury_recommended",
+      "level": "rule",
+      "target": "CONTRACTS-002",
+      "facts": {
+        "scope.stage": "written_agreement_finalization",
+        "hora.planet": "Mercury"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "written_agreement_not_universal_allow",
+      "level": "activity",
+      "target": "contracts",
+      "facts": {
+        "scope.stage": "written_agreement_finalization",
+        "hora.planet": "Mercury"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "window_1",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_2",
+      "level": "window",
+      "target": "WINDOW-002",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_3",
+      "level": "window",
+      "target": "WINDOW-003",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_4",
+      "level": "window",
+      "target": "WINDOW-004",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_5",
+      "level": "window",
+      "target": "WINDOW-005",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_6",
+      "level": "window",
+      "target": "WINDOW-006",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "window_7",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "rahu_sunday_exact_bounds",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/0/start": {
+          "numerator": "990",
+          "denominator": "1"
+        },
+        "computed_value/values/intervals/0/end": {
+          "numerator": "1080",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "id": "rahu_endpoint_or_near_87",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": 990
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "rahu_endpoint_or_near_88",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": 1080
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "rahu_endpoint_or_near_89",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": {
+          "numerator": "990000001",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "rahu_endpoint_or_near_90",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": {
+          "numerator": "989999999",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "rahu_barely_inside",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": {
+          "numerator": "990000001",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/active_labels": [
+          "rahu_kala"
+        ]
+      }
+    },
+    {
+      "id": "rahu_barely_outside",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": {
+          "numerator": "989999999",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/active_labels": []
+      }
+    },
+    {
+      "id": "explicit_t3_half_open_start",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": 990
+      },
+      "expected_status": "COMPUTED",
+      "flag_overrides": {
+        "use_engineering_half_open_endpoints": true
+      },
+      "expected_values": {
+        "computed_value/values/active_labels": [
+          "rahu_kala"
+        ]
+      }
+    },
+    {
+      "id": "explicit_t3_half_open_end",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday",
+        "time.instant": 1080
+      },
+      "expected_status": "COMPUTED",
+      "flag_overrides": {
+        "use_engineering_half_open_endpoints": true
+      },
+      "expected_values": {
+        "computed_value/values/active_labels": []
+      }
+    },
+    {
+      "id": "abhijit_exact_bounds",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/0/start": {
+          "numerator": "696",
+          "denominator": "1"
+        },
+        "computed_value/values/intervals/0/end": {
+          "numerator": "744",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "id": "abhijit_arbitrary_rational_day",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 0,
+        "time.sunset": 1,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/0/start": {
+          "numerator": "7",
+          "denominator": "15"
+        },
+        "computed_value/values/intervals/0/end": {
+          "numerator": "8",
+          "denominator": "15"
+        }
+      }
+    },
+    {
+      "id": "varjyam_mula_exact",
+      "level": "window",
+      "target": "WINDOW-008",
+      "facts": {
+        "star.start": 0,
+        "star.end": 60,
+        "nakshatra.name": "Mula",
+        "time.unit": "arbitrary_exact_unit"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/0/start": {
+          "numerator": "56",
+          "denominator": "1"
+        },
+        "computed_value/values/intervals/0/end": {
+          "numerator": "60",
+          "denominator": "1"
+        }
+      }
+    },
+    {
+      "id": "varjyam_endpoint_unknown",
+      "level": "window",
+      "target": "WINDOW-008",
+      "facts": {
+        "star.start": 0,
+        "star.end": 60,
+        "nakshatra.name": "Mula",
+        "time.unit": "arbitrary_exact_unit",
+        "time.instant": 60
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "varjyam_unknown_alias_not_repaired",
+      "level": "window",
+      "target": "WINDOW-008",
+      "facts": {
+        "star.start": 0,
+        "star.end": 60,
+        "nakshatra.name": "Uttara",
+        "time.unit": "unit"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "durmuhurta_default_disabled",
+      "level": "window",
+      "target": "WINDOW-009",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "durmuhurta_sun_opt_in",
+      "level": "window",
+      "target": "WINDOW-009",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED",
+      "flag_overrides": {
+        "enable_inferred_durmuhurta_indices": true
+      }
+    },
+    {
+      "id": "durmuhurta_thursday_not_guessed",
+      "level": "window",
+      "target": "WINDOW-009",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Thursday"
+      },
+      "expected_status": "UNKNOWN",
+      "flag_overrides": {
+        "enable_inferred_durmuhurta_indices": true
+      }
+    },
+    {
+      "id": "choghadiya_saturday_two_kaalvelas",
+      "level": "window",
+      "target": "WINDOW-005",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Saturday"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/1/label": "kaal_vela",
+        "computed_value/values/intervals/2/label": "kaal_vela",
+        "computed_value/values/intervals/3/label": "kaal_ratri",
+        "computed_value/values/intervals/4/label": "kaal_ratri"
+      }
+    },
+    {
+      "id": "hora_continues_at_sunset",
+      "level": "window",
+      "target": "WINDOW-006",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/intervals/12/label": "Jupiter"
+      }
+    },
+    {
+      "id": "disha_window_absolute_markers",
+      "level": "window",
+      "target": "WINDOW-010",
+      "facts": {
+        "vara": "Monday",
+        "nakshatra.name": "Jyeshtha"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/weekday_direction": "E",
+        "computed_value/values/star_direction": "E"
+      }
+    },
+    {
+      "id": "unresolved_window_11",
+      "level": "window",
+      "target": "WINDOW-011",
+      "facts": {},
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "unresolved_window_15",
+      "level": "window",
+      "target": "WINDOW-015",
+      "facts": {},
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "unresolved_window_16",
+      "level": "window",
+      "target": "WINDOW-016",
+      "facts": {},
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "moon_abode_not_natal_strength",
+      "level": "window",
+      "target": "WINDOW-012",
+      "facts": {
+        "moon.transit_sign": "Aries"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/absolute_moon_direction": "E"
+      }
+    },
+    {
+      "id": "bhadra_loka_mapping_only",
+      "level": "window",
+      "target": "WINDOW-013",
+      "facts": {
+        "moon.transit_sign": "Cancer"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/bhadra_loka": "earth"
+      }
+    },
+    {
+      "id": "tripushkara_classifier",
+      "level": "window",
+      "target": "WINDOW-014",
+      "facts": {
+        "tithi.ordinal": 2,
+        "vara": "Sunday",
+        "nakshatra.name": "Vishakha"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/combination": "TRIPUSHKARA"
+      }
+    },
+    {
+      "id": "dwipushkara_classifier",
+      "level": "window",
+      "target": "WINDOW-014",
+      "facts": {
+        "tithi.ordinal": 2,
+        "vara": "Sunday",
+        "nakshatra.name": "Chitra"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/combination": "DWIPUSHKARA"
+      }
+    },
+    {
+      "id": "pushkara_no_combination_not_allow",
+      "level": "window",
+      "target": "WINDOW-014",
+      "facts": {
+        "tithi.ordinal": 3,
+        "vara": "Sunday",
+        "nakshatra.name": "Chitra"
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/combination": "NONE"
+      }
+    },
+    {
+      "id": "panchaka_source_example",
+      "level": "window",
+      "target": "WINDOW-017",
+      "facts": {
+        "panchaka.tithi_index": 13,
+        "panchaka.weekday_index": 1,
+        "panchaka.star_index": 9,
+        "panchaka.lagna_index": 6
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/sum": 29,
+        "computed_value/values/remainder": 2
+      }
+    },
+    {
+      "id": "panchaka_zero_index_invalid",
+      "level": "window",
+      "target": "WINDOW-017",
+      "facts": {
+        "panchaka.tithi_index": 0,
+        "panchaka.weekday_index": 1,
+        "panchaka.star_index": 9,
+        "panchaka.lagna_index": 6
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "zero_sunrise_present",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 0,
+        "time.sunset": 720,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "negative_epoch_origin_allowed",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": -720,
+        "time.sunset": 0,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "COMPUTED"
+    },
+    {
+      "id": "negative_duration_invalid",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 0,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "zero_duration_invalid",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 360,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "bad_next_sunrise",
+      "level": "window",
+      "target": "WINDOW-004",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1000,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "zero_denominator",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": {
+          "numerator": "1",
+          "denominator": "0"
+        },
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "float_even_integral_invalid",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360.0,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "large_integer_transport_invalid",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 9007199254740992,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "modern_window_flag_off",
+      "level": "window",
+      "target": "WINDOW-001",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1800,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "NOT_SELECTED",
+      "flag_overrides": {
+        "enable_modern_secondary_windows": false
+      }
+    },
+    {
+      "id": "full_vivah_not_global_allow",
+      "level": "activity",
+      "target": "vivah",
+      "facts": {
+        "tithi.ordinal": 3,
+        "tithi.is_amavasya": false
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "unknown_activity",
+      "level": "activity",
+      "target": "",
+      "facts": {},
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "candidates_no_invented_ranking",
+      "level": "candidates",
+      "target": "CANDIDATES",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/values/preferred_candidate": null
+      }
+    },
+    {
+      "id": "abhijit_start_source_unknown",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.unit": "minute",
+        "time.instant": 696
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "abhijit_end_source_unknown",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.unit": "minute",
+        "time.instant": 744
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "abhijit_barely_inside_exact",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.unit": "minute",
+        "time.instant": {
+          "numerator": "696000001",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/active_labels": [
+          "Abhijit_muhurta_not_star"
+        ]
+      }
+    },
+    {
+      "id": "abhijit_barely_outside_exact",
+      "level": "window",
+      "target": "WINDOW-007",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.unit": "minute",
+        "time.instant": {
+          "numerator": "695999999",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "COMPUTED",
+      "expected_values": {
+        "computed_value/values/active_labels": []
+      }
+    },
+    {
+      "id": "positive_representation_no_complement",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-009",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.representation": "other"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "chhathi_day7_not_full_activity_allow",
+      "level": "activity",
+      "target": "chhathi_shashthi_puja",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "zero_night_length_rejected",
+      "level": "window",
+      "target": "WINDOW-006",
+      "facts": {
+        "time.sunrise": 360,
+        "time.sunset": 1080,
+        "time.next_sunrise": 1080,
+        "time.unit": "minute",
+        "vara": "Sunday"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "ordinary_not_permission",
+      "level": "rule",
+      "target": "VIVAH-012-C02",
+      "facts": {
+        "vara": "Sunday"
+      },
+      "expected_status": "ORDINARY",
+      "expected_values": {
+        "computed_value/terminal_path": "T12_ORDINARY_MATCH"
+      }
+    },
+    {
+      "id": "disfavour_not_forbid",
+      "level": "rule",
+      "target": "VIVAH-022",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED",
+      "expected_values": {
+        "computed_value/terminal_path": "T13_DISFAVOUR_MATCH"
+      }
+    },
+    {
+      "id": "exemption_declared_not_global_cancel",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-007",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "EXEMPTION_DECLARED",
+      "expected_values": {
+        "computed_value/terminal_path": "T14_EXEMPTION_DECLARED"
+      }
+    },
+    {
+      "id": "partial_clause_keeps_known_forbid",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-009",
+      "facts": {
+        "vara": "Sunday"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/terminal_path": "T17_PARTIAL_RECORD",
+        "computed_value/known_forbid": true
+      }
+    },
+    {
+      "id": "profile_local_forbid_not_full_activity",
+      "level": "profile",
+      "target": "PROFILE.VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID",
+      "expected_values": {
+        "computed_value/terminal_path": "T21_PROFILE_LOCAL_FORBID"
+      }
+    },
+    {
+      "id": "profile_missing_fact_unknown",
+      "level": "profile",
+      "target": "PROFILE.VIVAH-002",
+      "facts": {},
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/terminal_path": "T23_PROFILE_LOCAL_UNKNOWN"
+      }
+    },
+    {
+      "id": "no_edge_modes_identical",
+      "level": "modes",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 7,
+        "custom.selected_relative_day": 7
+      },
+      "expected_status": "UNCHANGED",
+      "expected_values": {
+        "computed_value/terminal_path": "T30_MODES_IDENTICAL"
+      }
+    },
+    {
+      "id": "pregnancy_at_six",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": 6
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_barely_above_six",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": {
+          "numerator": "6000001",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": true
+      }
+    },
+    {
+      "id": "pregnancy_barely_below_six",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": {
+          "numerator": "5999999",
+          "denominator": "1000000"
+        }
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_zero_elapsed",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": 0
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_negative_elapsed",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": -1
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_malformed_elapsed",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": "6"
+      },
+      "expected_status": "INVALID_INPUT",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_null_elapsed",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": null
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": false
+      }
+    },
+    {
+      "id": "pregnancy_absent",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry"
+      },
+      "expected_status": "UNKNOWN",
+      "require_diagnostics": true
+    },
+    {
+      "id": "travel_trigger_None",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": null
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "travel_trigger_False",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "travel_trigger_True",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": true
+      },
+      "expected_status": "CANCELLED"
+    },
+    {
+      "id": "travel_trigger_absent",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/pending_edge_ids": [
+          "EX-RAMAN-SHORT-TRAVEL-PANCHAKA"
+        ]
+      }
+    },
+    {
+      "id": "newentry_trigger_null",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": null
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "old_parent_now_excluded",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003",
+      "facts": {},
+      "expected_status": "NOT_SELECTED"
+    },
+    {
+      "id": "new_sagai_parent_excluded",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-001",
+      "facts": {},
+      "expected_status": "NOT_SELECTED"
+    },
+    {
+      "id": "sagai_excluded_month",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-003",
+      "facts": {
+        "scope.stage": "kanya_samvarana",
+        "masa.name": "Chaitra"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "sagai_other_month_not_full_permission",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-003",
+      "facts": {
+        "scope.stage": "kanya_samvarana",
+        "masa.name": "Magha"
+      },
+      "expected_status": "PASS"
+    },
+    {
+      "id": "sagai_no_modern_stage_inference",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-003",
+      "facts": {
+        "scope.stage": "modern_engagement",
+        "masa.name": "Chaitra"
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "edition_day_5",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-013",
+      "facts": {
+        "scope.stage": "jivanti_fifth_day",
+        "birth.relative_day": 5
+      },
+      "expected_status": "SATISFIED",
+      "expected_values": {
+        "reason/0/sources/0/source_witness_id": "ganapati_1910_typed_claimed",
+        "reason/0/sources/0/independently_primary_verified": false
+      }
+    },
+    {
+      "id": "edition_day_6",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-015",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "SATISFIED",
+      "expected_values": {
+        "reason/0/sources/0/source_witness_id": "ganapati_1910_typed_claimed",
+        "reason/0/sources/0/independently_primary_verified": false
+      }
+    },
+    {
+      "id": "fifth_day_not_sixth_stage",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-013",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 5
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "new_chhathi_vigil_scope",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-016",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.songs_performed": true,
+        "ritual.vigil_performed": true
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "new_chhathi_vigil_missing",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-016",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.songs_performed": true
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "scan1885_not_typed1910",
+      "level": "rule",
+      "target": "VIVAH-026",
+      "facts": {
+        "nakshatra.name": "Pushya"
+      },
+      "expected_status": "FORBID",
+      "expected_values": {
+        "reason/0/sources/0/source_witness_id": "ganapati_1885_scan"
+      }
+    },
+    {
+      "id": "ganapati_movable_and_both",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-022",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "lagna.category": "movable",
+        "navamsha.category": "movable"
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "ganapati_not_unconditional_movable_ban",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-022",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "lagna.category": "movable",
+        "navamsha.category": "fixed"
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/values/predicate_truth": false
+      }
+    },
+    {
+      "id": "roofless_explicit_forbid",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-027",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "house.roof_present": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "roof_present_not_full_allow",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-027",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "house.roof_present": true
+      },
+      "expected_status": "PASS"
+    },
+    {
+      "id": "old_emergency_exemption_not_cancellation",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-003",
+      "facts": {
+        "scope.stage": "old_or_emergency_entry"
+      },
+      "expected_status": "EXEMPTION_DECLARED",
+      "expected_values": {
+        "computed_value/applied_edge_ids": []
+      }
+    },
+    {
+      "id": "old_entry_not_new_stage",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-001",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Kartika"
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "sapurva_return_subset_not_new",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_AFTER_TRAVEL-003",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "nakshatra.name": "Revati"
+      },
+      "expected_status": "NOT_APPLICABLE"
+    },
+    {
+      "id": "some_authority_month_permission",
+      "level": "rule",
+      "target": "VIVAH-010-P3C02",
+      "facts": {
+        "source.authority_branch": "Raman_some_Pausha_authorities",
+        "masa.name": "Pausha",
+        "sun.sign": "Capricorn"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "some_authority_missing_binding",
+      "level": "rule",
+      "target": "VIVAH-010-P3C02",
+      "facts": {
+        "masa.name": "Pausha",
+        "sun.sign": "Capricorn"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "some_authority_wrong_sign_not_forbid",
+      "level": "rule",
+      "target": "VIVAH-010-P3C02",
+      "facts": {
+        "source.authority_branch": "Raman_some_Pausha_authorities",
+        "masa.name": "Pausha",
+        "sun.sign": "Aries"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "narada_named_window_recommendation",
+      "level": "rule",
+      "target": "VIVAH-032",
+      "facts": {
+        "named_window.source_profile": "Narada1906_29_144",
+        "abhijit.active": true
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "narada_window_binding_missing",
+      "level": "rule",
+      "target": "VIVAH-032",
+      "facts": {
+        "abhijit.active": true
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "select_narada_does_not_cancel_drik",
+      "level": "rule",
+      "target": "VIVAH-014",
+      "facts": {
+        "abhijit.active": true
+      },
+      "expected_status": "NOT_SELECTED",
+      "selection_overrides": {
+        "P3-C01": "A"
+      }
+    },
+    {
+      "id": "select_drik_masks_narada",
+      "level": "rule",
+      "target": "VIVAH-032",
+      "facts": {
+        "named_window.source_profile": "Narada1906_29_144",
+        "abhijit.active": true
+      },
+      "expected_status": "NOT_SELECTED",
+      "selection_overrides": {
+        "P3-C01": "B"
+      }
+    },
+    {
+      "id": "disputed_root_tika_A",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-039",
+      "facts": {
+        "scope.stage": "simanta",
+        "vara": "Tuesday"
+      },
+      "expected_status": "UNKNOWN",
+      "selection_overrides": {
+        "P3-C02": "A"
+      }
+    },
+    {
+      "id": "disputed_root_tika_B",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-040",
+      "facts": {
+        "scope.stage": "simanta",
+        "vara": "Tuesday"
+      },
+      "expected_status": "UNKNOWN",
+      "selection_overrides": {
+        "P3-C02": "B"
+      }
+    },
+    {
+      "id": "conflicts_preserved_not_global_allow",
+      "level": "activity",
+      "target": "vivah",
+      "facts": {
+        "named_window.source_profile": "Narada1906_29_144",
+        "abhijit.active": true
+      },
+      "expected_status": "UNKNOWN",
+      "expected_values": {
+        "computed_value/known_forbid": true
+      }
+    },
+    {
+      "id": "window018_gate_0",
+      "level": "window",
+      "target": "WINDOW-018",
+      "facts": {
+        "star.start": 0,
+        "star.end": 60,
+        "nakshatra.name": "Ashvini",
+        "time.unit": "minute"
+      },
+      "expected_status": "UNKNOWN",
+      "flag_overrides": {}
+    },
+    {
+      "id": "window018_gate_3",
+      "level": "window",
+      "target": "WINDOW-018",
+      "facts": {
+        "star.start": 0,
+        "star.end": 60,
+        "nakshatra.name": "Ashvini",
+        "time.unit": "minute"
+      },
+      "expected_status": "UNKNOWN",
+      "flag_overrides": {
+        "enable_inferred_durmuhurta_indices": true,
+        "use_engineering_half_open_endpoints": true,
+        "enable_modern_secondary_windows": true
+      }
+    },
+    {
+      "id": "empty_new_stage",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-027",
+      "facts": {
+        "scope.stage": "",
+        "house.roof_present": false
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "new_boolean_malformed",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-027",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "house.roof_present": "false"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C01",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-001-P3C01",
+      "facts": {
+        "scope.stage": "kanya_varana",
+        "nakshatra.name": "UttaraAshadha"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-001-P3C02",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-001-P3C02",
+      "facts": {
+        "scope.stage": "vara_varana",
+        "nakshatra.name": "Krittika"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_SAGAI_VAGDANA-003",
+      "level": "rule",
+      "target": "SAGAI_VAGDANA-003",
+      "facts": {
+        "scope.stage": "kanya_samvarana",
+        "masa.name": "Chaitra"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-002",
+      "level": "rule",
+      "target": "VIVAH-002",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-007",
+      "level": "rule",
+      "target": "VIVAH-007",
+      "facts": {
+        "vara": "Wednesday",
+        "abhijit.active": true
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-013",
+      "level": "rule",
+      "target": "VIVAH-013",
+      "facts": {
+        "yoga.namespace": "Raman_printed_marriage_yoga_list",
+        "yoga.name": "Vyatipata"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-014",
+      "level": "rule",
+      "target": "VIVAH-014",
+      "facts": {
+        "abhijit.active": true
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-011-C01",
+      "level": "rule",
+      "target": "VIVAH-011-C01",
+      "facts": {
+        "paksha": "Krishna",
+        "tithi.ordinal": 11
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-011-C02",
+      "level": "rule",
+      "target": "VIVAH-011-C02",
+      "facts": {
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-011-C03",
+      "level": "rule",
+      "target": "VIVAH-011-C03",
+      "facts": {
+        "tithi.ordinal": 8
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-011-C04",
+      "level": "rule",
+      "target": "VIVAH-011-C04",
+      "facts": {
+        "paksha": "Shukla",
+        "tithi.ordinal": 2
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_VIVAH-012-C01",
+      "level": "rule",
+      "target": "VIVAH-012-C01",
+      "facts": {
+        "vara": "Monday"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_VIVAH-012-C02",
+      "level": "rule",
+      "target": "VIVAH-012-C02",
+      "facts": {
+        "vara": "Sunday"
+      },
+      "expected_status": "ORDINARY"
+    },
+    {
+      "id": "model_witness_VIVAH-012-C03",
+      "level": "rule",
+      "target": "VIVAH-012-C03",
+      "facts": {
+        "vara": "Tuesday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-016",
+      "level": "rule",
+      "target": "VIVAH-016",
+      "facts": {
+        "ayana": "Uttarayana"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_VIVAH-017",
+      "level": "rule",
+      "target": "VIVAH-017",
+      "facts": {
+        "paksha": "Shukla"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_VIVAH-022",
+      "level": "rule",
+      "target": "VIVAH-022",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_VIVAH-023",
+      "level": "rule",
+      "target": "VIVAH-023",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 8
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-024",
+      "level": "rule",
+      "target": "VIVAH-024",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 1
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-025",
+      "level": "rule",
+      "target": "VIVAH-025",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_VIVAH-001-P3C01",
+      "level": "rule",
+      "target": "VIVAH-001-P3C01",
+      "facts": {
+        "nakshatra.name": "Mrigashira"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C02",
+      "level": "rule",
+      "target": "VIVAH-010-P3C02",
+      "facts": {
+        "source.authority_branch": "Raman_some_Pausha_authorities",
+        "masa.name": "Pausha",
+        "sun.sign": "Capricorn"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_VIVAH-010-P3C03",
+      "level": "rule",
+      "target": "VIVAH-010-P3C03",
+      "facts": {
+        "source.authority_branch": "Raman_some_Chaitra_authorities",
+        "masa.name": "Chaitra",
+        "sun.sign": "Aries"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_VIVAH-026",
+      "level": "rule",
+      "target": "VIVAH-026",
+      "facts": {
+        "nakshatra.name": "Pushya"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-029",
+      "level": "rule",
+      "target": "VIVAH-029",
+      "facts": {
+        "source.authority_branch": "Nirnayasindhu_quoted_Raibhya",
+        "ayana": "Uttarayana"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_VIVAH-030",
+      "level": "rule",
+      "target": "VIVAH-030",
+      "facts": {
+        "source.authority_branch": "Nirnayasindhu_quoted_Mandavya_disciples",
+        "ritu": "Vasanta"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_VIVAH-032",
+      "level": "rule",
+      "target": "VIVAH-032",
+      "facts": {
+        "named_window.source_profile": "Narada1906_29_144",
+        "abhijit.active": true
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_VIVAH-035",
+      "level": "rule",
+      "target": "VIVAH-035",
+      "facts": {
+        "nakshatra.name": "Revati"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-002",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-002",
+      "facts": {
+        "scope.stage": "simanta",
+        "vara": "Thursday"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-003",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-003",
+      "facts": {
+        "scope.stage": "simanta",
+        "nakshatra.name": "Mrigashira"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-004",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-004",
+      "facts": {
+        "scope.stage": "simanta",
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-009",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-009",
+      "facts": {
+        "vara": "Sunday"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C01",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-007-C01",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "pregnancy.month_ordinal": 5
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-007-C02",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-007-C02",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-013",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-013",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-014",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-014",
+      "facts": {
+        "paksha": "Shukla"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-017",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-017",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-018",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-018",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-019",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-019",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "pregnancy.month_ordinal": 7
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-021",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-021",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "ritual.pumsavana_previously_performed": true,
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-022",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-022",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-023",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-023",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-024",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-024",
+      "facts": {
+        "vara": "Tuesday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-025",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-025",
+      "facts": {
+        "vara": "Sunday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-026",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-026",
+      "facts": {
+        "vara": "Saturday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-027",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-027",
+      "facts": {
+        "paksha": "Shukla"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-001-P3C01",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-001-P3C01",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C01",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-010-P3C01",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-010-P3C03",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-010-P3C03",
+      "facts": {
+        "scope.stage": "simanta_postpartum_missed",
+        "rite.omitted_before_birth": true,
+        "ritual.holding_son": true
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-028",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-028",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.is_first": true,
+        "pregnancy.month_ordinal": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-030",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-030",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-031",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-031",
+      "facts": {
+        "scope.stage": "simanta",
+        "tradition.documented_custom": "Gujarati_Vishwakosh",
+        "pregnancy.month_ordinal": 6
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-035",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-035",
+      "facts": {
+        "scope.stage": "simanta",
+        "pregnancy.month_ordinal": 4
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-046",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-046",
+      "facts": {
+        "scope.stage": "simanta",
+        "nakshatra.name": "Punarvasu"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_SIMANTONNAYANA-047",
+      "level": "rule",
+      "target": "SIMANTONNAYANA-047",
+      "facts": {
+        "scope.stage": "simanta",
+        "nakshatra.name": "Dhanishtha"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-001",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-001",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-002",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-002",
+      "facts": {
+        "scope.stage": "shashthi_day21_observance",
+        "birth.relative_day": 21
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-003",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-003",
+      "facts": {
+        "scope.stage": "monthly_shashthi_not_neonatal",
+        "paksha": "Shukla",
+        "tithi.ordinal": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-004",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-004",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-005",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-005",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6,
+        "custom.selected_relative_day": 6
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-007",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-007",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "EXEMPTION_DECLARED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-008",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-008",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.location": "lying_in_room"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-009",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-009",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.representation": "salagrama"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-013",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-013",
+      "facts": {
+        "scope.stage": "jivanti_fifth_day",
+        "birth.relative_day": 5
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-014",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-014",
+      "facts": {
+        "scope.stage": "jivanti_fifth_day",
+        "ritual.named_period": "night"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-015",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-015",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-016",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-016",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "ritual.songs_performed": true,
+        "ritual.vigil_performed": true
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_CHHATHI_SHASHTHI_PUJA-017",
+      "level": "rule",
+      "target": "CHHATHI_SHASHTHI_PUJA-017",
+      "facts": {
+        "scope.stage": "neonatal_shashthi",
+        "birth.relative_day": 6
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-009",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-009",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "wife.pregnancy_months_elapsed": 7
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C01",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C01",
+      "facts": {
+        "lagna.category": "fixed"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C02",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C02",
+      "facts": {
+        "lagna.category": "dual"
+      },
+      "expected_status": "ORDINARY"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-007-C03",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-007-C03",
+      "facts": {
+        "lagna.category": "movable",
+        "navamsha.sign": "Aries"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C01",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-001-P3C01",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Jyeshtha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-001-P3C02",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-001-P3C02",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "ayana": "Uttarayana"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C02",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003-P3C02",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C03",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003-P3C03",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "vara": "Sunday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C04",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003-P3C04",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "tithi.ordinal": 4
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C05",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003-P3C05",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "lagna.category": "movable"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-003-P3C06",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-003-P3C06",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Chaitra"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-005-P3C01",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-005-P3C01",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "nakshatra.name": "Pushya"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-006-P3C01",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-006-P3C01",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "vara": "Wednesday"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-008-P3C02",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-008-P3C02",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "source.calendar_profile": "Drik2026_published_notes",
+        "masa.is_adhika": true
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-011",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-011",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "nakshatra.name": "UttaraPhalguni"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-012",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-012",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "scope.actor": "king",
+        "ayana": "Uttarayana"
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-013",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-013",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "scope.actor": "king",
+        "ritual.vastu_worship_completed": true
+      },
+      "expected_status": "SATISFIED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-014",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-014",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Magha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-015",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-015",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Shravana"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-016",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-016",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "nakshatra.name": "Anuradha"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-017",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-017",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "vara": "Wednesday"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-019",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-019",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "masa.name": "Chaitra"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-020",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-020",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "vara": "Tuesday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-021",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-021",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "tithi.is_amavasya": true
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-022",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-022",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "lagna.category": "movable",
+        "navamsha.category": "movable"
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-027",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-027",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "house.roof_present": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-028",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-028",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "house.doors_present": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-029",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-029",
+      "facts": {
+        "scope.stage": "new_house_entry",
+        "ritual.vastu_worship_completed": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-030",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-030",
+      "facts": {
+        "scope.stage": "griha_pravesha_subtype_unspecified",
+        "nakshatra.name": "Anuradha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-031",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-031",
+      "facts": {
+        "scope.stage": "griha_pravesha_subtype_unspecified",
+        "nakshatra.name": "Dhanishtha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_NEW-032",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_NEW-032",
+      "facts": {
+        "scope.stage": "griha_pravesha_subtype_unspecified",
+        "nakshatra.name": "Revati"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-001",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-001",
+      "facts": {
+        "scope.stage": "old_or_emergency_entry",
+        "masa.name": "Margashirsha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-002",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-002",
+      "facts": {
+        "scope.stage": "old_or_emergency_entry",
+        "nakshatra.name": "Shatabhisha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-003",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-003",
+      "facts": {
+        "scope.stage": "old_or_emergency_entry"
+      },
+      "expected_status": "EXEMPTION_DECLARED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-004",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-004",
+      "facts": {
+        "scope.stage": "rebuilt_old_house",
+        "masa.name": "Magha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-005",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-005",
+      "facts": {
+        "scope.stage": "rebuilt_old_house",
+        "entry.is_urgent": true
+      },
+      "expected_status": "EXEMPTION_DECLARED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_OLD-006",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_OLD-006",
+      "facts": {
+        "scope.stage": "rebuilt_old_house",
+        "nakshatra.name": "Dhanishtha"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+      "facts": {
+        "scope.actor": "king",
+        "travel.is_same_day_return": true
+      },
+      "expected_status": "EXEMPTION_DECLARED"
+    },
+    {
+      "id": "model_witness_GRIHA_PRAVESH_AFTER_TRAVEL-003",
+      "level": "rule",
+      "target": "GRIHA_PRAVESH_AFTER_TRAVEL-003",
+      "facts": {
+        "scope.stage": "sapurva_return_entry",
+        "nakshatra.name": "Chitra"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_CONTRACTS-002",
+      "level": "rule",
+      "target": "CONTRACTS-002",
+      "facts": {
+        "scope.stage": "written_agreement_finalization",
+        "hora.planet": "Mercury"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_CONTRACTS-003",
+      "level": "rule",
+      "target": "CONTRACTS-003",
+      "facts": {
+        "scope.stage": "sandhana_friendship_alliance",
+        "nakshatra.name": "Pushya"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_CONTRACTS-004",
+      "level": "rule",
+      "target": "CONTRACTS-004",
+      "facts": {
+        "scope.stage": "sandhana_friendship_alliance",
+        "tithi.ordinal": 8
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_CONTRACTS-005",
+      "level": "rule",
+      "target": "CONTRACTS-005",
+      "facts": {
+        "scope.stage": "sandhana_friendship_alliance",
+        "karana.name": "Taitila"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_CONTRACTS-008",
+      "level": "rule",
+      "target": "CONTRACTS-008",
+      "facts": {
+        "scope.stage": "generic_purchase",
+        "nakshatra.name": "Revati"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_CONTRACTS-011",
+      "level": "rule",
+      "target": "CONTRACTS-011",
+      "facts": {
+        "scope.stage": "selling_for_profit",
+        "vara": "Monday"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_TRAVEL-001",
+      "level": "rule",
+      "target": "TRAVEL-001",
+      "facts": {
+        "nakshatra.name": "Ashvini"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_TRAVEL-002",
+      "level": "rule",
+      "target": "TRAVEL-002",
+      "facts": {
+        "tithi.ordinal": 6
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C01",
+      "level": "rule",
+      "target": "TRAVEL-003-C01",
+      "facts": {
+        "travel.direction": "east",
+        "vara": "Monday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C02",
+      "level": "rule",
+      "target": "TRAVEL-003-C02",
+      "facts": {
+        "travel.direction": "south",
+        "vara": "Thursday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C03",
+      "level": "rule",
+      "target": "TRAVEL-003-C03",
+      "facts": {
+        "travel.direction": "west",
+        "vara": "Sunday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-003-C04",
+      "level": "rule",
+      "target": "TRAVEL-003-C04",
+      "facts": {
+        "travel.direction": "north",
+        "vara": "Tuesday"
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-011",
+      "level": "rule",
+      "target": "TRAVEL-011",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_TRAVEL-012",
+      "level": "rule",
+      "target": "TRAVEL-012",
+      "facts": {
+        "panchaka.namespace": "Raman_arithmetic_mod9",
+        "panchaka.remainder": 6,
+        "travel.kind": "ordinary_short_journey",
+        "tara_bala.favourable": false
+      },
+      "expected_status": "FORBID"
+    },
+    {
+      "id": "model_witness_TRAVEL-013",
+      "level": "rule",
+      "target": "TRAVEL-013",
+      "facts": {
+        "nakshatra.is_natal": true
+      },
+      "expected_status": "DISFAVOURED"
+    },
+    {
+      "id": "model_witness_TRAVEL-004-P3C01",
+      "level": "rule",
+      "target": "TRAVEL-004-P3C01",
+      "facts": {
+        "nakshatra.name": "Anuradha"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C01",
+      "level": "rule",
+      "target": "TRAVEL-005-P3C01",
+      "facts": {
+        "travel.named_departure_period": "dawn",
+        "travel.direction": "east"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C02",
+      "level": "rule",
+      "target": "TRAVEL-005-P3C02",
+      "facts": {
+        "travel.named_departure_period": "godhuli",
+        "travel.direction": "west"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C03",
+      "level": "rule",
+      "target": "TRAVEL-005-P3C03",
+      "facts": {
+        "travel.named_departure_period": "midnight",
+        "travel.direction": "north"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-005-P3C04",
+      "level": "rule",
+      "target": "TRAVEL-005-P3C04",
+      "facts": {
+        "travel.named_departure_period": "abhijit",
+        "travel.direction": "south"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C02",
+      "level": "rule",
+      "target": "TRAVEL-008-P3C02",
+      "facts": {
+        "travel.kind": "ordinary_civil",
+        "yogini.relative_side": "front"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-008-P3C03",
+      "level": "rule",
+      "target": "TRAVEL-008-P3C03",
+      "facts": {
+        "travel.kind": "enemy_conquest",
+        "yogini.relative_side": "right"
+      },
+      "expected_status": "UNKNOWN"
+    },
+    {
+      "id": "model_witness_TRAVEL-015",
+      "level": "rule",
+      "target": "TRAVEL-015",
+      "facts": {
+        "nakshatra.name": "Hasta"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_TRAVEL-016",
+      "level": "rule",
+      "target": "TRAVEL-016",
+      "facts": {
+        "nakshatra.name": "Punarvasu"
+      },
+      "expected_status": "RECOMMENDED"
+    },
+    {
+      "id": "model_witness_TRAVEL-017",
+      "level": "rule",
+      "target": "TRAVEL-017",
+      "facts": {
+        "nakshatra.name": "Revati"
+      },
+      "expected_status": "ALLOW"
+    },
+    {
+      "id": "malformed_gt_threshold_0",
+      "level": "malformed_predicate",
+      "target": "GT_SCHEMA",
+      "facts": {},
+      "predicate": {
+        "op": "GT",
+        "field": "wife.pregnancy_months_elapsed",
+        "threshold": null
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "malformed_gt_threshold_1",
+      "level": "malformed_predicate",
+      "target": "GT_SCHEMA",
+      "facts": {},
+      "predicate": {
+        "op": "GT",
+        "field": "wife.pregnancy_months_elapsed",
+        "threshold": true
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "malformed_gt_threshold_2",
+      "level": "malformed_predicate",
+      "target": "GT_SCHEMA",
+      "facts": {},
+      "predicate": {
+        "op": "GT",
+        "field": "wife.pregnancy_months_elapsed",
+        "threshold": "6"
+      },
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "malformed_config_0",
+      "level": "config_rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "raw_config": {},
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "malformed_config_1",
+      "level": "config_rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "raw_config": [],
+      "expected_status": "INVALID_INPUT"
+    },
+    {
+      "id": "malformed_config_2",
+      "level": "config_rule",
+      "target": "VIVAH-002",
+      "facts": {},
+      "raw_config": {
+        "tradition_selection": []
+      },
+      "expected_status": "INVALID_INPUT"
+    }
+  ]
+}

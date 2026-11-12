@@ -2,11 +2,11 @@
 
 Civil/mercantile, royal military, pilgrimage, return and same-day travel must remain separate. Chandra-vasa is not a synonym of chandra-bala.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass5.json + application_scope_pass6.json, precedence_pass5.json + precedence_pass6.json, blocker_resolution_pass6.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### TRAVEL-001
@@ -4889,6 +4889,380 @@ See application_scope_pass5.json + application_scope_pass6.json, precedence_pass
 ```
 
 
+### TRAVEL-095
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Facing Venus/Mercury is not harmful: within one's own village, one city, own house, a four-faced/four-hall house, marriages, bride's entry, royal fear, famine, pilgrimage, on the master's order, and for Bhrigu, Vasishtha, Atri, Angiras, Kashyapa, Bharadvaja and Vatsa gotras.
+
+- Citation: Muhurta Martanda (Narayana) 7.12 (p.216, n233)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “हितकरं यानं सितज्ञोन्मुखम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Facing Venus/Mercury is not harmful: within one's own village, one city, own house, a four-faced/four-hall house, marriages, bride's entry, royal fear, famine, pilgrimage, on the master's order, and for Bhrigu, Vasishtha, Atri, Angiras, Kashyapa, Bharadvaja and Vatsa gotras.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-096
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] When the Moon is in Revati (pūṣabha)–Aries portion Venus is "blind" and travel facing Venus is good (Garga, quoted: from Revati to the first quarter of Krittika).
+
+- Citation: Muhurta Martanda (Narayana) 7.13 (p.218, n235)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “चंद्रे पूषभमेषगे सति सितोऽन्धःस्यात्तदा संमुखं यानं सत्”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "When the Moon is in Revati (pūṣabha)–Aries portion Venus is \"blind\" and travel facing Venus is good (Garga, quoted: from Revati to the first quarter of Krittika).",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-097
+
+- Factor/status/class: `apavada` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] In necessity, travel west/east by reversing Venus (go west when Venus is in the east half, and vice versa) — urgent-travel branch.
+
+- Citation: Muhurta Martanda (Narayana) 7.13 (p.218, n235)
+
+- Edition: archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17
+
+- URL: https://archive.org/details/muhurta-martanda_202112
+
+- [TRANSCRIBED] “परपूर्वयोःसितविपर्यासात्सदाऽऽवश्यके”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-25f02ff20ad8",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "In necessity, travel west/east by reversing Venus (go west when Venus is in the east half, and vice versa) — urgent-travel branch.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-098
+
+- Factor/status/class: `karana` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary: among karanas vishti is avoided for travel, gara and vanija middling; quote: karanas other than gara, vanija, vishti are desirable for the traveller.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “गरवणिजविष्टिपरिवर्जितानि करणानि यातुरिष्टानि”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Commentary: among karanas vishti is avoided for travel, gara and vanija middling; quote: karanas other than gara, vanija, vishti are desirable for the traveller.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-099
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Guru (quoted): vishti (bhadra) arriving in regular order is always to be avoided; vishti arriving out of order is auspicious everywhere.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “विष्टिस्तु सर्वदा वर्ज्या क्रमेणैवागता तु या”
+
+- quoted_authority: Guru
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Guru (quoted): vishti (bhadra) arriving in regular order is always to be avoided; vishti arriving out of order is auspicious everywhere.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-100
+
+- Factor/status/class: `chandra_vasa` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Narapati (quoted): the direction in which the Moon stands by sign is the rashi-chandra; a Moon on the left or in front gives victory at the start of travel.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.75, n92)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “वामसम्मुखगश्चन्द्रो यात्रादौ विजयप्रदः”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Narapati (quoted): the direction in which the Moon stands by sign is the rashi-chandra; a Moon on the left or in front gives victory at the start of travel.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-101
+
+- Factor/status/class: `gulika` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Root (as printed): do not travel toward the direction where gulika, Saturn (arkaja) and vishti stand; behind they are auspicious. Commentary: gulika = kala, the half-prahara portion ruled by Saturn moving round the directions. TEXT-TIED to travel (direction rule); retained under the user's Nov-12 decision; not the modern clock-table "gulika kaal".
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III (p.75, n92)
+
+- Edition: DLI scan 2015.485553, vol. III (ch.11-15), IA date 1926, with Muhurtadipika; series/editor not read from title page
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “यस्यां दिशि स्थिता नित्या गुळिकार्कजविष्टयः । न तां प्रति दिशं यायात् पृष्ठगास्ते शुभप्रदाः”
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Root (as printed): do not travel toward the direction where gulika, Saturn (arkaja) and vishti stand; behind they are auspicious. Commentary: gulika = kala, the half-prahara portion ruled by Saturn moving round the directions. TEXT-TIED to travel (direction rule); retained under the user's Nov-12 decision; not the modern clock-table \"gulika kaal\".",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-102
+
+- Factor/status/class: `gulika` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Commentary (quoting Sangramavijaya): where Saturn's son stands is the "kala" called gulika, ruling a half-prahara, counted round the directions.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.76, n93)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “यत्रास्ते सूर्यसुतः तत्रासौ कालसंज्ञितो गुळिकः”
+
+- quoted_authority: Sangramavijaya
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Commentary (quoting Sangramavijaya): where Saturn's son stands is the \"kala\" called gulika, ruling a half-prahara, counted round the directions.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
+### TRAVEL-103
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
+
+- Revision/change: pass7 / new_evidence_pass7
+
+- [Interp.] Unnamed quote: vishti in front or on the left is to be avoided in travel and battle.
+
+- Citation: Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+
+- Edition: DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer
+
+- URL: https://archive.org/details/in.ernet.dli.2015.485553
+
+- [TRANSCRIBED] “सम्मुखी वामगा वर्ज्या यात्रायां समरे तथा”
+
+- commentary_layer: Muhurtadipika (Vishnusharman)
+
+- execution_status: research_only_scope_compilation_required
+
+- Scope contract (pass7):
+```json
+{
+  "source_profile_id": "WITNESS-e00e92ff6771",
+  "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
+  "predicate_as_indexed": "Unnamed quote: vishti in front or on the left is to be avoided in travel and battle.",
+  "source_activity_pair_support": "direct_activity",
+  "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
+  "pass7_review": "selected_source_passage_read_pass7",
+  "scope_complete": false,
+  "unknown_is_permission": false,
+  "calendar_endpoints": "UNSTATED unless independently cited",
+  "cross_source_precedence": "UNSTATED unless an explicit source-local P5/P6/P7 edge cites it; no inferred hierarchy",
+  "exception_relations": [],
+  "general_scope_only": false,
+  "narrative_only": false
+}
+```
+
+
 ## Unindexed factors
 
-kharmas, holashtak, pitru_paksha, chaturmas, bhadra, choghadiya, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, eclipses, age, calendar_recording, ritual_location; absence is not permission.
+kharmas, holashtak, pitru_paksha, chaturmas, choghadiya, rahu_kala, yamaganda, dur_muhurta, varjyam, dwi_tri_pushkara, eclipses, age, calendar_recording, ritual_location; absence is not permission.

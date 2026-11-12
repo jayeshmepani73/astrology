@@ -2,7 +2,7 @@
 
 Modern cars/bikes: use explicit modern compilation; classical animal mounting is an analogy only.
 
-Revision pass6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
 
 
 ### VEHICLE_PURCHASE-001

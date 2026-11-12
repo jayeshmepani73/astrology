@@ -1,0 +1,437 @@
+{
+  "revision": "pass5",
+  "edges": [
+    {
+      "id": "P5-EDGE-001",
+      "winner_record_ids": [
+        "VIVAH-079"
+      ],
+      "target_record_ids": [
+        "VIVAH-055",
+        "VIVAH-056",
+        "VIVAH-075",
+        "VIVAH-052",
+        "VIVAH-084",
+        "VIVAH-059",
+        "VIVAH-077",
+        "VIVAH-066",
+        "VIVAH-076",
+        "VIVAH-072",
+        "VIVAH-073"
+      ],
+      "guard": "Godhuli (cow-dust at day end) in VP",
+      "relation": "named_factor_check_waiver",
+      "citation_record_ids": [
+        "VIVAH-079"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Only VP-scoped nakshatra/tithi/karana/lagna/yoga considerations named in VP_83; other VP prohibitions (chaturmas, ayana, month) not named.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-002",
+      "winner_record_ids": [
+        "VIVAH-064"
+      ],
+      "target_record_ids": [
+        "VIVAH-063"
+      ],
+      "guard": "Jupiter or Venus in 5/4/10/1/9 at the marriage lagna",
+      "relation": "benefic_placement_cancellation",
+      "citation_record_ids": [
+        "VIVAH-064"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "VP-internal; targets inauspicious placements; blanket extension to other factor classes UNSTATED.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-003",
+      "winner_record_ids": [
+        "VIVAH-065"
+      ],
+      "target_record_ids": [
+        "VIVAH-058"
+      ],
+      "guard": "Moon in benefic navamsha aspected by strong adhimitra",
+      "relation": "moon_placement_exception",
+      "citation_record_ids": [
+        "VIVAH-065"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Moon placement only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-004",
+      "winner_record_ids": [
+        "VIVAH-068",
+        "VIVAH-080"
+      ],
+      "target_record_ids": [
+        "VIVAH-049",
+        "VIVAH-054",
+        "VIVAH-070"
+      ],
+      "guard": "Regional/family custom prevails (VP_72, VP_84)",
+      "relation": "custom_precedence_source_local",
+      "citation_record_ids": [
+        "VIVAH-068",
+        "VIVAH-080"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "VP states custom first, but does not itself supply the custom; no automatic regional default.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-005",
+      "winner_record_ids": [
+        "TRAVEL-033"
+      ],
+      "target_record_ids": [
+        "TRAVEL-032"
+      ],
+      "guard": "King crossing danda with pure direction and lagna",
+      "relation": "limited_exception_with_explicit_non_cancellation",
+      "citation_record_ids": [
+        "TRAVEL-033"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Danda only; shula remains excluded.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-006",
+      "winner_record_ids": [
+        "TRAVEL-038"
+      ],
+      "target_record_ids": [
+        "TRAVEL-029",
+        "TRAVEL-035"
+      ],
+      "guard": "Tithi good & star bad -> day travel; star good & tithi bad -> night travel (Bhrigu)",
+      "relation": "day_night_substitution",
+      "citation_record_ids": [
+        "TRAVEL-038"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "BY-local; does not cancel other factors.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-007",
+      "winner_record_ids": [
+        "TRAVEL-040"
+      ],
+      "target_record_ids": [
+        "TRAVEL-039"
+      ],
+      "guard": "Weekday lord in upachaya/anupachaya",
+      "relation": "weekday_result_inversion",
+      "citation_record_ids": [
+        "TRAVEL-040"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Weekday results only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-008",
+      "winner_record_ids": [
+        "TRAVEL-045"
+      ],
+      "target_record_ids": [
+        "TRAVEL-044"
+      ],
+      "guard": "Moon in friend/vashya/karaka sign",
+      "relation": "moon_strength_exception",
+      "citation_record_ids": [
+        "TRAVEL-045"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Moon-strength only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch1_vp_by"
+    },
+    {
+      "id": "P5-EDGE-009",
+      "winner_record_ids": [
+        "VIVAH-110"
+      ],
+      "target_record_ids": [],
+      "guard": "Marriage already performed in dark fortnight / inauspicious day / impure and the householder thinks it unprosperous (BGSS 2.12.1)",
+      "relation": "remedial_repeat_rite_not_permission",
+      "citation_record_ids": [
+        "VIVAH-110"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "BGSS-local; does not license dark-fortnight marriage; target = Baudhayana-school paksha prescriptions only.",
+      "unresolved_target_placeholders": [
+        "VIVAH:factor:paksha"
+      ],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch2_grhya"
+    },
+    {
+      "id": "P5-EDGE-010",
+      "winner_record_ids": [
+        "VIVAH-108"
+      ],
+      "target_record_ids": [
+        "VIVAH-107"
+      ],
+      "guard": "Bharadvaja alternative view (aparam vijnayate)",
+      "relation": "attributed_alternative_no_winner",
+      "citation_record_ids": [
+        "VIVAH-108"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Both retained; the sutra states no ranking.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch2_grhya"
+    },
+    {
+      "id": "P5-EDGE-011",
+      "winner_record_ids": [
+        "VIVAH-104"
+      ],
+      "target_record_ids": [
+        "VIVAH-103"
+      ],
+      "guard": "eke (some) exclude Shuci/Tapas/Tapasya",
+      "relation": "attributed_alternative_no_winner",
+      "citation_record_ids": [
+        "VIVAH-104"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Both retained.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch2_grhya"
+    },
+    {
+      "id": "P5-EDGE-012",
+      "winner_record_ids": [
+        "VIVAH-127"
+      ],
+      "target_record_ids": [
+        "VIVAH-126"
+      ],
+      "guard": "Pushya is excluded from marriage even though good in all other mangalas (NP 1.56.200–201)",
+      "relation": "activity_specific_exclusion",
+      "citation_record_ids": [
+        "VIVAH-127"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "NP-local; does not alter other sources' marriage star lists.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    },
+    {
+      "id": "P5-EDGE-013",
+      "winner_record_ids": [
+        "TRAVEL-066"
+      ],
+      "target_record_ids": [
+        "TRAVEL-065"
+      ],
+      "guard": "Five named gotras; or within one village, marriage, famine, royal conflict, Brahmin/king disturbance",
+      "relation": "limited_exception",
+      "citation_record_ids": [
+        "TRAVEL-066"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Pratishukra only; set-Venus (mudha) clause not stated as waived.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    },
+    {
+      "id": "P5-EDGE-014",
+      "winner_record_ids": [
+        "TRAVEL-069"
+      ],
+      "target_record_ids": [
+        "TRAVEL-058",
+        "TRAVEL-059",
+        "TRAVEL-080"
+      ],
+      "guard": "Abhijit kshana, direction not south",
+      "relation": "panchanga_purity_waiver_source_local",
+      "citation_record_ids": [
+        "TRAVEL-069"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "NP-local statement that Abhijit gives results even on a day lacking panchanga purity; South direction excluded; other doshas (lalata, shula, shukra) not stated as waived.",
+      "unresolved_target_placeholders": [
+        "TRAVEL:factor:karana",
+        "TRAVEL:factor:vara"
+      ],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    },
+    {
+      "id": "P5-EDGE-015",
+      "winner_record_ids": [
+        "TRAVEL-070"
+      ],
+      "target_record_ids": [
+        "TRAVEL-058"
+      ],
+      "guard": "Ashvina Shukla 10 (Vijaya)",
+      "relation": "named_day_exception",
+      "citation_record_ids": [
+        "TRAVEL-070"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "NP-local; scope over other factors UNSTATED.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    },
+    {
+      "id": "P5-EDGE-016",
+      "winner_record_ids": [
+        "TRAVEL-072"
+      ],
+      "target_record_ids": [
+        "TRAVEL-063",
+        "TRAVEL-076"
+      ],
+      "guard": "Manodaya (mental resolve) principal over omens",
+      "relation": "precedence_source_local",
+      "citation_record_ids": [
+        "TRAVEL-072"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Omens/nimitta only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    },
+    {
+      "id": "P5-EDGE-017",
+      "winner_record_ids": [
+        "VIVAH-141"
+      ],
+      "target_record_ids": [
+        "VIVAH-116",
+        "VIVAH-118",
+        "VIVAH-120",
+        "VIVAH-123",
+        "VIVAH-128",
+        "VIVAH-133"
+      ],
+      "guard": "Jupiter/Venus/Mercury in a kendra",
+      "relation": "dosha_cancellation_scope_unresolved",
+      "citation_record_ids": [
+        "VIVAH-141"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Scope of \"doṣa-nicaya\" (all vs minor doshas 478–481) UNRESOLVED; do not auto-apply.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev_batch3_narada_purana"
+    }
+  ],
+  "source_stated_precedence_statements": [
+    {
+      "record_id": "VIVAH-129",
+      "statement": "NP 1.56.429–432: strength order among panchanga limbs (NP-local)",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "VIVAH-130",
+      "statement": "NP 1.56.440: panchanga purity is a precondition of lagna",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "VIVAH-143",
+      "statement": "NP 1.56.490: accept a small fault with greater merit",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "TRAVEL-069",
+      "statement": "NP 1.56.650–651: Abhijit gives results without panchanga purity (not south)",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "TRAVEL-072",
+      "statement": "NP 1.56.676–677: manodaya principal over omens",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "VIVAH-068",
+      "statement": "Vivahapatala VP_72: first consider deshachara",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "VIVAH-080",
+      "statement": "Vivahapatala VP_84: family/country custom",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "TRAVEL-033",
+      "statement": "Brhadyatra 4.2: danda crossing allowed, shula NOT cancelled",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-030",
+      "statement": "Samskara Ganapati: door-deity worship called deshachara (no precedence ranking stated)",
+      "precedence_scope": "source_local_only"
+    }
+  ],
+  "pass4_edges": "unchanged in precedence_pass4.json",
+  "policy": "Edges/statements are source-local research readings, not automatic AST rules. No cross-source hierarchy. Placeholders that matched no same-source record are kept in unresolved_target_placeholders."
+}
