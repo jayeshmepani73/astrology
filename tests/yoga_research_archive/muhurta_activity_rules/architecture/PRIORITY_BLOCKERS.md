@@ -1,7357 +1,808 @@
-# Exact priority completion blockers — frozen pass3
+# PRIORITY_BLOCKERS
 
-{"active_records": 1050, "actual_factors": 47, "all_source_records": 1173, "atomic_active_records": 957, "non_atomic_active_records": 93, "non_priority_active_records": 827, "priority_active_records": 223, "priority_atomic_active_records": 200, "priority_complete_local_clause_classifiers": 106, "priority_full_classifiers": 0, "priority_fully_unresolved_records": 97, "priority_non_atomic_active_records": 23, "priority_partial_models": 20, "priority_source_bundles": 26, "source_bundles": 123}
+Every non-complete priority profile and the exact records/edges that block it. Codes: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE, UNDEFINED_CLASS_IN_SOURCE, UNDEFINED_EVALUATIVE_TERM, TEXT_READING_UNCERTAIN, CROSS_REFERENCE_UNRESOLVED, DO_NOT_IMPLEMENT, … (normalized_corpus.json blocker_code/detail).
 
-Research questions below are source-work tasks, not questions to J. A local predicate being executable does not certify an activity profile. All8 priority activity completeness certificates are NULL. There are 610 enumerated completion/implementation items; related items are not independent religious rules.
+## sagai_vagdana — 6 blocked profiles
 
-## sagai_vagdana
+Code counts: UNDEFINED_EVALUATIVE_TERM 13, UNDEFINED_CLASS_IN_SOURCE 4, TEXT_READING_UNCERTAIN 3, CROSS_REFERENCE_UNRESOLVED 2, DO_NOT_IMPLEMENT 1
 
-Raw 5; excluded bundles 1; active 4 = atomic 3 +other 1; complete local 1, partial 2, fully unresolved 1. Full ALLOW/FORBID blocked; certificate NONE.
+### sagai_vagdana::Baudhayana Grhyasutra::single::root (PARTIAL)
 
-### BLOCK.sagai_vagdana.FACTOR.tithi
+- SAGAI_VAGDANA-011 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — punya nakshatra; list not given in the sutra — Baudhayana Grhyasutra 1.1.14
 
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+### sagai_vagdana::Muhurta Chintamani::single::root (UNRESOLVED)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+- SAGAI_VAGDANA-002 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=vara — "auspicious day" with no weekday list — MC 6.11
+- SAGAI_VAGDANA-001-P3C01 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — "or marriage-appropriate stars" not enumerated in the clause — MC 6.10–11
+- SAGAI_VAGDANA-001-P3C02 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — dhruva stars: MC glossary binding exists (star_class_bindings_pass4) but the clause still pairs it with unresolved vara-varana mapping; kept PARTIAL as in pass3 — MC 6.10–11
 
-Citations: NONE SUPPLIED; absence is not allow.
+### sagai_vagdana::Muhurta Prakasha (Chaturthi Lal, with Bhashatika)::single::root (PARTIAL)
 
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+- SAGAI_VAGDANA-041 [NON_EXECUTABLE/DO_NOT_IMPLEMENT] factor=age — MP 5.146 historical child-age rule (safety_scope already set in pass5/6); do not implement. — Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.146, printed p.78 (inferred)
+- SAGAI_VAGDANA-042 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — masadya (commentator reading Interp.) and rikta not defined in-source — Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.148 with Bhashatika, printed p.79
+- SAGAI_VAGDANA-044 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tara_bala — Moon and tara strength — Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
+- SAGAI_VAGDANA-045 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=chandra_bala — Moon strength — Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.147, printed p.79
 
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
+### sagai_vagdana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (UNRESOLVED)
 
-### BLOCK.sagai_vagdana.FACTOR.paksha
+- SAGAI_VAGDANA-013 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tithi — panchanga purity, no list — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- SAGAI_VAGDANA-014 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=yoga — panchanga purity (yoga), no list — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- SAGAI_VAGDANA-015 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=karana — panchanga purity (karana), no list — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- SAGAI_VAGDANA-016 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=chandra_bala — Moon strength undefined — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- SAGAI_VAGDANA-017 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tara_bala — tara strength undefined — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
+- SAGAI_VAGDANA-018 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=lagna — vivahabhasyodaye reading Interp. — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.407
 
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+### sagai_vagdana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::single::root (PARTIAL)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+- SAGAI_VAGDANA-025 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — masadya and rikta not defined in the source — Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vivaha: Vagdanavidhi (Kasyapa Samhita quoted), printed p.529
+- SAGAI_VAGDANA-026 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tara_bala — Moon/tara strength — Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- SAGAI_VAGDANA-027 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=chandra_bala — Moon strength — Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Kasyapa quoted), printed p.529
+- SAGAI_VAGDANA-035 [PARTIAL/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — "or the marriage stars" alternative not enumerated; named list executable as ALLOW only — Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vagdanavidhi (Jyotirnibandha quoted), printed p.530
 
-Citations: NONE SUPPLIED; absence is not allow.
+### sagai_vagdana::Vidyamadhaviya (Vidyamadhava)::single::commentary (PARTIAL)
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+- SAGAI_VAGDANA-049 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=lagna — auspicious lagna — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- SAGAI_VAGDANA-050 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tithi — panchanga-shuddha — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- SAGAI_VAGDANA-051 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=tara_bala — Moon and tara strength — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- SAGAI_VAGDANA-052 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=nakshatra — sense of udaya not settled — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.173, n189)
+- SAGAI_VAGDANA-054 [PARTIAL/TEXT_READING_UNCERTAIN] factor=nakshatra — U.Bhadrapada decoding marked Interp. in record; model retained but not certifying — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.174, n190)
 
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+## simantonnayana — 22 blocked profiles
 
-### BLOCK.sagai_vagdana.FACTOR.vara
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 57, UNDEFINED_CLASS_IN_SOURCE 19, IN_SOURCE_EDGE_NOT_EXECUTABLE 5, UNDEFINED_EVALUATIVE_TERM 4, CROSS_REFERENCE_UNRESOLVED 2, PASS3_PARTIAL 2, TEXT_SEMANTICS_NOT_SELECTION 1, TEXT_READING_UNCERTAIN 1, IN_SOURCE_CROSS_REFERENCE 1, DO_NOT_IMPLEMENT 1
 
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+### simantonnayana::Agnivesya Grhyasutra::single::root (UNRESOLVED)
 
-Active IDs: SAGAI_VAGDANA-002. Provenance parents: NONE.
+- SIMANTONNAYANA-064 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — punya nakshatra; list not given — Agnivesya Grhyasutra 2.1.2.2
 
-Citations: SAGAI_VAGDANA-002: MC 6.11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+### simantonnayana::Apastamba Grhyasutra::single::root (PARTIAL)
 
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
+- SIMANTONNAYANA-104 [NON_EXECUTABLE/TEXT_SEMANTICS_NOT_SELECTION] factor=time_of_day — silence until star-rise: selection implication not stated — Apastamba Grhyasutra 14.7–8
 
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
+### simantonnayana::Asvalayana Grhyasutra::single::root (PARTIAL)
 
-### BLOCK.sagai_vagdana.FACTOR.nakshatra
+- SIMANTONNAYANA-015 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — masculine star; no list — Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+### simantonnayana::Bharadvaja Grhyasutra::single::root (UNRESOLVED)
 
-Active IDs: SAGAI_VAGDANA-001-P3C01, SAGAI_VAGDANA-001-P3C02. Provenance parents: SAGAI_VAGDANA-001.
+- SIMANTONNAYANA-062 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — punya nakshatra; list not given — Bharadvaja Grhyasutra 1.21.1
 
-Citations: SAGAI_VAGDANA-001-P3C01: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SAGAI_VAGDANA-001-P3C02: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+### simantonnayana::Chaturvarga Chintamani (Hemadri), Kalanirnaya portion::single::root (PARTIAL)
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
+- SIMANTONNAYANA-141 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — male stars shown under pumsavana — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n768 (simantonnayana-kala)
+- SIMANTONNAYANA-145 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — male-named star — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- SIMANTONNAYANA-146 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — male sign/navamsha — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
+- SIMANTONNAYANA-147 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna_shuddhi — benefics/malefics, month-lord strength — Chaturvarga Chintamani (Hemadri), Kalanirnaya portion n769 p.715 (simantonnayana-kala)
 
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
+### simantonnayana::Dharmasindhu::single::root (PARTIAL)
 
-### BLOCK.sagai_vagdana.FACTOR.tara_bala
+- SIMANTONNAYANA-010-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-011-P4C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Dharmasindhu, Simantakala
+- SIMANTONNAYANA-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: CROSS_REF_MARK — Dharmasindhu Simantakala opening cross-reference + Pumsavana tithi paragraph
+- SIMANTONNAYANA-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Dharmasindhu Simantakala cross-reference + Pumsavana star paragraph
+- SIMANTONNAYANA-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Dharmasindhu Simantakala frequency sentences
+- SIMANTONNAYANA-051 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Dharmasindhu Simantakala Katyayana sentence
+- edge P4-EDGE-001 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: SIMANTONNAYANA-011-P4C03,SIMANTONNAYANA-048
+- edge P4-EDGE-002 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: SIMANTONNAYANA-011-P4C05,SIMANTONNAYANA-049
+- edge P4-EDGE-003 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: SIMANTONNAYANA-010-P3C02
 
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+### simantonnayana::Gujarati Vishwakosh, Samskara::single::root (PARTIAL)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+- SIMANTONNAYANA-032 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — male nakshatra; list not supplied — Gujarati Vishwakosh, Samskara Simantonnayana subentry
 
-Citations: NONE SUPPLIED; absence is not allow.
+### simantonnayana::Hiranyakesi Grhyasutra::single::root (UNRESOLVED)
 
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+- SIMANTONNAYANA-063 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — punya nakshatra; list not given — Hiranyakesi Grhyasutra 2.1.1.2
 
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
+### simantonnayana::Jaiminiya Grhyasutra::single::root (UNRESOLVED)
 
-### BLOCK.sagai_vagdana.FACTOR.chandra_bala
+- SIMANTONNAYANA-065 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — month 4/6/8 executable but conjoined punya nakshatra undefined — Jaiminiya Grhyasutra JaimGS_1.7
+- SIMANTONNAYANA-066 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — punya nakshatra alternative undefined (Hasta/Uttaras part executable) — Jaiminiya Grhyasutra JaimGS_1.7
+
+### simantonnayana::Kathaka Grhyasutra (Laugaksi)::single::root (PARTIAL)
+
+- SIMANTONNAYANA-060 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=paksha — punya day of bright fortnight or a parvan (undefined) — Kathaka Grhyasutra (Laugaksi) LGS_31,2
+
+### simantonnayana::Muhurta Chintamani::single::root (PARTIAL)
 
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- SIMANTONNAYANA-003 [PARTIAL/PASS3_PARTIAL] factor=nakshatra — Dhruva-class alternative still not expanded.; MC2.2–8 glossary exists at frozen_pass3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary. — MC 5.8
+- SIMANTONNAYANA-012 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288
+- SIMANTONNAYANA-001-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8–10
+- SIMANTONNAYANA-001-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 5.8–10
+- SIMANTONNAYANA-001-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 5.8–10
+- SIMANTONNAYANA-005-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — MC 5.9
+- SIMANTONNAYANA-005-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — MC 5.9
+- SIMANTONNAYANA-006-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8
+- SIMANTONNAYANA-006-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 5.8
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### simantonnayana::Muhurta Ganapati::1910_claimed_typed::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- SIMANTONNAYANA-029 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Muhurta Ganapati 14.17
 
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### simantonnayana::Muhurta Martanda (Narayana)::single::root (PARTIAL)
 
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
+- SIMANTONNAYANA-124 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — parvan and rikta not defined in verse — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- SIMANTONNAYANA-125 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna_shuddhi — benefics not enumerated — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- SIMANTONNAYANA-126 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — male stars not listed — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- SIMANTONNAYANA-127 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=lagna — lagna and planetary strength — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
+- SIMANTONNAYANA-128 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=paksha — "first" fortnight undefined — Muhurta Martanda (Narayana) 3.4 (p.24, n41)
 
-### BLOCK.sagai_vagdana.FACTOR.yoga
+### simantonnayana::Muhurtha (B.V.Raman)::single::root (PARTIAL)
 
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- SIMANTONNAYANA-008 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Raman, Muhurtha, 1948 first-edition witness, VII p.58
+- SIMANTONNAYANA-009 [PARTIAL/PASS3_PARTIAL] factor=vara — Negative weekday clause complete; favourable weekday clause remains separate residual. — Raman, Muhurtha, 1948 first-edition witness, VII p.57
+- SIMANTONNAYANA-007-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58
+- SIMANTONNAYANA-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurtha (B.V.Raman) VII printed58/PDF63
+- SIMANTONNAYANA-053 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Muhurtha (B.V.Raman) VII printed57/PDF62
+- SIMANTONNAYANA-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: NOT_LISTED_MARK — Muhurtha (B.V.Raman) VII printed57/PDF62
+- edge P4-EDGE-004 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: SIMANTONNAYANA-007-C03
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### simantonnayana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- SIMANTONNAYANA-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321
+- SIMANTONNAYANA-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+- SIMANTONNAYANA-071 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321
+- SIMANTONNAYANA-072 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- SIMANTONNAYANA-073 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- SIMANTONNAYANA-074 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- SIMANTONNAYANA-075 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322
+- SIMANTONNAYANA-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### simantonnayana::Narada Samhita (Jyotisha)::single::root (PARTIAL)
 
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- SIMANTONNAYANA-036 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.1
+- SIMANTONNAYANA-037 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Samhita (Jyotisha) 18.1
+- SIMANTONNAYANA-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Narada Samhita (Jyotisha) 18.1
+- SIMANTONNAYANA-039 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 root
+- SIMANTONNAYANA-040 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 Hindi tika
+- SIMANTONNAYANA-041 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Samhita (Jyotisha) 18.2
+- SIMANTONNAYANA-042 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.3
+- SIMANTONNAYANA-043 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
+- SIMANTONNAYANA-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
+- SIMANTONNAYANA-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Samhita (Jyotisha) 18.5
 
-### BLOCK.sagai_vagdana.FACTOR.karana
+### simantonnayana::Shighrabodha (with Hindi commentary)::single::root (PARTIAL)
 
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- SIMANTONNAYANA-083 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=nakshatra — v.5 applies all pumsavana rules to simanta; triad expansions also required — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- SIMANTONNAYANA-085 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta not defined in source — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- SIMANTONNAYANA-086 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — movable (cara) lagna class not defined in source — Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### simantonnayana::Vaikhanasa Grhyasutra::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- SIMANTONNAYANA-067 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=masa — "pure day" imported from pumsavana clause — Vaikhanasa Grhyasutra 1.3.12
+- SIMANTONNAYANA-068 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=time_of_day — forenoon import through pakso dinam ca is Interp. — Vaikhanasa Grhyasutra 1.3.11–12
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::commentary (PARTIAL)
 
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- SIMANTONNAYANA-132 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=nakshatra — auspicious navamsha and lagna conjoined to the star list — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- SIMANTONNAYANA-134 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta not defined in this source — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- SIMANTONNAYANA-136 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta/vishti/pakshacchidra not enumerated (15th exclusion executable separately) — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
+- SIMANTONNAYANA-137 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=bhadra — vishti tithi-halves need karana computation definition not in source — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 comm. (p.17, n36)
 
-### BLOCK.sagai_vagdana.FACTOR.lagna
+### simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::root (PARTIAL)
 
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- SIMANTONNAYANA-130 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — "the other group is auspicious" not enumerated (FORBID part executable) — Vidyamadhaviya (Vidyamadhava) vol.II 6.8 (p.16, n35)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### simantonnayana::Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- SIMANTONNAYANA-108 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- SIMANTONNAYANA-109 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- SIMANTONNAYANA-110 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- SIMANTONNAYANA-111 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173
+- SIMANTONNAYANA-113 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=calendar_recording — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- SIMANTONNAYANA-114 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=calendar_recording — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- SIMANTONNAYANA-115 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=calendar_recording — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- SIMANTONNAYANA-116 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174
+- SIMANTONNAYANA-117 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- SIMANTONNAYANA-118 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- SIMANTONNAYANA-119 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- SIMANTONNAYANA-120 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: UNCERTAIN_MARK — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- SIMANTONNAYANA-121 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- SIMANTONNAYANA-122 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175
+- edge P6-EDGE-005 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: SIMANTONNAYANA-108,SIMANTONNAYANA-109,SIMANTONNAYANA-110,SIMANTONNAYANA-111
 
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### simantonnayana::Visnu Smrti::single::root (UNRESOLVED)
 
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
+- SIMANTONNAYANA-092 [NON_EXECUTABLE/DO_NOT_IMPLEMENT] factor=masa — Visnu Smrti 27.3 GRETIL e-text line lacks the first month number (W). Do not implement from this record; Hemadri witness SIMANTONNAYANA-151 (Vishnu as quoted: 6th or 8th month) gives the reading. — Visnu Smrti ViS_27.3
 
-### BLOCK.sagai_vagdana.FACTOR.lagna_shuddhi
+## chhathi_shashthi_puja — 1 blocked profiles
 
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+Code counts: TEXT_READING_UNCERTAIN 1
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- CHHATHI_SHASHTHI_PUJA-041 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=time_of_day — "on the sixth of the first five(?) days" — day phrase marked uncertain in the record — Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+## griha_pravesh_new — 17 blocked profiles
 
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 5, CROSS_REFERENCE_UNRESOLVED 4, PASS3_PARTIAL 4, IN_SOURCE_EDGE_NOT_EXECUTABLE 3, TEXT_SEMANTICS_AMBIGUOUS 2, TEXT_READING_UNCERTAIN 1, UNDEFINED_EVALUATIVE_TERM 1, UNDEFINED_RANGE 1, PARTIAL_VARIANT_UNSPLIT 1
 
-### BLOCK.sagai_vagdana.FACTOR.masa
+### griha_pravesh_new::Agni Purana::single::root (PARTIAL)
 
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-069 [NON_EXECUTABLE/TEXT_SEMANTICS_AMBIGUOUS] factor=adhika_masa — whether grhakarma includes entry is Interp. — Agni Purana 121.39–40
+- GRIHA_PRAVESH_NEW-070 [NON_EXECUTABLE/TEXT_SEMANTICS_AMBIGUOUS] factor=guru_shukra_asta — whether grhakarma includes entry is Interp. — Agni Purana 121.40ab
 
-Active IDs: SAGAI_VAGDANA-003. Provenance parents: NONE.
+### griha_pravesh_new::Bharadvaja Grhyasutra::single::root (UNRESOLVED)
 
-Citations: SAGAI_VAGDANA-003: Nirnayasindhu III, same section, Acaracudamani quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
+- GRIHA_PRAVESH_NEW-040 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=paksha — punya nakshatra — Bharadvaja Grhyasutra 2.4.1
+- GRIHA_PRAVESH_NEW-041 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — punya nakshatra — Bharadvaja Grhyasutra 2.4.1
 
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
+### griha_pravesh_new::Brhadyatra (Varahamihira)::single::root (UNRESOLVED)
 
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
+- GRIHA_PRAVESH_NEW-039 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — malefics/fixed sign classes; royal captured-city subtype — Brhadyatra (Varahamihira) BY_33.1
 
-### BLOCK.sagai_vagdana.FACTOR.ayana
+### griha_pravesh_new::Jyotirnibandha::single::root (UNRESOLVED)
 
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-086 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — construction stars — Jyotirnibandha (Shivaraja) p.177 v.15
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_new::Muhurta Chintamani with Pramitakshara commentary::single::commentary (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_NEW-085 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=ayana — moderate-confidence reading — Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- GRIHA_PRAVESH_NEW-093 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — uttarayana months / construction months not enumerated here — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- edge P7-EDGE-002 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_OLD-068,GRIHA_PRAVESH_NEW-093
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_new::Muhurta Chintamani::single::root (PARTIAL)
 
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_NEW-002-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — MC 13.1
+- GRIHA_PRAVESH_NEW-002-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 13.1
+- GRIHA_PRAVESH_NEW-003-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 13.3–4
+- GRIHA_PRAVESH_NEW-003-P3C02 [PARTIAL/PASS3_PARTIAL] factor=tara_bala — The additional eighth reference has no resolved frame; natal-star subcondition only. — MC 13.3–4
+- GRIHA_PRAVESH_NEW-004-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — MC 13.5
+- GRIHA_PRAVESH_NEW-004-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — MC 13.5
+- GRIHA_PRAVESH_NEW-004-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — MC 13.5
+- GRIHA_PRAVESH_NEW-004-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — MC 13.5
+- GRIHA_PRAVESH_NEW-033 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Chintamani 5.26–28 +13.2
+- edge P4-EDGE-005 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_NEW-033
 
-### BLOCK.sagai_vagdana.FACTOR.ritu
+### griha_pravesh_new::Muhurta Ganapati::1885_naval_kishore_scan::root (PARTIAL)
 
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-034 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Ganapati 14.73–74
+- GRIHA_PRAVESH_NEW-035 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Muhurta Ganapati 22.22
+- GRIHA_PRAVESH_NEW-036 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: NOT_LISTED_MARK — Muhurta Ganapati 22.10
+- GRIHA_PRAVESH_NEW-037 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: NOT_LISTED_MARK — Muhurta Ganapati 22.10,15
+- GRIHA_PRAVESH_NEW-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Muhurta Ganapati 22.12
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_new::Muhurta Ganapati::1910_claimed_typed::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_NEW-016 [PARTIAL/PASS3_PARTIAL] factor=nakshatra — Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct. — Muhurta Ganapati 22.4
+- GRIHA_PRAVESH_NEW-018 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Muhurta Ganapati 22.9
+- GRIHA_PRAVESH_NEW-021 [PARTIAL/PASS3_PARTIAL] factor=tithi — Explicit amavasya subcondition compiled; rikta taxonomy binding not silently imported into this model. — Muhurta Ganapati 22.10
+- GRIHA_PRAVESH_NEW-023 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Ganapati 22.11
+- GRIHA_PRAVESH_NEW-024 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Muhurta Ganapati 22.12
+- GRIHA_PRAVESH_NEW-025 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Muhurta Ganapati 22.12
+- GRIHA_PRAVESH_NEW-026 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Muhurta Ganapati 22.12
+- edge P4-EDGE-008 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_new::Muhurta Martanda (Narayana)::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_NEW-089 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — stars stated for starting construction — Muhurta Martanda (Narayana) 6.20 (p.197, n214)
 
-### BLOCK.sagai_vagdana.FACTOR.guru_shukra_asta
+### griha_pravesh_new::Muhurtha (B.V.Raman)::single::root (PARTIAL)
 
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-009 [PARTIAL/PASS3_PARTIAL] factor=apavada — Strict >6 comparison sourced; month-length/calendar/gestational counting convention unresolved. Known comparison signal only, not a complete source record verdict. — Raman Muhurtha first-edition1948, printed136/PDF129
+- GRIHA_PRAVESH_NEW-007-C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
+- GRIHA_PRAVESH_NEW-007-C07 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_new::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_NEW-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+- GRIHA_PRAVESH_NEW-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713
+- GRIHA_PRAVESH_NEW-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714
+- GRIHA_PRAVESH_NEW-051 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+- GRIHA_PRAVESH_NEW-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715
+- GRIHA_PRAVESH_NEW-053 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- GRIHA_PRAVESH_NEW-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- GRIHA_PRAVESH_NEW-055 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716
+- GRIHA_PRAVESH_NEW-056 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+- GRIHA_PRAVESH_NEW-057 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717
+- GRIHA_PRAVESH_NEW-058 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: INTERP_MARK,UNCERTAIN_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.718
+- GRIHA_PRAVESH_NEW-059 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.719
 
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_new::Nirnayasindhu::single::root (PARTIAL)
 
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
+- GRIHA_PRAVESH_NEW-005-P3C02 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — mridu+dhruva classes not defined in Nirnayasindhu — Nirnayasindhu III purvardha, Griha-pravesha
 
-### BLOCK.sagai_vagdana.FACTOR.adhika_masa
+### griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root (UNRESOLVED)
 
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-073 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Shighrabodha (with Hindi commentary) Grihapravesha v.41, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-074 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-075 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Shighrabodha (with Hindi commentary) v.41, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-077 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-078 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_new::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_NEW-087 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=ayana — Jupiter/Venus strong; auspicious weekday — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.1
+- GRIHA_PRAVESH_NEW-088 [PARTIAL/UNDEFINED_RANGE] factor=masa — "Jyeshtha and following months" (loss) has no stated end month; Chaitra loss executable; range end NOT_STATED — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.8
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_new::Vidyamadhaviya (Vidyamadhava)::single::commentary (UNRESOLVED)
 
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_NEW-098 [PARTIAL/PARTIAL_VARIANT_UNSPLIT] factor=vara — Saturday approved by some / middling by others not split; FORBID Tue/Sun executable — Vidyamadhaviya (Vidyamadhava) vol.II comm. (p.288, n302)
 
-### BLOCK.sagai_vagdana.FACTOR.kharmas
+### griha_pravesh_new::Vidyamadhaviya (Vidyamadhava)::single::root (UNRESOLVED)
 
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_NEW-095 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+- GRIHA_PRAVESH_NEW-096 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)
+- GRIHA_PRAVESH_NEW-102 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- GRIHA_PRAVESH_NEW-103 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- GRIHA_PRAVESH_NEW-104 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
+- GRIHA_PRAVESH_NEW-105 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: INTERP_MARK — Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_new::Vishvakarma Prakasha (ch.10 Grihapravesha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_NEW-080 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=eclipses — "same eclipse-star rule" — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- GRIHA_PRAVESH_NEW-082 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=masa — Sun in Aquarius etc. executable but in-source conflict with v.1/v.2 unresolved as variant only after those verses are modelled — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.9–10
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+## griha_pravesh_after_travel — 11 blocked profiles
 
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 33, UNDEFINED_EVALUATIVE_TERM 4, UNDEFINED_CLASS_IN_SOURCE 2, IN_SOURCE_EDGE_NOT_EXECUTABLE 1
 
-### BLOCK.sagai_vagdana.FACTOR.holashtak
+### griha_pravesh_after_travel::Brhadyatra (Varahamihira)::single::root (UNRESOLVED)
 
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_AFTER_TRAVEL-005 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=other_doshas — auspicious tithi, day and star (royal) — Brhadyatra (Varahamihira) BY_34.4–34.5
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_after_travel::Brhat Samhita (Varahamihira)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_AFTER_TRAVEL-052 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=other_doshas — omen semantics — Brhat Samhita (Varahamihira) 85.50, 85.55
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_after_travel::Jyotirnibandha::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_AFTER_TRAVEL-059 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: UNCERTAIN_MARK — Jyotirnibandha (Shivaraja) p.177 v.13
+- GRIHA_PRAVESH_AFTER_TRAVEL-060 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Jyotirnibandha (Shivaraja) p.177 v.14
+- GRIHA_PRAVESH_AFTER_TRAVEL-061 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Jyotirnibandha (Shivaraja) p.177 v.15
+- GRIHA_PRAVESH_AFTER_TRAVEL-062 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Jyotirnibandha (Shivaraja) p.177 v.16
+- GRIHA_PRAVESH_AFTER_TRAVEL-068 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Jyotirnibandha (Shivaraja) p.176 v.1
+- GRIHA_PRAVESH_AFTER_TRAVEL-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: none — Jyotirnibandha (Shivaraja) p.176 v.1
 
-### BLOCK.sagai_vagdana.FACTOR.pitru_paksha
+### griha_pravesh_after_travel::Muhurta Chintamani with Pramitakshara commentary::single::commentary (UNRESOLVED)
 
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_AFTER_TRAVEL-094 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=masa — uttarayana months not enumerated — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_after_travel::Muhurta Chintamani::single::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_AFTER_TRAVEL-001 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — MC 11.109
+- GRIHA_PRAVESH_AFTER_TRAVEL-031 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: INTERP_MARK — Muhurta Chintamani 13.1
+- GRIHA_PRAVESH_AFTER_TRAVEL-032 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK,CROSS_REF_MARK — Muhurta Chintamani 13.1
+- GRIHA_PRAVESH_AFTER_TRAVEL-033 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: INTERP_MARK,CROSS_REF_MARK — Muhurta Chintamani 13.1
+- GRIHA_PRAVESH_AFTER_TRAVEL-034 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: INTERP_MARK — Muhurta Chintamani 13.1
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_after_travel::Muhurta Martanda (Narayana)::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_AFTER_TRAVEL-089 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — dhruva class in a non-MC source — Muhurta Martanda (Narayana) 6.20 (p.197, n214)
 
-### BLOCK.sagai_vagdana.FACTOR.chaturmas
+### griha_pravesh_after_travel::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (UNRESOLVED)
 
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_AFTER_TRAVEL-011 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=other_doshas — omen semantics — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.702–703
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_after_travel::Tikanikayatra (Varahamihira)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_AFTER_TRAVEL-053 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=other_doshas — omen reversal semantics — Tikanikayatra (Varahamihira) TY_9.23
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_after_travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_AFTER_TRAVEL-075 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.3
+- GRIHA_PRAVESH_AFTER_TRAVEL-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: INTERP_MARK — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.2
+- GRIHA_PRAVESH_AFTER_TRAVEL-079 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- GRIHA_PRAVESH_AFTER_TRAVEL-080 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- GRIHA_PRAVESH_AFTER_TRAVEL-081 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- GRIHA_PRAVESH_AFTER_TRAVEL-082 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.10
+- GRIHA_PRAVESH_AFTER_TRAVEL-083 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.14–15
+- GRIHA_PRAVESH_AFTER_TRAVEL-088 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: none — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.23–24
 
-### BLOCK.sagai_vagdana.FACTOR.panchaka
+### griha_pravesh_after_travel::Vishvakarma Prakasha (ch.10 Grihapravesha)::single::root (UNRESOLVED)
 
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_AFTER_TRAVEL-013 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK,CROSS_REF_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32
+- GRIHA_PRAVESH_AFTER_TRAVEL-014 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=eclipses — markers: CROSS_REF_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- GRIHA_PRAVESH_AFTER_TRAVEL-015 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: CROSS_REF_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- GRIHA_PRAVESH_AFTER_TRAVEL-025 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.11
+- GRIHA_PRAVESH_AFTER_TRAVEL-026 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: none — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.12
+- GRIHA_PRAVESH_AFTER_TRAVEL-027 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: INTERP_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.13
+- GRIHA_PRAVESH_AFTER_TRAVEL-029 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: INTERP_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.2–3
+- edge P6-EDGE-001 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_AFTER_TRAVEL-027,GRIHA_PRAVESH_AFTER_TRAVEL-026
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_after_travel::Yogayatra (Varahamihira)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_AFTER_TRAVEL-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: INTERP_MARK — Yogayatra (Varahamihira) YY_16.12
+- GRIHA_PRAVESH_AFTER_TRAVEL-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: INTERP_MARK,UNCERTAIN_MARK — Yogayatra (Varahamihira) YY_16.12
+- GRIHA_PRAVESH_AFTER_TRAVEL-046 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: INTERP_MARK — Yogayatra (Varahamihira) YY_16.12
+- GRIHA_PRAVESH_AFTER_TRAVEL-047 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Yogayatra (Varahamihira) YY_16.13
+- GRIHA_PRAVESH_AFTER_TRAVEL-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: INTERP_MARK — Yogayatra (Varahamihira) YY_16.13
+- GRIHA_PRAVESH_AFTER_TRAVEL-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: INTERP_MARK,NOT_LISTED_MARK — Yogayatra (Varahamihira) YY_16.13
+- GRIHA_PRAVESH_AFTER_TRAVEL-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: INTERP_MARK — Yogayatra (Varahamihira) YY_16.13
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+## griha_pravesh_old — 8 blocked profiles
 
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 15, CROSS_REFERENCE_UNRESOLVED 3, IN_SOURCE_CROSS_REFERENCE 3, UNDEFINED_CLASS_IN_SOURCE 2, IN_SOURCE_EDGE_NOT_EXECUTABLE 2, PASS3_PARTIAL 1
 
-### BLOCK.sagai_vagdana.FACTOR.bhadra
+### griha_pravesh_old::Jyotirnibandha::single::root (UNRESOLVED)
 
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_OLD-048 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — construction stars — Jyotirnibandha (Shivaraja) p.177 v.15
+- GRIHA_PRAVESH_OLD-049 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — dhruva/maitra/Vasava groups in a non-MC source — Jyotirnibandha (Shivaraja) p.176 v.11
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_old::Muhurta Chintamani with Pramitakshara commentary::single::commentary (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_OLD-043 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- GRIHA_PRAVESH_OLD-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- GRIHA_PRAVESH_OLD-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- GRIHA_PRAVESH_OLD-046 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: INTERP_MARK — Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)
+- GRIHA_PRAVESH_OLD-067 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- GRIHA_PRAVESH_OLD-068 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- GRIHA_PRAVESH_OLD-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
+- GRIHA_PRAVESH_OLD-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)
+- edge P6-EDGE-004 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_OLD-046,GRIHA_PRAVESH_OLD-044,GRIHA_PRAVESH_OLD-045
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_old::Muhurta Chintamani::single::root (PARTIAL)
 
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_OLD-030 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=ayana — whether MC 13.1 uttarayana clause still applies is not stated in 13.2 — Muhurta Chintamani 13.2
 
-### BLOCK.sagai_vagdana.FACTOR.hora
+### griha_pravesh_old::Muhurta Ganapati::1885_naval_kishore_scan::root (UNRESOLVED)
 
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_OLD-008 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — construction-beginning star cross-reference plus named stars — Muhurta Ganapati 22.23
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_old::Muhurta Ganapati::1910_claimed_typed::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_OLD-004 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=masa — same months as new-house verse 22.3 by cross-reference (months not restated) — Muhurta Ganapati 22.3
+- GRIHA_PRAVESH_OLD-006 [PARTIAL/PASS3_PARTIAL] factor=nakshatra — Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct. — Muhurta Ganapati 22.5
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### griha_pravesh_old::Muhurta Martanda (Narayana)::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- GRIHA_PRAVESH_OLD-063 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=nakshatra — construction stars plus Shravana, Mula, Ashvini — Muhurta Martanda (Narayana) 6.20 (p.197, n214)
 
-### BLOCK.sagai_vagdana.FACTOR.choghadiya
+### griha_pravesh_old::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root (PARTIAL)
 
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- GRIHA_PRAVESH_OLD-059 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta and dagdha tithi not defined in source — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7
+- GRIHA_PRAVESH_OLD-061 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=nakshatra — "same v.10 star list" (list held in another activity record) — Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.10
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### griha_pravesh_old::Vishvakarma Prakasha (ch.10 Grihapravesha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- GRIHA_PRAVESH_OLD-013 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10
+- GRIHA_PRAVESH_OLD-014 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: CROSS_REF_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10
+- GRIHA_PRAVESH_OLD-015 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.16
+- GRIHA_PRAVESH_OLD-016 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28
+- GRIHA_PRAVESH_OLD-017 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32
+- GRIHA_PRAVESH_OLD-018 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=eclipses — markers: none — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- GRIHA_PRAVESH_OLD-019 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32
+- edge P6-EDGE-002 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_OLD-014,GRIHA_PRAVESH_OLD-028
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+## vivah — 17 blocked profiles
 
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 117, IN_SOURCE_EDGE_NOT_EXECUTABLE 13, UNDEFINED_EVALUATIVE_TERM 7, TABLE_NOT_EXTRACTED 4, RITU_MONTH_MAPPING_NOT_STATED 3, UNDEFINED_CLASS_IN_SOURCE 3, QUANTITY_NOT_STATED 2, SCOPE_NOTE_META 1, SUBJECT_NOT_STATED 1, PASS3_PARTIAL 1, TEXT_READING_UNCERTAIN 1
 
-### BLOCK.sagai_vagdana.FACTOR.abhijit
+### vivah::Agni Purana::single::root (UNRESOLVED)
 
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- VIVAH-153 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Agni Purana 121.4cd
+- VIVAH-154 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Agni Purana 121.5
+- VIVAH-155 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: NOT_LISTED_MARK — Agni Purana 121.6
+- VIVAH-156 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Agni Purana 121.7ab
+- VIVAH-157 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chaturmas — markers: none — Agni Purana 121.7ab
+- VIVAH-158 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Agni Purana 121.7ab
+- VIVAH-159 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Agni Purana 121.7ab
+- VIVAH-160 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: NOT_LISTED_MARK — Agni Purana 121.7cd
+- VIVAH-161 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Agni Purana 121.7cd
+- VIVAH-162 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Agni Purana 121.8ab
+- VIVAH-163 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: UNCERTAIN_MARK — Agni Purana 121.8cd
+- VIVAH-164 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Agni Purana 121.9
+- VIVAH-165 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chaturmas — markers: none — Agni Purana 154.13ab
+- VIVAH-166 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=bhadra — markers: none — Agni Purana 154.13cd
+- VIVAH-167 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Agni Purana 154.14ab
+- VIVAH-168 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: none — Agni Purana 154.14cd
+- VIVAH-169 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Agni Purana 154.15
+- VIVAH-170 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Agni Purana 154.16ab
+- VIVAH-171 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: UNCERTAIN_MARK — Agni Purana 154.16cd–18ab
+- VIVAH-174 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Agni Purana 127.17–18
+- VIVAH-175 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: none — Agni Purana 127.1–2
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### vivah::Apastamba Grhyasutra::single::root (PARTIAL)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- VIVAH-098 [NON_EXECUTABLE/RITU_MONTH_MAPPING_NOT_STATED] factor=ritu — two Shishira months / last summer month not identified — Apastamba Grhyasutra 1.2.12
 
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### vivah::Asvalayana Grhyasutra::single::root (PARTIAL)
 
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
+- VIVAH-018 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — auspicious star; no list — Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- VIVAH-019 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=apavada — "some allow at all times" attributed alternative without guard — Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- VIVAH-020 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=regional — local/village customs content unstated — Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
 
-### BLOCK.sagai_vagdana.FACTOR.rahu_kala
+### vivah::Baudhayana Grhyasutra::single::root (PARTIAL)
 
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- VIVAH-104 [NON_EXECUTABLE/RITU_MONTH_MAPPING_NOT_STATED] factor=masa — Shuci/Tapas/Tapasya month equivalents not stated — Baudhayana Grhyasutra 1.1.19
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### vivah::Gobhila Grhyasutra::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- VIVAH-096 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — punya nakshatra — Gobhila Grhyasutra 2.1.1
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### vivah::Kausitaki Grhyasutra::single::root (UNRESOLVED)
 
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- VIVAH-095 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=ayana — punya day; auspicious marks — Kausitaki Grhyasutra 1.1.8
 
-### BLOCK.sagai_vagdana.FACTOR.yamaganda
+### vivah::Manava Grhyasutra::single::root (UNRESOLVED)
 
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- VIVAH-086 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=nakshatra — "or whatever is declared punya" alternative undefined — Manava Grhyasutra ManGS_1,7.5
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### vivah::Muhurta Chintamani with Piyushadhara and Pitambara::single::commentary (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- VIVAH-042 [NON_EXECUTABLE/SCOPE_NOTE_META] factor=apavada — specific-over-general principle without executable content — Muhurta Chintamani with Piyushadhara and Pitambara 6.102 commentary printed418–419/PDF472–473
+- VIVAH-043 [NON_EXECUTABLE/SUBJECT_NOT_STATED] factor=lagna_shuddhi — Moon houses counted from whose rashi not stated — Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
+- VIVAH-044 [NON_EXECUTABLE/QUANTITY_NOT_STATED] factor=vara — ardhayama/kulika endpoints not supplied — Muhurta Chintamani with Piyushadhara and Pitambara Pitambara on6.102 printed419/PDF473
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
+### vivah::Muhurta Chintamani::single::root (PARTIAL)
 
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
+- VIVAH-004 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — MC 6.43–51,56–71,81–88,108–110
+- VIVAH-005 [NON_EXECUTABLE/TABLE_NOT_EXTRACTED] factor=varjyam — retained (text-tied) vishanadi; numeric table U in record — MC 6.49–51
+- VIVAH-006 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — MC 6.68,88–91
+- VIVAH-009 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — MC 6.100–102
+- VIVAH-003-C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-001-P3C01 [PARTIAL/PASS3_PARTIAL] factor=nakshatra — Three Uttaras mapping and parent vedha qualification remain unresolved; star subset only. — MC 6.55–58
+- VIVAH-001-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — MC 6.55–58
+- VIVAH-008-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-008-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 6.63,69
+- VIVAH-003-C04-P4C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-003-C04-P4C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 6.67,86–88
+- VIVAH-036 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.88
+- VIVAH-037 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.88
+- VIVAH-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: INTERP_MARK — Muhurta Chintamani 6.88
+- VIVAH-039 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.68
+- VIVAH-040 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.89
+- VIVAH-041 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 6.90–91
+- edge P4-EDGE-009 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-036,VIVAH-003-C02
+- edge P4-EDGE-010 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-037,VIVAH-003-C03
+- edge P4-EDGE-011 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-038,VIVAH-003-C04-P4C01
+- edge P4-EDGE-012 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-039,VIVAH-003-C01,VIVAH-004
 
-### BLOCK.sagai_vagdana.FACTOR.gulika
+### vivah::Muhurtha (B.V.Raman)::single::root (PARTIAL)
 
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
+- VIVAH-010-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- VIVAH-010-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- VIVAH-010-P3C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102
+- VIVAH-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Muhurtha (B.V.Raman) IX printed101/PDF94
+- edge P4-EDGE-014 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-045
+- edge P4-EDGE-015 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-045
 
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
+### vivah::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (UNRESOLVED)
 
-Citations: NONE SUPPLIED; absence is not allow.
+- VIVAH-112 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.125–126
+- VIVAH-113 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=age — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.415
+- VIVAH-114 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.416
+- VIVAH-115 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chaturmas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.420
+- VIVAH-116 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: STATUS_W — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.417
+- VIVAH-117 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+- VIVAH-118 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418
+- VIVAH-119 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.419
+- VIVAH-120 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.421
+- VIVAH-121 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422
+- VIVAH-122 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=eclipses — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424
+- VIVAH-123 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- VIVAH-124 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- VIVAH-125 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425
+- VIVAH-126 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426
+- VIVAH-127 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201
+- VIVAH-128 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.427
+- VIVAH-129 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.429–432
+- VIVAH-130 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.440
+- VIVAH-131 [NON_EXECUTABLE/TABLE_NOT_EXTRACTED] factor=dur_muhurta — retained (text-tied) durmuhurta mention; the 21-dosha list members are not defined in the record — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.438
+- VIVAH-132 [NON_EXECUTABLE/TABLE_NOT_EXTRACTED] factor=dur_muhurta — retained (text-tied) weekday-condemned muhurtas; which muhurta per weekday not in record — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.469
+- VIVAH-133 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.443–444
+- VIVAH-134 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.445–446
+- VIVAH-135 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ganda_moola — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447–449
+- VIVAH-136 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.450–451
+- VIVAH-137 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.452–453
+- VIVAH-138 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.454–455
+- VIVAH-139 [NON_EXECUTABLE/TABLE_NOT_EXTRACTED] factor=varjyam — retained (text-tied) vishaghati; per-nakshatra start ghatikas (NP 1.56.464-467) not extracted in record — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.468
+- VIVAH-140 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=eclipses — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.472
+- VIVAH-141 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.482
+- VIVAH-142 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.486–489
+- VIVAH-143 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.490
+- VIVAH-144 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.510–511
+- VIVAH-145 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: INTERP_MARK,UNCERTAIN_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.512–513
+- edge P5-EDGE-012 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-127,VIVAH-126
+- edge P5-EDGE-017 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-141,VIVAH-116,VIVAH-118,VIVAH-120,VIVAH-123,VIVAH-128,VIVAH-133
+
+### vivah::Narada Samhita (Jyotisha)::single::root (PARTIAL)
+
+- VIVAH-015 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=abhijit — blog witness, status W — Naradasamhita blog witness 27.144–148
+- VIVAH-033 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=regional — regional praise (Prachya, Kalinga) not mapped — Narada Samhita (Jyotisha) 29.145; printed181/PDF191
+- VIVAH-034 [NON_EXECUTABLE/QUANTITY_NOT_STATED] factor=abhijit — Abhijit interval not quantified — Narada Samhita (Jyotisha) 29.146–147; printed181/PDF191
+
+### vivah::Nirnayasindhu::single::root (PARTIAL)
+
+- VIVAH-027 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Nirnayasindhu III, Vivaha-masa-nirnaya, Kaladarsha quotation
+- VIVAH-028 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Nirnayasindhu III, same section, Vatsya quotation
+- VIVAH-031 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Nirnayasindhu III, same section, Narada quotation
+- VIVAH-046 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Nirnayasindhu III Vivaha-masa-nirnaya, Grhyasutra/Jyotisha reconciliation
+- VIVAH-047 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: none — Nirnayasindhu III Vivaha-masa-nirnaya, sarvakalameke interpretation
+- VIVAH-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Nirnayasindhu III Vivaha-masa-nirnaya concluding Sanskrit parenthesis
+- edge P4-EDGE-016 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-046,VIVAH-031
+
+### vivah::Paraskara Grhyasutra (with Parisista)::single::root (PARTIAL)
+
+- VIVAH-091 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=ayana — punya day — Paraskara Grhyasutra (with Parisista) 1.4.5
+
+### vivah::Sankhayana Grhyasutra::single::root (PARTIAL)
+
+- VIVAH-093 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=ayana — punya day — Sankhayana Grhyasutra ŚGS_1.5.5
+- VIVAH-111 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=nakshatra — attributed optional star choice — Sankhayana Grhyasutra ŚGS_1.1.7
+
+### vivah::Varaha Grhyasutra::single::root (PARTIAL)
+
+- VIVAH-102 [NON_EXECUTABLE/RITU_MONTH_MAPPING_NOT_STATED] factor=masa — "latter summer month" not identified in source — Varaha Grhyasutra VGrs_3.13
+
+### vivah::Vivahapatala (Varahamihira)::single::root (UNRESOLVED)
+
+- VIVAH-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: UNCERTAIN_MARK — Vivahapatala (Varahamihira) VP_16
+- VIVAH-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Vivahapatala (Varahamihira) VP_16
+- VIVAH-051 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_17
+- VIVAH-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Vivahapatala (Varahamihira) VP_17
+- VIVAH-053 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_17
+- VIVAH-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Vivahapatala (Varahamihira) VP_18
+- VIVAH-055 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Vivahapatala (Varahamihira) VP_19
+- VIVAH-056 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_20
+- VIVAH-057 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_21
+- VIVAH-058 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_21
+- VIVAH-059 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=karana — markers: none — Vivahapatala (Varahamihira) VP_22
+- VIVAH-060 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_22
+- VIVAH-061 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_23
+- VIVAH-062 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: INTERP_MARK — Vivahapatala (Varahamihira) VP_24
+- VIVAH-063 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Vivahapatala (Varahamihira) VP_39
+- VIVAH-064 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_40
+- VIVAH-065 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_41
+- VIVAH-066 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Vivahapatala (Varahamihira) VP_44
+- VIVAH-067 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Vivahapatala (Varahamihira) VP_47
+- VIVAH-068 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Vivahapatala (Varahamihira) VP_72
+- VIVAH-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Vivahapatala (Varahamihira) VP_73
+- VIVAH-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chaturmas — markers: INTERP_MARK,UNCERTAIN_MARK — Vivahapatala (Varahamihira) VP_74
+- VIVAH-071 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Vivahapatala (Varahamihira) VP_74
+- VIVAH-072 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: NOT_LISTED_MARK — Vivahapatala (Varahamihira) VP_75
+- VIVAH-073 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: INTERP_MARK,UNCERTAIN_MARK — Vivahapatala (Varahamihira) VP_76
+- VIVAH-074 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Vivahapatala (Varahamihira) VP_78
+- VIVAH-075 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: none — Vivahapatala (Varahamihira) VP_79
+- VIVAH-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Vivahapatala (Varahamihira) VP_80
+- VIVAH-077 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=karana — markers: INTERP_MARK — Vivahapatala (Varahamihira) VP_81
+- VIVAH-078 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: UNCERTAIN_MARK — Vivahapatala (Varahamihira) VP_82
+- VIVAH-079 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_83
+- VIVAH-080 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — Vivahapatala (Varahamihira) VP_84
+- VIVAH-081 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: INTERP_MARK — Vivahapatala (Varahamihira) VP_87
+- VIVAH-082 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_88
+- VIVAH-083 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Vivahapatala (Varahamihira) VP_89
+- VIVAH-084 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Vivahapatala (Varahamihira) VP_8
+- edge P5-EDGE-001 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-079,VIVAH-055,VIVAH-056,VIVAH-075,VIVAH-052,VIVAH-084,VIVAH-059,VIVAH-077,VIVAH-066,VIVAH-076,VIVAH-072,VIVAH-073
+- edge P5-EDGE-002 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-064,VIVAH-063
+- edge P5-EDGE-003 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-065,VIVAH-058
+- edge P5-EDGE-004 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: VIVAH-068,VIVAH-080,VIVAH-049,VIVAH-054,VIVAH-070
+
+## travel — 11 blocked profiles
+
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 55, IN_SOURCE_EDGE_NOT_EXECUTABLE 10, TEXT_READING_UNCERTAIN 6, UNDEFINED_EVALUATIVE_TERM 5, PASS3_PARTIAL 4, UNDEFINED_CLASS_IN_SOURCE 3, CROSS_REFERENCE_UNRESOLVED 1, CYCLE_NOT_STATED 1, SUBJECT_SCOPE_INTERP 1, SCOPE_RELATION_NOT_STATED 1, PARTIAL_GRADE_UNSPLIT 1, DEFINITION_INCOMPLETE 1
+
+### travel::Agni Purana::single::root (PARTIAL)
+
+- TRAVEL-081 [NON_EXECUTABLE/CROSS_REFERENCE_UNRESOLVED] factor=yoga — "same yoga-ghatika rule" — Agni Purana 127.2cd
+- TRAVEL-082 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=lagna — dual-sign class — Agni Purana 127.17–18
+- TRAVEL-084 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=nakshatra — status W — Agni Purana 121.43
+
+### travel::Brhadyatra (Varahamihira)::single::root (UNRESOLVED)
+
+- TRAVEL-029 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Brhadyatra (Varahamihira) BY_3.1
+- TRAVEL-030 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Brhadyatra (Varahamihira) BY_3.2
+- TRAVEL-031 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Brhadyatra (Varahamihira) BY_3.3
+- TRAVEL-032 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=disha_shool — star membership per direction not listed — Brhadyatra (Varahamihira) BY_4.1
+- TRAVEL-033 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Brhadyatra (Varahamihira) BY_4.2
+- TRAVEL-034 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=disha_shool — mythic exemplars; weekday-shula not stated — Brhadyatra (Varahamihira) BY_4.3
+- TRAVEL-035 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK,UNCERTAIN_MARK — Brhadyatra (Varahamihira) BY_4.5
+- TRAVEL-036 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: UNCERTAIN_MARK — Brhadyatra (Varahamihira) BY_4.6
+- TRAVEL-037 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Brhadyatra (Varahamihira) BY_4.9
+- TRAVEL-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Brhadyatra (Varahamihira) BY_4.30
+- TRAVEL-039 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Brhadyatra (Varahamihira) BY_5.1–5.4
+- TRAVEL-040 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Brhadyatra (Varahamihira) BY_5.4
+- TRAVEL-041 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=karana — markers: none — Brhadyatra (Varahamihira) BY_6.1
+- TRAVEL-042 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=abhijit — markers: none — Brhadyatra (Varahamihira) BY_6.7
+- TRAVEL-043 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: none — Brhadyatra (Varahamihira) BY_7.1–7.3
+- TRAVEL-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=chandra_bala — markers: INTERP_MARK — Brhadyatra (Varahamihira) BY_7.4
+- TRAVEL-045 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Brhadyatra (Varahamihira) BY_7.9
+- TRAVEL-046 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Brhadyatra (Varahamihira) BY_8.3
+- TRAVEL-047 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Brhadyatra (Varahamihira) BY_8.5; 8.19
+- TRAVEL-048 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=yoga — markers: none — Brhadyatra (Varahamihira) BY_12.1
+- TRAVEL-049 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=adhika_masa — markers: none — Brhadyatra (Varahamihira) BY_12.2
+- TRAVEL-050 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Brhadyatra (Varahamihira) BY_12.2
+- TRAVEL-051 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ritu — markers: CROSS_REF_MARK — Brhadyatra (Varahamihira) BY_12.2
+- TRAVEL-052 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=event_relative_day — markers: none — Brhadyatra (Varahamihira) BY_29.3–29.4
+- TRAVEL-054 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Brhadyatra (Varahamihira) BY_33.2
+- TRAVEL-055 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: NOT_LISTED_MARK — Brhadyatra (Varahamihira) BY_2.1–2.3
+- edge P5-EDGE-005 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-033,TRAVEL-032
+- edge P5-EDGE-006 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-038,TRAVEL-029,TRAVEL-035
+- edge P5-EDGE-007 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-040,TRAVEL-039
+- edge P5-EDGE-008 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-045,TRAVEL-044
+
+### travel::Garuda Purana::single::root (PARTIAL)
+
+- TRAVEL-086 [NON_EXECUTABLE/CYCLE_NOT_STATED] factor=disha_shool — seven-star direction groups require a 27- or 28-star cycle (Abhijit inclusion) not stated — Garuda Purana 1,61.10–11
+- TRAVEL-087 [NON_EXECUTABLE/SUBJECT_SCOPE_INTERP] factor=chandra_bala — activity scope of the Moon-house list is Interp. — Garuda Purana 1,61.6–9
+
+### travel::Muhurta Chintamani::single::root (PARTIAL)
+
+- TRAVEL-006-C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C05 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-006-C06 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — MC 11.56
+- TRAVEL-004-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — MC 11.37–38
+- TRAVEL-005-P3C01 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C02 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C03 [PARTIAL/PASS3_PARTIAL] factor=time_of_day — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-005-P3C04 [PARTIAL/PASS3_PARTIAL] factor=abhijit — Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula. — MC 11.54
+- TRAVEL-007-P3C01 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C03 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-007-P3C04 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=regional — markers: none — MC 11.93–95
+- TRAVEL-018 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Chintamani 11.37
+
+### travel::Muhurta Ganapati::1885_naval_kishore_scan::root (PARTIAL)
+
+- TRAVEL-025 [NON_EXECUTABLE/SCOPE_RELATION_NOT_STATED] factor=apavada — relationship to the necessity guard unstated; includes inedible objects — not operationalised — Muhurta Ganapati 20.39–40
+- TRAVEL-026 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=scope — markers: NOT_LISTED_MARK — Muhurta Ganapati 20.196–198
+- TRAVEL-027 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Muhurta Ganapati 20.201
+- edge P4-EDGE-024 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-025
+
+### travel::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root (PARTIAL)
+
+- TRAVEL-058 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tithi — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.622
+- TRAVEL-059 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=nakshatra — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+- TRAVEL-060 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623
+- TRAVEL-062 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=disha_shool — direction order and decoding Interp. — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.625–626
+- TRAVEL-063 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.628–632
+- TRAVEL-064 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ayana — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.634
+- TRAVEL-065 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.635
+- TRAVEL-066 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.636–637
+- TRAVEL-067 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.641,646
+- TRAVEL-068 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=panchaka — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.642
+- TRAVEL-069 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=abhijit — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.650–651
+- TRAVEL-070 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675–676
+- TRAVEL-071 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: INTERP_MARK — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675
+- TRAVEL-072 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.676–677
+- TRAVEL-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=other_doshas — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.697–698
+- TRAVEL-077 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=apavada — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.710
+- TRAVEL-078 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=ganda_moola — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447
+- TRAVEL-079 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=time_of_day — markers: none — Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.229
+- edge P5-EDGE-013 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-066,TRAVEL-065
+- edge P5-EDGE-014 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-069,TRAVEL-058,TRAVEL-059,TRAVEL-080
+- edge P5-EDGE-015 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-070,TRAVEL-058
+- edge P5-EDGE-016 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: TRAVEL-072,TRAVEL-063,TRAVEL-076
+
+### travel::Shri BhumaNiketan ShubhMuhurt::single::root (UNRESOLVED)
+
+- TRAVEL-010 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=chandra_vasa — web witness, status W — Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section
+
+### travel::Unidentified travel compilation vv::single::root (UNRESOLVED)
+
+- TRAVEL-008-P3C01 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=other_doshas — secondary compilation, status W — Unidentified travel compilation vv27–34
+- TRAVEL-008-P3C02 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=apavada — status W — Unidentified travel compilation vv27–34
+- TRAVEL-008-P3C03 [NON_EXECUTABLE/TEXT_READING_UNCERTAIN] factor=apavada — status W — Unidentified travel compilation vv27–34
+
+### travel::Vidyamadhaviya (Vidyamadhava)::single::commentary (UNRESOLVED)
+
+- TRAVEL-098 [PARTIAL/PARTIAL_GRADE_UNSPLIT] factor=karana — gara/vanija "middling" reading in same record not split; FORBID vishti executable — Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+- TRAVEL-099 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=bhadra — "regular order" of vishti undefined — Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.66, n83)
+- TRAVEL-100 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=chandra_vasa — left/front relative Moon direction rule needs undefined sign-direction mapping — Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.75, n92)
+- TRAVEL-102 [NON_EXECUTABLE/DEFINITION_INCOMPLETE] factor=gulika — gulika half-prahara direction cycle order not enumerated — Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.76, n93)
+- TRAVEL-103 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=bhadra — vishti position in front/left undefined — Vidyamadhaviya (Vidyamadhava) vol.III comm. (p.77, n94)
+
+### travel::Vidyamadhaviya (Vidyamadhava)::single::root (UNRESOLVED)
+
+- TRAVEL-101 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=gulika — root text: gulika position not defined in root (definition only in commentary layer) — Vidyamadhaviya (Vidyamadhava) vol.III (p.75, n92)
+
+### travel::Vishvakarma Prakasha (ch.10 Grihapravesha)::single::root (PARTIAL)
+
+- TRAVEL-092 [NON_EXECUTABLE/UNDEFINED_EVALUATIVE_TERM] factor=guru_shukra_asta — nityayana scope undefined — Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28
+- edge P6-EDGE-001 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_AFTER_TRAVEL-027,GRIHA_PRAVESH_AFTER_TRAVEL-026
 
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.sagai_vagdana.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.sagai_vagdana.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.sagai_vagdana.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.sagai_vagdana.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.sagai_vagdana.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.sagai_vagdana.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.sagai_vagdana.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.sagai_vagdana.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.sagai_vagdana.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.SAGAI_VAGDANA-002
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-002. Provenance parents: NONE.
-
-Citations: SAGAI_VAGDANA-002: MC 6.11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: precedence, tradition_binding, exception_target. Unresolved source condition/scope/modality; Verse 6.11 says an auspicious day; no numeric weekday whitelist supplied here.
-
-Concrete source question/task: For SAGAI_VAGDANA-002 (MC 6.11): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.SAGAI_VAGDANA-001-P3C01
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-001-P3C01. Provenance parents: SAGAI_VAGDANA-001.
-
-Citations: SAGAI_VAGDANA-001-P3C01: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Three Purvas and marriage-appropriate cross-reference not fully compiled; named finite subset only. Modern sagai mapping unresolved.
-
-Concrete source question/task: For SAGAI_VAGDANA-001-P3C01 (MC 6.10–11): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SAGAI_VAGDANA-001-P3C02
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-001-P3C02. Provenance parents: SAGAI_VAGDANA-001.
-
-Citations: SAGAI_VAGDANA-001-P3C02: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Dhruva/three Purvas mapping unresolved; do not confuse vara-varana with kanya-varana or modern engagement.
-
-Concrete source question/task: For SAGAI_VAGDANA-001-P3C02 (MC 6.10–11): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SAGAI_VAGDANA-003
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-003. Provenance parents: NONE.
-
-Citations: SAGAI_VAGDANA-003: Nirnayasindhu III, same section, Acaracudamani quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Only explicit excluded months; no forbidden complement or general modern engagement mapping. Calendar month endpoints unresolved.
-
-Concrete source question/task: For SAGAI_VAGDANA-003 (Nirnayasindhu III, same section, Acaracudamani quotation), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Only explicit excluded months; no forbidden complement or general modern engagement mapping. Calendar month endpoints unresolved.
-
-### BLOCK.IMPLEMENTATION.SAGAI_VAGDANA-001-P3C01
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-001-P3C01. Provenance parents: SAGAI_VAGDANA-001.
-
-Citations: SAGAI_VAGDANA-001-P3C01: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to SAGAI_VAGDANA-001-P3C01?
-
-### BLOCK.IMPLEMENTATION.SAGAI_VAGDANA-001-P3C02
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SAGAI_VAGDANA-001-P3C02. Provenance parents: SAGAI_VAGDANA-001.
-
-Citations: SAGAI_VAGDANA-001-P3C02: MC 6.10–11 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to SAGAI_VAGDANA-001-P3C02?
-
-## simantonnayana
-
-Raw 61; excluded bundles 5; active 56 = atomic 50 +other 6; complete local 24, partial 3, fully unresolved 29. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.simantonnayana.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-004. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-004: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.simantonnayana.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-014, SIMANTONNAYANA-027. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-014: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; SIMANTONNAYANA-027: Jyotirnibandha Simantonnayana v8 quoting Kaladipika, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-002, SIMANTONNAYANA-009, SIMANTONNAYANA-024, SIMANTONNAYANA-025, SIMANTONNAYANA-026, SIMANTONNAYANA-039, SIMANTONNAYANA-040. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-002: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-009: Raman, Muhurtha, 1948 first-edition witness, VII p.57 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; SIMANTONNAYANA-024: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H; SIMANTONNAYANA-025: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H; SIMANTONNAYANA-026: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H; SIMANTONNAYANA-039: Narada Samhita (Jyotisha) 18.2 root [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-040: Narada Samhita (Jyotisha) 18.2 Hindi tika [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.simantonnayana.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-003, SIMANTONNAYANA-015, SIMANTONNAYANA-032, SIMANTONNAYANA-041, SIMANTONNAYANA-046, SIMANTONNAYANA-047. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-003: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-015: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; SIMANTONNAYANA-032: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/; SIMANTONNAYANA-041: Narada Samhita (Jyotisha) 18.2 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-046: Narada Samhita (Jyotisha) 6.9 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-047: Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.simantonnayana.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-022, SIMANTONNAYANA-038. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-022: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina; SIMANTONNAYANA-038: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.simantonnayana.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-005-P3C01, SIMANTONNAYANA-005-P3C02, SIMANTONNAYANA-029, SIMANTONNAYANA-037, SIMANTONNAYANA-045. Provenance parents: SIMANTONNAYANA-005.
-
-Citations: SIMANTONNAYANA-005-P3C01: MC 5.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-005-P3C02: MC 5.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-029: Muhurta Ganapati 14.17 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14; SIMANTONNAYANA-037: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-045: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.simantonnayana.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C03, SIMANTONNAYANA-001-P3C04. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-001-P3C03: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-001-P3C04: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.simantonnayana.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C02, SIMANTONNAYANA-006-P3C01, SIMANTONNAYANA-006-P3C02, SIMANTONNAYANA-036, SIMANTONNAYANA-042, SIMANTONNAYANA-043, SIMANTONNAYANA-044. Provenance parents: SIMANTONNAYANA-006.
-
-Citations: SIMANTONNAYANA-001-P3C02: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-006-P3C01: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-006-P3C02: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-036: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-042: Narada Samhita (Jyotisha) 18.3 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-043: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; SIMANTONNAYANA-044: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.simantonnayana.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-007-C01, SIMANTONNAYANA-013, SIMANTONNAYANA-017, SIMANTONNAYANA-019, SIMANTONNAYANA-021, SIMANTONNAYANA-023, SIMANTONNAYANA-001-P3C01, SIMANTONNAYANA-010-P3C01, SIMANTONNAYANA-028, SIMANTONNAYANA-030, SIMANTONNAYANA-031, SIMANTONNAYANA-034, SIMANTONNAYANA-035. Provenance parents: SIMANTONNAYANA-001, SIMANTONNAYANA-007, SIMANTONNAYANA-010.
-
-Citations: SIMANTONNAYANA-007-C01: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; SIMANTONNAYANA-013: Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; SIMANTONNAYANA-017: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm; SIMANTONNAYANA-019: Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm; SIMANTONNAYANA-021: VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina; SIMANTONNAYANA-023: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H; SIMANTONNAYANA-001-P3C01: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; SIMANTONNAYANA-010-P3C01: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view; SIMANTONNAYANA-028: Muhurta Ganapati 14.15 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14; SIMANTONNAYANA-030: Garuda Purana 93.11 [Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U] https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३; SIMANTONNAYANA-031: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/; SIMANTONNAYANA-034: Saam TV: Dohale Jevan History Dohale Jevan custom timing paragraph [Manasvi Choudhary, 14 August 2025; custom reporting, not classical authority or medical evidence] https://saamtv.esakal.com/lifestyle/dohale-jevan-traditional-ritual-for-pregnant-women-celebrated-in-7-month-of-pregnancy-impoartance-history-msc01; SIMANTONNAYANA-035: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.simantonnayana.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-008, SIMANTONNAYANA-012. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-008: Raman, Muhurtha, 1948 first-edition witness, VII p.58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; SIMANTONNAYANA-012: MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.simantonnayana.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.simantonnayana.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.simantonnayana.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.simantonnayana.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-007-C02, SIMANTONNAYANA-018. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-007-C02: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; SIMANTONNAYANA-018: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-011, SIMANTONNAYANA-007-C03, SIMANTONNAYANA-010-P3C02, SIMANTONNAYANA-010-P3C03, SIMANTONNAYANA-033. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-011: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view; SIMANTONNAYANA-007-C03: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; SIMANTONNAYANA-010-P3C02: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view; SIMANTONNAYANA-010-P3C03: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view; SIMANTONNAYANA-033: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.simantonnayana.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-016. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-016: Asvalayana Grhyasutra1.14.8; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.simantonnayana.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.simantonnayana.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.simantonnayana.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.simantonnayana.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.simantonnayana.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-020. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-020: Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.simantonnayana.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.simantonnayana.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.SIMANTONNAYANA-002
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-002. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-002: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-002 (MC 5.8), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-003
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-003. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-003: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Dhruva-class alternative still not expanded.
-
-Concrete source question/task: For SIMANTONNAYANA-003 (MC 5.8): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SIMANTONNAYANA-004
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-004. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-004: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Current record explicitly explains rikta and arka=12; numeric rikta identity also explicit in same MC corpus VIVAH-002. Day-in-paksha input only, not endpoint derivation.
-
-Concrete source question/task: For SIMANTONNAYANA-004 (MC 5.8), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Current record explicitly explains rikta and arka=12; numeric rikta identity also explicit in same MC corpus VIVAH-002. Day-in-paksha input only, not endpoint derivation.
-
-### BLOCK.RECORD.SIMANTONNAYANA-008
-
-Factor: guru_shukra_asta; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-008. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-008: Raman, Muhurtha, 1948 first-edition witness, VII p.58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Month predominates, so combustion can be ignored.
-
-Concrete source question/task: For SIMANTONNAYANA-008 (Raman, Muhurtha, 1948 first-edition witness, VII p.58): What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.RECORD.SIMANTONNAYANA-009
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-009. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-009: Raman, Muhurtha, 1948 first-edition witness, VII p.57 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: precedence, tradition_binding, exception_target. Negative weekday clause complete; favourable weekday clause remains separate residual.
-
-Concrete source question/task: For SIMANTONNAYANA-009 (Raman, Muhurtha, 1948 first-edition witness, VII p.57): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.SIMANTONNAYANA-011
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-011. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-011: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Uses pumsavana factors; some extend Krishna to tenth. In difficulty allow 6,8,12,14,full moon; first 8/14/10 ghatis respectively excluded for 6/8/12. Fallback Rohini, Revati, three Uttaras; text recommends middle padas.
-
-Concrete source question/task: For SIMANTONNAYANA-011 (Dharmasindhu, Simantakala): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.SIMANTONNAYANA-012
-
-Factor: guru_shukra_asta; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-012. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-012: MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Piyushadhara quotes Brhaspati: Guru/Shukra combustion not a defect in month-prescribed rites; applied here in simanta commentary.
-
-Concrete source question/task: For SIMANTONNAYANA-012 (MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288): What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.RECORD.SIMANTONNAYANA-007-C01
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-007-C01. Provenance parents: SIMANTONNAYANA-007.
-
-Citations: SIMANTONNAYANA-007-C01: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-007-C01 (Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-007-C02
-
-Factor: other_doshas; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-007-C02. Provenance parents: SIMANTONNAYANA-007.
-
-Citations: SIMANTONNAYANA-007-C02: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-007-C02 (Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local other_doshas clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-007-C03
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-007-C03. Provenance parents: SIMANTONNAYANA-007.
-
-Citations: SIMANTONNAYANA-007-C03: Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman simanta missed prescribed month: performbefore delivery (Shankha attribution).
-
-Concrete source question/task: For SIMANTONNAYANA-007-C03 (Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.SIMANTONNAYANA-013
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-013. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-013: Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-013 (Asvalayana Grhyasutra1.14.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-014
-
-Factor: paksha; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-014. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-014: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-014 (Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local paksha clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-015
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-015. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-015: Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Moon conjoined with a masculine star; no named-star list silently inferred.
-
-Concrete source question/task: For SIMANTONNAYANA-015 (Asvalayana Grhyasutra1.14.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SIMANTONNAYANA-016
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-016. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-016: Asvalayana Grhyasutra1.14.8; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Follow detailed guidance given by elder women whose husbands and offspring live; records ritual authority as written, not an endorsement of exclusion.
-
-Concrete source question/task: For SIMANTONNAYANA-016 (Asvalayana Grhyasutra1.14.8; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.SIMANTONNAYANA-017
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-017. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-017: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-017 (Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-018
-
-Factor: other_doshas; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-018. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-018: Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-018 (Apastamba Grhyasutra14.1; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local other_doshas clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-019
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-019. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-019: Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-019 (Sankhayana Grhyasutra1.22.1; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-020
-
-Factor: ritual_location; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-020. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-020: Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
-
-Concrete source question/task: For SIMANTONNAYANA-020 (Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.SIMANTONNAYANA-021
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-021. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-021: VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-021 (VrddhaVasisthaSamhita25.4; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed20/PDF34), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-022
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-022. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-022: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-Concrete source question/task: For SIMANTONNAYANA-022 (VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tara_bala clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-023
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-023. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-023: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-Concrete source question/task: For SIMANTONNAYANA-023 (Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pregnancy month counting/endpoints not derived. Named school remains selectable.
-
-### BLOCK.RECORD.SIMANTONNAYANA-024
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-024. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-024: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-024 (Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-025
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-025. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-025: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-025 (Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-026
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-026. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-026: Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-026 (Jyotirnibandha, unnumbered Simantonnayana section v1 quoting Narada, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-027
-
-Factor: paksha; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-027. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-027: Jyotirnibandha Simantonnayana v8 quoting Kaladipika, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U [Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U] https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-027 (Jyotirnibandha Simantonnayana v8 quoting Kaladipika, printed110/PDF129; Sivaraja Jyotirnibandha, Anandashrama85 RanganathaSastriVaidya catalog witness; year/title-page collation U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local paksha clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-001-P3C01
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C01. Provenance parents: SIMANTONNAYANA-001.
-
-Citations: SIMANTONNAYANA-001-P3C01: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-Concrete source question/task: For SIMANTONNAYANA-001-P3C01 (MC 5.8–10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-### BLOCK.RECORD.SIMANTONNAYANA-001-P3C02
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C02. Provenance parents: SIMANTONNAYANA-001.
-
-Citations: SIMANTONNAYANA-001-P3C02: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; The lord of the pregnancy month should be strong.
-
-Concrete source question/task: For SIMANTONNAYANA-001-P3C02 (MC 5.8–10): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-001-P3C03
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C03. Provenance parents: SIMANTONNAYANA-001.
-
-Citations: SIMANTONNAYANA-001-P3C03: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: applicability, tradition_binding, exception_target. Unresolved source condition/scope/modality; Use a male rising sign.
-
-Concrete source question/task: For SIMANTONNAYANA-001-P3C03 (MC 5.8–10): What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.RECORD.SIMANTONNAYANA-001-P3C04
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-001-P3C04. Provenance parents: SIMANTONNAYANA-001.
-
-Citations: SIMANTONNAYANA-001-P3C04: MC 5.8–10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: applicability, tradition_binding, exception_target. Unresolved source condition/scope/modality; Use a male navamsha.
-
-Concrete source question/task: For SIMANTONNAYANA-001-P3C04 (MC 5.8–10): What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.RECORD.SIMANTONNAYANA-005-P3C01
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-005-P3C01. Provenance parents: SIMANTONNAYANA-005.
-
-Citations: SIMANTONNAYANA-005-P3C01: MC 5.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; For marriage and pregnancy samskaras, examine the woman’s Moon strength.
-
-Concrete source question/task: For SIMANTONNAYANA-005-P3C01 (MC 5.9): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.SIMANTONNAYANA-005-P3C02
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-005-P3C02. Provenance parents: SIMANTONNAYANA-005.
-
-Citations: SIMANTONNAYANA-005-P3C02: MC 5.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; The source contrasts other works, for which it prescribes husband’s Moon strength; this is scope evidence, not a pregnancy permission.
-
-Concrete source question/task: For SIMANTONNAYANA-005-P3C02 (MC 5.9): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.SIMANTONNAYANA-006-P3C01
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-006-P3C01. Provenance parents: SIMANTONNAYANA-006.
-
-Citations: SIMANTONNAYANA-006-P3C01: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Benefics in kendra/trikona for simanta.
-
-Concrete source question/task: For SIMANTONNAYANA-006-P3C01 (MC 5.8): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-006-P3C02
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-006-P3C02. Provenance parents: SIMANTONNAYANA-006.
-
-Citations: SIMANTONNAYANA-006-P3C02: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Malefics in houses 3/6/11 for simanta.
-
-Concrete source question/task: For SIMANTONNAYANA-006-P3C02 (MC 5.8): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-010-P3C01
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-010-P3C01. Provenance parents: SIMANTONNAYANA-010.
-
-Citations: SIMANTONNAYANA-010-P3C01: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-Concrete source question/task: For SIMANTONNAYANA-010-P3C01 (Dharmasindhu, Simantakala), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-### BLOCK.RECORD.SIMANTONNAYANA-010-P3C02
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-010-P3C02. Provenance parents: SIMANTONNAYANA-010.
-
-Citations: SIMANTONNAYANA-010-P3C02: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Delivery is the terminal ordinary time for this rite.
-
-Concrete source question/task: For SIMANTONNAYANA-010-P3C02 (Dharmasindhu, Simantakala): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.SIMANTONNAYANA-010-P3C03
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-010-P3C03. Provenance parents: SIMANTONNAYANA-010.
-
-Citations: SIMANTONNAYANA-010-P3C03: Dharmasindhu, Simantakala [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z80512015839/view
-
-Missing: exception_target, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit later-performance clause only; does not cancel an unnamed prenatal restriction.
-
-Concrete source question/task: For SIMANTONNAYANA-010-P3C03 (Dharmasindhu, Simantakala), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local apavada clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit later-performance clause only; does not cancel an unnamed prenatal restriction.
-
-### BLOCK.RECORD.SIMANTONNAYANA-028
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-028. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-028: Muhurta Ganapati 14.15 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-Concrete source question/task: For SIMANTONNAYANA-028 (Muhurta Ganapati 14.15), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-### BLOCK.RECORD.SIMANTONNAYANA-029
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-029. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-029: Muhurta Ganapati 14.17 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Pregnancy month lord and Moon strong in joint pumsavana/simanta section.
-
-Concrete source question/task: For SIMANTONNAYANA-029 (Muhurta Ganapati 14.17): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.SIMANTONNAYANA-030
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-030. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-030: Garuda Purana 93.11 [Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U] https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-Concrete source question/task: For SIMANTONNAYANA-030 (Garuda Purana 93.11), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-### BLOCK.RECORD.SIMANTONNAYANA-031
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-031. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-031: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: endpoint, tradition_binding, exception_target. Community/family-custom OR branch not provided as a runnable definition; documentary custom, not universal Vedic prescription.
-
-Concrete source question/task: For SIMANTONNAYANA-031 (Gujarati Vishwakosh, Samskara Simantonnayana subentry): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.SIMANTONNAYANA-032
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-032. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-032: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Gujarati encyclopedia says male nakshatra for simanta; exact list not supplied in this subentry.
-
-Concrete source question/task: For SIMANTONNAYANA-032 (Gujarati Vishwakosh, Samskara Simantonnayana subentry): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SIMANTONNAYANA-033
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-033. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-033: Gujarati Vishwakosh, Samskara Simantonnayana subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Gujarati encyclopedia describes first-pregnancy, once-only woman’s rite; custom/textual account, not universal consensus.
-
-Concrete source question/task: For SIMANTONNAYANA-033 (Gujarati Vishwakosh, Samskara Simantonnayana subentry): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.SIMANTONNAYANA-034
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-034. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-034: Saam TV: Dohale Jevan History Dohale Jevan custom timing paragraph [Manasvi Choudhary, 14 August 2025; custom reporting, not classical authority or medical evidence] https://saamtv.esakal.com/lifestyle/dohale-jevan-traditional-ritual-for-pregnant-women-celebrated-in-7-month-of-pregnancy-impoartance-history-msc01
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Marathi press documents Dohale Jevan in seventh pregnancy month. This is a described celebration custom, NOT primary-sutra simanta rule or clinical assertion.
-
-Concrete source question/task: For SIMANTONNAYANA-034 (Saam TV: Dohale Jevan History Dohale Jevan custom timing paragraph): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.SIMANTONNAYANA-035
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-035. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-035: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-Concrete source question/task: For SIMANTONNAYANA-035 (Narada Samhita (Jyotisha) 18.1), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Externally supplied pregnancy ordinal; lunar/solar/gestational counting and endpoints not derived.
-
-### BLOCK.RECORD.SIMANTONNAYANA-036
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-036. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-036: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Pregnancy month lord strong.
-
-Concrete source question/task: For SIMANTONNAYANA-036 (Narada Samhita (Jyotisha) 18.1): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-037
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-037. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-037: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Couple’s Chandra strength required; both spouses, not woman-only silently imposed.
-
-Concrete source question/task: For SIMANTONNAYANA-037 (Narada Samhita (Jyotisha) 18.1): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.SIMANTONNAYANA-038
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-038. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-038: Narada Samhita (Jyotisha) 18.1 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Couple’s Tara strength required.
-
-Concrete source question/task: For SIMANTONNAYANA-038 (Narada Samhita (Jyotisha) 18.1): What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.RECORD.SIMANTONNAYANA-039
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-039. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-039: Narada Samhita (Jyotisha) 18.2 root [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: precedence, tradition_binding, exception_target. Unresolved source condition/scope/modality; Root18.2 contains unnegated locative Tue/Thu/Sun. Own reading positive weekday branch; Hindi translation rejects the same days. Unresolved, not executable permission.
-
-Concrete source question/task: For SIMANTONNAYANA-039 (Narada Samhita (Jyotisha) 18.2 root): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.SIMANTONNAYANA-040
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-040. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-040: Narada Samhita (Jyotisha) 18.2 Hindi tika [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: precedence, tradition_binding, exception_target. Unresolved source condition/scope/modality; Hindi commentary on18.2 includes Tue/Thu/Sun in items to reject, unlike root’s positive-looking locative. Preserve both readings.
-
-Concrete source question/task: For SIMANTONNAYANA-040 (Narada Samhita (Jyotisha) 18.2 Hindi tika): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.SIMANTONNAYANA-041
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-041. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-041: Narada Samhita (Jyotisha) 18.2 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Exclude tikshna/mishra/ugra stars.
-
-Concrete source question/task: For SIMANTONNAYANA-041 (Narada Samhita (Jyotisha) 18.2): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.SIMANTONNAYANA-042
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-042. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-042: Narada Samhita (Jyotisha) 18.3 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Eighth house clear.
-
-Concrete source question/task: For SIMANTONNAYANA-042 (Narada Samhita (Jyotisha) 18.3): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-043
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-043. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-043: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Benefics in5/9/kendras.
-
-Concrete source question/task: For SIMANTONNAYANA-043 (Narada Samhita (Jyotisha) 18.5): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-044
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-044. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-044: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Malefics in3/6/11.
-
-Concrete source question/task: For SIMANTONNAYANA-044 (Narada Samhita (Jyotisha) 18.5): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.SIMANTONNAYANA-045
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-045. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-045: Narada Samhita (Jyotisha) 18.5 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Moon not12/8/1 in this simanta witness.
-
-Concrete source question/task: For SIMANTONNAYANA-045 (Narada Samhita (Jyotisha) 18.5): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.SIMANTONNAYANA-046
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-046. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-046: Narada Samhita (Jyotisha) 6.9 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For SIMANTONNAYANA-046 (Narada Samhita (Jyotisha) 6.9), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.SIMANTONNAYANA-047
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-047. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-047: Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit star-list permission only, never whole simanta approval.
-
-Concrete source question/task: For SIMANTONNAYANA-047 (Narada Samhita (Jyotisha) 6.23–25; printed72/PDF82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit star-list permission only, never whole simanta approval.
-
-### BLOCK.IMPLEMENTATION.SIMANTONNAYANA-009
-
-Factor: vara; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-009. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-009: Raman, Muhurtha, 1948 first-edition witness, VII p.57 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition. One record contains multiple explicit source grades; current single-effect record model does not yet compile every mutually exclusive grade. Do not choose a default grade or forbidden complement. This is a known implementation limit, not missing source numbers.
-
-Concrete source question/task: No new source question for the named grade branches themselves: preserve quoted authority and compile separate cited effect branches; research still required for full-profile closure and criticised/ordinary modality.
-
-### BLOCK.IMPLEMENTATION.SIMANTONNAYANA-003
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: SIMANTONNAYANA-003. Provenance parents: NONE.
-
-Citations: SIMANTONNAYANA-003: MC 5.8 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to SIMANTONNAYANA-003?
-
-## chhathi_shashthi_puja
-
-Raw 17; excluded bundles 0; active 17 = atomic 17 +other 0; complete local 12, partial 1, fully unresolved 4. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-003. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-003: Brahmavaivartapurana2.43.45 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-007. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-007: Drik Shashthi-puja note; modern Hindi webpage [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-011, CHHATHI_SHASHTHI_PUJA-012. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-011: Brahmavaivartapurana2.43.4–6; typed edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm; CHHATHI_SHASHTHI_PUJA-012: Drik Shashthi-puja Hindi note; modern witness [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-001, CHHATHI_SHASHTHI_PUJA-002, CHHATHI_SHASHTHI_PUJA-004, CHHATHI_SHASHTHI_PUJA-005, CHHATHI_SHASHTHI_PUJA-013, CHHATHI_SHASHTHI_PUJA-015, CHHATHI_SHASHTHI_PUJA-017. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-001: Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm; CHHATHI_SHASHTHI_PUJA-002: Brahmavaivartapurana2.43.46 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm; CHHATHI_SHASHTHI_PUJA-004: Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://satsangdhara.net/devi/devi09-46.htm; CHHATHI_SHASHTHI_PUJA-005: Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/; CHHATHI_SHASHTHI_PUJA-013: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14; CHHATHI_SHASHTHI_PUJA-015: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14; CHHATHI_SHASHTHI_PUJA-017: Gujarati Vishwakosh, Samskara Chhathi subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-009, CHHATHI_SHASHTHI_PUJA-016. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-009: Brahmavaivartapurana2.43.49 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm; CHHATHI_SHASHTHI_PUJA-016: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-008. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-008: Brahmavaivartapurana2.43.46; typed edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-006, CHHATHI_SHASHTHI_PUJA-010, CHHATHI_SHASHTHI_PUJA-014. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-006: Brahmakarmasamuccaya Samskarakanda21 procedure [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/; CHHATHI_SHASHTHI_PUJA-010: Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/; CHHATHI_SHASHTHI_PUJA-014: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.chhathi_shashthi_puja.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-001
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-001. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-001: Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Birth-inclusive/sunrise counting UNKNOWN; input is an explicitly supplied ordinal. Location/procedure not folded into a day-only check.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-001 (Brahmavaivartapurana Prakrtikhanda2.43.46; typed Satsangdhara edition unspecified), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Birth-inclusive/sunrise counting UNKNOWN; input is an explicitly supplied ordinal. Location/procedure not folded into a day-only check.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-002
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-002. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-002: Brahmavaivartapurana2.43.46 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-002 (Brahmavaivartapurana2.43.46), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-003
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-003. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-003: Brahmavaivartapurana2.43.45 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-003 (Brahmavaivartapurana2.43.45), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-004
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-004. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-004: Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://satsangdhara.net/devi/devi09-46.htm
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Birth-inclusive/sunrise counting UNKNOWN; input is an explicitly supplied ordinal. Location/procedure not folded into a day-only check.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-004 (Devibhagavatapurana9.46.46–47; typed Satsangdhara edition unspecified), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Birth-inclusive/sunrise counting UNKNOWN; input is an explicitly supplied ordinal. Location/procedure not folded into a day-only check.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-005
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-005. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-005: Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. ALLOW is birth-relative-day permission only, not full puja/muhurta approval. Selected custom must be supplied; no automatic day6/day7 choice.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-005 (Baudhayaniya Brahmakarmasamuccaya, Samskarakanda21, opening/procedure; typed witness, print edition U), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: ALLOW is birth-relative-day permission only, not full puja/muhurta approval. Selected custom must be supplied; no automatic day6/day7 choice.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-006
-
-Factor: time_of_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-006. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-006: Brahmakarmasamuccaya Samskarakanda21 procedure [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Brahmakarmasamuccaya procedure prescribes the first yama of night; numerical definition of yama not supplied here.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-006 (Brahmakarmasamuccaya Samskarakanda21 procedure): What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-007
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-007. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-007: Drik Shashthi-puja note; modern Hindi webpage [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
-
-Missing: exception_target, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. No-special-muhurta guidance retained; no exact planetary ban targets supplied, so no global cancellation edge.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-007 (Drik Shashthi-puja note; modern Hindi webpage), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local apavada clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No-special-muhurta guidance retained; no exact planetary ban targets supplied, so no global cancellation edge.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-008
-
-Factor: ritual_location; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-008. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-008: Brahmavaivartapurana2.43.46; typed edition unspecified [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-008 (Brahmavaivartapurana2.43.46; typed edition unspecified), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ritual_location clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-009
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-009. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-009: Brahmavaivartapurana2.43.49 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. ALLOW is representation-alternative permission only; no date approval.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-009 (Brahmavaivartapurana2.43.49), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: ALLOW is representation-alternative permission only; no date approval.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-010
-
-Factor: time_of_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-010. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-010: Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Samskararatnamala quotation gives pradosha worship; mediated witness only, not direct verification of that quoted work.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-010 (Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U): What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-011
-
-Factor: deity; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-011. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-011: Brahmavaivartapurana2.43.4–6; typed edition U [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Purana identifies Shashthi as Devaseṇa, wife of Skanda; preserve named identity without harmonizing with modern Katyayani description.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-011 (Brahmavaivartapurana2.43.4–6; typed edition U): Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-012
-
-Factor: deity; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-012. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-012: Drik Shashthi-puja Hindi note; modern witness [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Drik modern ritual account identifies deity as Katyayani/sixth Durga; this is a modern documented custom-account, not direct Purana evidence.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-012 (Drik Shashthi-puja Hindi note; modern witness): Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-013
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-013. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-013: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-013 (Muhurta Ganapati 14.42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-014
-
-Factor: time_of_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-014. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-014: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: endpoint, tradition_binding, exception_target. Night boundaries absent; first-night-yama/pradosha must not be borrowed.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-014 (Muhurta Ganapati 14.42): What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-015
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-015. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-015: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-015 (Muhurta Ganapati 14.42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-016
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-016. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-016: Muhurta Ganapati 14.42 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Procedure clause only. Night modifier is not copied from fifth-day Jivanti; no vigil duration inferred.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-016 (Muhurta Ganapati 14.42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Procedure clause only. Night modifier is not copied from fifth-day Jivanti; no vigil duration inferred.
-
-### BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-017
-
-Factor: event_relative_day; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: CHHATHI_SHASHTHI_PUJA-017. Provenance parents: NONE.
-
-Citations: CHHATHI_SHASHTHI_PUJA-017: Gujarati Vishwakosh, Samskara Chhathi subentry [January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati] https://gujarativishwakosh.org/સંસ્કાર/
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-Concrete source question/task: For CHHATHI_SHASHTHI_PUJA-017 (Gujarati Vishwakosh, Samskara Chhathi subentry), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local event_relative_day clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Birth-relative ordinal; no monthly Shashthi or invented birth-inclusive/sunrise conversion. Ganapati1910 typed claim stays edition-specific.
-
-## griha_pravesh_new
-
-Raw 60; excluded bundles 8; active 52 = atomic 52 +other 0; complete local 26, partial 5, fully unresolved 21. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.griha_pravesh_new.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C04, GRIHA_PRAVESH_NEW-004-P3C01, GRIHA_PRAVESH_NEW-004-P3C02, GRIHA_PRAVESH_NEW-004-P3C03, GRIHA_PRAVESH_NEW-004-P3C04, GRIHA_PRAVESH_NEW-021. Provenance parents: GRIHA_PRAVESH_NEW-004.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C04: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-004-P3C01: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-004-P3C02: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-004-P3C03: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-004-P3C04: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-021: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.griha_pravesh_new.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C03, GRIHA_PRAVESH_NEW-006-P3C01, GRIHA_PRAVESH_NEW-006-P3C02, GRIHA_PRAVESH_NEW-017, GRIHA_PRAVESH_NEW-018, GRIHA_PRAVESH_NEW-020. Provenance parents: GRIHA_PRAVESH_NEW-006.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C03: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-006-P3C01: Nirnayasindhu III purvardha, Vasishtha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view; GRIHA_PRAVESH_NEW-006-P3C02: Nirnayasindhu III purvardha, Vasishtha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view; GRIHA_PRAVESH_NEW-017: Muhurta Ganapati 22.9 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-018: Muhurta Ganapati 22.9 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-020: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.griha_pravesh_new.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-002-P3C01, GRIHA_PRAVESH_NEW-005-P3C01, GRIHA_PRAVESH_NEW-005-P3C02, GRIHA_PRAVESH_NEW-011, GRIHA_PRAVESH_NEW-016, GRIHA_PRAVESH_NEW-030, GRIHA_PRAVESH_NEW-031, GRIHA_PRAVESH_NEW-032. Provenance parents: GRIHA_PRAVESH_NEW-002, GRIHA_PRAVESH_NEW-005.
-
-Citations: GRIHA_PRAVESH_NEW-002-P3C01: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-005-P3C01: Nirnayasindhu III purvardha, Griha-pravesha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view; GRIHA_PRAVESH_NEW-005-P3C02: Nirnayasindhu III purvardha, Griha-pravesha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view; GRIHA_PRAVESH_NEW-011: Muhurta Ganapati 4.27 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress; GRIHA_PRAVESH_NEW-016: Muhurta Ganapati 22.4 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-030: Narada Samhita (Jyotisha) 6.19 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; GRIHA_PRAVESH_NEW-031: Narada Samhita (Jyotisha) 6.23; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; GRIHA_PRAVESH_NEW-032: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.griha_pravesh_new.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C05, GRIHA_PRAVESH_NEW-003-P3C02. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-007-C05: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-003-P3C02: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.griha_pravesh_new.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C06. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-007-C06: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.griha_pravesh_new.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C01, GRIHA_PRAVESH_NEW-007-C02, GRIHA_PRAVESH_NEW-007-C03, GRIHA_PRAVESH_NEW-007-C07, GRIHA_PRAVESH_NEW-002-P3C02, GRIHA_PRAVESH_NEW-003-P3C05, GRIHA_PRAVESH_NEW-022. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C01: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-007-C02: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-007-C03: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-007-C07: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-002-P3C02: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-003-P3C05: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-022: Muhurta Ganapati 22.11 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.griha_pravesh_new.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C04, GRIHA_PRAVESH_NEW-003-P3C01, GRIHA_PRAVESH_NEW-024, GRIHA_PRAVESH_NEW-025, GRIHA_PRAVESH_NEW-026. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-007-C04: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-003-P3C01: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-024: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-025: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-026: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.griha_pravesh_new.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-001-P3C01, GRIHA_PRAVESH_NEW-003-P3C06, GRIHA_PRAVESH_NEW-014, GRIHA_PRAVESH_NEW-015, GRIHA_PRAVESH_NEW-019. Provenance parents: GRIHA_PRAVESH_NEW-001.
-
-Citations: GRIHA_PRAVESH_NEW-001-P3C01: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-003-P3C06: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-014: Muhurta Ganapati 22.2 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-015: Muhurta Ganapati 22.2–3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-019: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.griha_pravesh_new.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-001-P3C02, GRIHA_PRAVESH_NEW-012. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-001-P3C02: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_NEW-012: Muhurta Ganapati 22.1 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-008.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C01: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.griha_pravesh_new.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C02. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C02: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.griha_pravesh_new.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.griha_pravesh_new.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.griha_pravesh_new.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-009, GRIHA_PRAVESH_NEW-023. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-009: Raman Muhurtha first-edition1948, printed136/PDF129 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092; GRIHA_PRAVESH_NEW-023: Muhurta Ganapati 22.11 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.griha_pravesh_new.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.griha_pravesh_new.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.griha_pravesh_new.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.griha_pravesh_new.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.griha_pravesh_new.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-013, GRIHA_PRAVESH_NEW-027, GRIHA_PRAVESH_NEW-028, GRIHA_PRAVESH_NEW-029. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-013: Muhurta Ganapati 22.1 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-027: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-028: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22; GRIHA_PRAVESH_NEW-029: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.griha_pravesh_new.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-010. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-010: Apastamba Grhyasutra17.7; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_new.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.griha_pravesh_new.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C03. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C03: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-009
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-009. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-009: Raman Muhurtha first-edition1948, printed136/PDF129 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, exception_target. Strict >6 comparison sourced; month-length/calendar/gestational counting convention unresolved. Known comparison signal only, not a complete source record verdict.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-009 (Raman Muhurtha first-edition1948, printed136/PDF129): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C01
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C01. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C01: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C01 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local lagna clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C02
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C02. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C02: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C02 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local lagna clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C03
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C03. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C03: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Original unless navamsha Taurus is an explicit separate exception edge; all other inherited parent clauses stay outside this local check.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C03 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local lagna clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Original unless navamsha Taurus is an explicit separate exception edge; all other inherited parent clauses stay outside this local check.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C04
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C04. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C04: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman new-entry eighth empty.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C04 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C05
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C05. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C05: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman new-entry natalstar praised.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C05 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136): What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C06
-
-Factor: chandra_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C06. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C06: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman new-entry natalMoonsign praised.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C06 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136): What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C07
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-007-C07. Provenance parents: GRIHA_PRAVESH_NEW-007.
-
-Citations: GRIHA_PRAVESH_NEW-007-C07: Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: applicability, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman new-entry natallagna praised.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-007-C07 (Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136): What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-010
-
-Factor: ritual_location; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-010. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-010: Apastamba Grhyasutra17.7; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Domestic fire installed in the northeast part of house.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-010 (Apastamba Grhyasutra17.7; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-001-P3C01
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-001-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-001.
-
-Citations: GRIHA_PRAVESH_NEW-001-P3C01: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-001-P3C01 (MC 13.1), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-001-P3C02
-
-Factor: ayana; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-001-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-001.
-
-Citations: GRIHA_PRAVESH_NEW-001-P3C02: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-001-P3C02 (MC 13.1), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ayana clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-002-P3C01
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-002-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-002.
-
-Citations: GRIHA_PRAVESH_NEW-002-P3C01: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Mridu/dhruva stars.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-002-P3C01 (MC 13.1): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-002-P3C02
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-002-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-002.
-
-Citations: GRIHA_PRAVESH_NEW-002-P3C02: MC 13.1 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: applicability, tradition_binding, exception_target. Unresolved source condition/scope/modality; Fixed rising sign in natal lagna/Moon upachaya; relative-frame qualifier retained.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-002-P3C02 (MC 13.1): What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C01
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C01: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Fourth/eighth clear.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C01 (MC 13.3–4): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C02
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C02: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_threshold, tradition_binding, exception_target. The additional eighth reference has no resolved frame; natal-star subcondition only.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C02 (MC 13.3–4): What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C03
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C03. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C03: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C03 (MC 13.3–4), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C04
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C04. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C04: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Rikta4/9/14 definition supported by MC6.55, VIVAH-002; explicit cited in-corpus definition, not an imported convention. Astronomical tithi boundaries still unknown.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C04 (MC 13.3–4), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Rikta4/9/14 definition supported by MC6.55, VIVAH-002; explicit cited in-corpus definition, not an imported convention. Astronomical tithi boundaries still unknown.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C05
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C05. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C05: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C05 (MC 13.3–4), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local lagna clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C06
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-003-P3C06. Provenance parents: GRIHA_PRAVESH_NEW-003.
-
-Citations: GRIHA_PRAVESH_NEW-003-P3C06: MC 13.3–4 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-003-P3C06 (MC 13.3–4), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C01
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-004-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-004.
-
-Citations: GRIHA_PRAVESH_NEW-004-P3C01: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; East-facing door: fulla group.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-004-P3C01 (MC 13.5): What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C02
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-004-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-004.
-
-Citations: GRIHA_PRAVESH_NEW-004-P3C02: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; South-facing door: nanda group.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-004-P3C02 (MC 13.5): What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C03
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-004-P3C03. Provenance parents: GRIHA_PRAVESH_NEW-004.
-
-Citations: GRIHA_PRAVESH_NEW-004-P3C03: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; West-facing door: bhadra tithi group, not Vishti karana.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-004-P3C03 (MC 13.5): What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C04
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-004-P3C04. Provenance parents: GRIHA_PRAVESH_NEW-004.
-
-Citations: GRIHA_PRAVESH_NEW-004-P3C04: MC 13.5 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; North-facing door: jaya group.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-004-P3C04 (MC 13.5): What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-005-P3C01
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-005-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-005.
-
-Citations: GRIHA_PRAVESH_NEW-005-P3C01: Nirnayasindhu III purvardha, Griha-pravesha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view
-
-Missing: missing_condition, tradition_binding, exception_target. Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-005-P3C01 (Nirnayasindhu III purvardha, Griha-pravesha): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-005-P3C02
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-005-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-005.
-
-Citations: GRIHA_PRAVESH_NEW-005-P3C02: Nirnayasindhu III purvardha, Griha-pravesha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Vrddha Garga quoted: mridu+dhruva; do not union this with Ratnakosha as one authority.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-005-P3C02 (Nirnayasindhu III purvardha, Griha-pravesha): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-006-P3C01
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-006-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-006.
-
-Citations: GRIHA_PRAVESH_NEW-006-P3C01: Nirnayasindhu III purvardha, Vasishtha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-006-P3C01 (Nirnayasindhu III purvardha, Vasishtha), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-006-P3C02
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-006-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-006.
-
-Citations: GRIHA_PRAVESH_NEW-006-P3C02: Nirnayasindhu III purvardha, Vasishtha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view
-
-Missing: precedence, tradition_binding, exception_target. Unresolved source condition/scope/modality; Saturday brings stability with theft fear; retain qualified effect, not simple permission.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-006-P3C02 (Nirnayasindhu III purvardha, Vasishtha): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C01
-
-Factor: guru_shukra_asta; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-008.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C01: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: missing_threshold, tradition_binding, exception_target. Unresolved source condition/scope/modality; Drik excludes Jupiter/Venus combust dates.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-008-P3C01 (Drik 2026 griha-pravesha notes): What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C02
-
-Factor: adhika_masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C02. Provenance parents: GRIHA_PRAVESH_NEW-008.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C02: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Conditional on externally supplied source-bound lunar-month classification; no leap-month algorithm or endpoint convention supplied.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-008-P3C02 (Drik 2026 griha-pravesha notes), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local adhika_masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Conditional on externally supplied source-bound lunar-month classification; no leap-month algorithm or endpoint convention supplied.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C03
-
-Factor: scope; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-008-P3C03. Provenance parents: GRIHA_PRAVESH_NEW-008.
-
-Citations: GRIHA_PRAVESH_NEW-008-P3C03: Drik 2026 griha-pravesha notes [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
-
-Missing: applicability, tradition_binding, exception_target. Unresolved source condition/scope/modality; Published Drik windows require location and additional lagna selection; display is not a final election.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-008-P3C03 (Drik 2026 griha-pravesha notes): What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-011
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-011. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-011: Muhurta Ganapati 4.27 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-011 (Muhurta Ganapati 4.27), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-012
-
-Factor: ayana; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-012. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-012: Muhurta Ganapati 22.1 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Verse explicitly addresses king; civil applicability not assumed.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-012 (Muhurta Ganapati 22.1), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ayana clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Verse explicitly addresses king; civil applicability not assumed.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-013
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-013. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-013: Muhurta Ganapati 22.1 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-013 (Muhurta Ganapati 22.1), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-014
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-014. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-014: Muhurta Ganapati 22.2 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-014 (Muhurta Ganapati 22.2), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-015
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-015. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-015: Muhurta Ganapati 22.2–3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-015 (Muhurta Ganapati 22.2–3), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-016
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-016. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-016: Muhurta Ganapati 22.4 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-016 (Muhurta Ganapati 22.4): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-017
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-017. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-017: Muhurta Ganapati 22.9 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-017 (Muhurta Ganapati 22.9), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-018
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-018. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-018: Muhurta Ganapati 22.9 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: precedence, tradition_binding, exception_target. Unresolved source condition/scope/modality; Saturday stability but some theft fear; qualified effect retained.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-018 (Muhurta Ganapati 22.9): Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-019
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-019. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-019: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-019 (Muhurta Ganapati 22.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-020
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-020. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-020: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-020 (Muhurta Ganapati 22.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-021
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-021. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-021: Muhurta Ganapati 22.10 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, exception_target. Explicit amavasya subcondition compiled; rikta taxonomy binding not silently imported into this model.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-021 (Muhurta Ganapati 22.10): What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-022
-
-Factor: lagna; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-022. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-022: Muhurta Ganapati 22.11 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit AND; adverse not upgraded to universal FORBID. Good-amsha/upachaya exception remains unresolved and is not auto-applied.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-022 (Muhurta Ganapati 22.11), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local lagna clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit AND; adverse not upgraded to universal FORBID. Good-amsha/upachaya exception remains unresolved and is not auto-applied.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-023
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-023. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-023: Muhurta Ganapati 22.11 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Movable lagna permitted with good amsha and upachaya placement; referent of upachaya requires birth-frame verification.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-023 (Muhurta Ganapati 22.11): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-024
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-024. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-024: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Benefics kendra/trikona/11/2.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-024 (Muhurta Ganapati 22.12): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-025
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-025. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-025: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Malefics 11/3/6.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-025 (Muhurta Ganapati 22.12): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-026
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-026. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-026: Muhurta Ganapati 22.12 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Eighth and fourth clear.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-026 (Muhurta Ganapati 22.12): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-027
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-027. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-027: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-027 (Muhurta Ganapati 22.25), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-028
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-028. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-028: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-028 (Muhurta Ganapati 22.25), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-029
-
-Factor: procedure; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-029. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-029: Muhurta Ganapati 22.25 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: applicability, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-029 (Muhurta Ganapati 22.25), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local procedure clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-030
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-030. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-030: Narada Samhita (Jyotisha) 6.19 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-030 (Narada Samhita (Jyotisha) 6.19), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-031
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-031. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-031: Narada Samhita (Jyotisha) 6.23; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-031 (Narada Samhita (Jyotisha) 6.23; printed72/PDF82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_NEW-032
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-032. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-032: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-Concrete source question/task: For GRIHA_PRAVESH_NEW-032 (Narada Samhita (Jyotisha) 6.25; printed72/PDF82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Source does not distinguish new/old; canonical storage activity must not silently bind this to new entry.
-
-### BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_NEW-005-P3C01
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-005-P3C01. Provenance parents: GRIHA_PRAVESH_NEW-005.
-
-Citations: GRIHA_PRAVESH_NEW-005-P3C01: Nirnayasindhu III purvardha, Griha-pravesha [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130731000521/view
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to GRIHA_PRAVESH_NEW-005-P3C01?
-
-### BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_NEW-016
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_NEW-016. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_NEW-016: Muhurta Ganapati 22.4 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to GRIHA_PRAVESH_NEW-016?
-
-## griha_pravesh_old
-
-Raw 6; excluded bundles 0; active 6 = atomic 3 +other 3; complete local 5, partial 1, fully unresolved 0. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.griha_pravesh_old.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.griha_pravesh_old.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.griha_pravesh_old.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-002, GRIHA_PRAVESH_OLD-006. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-002: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_OLD-006: Muhurta Ganapati 22.5 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.griha_pravesh_old.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.griha_pravesh_old.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.griha_pravesh_old.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.griha_pravesh_old.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.griha_pravesh_old.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-001, GRIHA_PRAVESH_OLD-004. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-001: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_OLD-004: Muhurta Ganapati 22.3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.griha_pravesh_old.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-003, GRIHA_PRAVESH_OLD-005. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-003: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_OLD-005: Muhurta Ganapati 22.3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.griha_pravesh_old.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.griha_pravesh_old.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.griha_pravesh_old.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.griha_pravesh_old.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.griha_pravesh_old.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.griha_pravesh_old.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.griha_pravesh_old.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.griha_pravesh_old.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.griha_pravesh_old.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.griha_pravesh_old.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_old.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.griha_pravesh_old.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-001
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-001. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-001: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-001 (MC 13.2), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-002
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-002. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-002: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-002 (MC 13.2), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-003
-
-Factor: guru_shukra_asta; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-003. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-003: MC 13.2 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. No exact atomic asta prohibition target in this MC profile; no cross-witness/global edge.
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-003 (MC 13.2), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local guru_shukra_asta clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No exact atomic asta prohibition target in this MC profile; no cross-witness/global edge.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-004
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-004. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-004: Muhurta Ganapati 22.3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit22.3 cross-reference to22.2–3 months; source references NEW-014/-015 share the SAME1910 typed witness, not1885 scans.
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-004 (Muhurta Ganapati 22.3), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local masa clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit22.3 cross-reference to22.2–3 months; source references NEW-014/-015 share the SAME1910 typed witness, not1885 scans.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-005
-
-Factor: guru_shukra_asta; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-005. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-005: Muhurta Ganapati 22.3 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Urgency declaration only; exact source ban target and urgency definition missing.
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-005 (Muhurta Ganapati 22.3), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local guru_shukra_asta clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Urgency declaration only; exact source ban target and urgency definition missing.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_OLD-006
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-006. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-006: Muhurta Ganapati 22.5 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.
-
-Concrete source question/task: For GRIHA_PRAVESH_OLD-006 (Muhurta Ganapati 22.5): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_OLD-006
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_OLD-006. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_OLD-006: Muhurta Ganapati 22.5 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to GRIHA_PRAVESH_OLD-006?
-
-## griha_pravesh_after_travel
-
-Raw 3; excluded bundles 0; active 3 = atomic 1 +other 2; complete local 1, partial 1, fully unresolved 1. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-001, GRIHA_PRAVESH_AFTER_TRAVEL-003. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-001: MC 11.109 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; GRIHA_PRAVESH_AFTER_TRAVEL-003: Muhurta Ganapati 22.24 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-002. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-002: MC 11.80–82 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.griha_pravesh_after_travel.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-001
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-001. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-001: MC 11.109 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Return-entry mridu/dhruva; next departure kshipra/chara. Chitra,Krittika,daruna/ugra have distinct feared results.
-
-Concrete source question/task: For GRIHA_PRAVESH_AFTER_TRAVEL-001 (MC 11.109): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-002
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-002. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-002: MC 11.80–82 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: exception_target, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Entry-versus-departure anchor, royal scope and exact exception binding not compiled; no automatic shula cancellation.
-
-Concrete source question/task: For GRIHA_PRAVESH_AFTER_TRAVEL-002 (MC 11.80–82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local apavada clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Entry-versus-departure anchor, royal scope and exact exception binding not compiled; no automatic shula cancellation.
-
-### BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-003
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-003. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-003: Muhurta Ganapati 22.24 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition, tradition_binding, exception_target. Named subset only; three Uttaras not expanded from an unsupplied mapping. Return/rebuilt/new stage stays distinct.
-
-Concrete source question/task: For GRIHA_PRAVESH_AFTER_TRAVEL-003 (Muhurta Ganapati 22.24): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_AFTER_TRAVEL-003
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: GRIHA_PRAVESH_AFTER_TRAVEL-003. Provenance parents: NONE.
-
-Citations: GRIHA_PRAVESH_AFTER_TRAVEL-003: Muhurta Ganapati 22.24 [VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated] https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to GRIHA_PRAVESH_AFTER_TRAVEL-003?
-
-## vivah
-
-Raw 57; excluded bundles 6; active 51 = atomic 42 +other 9; complete local 24, partial 1, fully unresolved 26. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.vivah.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-002, VIVAH-011-C02, VIVAH-011-C03, VIVAH-011-C04. Provenance parents: VIVAH-011.
-
-Citations: VIVAH-002: MC 6.55 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-011-C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-011-C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-011-C04: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.vivah.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-011-C01, VIVAH-017. Provenance parents: NONE.
-
-Citations: VIVAH-011-C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-017: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-012-C01, VIVAH-012-C02, VIVAH-012-C03. Provenance parents: VIVAH-012.
-
-Citations: VIVAH-012-C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-012-C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-012-C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.vivah.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-018, VIVAH-001-P3C01, VIVAH-026, VIVAH-035. Provenance parents: VIVAH-001.
-
-Citations: VIVAH-018: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; VIVAH-001-P3C01: MC 6.55–58 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-026: Muhurta Ganapati 4.23 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress; VIVAH-035: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.vivah.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-022, VIVAH-025. Provenance parents: NONE.
-
-Citations: VIVAH-022: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina; VIVAH-025: Raman MuhurthaIII printed22/PDF27 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.vivah.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.vivah.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-013. Provenance parents: NONE.
-
-Citations: VIVAH-013: Raman, Muhurtha, 1948 first-edition witness, IX p.102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.vivah.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-003-C01, VIVAH-003-C02, VIVAH-003-C03, VIVAH-003-C04. Provenance parents: VIVAH-003.
-
-Citations: VIVAH-003-C01: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-003-C02: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-003-C03: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-003-C04: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.vivah.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C01, VIVAH-027, VIVAH-028, VIVAH-031. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-027: Nirnayasindhu III, Vivaha-masa-nirnaya, Kaladarsha quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view; VIVAH-028: Nirnayasindhu III, same section, Vatsya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view; VIVAH-031: Nirnayasindhu III, same section, Narada quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.vivah.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-016, VIVAH-029. Provenance parents: NONE.
-
-Citations: VIVAH-016: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; VIVAH-029: Nirnayasindhu III, same section, Raibhya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-030. Provenance parents: NONE.
-
-Citations: VIVAH-030: Nirnayasindhu III, same section, Mandavya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.vivah.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-023, VIVAH-024. Provenance parents: NONE.
-
-Citations: VIVAH-023: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-024: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.vivah.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-007, VIVAH-014, VIVAH-015, VIVAH-032, VIVAH-034. Provenance parents: NONE.
-
-Citations: VIVAH-007: MC 6.52–55 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-014: Drik, About Abhijit Muhurat [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html; VIVAH-015: Naradasamhita blog witness 27.144–148 [U — printed edition/imprint not independently identified; see literal citation and source register] https://ptvaishnavi.blogspot.com/2022/02/Narad-samhita-adhyay-27.html; VIVAH-032: Narada Samhita (Jyotisha) 29.144; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; VIVAH-034: Narada Samhita (Jyotisha) 29.146–147; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.vivah.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-005. Provenance parents: NONE.
-
-Citations: VIVAH-005: MC 6.49–51 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.vivah.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-004, VIVAH-001-P3C02. Provenance parents: NONE.
-
-Citations: VIVAH-004: MC 6.43–51,56–71,81–88,108–110 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-001-P3C02: MC 6.55–58 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-006, VIVAH-009, VIVAH-019, VIVAH-010-P3C02, VIVAH-010-P3C03. Provenance parents: NONE.
-
-Citations: VIVAH-006: MC 6.68,88–91 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-009: MC 6.100–102 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-019: Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; VIVAH-010-P3C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-010-P3C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.vivah.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-020, VIVAH-008-P3C01, VIVAH-008-P3C02, VIVAH-008-P3C03, VIVAH-008-P3C04, VIVAH-010-P3C04, VIVAH-010-P3C05, VIVAH-033. Provenance parents: VIVAH-008.
-
-Citations: VIVAH-020: Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm; VIVAH-008-P3C01: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-008-P3C02: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-008-P3C03: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-008-P3C04: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; VIVAH-010-P3C04: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-010-P3C05: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092; VIVAH-033: Narada Samhita (Jyotisha) 29.145; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.vivah.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.vivah.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.vivah.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.vivah.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.vivah.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-021. Provenance parents: NONE.
-
-Citations: VIVAH-021: Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.vivah.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.vivah.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.VIVAH-002
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-002. Provenance parents: NONE.
-
-Citations: VIVAH-002: MC 6.55 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-002 (MC 6.55), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-004
-
-Factor: other_doshas; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-004. Provenance parents: NONE.
-
-Citations: VIVAH-004: MC 6.43–51,56–71,81–88,108–110 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Three gandantas, kartari, Moon conjunction, birth-lagna/rashi eighth and twelfth amsha issues; vedha/lata/pata/upagraha; rising/setting/navamsha defects.
-
-Concrete source question/task: For VIVAH-004 (MC 6.43–51,56–71,81–88,108–110): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.VIVAH-005
-
-Factor: varjyam; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-005. Provenance parents: NONE.
-
-Citations: VIVAH-005: MC 6.49–51 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Visha-nadi starts are encoded by star in 6.49–51; length four nadis scaled by actual star duration /60. Numeric table not decoded here because typed witness is visibly broken; U for executable offsets.
-
-Concrete source question/task: For VIVAH-005 (MC 6.49–51): What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.RECORD.VIVAH-006
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-006. Provenance parents: NONE.
-
-Citations: VIVAH-006: MC 6.68,88–91 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Budha/Shukra/Guru in kendra/trikona cancel specified defect groups in 6.89, not every imaginable ban. Additional cancellation claims in 6.68,90–91; keep all scopes distinct.
-
-Concrete source question/task: For VIVAH-006 (MC 6.68,88–91): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.VIVAH-007
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-007. Provenance parents: NONE.
-
-Citations: VIVAH-007: MC 6.52–55 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-007 (MC 6.52–55), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local abhijit clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-009
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-009. Provenance parents: NONE.
-
-Citations: VIVAH-009: MC 6.100–102 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Godhuli declared free of many election checks in 6.100, yet 6.102 gives restrictions. Preserve both.
-
-Concrete source question/task: For VIVAH-009 (MC 6.100–102): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.VIVAH-013
-
-Factor: yoga; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-013. Provenance parents: NONE.
-
-Citations: VIVAH-013: Raman, Muhurtha, 1948 first-edition witness, IX p.102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Printed Dhruva retained, not repaired. Namespace preserves source list identity; this does not resolve nitya/other meanings of Mrityu.
-
-Concrete source question/task: For VIVAH-013 (Raman, Muhurtha, 1948 first-edition witness, IX p.102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local yoga clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Printed Dhruva retained, not repaired. Namespace preserves source list identity; this does not resolve nitya/other meanings of Mrityu.
-
-### BLOCK.RECORD.VIVAH-014
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-014. Provenance parents: NONE.
-
-Citations: VIVAH-014: Drik, About Abhijit Muhurat [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.drikpanchang.com/muhurat/daily/abhijit-muhurat.html
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-014 (Drik, About Abhijit Muhurat), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local abhijit clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-015
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-015. Provenance parents: NONE.
-
-Citations: VIVAH-015: Naradasamhita blog witness 27.144–148 [U — printed edition/imprint not independently identified; see literal citation and source register] https://ptvaishnavi.blogspot.com/2022/02/Narad-samhita-adhyay-27.html
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Narada marriage chapter in blog witness allows Abhijit and godhuli, including regional godhuli preference. Blog chapter numbering 27 differs from 1906 contents chapter 29; edition unresolved.
-
-Concrete source question/task: For VIVAH-015 (Naradasamhita blog witness 27.144–148): Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.RECORD.VIVAH-011-C01
-
-Factor: paksha; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-011-C01. Provenance parents: VIVAH-011.
-
-Citations: VIVAH-011-C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Krishna 11–14 and explicitly supplied amavasya; do not silently infer a phase boundary or a Krishna ordinal15→amavasya mapping.
-
-Concrete source question/task: For VIVAH-011-C01 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local paksha clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Krishna 11–14 and explicitly supplied amavasya; do not silently infer a phase boundary or a Krishna ordinal15→amavasya mapping.
-
-### BLOCK.RECORD.VIVAH-011-C02
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-011-C02. Provenance parents: VIVAH-011.
-
-Citations: VIVAH-011-C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-011-C02 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-011-C03
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-011-C03. Provenance parents: VIVAH-011.
-
-Citations: VIVAH-011-C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-011-C03 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-011-C04
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-011-C04. Provenance parents: VIVAH-011.
-
-Citations: VIVAH-011-C04: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-011-C04 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-012-C01
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-012-C01. Provenance parents: VIVAH-012.
-
-Citations: VIVAH-012-C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-012-C01 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-012-C02
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-012-C02. Provenance parents: VIVAH-012.
-
-Citations: VIVAH-012-C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-012-C02 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-012-C03
-
-Factor: vara; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-012-C03. Provenance parents: VIVAH-012.
-
-Citations: VIVAH-012-C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: precedence, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-012-C03 (Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local vara clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-003-C01
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-003-C01. Provenance parents: VIVAH-003.
-
-Citations: VIVAH-003-C01: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; MC marriage: no planet7from lagna orMoon (jamitra).
-
-Concrete source question/task: For VIVAH-003-C01 (MC 6.67,86–88): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.VIVAH-003-C02
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-003-C02. Provenance parents: VIVAH-003.
-
-Citations: VIVAH-003-C02: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; MC marriage: Mars8 disfavoured, exceptions in6.88 remain.
-
-Concrete source question/task: For VIVAH-003-C02 (MC 6.67,86–88): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.VIVAH-003-C03
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-003-C03. Provenance parents: VIVAH-003.
-
-Citations: VIVAH-003-C03: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; MC marriage: Venus6 disfavoured, exceptions in6.88 remain.
-
-Concrete source question/task: For VIVAH-003-C03 (MC 6.67,86–88): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.VIVAH-003-C04
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-003-C04. Provenance parents: VIVAH-003.
-
-Citations: VIVAH-003-C04: MC 6.67,86–88 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; MC marriage: Moon/lagna lord not6/8, preserve6.86–88 context.
-
-Concrete source question/task: For VIVAH-003-C04 (MC 6.67,86–88): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.VIVAH-016
-
-Factor: ayana; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-016. Provenance parents: NONE.
-
-Citations: VIVAH-016: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-016 (Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ayana clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-017
-
-Factor: paksha; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-017. Provenance parents: NONE.
-
-Citations: VIVAH-017: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-017 (Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local paksha clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-018
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-018. Provenance parents: NONE.
-
-Citations: VIVAH-018: Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; An auspicious star required, but this sutra gives no exhaustive named-star list.
-
-Concrete source question/task: For VIVAH-018 (Asvalayana Grhyasutra1.4.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.VIVAH-019
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-019. Provenance parents: NONE.
-
-Citations: VIVAH-019: Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Some authorities allow marriage at all times; retained as a separate authorial alternative, not a cancellation of every later dosha.
-
-Concrete source question/task: For VIVAH-019 (Asvalayana Grhyasutra1.4.2; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.VIVAH-020
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-020. Provenance parents: NONE.
-
-Citations: VIVAH-020: Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020 [A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Marriage must take account of high/low local and village customs; no modern state mapping is supplied.
-
-Concrete source question/task: For VIVAH-020 (Asvalayana Grhyasutra1.7.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-021
-
-Factor: ritual_location; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-021. Provenance parents: NONE.
-
-Citations: VIVAH-021: Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9) [H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)] https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
-
-Concrete source question/task: For VIVAH-021 (Sankhayana Grhyasutra1.5.2; H.Oldenberg, Indische StudienXV13–116; GRETIL witness (Sehgal edition noted through2.9)): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.VIVAH-022
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-022. Provenance parents: NONE.
-
-Citations: VIVAH-022: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-Concrete source question/task: For VIVAH-022 (VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tara_bala clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-### BLOCK.RECORD.VIVAH-023
-
-Factor: panchaka; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-023. Provenance parents: NONE.
-
-Citations: VIVAH-023: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-Concrete source question/task: For VIVAH-023 (Raman MuhurthaIII printed21/PDF26), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local panchaka clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-### BLOCK.RECORD.VIVAH-024
-
-Factor: panchaka; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-024. Provenance parents: NONE.
-
-Citations: VIVAH-024: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-Concrete source question/task: For VIVAH-024 (Raman MuhurthaIII printed21/PDF26), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local panchaka clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-### BLOCK.RECORD.VIVAH-025
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-025. Provenance parents: NONE.
-
-Citations: VIVAH-025: Raman MuhurthaIII printed22/PDF27 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-Concrete source question/task: For VIVAH-025 (Raman MuhurthaIII printed22/PDF27), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tara_bala clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-### BLOCK.RECORD.VIVAH-001-P3C01
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-001-P3C01. Provenance parents: VIVAH-001.
-
-Citations: VIVAH-001-P3C01: MC 6.55–58 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Three Uttaras mapping and parent vedha qualification remain unresolved; star subset only.
-
-Concrete source question/task: For VIVAH-001-P3C01 (MC 6.55–58): What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.RECORD.VIVAH-001-P3C02
-
-Factor: other_doshas; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-001-P3C02. Provenance parents: VIVAH-001.
-
-Citations: VIVAH-001-P3C02: MC 6.55–58 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; The marriage-star prescription is qualified by absence of vedha.
-
-Concrete source question/task: For VIVAH-001-P3C02 (MC 6.55–58): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.VIVAH-008-P3C01
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-008-P3C01. Provenance parents: VIVAH-008.
-
-Citations: VIVAH-008-P3C01: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Upagraha consideration is specified for Kuru/Bahlika.
-
-Concrete source question/task: For VIVAH-008-P3C01 (MC 6.63,69): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-008-P3C02
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-008-P3C02. Provenance parents: VIVAH-008.
-
-Citations: VIVAH-008-P3C02: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Pata-star consideration is specified for Kalinga/Vanga.
-
-Concrete source question/task: For VIVAH-008-P3C02 (MC 6.63,69): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-008-P3C03
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-008-P3C03. Provenance parents: VIVAH-008.
-
-Citations: VIVAH-008-P3C03: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Lata consideration is specified for Saurashtra/Shalva.
-
-Concrete source question/task: For VIVAH-008-P3C03 (MC 6.63,69): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-008-P3C04
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-008-P3C04. Provenance parents: VIVAH-008.
-
-Citations: VIVAH-008-P3C04: MC 6.63,69 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Vedha consideration is specified for all countries.
-
-Concrete source question/task: For VIVAH-008-P3C04 (MC 6.63,69): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-010-P3C01
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C01. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman: Magha, Phalguna, Vaishakha, Jyeshtha good; Kartika and Margashirsha ordinary.
-
-Concrete source question/task: For VIVAH-010-P3C01 (Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.VIVAH-010-P3C02
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C02. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C02: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit some-authority month permission only, not full marriage eligibility. Named branch must be supplied; no automatic regional default.
-
-Concrete source question/task: For VIVAH-010-P3C02 (Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local apavada clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit some-authority month permission only, not full marriage eligibility. Named branch must be supplied; no automatic regional default.
-
-### BLOCK.RECORD.VIVAH-010-P3C03
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C03. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C03: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Explicit some-authority month permission only, not full marriage eligibility. Named branch must be supplied; no automatic regional default.
-
-Concrete source question/task: For VIVAH-010-P3C03 (Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local apavada clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Explicit some-authority month permission only, not full marriage eligibility. Named branch must be supplied; no automatic regional default.
-
-### BLOCK.RECORD.VIVAH-010-P3C04
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C04. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C04: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Tamil practice permits Ashadha marriage before Sun enters Cancer.
-
-Concrete source question/task: For VIVAH-010-P3C04 (Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-010-P3C05
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C05. Provenance parents: VIVAH-010.
-
-Citations: VIVAH-010-P3C05: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Raman reports Andhra/Karnataka objection to the Ashadha practice; retain separately from Tamil permission.
-
-Concrete source question/task: For VIVAH-010-P3C05 (Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-026
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-026. Provenance parents: NONE.
-
-Citations: VIVAH-026: Muhurta Ganapati 4.23 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Ganapati1885 scan-derived source claim; no join to typed1910.
-
-Concrete source question/task: For VIVAH-026 (Muhurta Ganapati 4.23), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Ganapati1885 scan-derived source claim; no join to typed1910.
-
-### BLOCK.RECORD.VIVAH-027
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-027. Provenance parents: NONE.
-
-Citations: VIVAH-027: Nirnayasindhu III, Vivaha-masa-nirnaya, Kaladarsha quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Nirnayasindhu quotes Kaladarsha allowing all twelve months IF marriage at night; source’s historical category discussion retained, not a modern universal permit.
-
-Concrete source question/task: For VIVAH-027 (Nirnayasindhu III, Vivaha-masa-nirnaya, Kaladarsha quotation): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.VIVAH-028
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-028. Provenance parents: NONE.
-
-Citations: VIVAH-028: Nirnayasindhu III, same section, Vatsya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Nibandha quotes Vatsya: entire year; different from Raibhya’s ayana condition.
-
-Concrete source question/task: For VIVAH-028 (Nirnayasindhu III, same section, Vatsya quotation): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.VIVAH-029
-
-Factor: ayana; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-029. Provenance parents: NONE.
-
-Citations: VIVAH-029: Nirnayasindhu III, same section, Raibhya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-029 (Nirnayasindhu III, same section, Raibhya quotation), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ayana clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-030
-
-Factor: ritu; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-030. Provenance parents: NONE.
-
-Citations: VIVAH-030: Nirnayasindhu III, same section, Mandavya quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-030 (Nirnayasindhu III, same section, Mandavya quotation), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local ritu clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.VIVAH-031
-
-Factor: masa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-031. Provenance parents: NONE.
-
-Citations: VIVAH-031: Nirnayasindhu III, same section, Narada quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Nibandha quotes Narada good Magha/Phalguna/Vaishakha/Jyeshtha; Kartika/Margashirsha middling, others criticized. This is NOT direct Narada-samhita collation.
-
-Concrete source question/task: For VIVAH-031 (Nirnayasindhu III, same section, Narada quotation): Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.RECORD.VIVAH-032
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-032. Provenance parents: NONE.
-
-Citations: VIVAH-032: Narada Samhita (Jyotisha) 29.144; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Named source-window fact only; no duration or conversion from WINDOW-007 or universal dosha cancellation.
-
-Concrete source question/task: For VIVAH-032 (Narada Samhita (Jyotisha) 29.144; printed181/PDF191), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local abhijit clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Named source-window fact only; no duration or conversion from WINDOW-007 or universal dosha cancellation.
-
-### BLOCK.RECORD.VIVAH-033
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-033. Provenance parents: NONE.
-
-Citations: VIVAH-033: Narada Samhita (Jyotisha) 29.145; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Godhulika especially praised for Prachya and Kalinga; Abhijit praised in all countries. Ancient territory names are not silently mapped to present-day North/South presets.
-
-Concrete source question/task: For VIVAH-033 (Narada Samhita (Jyotisha) 29.145; printed181/PDF191): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.VIVAH-034
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-034. Provenance parents: NONE.
-
-Citations: VIVAH-034: Narada Samhita (Jyotisha) 29.146–147; printed181/PDF191 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: endpoint, tradition_binding, exception_target. Unresolved source condition/scope/modality; Abhijit described at midday, with praise for removing faults. Neither a quantified interval nor automatic cancellation of every other rule is supplied here.
-
-Concrete source question/task: For VIVAH-034 (Narada Samhita (Jyotisha) 29.146–147; printed181/PDF191): Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.RECORD.VIVAH-035
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: VIVAH-035. Provenance parents: NONE.
-
-Citations: VIVAH-035: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For VIVAH-035 (Narada Samhita (Jyotisha) 6.25; printed72/PDF82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.IMPLEMENTATION.VIVAH-010-P3C01
-
-Factor: masa; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-010-P3C01. Provenance parents: NONE.
-
-Citations: VIVAH-010-P3C01: Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102 [B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition. One record contains multiple explicit source grades; current single-effect record model does not yet compile every mutually exclusive grade. Do not choose a default grade or forbidden complement. This is a known implementation limit, not missing source numbers.
-
-Concrete source question/task: No new source question for the named grade branches themselves: preserve quoted authority and compile separate cited effect branches; research still required for full-profile closure and criticised/ordinary modality.
-
-### BLOCK.IMPLEMENTATION.VIVAH-031
-
-Factor: masa; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-031. Provenance parents: NONE.
-
-Citations: VIVAH-031: Nirnayasindhu III, same section, Narada quotation [TransLiteral Sanskrit+Marathi typed witness, third pariccheda Vivaha-masa-nirnaya; print edition/page U; quotation is direct from nibandha, NOT direct Narada/Vasishtha original verification] https://www.transliteral.org/pages/z130726005726/view
-
-Missing: missing_condition. One record contains multiple explicit source grades; current single-effect record model does not yet compile every mutually exclusive grade. Do not choose a default grade or forbidden complement. This is a known implementation limit, not missing source numbers.
-
-Concrete source question/task: No new source question for the named grade branches themselves: preserve quoted authority and compile separate cited effect branches; research still required for full-profile closure and criticised/ordinary modality.
-
-### BLOCK.IMPLEMENTATION.VIVAH-001-P3C01
-
-Factor: nakshatra; level IMPLEMENTATION; classification IMPLEMENTATION_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: VIVAH-001-P3C01. Provenance parents: VIVAH-001.
-
-Citations: VIVAH-001-P3C01: MC 6.55–58 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition. The named finite subset is modeled. Literal group-name adapters and explicit cross-reference compilation are not fully implemented; this is distinct from absent primary verification or unresolved guard/scope semantics. MC2.2–8 class glossary is present in corpus.md G02; it must not be mislabeled wholly absent. Do not infer a different work/edition uses the identical class without source binding.
-
-Concrete source question/task: Implementation task: compile a cited source-local group/name adapter using the actual glossary and star lexicon, retaining remaining authority/vedha/context questions separately. Research question: which exact cross-reference guards and witness binding apply to VIVAH-001-P3C01?
-
-## travel
-
-Raw 40; excluded bundles 6; active 34 = atomic 32 +other 2; complete local 13, partial 6, fully unresolved 15. Full ALLOW/FORBID blocked; certificate NONE.
-
-### BLOCK.travel.FACTOR.tithi
-
-Factor: tithi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-002. Provenance parents: NONE.
-
-Citations: TRAVEL-002: MC 11.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact tithi/phase definition, astronomical endpoint convention and source-local class/exception binding is intended?
-
-### BLOCK.travel.FACTOR.paksha
-
-Factor: paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.vara
-
-Factor: vara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: precedence, tradition_binding. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which exact source/tradition governs these weekday effects, and is the cited permission/prohibition conditional or absolute?
-
-### BLOCK.travel.FACTOR.nakshatra
-
-Factor: nakshatra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-001, TRAVEL-004-P3C01, TRAVEL-015, TRAVEL-016, TRAVEL-017. Provenance parents: NONE.
-
-Citations: TRAVEL-001: MC 11.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-004-P3C01: MC 11.37–38 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-015: Muhurta Ganapati 4.28 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress; TRAVEL-016: Narada Samhita (Jyotisha) 6.9 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress; TRAVEL-017: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What exact star-class members, source-local cross-references, vedha guards and subtype applicability complete this particular cited list?
-
-### BLOCK.travel.FACTOR.tara_bala
-
-Factor: tara_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-011, TRAVEL-013. Provenance parents: NONE.
-
-Citations: TRAVEL-011: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina; TRAVEL-013: Raman MuhurthaIII printed22/PDF27 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What source-specific natal-star/Tara calculation, scope and threshold applies; what exact restrictions may it cancel?
-
-### BLOCK.travel.FACTOR.chandra_bala
-
-Factor: chandra_bala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact reference frame, strength definition/threshold, spouse scope and calculation belongs to this witness?
-
-### BLOCK.travel.FACTOR.yoga
-
-Factor: yoga; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yoga requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.karana
-
-Factor: karana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit karana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.lagna
-
-Factor: lagna; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What is the exact birth/election/relative reference frame and category/navamsha mapping intended by this cited clause?
-
-### BLOCK.travel.FACTOR.lagna_shuddhi
-
-Factor: lagna_shuddhi; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C01, TRAVEL-006-C02, TRAVEL-006-C03, TRAVEL-006-C04, TRAVEL-006-C05, TRAVEL-006-C06. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C01: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-006-C02: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-006-C03: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-006-C04: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-006-C05: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-006-C06: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.travel.FACTOR.masa
-
-Factor: masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which lunar/solar/gestational month convention, start/end and quoted school makes this month condition applicable?
-
-### BLOCK.travel.FACTOR.ayana
-
-Factor: ayana; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ayana requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.ritu
-
-Factor: ritu; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritu requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.guru_shukra_asta
-
-Factor: guru_shukra_asta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_threshold, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What source-specific combustion/visibility thresholds and exact rite/exception target are prescribed here?
-
-### BLOCK.travel.FACTOR.adhika_masa
-
-Factor: adhika_masa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit adhika_masa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.kharmas
-
-Factor: kharmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit kharmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.holashtak
-
-Factor: holashtak; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit holashtak requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.pitru_paksha
-
-Factor: pitru_paksha; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit pitru_paksha requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.chaturmas
-
-Factor: chaturmas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit chaturmas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.panchaka
-
-Factor: panchaka; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-012. Provenance parents: NONE.
-
-Citations: TRAVEL-012: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which noninterchangeable panchaka namespace/indexing and exact activity/exception scope does this witness specify?
-
-### BLOCK.travel.FACTOR.bhadra
-
-Factor: bhadra; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit bhadra requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.hora
-
-Factor: hora; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C01, TRAVEL-005-P3C02, TRAVEL-005-P3C03. Provenance parents: NONE.
-
-Citations: TRAVEL-005-P3C01: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-005-P3C02: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-005-P3C03: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit hora requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.choghadiya
-
-Factor: choghadiya; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit choghadiya requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.abhijit
-
-Factor: abhijit; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C04. Provenance parents: TRAVEL-005.
-
-Citations: TRAVEL-005-P3C04: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.travel.FACTOR.rahu_kala
-
-Factor: rahu_kala; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit rahu_kala requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.yamaganda
-
-Factor: yamaganda; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit yamaganda requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.gulika
-
-Factor: gulika; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit gulika requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.dur_muhurta
-
-Factor: dur_muhurta; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dur_muhurta requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.varjyam
-
-Factor: varjyam; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact edition-specific offsets, subtype spelling, anchor, rollover, duration scaling, endpoints and activity scope are verified?
-
-### BLOCK.travel.FACTOR.dwi_tri_pushkara
-
-Factor: dwi_tri_pushkara; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit dwi_tri_pushkara requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.ganda_moola
-
-Factor: ganda_moola; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ganda_moola requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.eclipses
-
-Factor: eclipses; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit eclipses requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.other_doshas
-
-Factor: other_doshas; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-008-P3C01. Provenance parents: TRAVEL-003, TRAVEL-008.
-
-Citations: TRAVEL-008-P3C01: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit other_doshas requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.apavada
-
-Factor: apavada; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-014, TRAVEL-004-P3C02, TRAVEL-008-P3C02, TRAVEL-008-P3C03. Provenance parents: TRAVEL-004.
-
-Citations: TRAVEL-014: Raman MuhurthaIII printed19/PDF24 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092; TRAVEL-004-P3C02: MC 11.37–38 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-008-P3C02: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view; TRAVEL-008-P3C03: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view
-
-Missing: exception_target, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.travel.FACTOR.regional
-
-Factor: regional; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-007-P3C01, TRAVEL-007-P3C02, TRAVEL-007-P3C03, TRAVEL-007-P3C04. Provenance parents: TRAVEL-007.
-
-Citations: TRAVEL-007-P3C01: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-007-P3C02: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-007-P3C03: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-007-P3C04: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.travel.FACTOR.chandra_vasa
-
-Factor: chandra_vasa; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-010. Provenance parents: NONE.
-
-Citations: TRAVEL-010: Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section [U — printed edition/imprint not independently identified; see literal citation and source register] https://shribhumaniketan.com/shubh-muhurt/
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit chandra_vasa requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.age
-
-Factor: age; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit age requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.calendar_recording
-
-Factor: calendar_recording; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit calendar_recording requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.deity
-
-Factor: deity; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Which distinct named deity/custom account belongs to this ritual, and does the source make deity identity an election condition?
-
-### BLOCK.travel.FACTOR.disha_shool
-
-Factor: disha_shool; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04. Provenance parents: NONE.
-
-Citations: TRAVEL-003-C01: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-003-C02: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-003-C03: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः; TRAVEL-003-C04: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: overlap, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: Which departure event/direction frame, exact time anchor, source-local exception target and conflict precedence applies to this shula?
-
-### BLOCK.travel.FACTOR.event_relative_day
-
-Factor: event_relative_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: How does this exact edition count birth-relative days: inclusive/exclusive, sunrise/civil day, timezone and birth boundary?
-
-### BLOCK.travel.FACTOR.procedure
-
-Factor: procedure; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: Is this a normative procedural precondition or descriptive evidence, and does nonperformance affect the election verdict?
-
-### BLOCK.travel.FACTOR.ritual_direction
-
-Factor: ritual_direction; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-009. Provenance parents: NONE.
-
-Citations: TRAVEL-009: Apastamba Grhyasutra22.14–15; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Some local clauses exist; this is not complete factor coverage.
-
-Concrete source question/task: What explicit ritual_direction requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.ritual_location
-
-Factor: ritual_location; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit ritual_location requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.sequence
-
-Factor: sequence; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: missing_condition, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What explicit sequence requirement/prohibition/exception and source/tradition scope applies to this exact activity, if any?
-
-### BLOCK.travel.FACTOR.time_of_day
-
-Factor: time_of_day; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: endpoint, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact start/end and source anchor defines this named night/yama/pradosha period, including endpoint inclusion?
-
-### BLOCK.travel.FACTOR.scope
-
-Factor: scope; level FACTOR_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: NONE — no indexed activity-specific record. Provenance parents: NONE.
-
-Citations: NONE SUPPLIED; absence is not allow.
-
-Missing: applicability, tradition_binding, precedence. No complete bounded factor universe/exceptions certificate. Evidence absent in primary-tag index; composite references may exist and are not assumed complete.
-
-Concrete source question/task: What exact ceremony/stage/source-profile preconditions make this source condition applicable rather than a display/example?
-
-### BLOCK.RECORD.TRAVEL-001
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-001. Provenance parents: NONE.
-
-Citations: TRAVEL-001: MC 11.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. 
-
-Concrete source question/task: For TRAVEL-001 (MC 11.9), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: No additional local numeric threshold is asserted missing; source-profile closure is missing.
-
-### BLOCK.RECORD.TRAVEL-002
-
-Factor: tithi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-002. Provenance parents: NONE.
-
-Citations: TRAVEL-002: MC 11.9 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Current source gives explicit full/new Moon/rikta; flags explicit rather than guessed ordinal15 phase. Rikta numeric definition explicitly present in MC VIVAH-002; no cancellation inferred.
-
-Concrete source question/task: For TRAVEL-002 (MC 11.9), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tithi clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Current source gives explicit full/new Moon/rikta; flags explicit rather than guessed ordinal15 phase. Rikta numeric definition explicitly present in MC VIVAH-002; no cancellation inferred.
-
-### BLOCK.RECORD.TRAVEL-009
-
-Factor: ritual_direction; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-009. Provenance parents: NONE.
-
-Citations: TRAVEL-009: Apastamba Grhyasutra22.14–15; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries [GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries] https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; After mounting the chariot first move east OR north, then go where required; not a dishashula prohibition on the final destination.
-
-Concrete source question/task: For TRAVEL-009 (Apastamba Grhyasutra22.14–15; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-003-C01
-
-Factor: disha_shool; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-003-C01. Provenance parents: TRAVEL-003.
-
-Citations: TRAVEL-003-C01: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: overlap, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-Concrete source question/task: For TRAVEL-003-C01 (MC 11.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local disha_shool clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-### BLOCK.RECORD.TRAVEL-003-C02
-
-Factor: disha_shool; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-003-C02. Provenance parents: TRAVEL-003.
-
-Citations: TRAVEL-003-C02: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: overlap, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-Concrete source question/task: For TRAVEL-003-C02 (MC 11.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local disha_shool clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-### BLOCK.RECORD.TRAVEL-003-C03
-
-Factor: disha_shool; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-003-C03. Provenance parents: TRAVEL-003.
-
-Citations: TRAVEL-003-C03: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: overlap, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-Concrete source question/task: For TRAVEL-003-C03 (MC 11.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local disha_shool clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-### BLOCK.RECORD.TRAVEL-003-C04
-
-Factor: disha_shool; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-003-C04. Provenance parents: TRAVEL-003.
-
-Citations: TRAVEL-003-C04: MC 11.10 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: overlap, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-Concrete source question/task: For TRAVEL-003-C04 (MC 11.10), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local disha_shool clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Pass-two child explicitly says OR; supplied interpretation, not new primary verification. Departure subtype/exception precedence remain outside this clause.
-
-### BLOCK.RECORD.TRAVEL-006-C01
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C01. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C01: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel beneficskendra/trikona.
-
-Concrete source question/task: For TRAVEL-006-C01 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-006-C02
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C02. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C02: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel malefics3/6/10/11.
-
-Concrete source question/task: For TRAVEL-006-C02 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-006-C03
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C03. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C03: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel Moonnot1/6/8/12.
-
-Concrete source question/task: For TRAVEL-006-C03 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-006-C04
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C04. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C04: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel Saturnnot10.
-
-Concrete source question/task: For TRAVEL-006-C04 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-006-C05
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C05. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C05: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel Venusnot7.
-
-Concrete source question/task: For TRAVEL-006-C05 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-006-C06
-
-Factor: lagna_shuddhi; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-006-C06. Provenance parents: TRAVEL-006.
-
-Citations: TRAVEL-006-C06: MC 11.56 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Travel lagnalordnot7/6/8/12.
-
-Concrete source question/task: For TRAVEL-006-C06 (MC 11.56): Which planets count as benefics/malefics, what house frame and quantifier applies, and does clear mean all planets or a named subset?
-
-### BLOCK.RECORD.TRAVEL-010
-
-Factor: chandra_vasa; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-010. Provenance parents: NONE.
-
-Citations: TRAVEL-010: Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section [U — printed edition/imprint not independently identified; see literal citation and source register] https://shribhumaniketan.com/shubh-muhurt/
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; BhumaNiketan transit-Moon abode: firetrinesE,earthtrinesS,airtrinesW,watertrinesN. Absolute direction only; relative travel judgement and natalMoon strength not inferred.
-
-Concrete source question/task: For TRAVEL-010 (Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-011
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-011. Provenance parents: NONE.
-
-Citations: TRAVEL-011: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42 [VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U] https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-Concrete source question/task: For TRAVEL-011 (VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tara_bala clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-### BLOCK.RECORD.TRAVEL-012
-
-Factor: panchaka; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-012. Provenance parents: NONE.
-
-Citations: TRAVEL-012: Raman MuhurthaIII printed21/PDF26 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-Concrete source question/task: For TRAVEL-012 (Raman MuhurthaIII printed21/PDF26), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local panchaka clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Conditional on explicit source-profile remainder assertion; source tithi-index convention unresolved. No automatic use of computed arithmetic as religiously verified panchaka.
-
-### BLOCK.RECORD.TRAVEL-013
-
-Factor: tara_bala; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-013. Provenance parents: NONE.
-
-Citations: TRAVEL-013: Raman MuhurthaIII printed22/PDF27 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: missing_threshold, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-Concrete source question/task: For TRAVEL-013 (Raman MuhurthaIII printed22/PDF27), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local tara_bala clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Disapproval is not silently upgraded to universal FORBID. Nuptials/marriage wording conflict retained where applicable.
-
-### BLOCK.RECORD.TRAVEL-014
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-014. Provenance parents: NONE.
-
-Citations: TRAVEL-014: Raman MuhurthaIII printed19/PDF24 [U — printed edition/imprint not independently identified; see literal citation and source register] https://archive.org/details/in.ernet.dli.2015.128092
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; For ordinary short journeys Raman says favourable tarabala suffices without panchaka consideration; not an unrestricted travel exemption.
-
-Concrete source question/task: For TRAVEL-014 (Raman MuhurthaIII printed19/PDF24): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.TRAVEL-004-P3C01
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-004-P3C01. Provenance parents: TRAVEL-004.
-
-Citations: TRAVEL-004-P3C01: MC 11.37–38 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. All-direction star recommendation, not a shula-cancellation edge.
-
-Concrete source question/task: For TRAVEL-004-P3C01 (MC 11.37–38), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: All-direction star recommendation, not a shula-cancellation edge.
-
-### BLOCK.RECORD.TRAVEL-004-P3C02
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-004-P3C02. Provenance parents: TRAVEL-004.
-
-Citations: TRAVEL-004-P3C02: MC 11.37–38 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: exception_target, tradition_binding, exception_target. Unresolved source condition/scope/modality; Urgent parigha exception remains subject to direction-lagna shuddhi in MC 11.37.
-
-Concrete source question/task: For TRAVEL-004-P3C02 (MC 11.37–38): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.TRAVEL-005-P3C01
-
-Factor: hora; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C01. Provenance parents: TRAVEL-005.
-
-Citations: TRAVEL-005-P3C01: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.
-
-Concrete source question/task: For TRAVEL-005-P3C01 (MC 11.54): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-005-P3C02
-
-Factor: hora; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C02. Provenance parents: TRAVEL-005.
-
-Citations: TRAVEL-005-P3C02: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.
-
-Concrete source question/task: For TRAVEL-005-P3C02 (MC 11.54): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-005-P3C03
-
-Factor: hora; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C03. Provenance parents: TRAVEL-005.
-
-Citations: TRAVEL-005-P3C03: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: missing_condition, tradition_binding, exception_target. Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.
-
-Concrete source question/task: For TRAVEL-005-P3C03 (MC 11.54): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-005-P3C04
-
-Factor: abhijit; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-005-P3C04. Provenance parents: TRAVEL-005.
-
-Citations: TRAVEL-005-P3C04: MC 11.54 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: endpoint, tradition_binding, exception_target. Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.
-
-Concrete source question/task: For TRAVEL-005-P3C04 (MC 11.54): Which named Abhijit entity and witness is intended, what exact temporal bounds apply, and which cited activity restrictions/exceptions remain?
-
-### BLOCK.RECORD.TRAVEL-007-P3C01
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-007-P3C01. Provenance parents: TRAVEL-007.
-
-Citations: TRAVEL-007-P3C01: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Garga departure boundary: house to house.
-
-Concrete source question/task: For TRAVEL-007-P3C01 (MC 11.93–95): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.TRAVEL-007-P3C02
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-007-P3C02. Provenance parents: TRAVEL-007.
-
-Citations: TRAVEL-007-P3C02: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Bhrgu departure boundary: boundary to boundary.
-
-Concrete source question/task: For TRAVEL-007-P3C02 (MC 11.93–95): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.TRAVEL-007-P3C03
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-007-P3C03. Provenance parents: TRAVEL-007.
-
-Citations: TRAVEL-007-P3C03: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Bharadvaja departure boundary: arrow distance.
-
-Concrete source question/task: For TRAVEL-007-P3C03 (MC 11.93–95): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.TRAVEL-007-P3C04
-
-Factor: regional; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-007-P3C04. Provenance parents: TRAVEL-007.
-
-Citations: TRAVEL-007-P3C04: MC 11.93–95 [U — printed edition/imprint not independently identified; see literal citation and source register] https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
-
-Missing: tradition_binding, tradition_binding, exception_target. Unresolved source condition/scope/modality; Vasishtha departure boundary: outside town.
-
-Concrete source question/task: For TRAVEL-007-P3C04 (MC 11.93–95): Which quoted authority, ancient territory and rite stage applies, and is any modern regional mapping actually supported?
-
-### BLOCK.RECORD.TRAVEL-008-P3C01
-
-Factor: other_doshas; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-008-P3C01. Provenance parents: TRAVEL-008.
-
-Citations: TRAVEL-008-P3C01: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view
-
-Missing: missing_condition, tradition_binding, exception_target. Unresolved source condition/scope/modality; Yogini directions: 1/9 E, 2/10 N, 3/11 SE, 4/12 SW, 5/13 S, 6/14 W, 7/full NW, 8/new NE; secondary witness attribution retained.
-
-Concrete source question/task: For TRAVEL-008-P3C01 (Unidentified travel compilation vv27–34): What exact operative condition, modality and applicability does this cited record assert?
-
-### BLOCK.RECORD.TRAVEL-008-P3C02
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-008-P3C02. Provenance parents: TRAVEL-008.
-
-Citations: TRAVEL-008-P3C02: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view
-
-Missing: exception_target, tradition_binding, exception_target. Positive left/behind branch separate; orientation frame/angles undefined, unidentified witness. No numeric direction mapping.
-
-Concrete source question/task: For TRAVEL-008-P3C02 (Unidentified travel compilation vv27–34): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.TRAVEL-008-P3C03
-
-Factor: apavada; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment SOURCE_RECORD_AND_FULL_ACTIVITY.
-
-Active IDs: TRAVEL-008-P3C03. Provenance parents: TRAVEL-008.
-
-Citations: TRAVEL-008-P3C03: Unidentified travel compilation vv27–34 [U — printed edition/imprint not independently identified; see literal citation and source register] https://www.transliteral.org/pages/z130617044118/view
-
-Missing: exception_target, tradition_binding, exception_target. Relative orientation undefined; explicit enemy-conquest exception is not ordinary-civil permission.
-
-Concrete source question/task: For TRAVEL-008-P3C03 (Unidentified travel compilation vv27–34): Which exact active prohibition IDs, antecedents, event anchor, tradition and trigger boundaries does this exception negate?
-
-### BLOCK.RECORD.TRAVEL-015
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-015. Provenance parents: NONE.
-
-Citations: TRAVEL-015: Muhurta Ganapati 4.28 [1885 Naval Kishore Press witness, Archive catalog identification; selected lithograph pages visually read] https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.
-
-Concrete source question/task: For TRAVEL-015 (Muhurta Ganapati 4.28), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.
-
-### BLOCK.RECORD.TRAVEL-016
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-016. Provenance parents: NONE.
-
-Citations: TRAVEL-016: Narada Samhita (Jyotisha) 6.9 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.
-
-Concrete source question/task: For TRAVEL-016 (Narada Samhita (Jyotisha) 6.9), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.
-
-### BLOCK.RECORD.TRAVEL-017
-
-Factor: nakshatra; level RECORD_COMPLETION; classification RESEARCH_EVIDENCE_MISSING; blocked outcomes ALLOW, FORBID; assessment FULL_ACTIVITY.
-
-Active IDs: TRAVEL-017. Provenance parents: NONE.
-
-Citations: TRAVEL-017: Narada Samhita (Jyotisha) 6.25; printed72/PDF82 [Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog] https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
-
-Missing: missing_condition, tradition_binding, exception_target. Local clause is executable, but full-profile requirement universe, sibling obligations, authority/exception closure and temporal overlap are not certified. Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.
-
-Concrete source question/task: For TRAVEL-017 (Narada Samhita (Jyotisha) 6.25; printed72/PDF82), what cited source establishes the remaining prerequisite/sibling-obligation universe, exact exceptions and authority/applicability closure needed to elevate this known local nakshatra clause into a complete activity profile? Retain any explicit counting/endpoint limitations: Star-clause effect only; no transfer to complete journey eligibility or shula cancellation.

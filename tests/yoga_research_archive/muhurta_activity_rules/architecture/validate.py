@@ -1,431 +1,752 @@
-"""Pass-three local artifact/fixture validator, not a production astrology engine.
-Inputs only frozen_pass3 plus versioned declarative artifacts. Formula strings never eval.
-Run with the exact interpreter documented in ENVIRONMENT.md. Writes reports/examples only.
-"""
-from pathlib import Path
-from fractions import Fraction
-from importlib.metadata import version
-import sys,json,re,hashlib,collections,copy
-import jsonschema
-P=Path(__file__).resolve().parent;S=P/'frozen_pass3';V='3.0.0'
-def load(n):return json.loads((P/n).read_text())
-C=load('normalized_corpus.json');R={r['id']:r for r in C['active_rules']};B={r['id']:r for r in C['source_bundles']};A={a['id']:a for a in C['activities']};W={w['id']:w for w in load('window_profiles.json')['profiles']};CFG=load('config.json');GROUPS=load('variants.json')['groups'];SCHEMA=load('schema.json')
-SAFE=9007199254740991
-WEEKDAYS=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday']
-FIELDS=load('input_fields.json')['fields'];PROFILES={p['id']:p for p in load('profiles.json')['profiles']}
-def rational(v):
-    if type(v) is int:return Fraction(v)
-    if isinstance(v,dict) and set(v)=={'numerator','denominator'}:
-        if not re.fullmatch(r'-?(0|[1-9][0-9]*)',v['numerator']) or not re.fullmatch(r'[1-9][0-9]*',v['denominator']):raise ValueError('Invalid exact rational')
-        return Fraction(int(v['numerator']),int(v['denominator']))
-    raise ValueError('Exact integer/rational required')
-def pack(q):
-    q=Fraction(q);return {'numerator':str(q.numerator),'denominator':str(q.denominator)}
-def strict_equal(x,y):
-    if type(x) is bool or type(y) is bool:return type(x) is type(y) and x==y
-    if isinstance(x,dict) or isinstance(y,dict):
-        try:return rational(x)==rational(y)
-        except (ValueError,KeyError,TypeError):return False
-    return type(x) is type(y) and x==y
+#!/usr/bin/env python3
+"""Pass-4 architecture on the frozen pass-7 corpus: reference evaluator + validator.
 
-def exact_transport(x,path=''):
-    errors=[]
-    if type(x) is float:errors.append(path+': floats forbidden, even integral floats')
-    elif type(x) is int and abs(x)>SAFE:errors.append(path+': integer outside Dart/web-safe transport; use rational strings')
-    elif isinstance(x,list):
-        for i,v in enumerate(x):errors+=exact_transport(v,path+'/'+str(i))
-    elif isinstance(x,dict):
-        if set(x)=={'numerator','denominator'}:
-            try:rational(x)
-            except (ValueError,KeyError,TypeError):errors.append(path+': invalid rational')
-        else:
-            for k,v in x.items():errors+=exact_transport(v,path+'/'+k)
-    return errors
+Run:  /workspace/.venv-muhurta-schema/bin/python validate.py
+Writes validation_report.json, TEST_REPORT.md, example_output.json. Reads only files in this
+directory and frozen_pass7/ (never modifies them). Exact arithmetic only: ints and Fraction; floats rejected.
+"""
+import json, hashlib, itertools, collections, re, sys
+from fractions import Fraction
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+FROZEN = HERE / 'frozen_pass7'
+SAFE_INT = 9007199254740991          # named bound, criterion 4
+MAX_VARIANT_COMBINATIONS = 4096      # named guard against combinatorial explosion
+ALL_UNRESOLVED = 'ALL_UNRESOLVED'
+ALL_PROFILES = 'ALL_PROFILES'
+
+def load(name): return json.loads((HERE / name).read_text())
+CORPUS = load('normalized_corpus.json'); REC = {r['id']: r for r in CORPUS['records']}
+PROFILES = {p['id']: p for p in load('profiles.json')['profiles']}
+EDGES = load('precedence.json')['edges']
+GROUPS = {g['id']: g for g in load('variants.json')['groups']}
+CONFIG = load('config.json'); FIELDS = load('input_fields.json')['fields']
+COVERAGE = load('coverage.json'); SPEC = load('evaluation_spec.json'); SCHEMA = load('schema.json')
+ACTIVITIES = sorted({r['activity_id'] for r in CORPUS['records']})
+PROFILES_OF = collections.defaultdict(list)
+for _p in PROFILES.values(): PROFILES_OF[_p['activity_id']].append(_p['id'])
+FLAG_NAMES = sorted(CONFIG['optional_flags'])
+MODERN_TEXT_TYPES = {'modern_compilation', 'modern_custom_note', 'regional_press_custom_documentation', 'regional_encyclopedic_custom_documentation'}
+
+def result(status, reason, valid=True, value=None, rejected=None, **extra):
+    """Criterion 12: every terminal returns status/valid/computed_value/reason/rejected_candidates."""
+    d = {'status': status, 'valid': valid, 'computed_value': value, 'reason': reason, 'rejected_candidates': rejected or []}
+    d.update(extra); return d
+
+# ------------------------------------------------------------------ input validation
+INT_RE = re.compile(r'^-?[0-9]+$'); POS_RE = re.compile(r'^[1-9][0-9]*$')
+def to_exact(v):
+    """int or {'numerator','denominator'} strings -> Fraction; anything else -> None (malformed)."""
+    if type(v) is int: return Fraction(v) if abs(v) <= SAFE_INT else None
+    if isinstance(v, dict) and set(v) == {'numerator', 'denominator'}:
+        n, d = v['numerator'], v['denominator']
+        if isinstance(n, str) and isinstance(d, str) and INT_RE.match(n) and POS_RE.match(d):
+            ni, di = int(n), int(d)
+            if abs(ni) <= SAFE_INT and di <= SAFE_INT: return Fraction(ni, di)
+    return None
 
 def validate_facts(facts):
-    errors=exact_transport(facts)
-    if not isinstance(facts,dict):return ['facts must be object']
-    for key,value in facts.items():
-        if value is None:continue
-        spec=FIELDS.get(key)
-        if spec is None:continue # Retained observations are never executable unless registered.
-        typ=spec['type']
-        if typ=='integer' and type(value) is not int:errors.append(key+': integer required');continue
-        if typ=='boolean' and type(value) is not bool:errors.append(key+': boolean required');continue
-        if typ=='string' and type(value) is not str:errors.append(key+': string required');continue
-        if typ=='exact':
-            try:
-                q=rational(value)
-                if 'minimum' in spec and q<spec['minimum']:errors.append(key+': below '+str(spec['minimum']))
-            except (ValueError,KeyError,TypeError):errors.append(key+': exact quantity required')
-            continue
-        if 'minimum' in spec and value<spec['minimum']:errors.append(key+': below '+str(spec['minimum']))
-        if 'maximum' in spec and value>spec['maximum']:errors.append(key+': above '+str(spec['maximum']))
-        if 'enum' in spec and value not in spec['enum']:errors.append(key+': unrecognized category')
-        if typ=='string' and not value:errors.append(key+': empty known string')
-    return errors
-
-EDITION_REGISTRY=load('edition_registry.json')['witnesses']
-EDITION_BY_RULE={rid:w['id'] for w in EDITION_REGISTRY for rid in w['record_ids']}
-def source_identity(raw,rid):
-    return {'edition':raw.get('edition','UNSPECIFIED'),'source_witness_id':raw.get('source_witness_id','UNSPECIFIED'),'text_type':raw.get('text_type','UNSPECIFIED'),'verification_claim':str(raw.get('verification_scope',raw.get('verification_method',raw.get('verification','source status only')))),'edition_registry_id':EDITION_BY_RULE.get(rid)}
-
-def provenance(ids):
-    out=[]
-    for rid in dict.fromkeys(ids):
-        r=R.get(rid) or B.get(rid)
-        if r:
-            out.append({'rule_id':rid,'citation':r['raw']['citation'],'url':r['raw']['url'],'source_pointer':'frozen_pass3/rules.json#'+r['source_pointer'],'source_class':r['source_class'],'supplied_status':r['source_status_claim'],'independently_primary_verified':False,'tier':'T2',**source_identity(r['raw'],rid)})
-    for wid in dict.fromkeys(ids):
-        if wid in W:
-            w=W[wid]['raw'];i=int(wid.split('-')[1])-1
-            out.append({'rule_id':wid,'citation':w['citation'],'url':w['url'],'source_pointer':'frozen_pass3/window_algorithms.json#/records/'+str(i),'source_class':w['source_class'],'supplied_status':w['verification'],'independently_primary_verified':False,'tier':'T2',**source_identity(w,wid)})
-    return out
-
-def result(entity,path,status,scope='SOURCE_CLAUSE_ONLY',source_ids=(),message='',known=False,active=False,unknowns=None,values=None,children=None,applied=None,pending=None):
-    valid=True if status in ['PASS','ALLOW','SATISFIED','RECOMMENDED','COMPUTED'] else False if status in ['FORBID','INVALID_INPUT'] else None
-    source_ids=list(source_ids)
-    if entity in W and entity not in source_ids:source_ids.append(entity)
-    root={'id':entity+'.'+path,'status':status,'message':message,'sources':provenance(source_ids),'diagnostics':unknowns or []}
-    chain=[root]
-    for child in children or []:chain+=child['reason']
-    return {'status':status,'valid':valid,'computed_value':{'entity_id':entity,'terminal_path':path,'assessment_scope':scope,'known_forbid':known,'active_forbid':active,'unknowns':unknowns or [],'values':values or {},'local_results':children or [],'applied_edge_ids':applied or [],'pending_edge_ids':pending or [],'universal_activity_verdict':'UNKNOWN'},'reason':chain}
-
-def predicate(node,facts,node_path='root'):
-    if node['op']=='MEMBER':
-        f=node['field']
-        if f not in facts:return None,[node_path+': NOT_PROVIDED '+f]
-        if facts[f] is None:return None,[node_path+': UNKNOWN '+f]
-        return any(strict_equal(facts[f],x) for x in node['values']),[]
-    if node['op']=='GT':
-        f=node['field']
-        if f not in facts or facts[f] is None:return None,[node_path+': unknown '+f]
-        return rational(facts[f])>rational(node['threshold']),[]
-    if node['op']=='EQ_FIELDS':
-        fs=[node['left'],node['right']];missing=[node_path+': unknown '+f for f in fs if f not in facts or facts[f] is None]
-        return (None,missing) if missing else (strict_equal(facts[fs[0]],facts[fs[1]]),[])
-    children=[predicate(c,facts,node_path+'.'+str(i)) for i,c in enumerate(node['args'])]
-    states=[v for v,d in children];diags=[d for v,ds in children for d in ds]
-    if node['op']=='ANY':answer=True if any(v is True for v in states) else None if any(v is None for v in states) else False
-    else:answer=False if any(v is False for v in states) else None if any(v is None for v in states) else True
-    return answer,diags
-
-def selected(rid,cfg):
-    if rid in cfg['disabled_rule_ids']:return False
-    for g in GROUPS:
-        chosen=cfg['tradition_selection'].get(g['id'],'ALL_UNRESOLVED')
-        members={r for o in g['options'] for r in o['active_rule_ids']}
-        if chosen!='ALL_UNRESOLVED' and rid in members:
-            option=next(o for o in g['options'] if o['id']==chosen)
-            if rid not in option['active_rule_ids']:return False
-    return True
+    if not isinstance(facts, dict): return ['FACTS_NOT_OBJECT']
+    errs = []
+    for k, v in sorted(facts.items()):
+        spec = FIELDS.get(k)
+        if spec is None or v is None: continue          # unregistered ignored; null = missing
+        t = spec['type']; bad = False
+        is_bool = type(v) is bool; is_int = type(v) is int
+        if t == 'boolean': bad = not is_bool
+        elif t == 'integer':
+            bad = not is_int or abs(v) > SAFE_INT or ('minimum' in spec and v < spec['minimum']) or ('maximum' in spec and v > spec['maximum'])
+        elif t == 'exact':
+            q = to_exact(v); bad = q is None or ('minimum' in spec and q < spec['minimum'])
+        elif t == 'string':
+            bad = not isinstance(v, str) or not v or ('enum' in spec and v not in spec['enum'])
+        elif t == 'string_set':
+            bad = (not isinstance(v, list) or len(set(map(str, v))) != len(v) or any(not isinstance(x, str) or not x for x in v)
+                   or ('enum' in spec and any(x not in spec['enum'] for x in v)))
+        if bad: errs.append('MALFORMED_FIELD:' + k)
+    return errs
 
 def validate_config(cfg):
-    if not isinstance(cfg,dict):return ['Config must be object']
-    errors=[]
-    try:jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/config'}).validate(cfg)
-    except jsonschema.ValidationError as ex:errors.append('Config schema: '+ex.message)
-    choices=cfg.get('tradition_selection',{})
-    if not isinstance(choices,dict):choices={}
-    for k,v in choices.items():
-        gs=[g for g in GROUPS if g['id']==k]
-        if not gs or v not in ['ALL_UNRESOLVED']+[o['id'] for o in gs[0]['options']]:errors.append('Unknown tradition option '+k+':'+v)
-    for rid in cfg.get('disabled_rule_ids',[]):
-        if rid not in R:errors.append('Unknown or bundle disabled ID '+rid)
-    return errors
+    errs = []
+    if not isinstance(cfg, dict): return ['CONFIG_NOT_OBJECT']
+    if cfg.get('mode') != 'EXTRACT': errs.append('CONFIG_MODE')
+    if cfg.get('evaluation_mode') not in ('WITH_CANCELLATIONS', 'WITHOUT_CANCELLATIONS'): errs.append('CONFIG_EVALUATION_MODE')
+    fl = cfg.get('optional_flags')
+    if not isinstance(fl, dict) or sorted(fl) != FLAG_NAMES or any(type(x) is not bool for x in fl.values()): errs.append('CONFIG_FLAGS')
+    dis = cfg.get('disabled_rule_ids', [])
+    if not isinstance(dis, list) or any(i not in REC or not REC[i]['active'] for i in dis): errs.append('CONFIG_DISABLED_IDS')
+    ts = cfg.get('tradition_selection', {})
+    if not isinstance(ts, dict): errs.append('CONFIG_TRADITION_SELECTION')
+    else:
+        for g, o in ts.items():
+            if g not in GROUPS or (o != ALL_UNRESOLVED and o not in {x['id'] for x in GROUPS[g]['options']}): errs.append('CONFIG_TRADITION_SELECTION:' + str(g))
+    ps = cfg.get('profile_selection', {})
+    if not isinstance(ps, dict): errs.append('CONFIG_PROFILE_SELECTION')
+    else:
+        for a, p in ps.items():
+            if a not in ACTIVITIES or (p != ALL_PROFILES and p not in PROFILES_OF[a]): errs.append('CONFIG_PROFILE_SELECTION:' + str(a))
+    return errs
 
-def eval_rule(rid,facts,mode='WITH_CANCELLATIONS',cfg=None):
-    cfg=CFG if cfg is None else cfg
-    errors=validate_facts(facts)+validate_config(cfg)
-    if mode not in ['WITH_CANCELLATIONS','WITHOUT_CANCELLATIONS']:errors.append('Unknown mode')
-    if rid not in R and rid not in B:errors.append('Unknown rule ID')
-    if errors:return result(rid,'T01_INVALID_INPUT','INVALID_INPUT',unknowns=errors)
-    if rid in B:return result(rid,'T02_BUNDLE_EXCLUDED','NOT_SELECTED',source_ids=[rid],message='Provenance bundle excluded from active predicates/counts.')
-    r=R[rid]
-    cited_ids=[rid]+r.get('supporting_rule_ids',[])
-    if not selected(rid,cfg):return result(rid,'T03_RULE_DISABLED','NOT_SELECTED',source_ids=cited_ids,message='Explicit optional/source selection; not a religious rejection.')
-    if r['applicability']:
-        applies,scope_diags=predicate(r['applicability'],facts)
-        if applies is None:return result(rid,'T04_SCOPE_UNKNOWN','UNKNOWN',source_ids=cited_ids,unknowns=scope_diags)
-        if applies is False:return result(rid,'T05_OUTSIDE_SCOPE','NOT_APPLICABLE',source_ids=cited_ids)
-    if r['predicate'] is None:return result(rid,'T06_UNFORMALIZED','UNKNOWN',source_ids=cited_ids,unknowns=r['limitations'])
-    truth,diags=predicate(r['predicate'],facts)
-    if truth is None:return result(rid,'T07_PREDICATE_UNKNOWN','UNKNOWN',source_ids=cited_ids,unknowns=diags+r['limitations'])
-    effect=r['effect'];known=truth is True and effect=='FORBID'
-    if truth is True:
-        path,status={'FORBID':('T08_FORBID_MATCH','FORBID'),'ALLOW':('T09_ALLOW_MATCH','ALLOW'),'REQUIRE':('T10_REQUIRE_MATCH','SATISFIED'),'RECOMMEND':('T11_RECOMMEND_MATCH','RECOMMENDED'),'ORDINARY':('T12_ORDINARY_MATCH','ORDINARY'),'DISFAVOUR':('T13_DISFAVOUR_MATCH','DISFAVOURED'),'EXEMPTION_DECLARATION':('T14_EXEMPTION_DECLARED','EXEMPTION_DECLARED')}[effect]
-        if effect=='ALLOW' and not cfg['optional_flags']['enable_profile_local_permissions']:path,status='T03_RULE_DISABLED','NOT_SELECTED'
-    elif effect=='FORBID':path,status='T15_FORBID_MISS','PASS'
-    else:path,status='T16_POSITIVE_MISS','UNKNOWN'
-    base=result(rid,path,status,source_ids=cited_ids,known=known,active=known,unknowns=diags,values={'predicate_truth':truth,'source_effect':effect,'parent_id':r['parent_id'],'mode':mode,'source_limitations':r['limitations']})
-    relevant=[e for e in C['exception_edges'] if e['target_rule_id']==rid]
-    applied=[];pending=[];edge_children=[]
-    for edge in relevant:
-        enabled=cfg['optional_flags'][edge['optional_flag']]
-        trigger,ed=predicate(edge['trigger'],facts)
-        if mode=='WITHOUT_CANCELLATIONS' or not enabled:
-            edge_children.append(result(edge['id'],'T03_RULE_DISABLED','NOT_SELECTED',source_ids=[edge['source_rule_id']],message='Exception explicitly disabled by mode/Boolean flag; base source condition retained.',unknowns=ed))
-        elif trigger is True and known:
-            applied.append(edge['id']);edge_children.append(result(edge['id'],'T19_EXACT_TARGET_CANCELLED','CANCELLED',source_ids=[edge['source_rule_id']],message=edge['scope']))
-        elif trigger is None and known:
-            pending.append(edge['id']);edge_children.append(result(edge['id'],'T18_EXCEPTION_PENDING','UNKNOWN',source_ids=[edge['source_rule_id']],unknowns=ed))
-    if applied:return result(rid,'T19_EXACT_TARGET_CANCELLED','CANCELLED',source_ids=cited_ids,known=known,active=False,children=[base]+edge_children,applied=applied)
-    if pending:return result(rid,'T18_EXCEPTION_PENDING','UNKNOWN',source_ids=cited_ids,known=known,active=known,children=[base]+edge_children,pending=pending)
-    if r['formalization']=='PARTIAL':return result(rid,'T17_PARTIAL_RECORD','UNKNOWN',source_ids=cited_ids,known=known,active=known,unknowns=r['limitations']+diags,children=[base]+edge_children)
-    base['reason']+=sum([x['reason'] for x in edge_children],[])
-    return base
+# ------------------------------------------------------------------ predicate AST (three-state, no eval)
+def ev(n, f):
+    op = n['op']
+    if op == 'MEMBER':
+        v = f.get(n['field'])
+        if v is None: return None
+        return any(type(v) is type(x) and v == x for x in n['values'])
+    if op == 'CONTAINS':
+        v = f.get(n['field']); return None if v is None else n['value'] in v
+    if op == 'GE':
+        v = f.get(n['field']); return None if v is None else v >= n['threshold']
+    if op == 'GT':
+        v = f.get(n['field']); return None if v is None else to_exact(v) > n['threshold']
+    if op == 'EQ_FIELDS':
+        a, b = f.get(n['left']), f.get(n['right']); return None if a is None or b is None else a == b
+    if op == 'ALL':
+        vals = [ev(a, f) for a in n['args']]
+        return False if False in vals else (None if None in vals else True)
+    if op == 'ANY':
+        vals = [ev(a, f) for a in n['args']]
+        return True if True in vals else (None if None in vals else False)
+    if op == 'NOT':
+        v = ev(n['arg'], f); return None if v is None else not v
+    raise ValueError('non-whitelisted op ' + op)
 
-def eval_profile(pid,facts,mode='WITH_CANCELLATIONS',cfg=None):
-    if pid not in PROFILES:return result(pid,'T01_INVALID_INPUT','INVALID_INPUT',scope='SOURCE_PROFILE_LOCAL',unknowns=['Unknown profile'])
-    profile=PROFILES[pid];children=[eval_rule(r,facts,mode,cfg) for r in profile['rule_ids']]
-    # Profiles here are deliberately complete single-clause assessments, not arbitrary handpicked full-activity subsets.
-    child=children[0];s=child['status']
-    path='T21_PROFILE_LOCAL_FORBID' if s=='FORBID' else 'T22_PROFILE_LOCAL_ALLOW' if s=='ALLOW' else 'T23_PROFILE_LOCAL_UNKNOWN' if s=='UNKNOWN' else child['computed_value']['terminal_path']
-    return result(pid,path,s if s not in ['INVALID_INPUT'] else 'INVALID_INPUT',scope='SOURCE_PROFILE_LOCAL',source_ids=profile['rule_ids'],known=child['computed_value']['known_forbid'],active=child['computed_value']['active_forbid'],children=children,applied=child['computed_value']['applied_edge_ids'],pending=child['computed_value']['pending_edge_ids'],message=profile['verdict_scope'])
+def fields_in(n, acc=None):
+    acc = set() if acc is None else acc
+    if n is None: return acc
+    for k in ('field', 'left', 'right'):
+        if k in n: acc.add(n[k])
+    for a in n.get('args', []): fields_in(a, acc)
+    if 'arg' in n: fields_in(n['arg'], acc)
+    return acc
 
-def eval_activity(aid,facts,mode='WITH_CANCELLATIONS',cfg=None):
-    cfg=CFG if cfg is None else cfg;errors=validate_facts(facts)+validate_config(cfg)
-    if aid not in A:errors.append('Unknown activity')
-    if errors:return result(aid,'T01_INVALID_INPUT','INVALID_INPUT',scope='FULL_ACTIVITY',unknowns=errors)
-    children=[eval_rule(r,facts,mode,cfg) for r in A[aid]['active_ids']]
-    gaps=[f+': full factor scope/completeness unresolved' for f in load('coverage.json')['factors']]
-    known=any(x['computed_value']['known_forbid'] for x in children);active=any(x['computed_value']['active_forbid'] for x in children)
-    conflict_ids=[g['id'] for g in GROUPS if any(rid in A[aid]['active_ids'] for option in g['options'] for rid in option['active_rule_ids'])]
-    return result(aid,'T20_ACTIVITY_INCOMPLETE','UNKNOWN',scope='FULL_ACTIVITY',known=known,active=active,unknowns=gaps,values={'unresolved_variant_group_ids':conflict_ids,'selected_variant_options':{k:v for k,v in cfg['tradition_selection'].items() if k in conflict_ids}},children=children,applied=[e for x in children for e in x['computed_value']['applied_edge_ids']],pending=[e for x in children for e in x['computed_value']['pending_edge_ids']],message='No full activity has source-bounded completeness across 46 factors; local signals retained.')
+# ------------------------------------------------------------------ rule evaluation (criterion 3: named booleans)
+def evaluate_rule(rid, facts, alternative=None):
+    rec = REC[rid]; m = rec['model']
+    pred = m['alternatives'][alternative] if alternative else m['predicate']
+    app_value = True if m['applicability'] is None else ev(m['applicability'], facts)
+    pred_value = ev(pred, facts)
+    is_not_applicable = app_value is False
+    is_app_unknown = app_value is None
+    is_true, is_false = pred_value is True, pred_value is False
+    missing = sorted(x for x in fields_in(pred) | fields_in(m['applicability']) if facts.get(x) is None)
+    eff = m['effect']
+    if is_not_applicable: out = 'NOT_APPLICABLE'
+    elif is_app_unknown: out = 'MISSING_FACT'
+    elif eff == 'CANCEL_GUARD': out = 'GUARD_TRUE' if is_true else ('GUARD_FALSE' if is_false else 'GUARD_UNKNOWN')
+    elif pred_value is None: out = 'MISSING_FACT'
+    elif eff == 'FORBID': out = 'FORBID_MATCHED' if is_true else 'FORBID_NOT_TRIGGERED'
+    elif eff == 'REQUIRE': out = 'REQUIREMENT_MET' if is_true else 'REQUIREMENT_UNMET'
+    elif eff in ('ALLOW', 'RECOMMEND'): out = 'ALLOW_MATCHED' if is_true else 'ALLOW_NOT_MATCHED'
+    elif eff == 'QUALIFIED': out = 'QUALIFIED_MATCHED' if is_true else 'QUALIFIED_NOT_MATCHED'
+    else: raise ValueError(eff)
+    return {'record_id': rid, 'effect': eff, 'outcome': out, 'alternative': alternative, 'missing_fields': missing if out in ('MISSING_FACT', 'GUARD_UNKNOWN') else [],
+            'citation': rec['raw']['citation'], 'grade': m.get('grade')}
 
-def compare_modes(entity,facts,level='rule',cfg=None):
-    fn=eval_rule if level=='rule' else eval_activity if level=='activity' else eval_profile
-    without=fn(entity,facts,'WITHOUT_CANCELLATIONS',cfg);with_=fn(entity,facts,'WITH_CANCELLATIONS',cfg)
-    # Compare domain effects, not extra explanatory mode text.
-    def effects(x):return (x['status'],x['computed_value']['active_forbid'],tuple(x['computed_value']['applied_edge_ids']),tuple((z['computed_value']['entity_id'],z['status'],z['computed_value']['active_forbid']) for z in x['computed_value']['local_results'] if z['computed_value']['assessment_scope']=='SOURCE_CLAUSE_ONLY'))
-    same=effects(without)==effects(with_)
-    return result(entity,'T30_MODES_IDENTICAL' if same else 'T31_MODES_DIFFERENT','UNCHANGED' if same else 'DIFFERENT',scope='MODE_COMPARISON',children=[without,with_],message='Real domain difference only for exact sourced exception edges; no ranking of modes.')
+# ------------------------------------------------------------------ selection (criterion 7)
+def variant_dimensions(prof, cfg):
+    """Returns (dims, selection_disabled). dim = (group_id, kind, {option: in-profile members}, options to evaluate).
+    IN_SOURCE groups expand inside the profile; CROSS_SOURCE groups never resolve inside a profile and only act
+    when the caller selects an option (then the other options' members are disabled)."""
+    gating = set(prof['gating_record_ids']); dims = []; sel_disabled = set()
+    for gid in prof['variant_group_ids']:
+        g = GROUPS[gid]; sel = cfg['tradition_selection'].get(gid, ALL_UNRESOLVED)
+        is_in_source = g['scope'] == 'IN_SOURCE'
+        if g.get('record_alternatives'):
+            if g['record_alternatives'] in gating and REC[g['record_alternatives']]['execution_state'] == 'EXECUTABLE':
+                opts = [o['id'] for o in g['options']]
+                dims.append((gid, 'ALT', {o: {g['record_alternatives']} for o in opts}, opts if sel == ALL_UNRESOLVED else [sel]))
+            continue
+        rel = {o['id']: set(o['member_record_ids']) & gating for o in g['options']}
+        if not is_in_source:
+            if sel != ALL_UNRESOLVED:
+                sel_disabled |= (set().union(*rel.values()) - rel.get(sel, set()))
+            continue
+        rel = {k: v for k, v in rel.items() if v}
+        if sel != ALL_UNRESOLVED:
+            if sel in rel: dims.append((gid, 'SEL', rel, [sel]))
+        elif len(rel) >= 2: dims.append((gid, 'SEL', rel, list(rel)))
+    return dims, sel_disabled
 
-def compare_candidates(left,right):
-    # Comparison deliberately cannot rank different traditions or convert a local pass into activity permission.
-    return result('CANDIDATES','T29_CANDIDATES_UNRANKED','UNKNOWN',scope='CANDIDATE_COMPARISON',children=[left,right],values={'preferred_candidate':None,'same_status':left['status']==right['status']},message='Both cited candidates retained; no sourced precedence or completeness permits ranking.')
+def select_profiles(activity, cfg):
+    sel = cfg['profile_selection'].get(activity, ALL_PROFILES)
+    return sorted(PROFILES_OF[activity]) if sel == ALL_PROFILES else [sel]
 
-def eval_window(wid,facts,cfg=None):
-    cfg=CFG if cfg is None else cfg;errors=validate_facts(facts)+validate_config(cfg)
-    if wid not in W:errors.append('Unknown window')
-    if errors:return result(wid,'T01_INVALID_INPUT','INVALID_INPUT',scope='WINDOW_DEFINITION',unknowns=errors)
-    n=int(wid.split('-')[1]);w=W[wid]['raw'];unknown=W[wid]['unresolved'];intervals=[];values={'source_endpoint_policy':'UNKNOWN','source_verification_claim':w['verification'],'independently_primary_verified':False}
-    if wid=='WINDOW-018':return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=['EXPLICIT_NOT_EXECUTABLE_GATE: no offset import, anchor/rollover or missing-digit completion permitted']+unknown,values=values,message='WINDOW-018 cannot execute even if readiness metadata, tags or optional flags elsewhere claim executable.')
-    if w['verification']=='modern_secondary' and not cfg['optional_flags']['enable_modern_secondary_windows']:return result(wid,'T03_RULE_DISABLED','NOT_SELECTED',scope='WINDOW_DEFINITION')
-    def missing(keys):return [k for k in keys if k not in facts or facts[k] is None]
-    needed=[]
-    if n in [1,2,3,4,5,6,7,9]:needed=['time.sunrise','time.sunset','time.unit']
-    if n in [1,2,3,4,5,6,9]:needed+=['vara']
-    if n in [4,5,6,9]:needed+=['time.next_sunrise']
-    if n==8:needed=['star.start','star.end','nakshatra.name','time.unit']
-    if n in [10]:needed=['vara','nakshatra.name']
-    if n in [12,13]:needed=['moon.transit_sign']
-    if n==14:needed=['tithi.ordinal','vara','nakshatra.name']
-    if n==17:needed=['panchaka.tithi_index','panchaka.weekday_index','panchaka.star_index','panchaka.lagna_index']
-    absent=missing(needed)
-    if absent:return result(wid,'T07_PREDICATE_UNKNOWN','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=absent)
-    if n in [11,15,16]:return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=unknown,message='Source code/table exists; semantics do not support a complete executable window.')
-    if n in [1,2,3,4,5,6,7,9]:
-        rise=rational(facts['time.sunrise']);sett=rational(facts['time.sunset']);D=sett-rise
-        if D<=0:return result(wid,'T01_INVALID_INPUT','INVALID_INPUT',scope='WINDOW_DEFINITION',unknowns=['sunset must follow sunrise'])
-    if n in [4,5,6,9]:
-        nxt=rational(facts['time.next_sunrise']);N=nxt-sett
-        if N<=0:return result(wid,'T01_INVALID_INPUT','INVALID_INPUT',scope='WINDOW_DEFINITION',unknowns=['next sunrise must follow sunset'])
-    if n in [1,2,3,4,5,6,9]:day=WEEKDAYS.index(facts['vara'])
-    def interval(start,end,label,basis='SOURCE_FORMULA'):
-        intervals.append({'start':pack(start),'end':pack(end),'label':label,'unit':facts['time.unit'],'endpoint_policy':'T3_HALF_OPEN' if cfg['optional_flags']['use_engineering_half_open_endpoints'] else 'UNKNOWN','basis':basis})
-    if n in [1,2,3]:
-        i=w['segments'][day];interval(rise+(i-1)*D/8,rise+i*D/8,w['name'])
-    elif n==4:
-        for i in range(8):interval(rise+i*D/8,rise+(i+1)*D/8,'day:'+w['day'][day][i]);interval(sett+i*N/8,sett+(i+1)*N/8,'night:'+w['night'][day][i])
-    elif n==5:
-        for namespace,anchor,length in [('vaar_vela',rise,D),('kaal_vela',rise,D),('kaal_ratri',sett,N)]:
-            for i in w[namespace][day]:interval(anchor+(i-1)*length/8,anchor+i*length/8,namespace,'EDITORIAL_OBSERVED_ARRAY')
-    elif n==6:
-        lord=['Sun','Moon','Mars','Mercury','Jupiter','Venus','Saturn'][day];start=w['cycle'].index(lord)
-        for i in range(24):
-            anchor,length,j=(rise,D,i) if i<12 else (sett,N,i-12)
-            interval(anchor+j*length/12,anchor+(j+1)*length/12,w['cycle'][(start+i)%7],'SOURCE_TABLE_DERIVATION_NOT_PRIMARY_VERIFIED')
-    elif n==7:interval(rise+7*D/15,rise+8*D/15,'Abhijit_muhurta_not_star')
-    elif n==8:
-        start=rational(facts['star.start']);end=rational(facts['star.end']);L=end-start
-        if L<=0:return result(wid,'T01_INVALID_INPUT','INVALID_INPUT',scope='WINDOW_DEFINITION',unknowns=['Star duration must be positive'])
-        star=facts['nakshatra.name']
-        if star not in w['offset_coefficients']:return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=['No exact source star key; aliases not inferred'])
-        offset=w['offset_coefficients'][star];a=start+offset*L/w['normalization'];b=a+w['duration_coefficient']*L/w['normalization'];interval(a,b,'MC_Piyushadhara_varjyam')
-    elif n==9:
-        if not cfg['optional_flags']['enable_inferred_durmuhurta_indices']:return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=['Inferred indices explicitly disabled; Thursday remains ambiguous even when enabled.'])
-        short=w['weekday_bad_names'];weekday=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][day]
-        if weekday not in w['inferred_unambiguous_indices']:return result(wid,'T26_WINDOW_UNRESOLVED','UNKNOWN',scope='WINDOW_DEFINITION',unknowns=['Thursday Toya/Narada naming unresolved'])
-        for part,indices in w['inferred_unambiguous_indices'][weekday].items():
-            anchor,length=(rise,D) if part=='day' else (sett,N)
-            for i in indices:interval(anchor+(i-1)*length/15,anchor+i*length/15,part+':'+str(i),'SUPPLIED_INFERRED_INDICES_EXPLICIT_OPT_IN')
-    elif n==10:
-        weekday=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][WEEKDAYS.index(facts['vara'])]
-        values.update({'weekday_direction':w['weekday_directions'][weekday],'star_direction':w['star_directions'].get(facts['nakshatra.name']),'join':'OR explicitly in pass-three children, not inferred from old parent'})
-    elif n==12:values['absolute_moon_direction']=w['sign_directions'][facts['moon.transit_sign']]
-    elif n==13:values['bhadra_loka']=next(k for k,signs in w['loka'].items() if facts['moon.transit_sign'] in signs)
-    elif n==14:
-        short=['Sun','Mon','Tue','Wed','Thu','Fri','Sat'][WEEKDAYS.index(facts['vara'])]
-        common=facts['tithi.ordinal'] in w['require_all']['tithi_in'] and short in w['require_all']['weekday_in']
-        values['combination']='TRIPUSHKARA' if common and facts['nakshatra.name'] in w['tripushkara_stars'] else 'DWIPUSHKARA' if common and facts['nakshatra.name'] in w['dwipushkara_stars'] else 'NONE'
-        values['not_an_auspiciousness_verdict']=True
-    elif n==17:
-        total=sum(facts[k] for k in needed);remainder=total%9;values.update({'sum':total,'remainder':remainder,'name':w['remainder_names'].get(str(remainder)),'tithi_index_semantics':'UNKNOWN; supplied index only'})
-        return result(wid,'T32_ARITHMETIC_ONLY','COMPUTED',scope='WINDOW_DEFINITION',values=values,unknowns=unknown)
-    if intervals:
-        values['intervals']=intervals
-        if 'time.instant' in facts and facts['time.instant'] is not None:
-            instant=rational(facts['time.instant']);endpoint=any(instant in [rational(x['start']),rational(x['end'])] for x in intervals)
-            values['at_any_endpoint']=endpoint
-            if endpoint and not cfg['optional_flags']['use_engineering_half_open_endpoints']:return result(wid,'T27_WINDOW_ENDPOINT_UNKNOWN','UNKNOWN',scope='WINDOW_DEFINITION',values=values,unknowns=['Source endpoint inclusivity UNKNOWN; bounds retained.'])
-            values['active_labels']=[x['label'] for x in intervals if rational(x['start'])<=instant<rational(x['end'])] if cfg['optional_flags']['use_engineering_half_open_endpoints'] else [x['label'] for x in intervals if rational(x['start'])<instant<rational(x['end'])]
-            return result(wid,'T28_WINDOW_ACTIVE','COMPUTED',scope='WINDOW_DEFINITION',values=values,unknowns=unknown)
-        return result(wid,'T24_WINDOW_BOUNDS','COMPUTED',scope='WINDOW_DEFINITION',values=values,unknowns=unknown)
-    return result(wid,'T25_WINDOW_MAPPING','COMPUTED',scope='WINDOW_DEFINITION',values=values,unknowns=unknown)
+# ------------------------------------------------------------------ evaluation of one profile under one variant combination
+def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
+    flags = cfg['optional_flags']
+    edges_on = flags['apply_in_source_edges'] and cfg['evaluation_mode'] == 'WITH_CANCELLATIONS'
+    perms_on = flags['enable_profile_local_permissions']
+    skip = set(cfg['disabled_rule_ids']) | disabled
+    outs = {}
+    for rid in prof['gating_record_ids']:
+        rec = REC[rid]
+        if rec['execution_state'] != 'EXECUTABLE': continue
+        if rid in skip: outs[rid] = {'record_id': rid, 'outcome': 'DISABLED', 'effect': rec['model']['effect']}; continue
+        if rec['model']['effect'] in ('ALLOW', 'RECOMMEND') and not perms_on: outs[rid] = {'record_id': rid, 'outcome': 'SKIPPED_BY_FLAG', 'effect': rec['model']['effect']}; continue
+        outs[rid] = evaluate_rule(rid, facts, alts.get(rid))
+    applied_edges = []
+    for e in EDGES:
+        rt = e['runtime']
+        is_same_source_cancel = e['executable'] and rt and rt['mode'] in ('CANCEL', 'RESTRICT') and prof['id'] in e['target_profiles']
+        if not is_same_source_cancel or not edges_on: continue
+        if rt.get('flag') and not flags[rt['flag']]: continue
+        if rt['mode'] == 'CANCEL':
+            g = outs.get(rt['guard_record']); guard_state = None if g is None else g['outcome']
+            cancel_true = guard_state == 'GUARD_TRUE'; cancel_unknown = guard_state == 'GUARD_UNKNOWN'
+        else:  # RESTRICT: targets cancelled only if guard TRUE and exception record matched
+            x = outs.get(rt['exception_record']); gv = ev(rt['guard'], facts)
+            exc_ok = x is not None and x['outcome'] == 'ALLOW_MATCHED'
+            exc_unknown = x is not None and x['outcome'] == 'MISSING_FACT'
+            cancel_true = gv is True and exc_ok
+            cancel_unknown = (gv is None and (exc_ok or exc_unknown)) or (gv is True and exc_unknown)
+        for t in rt['targets']:
+            o = outs.get(t)
+            if o is None or o['outcome'] not in ('FORBID_MATCHED', 'REQUIREMENT_UNMET'): continue
+            if cancel_true: o['outcome'] = 'CANCELLED'; o['cancelled_by'] = e['id']; applied_edges.append(e['id'])
+            elif cancel_unknown: o['outcome'] = 'MISSING_FACT'; o['missing_fields'] = ['cancellation guard of ' + e['id']]
+    vals = [o['outcome'] for o in outs.values() if o['outcome'] not in ('DISABLED', 'SKIPPED_BY_FLAG', 'GUARD_TRUE', 'GUARD_FALSE', 'GUARD_UNKNOWN')]
+    applicable = [v for v in vals if v != 'NOT_APPLICABLE']
+    rejected = [{'record_id': o['record_id'], 'reason': o['outcome'], 'citation': o.get('citation')} for o in outs.values() if o['outcome'] in ('FORBID_MATCHED', 'REQUIREMENT_UNMET')]
+    # Priorities (criterion 5): P1 no applicable rule > P2 forbidden > P3 unknown > P4 qualified > P5 allowed > P6 cancelled > P7 silent.
+    has_forbid = any(v in ('FORBID_MATCHED', 'REQUIREMENT_UNMET') for v in applicable)
+    has_missing = 'MISSING_FACT' in applicable
+    has_qualified = 'QUALIFIED_MATCHED' in applicable
+    has_positive = any(v in ('ALLOW_MATCHED', 'REQUIREMENT_MET') for v in applicable)
+    has_cancelled = 'CANCELLED' in applicable
+    if not applicable: st, rs = 'NOT_STATED', 'NO_APPLICABLE_RULE'
+    elif has_forbid: st, rs = 'FORBIDDEN', ('FORBID_MATCHED' if any(v == 'FORBID_MATCHED' for v in applicable) else 'REQUIREMENT_UNMET')
+    elif has_missing: st, rs = 'UNKNOWN', 'MISSING_FACT'
+    elif has_qualified: st, rs = 'QUALIFIED', 'QUALIFIED_MATCHED'
+    elif has_positive: st, rs = 'ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'
+    elif has_cancelled: st, rs = 'CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'
+    else: st, rs = 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'
+    return {'status': st, 'reason': rs, 'rule_outcomes': list(outs.values()), 'rejected': rejected, 'applied_edges': sorted(set(applied_edges))}
 
-# The rest is the validation harness, not an application entry point.
+def evaluate_profile(pid, facts, cfg):
+    prof = PROFILES[pid]
+    is_modern_profile = any(REC[r]['raw'].get('text_type') in MODERN_TEXT_TYPES for r in prof['record_ids'])
+    base = {'profile_id': pid, 'certificate': prof['certificate']}
+    if is_modern_profile and not cfg['optional_flags']['include_modern_and_documentary_profiles']:
+        return result('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG', **base)
+    if prof['certificate'] in ('NO_GATING_CONDITION', 'NO_RESOLVING_EVIDENCE'):
+        return result('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION', **base)
+    dims, sel_disabled = variant_dimensions(prof, cfg)
+    n = 1
+    for d in dims: n *= len(d[3])
+    if n > MAX_VARIANT_COMBINATIONS: return result('INVALID_INPUT', 'VARIANT_COMBINATION_LIMIT', valid=False, **base)
+    combos = []
+    for choice in itertools.product(*[d[3] for d in dims]):
+        disabled, alts, label, edge_opt = set(sel_disabled), {}, {}, None
+        for d, opt in zip(dims, choice):
+            gid, kind, rel, _ = d; label[gid] = opt
+            if kind == 'ALT': alts[next(iter(rel[opt]))] = opt
+            else: disabled |= set().union(*rel.values()) - rel[opt]
+        combos.append((label, evaluate_combination(prof, facts, cfg, disabled, alts, edge_opt)))
+    statuses = sorted({c[1]['status'] for c in combos})
+    first = combos[0][1]
+    detail = dict(base, variant_outcomes=[{'selection': l, 'status': c['status'], 'reason': c['reason'], 'rejected': c['rejected'], 'applied_edges': c['applied_edges']} for l, c in combos] if len(combos) > 1 else [],
+                  rule_outcomes=first['rule_outcomes'] if len(combos) == 1 else None,
+                  unevaluated_gating_record_ids=[r for r in prof['gating_record_ids'] if REC[r]['execution_state'] != 'EXECUTABLE'], disabled_by_selection=sorted(sel_disabled))
+    certified = prof['certificate'] == 'COMPLETE'
+    all_forbidden = statuses == ['FORBIDDEN']
+    if not certified:
+        if all_forbidden: return result('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE', rejected=first['rejected'], **detail)
+        return result('UNKNOWN', 'PROFILE_NOT_CERTIFIED', value=statuses, **detail)
+    if len(statuses) > 1: return result('VARIANT', 'VARIANT_OUTCOMES_DIFFER', value=statuses, **detail)
+    reasons = sorted({c[1]['reason'] for c in combos})
+    return result(first['status'], reasons[0] if len(reasons) == 1 else first['reason'], rejected=first['rejected'], **detail)
+
+def evaluate_activity(activity, facts, cfg=None):
+    cfg = CONFIG if cfg is None else cfg
+    if activity not in ACTIVITIES: return result('INVALID_INPUT', 'UNKNOWN_ACTIVITY', valid=False)
+    ce = validate_config(cfg)
+    if ce: return result('INVALID_INPUT', 'INVALID_CONFIG', valid=False, errors=ce)
+    fe = validate_facts(facts)
+    if fe: return result('INVALID_INPUT', 'INVALID_FACTS', valid=False, errors=fe)
+    pids = select_profiles(activity, cfg)
+    prs = [evaluate_profile(p, facts, cfg) for p in pids]
+    voters = [r for r in prs if (r['certificate'] == 'COMPLETE' and r['reason'] not in ('PROFILE_EXCLUDED_BY_FLAG',)) or r['reason'] == 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE']
+    has_gating_text = any(PROFILES[p]['gating_record_ids'] for p in pids)
+    S = sorted({r['status'] for r in voters} - {'NOT_STATED'})
+    rejected = [dict(x, profile_id=r['profile_id']) for r in voters for x in r['rejected_candidates']]
+    common = {'profiles': prs, 'voting_profile_ids': [r['profile_id'] for r in voters], 'activity_id': activity}
+    if not has_gating_text: return result('NOT_STATED', 'ACTIVITY_NO_GATING_TEXT', **common)
+    if not voters: return result('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE', **common)
+    if not S: return result('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT', **common)
+    if 'UNKNOWN' in S: return result('UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE', value=S, rejected=rejected, **common)
+    if len(S) > 1: return result('VARIANT', 'ACTIVITY_PROFILES_DISAGREE', value=S, rejected=rejected, **common)
+    return result(S[0], 'ACTIVITY_VOTING_PROFILES_AGREE', value=S, rejected=rejected, **common)
+
+# ------------------------------------------------------------------ candidate comparison (criterion 7)
+RANK = {'ALLOWED': 0, 'QUALIFIED': 1, 'CANCELLED': 2, 'NOT_STATED': 3, 'VARIANT': 4, 'UNKNOWN': 5, 'FORBIDDEN': 6, 'INVALID_INPUT': 7}
+ELIGIBLE = {'ALLOWED', 'QUALIFIED', 'CANCELLED'}
+def compare_candidates(activity, candidates, cfg=None):
+    if not isinstance(candidates, list) or not candidates: return result('NONE', 'NO_CANDIDATES')
+    ev_ = [(i, evaluate_activity(activity, c, cfg)) for i, c in enumerate(candidates)]
+    rejected = [{'candidate_index': i, 'status': r['status'], 'reason': r['reason']} for i, r in ev_ if r['status'] not in ELIGIBLE]
+    ok = sorted([(RANK[r['status']], i) for i, r in ev_ if r['status'] in ELIGIBLE])
+    if not ok: return result('NONE', 'NO_ELIGIBLE_CANDIDATE', rejected=rejected)
+    best = ok[0]; ties = [i for rk, i in ok if rk == best[0]]
+    return result('SELECTED', 'BEST_ELIGIBLE_CANDIDATE', value=best[1], rejected=rejected, tied_candidate_indices=ties, candidate_status=ev_[best[1]][1]['status'])
+
+# ------------------------------------------------------------------ factor / record / subtype queries
+def factor_status(activity, factor):
+    if activity not in ACTIVITIES: return result('INVALID_INPUT', 'UNKNOWN_ACTIVITY', valid=False)
+    row = COVERAGE['activities'][activity].get(factor)
+    if row is None: return result('UNKNOWN', 'UNREGISTERED_FACTOR')
+    st = row['status']
+    reason = {'STATED': 'FACTOR_STATED_IN_SOURCE', 'NOT_STATED_IN_TEXTS': 'FACTOR_SILENT_IN_TEXTS', 'modern_factor_out_of_scope': 'MODERN_FACTOR_NOT_TEXT_TIED', 'TEXT_TIED_RETAINED': 'MODERN_FACTOR_TEXT_TIED_RETAIN'}[st]
+    return result(st, reason, value=row.get('record_ids'))
+
+def record_status(rid):
+    r = REC.get(rid)
+    if r is None: return result('INVALID_INPUT', 'UNKNOWN_RECORD', valid=False)
+    if r['ledger'] == 'PROVENANCE_ARCHITECT_EXCLUDED' or r['ledger'] == 'PROVENANCE_SOURCE_BUNDLE_AND_ARCHITECT_EXCLUDED': return result('NOT_ACTIVE', 'EXCLUDED_BY_RULE_ARCHITECT')
+    if r['ledger'] == 'PROVENANCE_SOURCE_BUNDLE': return result('NOT_ACTIVE', 'SOURCE_BUNDLE_PROVENANCE')
+    return result('RECORD_STATUS', r['role'] + ('/' + r['execution_state'] if r['execution_state'] else '') + ('/' + r['blocker_code'] if r.get('blocker_code') else ''), value=r['profile_id'])
+
+GRIHA_SUBTYPES = {'apurva': ('griha_pravesh_new', None), 'sapurva': ('griha_pravesh_after_travel', None),
+                  'dvandva': ('griha_pravesh_old', 'P7-C01'), 'jirna': ('griha_pravesh_old', 'P7-C01')}
+def resolve_griha_subtype(term):
+    if term not in GRIHA_SUBTYPES: return result('INVALID_INPUT', 'UNKNOWN_SUBTYPE', valid=False)
+    act, g = GRIHA_SUBTYPES[term]
+    return result('RESOLVED', 'SUBTYPE_ACTIVITY_FILE' if g is None else 'SUBTYPE_SHARES_ACTIVITY_FILE_NAMING_VARIANT', value=act, naming_variant_group=g)
+
+# ================================================================== VALIDATION
+CHECKS = []
+def check(name, ok, detail=None):
+    CHECKS.append({'name': name, 'ok': bool(ok), 'detail': detail}); return ok
+
+def sha(p): return hashlib.sha256(p.read_bytes()).hexdigest()
+
+def structural_checks():
+    import jsonschema
+    for art, f in [('normalized_corpus', 'normalized_corpus.json'), ('profiles', 'profiles.json'), ('precedence', 'precedence.json'), ('variants', 'variants.json'), ('config', 'config.json'), ('input_fields', 'input_fields.json'), ('evaluation_spec', 'evaluation_spec.json')]:
+        v = jsonschema.Draft202012Validator({'$schema': SCHEMA['$schema'], '$defs': SCHEMA['$defs'], '$ref': '#/$defs/' + art})
+        errs = list(v.iter_errors(load(f)))
+        check('schema:' + art, not errs, [e.message[:200] for e in errs[:5]])
+    jsonschema.Draft202012Validator.check_schema(SCHEMA)
+    # drift against frozen manifest
+    man = json.loads((FROZEN / 'FROZEN_MANIFEST.json').read_text())
+    drift = [x['path'] for x in man['files'] if not (FROZEN / x['path']).exists() or sha(FROZEN / x['path']) != x['sha256']]
+    check('frozen_inputs_unchanged_vs_FROZEN_MANIFEST', not drift, {'files': len(man['files']), 'drifted': drift[:20], 'manifest_sha256': sha(FROZEN / 'FROZEN_MANIFEST.json')})
+    # floats nowhere in models/fields
+    def no_float(o):
+        if isinstance(o, float): return False
+        if isinstance(o, dict): return all(no_float(v) for v in o.values())
+        if isinstance(o, list): return all(no_float(v) for v in o)
+        return True
+    check('no_floats_in_models_edges_fields', no_float([r['model'] for r in REC.values()]) and no_float(EDGES) and no_float(FIELDS))
+    unreg = sorted({f for r in REC.values() if r['model'] for f in fields_in(r['model']['predicate']) | fields_in(r['model']['applicability'])} - set(FIELDS))
+    check('every_model_field_registered', not unreg, unreg)
+    ops = set()
+    def walk(n):
+        if n: ops.add(n['op']); [walk(a) for a in n.get('args', [])]; walk(n.get('arg'))
+    for r in REC.values():
+        if r['model']: walk(r['model']['predicate']); walk(r['model']['applicability'])
+    check('ast_ops_whitelisted', ops <= {'MEMBER', 'CONTAINS', 'GE', 'GT', 'EQ_FIELDS', 'ALL', 'ANY', 'NOT'}, sorted(ops))
+
+def count_checks():
+    raw = json.loads((FROZEN / 'rules.json').read_text())
+    recs = [r for a in raw.values() for r in a['rules']]
+    excl = [r['id'] for r in recs if r.get('rule_architect_exclusion') is True]
+    bundles = [r['id'] for r in recs if r['record_type'] == 'source_bundle']
+    retain = [r['id'] for r in recs if r.get('modern_factor_audit') == 'text_tied_to_activity_retain']
+    hora_filed = [r['id'] for r in recs if r['factor'] == 'hora']
+    dni = sorted(r['id'] for r in recs if r.get('do_not_implement'))
+    active = [r for r in recs if r['record_type'] != 'source_bundle' and r.get('rule_architect_exclusion') is not True]
+    C = CORPUS['counts']
+    check('count_total_records', len(recs) == C['total_records'] == len(REC), len(recs))
+    check('count_activities', len(raw) == 59 == len(ACTIVITIES), len(raw))
+    check('count_exclusions', len(excl) == C['rule_architect_exclusion_true'], excl)
+    check('count_bundles', len(bundles) == C['source_bundles'], len(bundles))
+    check('count_active', len(active) == C['active_records'] == sum(r['active'] for r in REC.values()), len(active))
+    check('excluded_records_kept_as_provenance', all(REC[i]['ledger'].endswith('ARCHITECT_EXCLUDED') and not REC[i]['active'] for i in excl), excl)
+    check('count_text_tied_retain', len(retain) == C['text_tied_to_activity_retain'], retain)
+    check('hora_filed_records', sorted(hora_filed) == sorted([i for i in REC if REC[i]['factor_as_filed'] == 'hora']), hora_filed)
+    tod = sorted(i for i, r in REC.items() if r['hora_term_semantics'] == 'CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA')
+    check('hora_time_of_day_reinterpreted_count_9', len(tod) == 9 and all(REC[i]['factor_normalized'] == 'time_of_day' for i in tod), tod)
+    check('hora_d2_varga_VIVAH_076_129', all(REC[i]['hora_term_semantics'] == 'D2_VARGA_DIVISION_NOT_PLANETARY_HORA' for i in ('VIVAH-076', 'VIVAH-129')), {i: REC[i]['factor_as_filed'] for i in ('VIVAH-076', 'VIVAH-129')})
+    check('hora_ambiguous_SAMAVARTANA_003', all(REC[i]['hora_term_semantics'] == 'AMBIGUOUS_NOT_IMPLEMENTED' for i in ('SAMAVARTANA-003', 'SAMAVARTANA-003-P3C01')) and REC['SAMAVARTANA-003-P3C01']['blocker_code'] == 'AMBIGUOUS_TERM')
+    check('dni_flags_exact', dni == ['SAGAI_VAGDANA-041', 'SIMANTONNAYANA-092'] and all(REC[i]['execution_state'] == 'NON_EXECUTABLE' and REC[i]['blocker_code'] == 'DO_NOT_IMPLEMENT' for i in dni), dni)
+    check('SIMANTONNAYANA_151_executable', REC['SIMANTONNAYANA-151']['execution_state'] == 'EXECUTABLE')
+    # conflicts verbatim
+    for f in ['conflicts_pass6.json', 'conflicts_pass7.json']:
+        for c in json.loads((FROZEN / f).read_text())['conflicts']:
+            g = GROUPS.get(c['id'])
+            check('variant_verbatim:' + c['id'], g is not None and g['title_verbatim'] == c['title'] and g.get('note_verbatim') == c['note'] and [o['id'] for o in g['options'] if not o['id'].startswith('EDGE:')] == c['record_ids'])
+    # modern factor gating
+    bad = [i for i, r in REC.items() if r['active'] and r['modern_factor'] and not r['text_tied_retained'] and r['hora_term_semantics'] is None and r['role'] != 'MODERN_FACTOR_OUT_OF_SCOPE']
+    check('modern_factor_without_retain_is_out_of_scope', not bad, bad)
+    ex_mod = [i for i, r in REC.items() if r['modern_factor'] and r['execution_state'] == 'EXECUTABLE' and not r['text_tied_retained']]
+    check('no_executable_modern_factor_without_retain', not ex_mod, ex_mod)
+    # non-resolving support never gates
+    nr = [i for i, r in REC.items() if r['support_class'].startswith('NON_RESOLVING') and r['role'] == 'GATING_CONDITION']
+    check('non_resolving_support_never_gates', not nr, nr)
+    # certificates recomputed
+    bad = []
+    for pid, p in PROFILES.items():
+        g = p['gating_record_ids']; edge_bad = [e['id'] for e in EDGES if pid in e['target_profiles'] and e['source_relation'] == 'SAME_SOURCE' and not e['executable'] and not (e['runtime'] and e['runtime']['mode'] == 'CROSS_ACTIVITY_SCOPE_CONFIRMATION')]
+        want_complete = bool(g) and all(REC[i]['execution_state'] == 'EXECUTABLE' for i in g) and not edge_bad
+        if want_complete != (p['certificate'] == 'COMPLETE'): bad.append(pid)
+    check('certificates_recomputed', not bad, bad)
+    check('applied_edges_are_same_source_only', all(e['source_relation'] == 'SAME_SOURCE' for e in EDGES if e['executable']))
+    # chhathi: no panchang condition on the neonatal rite
+    PANCH = {'tithi', 'nakshatra', 'vara', 'yoga', 'karana', 'lagna', 'masa', 'paksha'}
+    ch = [i for i in REC if REC[i]['activity_id'] == 'chhathi_shashthi_puja' and REC[i]['role'] == 'GATING_CONDITION']
+    panch = [i for i in ch if REC[i]['factor_normalized'] in PANCH or (REC[i]['model'] and fields_in(REC[i]['model']['predicate']) & {'tithi.ordinal', 'paksha', 'nakshatra.name', 'vara', 'masa.name', 'lagna.sign', 'yoga.name', 'karana.name'})]
+    rit = [i for i in REC if REC[i]['activity_id'] == 'chhathi_shashthi_puja' and REC[i]['role'] == 'NON_GATING:RITUAL_INSTRUCTION']
+    check('chhathi_panchang_conditions_only_monthly_festival', panch == ['CHHATHI_SHASHTHI_PUJA-003'] and 'monthly_shashthi_not_neonatal' in json.dumps(REC['CHHATHI_SHASHTHI_PUJA-003']['model']), {'panchang_records': panch, 'ritual_records_kept': len(rit)})
+    return {'excluded': excl, 'retain': retain, 'hora_filed': hora_filed, 'dni': dni, 'chhathi_ritual_records': rit, 'chhathi_panchang_records': panch}
+
+# ------------------------------------------------------------------ fixture synthesis
+def other_value(field, values):
+    spec = FIELDS[field]; t = spec['type']
+    if t == 'boolean': return (not values[0]) if len(values) == 1 else None
+    if t == 'integer':
+        lo = spec.get('minimum', -SAFE_INT); hi = spec.get('maximum', SAFE_INT)
+        for c in range(lo, min(hi, lo + 40) + 1):
+            if c not in values: return c
+        return None
+    pool = spec.get('enum') or [str(values[0]) + '_other']
+    for c in pool:
+        if c not in values: return c
+    return None
+
+def synth(n, want):
+    """Candidate fact dicts intended to make ev(n)==want (always re-verified by ev)."""
+    op = n['op']
+    if op == 'MEMBER':
+        if want: return [{n['field']: n['values'][0]}]
+        o = other_value(n['field'], n['values']); return [] if o is None else [{n['field']: o}]
+    if op == 'CONTAINS': return [{n['field']: [n['value']] if want else []}]
+    if op == 'GE':
+        t = n['threshold']; lo = FIELDS[n['field']].get('minimum', -SAFE_INT)
+        return [{n['field']: t}] if want else ([{n['field']: t - 1}] if t - 1 >= lo else [])
+    if op == 'GT': return [{n['field']: n['threshold'] + 1}] if want else [{n['field']: n['threshold']}]
+    if op == 'EQ_FIELDS': return [{n['left']: 6, n['right']: 6}] if want else [{n['left']: 6, n['right']: 7}]
+    if op == 'NOT': return synth(n['arg'], not want)
+    if (op == 'ALL') == want:
+        acc = [{}]
+        for a in n['args']:
+            nxt = []
+            for base in acc:
+                for c in synth(a, want):
+                    if all(base.get(k, v) == v for k, v in c.items()): nxt.append({**base, **c})
+            acc = nxt[:4]
+        return acc
+    out = []
+    for a in n['args']: out += synth(a, want)
+    return out
+
+def first_valid(pred, app, want_pred):
+    apps = [{}] if app is None else synth(app, True)
+    for a in apps:
+        for p in synth(pred, want_pred):
+            if any(k in a and a[k] != v for k, v in p.items()): continue
+            f = {**a, **p}
+            if (app is None or ev(app, f) is True) and ev(pred, f) is want_pred and not validate_facts(f): return f
+    return None
+
+EXPECT = {('FORBID', True): 'FORBID_MATCHED', ('FORBID', False): 'FORBID_NOT_TRIGGERED', ('REQUIRE', True): 'REQUIREMENT_MET', ('REQUIRE', False): 'REQUIREMENT_UNMET',
+          ('ALLOW', True): 'ALLOW_MATCHED', ('ALLOW', False): 'ALLOW_NOT_MATCHED', ('RECOMMEND', True): 'ALLOW_MATCHED', ('RECOMMEND', False): 'ALLOW_NOT_MATCHED',
+          ('QUALIFIED', True): 'QUALIFIED_MATCHED', ('QUALIFIED', False): 'QUALIFIED_NOT_MATCHED', ('CANCEL_GUARD', True): 'GUARD_TRUE', ('CANCEL_GUARD', False): 'GUARD_FALSE'}
+FIXTURES = []
+def fx(name, category, got, expect_status, expect_reason=None):
+    st = got.get('status', got.get('outcome'))
+    ok = st == expect_status and (expect_reason is None or got.get('reason') == expect_reason)
+    FIXTURES.append({'name': name, 'category': category, 'ok': ok, 'expected': [expect_status, expect_reason], 'got': [st, got.get('reason')]})
+    return got
+
+def generated_rule_fixtures():
+    stats = collections.Counter()
+    def bnodes(n):
+        if not n: return []
+        return ([n] if n['op'] in ('GE', 'GT') else []) + [x for a in n.get('args', []) for x in bnodes(a)] + bnodes(n.get('arg'))
+    for rid, r in sorted(REC.items()):
+        if r['execution_state'] != 'EXECUTABLE': continue
+        m = r['model']; alts = m.get('alternatives') or {None: m['predicate']}
+        for alt, pred in alts.items():
+            for want in (True, False):
+                f = first_valid(pred, m['applicability'], want)
+                if f is None: stats['unsynthesizable_' + ('pass' if want else 'fail')] += 1; continue
+                fx('rule:%s:%s:%s' % (rid, alt, want), 'generated_rule_' + ('pass' if want else 'fail'), evaluate_rule(rid, f, alt), EXPECT[(m['effect'], want)]); stats['generated'] += 1
+            fapp = first_valid(pred, m['applicability'], True)
+            if fapp is not None:
+                pf = fields_in(pred) - fields_in(m['applicability'])
+                miss = {k: v for k, v in fapp.items() if k not in pf}
+                if pf and ev(pred, miss) is None:
+                    fx('rule:%s:%s:missing' % (rid, alt), 'generated_rule_missing', evaluate_rule(rid, miss, alt), 'GUARD_UNKNOWN' if m['effect'] == 'CANCEL_GUARD' else 'MISSING_FACT'); stats['generated'] += 1
+            if m['applicability'] is not None:
+                na = first_valid(m['applicability'], None, False)
+                if na is not None:
+                    fx('rule:%s:%s:not_applicable' % (rid, alt), 'generated_rule_not_applicable', evaluate_rule(rid, na, alt), 'NOT_APPLICABLE'); stats['generated'] += 1
+        for b in bnodes(m['predicate']):
+            t = b['threshold']
+            if b['op'] == 'GE':
+                fx('endpoint:%s:GE_at_threshold_closed' % rid, 'endpoint_barely_pass', {'status': ev(b, {b['field']: t})}, True)
+                fx('endpoint:%s:GE_below' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: t - 1})}, False)
+            else:
+                fx('endpoint:%s:GT_at_threshold_open' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: t})}, False)
+                fx('endpoint:%s:GT_rational_just_above' % rid, 'endpoint_barely_pass', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 + 1), 'denominator': '1000'}})}, True)
+                fx('endpoint:%s:GT_rational_just_below' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 - 1), 'denominator': '1000'}})}, False)
+            stats['endpoint_nodes'] += 1
+    return dict(stats)
+
+def cfg_with(**kw):
+    c = json.loads(json.dumps(CONFIG))
+    for k, v in kw.items():
+        if k == 'flags': c['optional_flags'].update(v)
+        elif k == 'select': c['tradition_selection'].update(v)
+        elif k == 'profile': c['profile_selection'].update(v)
+        else: c[k] = v
+    return c
+
+def P(act, work, ed='single', layer='root'): return '%s::%s::%s::%s' % (act, work, ed, layer)
+def outcome_of(res, rid):
+    return next((o['outcome'] for o in (res.get('rule_outcomes') or []) if o['record_id'] == rid), None)
+
+def hand_fixtures():
+    E = evaluate_profile; A = evaluate_activity
+    # ---------- CHHATHI ----------
+    bv = P('chhathi_shashthi_puja', 'Brahmavaivartapurana')
+    fx('chhathi BV day6 neonatal', 'priority:chhathi', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}, CONFIG), 'ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED')
+    fx('chhathi BV day7 neonatal', 'priority:chhathi', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('chhathi BV day missing', 'missing', E(bv, {'scope.stage': 'neonatal_shashthi'}, CONFIG), 'UNKNOWN', 'MISSING_FACT')
+    fx('chhathi BV other stage', 'terminal', E(bv, {'scope.stage': 'marriage'}, CONFIG), 'NOT_STATED', 'NO_APPLICABLE_RULE')
+    fx('chhathi day0 invalid', 'zero', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi day -1 invalid', 'negative', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': -1}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi day 6.0 float invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6.0}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi day True invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': True}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi day beyond safe int invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': SAFE_INT + 1}), 'INVALID_INPUT', 'INVALID_FACTS')
+    sg = P('chhathi_shashthi_puja', 'Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)')
+    f5 = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 5, 'time.named_segments': ['purvaratra']}
+    fx('chhathi SG day5 alternatives unresolved -> VARIANT', 'variant', E(sg, f5, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('chhathi SG day5 select FIVE_AND_SIX', 'variant_selection', E(sg, f5, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX'})), 'ALLOWED')
+    fx('chhathi SG day5 select SIX_ONLY', 'variant_selection', E(sg, f5, cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('chhathi cross-source P5-C09 select CHHATHI-001 disables SG-021 (caller choice)', 'variant_selection', {'status': 'CHHATHI_SHASHTHI_PUJA-021' in E(sg, f5, cfg_with(select={'P5-C09': 'CHHATHI_SHASHTHI_PUJA-001'}))['disabled_by_selection']}, True)
+    fx('chhathi activity day6 sources disagree on time window -> activity VARIANT', 'variant', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['pradosha']}), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
+    fx('chhathi SG day6 empty segment set', 'empty_set', E(sg, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'time.named_segments': []}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    sk = P('chhathi_shashthi_puja', 'Samskara Kaustubha (Anantadeva)')
+    fx('chhathi SK day5 first watch (GE closed endpoint)', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 5, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'ALLOWED')
+    fx('chhathi SK day4 barely fail', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 4, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    bks = P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya')
+    fb = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night']}
+    fx('chhathi BKS first yama vs pradosha (in-source, CHHATHI-019) -> VARIANT', 'variant', E(bks, fb, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('chhathi BKS select CHHATHI-006 (first yama)', 'variant_selection', E(bks, fb, cfg_with(select={'P7A-ALT-CHHATHI-BKS-WINDOW': 'CHHATHI_SHASHTHI_PUJA-006'})), 'ALLOWED')
+    fx('chhathi BKS select CHHATHI-010 (pradosha)', 'variant_selection', E(bks, fb, cfg_with(select={'P7A-ALT-CHHATHI-BKS-WINDOW': 'CHHATHI_SHASHTHI_PUJA-010'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('chhathi BKS both windows declared satisfies either reading', 'variant', E(bks, dict(fb, **{'time.named_segments': ['first_yama_of_night', 'pradosha']}), CONFIG), 'ALLOWED')
+    fx('chhathi factor nakshatra NOT_STATED_IN_TEXTS', 'not_stated', factor_status('chhathi_shashthi_puja', 'nakshatra'), 'NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS')
+    fx('chhathi factor choghadiya out of scope', 'out_of_scope', factor_status('chhathi_shashthi_puja', 'choghadiya'), 'modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED')
+    # ---------- SAGAI ----------
+    ns = P('sagai_vagdana', 'Nirnayasindhu')
+    fx('sagai NS Chaitra forbidden', 'priority:sagai', E(ns, {'scope.stage': 'kanya_samvarana', 'masa.name': 'Chaitra'}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('sagai NS Vaishakha silent', 'priority:sagai', E(ns, {'scope.stage': 'kanya_samvarana', 'masa.name': 'Vaishakha'}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('sagai bad month enum', 'malformed', A('sagai_vagdana', {'scope.stage': 'kanya_samvarana', 'masa.name': 'Chaitra '}), 'INVALID_INPUT', 'INVALID_FACTS')
+    kg = P('sagai_vagdana', 'Kathaka Grhyasutra (Laugaksi)')
+    fx('sagai Kathaka Swati met', 'priority:sagai', E(kg, {'scope.stage': 'varana_wooing', 'nakshatra.name': 'Swati'}, CONFIG), 'ALLOWED')
+    fx('sagai Kathaka UttaraPhalguni not in literal Purvas', 'priority:sagai', E(kg, {'scope.stage': 'varana_wooing', 'nakshatra.name': 'UttaraPhalguni'}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    mm = P('sagai_vagdana', 'Muhurta Martanda (Narayana)', layer='commentary')
+    sd = {'scope.stage': 'marriage_after_vagdana', 'circumstance.death_in_either_family_after_vagdana': True}
+    fx('sagai MM death after vagdana, P7-C09 in-source unresolved -> VARIANT', 'variant', E(mm, sd, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('sagai MM death after vagdana, select SAGAI-047 (Bhrigu)', 'variant_selection', E(mm, sd, cfg_with(select={'P7-C09': 'SAGAI_VAGDANA-047'})), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('sagai MM death after vagdana, joint EDGE option (edge targets vivah only)', 'precedence_within_source', E(mm, sd, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('sagai MM re-vagdana with shanti+cow, select SAGAI-048', 'variant_selection', E(mm, {'scope.stage': 're_vagdana_after_death', 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True}, cfg_with(select={'P7-C09': 'SAGAI_VAGDANA-048'})), 'ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED')
+    fx('sagai DNI SAGAI_VAGDANA-041 status', 'dni', record_status('SAGAI_VAGDANA-041'), 'RECORD_STATUS', 'GATING_CONDITION/NON_EXECUTABLE/DO_NOT_IMPLEMENT')
+    r41 = E(REC['SAGAI_VAGDANA-041']['profile_id'], {'scope.stage': 'varana_wooing'}, CONFIG)
+    fx('sagai DNI never evaluated', 'dni', {'status': 'SAGAI_VAGDANA-041' in r41.get('unevaluated_gating_record_ids', []) and outcome_of(r41, 'SAGAI_VAGDANA-041') is None}, True)
+    fx('sagai activity empty facts -> UNKNOWN (unknown is not allow)', 'missing', A('sagai_vagdana', {}), 'UNKNOWN')
+    # ---------- SIMANTA ----------
+    vs = P('simantonnayana', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
+    fs = {'scope.stage': 'simanta', 'pregnancy.is_first': True, 'ritual.pumsavana_previously_performed': True, 'pregnancy.month_ordinal': 6, 'nakshatra.is_natal': False}
+    fx('simanta VS month6 ok', 'priority:simanta', E(vs, fs, CONFIG), 'ALLOWED')
+    fx('simanta VS natal star -> QUALIFIED', 'priority:simanta', E(vs, dict(fs, **{'nakshatra.is_natal': True}), CONFIG), 'QUALIFIED', 'QUALIFIED_MATCHED')
+    fx('simanta VS month5 fail', 'priority:simanta', E(vs, dict(fs, **{'pregnancy.month_ordinal': 5}), CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('simanta month 0 invalid', 'zero', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 0})), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('simanta month 11 invalid', 'endpoint', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 11})), 'INVALID_INPUT', 'INVALID_FACTS')
+    jn = P('simantonnayana', 'Jyotirnibandha')
+    fx('simanta JN Tuesday forbidden', 'priority:simanta', E(jn, {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 4, 'vara': 'Tuesday', 'paksha': 'Shukla'}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('simanta JN Thursday shukla m8', 'priority:simanta', E(jn, {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 8, 'vara': 'Thursday', 'paksha': 'Shukla'}, CONFIG), 'ALLOWED')
+    fx('simanta DNI SIMANTONNAYANA-092 status', 'dni', record_status('SIMANTONNAYANA-092'), 'RECORD_STATUS', 'GATING_CONDITION/NON_EXECUTABLE/DO_NOT_IMPLEMENT')
+    fx('simanta SIMANTONNAYANA-151 used: month 7 unmet', 'dni', evaluate_rule('SIMANTONNAYANA-151', {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 7}), 'REQUIREMENT_UNMET')
+    fx('simanta SIMANTONNAYANA-151 used: month 8 met', 'dni', evaluate_rule('SIMANTONNAYANA-151', {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 8}), 'REQUIREMENT_MET')
+    gb = P('simantonnayana', 'Gobhila Grhyasutra')
+    fx('simanta Gobhila later pregnancy, no pratah', 'priority:simanta', E(gb, {'scope.stage': 'simanta', 'pregnancy.is_first': False, 'pregnancy.month_ordinal': 4, 'time.named_segments': []}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    # ---------- GRIHA PRAVESH ----------
+    rgp = P('griha_pravesh_new', 'Muhurtha (B.V.Raman)')
+    fg = {'scope.stage': 'new_house_entry', 'lagna.category': 'movable', 'navamsha.sign': 'Taurus'}
+    rr = E(rgp, fg, CONFIG)
+    fx('gp new Raman: P4-EDGE-007 cancels P4C01', 'precedence_within_source', {'status': outcome_of(rr, 'GRIHA_PRAVESH_NEW-007-C03-P4C01')}, 'CANCELLED')
+    fx('gp new Raman uncertified non-forbid -> UNKNOWN', 'terminal', rr, 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
+    fx('gp new Raman navamsha flag off -> FORBIDDEN', 'flag', E(rgp, fg, cfg_with(flags={'apply_newentry_navamsha_exception': False})), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    fx('gp new Raman WITHOUT_CANCELLATIONS -> FORBIDDEN', 'flag', E(rgp, fg, cfg_with(evaluation_mode='WITHOUT_CANCELLATIONS')), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    fx('gp new Raman navamsha missing -> guard unknown', 'missing', {'status': outcome_of(E(rgp, {'scope.stage': 'new_house_entry', 'lagna.category': 'movable'}, CONFIG), 'GRIHA_PRAVESH_NEW-007-C03-P4C01')}, 'MISSING_FACT')
+    fx('gp new pregnancy 13/2 months > 6 (exact rational) rule', 'endpoint', evaluate_rule('GRIHA_PRAVESH_NEW-009', {'scope.stage': 'new_house_entry', 'wife.pregnancy_months_elapsed': {'numerator': '13', 'denominator': '2'}}), 'FORBID_MATCHED')
+    fx('gp pregnancy denominator 0 invalid', 'malformed', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': {'numerator': '13', 'denominator': '0'}}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('gp pregnancy float invalid', 'malformed', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': 6.5}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('gp pregnancy negative invalid', 'negative', A('griha_pravesh_new', {'wife.pregnancy_months_elapsed': -1}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('gp pregnancy zero valid, not forbidden', 'zero', evaluate_rule('GRIHA_PRAVESH_NEW-009', {'scope.stage': 'new_house_entry', 'wife.pregnancy_months_elapsed': 0}), 'FORBID_NOT_TRIGGERED')
+    dk = P('griha_pravesh_new', 'Drik')
+    fx('gp new Drik adhika masa forbidden', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': True, 'planet.jupiter_or_venus_combust': False}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('gp new Drik clear -> silent', 'priority:griha', E(dk, {'scope.stage': 'new_house_entry', 'masa.is_adhika': False, 'planet.jupiter_or_venus_combust': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('gp new Drik excluded by modern flag', 'flag', E(dk, {'scope.stage': 'new_house_entry'}, cfg_with(flags={'include_modern_and_documentary_profiles': False})), 'NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG')
+    sk2 = P('griha_pravesh_new', 'Sankhayana Grhyasutra')
+    fx('gp new Sankhayana vamadevya midday', 'priority:griha', E(sk2, {'scope.stage': 'vamadevya_oblations', 'time.named_segments': ['midday']}, CONFIG), 'ALLOWED')
+    fx('gp new Sankhayana vamadevya forenoon', 'priority:griha', E(sk2, {'scope.stage': 'vamadevya_oblations', 'time.named_segments': ['forenoon']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    sp = P('griha_pravesh_after_travel', 'Muhurta Ganapati', '1910_claimed_typed')
+    fx('gp sapurva MG1910 Revati allowed', 'priority:griha', E(sp, {'scope.stage': 'sapurva_return_entry', 'nakshatra.name': 'Revati'}, CONFIG), 'ALLOWED')
+    fx('gp sapurva MG1910 Bharani silent', 'priority:griha', E(sp, {'scope.stage': 'sapurva_return_entry', 'nakshatra.name': 'Bharani'}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('gp old has no certified profile', 'terminal', A('griha_pravesh_old', {'scope.stage': 'old_house_entry'}), 'UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE')
+    for t in ('apurva', 'sapurva', 'dvandva', 'jirna'):
+        fx('gp subtype ' + t, 'subtype', resolve_griha_subtype(t), 'RESOLVED')
+    fx('gp subtype unknown', 'malformed', resolve_griha_subtype('navina'), 'INVALID_INPUT', 'UNKNOWN_SUBTYPE')
+    fx('gp NEW-030 subtype unbound', 'subtype', record_status('GRIHA_PRAVESH_NEW-030'), 'RECORD_STATUS', 'SUBTYPE_UNBOUND_EVIDENCE')
+    # ---------- VIVAH ----------
+    bh = P('vivah', 'Bharadvaja Grhyasutra')
+    fd = {'scope.stage': 'marriage', 'ayana': 'Dakshinayana'}
+    fx('vivah Bharadvaja dakshinayana -> VARIANT (P5-EDGE-010, no winner)', 'variant', E(bh, fd, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('vivah Bharadvaja select VIVAH-108', 'variant_selection', E(bh, fd, cfg_with(select={'P7A-ALT-P5-EDGE-010': 'VIVAH-108'})), 'ALLOWED')
+    fx('vivah Bharadvaja select VIVAH-107', 'variant_selection', E(bh, fd, cfg_with(select={'P7A-ALT-P5-EDGE-010': 'VIVAH-107'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    mv = P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary')
+    death = {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True,
+             'circumstance.within_one_month_after_shanti': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.parent_died': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}
+    fx('vivah MM P7-C09 unresolved -> VARIANT', 'variant', E(mv, death, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('vivah MM EDGE:P7-EDGE-001 praudha+parent died -> ALLOWED', 'precedence_within_source', E(mv, death, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'ALLOWED')
+    fx('vivah MM EDGE:P7-EDGE-001 not praudha -> FORBIDDEN', 'precedence_within_source', E(mv, dict(death, **{'girl.is_praudha': False}), cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('vivah MM EDGE option, praudha unknown -> UNKNOWN', 'missing', E(mv, {k: v for k, v in death.items() if k != 'girl.is_praudha'}, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'})), 'UNKNOWN', 'MISSING_FACT')
+    fx('vivah MM select VIVAH-186 -> FORBIDDEN', 'variant_selection', E(mv, death, cfg_with(select={'P7-C09': 'VIVAH-186'})), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('vivah MG1885 Pushya forbidden', 'priority:vivah', E(P('vivah', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'marriage', 'nakshatra.name': 'Pushya'}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('vivah Drik abhijit forbidden', 'priority:vivah', E(P('vivah', 'Drik'), {'abhijit.active': True}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('vivah P4-EDGE-013 cross-source never applied', 'precedence_within_source', {'status': next(e for e in EDGES if e['id'] == 'P4-EDGE-013')['source_relation']}, 'CROSS_SOURCE_NOT_APPLIED')
+    fx('gp P4-EDGE-006 cross-edition never applied', 'precedence_within_source', {'status': next(e for e in EDGES if e['id'] == 'P4-EDGE-006')['source_relation']}, 'CROSS_EDITION_OR_LAYER_NOT_APPLIED')
+    fx('vivah factor varjyam retained (text-tied)', 'out_of_scope', factor_status('vivah', 'varjyam'), 'TEXT_TIED_RETAINED', 'MODERN_FACTOR_TEXT_TIED_RETAIN')
+    fx('vivah factor rahu_kala out of scope', 'out_of_scope', factor_status('vivah', 'rahu_kala'), 'modern_factor_out_of_scope')
+    fx('vivah factor unregistered', 'terminal', factor_status('vivah', 'not_a_factor'), 'UNKNOWN', 'UNREGISTERED_FACTOR')
+    fx('vivah factor nakshatra stated', 'terminal', factor_status('vivah', 'nakshatra'), 'STATED', 'FACTOR_STATED_IN_SOURCE')
+    fx('VIVAH-076 hora = D2 varga', 'hora', {'status': REC['VIVAH-076']['hora_term_semantics']}, 'D2_VARGA_DIVISION_NOT_PLANETARY_HORA')
+    fx('VIVAH-129 hora = D2 varga', 'hora', {'status': REC['VIVAH-129']['hora_term_semantics']}, 'D2_VARGA_DIVISION_NOT_PLANETARY_HORA')
+    fx('SAMAVARTANA-003-P3C01 hora ambiguous', 'hora', record_status('SAMAVARTANA-003-P3C01'), 'RECORD_STATUS', 'GATING_CONDITION/NON_EXECUTABLE/AMBIGUOUS_TERM')
+    fx('TRAVEL-005-P3C01 hora -> time_of_day', 'hora', {'status': REC['TRAVEL-005-P3C01']['factor_normalized']}, 'time_of_day')
+    # ---------- TRAVEL / DISHA SHOOL ----------
+    mg = P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan')
+    ft = {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'nakshatra.name': 'Hasta', 'travel.is_necessary': False, 'remedy.weekday_food_taken': False, 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}
+    fx('travel MG disha shool Monday east', 'priority:travel', E(mg, ft, CONFIG), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    rem = dict(ft, **{'travel.is_necessary': True, 'remedy.weekday_food_taken': True})
+    rr = E(mg, rem, CONFIG)
+    fx('travel MG remedy: profile uncertified -> UNKNOWN', 'priority:travel', rr, 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
+    fx('travel MG remedy cancels TRAVEL-020 via P4-EDGE-023', 'precedence_within_source', {'status': outcome_of(rr, 'TRAVEL-020')}, 'CANCELLED')
+    fx('travel MG remedy flag off', 'flag', E(mg, rem, cfg_with(flags={'apply_dikshula_remedy_cancellations': False})), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    rk = dict(ft, **{'scope.actor': 'king', 'travel.is_same_day_village_to_village': True})
+    fx('travel MG king same-day village (P4-EDGE-025)', 'precedence_within_source', {'status': outcome_of(E(mg, rk, CONFIG), 'TRAVEL-020')}, 'CANCELLED')
+    un = {k: v for k, v in rem.items() if k != 'remedy.weekday_food_taken'}
+    fx('travel MG remedy guard unknown keeps shool UNKNOWN', 'missing', {'status': outcome_of(E(mg, un, CONFIG), 'TRAVEL-020')}, 'MISSING_FACT')
+    fx('travel MG east Tuesday no shool', 'priority:travel', {'status': outcome_of(E(mg, dict(ft, vara='Tuesday'), CONFIG), 'TRAVEL-020')}, 'FORBID_NOT_TRIGGERED')
+    rm = P('travel', 'Muhurtha (B.V.Raman)')
+    fr = {'panchaka.namespace': 'Raman_arithmetic_mod9', 'panchaka.remainder': 6, 'nakshatra.is_natal': False, 'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': False}
+    fx('travel Raman chora panchaka', 'priority:travel', E(rm, fr, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('travel Raman short journey + favourable tara cancels', 'precedence_within_source', E(rm, dict(fr, **{'tara_bala.favourable': True}), CONFIG), 'CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE')
+    fx('travel Raman exemption flag off', 'flag', E(rm, dict(fr, **{'tara_bala.favourable': True}), cfg_with(flags={'apply_short_travel_panchaka_exception': False})), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('travel Raman remainder 0 (valid, silent)', 'zero', E(rm, dict(fr, **{'panchaka.remainder': 0}), CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel Raman remainder 9 invalid', 'endpoint', A('travel', dict(fr, **{'panchaka.remainder': 9})), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('travel Raman exemption never crosses into MG', 'precedence_within_source', E(mg, dict(ft, **{'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': True}), CONFIG), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
+    vt = P('travel', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
+    fx('travel VS 9th day after return', 'priority:travel', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
+    fx('travel VS day 8 barely silent', 'endpoint', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 8, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel VS day 0 valid', 'zero', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 0, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel disable TRAVEL-094 via config', 'flag', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, cfg_with(disabled_rule_ids=['TRAVEL-094'])), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    ny = P('travel', 'Narada Samhita (Jyotisha)')
+    fx('travel Narada Revati', 'priority:travel', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, CONFIG), 'ALLOWED')
+    fx('travel Narada permissions off', 'flag', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, cfg_with(flags={'enable_profile_local_permissions': False})), 'NOT_STATED', 'NO_APPLICABLE_RULE')
+    fx('travel factor gulika retained', 'out_of_scope', factor_status('travel', 'gulika'), 'TEXT_TIED_RETAINED')
+    fx('travel factor choghadiya out of scope', 'out_of_scope', factor_status('travel', 'choghadiya'), 'modern_factor_out_of_scope')
+    # ---------- activity / config / candidates ----------
+    fx('activity unknown', 'malformed', A('no_such_activity', {}), 'INVALID_INPUT', 'UNKNOWN_ACTIVITY')
+    fx('facts not object', 'malformed', A('vivah', []), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('config bad flag type', 'malformed', A('vivah', {}, cfg_with(flags={'apply_in_source_edges': 'yes'})), 'INVALID_INPUT', 'INVALID_CONFIG')
+    fx('config unknown option', 'malformed', A('vivah', {}, cfg_with(select={'P7-C09': 'NOPE'})), 'INVALID_INPUT', 'INVALID_CONFIG')
+    fx('config unknown profile', 'malformed', A('vivah', {}, cfg_with(profile={'vivah': 'vivah::Nope::single::root'})), 'INVALID_INPUT', 'INVALID_CONFIG')
+    fx('config disabled id unknown', 'malformed', A('vivah', {}, cfg_with(disabled_rule_ids=['NOPE-1'])), 'INVALID_INPUT', 'INVALID_CONFIG')
+    fx('config disabled id is an excluded record', 'exclusion', A('vivah', {}, cfg_with(disabled_rule_ids=[next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_ARCHITECT_EXCLUDED')])), 'INVALID_INPUT', 'INVALID_CONFIG')
+    fx('segment set duplicates invalid', 'malformed', A('chhathi_shashthi_puja', {'time.named_segments': ['pradosha', 'pradosha']}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('vacuous profile', 'terminal', E(next(p for p in sorted(PROFILES) if PROFILES[p]['certificate'] == 'NO_GATING_CONDITION'), {}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
+    gdk = cfg_with(profile={'griha_pravesh_new': dk})
+    fx('activity single voter agrees', 'terminal', A('griha_pravesh_new', {'scope.stage': 'new_house_entry', 'masa.is_adhika': True, 'planet.jupiter_or_venus_combust': False}, gdk), 'FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE')
+    fx('activity voters silent', 'terminal', A('griha_pravesh_new', {'scope.stage': 'new_house_entry', 'masa.is_adhika': False, 'planet.jupiter_or_venus_combust': False}, gdk), 'NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT')
+    fx('activity missing fact in voter', 'missing', A('griha_pravesh_new', {'scope.stage': 'new_house_entry'}, gdk), 'UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE')
+    fv = {'scope.stage': 'marriage', 'nakshatra.name': 'Pushya', 'abhijit.active': False, 'ayana': 'Uttarayana', 'nakshatra.is_natal': False, 'circumstance.death_in_either_family_after_vagdana': False, 'girl.is_praudha': False, 'circumstance.famine_realm_collapse_or_parental_danger': False}
+    fx('activity vivah sources disagree', 'terminal', A('vivah', fv), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
+    fx('activity modern excluded -> no voter', 'flag', A('griha_pravesh_new', {'scope.stage': 'new_house_entry'}, cfg_with(profile={'griha_pravesh_new': dk}, flags={'include_modern_and_documentary_profiles': False})), 'UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE')
+    fx('compare empty candidates', 'empty_set', compare_candidates('vivah', []), 'NONE', 'NO_CANDIDATES')
+    sel = cfg_with(profile={'chhathi_shashthi_puja': bv})
+    c = compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}], sel)
+    fx('compare picks day 6', 'candidate', c, 'SELECTED', 'BEST_ELIGIBLE_CANDIDATE'); fx('compare picks index 1, rejects index 0', 'candidate', {'status': (c['computed_value'], [r['candidate_index'] for r in c['rejected_candidates']])}, (1, [0]))
+    fx('compare none eligible', 'candidate', compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}], sel), 'NONE', 'NO_ELIGIBLE_CANDIDATE')
+    fx('record excluded', 'exclusion', record_status(next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_ARCHITECT_EXCLUDED')), 'NOT_ACTIVE', 'EXCLUDED_BY_RULE_ARCHITECT')
+    fx('record bundle', 'exclusion', record_status(next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_SOURCE_BUNDLE')), 'NOT_ACTIVE', 'SOURCE_BUNDLE_PROVENANCE')
+    fx('record unknown', 'malformed', record_status('NOPE'), 'INVALID_INPUT', 'UNKNOWN_RECORD')
+    fx('retain-tagged VIVAH-007 executable', 'retain', {'status': REC['VIVAH-007']['execution_state']}, 'EXECUTABLE')
+    fx('retain-tagged TRAVEL-101 gating (non-executable)', 'retain', {'status': (REC['TRAVEL-101']['role'], REC['TRAVEL-101']['execution_state'])}, ('GATING_CONDITION', 'NON_EXECUTABLE'))
+    fx('non-retained modern records all out of scope', 'retain', {'status': all(r['role'] == 'MODERN_FACTOR_OUT_OF_SCOPE' for r in REC.values() if r['active'] and r['modern_factor'] and not r['text_tied_retained'] and r['hora_term_semantics'] is None)}, True)
+    fx('general/cross-ref/narrative support never gates', 'support', {'status': all(r['role'] != 'GATING_CONDITION' for r in REC.values() if r['support_class'].startswith('NON_RESOLVING'))}, True)
+
+TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONFIG'), ('INVALID_INPUT', 'UNKNOWN_ACTIVITY'), ('INVALID_INPUT', 'UNKNOWN_RECORD'), ('INVALID_INPUT', 'UNKNOWN_SUBTYPE'),
+    ('NOT_STATED', 'NO_APPLICABLE_RULE'), ('FORBIDDEN', 'FORBID_MATCHED'), ('FORBIDDEN', 'REQUIREMENT_UNMET'), ('UNKNOWN', 'MISSING_FACT'), ('QUALIFIED', 'QUALIFIED_MATCHED'),
+    ('ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'), ('CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'), ('NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'), ('VARIANT', 'VARIANT_OUTCOMES_DIFFER'),
+    ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'),
+    ('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE'), ('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT'), ('UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE'), ('VARIANT', 'ACTIVITY_PROFILES_DISAGREE'),
+    ('FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE'), ('NONE', 'NO_CANDIDATES'), ('NONE', 'NO_ELIGIBLE_CANDIDATE'), ('SELECTED', 'BEST_ELIGIBLE_CANDIDATE'),
+    ('STATED', 'FACTOR_STATED_IN_SOURCE'), ('NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS'), ('modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED'), ('TEXT_TIED_RETAINED', 'MODERN_FACTOR_TEXT_TIED_RETAIN'),
+    ('UNKNOWN', 'UNREGISTERED_FACTOR'), ('NOT_ACTIVE', 'EXCLUDED_BY_RULE_ARCHITECT'), ('NOT_ACTIVE', 'SOURCE_BUNDLE_PROVENANCE'), ('RESOLVED', 'SUBTYPE_ACTIVITY_FILE'), ('RESOLVED', 'SUBTYPE_SHARES_ACTIVITY_FILE_NAMING_VARIANT')]
+# Unreachable-by-construction terminals (documented, not fixture-required): ('NOT_STATED','ACTIVITY_NO_GATING_TEXT') — every activity file has gating text;
+# ('INVALID_INPUT','VARIANT_COMBINATION_LIMIT') — max combinations in corpus is checked below.
+
 def main():
-    checks=[]
-    def check(name,passed,detail=''):checks.append({'name':name,'passed':bool(passed),'detail':str(detail)})
-    jsonschema.Draft202012Validator.check_schema(SCHEMA);check('schema_meta',True)
-    for f in sorted(P.glob('*.json')):
-        if f.name in ['schema.json','validation_report.json','example_output.json','observed_source_changes.json']:continue
-        data=json.loads(f.read_text());errors=list(jsonschema.Draft202012Validator(SCHEMA).iter_errors(data))
-        check('schema:'+f.name,not errors,'; '.join(e.message[:180] for e in errors[:3]));check('exact_transport:'+f.name,True if f.name=='fixtures.json' else not exact_transport(data),'Fixture inputs intentionally include malformed transport to test rejection.' if f.name=='fixtures.json' else '')
-    original=json.loads((S/'rules.json').read_text());rr={r['id']:r for r in C['active_rules']+C['source_bundles']}
-    rebuilt={a['id']:{'title':a['title'],'scope':a['scope_raw'],'rules':[rr[r]['raw'] for r in a['original_record_order']]} for a in C['activities']}
-    check('exact_roundtrip',rebuilt==original)
-    check('unique_source_ids',len(rr)==1173 and len(C['active_rules'])+len(C['source_bundles'])==1173)
-    check('bundle_active_disjoint',not(set(R)&set(B)) and len(R)==1050 and len(B)==123)
-    parent_children=[child for parent in B.values() for child in parent['raw']['split_children']]
-    check('exact_child_lists',len(parent_children)==437 and len(set(parent_children))==437 and set(parent_children)=={r['id'] for r in R.values() if r['parent_id']})
-    check('parent_child_reverse_links',all(R[c]['parent_id']==pid for pid,b in B.items() for c in b['raw']['split_children']))
-    check('source_pointer_reversibility',all(original[r['activity_id']]['rules'][int(r['source_pointer'].split('/')[-1])]==r['raw'] for r in rr.values()))
-    check('parent_context_exact',all(r['parent_context']==B[r['parent_id']]['raw'] for r in R.values() if r['parent_id']))
-    check('no_active_bundle_predicates',all(r['raw']['record_type']!='source_bundle' for r in R.values()))
-    check('active_type_counts',sum(r['raw']['record_type'] in ['atomic_condition','atomic_condition_evidence'] for r in R.values())==957 and len(R)==957+93)
-    check('formalization_partition',len(R)==sum(C['counts'][k] for k in ['complete_clause_models','partial_models','fully_unresolved_active']))
-    check('original_baseline_ids_retained',set(json.loads((S/'revisions/pass1_snapshot/rules.json').read_text())[a]['rules'][i]['id'] for a in json.loads((S/'revisions/pass1_snapshot/rules.json').read_text()) for i in range(len(json.loads((S/'revisions/pass1_snapshot/rules.json').read_text())[a]['rules'])))<=set(rr))
-    check('source_class_counts',dict(collections.Counter(r['raw']['source_class'] for r in rr.values()))==C['source_class_counts_all'])
-    check('no_independent_primary_claim',all(not r['independently_primary_verified'] for r in rr.values()))
-    scan_paths=[path for r in rr.values() for path in r['raw'].get('scan_evidence',[])]+[r['raw']['scan_image'] for r in rr.values() if isinstance(r['raw'].get('scan_image'),str)]
-    check('supplied_scan_links_exist',all((S/path).is_file() for path in scan_paths),str(len(scan_paths))+' record-to-image links; no visual re-verification claim')
-    cv=load('coverage.json');cells=cv['cells'];check('coverage_cartesian',len(cells)==59*47 and len({(x['activity_id'],x['factor']) for x in cells})==59*47)
-    check('coverage_exact_active_links',all(set(x['active_rule_ids'])=={r['id'] for r in R.values() if r['activity_id']==x['activity_id'] and r['raw']['factor']==x['factor']} for x in cells))
-    check('no_bundle_active_cell_links',all(not(set(x['active_rule_ids'])&set(B)) for x in cells))
-    check('chhathi_and_contracts_counts',cv['chhathi_source_record_count']==17 and cv['contracts_source_record_count']==len(original['contracts']['rules']))
-    check('all_18_window_raw_payloads_retained',[w['raw'] for w in W.values()]==json.loads((S/'window_algorithms.json').read_text())['records'])
-    check('window018_always_gated',eval_window('WINDOW-018',{'star.start':0,'star.end':60,'nakshatra.name':'Ashvini','time.unit':'minute'})['status']=='UNKNOWN')
-    saved_readiness=W['WINDOW-018']['model_readiness'];W['WINDOW-018']['model_readiness']='BOUNDS_EXACT_ENDPOINTS_UNKNOWN'
-    check('window018_gated_despite_mislabel',eval_window('WINDOW-018',{'star.start':0,'star.end':60,'nakshatra.name':'Ashvini','time.unit':'minute'})['computed_value']['values'].get('intervals') is None)
-    W['WINDOW-018']['model_readiness']=saved_readiness
-    saved_execution=W['WINDOW-018']['raw']['execution_status'];W['WINDOW-018']['raw']['execution_status']='executable'
-    check('window018_gated_despite_raw_status',eval_window('WINDOW-018',{})['status']=='UNKNOWN')
-    W['WINDOW-018']['raw']['execution_status']=saved_execution
-    registry_ids=[rid for w in EDITION_REGISTRY for rid in w['record_ids']]
-    check('edition_registry_exact_partition',len(registry_ids)==len(set(registry_ids))==1173 and set(registry_ids)==set(rr))
-    check('edition_registry_matches_raw',all(all(rr[rid]['raw'].get(k)==w[k] for k in ['source_work','edition','url','text_type','source_class']) for w in EDITION_REGISTRY for rid in w['record_ids']))
-    ganapati=[r for r in rr.values() if r['raw'].get('source_work')=='Muhurta Ganapati']
-    check('ganapati_editions_separate',all((r['raw']['source_witness_id']=='ganapati_1885_scan' and '1885' in r['raw']['edition'] and 'archive.org' in r['raw']['url']) or (r['raw']['source_witness_id']=='ganapati_1910_typed_claimed' and '1910' in r['raw']['edition'] and 'vedicpupil.in' in r['raw']['url']) for r in ganapati) and not ({EDITION_BY_RULE[r['id']] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1885_scan'} & {EDITION_BY_RULE[r['id']] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1910_typed_claimed'}))
-    check('kamika_text_type_preserved',all(r['raw']['text_type']=='shaiva_agama' for r in rr.values() if r['raw']['source_work'].startswith('Kamika')))
-    raw_validator=jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/raw'})
-    kamika=copy.deepcopy(next(r['raw'] for r in rr.values() if r['raw']['source_work'].startswith('Kamika')));kamika['text_type']='dharmasastra_smriti'
-    check('schema_rejects_kamika_retyping',bool(list(raw_validator.iter_errors(kamika))))
-    typed=copy.deepcopy(next(r['raw'] for r in ganapati if r['raw']['source_witness_id']=='ganapati_1910_typed_claimed'));typed['source_witness_id']='ganapati_1885_scan'
-    check('schema_rejects_cross_edition_laundering',bool(list(raw_validator.iter_errors(typed))))
+    structural_checks(); info = count_checks()
+    gen = generated_rule_fixtures(); hand_fixtures()
+    seen = {tuple(f['got']) for f in FIXTURES if isinstance(f['got'][0], str)}
+    missing_terminals = [t for t in TERMINALS if t not in seen]
+    check('every_terminal_path_reached', not missing_terminals, missing_terminals)
+    check('terminal_pairs_unique', len(set(TERMINALS)) == len(TERMINALS))
+    maxc = max((len(list(itertools.product(*[d[3] for d in variant_dimensions(p, CONFIG)[0]]))) for p in PROFILES.values()), default=1)
+    check('variant_combinations_within_limit', maxc <= MAX_VARIANT_COMBINATIONS, maxc)
+    check('every_activity_has_gating_text', all(any(PROFILES[p]['gating_record_ids'] for p in PROFILES_OF[a]) for a in ACTIVITIES))
+    cats = collections.Counter(f['category'] for f in FIXTURES)
+    for need in ('malformed', 'zero', 'negative', 'endpoint', 'endpoint_barely_pass', 'endpoint_barely_fail', 'empty_set', 'missing', 'variant', 'variant_selection', 'precedence_within_source', 'dni', 'hora', 'exclusion', 'retain', 'out_of_scope', 'not_stated', 'subtype', 'flag', 'candidate'):
+        check('fixture_category_present:' + need, cats[need] > 0, cats[need])
+    bad = [p for p in PROFILES if evaluate_profile(p, {}, CONFIG)['status'] == 'ALLOWED']
+    check('unknown_is_not_allow_empty_facts', not bad, bad)
+    # every activity evaluates deterministically twice with identical output
+    det = [a for a in ACTIVITIES if json.dumps(evaluate_activity(a, {'scope.stage': 'marriage'}), sort_keys=True) != json.dumps(evaluate_activity(a, {'scope.stage': 'marriage'}), sort_keys=True)]
+    check('deterministic_forward_pass', not det, det)
+    failed_fx = [f for f in FIXTURES if not f['ok']]
+    check('all_fixtures_pass', not failed_fx, failed_fx[:40])
+    failed = [c for c in CHECKS if not c['ok']]
+    edges_exec = [e['id'] for e in EDGES if e['executable']]
+    cancel_edges = [e['id'] for e in EDGES if e['executable'] and e['runtime']['mode'] in ('CANCEL', 'RESTRICT')]
+    report = {'kind': 'validation_report', 'version': '4.0.0', 'ok': not failed, 'checks_total': len(CHECKS), 'checks_failed': len(failed), 'failed_checks': failed,
+              'fixtures_total': len(FIXTURES), 'fixtures_failed': len(failed_fx), 'fixture_categories': dict(sorted(cats.items())), 'generated_fixture_stats': gen,
+              'terminal_paths': [list(t) for t in TERMINALS], 'counts': CORPUS['counts'],
+              'certificates': dict(collections.Counter(p['certificate'] for p in PROFILES.values())),
+              'edges': {'total': len(EDGES), 'executable': len(edges_exec), 'cancellation_edges_executable': cancel_edges}, 'variant_groups': len(GROUPS), 'max_variant_combinations': maxc,
+              'verified_from_frozen_files': info, 'independent_primary_verification_in_this_run': 0, 'checks': CHECKS, 'fixtures': FIXTURES}
+    (HERE / 'validation_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1, default=list) + '\n')
+    ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
+          'travel_mg_disha_shool_with_remedy': evaluate_profile(P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': True, 'remedy.weekday_food_taken': True, 'nakshatra.name': 'Hasta', 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}, CONFIG),
+          'vivah_mm_variant': evaluate_profile(P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary'), {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True, 'circumstance.within_one_month_after_shanti': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.parent_died': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}, CONFIG)}
+    (HERE / 'example_output.json').write_text(json.dumps(ex, ensure_ascii=False, indent=1) + '\n')
+    lines = ['# TEST_REPORT (pass-4 architecture on frozen pass-7 corpus)', '', 'Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)', '',
+             '- Result: **%s**' % ('PASS' if not failed else 'FAIL'), '- Checks: %d total, %d failed' % (len(CHECKS), len(failed)), '- Fixtures: %d total, %d failed' % (len(FIXTURES), len(failed_fx)),
+             '- Generated fixture stats: %s' % json.dumps(gen), '- Terminal (status, reason) paths required: %d; all reached: %s' % (len(TERMINALS), not missing_terminals),
+             '- Max variant combinations in any profile: %d (limit %d)' % (maxc, MAX_VARIANT_COMBINATIONS),
+             '- Independent primary-source verification in this run: 0 (all source claims are as recorded in the frozen corpus).', '',
+             '## Fixture categories', '', '| category | count |', '|---|---|'] + ['| %s | %d |' % kv for kv in sorted(cats.items())] + ['', '## Checks', '', '| check | ok |', '|---|---|'] + ['| %s | %s |' % (c['name'], c['ok']) for c in CHECKS]
+    if failed: lines += ['', '## Failures', ''] + ['- %s: %s' % (c['name'], json.dumps(c['detail'], ensure_ascii=False, default=list)[:600]) for c in failed]
+    (HERE / 'TEST_REPORT.md').write_text('\n'.join(lines) + '\n')
+    print(json.dumps({'ok': not failed, 'checks': len(CHECKS), 'failed': [c['name'] for c in failed], 'fixtures': len(FIXTURES), 'fixtures_failed': len(failed_fx), 'gen': gen}, indent=1))
+    return 0 if not failed else 1
 
-    check('all_bundles_evaluation_excluded',all(eval_rule(rid,{})['status']=='NOT_SELECTED' for rid in B))
-    check('supporting_definition_ids_valid',all(all(sid in R for sid in r.get('supporting_rule_ids',[])) for r in R.values()))
-    old_raw=json.loads((P.parent/'architecture_pass2_backup_20261107_0908/frozen_pass2/rules.json').read_text());old_by_id={r['id']:r for a in old_raw.values()for r in a['rules']}
-    check('pass3_delta_462_ids_retained',set(old_by_id)<=set(rr) and len(set(rr)-set(old_by_id))==711)
-    check('pass3_changed_records_actual',sum(old_by_id[rid]!=rr[rid]['raw'] for rid in old_by_id)==192)
-    change_events=json.loads((S/'changes.json').read_text())['pass3']['record_changes']
-    check('pass3_change_event_count',len(change_events)==903)
-    event_ids=[e['id'] for e in change_events];actual_changed={rid for rid in old_by_id if old_by_id[rid]!=rr[rid]['raw']}| (set(rr)-set(old_by_id))
-    check('pass3_exact_event_id_coverage',len(event_ids)==len(set(event_ids)) and set(event_ids)==actual_changed)
-    check('pass3_field_change_payloads_match',all(all(delta['after']==rr[e['id']]['raw'].get(field) and delta['before']==old_by_id.get(e['id'],{}).get(field) for field,delta in e['field_changes'].items()) for e in change_events))
-    bl=load('PRIORITY_BLOCKERS.json');inv=bl['activities'];blocker_ids={b['id'] for b in bl['blockers']}
-    check('priority_blockers_exact_47_factors',len(inv)==8 and all(len(a['factors'])==47 and {x['factor'] for x in a['factors']}==set(cv['factors']) and all(x['blocker_id'] in blocker_ids for x in a['factors']) for a in inv))
-    check('priority_blockers_each_active_record',set(rid for b in bl['blockers'] if b['level']=='RECORD_COMPLETION' for rid in b['record_ids'])=={rid for rid,r in R.items() if r['activity_id'] in cv['priority_activities']})
-    check('blocker_crosslinks_citations',len(blocker_ids)==len(bl['blockers']) and all(rid in R for b in bl['blockers'] for rid in b['record_ids']) and all(cit['citation']==R[cit['rule_id']]['raw']['citation'] for b in bl['blockers']for cit in b['citations']))
-    check('no_full_activity_certificate_invented',all(not a['full_activity_complete'] and a['completeness_certificate'] is None for a in inv))
-    check('blocker_counts_exact',len(bl['blockers'])==610 and sum(x['classification']=='RESEARCH_EVIDENCE_MISSING' for x in bl['blockers'])==599 and sum(x['classification']=='IMPLEMENTATION_MISSING' for x in bl['blockers'])==11)
-
-    check('edge_targets_active',all(e['source_rule_id'] in R and e['target_rule_id'] in R for e in C['exception_edges']))
-    check('optional_flags_boolean',all(type(x) is bool for x in CFG['optional_flags'].values()))
-    check('edge_flags_exist',all(e['optional_flag'] in CFG['optional_flags'] for e in C['exception_edges']))
-    check('variant_refs_not_bundles',all(r in R for g in GROUPS for o in g['options'] for r in o['active_rule_ids']))
-    profile_rules=[rid for profile in PROFILES.values() for rid in profile['rule_ids']]
-    check('profile_complete_clause_exact_links',len(profile_rules)==len(set(profile_rules))==112 and set(profile_rules)=={r['id'] for r in R.values() if r['formalization']=='COMPLETE_CLAUSE'} and all(R[rid]['activity_id']==profile['activity_id'] and not profile['full_activity_complete'] for profile in PROFILES.values() for rid in profile['rule_ids']))
-    check('all_factors_in_coverage',len(cv['factors'])==47 and {cell['factor'] for cell in cells}==set(cv['factors']))
-    manifest=json.loads((S/'FROZEN_MANIFEST.json').read_text());check('frozen_hashes',all(hashlib.sha256((S/x['path']).read_bytes()).hexdigest()==x['sha256'] for x in manifest['files']))
-    check('manifest_self_hash',hashlib.sha256((S/'FROZEN_MANIFEST.json').read_bytes()).hexdigest()==load('manifest.json')['frozen_manifest_sha256'])
-    fixture_results=[];outputs=[]
-    for t in load('fixtures.json')['tests']:
-        cfg=copy.deepcopy(CFG)
-        for k,v in t.get('flag_overrides',{}).items():cfg['optional_flags'][k]=v
-        for k,v in t.get('selection_overrides',{}).items():cfg['tradition_selection'][k]=v
-        cfg['disabled_rule_ids']=t.get('disabled_rule_ids',[])
-        level=t['level'];facts=t.get('facts',{});mode=t.get('mode','WITH_CANCELLATIONS')
-        if level=='config_rule':out=eval_rule(t['target'],facts,mode,t['raw_config'])
-        elif level=='rule':out=eval_rule(t['target'],facts,mode,cfg)
-        elif level=='profile':out=eval_profile(t['target'],facts,mode,cfg)
-        elif level=='activity':out=eval_activity(t['target'],facts,mode,cfg)
-        elif level=='window':out=eval_window(t['target'],facts,cfg)
-        elif level=='modes':out=compare_modes(t['target'],facts,t.get('comparison_level','rule'),cfg)
-        elif level=='candidates':out=compare_candidates(eval_rule('CHHATHI_SHASHTHI_PUJA-005',facts,cfg=cfg),eval_rule('CHHATHI_SHASHTHI_PUJA-001',facts,cfg=cfg))
-        elif level=='predicate':
-            truth,diags=predicate(t['predicate'],facts);out=result(t['id'],'T07_PREDICATE_UNKNOWN' if truth is None else 'T10_REQUIRE_MATCH' if truth else 'T15_FORBID_MISS','UNKNOWN' if truth is None else 'SATISFIED' if truth else 'PASS',unknowns=diags,values={'truth':truth})
-        elif level=='malformed_predicate':
-            errs=list(jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/predicate'}).iter_errors(t['predicate']));out=result(t['id'],'T01_INVALID_INPUT' if errs else 'T10_REQUIRE_MATCH','INVALID_INPUT' if errs else 'SATISFIED')
-        else:raise ValueError(level)
-        checks_this=[out['status']==t['expected_status']]
-        for path,expected in t.get('expected_values',{}).items():
-            value=out
-            for part in path.split('/'):
-                value=value[int(part)] if isinstance(value,list) else value.get(part)
-            checks_this.append(value==expected)
-        if t.get('require_diagnostics'):checks_this.append(bool(out['computed_value']['unknowns']))
-        errs=list(jsonschema.Draft202012Validator({'$defs':SCHEMA['$defs'],'$ref':'#/$defs/result'}).iter_errors(out));checks_this.append(not errs)
-        checks_this.append(not exact_transport(out))
-        fixture_results.append({'id':t['id'],'expected_status':t['expected_status'],'actual_status':out['status'],'passed':all(checks_this),'schema_errors':[e.message[:180] for e in errs[:2]]});outputs.append(out)
-    check('fixtures',all(x['passed'] for x in fixture_results),str(sum(x['passed'] for x in fixture_results))+'/'+str(len(fixture_results)))
-    # Terminal paths themselves are unique in table and root (status,reason-id) pairs cannot collide across distinct entity/path.
-    dt=load('decision_table.json')['paths'];check('terminal_table_unique',len({x['id'] for x in dt})==len(dt) and len({(x['status'],x['id']) for x in dt})==len(dt))
-    def all_results(out):
-        yield out
-        for child in out['computed_value']['local_results']:yield from all_results(child)
-    check('terminal_root_identity_all_outputs',all(x['reason'][0]['id']==x['computed_value']['entity_id']+'.'+x['computed_value']['terminal_path'] and x['reason'][0]['status']==x['status'] for out in outputs for x in all_results(out)))
-    check('terminal_paths_in_table',all(x['computed_value']['terminal_path'] in {d['id'] for d in dt} for out in outputs for x in all_results(out)))
-    terminal_statuses={d['id']:d['status'] for d in dt}
-    check('terminal_status_matches_path',all(x['status']==terminal_statuses[x['computed_value']['terminal_path']] for out in outputs for x in all_results(out)))
-    positive_statuses={'ALLOW','SATISFIED','RECOMMENDED','COMPUTED','PASS'}
-    negative_statuses={'FORBID','INVALID_INPUT'}
-    check('valid_status_contract',all(x['valid'] is (True if x['status'] in positive_statuses else False if x['status'] in negative_statuses else None) for out in outputs for x in all_results(out)))
-    covered_paths={x['computed_value']['terminal_path'] for out in outputs for x in all_results(out)}
-    check('terminal_path_fixture_coverage',covered_paths==set(terminal_statuses),'Covered '+str(len(covered_paths))+'/'+str(len(terminal_statuses))+' terminal paths; uncovered='+str(sorted(set(terminal_statuses)-covered_paths)))
-    check('all_59_full_activity_unknown',all(eval_activity(a,{},'WITH_CANCELLATIONS')['status']=='UNKNOWN' for a in A))
-    check('model_witness_fixture_coverage',set(t['target'] for t in load('fixtures.json')['tests'] if t['id'].startswith('model_witness_'))=={rid for rid,r in R.items() if r['predicate'] is not None})
-    check('full_and_local_classifier_counts',C['counts']['full_activity_classifiers']==0 and C['counts']['universal_full_activity_classifiers']==0 and C['counts']['local_allow_clause_models']==sum(r['effect']=='ALLOW' and r['formalization']=='COMPLETE_CLAUSE' for r in R.values()) and C['counts']['local_forbid_clause_models']==sum(r['effect']=='FORBID' and r['formalization']=='COMPLETE_CLAUSE' for r in R.values()))
-    # Frozen-file comparison is diagnostic only: concurrent pass three is not consumed or overwritten.
-    live=P.parent;changed=[];missing=[];frozen_paths={x['path'] for x in manifest['files']}
-    for x in manifest['files']:
-        f=live/x['path']
-        if not f.exists():missing.append(x['path'])
-        elif hashlib.sha256(f.read_bytes()).hexdigest()!=x['sha256']:changed.append(x['path'])
-    added=[str(f.relative_to(live)) for f in live.rglob('*') if f.is_file() and not any(v.startswith('architecture') for v in f.relative_to(live).parts) and str(f.relative_to(live)) not in frozen_paths]
-    drift={'kind':'source_drift','version':V,'frozen_at_ist':manifest['frozen_at_ist'],'reported_revision':'bd0354c','revision_independently_verified':False,'changed_live_paths':changed,'missing_live_paths':missing,'added_live_paths':sorted(added),'policy':'All model/fixture evaluation uses frozen_pass3 only. Live differences never imported.'}
-    (P/'observed_source_changes.json').write_text(json.dumps(drift,ensure_ascii=False,indent=2)+'\n')
-    example={'kind':'example_output','version':V,'examples':{'newentry_modes':compare_modes('GRIHA_PRAVESH_NEW-007-C03',{'lagna.category':'movable','navamsha.sign':'Taurus'}),'travel_modes':compare_modes('TRAVEL-012',{'panchaka.namespace':'Raman_arithmetic_mod9','panchaka.remainder':6,'travel.kind':'ordinary_short_journey','tara_bala.favourable':True}),'chhathi_day7_permission':eval_rule('CHHATHI_SHASHTHI_PUJA-005',{'scope.stage':'neonatal_shashthi','birth.relative_day':7,'custom.selected_relative_day':7}),'travel_full_activity':eval_activity('travel',{'travel.direction':'east','vara':'Monday','nakshatra.name':'Jyeshtha'})}}
-    jsonschema.Draft202012Validator(SCHEMA).validate(example);(P/'example_output.json').write_text(json.dumps(example,ensure_ascii=False,indent=2)+'\n')
-    audit=load('criteria_audit.json');check('exact_criteria_ids', [x['id'] for x in audit['criteria']]==list(range(1,16)))
-    old_audit=json.loads((P.parent/'architecture_pass1_backup_20261107/criteria_audit.json').read_text())
-    check('criteria_verbatim_matches_supplied_parent_list',[x['criterion_verbatim'] for x in audit['criteria']]==[x['criterion_verbatim'] for x in old_audit['criteria']])
-    check('exact_criteria_in_spec',all(x['criterion_verbatim'] in (P/'SPEC.md').read_text() for x in audit['criteria']))
-    counts={**C['counts'],'fixtures':len(fixture_results),'fixtures_passed':sum(x['passed'] for x in fixture_results),'consistency_checks':len(checks),'profile_local_classifiers':len(PROFILES),'window_models_with_execution':sum(w['model_readiness']!='UNRESOLVED' for w in W.values()),'live_changed_files':len(changed),'live_added_files':len(added),'live_missing_files':len(missing)}
-    report={'kind':'validation_report','version':V,'interpreter':sys.executable,'python_version':sys.version.split()[0],'jsonschema_version':version('jsonschema'),'counts':counts,'all_consistency_checks_passed':all(x['passed'] for x in checks),'checks':checks,'fixture_results':fixture_results,'criteria_all_ideals_satisfied':audit['all_criteria_satisfied'],'criteria_remaining_gaps':audit['partial_criterion_ids'],'source_snapshot_drift':drift,'limitations':['Zero independent primary verification this run; supplied source assertions retained.','1050 active records:957 tagged atomic conditions/evidence plus93 other evidence. Tags do not prove semantic completeness.','No complete 47-factor full-activity ALLOW/FORBID; local source permissions/prohibitions explicitly scoped.','Windows are definitions, not executable activity approval merely by code existence.','Exact source endpoints unknown; optional half-open convention is T3 only.']}
-    jsonschema.Draft202012Validator(SCHEMA).validate(report);(P/'validation_report.json').write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n')
-    lines=['# Pass-three architecture validation','','Artifact/schema/fixture consistency passed: **'+str(report['all_consistency_checks_passed'])+'**. This is not universal religious completeness or all-criteria certification.','','Counts: `'+json.dumps(counts,sort_keys=True)+'`.','','## Actual checks','']+['- '+('PASS' if x['passed'] else 'FAIL')+' '+x['name']+(': '+x['detail'] if x['detail'] else '') for x in checks]+['','## Exact parent criteria','', 'All ideals satisfied: '+str(audit['all_criteria_satisfied'])+'. Partial/gap IDs: '+str(audit['partial_criterion_ids'])+'. Criteria 9 and 13 addressed at engineering level only.','','## Source drift','',json.dumps({'changed':changed,'added':sorted(added),'missing':missing},indent=2),'','## Limits','']+['- '+x for x in report['limitations']]
-    (P/'TEST_REPORT.md').write_text('\n'.join(lines)+'\n');print(json.dumps({'passed':report['all_consistency_checks_passed'],'counts':counts,'failed_checks':[x for x in checks if not x['passed']],'failed_fixtures':[x for x in fixture_results if not x['passed']]},indent=2));return 0 if report['all_consistency_checks_passed'] else 1
-if __name__=='__main__':raise SystemExit(main())
+if __name__ == '__main__':
+    sys.exit(main())
