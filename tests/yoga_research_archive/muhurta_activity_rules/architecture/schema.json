@@ -323,11 +323,52 @@
      "type": "object",
      "required": [
       "event",
-      "origin_convention"
+      "event_date_field",
+      "candidate_date_field",
+      "ordinal_field",
+      "origin_convention",
+      "evaluation",
+      "readings",
+      "variant_label",
+      "default_reading",
+      "search",
+      "day_boundary",
+      "divergence"
      ],
      "properties": {
       "origin_convention": {
-       "const": "NOT_STATED"
+       "enum": [
+        "NOT_STATED",
+        "STATED_EVENT_DAY_IS_DAY_1",
+        "STATED_NEXT_DAY_IS_DAY_1"
+       ]
+      },
+      "evaluation": {
+       "enum": [
+        "DUAL_READING",
+        "SINGLE_READING"
+       ]
+      },
+      "readings": {
+       "type": "object",
+       "required": [
+        "A",
+        "B"
+       ]
+      },
+      "variant_label": {
+       "const": "counting origin not stated in text"
+      },
+      "default_reading": {
+       "type": "null"
+      },
+      "search": {
+       "type": "object",
+       "required": [
+        "files",
+        "pins",
+        "result"
+       ]
       }
      }
     }
@@ -799,9 +840,30 @@
    "type": "object",
    "required": [
     "kind",
-    "fields"
+    "fields",
+    "derived_fields",
+    "day_count",
+    "tithi_input"
    ],
    "properties": {
+    "derived_fields": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "required": [
+       "type",
+       "derived",
+       "event_date_field",
+       "candidate_date_field",
+       "readings"
+      ],
+      "properties": {
+       "derived": {
+        "const": true
+       }
+      }
+     }
+    },
     "fields": {
      "type": "object",
      "additionalProperties": {
@@ -816,8 +878,12 @@
          "integer",
          "string",
          "string_set",
-         "exact"
+         "exact",
+         "civil_date"
         ]
+       },
+       "format": {
+        "const": "YYYY-MM-DD"
        },
        "minimum": {
         "type": "integer"

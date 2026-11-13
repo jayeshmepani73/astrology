@@ -166,6 +166,35 @@ for term, base, half in [('sthira_sign', SG[1::3], 'FIRST'), ('chara_sign', SG[0
         calls=['J-12', 'J-18'], layer='commentary', split=dict(dual_signs=SG[2::3], half=half, boundary=DUAL_SIGN_HALF, boundary_point='NOT_STATED', quote=SPLIT_QUOTE, sign_length=SIGN_LENGTH, sign_length_basis=list(SIGN_LENGTH_BASIS['witnesses']), sign_length_scope='cross_source', sign_length_switch=SW_XSRC),
         note='PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").')
     D[-1]['reading_witness'] = 'W-VM-1.17-comm-p7d'
+# ---- 7D-FINAL-1.0.2 (relayed by J, 18:50 IST): sign-to-category table built from the corpus only (see SIGN_CATEGORY_TABLE)
+PD_FILE = 'pass2/piyushadhara_djvu.txt'; PD_WORK = 'Muhurta Chintamani with Piyushadhara and Pitambara'
+def _pdw(anchor, n, cit): return dict(work=PD_WORK, same_text_works=MC_FAMILY, author_group='Rama Daivajna (MC)', tradition='jyotisha_muhurta', file=PD_FILE, anchor=anchor, n=n, citation='Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — ' + cit)
+W.update({
+ 'W-JN-signclass': dict(work='Jyotirnibandha', same_text_works=['Jyotirnibandha'], author_group='Jyotirnibandha (Shivaraja)', tradition='jyotisha_nibandha', file='pass6/ia_texts/' + JN, anchor='योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या', n=1,
+                        citation='Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" (OCR "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌")'),
+ 'W-PD-chara-lagna': _pdw('चरलग्नानि मेषककतुरामकराः', 1, 'commentary on MC 13 (griha pravesha): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (OCR "मेषककतुरामकराः")'),
+ 'W-PD-others': _pdw('इति । अन्यानि स्थिराणि द्विस्वभावानि च', 1, 'same passage, a few lines on: "अन्यानि स्थिराणि द्विस्वभावानि च" (the others are fixed and dual) — members of each not named'),
+ 'W-PD-chara-rashi-a': _pdw('तथा चरराशयः मेषकर्फतुलामकरा', 1, 'another passage: "चरराशयः मेषकर्कतुलामकराः" (OCR "मेषकर्फतुलामकरा")'),
+ 'W-PD-chara-rashi-b': _pdw('चरराशिमिः मेषकर्कतुलामकर', 1, 'another passage: "चरराशिभिः मेषकर्कतुलामकर…"'),
+ 'W-PD-dual-ref': _pdw("'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः", 1, 'commentary: "\'मीनचाप\' इत्यादिना द्विस्वभावराशयो निषिद्धाः" (by "मीनचाप…" the dual signs are prohibited)'),
+ 'W-PD-dual-verse': _pdw('मीनचापमिथुना ङ्गनागते', 1, 'the verse referred to: "मीनचापमिथुनाङ्गनागते" (Pisces, Sagittarius, Gemini, Virgo)'),
+ 'W-PD-shripati-amsha': _pdw('मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः', 1, 'Shripati quoted on house entry: "मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः"'),
+ 'W-MP-tithi-10-11': dict(work='Muhurta Prakasha (Chaturthi Lal, with Bhashatika)', same_text_works=['Muhurta Prakasha (Chaturthi Lal, with Bhashatika)'], author_group='Muhurta Prakasha', tradition='jyotisha_muhurta', file='pass5/muhurta_prakasha_djvu.txt', anchor='अथ तिथिसज्ञा ॥ तिप दितीया च तृतीथा', n=8,
+                          citation='Muhurta Prakasha (archive.org scan, OCR) vv.10-11 tithi names: प्रतिपद् … चतुर्दशी, "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता" (OCR "पूर्णिमा शुहृप्षऽन्त्था कून्णपल्ञ त्वा स्ता")'),
+ 'W-MP-tithi-gloss': dict(work='Muhurta Prakasha (Chaturthi Lal, with Bhashatika)', same_text_works=['Muhurta Prakasha (Chaturthi Lal, with Bhashatika)'], author_group='Muhurta Prakasha', tradition='jyotisha_muhurta', file='pass5/muhurta_prakasha_djvu.txt', anchor='श॒क्लपक्षके अतदे पर्णिमा', n=2,
+                          citation='Muhurta Prakasha Bhashatika (modern Hindi gloss) on vv.10-11: "शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है"'),
+})
+add('DEF-SIGN-CHARA_SIGN-JN', 'chara_sign', 'sign', 'W-JN-signclass', members=SG[0::3], names_in_quote=['movable', 'moveable', 'chara', 'cara'],
+    decoding=['"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" — the three classes in order over the signs from Aries; members by the cyclic reading of क्रमात् (J-31)'], calls=['J-31'], note='OCR witness; class words legible; same mapping as the Vidyamadhaviya 3-cycle.')
+add('DEF-SIGN-STHIRA_SIGN-JN', 'sthira_sign', 'sign', 'W-JN-signclass', members=SG[1::3], names_in_quote=['fixed', 'sthira'], decoding=['as DEF-SIGN-CHARA_SIGN-JN (J-31)'], calls=['J-31'], note='OCR witness.')
+add('DEF-SIGN-UBHAYA_SIGN-JN', 'ubhaya_sign', 'sign', 'W-JN-signclass', members=SG[2::3], names_in_quote=['dual', 'common', 'ubhaya', 'dvisvabhava'], decoding=['as DEF-SIGN-CHARA_SIGN-JN (J-31)'], calls=['J-31'], note='OCR witness.')
+add('DEF-SIGN-CHARA_SIGN-PD', 'chara_sign', 'sign', 'W-PD-chara-lagna', members=['Aries', 'Cancer', 'Libra', 'Capricorn'], names_in_quote=['movable', 'moveable', 'chara', 'cara'],
+    decoding=['members named: मेष (Aries), कर्क (Cancer), तुला (Libra), मकर (Capricorn); the same four in W-PD-chara-rashi-a and W-PD-chara-rashi-b'], layer='commentary', calls=['J-27'],
+    corroborating_witnesses=['W-PD-chara-rashi-a', 'W-PD-chara-rashi-b'], note='Piyushadhara commentary layer of the Muhurta Chintamani: same_text for the commentary layer, same_tradition for MC root records.')
+add('DEF-SIGN-UBHAYA_SIGN-PD', 'ubhaya_sign', 'sign', 'W-PD-dual-ref', members=['Gemini', 'Virgo', 'Sagittarius', 'Pisces'], names_in_quote=['dual', 'common', 'ubhaya', 'dvisvabhava'],
+    decoding=['"\'मीनचाप\' इत्यादिना द्विस्वभावराशयो निषिद्धाः" refers to the verse W-PD-dual-verse "मीनचापमिथुनाङ्गनागते": मीन (Pisces), चाप (Sagittarius), मिथुन (Gemini), अङ्गना (Virgo)'], layer='commentary', calls=['J-27'],
+    note='Members come from the verse the commentary names; listed as the dual signs by the commentary itself.')
+D[-1]['reading_witness'] = 'W-PD-dual-verse'
 # ---- parva (conflicting classical definitions -> selectable variants)
 def m(f, v): return {'op': 'MEMBER', 'field': f, 'values': v}
 SANK = m('day.is_surya_sankranti', [True])
@@ -283,3 +312,85 @@ def author_group_of(work):
     for w in list(W.values()) + list(JSON_W.values()):
         if work in w['same_text_works'] and w['author_group'] == 'Varahamihira': return 'Varahamihira'
     return 'Varahamihira' if work in VARAHA else None
+
+# ---------------- 7D-FINAL-1.0.2 (relayed by J, 18:50 IST): sign-to-category table, navamsha application, caller-category wiring
+CAT_TERM = {'movable': 'chara_sign', 'fixed': 'sthira_sign', 'dual': 'ubhaya_sign'}
+NAVAMSHA_CLASS = {'chara_sign': {'definition_ids': ['DEF-SIGN-CHARA_SIGN-PD'], 'witnesses': ['W-PD-chara-lagna', 'W-PD-shripati-amsha'], 'same_text_works': MC_FAMILY,
+                                 'statement': '"चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (Piyushadhara on MC 13): the movable lagnas are Aries, Cancer, Libra, Capricorn — by implication (उपलक्षण) their amshas too; Shripati quoted there: "मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः"',
+                                 'reading': 'a navamsha whose sign is Aries/Cancer/Libra/Capricorn is a movable navamsha (J-28)'},
+                  'sthira_sign': None, 'ubhaya_sign': None}
+NAVAMSHA_NOT_STATED = 'NAVAMSHA_CLASS_NOT_STATED: no text in the frozen corpus maps navamsha signs to this class (only the movable class is stated, Piyushadhara on MC 13; J-28)'
+def resolve_navamsha(category, work, layer):
+    term = CAT_TERM[category]; st = NAVAMSHA_CLASS[term]; out = {'token': category, 'term': term, 'kind': 'sign', 'field': 'navamsha.sign', 'navamsha_application': True}
+    if not st: return dict(out, status='NOT_STATED', reason=NAVAMSHA_NOT_STATED, scope=None, definition_ids=[], predicate=NS_(term + ' navamsha', NAVAMSHA_NOT_STATED), variants=None)
+    d = [x for x in D if x['id'] in st['definition_ids']]
+    pred = frag(d[0], 'navamsha.sign')
+    out.update(citations=sorted({WORK_OF[x['id']]['citation'] for x in d} | {W[w]['citation'] for w in st['witnesses']}), traditions=sorted({WORK_OF[x['id']]['tradition'] for x in d}), statement=st['statement'], reading=st['reading'])
+    if work in st['same_text_works']:
+        sc = 'same_text' if DEF_LAYER.get(d[0]['id'], d[0]['layer']) == layer else 'same_tradition'
+        return dict(out, status='RESOLVED', scope=sc, definition_ids=st['definition_ids'], statement_witnesses=st['witnesses'], predicate=pred, variants=None)
+    off = NS_(term + ' navamsha', 'CROSS_SOURCE_DEFINITION_SWITCHED_OFF: the navamsha application is stated only in the Muhurta Chintamani commentary; include_cross_source_definitions=false')
+    return dict(out, status='RESOLVED', scope='cross_source', definition_ids=st['definition_ids'], statement_witnesses=st['witnesses'], predicate=SWITCH(SW_XSRC, pred, off), variants=None, switch=SW_XSRC)
+def wire_category(pred, work, layer, author_group=None):
+    """Replace MEMBER lagna.category / navamsha.category [<one category>] by the cited sign table. Returns (predicate or None, alternatives or None, resolutions)."""
+    res = []
+    def sub(n, key):
+        if not isinstance(n, dict): return n
+        if n.get('op') == 'MEMBER' and n.get('field') in ('lagna.category', 'navamsha.category'):
+            assert len(n['values']) == 1, n
+            c = n['values'][0]
+            if n['field'] == 'lagna.category':
+                r = resolve(c, 'sign', work, layer, author_group, False, 'lagna.sign'); r['field'] = 'lagna.sign'
+            else: r = resolve_navamsha(c, work, layer)
+            res.append(r)
+            if r['status'] != 'RESOLVED': return NS_(r['term'], r['reason'])
+            if r.get('variants'): return r['variants'][key] if key else ('VARIANTS', r)
+            return r['predicate']
+        o = dict(n)
+        if 'args' in n: o['args'] = [sub(a, key) for a in n['args']]
+        if 'arg' in n: o['arg'] = sub(n['arg'], key)
+        return o
+    base = sub(pred, None); keys = sorted({k for r in res if r.get('variants') for k in r['variants']})
+    if not keys: return base, None, res
+    assert len([r for r in res if r.get('variants')]) == 1, 'one variant term per record'
+    first = list(res); alts = {k: sub(pred, k) for k in keys}
+    return None, alts, first
+def sign_category_table():
+    """Per source: the full 12-sign mapping it states, pinned; signs/classes a source does not state are NOT_STATED."""
+    srcs = [('Vidyamadhaviya 1.17 (root, Vidyamadhava; PASS7D page reading)', {'chara_sign': 'DEF-SIGN-CHARA_SIGN-VM', 'sthira_sign': 'DEF-SIGN-STHIRA_SIGN-VM', 'ubhaya_sign': 'DEF-SIGN-UBHAYA_SIGN-VM'}, None),
+            ('Vidyamadhaviya 1.17, Muhurtadipika (commentary: dual signs split by half)', {'chara_sign': 'DEF-SIGN-CHARA_SIGN-VM-SPLIT', 'sthira_sign': 'DEF-SIGN-STHIRA_SIGN-VM-SPLIT', 'ubhaya_sign': 'DEF-SIGN-UBHAYA_SIGN-VM'}, 'SPLIT'),
+            ('Jyotirnibandha (quoting Jyotishprakasha)', {'chara_sign': 'DEF-SIGN-CHARA_SIGN-JN', 'sthira_sign': 'DEF-SIGN-STHIRA_SIGN-JN', 'ubhaya_sign': 'DEF-SIGN-UBHAYA_SIGN-JN'}, None),
+            ('Muhurta Chintamani, Piyushadhara commentary', {'chara_sign': 'DEF-SIGN-CHARA_SIGN-PD', 'sthira_sign': None, 'ubhaya_sign': 'DEF-SIGN-UBHAYA_SIGN-PD'}, None)]
+    byid = {d['id']: d for d in D}; rows = []
+    for name, ids, kind in srcs:
+        m = {}
+        for s in SG:
+            cl = [t for t, i in ids.items() if i and s in byid[i]['members']]
+            if kind == 'SPLIT' and s in SG[2::3]: m[s] = 'DUAL_SPLIT: first half sthira, second half chara (boundary degree_in_sign 15/1, cross-source sign length; point 15 NOT_STATED)'
+            elif len(cl) == 1: m[s] = cl[0]
+            elif not cl: m[s] = 'NOT_STATED'
+            else: raise ValueError((name, s, cl))
+        wits = sorted({byid[i]['witness'] for i in ids.values() if i} | {byid[i].get('reading_witness') for i in ids.values() if i and byid[i].get('reading_witness')})
+        rows.append({'source': name, 'definition_ids': {k: v for k, v in ids.items()}, 'witnesses': wits, 'mapping': m,
+                     'not_stated_classes': sorted(k for k, v in ids.items() if not v),
+                     'navamsha_application': 'STATED for chara_sign (W-PD-chara-lagna, W-PD-shripati-amsha)' if name.startswith('Muhurta Chintamani') else 'NOT_STATED in this source'})
+    return {'rows': rows, 'agreement': 'Every source that states a sign agrees with the 3-cycle from Aries (chara, sthira, dvisvabhava); the only conflict is the Muhurtadipika half-split of the dual signs, kept as the existing definition variant (DEF-SIGN-*-VM-SPLIT; J-18).',
+            'others_statement': 'W-PD-others "अन्यानि स्थिराणि द्विस्वभावानि च" (the rest are fixed and dual) — members of the fixed class not named in the Piyushadhara; NOT_STATED (J-27)',
+            'navamsha': NAVAMSHA_CLASS, 'dual_sign_half_split': 'consistent: the split operates on the same dual signs (Gemini, Virgo, Sagittarius, Pisces) that every source lists as dual; its base members equal the 3-cycle chara/sthira members'}
+def tithi_input():
+    """7D-FINAL-1.0.2 (relayed by J, item B): which tithi inputs the port may use and how a 1..30 panchang number maps (exact integers)."""
+    return {'evaluator_fields': ['paksha', 'tithi.ordinal', 'tithi.is_purnima', 'tithi.is_amavasya'],
+            'evaluator_rule': 'The evaluator reads only these four caller fields. It never derives tithi.is_purnima / tithi.is_amavasya from tithi.ordinal (or the reverse) and never checks them against each other.',
+            'port_may_use': 'A panchang tithi number n (JSON integer 1..30, counted from Shukla pratipad) for the tithi in force at the candidate instant. The port converts it BEFORE evaluation; n itself is not an evaluator field.',
+            'mapping': [{'n': '1..14', 'paksha': 'Shukla', 'tithi.ordinal': 'n', 'tithi.is_purnima': False, 'tithi.is_amavasya': False},
+                        {'n': '15', 'paksha': 'Shukla', 'tithi.ordinal': 15, 'tithi.is_purnima': True, 'tithi.is_amavasya': False},
+                        {'n': '16..29', 'paksha': 'Krishna', 'tithi.ordinal': 'n - 15', 'tithi.is_purnima': False, 'tithi.is_amavasya': False},
+                        {'n': '30', 'paksha': 'Krishna', 'tithi.ordinal': 15, 'tithi.is_purnima': False, 'tithi.is_amavasya': True}],
+            'basis': [{'witness': 'W-MP-tithi-10-11', 'status': 'classical verse (OCR)', 'states': 'the fourteen tithis प्रतिपद् … चतुर्दशी, then "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता": purnima is the last (15th) tithi of the Shukla paksha, amā(vasya) the last (15th) of the Krishna paksha'},
+                      {'witness': 'W-MP-tithi-gloss', 'status': 'modern Hindi gloss (never supplies members; cited for the numerals only)', 'states': '"शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है"'},
+                      {'witness': 'W-MP-parva', 'status': 'numerals printed in the Muhurta Prakasha line; authorial or editorial not determinable', 'states': '"पर्वाणि १५।३०"'}],
+            'flags': ['FLAG: the continuous 1..30 numbering (Krishna tithis 16..30, amavasya = 30) is stated only in the modern gloss and in numerals of uncertain status; the classical verse gives only "last of Shukla = purnima, last of Krishna = amavasya". The mapping is the panchang convention, consistent with that verse; flagged, not text-derived.',
+                      'FLAG: when a tithi begins or ends (and whether the tithi at sunrise or at the instant governs) is NOT_STATED_IN_TEXTS; the caller declares the tithi in force at the candidate instant.',
+                      'FLAG: purnimanta vs amanta month naming does not affect this mapping (n counts tithis within the paksha pair from Shukla pratipad).'],
+            'note_scope': 'The pass-3 note "do not silently infer … a Krishna ordinal15→amavasya mapping" (VIVAH-011-C01; similar TRAVEL-002) governs formalization only: a text that says "amavasya" is encoded as tithi.is_amavasya, not rewritten as Krishna ∧ tithi.ordinal 15, and a text that says "Krishna 15th" would be encoded as such, not as amavasya. It does not forbid the port from setting the booleans from n = 15 / n = 30; the note wording was corrected in 7D-FINAL-1.0.2.',
+            'witness_pins': {w: read_witness(w) for w in ('W-MP-tithi-10-11', 'W-MP-tithi-gloss', 'W-MP-parva')}}

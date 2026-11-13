@@ -12,6 +12,8 @@ OVERLAP={'GRIHA_PRAVESH_AFTER_TRAVEL-002':{'group':'P7D-N02','counted_via':'TRAV
 TAGS_DOC=PT.load_tags();TAG_ERRS=PT.validate_tags(TAGS_DOC,ALL);assert not TAG_ERRS,TAG_ERRS;TAGS=TAGS_DOC['tags'];UNRES=TAGS_DOC.get('unresolved',{})
 MCB={k.lower():[FZ.NAK_AL[v.lower()] for v in vs] for k,vs in json.loads((S7/'star_class_bindings_pass4.json').read_text())['groups'].items() if k.lower()!='kshipra'}
 AUTO_LOG=[];DEFVAR={}
+SIGN_ORIGIN='SIGN_TABLE_7D_FINAL_1_0_2';SIGNWIRE_STATE={};SWITCHABLE_ORIGINS=('PASS4B_TEXT_FORMALIZER',SIGN_ORIGIN)
+SIGNWIRE={'GRIHA_PRAVESH_NEW-022':'7D-FINAL-1.0.2: "चरे लग्ने चरांशस्थे" (Muhurta Ganapati 22.11) — movable lagna AND movable navamsha; the movable class of the lagna sign and of the navamsha sign is now read from the cited sign table (no MG definition: cross_source; navamsha application stated only in the Piyushadhara, cross_source).'}
 def has_not_stated(n):
     if not n:return False
     if n['op']=='NOT_STATED':return True
@@ -25,9 +27,15 @@ MOD_AUD={'mislabelled_classical_time_of_day_not_planetary_hora':'CLASSICAL_TIME_
 P3_EFFECT={'ORDINARY':('QUALIFIED','ordinary_as_stated'),'DISFAVOUR':('QUALIFIED','disfavoured_as_stated'),'EXEMPTION_DECLARATION':('CANCEL_GUARD',None)}
 P3_DROP={'CONTRACTS-002':'record now rule_architect_exclusion=true (Drik hora page)','GRIHA_PRAVESH_NEW-007-C03':'record became a source_bundle in pass4 (split into -P4C01/-P4C02)'}
 SUBTYPE_TEXT=('subtype unspecified','subtype not distinguished','not distinguished here','new/old subtype unspecified','subtype not')
+# 7D-FINAL-1.0.2 (relayed by J, item B): the pass-3 notes on amavasya/purnima read as a ban on runtime mapping; they govern formalization only (EVALUATION_SPEC tithi_input)
+LIMIT_FIX={('VIVAH-011-C01','Krishna 11–14 and explicitly supplied amavasya; do not silently infer a phase boundary or a Krishna ordinal15→amavasya mapping.'):
+  'Krishna 11–14, or amavasya. The text names amavasya, so the formalization reads tithi.is_amavasya and does not rewrite it as Krishna ∧ tithi.ordinal 15; the evaluator never derives tithi.is_amavasya from tithi.ordinal. This is a formalization rule only: the port may set tithi.is_amavasya from a 1..30 panchang tithi number (n = 30) by EVALUATION_SPEC tithi_input (Muhurta Prakasha vv.10-11, pinned; the numeral 30 is from the modern gloss — flagged). When a tithi begins or ends (phase boundary) is NOT_STATED_IN_TEXTS. [wording corrected in 7D-FINAL-1.0.2]',
+ ('TRAVEL-002','Current source gives explicit full/new Moon/rikta; flags explicit rather than guessed ordinal15 phase. Rikta numeric definition explicitly present in MC VIVAH-002; no cancellation inferred.'):
+  'The text names full Moon, new Moon and the rikta tithis; full/new Moon are read from tithi.is_purnima / tithi.is_amavasya, never derived by the evaluator from tithi.ordinal 15 (formalization rule only; the port may set the booleans from a 1..30 panchang tithi number by EVALUATION_SPEC tithi_input). Rikta numeric definition explicitly present in MC VIVAH-002; no cancellation inferred. [wording corrected in 7D-FINAL-1.0.2]'}
+def p3lim(rid,lims):return [LIMIT_FIX.get((rid,l),l) for l in lims]
 def p3model(rid):
     v=P3[rid];eff,grade=P3_EFFECT.get(v['effect'],(v['effect'],None))
-    return {'effect':eff,'predicate':v['predicate'],'applicability':v['applicability'],'grade':grade,'limitations':v['limitations'],'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':v['formalization'],'model_origin':'pass3_architecture_carried (raw changed only in metadata fields %s)'%v['raw_changed_fields']}
+    return {'effect':eff,'predicate':v['predicate'],'applicability':v['applicability'],'grade':grade,'limitations':p3lim(rid,v['limitations']),'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':v['formalization'],'model_origin':'pass3_architecture_carried (raw changed only in metadata fields %s)'%v['raw_changed_fields']}
 records=[];order=0
 for act,a in RAW.items():
     for i,r in enumerate(a['rules']):
@@ -69,7 +77,18 @@ for act,a in RAW.items():
             elif rid in P3 and rid not in P3_DROP:
                 model=p3model(rid)
                 if model['effect']=='ALLOW' and P3[rid]['effect']=='ALLOW' and False:pass
-                if model['formalization']=='PARTIAL':state,code,detail='PARTIAL','PASS3_PARTIAL','; '.join(model['limitations'])
+                if rid in SIGNWIRE and model['formalization']!='PARTIAL' and r['status']!='W':  # 7D-FINAL-1.0.2 (relayed by J): caller category -> cited sign table
+                    _wk=work_key(r['source_work']);wb,wa,wres=DEFS.wire_category(model['predicate'],_wk,layer(r),DEFS.author_group_of(_wk))
+                    model['model_origin']+='; 7D-FINAL-1.0.2 sign-category wiring (caller-supplied lagna/navamsha category replaced by the cited sign table)'
+                    if wa:model['predicate']={'op':'NOT_STATED','term':'+'.join(sorted({x['term'] for x in wres if x.get('variants')})),'reason':'DEFINITION_VARIANTS_UNRESOLVED_WITHOUT_EXPANSION: conflicting classical definitions; evaluated per alternative'};model['alternatives']=wa;model['alternative_group']='P4C-DEFVAR-'+rid;DEFVAR[rid]={'class_resolutions':wres,'alternatives':wa}
+                    else:model['predicate']=wb
+                    if any(has_not_stated(SW.specialize(a,SW.DEFAULTS)) for a in ([model['predicate']] if not wa else list(wa.values()))):
+                        model['formalization']='PARTIAL';nsr=[x for x in wres if x['status']!='RESOLVED']
+                        _sc,_sd='DEFINITION_NOT_STATED' if nsr else 'DEFINITION_MEMBER_NOT_STATED','; '.join('%s: %s'%(x['term'],x['reason']) for x in nsr) if nsr else 'a resolved definition carries a NOT_STATED member or token (see predicate reasons)'
+                        model['limitations']=model['limitations']+[_sd];SIGNWIRE_STATE[rid]=('PARTIAL',_sc,_sd)
+                    trace={'origin':SIGN_ORIGIN,'record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':SIGNWIRE[rid]+' Class terms via the definitions registry: '+'; '.join('%s %s->%s[%s]'%(x['field'],x['token'],x['status'],x.get('scope')) for x in wres)+'.','judgment_calls':['J-27','J-28','J-31'],'tier':'T1','superseded_state':'EXECUTABLE (caller-supplied lagna.category / navamsha.category)','definitions':wres}
+                if rid in SIGNWIRE_STATE:state,code,detail=SIGNWIRE_STATE[rid]
+                elif model['formalization']=='PARTIAL':state,code,detail='PARTIAL','PASS3_PARTIAL','; '.join(model['limitations'])
                 elif r['status']=='W':state,code,detail='PARTIAL','TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
                 else:state='EXECUTABLE'
             elif FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]:
@@ -98,6 +117,11 @@ for act,a in RAW.items():
           'support_class':sup,'factor_as_filed':r['factor'],'factor_normalized':fnorm,'hora_term_semantics':MOD_AUD.get(mfa),'modern_factor':modern,'modern_factor_audit':mfa,'text_tied_retained':retained,
           'do_not_implement':bool(r.get('do_not_implement')),'role':role,'execution_state':state,'blocker_code':code,'blocker_detail':detail,'model':model,
           'source_status_claim':r['status'],'independently_primary_verified':False,'pair_support_evidence_tier':tier,'overlap':OVERLAP.get(rid),'source_witness_relationship':r.get('witness_relationship'),'attributed_authority':r.get('attributed_authority'),'tier':'T1' if trace else 'T2','latent_role':latent_role,'pair_support_effective':eff_sup,'pair_support_origin':sup_origin,'formalization_trace':trace,'formalization_attempt':fz_attempt})
+import daycount as DCNT  # 7D-FINAL-1.0.2 (relayed by J): dual-reading day counts
+for x in records:
+    if x['model'] is not None and x['id'] in DCNT.ORIGIN:DCNT.apply(x['id'],x['model'])
+assert {x['id'] for x in records if x['model'] and x['model'].get('day_count')}==set(DCNT.ORIGIN),sorted(set(DCNT.ORIGIN)-{x['id'] for x in records if x['model'] and x['model'].get('day_count')})
+assert not any(f in json.dumps(x['model']) for x in records for f in DCNT.RENAME),'old caller day-count field still in a model'
 REC={x['id']:x for x in records}
 # ---------------- PASS7D switches: role / execution state of every record under every switch combination ----------------
 SWITCH_KEYS=[SW.key(f) for f in SW.combos()]
@@ -107,7 +131,7 @@ def rec_under(x,flags):
     m=x['model']
     if m:
         preds=[m['predicate']]+list((m.get('alternatives') or {}).values())
-        if (x['formalization_trace'] or {}).get('origin')!='PASS4B_TEXT_FORMALIZER':assert not any(SW.switch_flags_in(p) for p in preds),x['id']
+        if (x['formalization_trace'] or {}).get('origin') not in SWITCHABLE_ORIGINS:assert not any(SW.switch_flags_in(p) for p in preds),x['id']
         elif state in ('EXECUTABLE','PARTIAL') and x['raw']['status']!='W':
             ps=[m['predicate']] if not m.get('alternatives') else list(m['alternatives'].values())
             state='PARTIAL' if any(SW.has_not_stated(SW.specialize(p,flags)) for p in ps) else 'EXECUTABLE'
@@ -336,6 +360,9 @@ TABLE_ROWS=[dict(r,root_word_present={t:DEC.row_word_present(t,r['row']) for t i
 dump('definitions.json',{'kind':'definitions_registry','version':V,'pass':'PASS7D','policy':'Class terms resolve only from a definition stated in a classical text present in frozen_pass7/sources: same text (its own definitional chapter or verse) first; then same tradition (same author / commentary of the same printed work); otherwise cross_source (all usable classical definitions; tagged cross_source with citations and traditions). Conflicting definitions are kept as selectable variants (record alternatives in variant groups P4C-DEFVAR-*, default ALL_UNRESOLVED). A same-text definition that exists but is illegible blocks fallback (term NOT_STATED). Modern/documentary sources, Hindi bhashatika glosses and translator notes never supply members. No textual definition -> NOT_STATED. Every quote_span is re-read from the frozen file and re-hashed by validate.py.',
   'token_map':DEFS.TOKENS,'excluded_tokens':{'bhadra':'ambiguous in the corpus between the tithi class and Vishti karana / Bhadrapada; not resolved','maitra':'alias of mridu in MC 2.7 but also the name of Anuradha; not used as a class token','puṇya / punya nakshatra or day':'no classical definition located in the frozen sources','male/female nakshatra (pum-nakshatra)':'no classical definition located in the frozen sources','Abhijit (as a 28th nakshatra)':'span not defined in any frozen classical witness; NOT_STATED member of MC kshipra','fulla':'not a class name in any frozen definition','odd/even (tithi, year, day)':'not class terms; arithmetic predicates not introduced in PASS4C'},
   'sign_length_basis':dict(DEFS.SIGN_LENGTH_BASIS,sign_length=DEFS.SIGN_LENGTH,dual_sign_half=DEFS.DUAL_SIGN_HALF,pins={w:{'quote_span':wit[w]['quote_span'],'quote_sha256':wit[w]['quote_sha256'],'file_sha256':wit[w]['file_sha256']} for w in DEFS.SIGN_LENGTH_BASIS['witnesses']},decided_by='J-18 (relayed by J, 7D-FINAL-1.0.1)'),
+  'sign_category_table':dict(DEFS.sign_category_table(),decided_by='7D-FINAL-1.0.2 item A (relayed by J, 18:50 IST)',pins={w:{'file':wit[w]['file'] if 'file' in wit[w] else None,'line_start':wit[w]['line_start'],'quote_span':wit[w]['quote_span'],'quote_sha256':wit[w]['quote_sha256'],'file_sha256':wit[w]['file_sha256']} for w in ['W-VM-1.17','W-VM-1.17-p7d','W-VM-1.17-comm','W-VM-1.17-comm-p7d','W-JN-signclass','W-PD-chara-lagna','W-PD-others','W-PD-chara-rashi-a','W-PD-chara-rashi-b','W-PD-dual-ref','W-PD-dual-verse','W-PD-shripati-amsha']},
+     wired_records={k:v for k,v in sorted(SIGNWIRE.items())},not_wired={'GRIHA_PRAVESH_NEW-007-C01':'Raman (modern_compilation): modern records do not resolve class terms; caller lagna.category kept (J-29)','GRIHA_PRAVESH_NEW-007-C02':'as -007-C01 (J-29)','GRIHA_PRAVESH_NEW-007-C03-P4C01':'as -007-C01 (J-29)','GRIHA_PRAVESH_NEW-003-P3C05':'MC 13.3-4 "Avoid movable lagna": NON_RESOLVING_EVIDENCE (no model executes); it would resolve same_tradition to DEF-SIGN-CHARA_SIGN-PD'}),
+  'tithi_input':DEFS.tithi_input(),
   'witnesses':wit,'deity_tables':TABLES,'deity_table_rows':TABLE_ROWS,'decoding_kind_counts':DEC.summary(),'switches':{'include_synonym_gloss_decodings':'J-12: synonym_gloss tokens decide only when ON (default ON)','include_cross_source_readings':'J-14: NS 6.33-34 label alignment (chara/mridu/ugra) decides only when ON (default ON)','include_cross_source_definitions':'class terms resolved from another work (cross_source) decide only when ON (default ON)'},'definitions':dd,'terms_not_stated_in_records':{k:v for k,v in sorted(ns_terms.items())}})
 dump('coverage.json',{'kind':'coverage','version':V,'factors':FACTORS,'modern_factors':sorted(MODERN),'activities':coverage,'activity_table':acts})
 print(json.dumps(counts,indent=1));print('profiles',C(p['certificate'] for p in profiles));print('edges',len(EDGES),C((e['source_relation'],e['executable']) for e in EDGES));print('groups',len(groups))

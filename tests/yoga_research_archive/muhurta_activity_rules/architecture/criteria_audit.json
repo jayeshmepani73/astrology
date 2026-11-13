@@ -78,7 +78,7 @@
    "n": 13,
    "criterion": "Unique status and reason per terminal path including rejection/null.",
    "status": "PASS",
-   "evidence": "37 (status, reason) pairs, uniqueness checked; all reached by fixtures."
+   "evidence": "38 (status, reason) pairs, uniqueness checked; all reached by fixtures."
   },
   {
    "n": 14,
@@ -90,7 +90,7 @@
    "n": 15,
    "criterion": "Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets.",
    "status": "PASS",
-   "evidence": "Fixture categories: empty_set 5, endpoint 8, endpoint_barely_fail 13, endpoint_barely_pass 13, malformed 33, missing 53, negative 6, zero 8"
+   "evidence": "Fixture categories: empty_set 5, endpoint 11, endpoint_barely_fail 13, endpoint_barely_pass 13, malformed 42, missing 53, negative 9, zero 7"
   }
  ]
 }

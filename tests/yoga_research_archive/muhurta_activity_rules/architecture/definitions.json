@@ -116,6 +116,330 @@
   },
   "decided_by": "J-18 (relayed by J, 7D-FINAL-1.0.1)"
  },
+ "sign_category_table": {
+  "rows": [
+   {
+    "source": "Vidyamadhaviya 1.17 (root, Vidyamadhava; PASS7D page reading)",
+    "definition_ids": {
+     "chara_sign": "DEF-SIGN-CHARA_SIGN-VM",
+     "sthira_sign": "DEF-SIGN-STHIRA_SIGN-VM",
+     "ubhaya_sign": "DEF-SIGN-UBHAYA_SIGN-VM"
+    },
+    "witnesses": [
+     "W-VM-1.17",
+     "W-VM-1.17-p7d"
+    ],
+    "mapping": {
+     "Aries": "chara_sign",
+     "Taurus": "sthira_sign",
+     "Gemini": "ubhaya_sign",
+     "Cancer": "chara_sign",
+     "Leo": "sthira_sign",
+     "Virgo": "ubhaya_sign",
+     "Libra": "chara_sign",
+     "Scorpio": "sthira_sign",
+     "Sagittarius": "ubhaya_sign",
+     "Capricorn": "chara_sign",
+     "Aquarius": "sthira_sign",
+     "Pisces": "ubhaya_sign"
+    },
+    "not_stated_classes": [],
+    "navamsha_application": "NOT_STATED in this source"
+   },
+   {
+    "source": "Vidyamadhaviya 1.17, Muhurtadipika (commentary: dual signs split by half)",
+    "definition_ids": {
+     "chara_sign": "DEF-SIGN-CHARA_SIGN-VM-SPLIT",
+     "sthira_sign": "DEF-SIGN-STHIRA_SIGN-VM-SPLIT",
+     "ubhaya_sign": "DEF-SIGN-UBHAYA_SIGN-VM"
+    },
+    "witnesses": [
+     "W-VM-1.17",
+     "W-VM-1.17-comm-p7d",
+     "W-VM-1.17-p7d"
+    ],
+    "mapping": {
+     "Aries": "chara_sign",
+     "Taurus": "sthira_sign",
+     "Gemini": "DUAL_SPLIT: first half sthira, second half chara (boundary degree_in_sign 15/1, cross-source sign length; point 15 NOT_STATED)",
+     "Cancer": "chara_sign",
+     "Leo": "sthira_sign",
+     "Virgo": "DUAL_SPLIT: first half sthira, second half chara (boundary degree_in_sign 15/1, cross-source sign length; point 15 NOT_STATED)",
+     "Libra": "chara_sign",
+     "Scorpio": "sthira_sign",
+     "Sagittarius": "DUAL_SPLIT: first half sthira, second half chara (boundary degree_in_sign 15/1, cross-source sign length; point 15 NOT_STATED)",
+     "Capricorn": "chara_sign",
+     "Aquarius": "sthira_sign",
+     "Pisces": "DUAL_SPLIT: first half sthira, second half chara (boundary degree_in_sign 15/1, cross-source sign length; point 15 NOT_STATED)"
+    },
+    "not_stated_classes": [],
+    "navamsha_application": "NOT_STATED in this source"
+   },
+   {
+    "source": "Jyotirnibandha (quoting Jyotishprakasha)",
+    "definition_ids": {
+     "chara_sign": "DEF-SIGN-CHARA_SIGN-JN",
+     "sthira_sign": "DEF-SIGN-STHIRA_SIGN-JN",
+     "ubhaya_sign": "DEF-SIGN-UBHAYA_SIGN-JN"
+    },
+    "witnesses": [
+     "W-JN-signclass"
+    ],
+    "mapping": {
+     "Aries": "chara_sign",
+     "Taurus": "sthira_sign",
+     "Gemini": "ubhaya_sign",
+     "Cancer": "chara_sign",
+     "Leo": "sthira_sign",
+     "Virgo": "ubhaya_sign",
+     "Libra": "chara_sign",
+     "Scorpio": "sthira_sign",
+     "Sagittarius": "ubhaya_sign",
+     "Capricorn": "chara_sign",
+     "Aquarius": "sthira_sign",
+     "Pisces": "ubhaya_sign"
+    },
+    "not_stated_classes": [],
+    "navamsha_application": "NOT_STATED in this source"
+   },
+   {
+    "source": "Muhurta Chintamani, Piyushadhara commentary",
+    "definition_ids": {
+     "chara_sign": "DEF-SIGN-CHARA_SIGN-PD",
+     "sthira_sign": null,
+     "ubhaya_sign": "DEF-SIGN-UBHAYA_SIGN-PD"
+    },
+    "witnesses": [
+     "W-PD-chara-lagna",
+     "W-PD-dual-ref",
+     "W-PD-dual-verse"
+    ],
+    "mapping": {
+     "Aries": "chara_sign",
+     "Taurus": "NOT_STATED",
+     "Gemini": "ubhaya_sign",
+     "Cancer": "chara_sign",
+     "Leo": "NOT_STATED",
+     "Virgo": "ubhaya_sign",
+     "Libra": "chara_sign",
+     "Scorpio": "NOT_STATED",
+     "Sagittarius": "ubhaya_sign",
+     "Capricorn": "chara_sign",
+     "Aquarius": "NOT_STATED",
+     "Pisces": "ubhaya_sign"
+    },
+    "not_stated_classes": [
+     "sthira_sign"
+    ],
+    "navamsha_application": "STATED for chara_sign (W-PD-chara-lagna, W-PD-shripati-amsha)"
+   }
+  ],
+  "agreement": "Every source that states a sign agrees with the 3-cycle from Aries (chara, sthira, dvisvabhava); the only conflict is the Muhurtadipika half-split of the dual signs, kept as the existing definition variant (DEF-SIGN-*-VM-SPLIT; J-18).",
+  "others_statement": "W-PD-others \"अन्यानि स्थिराणि द्विस्वभावानि च\" (the rest are fixed and dual) — members of the fixed class not named in the Piyushadhara; NOT_STATED (J-27)",
+  "navamsha": {
+   "chara_sign": {
+    "definition_ids": [
+     "DEF-SIGN-CHARA_SIGN-PD"
+    ],
+    "witnesses": [
+     "W-PD-chara-lagna",
+     "W-PD-shripati-amsha"
+    ],
+    "same_text_works": [
+     "Muhurta Chintamani",
+     "Muhurta Chintamani with Piyushadhara and Pitambara",
+     "Muhurta Chintamani with Pramitakshara commentary"
+    ],
+    "statement": "\"चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि\" (Piyushadhara on MC 13): the movable lagnas are Aries, Cancer, Libra, Capricorn — by implication (उपलक्षण) their amshas too; Shripati quoted there: \"मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः\"",
+    "reading": "a navamsha whose sign is Aries/Cancer/Libra/Capricorn is a movable navamsha (J-28)"
+   },
+   "sthira_sign": null,
+   "ubhaya_sign": null
+  },
+  "dual_sign_half_split": "consistent: the split operates on the same dual signs (Gemini, Virgo, Sagittarius, Pisces) that every source lists as dual; its base members equal the 3-cycle chara/sthira members",
+  "decided_by": "7D-FINAL-1.0.2 item A (relayed by J, 18:50 IST)",
+  "pins": {
+   "W-VM-1.17": {
+    "file": "pass7/ia_texts/in.ernet.dli.2015.325850__djvu.txt",
+    "line_start": 4035,
+    "quote_span": "परे दिनवदखा दिधा अष उदेत्यथाजाद्रयो \n\n\nनृयोषिदभिधाश्चरस्थिरचरोभयाख्या : कमात्‌ ।॥१७ ",
+    "quote_sha256": "87d5e6ce3086d63dfb5f4433bb8303faab05ddee35048caa4810a22d921cb770",
+    "file_sha256": "5d676302c7e7f1643fa4af24f7570536615efd63d46ae7b9a0f9af21bd29cd9c"
+   },
+   "W-VM-1.17-p7d": {
+    "file": "pass7d/transcriptions_pass7d.txt",
+    "line_start": 48,
+    "quote_span": "धनुःप्रथमकर्कटौ वृषमृगौ च पृष्ठोदया-\nस्त एव सयमा निशाबलभृतोऽथ मूर्धोदयाः।\nपरे दिनबला द्विधा झष उदेत्यथाजाद्द्वयो\nनृयोषिदभिधाश्चरस्थिरचरोभयाख्याः क्रमात्।।१७",
+    "quote_sha256": "6e9a58b6068d5e6f4d314a888ee79ca75a301937eac029c58196030bc4281b9a",
+    "file_sha256": "5587fad114d404ed0fd999742c33fb4622882cb3fd8f39941faab8c0cd841530"
+   },
+   "W-VM-1.17-comm": {
+    "file": "pass7/ia_texts/in.ernet.dli.2015.325850__djvu.txt",
+    "line_start": 4075,
+    "quote_span": "त्सज्ञाः क्रमात्‌ षडावृस्या मवन्ति । विषमाः पुज्ञाः | समाः \n° स््ीसेज्ञा\" इवर्थः । तेषु पुराशयः क्रूराः । सीराशयः सोम्या- \nस्युः । अपरि च मेषराद्याल्लयस्रयः क्रमात्‌ चतुरावृत्या चरस्थिरो- ",
+    "quote_sha256": "4784d61ff46e570ffe579222dca537410f4b585b315cbb8f57333cddfefd947a",
+    "file_sha256": "5d676302c7e7f1643fa4af24f7570536615efd63d46ae7b9a0f9af21bd29cd9c"
+   },
+   "W-VM-1.17-comm-p7d": {
+    "file": "pass7d/transcriptions_pass7d.txt",
+    "line_start": 54,
+    "quote_span": "मेषादयस्सर्वे नरयोषित्संज्ञाः क्रमात् षडावृत्त्या भवन्ति । विषमाः पुंसंज्ञाः । समाः\nअपि च मेषाद्यास्त्रयस्त्रयः क्रमात् चतुरावृत्त्या चरस्थिरो-\nभयाख्या भवन्ति । तथाच वराहमिहिरः--\nअत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय।\nतथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।\nतथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥ इति ।",
+    "quote_sha256": "a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a",
+    "file_sha256": "5587fad114d404ed0fd999742c33fb4622882cb3fd8f39941faab8c0cd841530"
+   },
+   "W-JN-signclass": {
+    "file": "pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt",
+    "line_start": 4569,
+    "quote_span": "॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि ",
+    "quote_sha256": "831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843",
+    "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac"
+   },
+   "W-PD-chara-lagna": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 46184,
+    "quote_span": "उपलक्षणल्वाद्ग्धतिथयोऽपि । चरलग्नानि मेषककतुरामकराः उपलक्षणत्वात्तदंशा अपि । ",
+    "quote_sha256": "872fb4bc215e3e012d355e2fd39dfda7d16c67b48779b93dfa0711a9505614ce",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-others": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 46203,
+    "quote_span": "इति । अन्यानि स्थिराणि द्विस्वभावानि च । उक्तं च वसिष्ठेन-- पञ्चः ङ्गसंशृद्धदिने निशेश- ",
+    "quote_sha256": "49816a60d4ee4ee87392e4c8928234427f31e2a9d3e2b1ed90ae096e1a7628f1",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-chara-rashi-a": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 24327,
+    "quote_span": "दिने दिवसे तथा चरराशयः मेषकर्फतुलामकरास्तद्रहिते शभस्वामिके वृपमिथुनकल्याधतुर्मानाना- ",
+    "quote_sha256": "0c596a43f8c27627c117d284bd527de63937f42922f6f308f629c89bf672fe21",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-chara-rashi-b": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 44641,
+    "quote_span": "कप्रत्ययः\" 1 विगतं पञ्चक गरस्मिन्तेवंविषे च काले सत्ति 1 चरोनें चरराशिमिः मेषकर्कतुलामकर- ",
+    "quote_sha256": "4a67dc5683e89a4b00f5f9b9cbef1345dff387c16f826058a0160f087f47619b",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-dual-ref": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 44436,
+    "quote_span": "अस्यायमाशयः 1 'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः रोको धान्यम्‌ ",
+    "quote_sha256": "dc36ece01ce987c38bb226986c9c2fba9babaf3888baf22d6669fba14118542f",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-dual-verse": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 44211,
+    "quote_span": "शोकजननाशमशनुते। मीनचापमिथुना ङ्गनागते कारयेत्तु गृहमेव भास्करे इति 1 ककसहिते ",
+    "quote_sha256": "211ed4c5fb26ddf1fa1302731777de9dbf1809d10de770698a34b9d3917d264e",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   },
+   "W-PD-shripati-amsha": {
+    "file": "pass2/piyushadhara_djvu.txt",
+    "line_start": 46195,
+    "quote_span": " नजनीयाः । मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः' इति । ",
+    "quote_sha256": "c6fc11ebce04f2133a5f95c9fcc06539e9342158e6af9ebbefef2d61f8633ab0",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+   }
+  },
+  "wired_records": {
+   "GRIHA_PRAVESH_NEW-022": "7D-FINAL-1.0.2: \"चरे लग्ने चरांशस्थे\" (Muhurta Ganapati 22.11) — movable lagna AND movable navamsha; the movable class of the lagna sign and of the navamsha sign is now read from the cited sign table (no MG definition: cross_source; navamsha application stated only in the Piyushadhara, cross_source)."
+  },
+  "not_wired": {
+   "GRIHA_PRAVESH_NEW-007-C01": "Raman (modern_compilation): modern records do not resolve class terms; caller lagna.category kept (J-29)",
+   "GRIHA_PRAVESH_NEW-007-C02": "as -007-C01 (J-29)",
+   "GRIHA_PRAVESH_NEW-007-C03-P4C01": "as -007-C01 (J-29)",
+   "GRIHA_PRAVESH_NEW-003-P3C05": "MC 13.3-4 \"Avoid movable lagna\": NON_RESOLVING_EVIDENCE (no model executes); it would resolve same_tradition to DEF-SIGN-CHARA_SIGN-PD"
+  }
+ },
+ "tithi_input": {
+  "evaluator_fields": [
+   "paksha",
+   "tithi.ordinal",
+   "tithi.is_purnima",
+   "tithi.is_amavasya"
+  ],
+  "evaluator_rule": "The evaluator reads only these four caller fields. It never derives tithi.is_purnima / tithi.is_amavasya from tithi.ordinal (or the reverse) and never checks them against each other.",
+  "port_may_use": "A panchang tithi number n (JSON integer 1..30, counted from Shukla pratipad) for the tithi in force at the candidate instant. The port converts it BEFORE evaluation; n itself is not an evaluator field.",
+  "mapping": [
+   {
+    "n": "1..14",
+    "paksha": "Shukla",
+    "tithi.ordinal": "n",
+    "tithi.is_purnima": false,
+    "tithi.is_amavasya": false
+   },
+   {
+    "n": "15",
+    "paksha": "Shukla",
+    "tithi.ordinal": 15,
+    "tithi.is_purnima": true,
+    "tithi.is_amavasya": false
+   },
+   {
+    "n": "16..29",
+    "paksha": "Krishna",
+    "tithi.ordinal": "n - 15",
+    "tithi.is_purnima": false,
+    "tithi.is_amavasya": false
+   },
+   {
+    "n": "30",
+    "paksha": "Krishna",
+    "tithi.ordinal": 15,
+    "tithi.is_purnima": false,
+    "tithi.is_amavasya": true
+   }
+  ],
+  "basis": [
+   {
+    "witness": "W-MP-tithi-10-11",
+    "status": "classical verse (OCR)",
+    "states": "the fourteen tithis प्रतिपद् … चतुर्दशी, then \"पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता\": purnima is the last (15th) tithi of the Shukla paksha, amā(vasya) the last (15th) of the Krishna paksha"
+   },
+   {
+    "witness": "W-MP-tithi-gloss",
+    "status": "modern Hindi gloss (never supplies members; cited for the numerals only)",
+    "states": "\"शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है\""
+   },
+   {
+    "witness": "W-MP-parva",
+    "status": "numerals printed in the Muhurta Prakasha line; authorial or editorial not determinable",
+    "states": "\"पर्वाणि १५।३०\""
+   }
+  ],
+  "flags": [
+   "FLAG: the continuous 1..30 numbering (Krishna tithis 16..30, amavasya = 30) is stated only in the modern gloss and in numerals of uncertain status; the classical verse gives only \"last of Shukla = purnima, last of Krishna = amavasya\". The mapping is the panchang convention, consistent with that verse; flagged, not text-derived.",
+   "FLAG: when a tithi begins or ends (and whether the tithi at sunrise or at the instant governs) is NOT_STATED_IN_TEXTS; the caller declares the tithi in force at the candidate instant.",
+   "FLAG: purnimanta vs amanta month naming does not affect this mapping (n counts tithis within the paksha pair from Shukla pratipad)."
+  ],
+  "note_scope": "The pass-3 note \"do not silently infer … a Krishna ordinal15→amavasya mapping\" (VIVAH-011-C01; similar TRAVEL-002) governs formalization only: a text that says \"amavasya\" is encoded as tithi.is_amavasya, not rewritten as Krishna ∧ tithi.ordinal 15, and a text that says \"Krishna 15th\" would be encoded as such, not as amavasya. It does not forbid the port from setting the booleans from n = 15 / n = 30; the note wording was corrected in 7D-FINAL-1.0.2.",
+  "witness_pins": {
+   "W-MP-tithi-10-11": {
+    "line_start": 1380,
+    "line_end": 1387,
+    "quote_span": "पोणिमांतिमः ॥ ९ ॥ अथ तिथिसज्ञा ॥ तिप दितीया च तृतीथा \nतदनन्तरम्‌ । चतुथा पञ्चमी षष्ठी सप्तमी चीष्टमी ठया ॥ १० ॥ नवमी \n\n\nदशमी चैवकादशी द्वादशी ततः । जयोदशी ततो ज्ञेया वतः भोक्ता दर्त- \n\n\nदशी ॥ पूर्णिमा शुहृप्षऽन्त्था कून्णपल्ञ त्वा स्ता ॥ ११ ॥ ",
+    "quote_sha256": "800461ee099b2fcec737c2a1235fc784f72e9360bca3fc54144727fd8934db64",
+    "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1"
+   },
+   "W-MP-tithi-gloss": {
+    "line_start": 1396,
+    "line_end": 1397,
+    "quote_span": "दी ११, दादी १२, जयोदशी १३, चतुदेक्ी १४, श॒क्लपक्षके अतदे पर्णिमा \n१५ अर कृष्णपक्षके अन्तमं अमावास्या ३० होती हे ॥ १० ॥ ११ ॥ ",
+    "quote_sha256": "0f5989e7226de5323918c3f1c5cf1f4ec013b3e1c044a0fb72d103d7e349b616",
+    "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1"
+   },
+   "W-MP-parva": {
+    "line_start": 3633,
+    "line_end": 3634,
+    "quote_span": "चूडाकमणि हेयास्तु जन्ममास्तश्च जनमभम । रिक्ता ४।९।१४ षष्ठी \nच पर्वाणि १५।३० प्रतिपच तिथिष्वपि । ४४ ॥ गुरुभार्गवयोरस्ते बा- ",
+    "quote_sha256": "e49282d141d1669ac9fd44e777f5845e15c46d56b54107d64fa747fccff6812e",
+    "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1"
+   }
+  }
+ },
  "witnesses": {
   "W-BS-98.2": {
    "work": "Brhat Samhita (Varahamihira)",
@@ -170,6 +494,24 @@
    "quote_sha256": "a8e540f21dec241e44edf68839085f02ba6d0376abc2a47a4c97450795082704",
    "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac",
    "witness_id": "W-JN-Shripati"
+  },
+  "W-JN-signclass": {
+   "work": "Jyotirnibandha",
+   "same_text_works": [
+    "Jyotirnibandha"
+   ],
+   "author_group": "Jyotirnibandha (Shivaraja)",
+   "tradition": "jyotisha_nibandha",
+   "file": "pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt",
+   "anchor": "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या",
+   "n": 1,
+   "citation": "Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: \"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्\" (OCR \"योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌\")",
+   "line_start": 4569,
+   "line_end": 4569,
+   "quote_span": "॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि ",
+   "quote_sha256": "831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843",
+   "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac",
+   "witness_id": "W-JN-signclass"
   },
   "W-MC-1.4": {
    "work": "Muhurta Chintamani",
@@ -283,6 +625,42 @@
    "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1",
    "witness_id": "W-MP-parva"
   },
+  "W-MP-tithi-10-11": {
+   "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+   "same_text_works": [
+    "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+   ],
+   "author_group": "Muhurta Prakasha",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass5/muhurta_prakasha_djvu.txt",
+   "anchor": "अथ तिथिसज्ञा ॥ तिप दितीया च तृतीथा",
+   "n": 8,
+   "citation": "Muhurta Prakasha (archive.org scan, OCR) vv.10-11 tithi names: प्रतिपद् … चतुर्दशी, \"पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता\" (OCR \"पूर्णिमा शुहृप्षऽन्त्था कून्णपल्ञ त्वा स्ता\")",
+   "line_start": 1380,
+   "line_end": 1387,
+   "quote_span": "पोणिमांतिमः ॥ ९ ॥ अथ तिथिसज्ञा ॥ तिप दितीया च तृतीथा \nतदनन्तरम्‌ । चतुथा पञ्चमी षष्ठी सप्तमी चीष्टमी ठया ॥ १० ॥ नवमी \n\n\nदशमी चैवकादशी द्वादशी ततः । जयोदशी ततो ज्ञेया वतः भोक्ता दर्त- \n\n\nदशी ॥ पूर्णिमा शुहृप्षऽन्त्था कून्णपल्ञ त्वा स्ता ॥ ११ ॥ ",
+   "quote_sha256": "800461ee099b2fcec737c2a1235fc784f72e9360bca3fc54144727fd8934db64",
+   "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1",
+   "witness_id": "W-MP-tithi-10-11"
+  },
+  "W-MP-tithi-gloss": {
+   "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+   "same_text_works": [
+    "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+   ],
+   "author_group": "Muhurta Prakasha",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass5/muhurta_prakasha_djvu.txt",
+   "anchor": "श॒क्लपक्षके अतदे पर्णिमा",
+   "n": 2,
+   "citation": "Muhurta Prakasha Bhashatika (modern Hindi gloss) on vv.10-11: \"शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है\"",
+   "line_start": 1396,
+   "line_end": 1397,
+   "quote_span": "दी ११, दादी १२, जयोदशी १३, चतुदेक्ी १४, श॒क्लपक्षके अतदे पर्णिमा \n१५ अर कृष्णपक्षके अन्तमं अमावास्या ३० होती हे ॥ १० ॥ ११ ॥ ",
+   "quote_sha256": "0f5989e7226de5323918c3f1c5cf1f4ec013b3e1c044a0fb72d103d7e349b616",
+   "file_sha256": "f14eb5908f680eb930dad2edd68ac834c60b4636ca76c07db7963e9136639cf1",
+   "witness_id": "W-MP-tithi-gloss"
+  },
   "W-NP-1.56.136": {
    "work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
    "same_text_works": [
@@ -391,6 +769,146 @@
    "quote_sha256": "2b16429d24a95c61b2345e98da7a3457e3eb84a10cb7d2f966770e12f395e7a0",
    "file_sha256": "376d6e5cd1403db90ac1bd6e24c63f97668152b3523ae2ae87babec21e4da84c",
    "witness_id": "W-NS-tithi"
+  },
+  "W-PD-chara-lagna": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "चरलग्नानि मेषककतुरामकराः",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary on MC 13 (griha pravesha): \"चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि\" (OCR \"मेषककतुरामकराः\")",
+   "line_start": 46184,
+   "line_end": 46184,
+   "quote_span": "उपलक्षणल्वाद्ग्धतिथयोऽपि । चरलग्नानि मेषककतुरामकराः उपलक्षणत्वात्तदंशा अपि । ",
+   "quote_sha256": "872fb4bc215e3e012d355e2fd39dfda7d16c67b48779b93dfa0711a9505614ce",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-chara-lagna"
+  },
+  "W-PD-chara-rashi-a": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "तथा चरराशयः मेषकर्फतुलामकरा",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — another passage: \"चरराशयः मेषकर्कतुलामकराः\" (OCR \"मेषकर्फतुलामकरा\")",
+   "line_start": 24327,
+   "line_end": 24327,
+   "quote_span": "दिने दिवसे तथा चरराशयः मेषकर्फतुलामकरास्तद्रहिते शभस्वामिके वृपमिथुनकल्याधतुर्मानाना- ",
+   "quote_sha256": "0c596a43f8c27627c117d284bd527de63937f42922f6f308f629c89bf672fe21",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-chara-rashi-a"
+  },
+  "W-PD-chara-rashi-b": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "चरराशिमिः मेषकर्कतुलामकर",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — another passage: \"चरराशिभिः मेषकर्कतुलामकर…\"",
+   "line_start": 44641,
+   "line_end": 44641,
+   "quote_span": "कप्रत्ययः\" 1 विगतं पञ्चक गरस्मिन्तेवंविषे च काले सत्ति 1 चरोनें चरराशिमिः मेषकर्कतुलामकर- ",
+   "quote_sha256": "4a67dc5683e89a4b00f5f9b9cbef1345dff387c16f826058a0160f087f47619b",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-chara-rashi-b"
+  },
+  "W-PD-dual-ref": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary: \"'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः\" (by \"मीनचाप…\" the dual signs are prohibited)",
+   "line_start": 44436,
+   "line_end": 44436,
+   "quote_span": "अस्यायमाशयः 1 'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः रोको धान्यम्‌ ",
+   "quote_sha256": "dc36ece01ce987c38bb226986c9c2fba9babaf3888baf22d6669fba14118542f",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-dual-ref"
+  },
+  "W-PD-dual-verse": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "मीनचापमिथुना ङ्गनागते",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — the verse referred to: \"मीनचापमिथुनाङ्गनागते\" (Pisces, Sagittarius, Gemini, Virgo)",
+   "line_start": 44211,
+   "line_end": 44211,
+   "quote_span": "शोकजननाशमशनुते। मीनचापमिथुना ङ्गनागते कारयेत्तु गृहमेव भास्करे इति 1 ककसहिते ",
+   "quote_sha256": "211ed4c5fb26ddf1fa1302731777de9dbf1809d10de770698a34b9d3917d264e",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-dual-verse"
+  },
+  "W-PD-others": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "इति । अन्यानि स्थिराणि द्विस्वभावानि च",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — same passage, a few lines on: \"अन्यानि स्थिराणि द्विस्वभावानि च\" (the others are fixed and dual) — members of each not named",
+   "line_start": 46203,
+   "line_end": 46203,
+   "quote_span": "इति । अन्यानि स्थिराणि द्विस्वभावानि च । उक्तं च वसिष्ठेन-- पञ्चः ङ्गसंशृद्धदिने निशेश- ",
+   "quote_sha256": "49816a60d4ee4ee87392e4c8928234427f31e2a9d3e2b1ed90ae096e1a7628f1",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-others"
+  },
+  "W-PD-shripati-amsha": {
+   "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+   "same_text_works": [
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "Muhurta Chintamani with Pramitakshara commentary"
+   ],
+   "author_group": "Rama Daivajna (MC)",
+   "tradition": "jyotisha_muhurta",
+   "file": "pass2/piyushadhara_djvu.txt",
+   "anchor": "मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः",
+   "n": 1,
+   "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — Shripati quoted on house entry: \"मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः\"",
+   "line_start": 46195,
+   "line_end": 46195,
+   "quote_span": " नजनीयाः । मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः' इति । ",
+   "quote_sha256": "c6fc11ebce04f2133a5f95c9fcc06539e9342158e6af9ebbefef2d61f8633ab0",
+   "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+   "witness_id": "W-PD-shripati-amsha"
   },
   "W-TY-1.9": {
    "work": "Tikanikayatra (Varahamihira)",
@@ -9521,6 +10039,13 @@
      "token": "movable",
      "execution_state": "PARTIAL",
      "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
     }
    ]
   },
@@ -9715,13 +10240,6 @@
    "conflicts_with": [],
    "decoding_differs_from": [],
    "unlocks": [
-    {
-     "record_id": "STARTING_MEDICINE-001-P3C02",
-     "scope": "cross_source",
-     "token": "dual",
-     "execution_state": "EXECUTABLE",
-     "role": "GATING_CONDITION"
-    },
     {
      "record_id": "STARTING_MEDICINE-006",
      "scope": "cross_source",
@@ -10118,6 +10636,7 @@
    },
    "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
    "conflicts_with": [
+    "DEF-SIGN-STHIRA_SIGN-JN",
     "DEF-SIGN-STHIRA_SIGN-VM"
    ],
    "decoding_differs_from": [],
@@ -10345,6 +10864,8 @@
    },
    "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
    "conflicts_with": [
+    "DEF-SIGN-CHARA_SIGN-JN",
+    "DEF-SIGN-CHARA_SIGN-PD",
     "DEF-SIGN-CHARA_SIGN-VM"
    ],
    "decoding_differs_from": [],
@@ -10354,6 +10875,457 @@
      "scope": "cross_source",
      "token": "movable",
      "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    }
+   ]
+  },
+  {
+   "id": "DEF-SIGN-CHARA_SIGN-JN",
+   "term": "chara_sign",
+   "kind": "sign",
+   "field": "lagna.sign",
+   "members": [
+    "Aries",
+    "Cancer",
+    "Libra",
+    "Capricorn"
+   ],
+   "predicate": {
+    "op": "MEMBER",
+    "field": "lagna.sign",
+    "values": [
+     "Aries",
+     "Cancer",
+     "Libra",
+     "Capricorn"
+    ]
+   },
+   "not_stated_members": [],
+   "names_in_quote": [
+    "movable",
+    "moveable",
+    "chara",
+    "cara"
+   ],
+   "member_decoding": [
+    "\"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्\" — the three classes in order over the signs from Aries; members by the cyclic reading of क्रमात् (J-31)"
+   ],
+   "status": "USABLE",
+   "judgment_calls": [
+    "J-31"
+   ],
+   "note": "OCR witness; class words legible; same mapping as the Vidyamadhaviya 3-cycle.",
+   "layer": "root",
+   "tokens": null,
+   "decoding_kinds": [],
+   "decoding_complete": true,
+   "decoding_basis": null,
+   "split": null,
+   "switches": [],
+   "source": {
+    "witness_id": "W-JN-signclass",
+    "work": "Jyotirnibandha",
+    "same_text_works": [
+     "Jyotirnibandha"
+    ],
+    "author_group": "Jyotirnibandha (Shivaraja)",
+    "tradition": "jyotisha_nibandha",
+    "citation": "Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: \"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्\" (OCR \"योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌\")",
+    "file": "frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt",
+    "line_start": 4569,
+    "line_end": 4569,
+    "pdf_page": null,
+    "quote_span": "॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि ",
+    "quote_sha256": "831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843",
+    "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac",
+    "classical": true
+   },
+   "reading_witness": null,
+   "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
+   "conflicts_with": [
+    "DEF-SIGN-CHARA_SIGN-VM-SPLIT"
+   ],
+   "decoding_differs_from": [],
+   "unlocks": [
+    {
+     "record_id": "SIMANTONNAYANA-086",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    }
+   ]
+  },
+  {
+   "id": "DEF-SIGN-STHIRA_SIGN-JN",
+   "term": "sthira_sign",
+   "kind": "sign",
+   "field": "lagna.sign",
+   "members": [
+    "Taurus",
+    "Leo",
+    "Scorpio",
+    "Aquarius"
+   ],
+   "predicate": {
+    "op": "MEMBER",
+    "field": "lagna.sign",
+    "values": [
+     "Taurus",
+     "Leo",
+     "Scorpio",
+     "Aquarius"
+    ]
+   },
+   "not_stated_members": [],
+   "names_in_quote": [
+    "fixed",
+    "sthira"
+   ],
+   "member_decoding": [
+    "as DEF-SIGN-CHARA_SIGN-JN (J-31)"
+   ],
+   "status": "USABLE",
+   "judgment_calls": [
+    "J-31"
+   ],
+   "note": "OCR witness.",
+   "layer": "root",
+   "tokens": null,
+   "decoding_kinds": [],
+   "decoding_complete": true,
+   "decoding_basis": null,
+   "split": null,
+   "switches": [],
+   "source": {
+    "witness_id": "W-JN-signclass",
+    "work": "Jyotirnibandha",
+    "same_text_works": [
+     "Jyotirnibandha"
+    ],
+    "author_group": "Jyotirnibandha (Shivaraja)",
+    "tradition": "jyotisha_nibandha",
+    "citation": "Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: \"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्\" (OCR \"योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌\")",
+    "file": "frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt",
+    "line_start": 4569,
+    "line_end": 4569,
+    "pdf_page": null,
+    "quote_span": "॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि ",
+    "quote_sha256": "831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843",
+    "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac",
+    "classical": true
+   },
+   "reading_witness": null,
+   "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
+   "conflicts_with": [
+    "DEF-SIGN-STHIRA_SIGN-VM-SPLIT"
+   ],
+   "decoding_differs_from": [],
+   "unlocks": [
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-077",
+     "scope": "cross_source",
+     "token": "fixed",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "HARVEST-001-P3C02",
+     "scope": "cross_source",
+     "token": "fixed",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRAIN_STORAGE-002-P3C03",
+     "scope": "cross_source",
+     "token": "fixed",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    }
+   ]
+  },
+  {
+   "id": "DEF-SIGN-UBHAYA_SIGN-JN",
+   "term": "ubhaya_sign",
+   "kind": "sign",
+   "field": "lagna.sign",
+   "members": [
+    "Gemini",
+    "Virgo",
+    "Sagittarius",
+    "Pisces"
+   ],
+   "predicate": {
+    "op": "MEMBER",
+    "field": "lagna.sign",
+    "values": [
+     "Gemini",
+     "Virgo",
+     "Sagittarius",
+     "Pisces"
+    ]
+   },
+   "not_stated_members": [],
+   "names_in_quote": [
+    "dual",
+    "common",
+    "ubhaya",
+    "dvisvabhava"
+   ],
+   "member_decoding": [
+    "as DEF-SIGN-CHARA_SIGN-JN (J-31)"
+   ],
+   "status": "USABLE",
+   "judgment_calls": [
+    "J-31"
+   ],
+   "note": "OCR witness.",
+   "layer": "root",
+   "tokens": null,
+   "decoding_kinds": [],
+   "decoding_complete": true,
+   "decoding_basis": null,
+   "split": null,
+   "switches": [],
+   "source": {
+    "witness_id": "W-JN-signclass",
+    "work": "Jyotirnibandha",
+    "same_text_works": [
+     "Jyotirnibandha"
+    ],
+    "author_group": "Jyotirnibandha (Shivaraja)",
+    "tradition": "jyotisha_nibandha",
+    "citation": "Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: \"चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्\" (OCR \"योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌\")",
+    "file": "frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt",
+    "line_start": 4569,
+    "line_end": 4569,
+    "pdf_page": null,
+    "quote_span": "॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि ",
+    "quote_sha256": "831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843",
+    "file_sha256": "0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac",
+    "classical": true
+   },
+   "reading_witness": null,
+   "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
+   "conflicts_with": [],
+   "decoding_differs_from": [],
+   "unlocks": [
+    {
+     "record_id": "STARTING_MEDICINE-006",
+     "scope": "cross_source",
+     "token": "dual",
+     "execution_state": "EXECUTABLE",
+     "role": "GATING_CONDITION"
+    }
+   ]
+  },
+  {
+   "id": "DEF-SIGN-CHARA_SIGN-PD",
+   "term": "chara_sign",
+   "kind": "sign",
+   "field": "lagna.sign",
+   "members": [
+    "Aries",
+    "Cancer",
+    "Libra",
+    "Capricorn"
+   ],
+   "predicate": {
+    "op": "MEMBER",
+    "field": "lagna.sign",
+    "values": [
+     "Aries",
+     "Cancer",
+     "Libra",
+     "Capricorn"
+    ]
+   },
+   "not_stated_members": [],
+   "names_in_quote": [
+    "movable",
+    "moveable",
+    "chara",
+    "cara"
+   ],
+   "member_decoding": [
+    "members named: मेष (Aries), कर्क (Cancer), तुला (Libra), मकर (Capricorn); the same four in W-PD-chara-rashi-a and W-PD-chara-rashi-b"
+   ],
+   "status": "USABLE",
+   "judgment_calls": [
+    "J-27"
+   ],
+   "note": "Piyushadhara commentary layer of the Muhurta Chintamani: same_text for the commentary layer, same_tradition for MC root records.",
+   "layer": "commentary",
+   "tokens": null,
+   "decoding_kinds": [],
+   "decoding_complete": true,
+   "decoding_basis": null,
+   "split": null,
+   "switches": [],
+   "source": {
+    "witness_id": "W-PD-chara-lagna",
+    "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "same_text_works": [
+     "Muhurta Chintamani",
+     "Muhurta Chintamani with Piyushadhara and Pitambara",
+     "Muhurta Chintamani with Pramitakshara commentary"
+    ],
+    "author_group": "Rama Daivajna (MC)",
+    "tradition": "jyotisha_muhurta",
+    "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary on MC 13 (griha pravesha): \"चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि\" (OCR \"मेषककतुरामकराः\")",
+    "file": "frozen_pass7/sources/pass2/piyushadhara_djvu.txt",
+    "line_start": 46184,
+    "line_end": 46184,
+    "pdf_page": null,
+    "quote_span": "उपलक्षणल्वाद्ग्धतिथयोऽपि । चरलग्नानि मेषककतुरामकराः उपलक्षणत्वात्तदंशा अपि । ",
+    "quote_sha256": "872fb4bc215e3e012d355e2fd39dfda7d16c67b48779b93dfa0711a9505614ce",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+    "classical": true
+   },
+   "reading_witness": null,
+   "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
+   "conflicts_with": [
+    "DEF-SIGN-CHARA_SIGN-VM-SPLIT"
+   ],
+   "decoding_differs_from": [],
+   "unlocks": [
+    {
+     "record_id": "SIMANTONNAYANA-086",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "scope": "cross_source",
+     "token": "movable",
+     "execution_state": "PARTIAL",
+     "role": "GATING_CONDITION"
+    }
+   ]
+  },
+  {
+   "id": "DEF-SIGN-UBHAYA_SIGN-PD",
+   "term": "ubhaya_sign",
+   "kind": "sign",
+   "field": "lagna.sign",
+   "members": [
+    "Gemini",
+    "Virgo",
+    "Sagittarius",
+    "Pisces"
+   ],
+   "predicate": {
+    "op": "MEMBER",
+    "field": "lagna.sign",
+    "values": [
+     "Gemini",
+     "Virgo",
+     "Sagittarius",
+     "Pisces"
+    ]
+   },
+   "not_stated_members": [],
+   "names_in_quote": [
+    "dual",
+    "common",
+    "ubhaya",
+    "dvisvabhava"
+   ],
+   "member_decoding": [
+    "\"'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः\" refers to the verse W-PD-dual-verse \"मीनचापमिथुनाङ्गनागते\": मीन (Pisces), चाप (Sagittarius), मिथुन (Gemini), अङ्गना (Virgo)"
+   ],
+   "status": "USABLE",
+   "judgment_calls": [
+    "J-27"
+   ],
+   "note": "Members come from the verse the commentary names; listed as the dual signs by the commentary itself.",
+   "layer": "commentary",
+   "tokens": null,
+   "decoding_kinds": [],
+   "decoding_complete": true,
+   "decoding_basis": null,
+   "split": null,
+   "switches": [],
+   "source": {
+    "witness_id": "W-PD-dual-ref",
+    "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "same_text_works": [
+     "Muhurta Chintamani",
+     "Muhurta Chintamani with Piyushadhara and Pitambara",
+     "Muhurta Chintamani with Pramitakshara commentary"
+    ],
+    "author_group": "Rama Daivajna (MC)",
+    "tradition": "jyotisha_muhurta",
+    "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary: \"'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः\" (by \"मीनचाप…\" the dual signs are prohibited)",
+    "file": "frozen_pass7/sources/pass2/piyushadhara_djvu.txt",
+    "line_start": 44436,
+    "line_end": 44436,
+    "pdf_page": null,
+    "quote_span": "अस्यायमाशयः 1 'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः रोको धान्यम्‌ ",
+    "quote_sha256": "dc36ece01ce987c38bb226986c9c2fba9babaf3888baf22d6669fba14118542f",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+    "classical": true
+   },
+   "reading_witness": {
+    "witness_id": "W-PD-dual-verse",
+    "work": "Muhurta Chintamani with Piyushadhara and Pitambara",
+    "same_text_works": [
+     "Muhurta Chintamani",
+     "Muhurta Chintamani with Piyushadhara and Pitambara",
+     "Muhurta Chintamani with Pramitakshara commentary"
+    ],
+    "author_group": "Rama Daivajna (MC)",
+    "tradition": "jyotisha_muhurta",
+    "citation": "Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — the verse referred to: \"मीनचापमिथुनाङ्गनागते\" (Pisces, Sagittarius, Gemini, Virgo)",
+    "file": "frozen_pass7/sources/pass2/piyushadhara_djvu.txt",
+    "line_start": 44211,
+    "line_end": 44211,
+    "pdf_page": null,
+    "quote_span": "शोकजननाशमशनुते। मीनचापमिथुना ङ्गनागते कारयेत्तु गृहमेव भास्करे इति 1 ककसहिते ",
+    "quote_sha256": "211ed4c5fb26ddf1fa1302731777de9dbf1809d10de770698a34b9d3917d264e",
+    "file_sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97",
+    "classical": true
+   },
+   "scope_rule": "same_text for records of source.same_text_works; same_tradition for other works of the same author_group or commentary-layer definitions used by root records; cross_source otherwise (cross_source behind include_cross_source_definitions; J-17 fully decoded definitions first)",
+   "conflicts_with": [],
+   "decoding_differs_from": [],
+   "unlocks": [
+    {
+     "record_id": "STARTING_MEDICINE-001-P3C02",
+     "scope": "same_tradition",
+     "token": "dual",
+     "execution_state": "EXECUTABLE",
+     "role": "GATING_CONDITION"
+    },
+    {
+     "record_id": "STARTING_MEDICINE-006",
+     "scope": "cross_source",
+     "token": "dual",
+     "execution_state": "EXECUTABLE",
      "role": "GATING_CONDITION"
     }
    ]

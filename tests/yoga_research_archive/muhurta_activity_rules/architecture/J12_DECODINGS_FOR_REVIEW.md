@@ -411,7 +411,7 @@ Decoding kinds: gloss_only_member 1, not_stated_member 1, plain_name 38, reading
   - boundary: half of the sign = degree_in_sign 15 (exact 30/2 = 15/1, J-18); sign length 30 bhagas from the Martandavallabha (W-MM-comm-rashi30 etc., cross_source, behind include_cross_source_definitions; 7D-FINAL-1.0.1); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
 - Split: dual signs Gemini, Virgo, Sagittarius, Pisces, FIRST half, boundary 15/1, boundary point NOT_STATED; quote "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
 - Note: PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").
-- Conflicts with (member level): DEF-SIGN-STHIRA_SIGN-VM
+- Conflicts with (member level): DEF-SIGN-STHIRA_SIGN-JN, DEF-SIGN-STHIRA_SIGN-VM
 
 ## DEF-SIGN-CHARA_SIGN-VM-SPLIT (chara_sign, USABLE, layer commentary)
 - Citation: Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription
@@ -423,5 +423,44 @@ Decoding kinds: gloss_only_member 1, not_stated_member 1, plain_name 38, reading
   - boundary: half of the sign = degree_in_sign 15 (exact 30/2 = 15/1, J-18); sign length 30 bhagas from the Martandavallabha (W-MM-comm-rashi30 etc., cross_source, behind include_cross_source_definitions; 7D-FINAL-1.0.1); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
 - Split: dual signs Gemini, Virgo, Sagittarius, Pisces, SECOND half, boundary 15/1, boundary point NOT_STATED; quote "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
 - Note: PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").
-- Conflicts with (member level): DEF-SIGN-CHARA_SIGN-VM
+- Conflicts with (member level): DEF-SIGN-CHARA_SIGN-JN, DEF-SIGN-CHARA_SIGN-PD, DEF-SIGN-CHARA_SIGN-VM
+
+## DEF-SIGN-CHARA_SIGN-JN (chara_sign, USABLE, layer root)
+- Citation: Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" (OCR "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌")
+- File: `frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt` lines 4569-4569, pdf page None, quote sha256 `831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843`
+- Sure members: Aries, Cancer, Libra, Capricorn; NOT_STATED members: none; switches: none
+  - "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" — the three classes in order over the signs from Aries; members by the cyclic reading of क्रमात् (J-31)
+- Note: OCR witness; class words legible; same mapping as the Vidyamadhaviya 3-cycle.
+- Conflicts with (member level): DEF-SIGN-CHARA_SIGN-VM-SPLIT
+
+## DEF-SIGN-STHIRA_SIGN-JN (sthira_sign, USABLE, layer root)
+- Citation: Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" (OCR "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌")
+- File: `frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt` lines 4569-4569, pdf page None, quote sha256 `831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843`
+- Sure members: Taurus, Leo, Scorpio, Aquarius; NOT_STATED members: none; switches: none
+  - as DEF-SIGN-CHARA_SIGN-JN (J-31)
+- Note: OCR witness.
+- Conflicts with (member level): DEF-SIGN-STHIRA_SIGN-VM-SPLIT
+
+## DEF-SIGN-UBHAYA_SIGN-JN (ubhaya_sign, USABLE, layer root)
+- Citation: Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" (OCR "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌")
+- File: `frozen_pass7/sources/pass6/ia_texts/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt` lines 4569-4569, pdf page None, quote sha256 `831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843`
+- Sure members: Gemini, Virgo, Sagittarius, Pisces; NOT_STATED members: none; switches: none
+  - as DEF-SIGN-CHARA_SIGN-JN (J-31)
+- Note: OCR witness.
+
+## DEF-SIGN-CHARA_SIGN-PD (chara_sign, USABLE, layer commentary)
+- Citation: Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary on MC 13 (griha pravesha): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (OCR "मेषककतुरामकराः")
+- File: `frozen_pass7/sources/pass2/piyushadhara_djvu.txt` lines 46184-46184, pdf page None, quote sha256 `872fb4bc215e3e012d355e2fd39dfda7d16c67b48779b93dfa0711a9505614ce`
+- Sure members: Aries, Cancer, Libra, Capricorn; NOT_STATED members: none; switches: none
+  - members named: मेष (Aries), कर्क (Cancer), तुला (Libra), मकर (Capricorn); the same four in W-PD-chara-rashi-a and W-PD-chara-rashi-b
+- Note: Piyushadhara commentary layer of the Muhurta Chintamani: same_text for the commentary layer, same_tradition for MC root records.
+- Conflicts with (member level): DEF-SIGN-CHARA_SIGN-VM-SPLIT
+
+## DEF-SIGN-UBHAYA_SIGN-PD (ubhaya_sign, USABLE, layer commentary)
+- Citation: Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary: "'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः" (by "मीनचाप…" the dual signs are prohibited)
+- File: `frozen_pass7/sources/pass2/piyushadhara_djvu.txt` lines 44436-44436, pdf page None, quote sha256 `dc36ece01ce987c38bb226986c9c2fba9babaf3888baf22d6669fba14118542f`
+- Reading witness: Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — the verse referred to: "मीनचापमिथुनाङ्गनागते" (Pisces, Sagittarius, Gemini, Virgo) (`frozen_pass7/sources/pass2/piyushadhara_djvu.txt` lines 44211-44211, sha256 `211ed4c5fb26ddf1fa1302731777de9dbf1809d10de770698a34b9d3917d264e`)
+- Sure members: Gemini, Virgo, Sagittarius, Pisces; NOT_STATED members: none; switches: none
+  - "'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः" refers to the verse W-PD-dual-verse "मीनचापमिथुनाङ्गनागते": मीन (Pisces), चाप (Sagittarius), मिथुन (Gemini), अङ्गना (Virgo)
+- Note: Members come from the verse the commentary names; listed as the dual signs by the commentary itself.
 

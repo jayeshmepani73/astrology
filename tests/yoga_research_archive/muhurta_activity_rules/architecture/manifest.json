@@ -1,29 +1,29 @@
 {
  "kind": "manifest",
  "version": "4.0.0",
- "architecture_pass": "pass-7D single clean rebuild (pass-4 architecture) on frozen PASS7D corpus; EVALUATION_SPEC FINAL for pass 7D, patched to 7D-FINAL-1.0.1 (J answers relayed by J)",
+ "architecture_pass": "pass-7D single clean rebuild (pass-4 architecture) on frozen PASS7D corpus; EVALUATION_SPEC FINAL for pass 7D, patched to 7D-FINAL-1.0.1 and 7D-FINAL-1.0.2 (J decisions relayed by J)",
  "frozen_manifest": "frozen_pass7/FROZEN_MANIFEST.json",
  "frozen_manifest_sha256": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e",
  "frozen_at_ist": "2026-11-12T09:59:53.473007",
  "reported_revision": "UNREPORTED",
  "revision_independently_verified": false,
  "frozen_files": 1997,
- "backup": "../architecture_7dfinal_1.0.0_backup_20261113/",
+ "backup": "../architecture_7dfinal_1.0.1_backup_20261113/",
  "superseded_artifacts": "superseded_pass3_artifacts/",
- "owner_decisions": "relayed by J, 2026-11-12 and 2026-11-13 (SPEC.md §0.1, §0.2b, §0.2d, §0.2e, §0.2f)",
+ "owner_decisions": "relayed by J, 2026-11-12 and 2026-11-13 (SPEC.md §0.1, §0.2b, §0.2d, §0.2e, §0.2f, §0.2g)",
  "independent_primary_verification_in_this_run": 0,
  "generator_policy": "No research input modified and no research generator run. PASS7B/7C/7D research files copied read-only into frozen_pass7b/7c/7d. Architecture build scripts read frozen trees and write only architecture/ files; rebuild is byte-reproducible.",
  "validate_command": "/workspace/.venv-muhurta-schema/bin/python validate.py",
  "files": [
   {
    "path": "CRITERIA_AUDIT.json",
-   "bytes": 4493,
-   "sha256": "bfa8b9839f6866f463412510cbd409d94e74c3d1973d55ec4ea6ed7e10dfdc3a"
+   "bytes": 4494,
+   "sha256": "04301fcb63a187a21a208ceca3627440fa504e19e87cc37045f8b14b0b480100"
   },
   {
    "path": "CRITERIA_AUDIT.md",
-   "bytes": 3629,
-   "sha256": "67e35a03efeeb199c69ecd0c40c92227aa78a61ad261d354a82ae38466914bd3"
+   "bytes": 3630,
+   "sha256": "eef790bed549e61b03d309fd8cf8ac6ce132450eb255439bbff947138d7d431c"
   },
   {
    "path": "ENVIRONMENT.md",
@@ -32,13 +32,13 @@
   },
   {
    "path": "EVALUATION_SPEC.md",
-   "bytes": 789188,
-   "sha256": "643ab701ca729b077168c1a51e7d895f3908ec34f0285aa8ff8124d592b4bc3b"
+   "bytes": 821112,
+   "sha256": "775c7ef8f95f0a859753ca554d9578eba12afa0d73001705b6fdb162091c3595"
   },
   {
    "path": "J12_DECODINGS_FOR_REVIEW.md",
-   "bytes": 68097,
-   "sha256": "8fea9f5498bc79d74fd6cfb235b90754f49353efe758731362a5d3916933a5db"
+   "bytes": 73795,
+   "sha256": "a55b74df7ee631f09cd1baa642f8c8ee307c363fc57e39831276fb96e0966117"
   },
   {
    "path": "PASS2_ARCHITECTURE_CHANGELOG.md",
@@ -52,73 +52,73 @@
   },
   {
    "path": "PASS4_ARCHITECTURE_CHANGELOG.md",
-   "bytes": 29940,
-   "sha256": "68d05f60c1cf46d5a03242449ad3e357dd051da7009564643ac4a9dd32e5946b"
+   "bytes": 36839,
+   "sha256": "e9a64f79634b0991552e4436a8248cc1d39ed533b5e70ac5dc970595269e376d"
   },
   {
    "path": "PRIORITY_BLOCKERS.json",
-   "bytes": 149151,
-   "sha256": "388a44d98f269016a295ebfac0327e1626a5de5867b19debff4b4d65603c3d63"
+   "bytes": 149492,
+   "sha256": "323c320bee81ec1755c905cd507271c0dfb6aa26a98778a78f7ca06ec5641928"
   },
   {
    "path": "PRIORITY_BLOCKERS.md",
-   "bytes": 81757,
-   "sha256": "713762921619443586803b3f27f6ce4ac9ff2b3df15d84ac3e47f6068d24483f"
+   "bytes": 81969,
+   "sha256": "a6d5946f5a72ccf86b78fb6e5137477a06573323277caf33df3214de0c19977d"
   },
   {
    "path": "PRIORITY_COVERAGE.md",
-   "bytes": 29668,
-   "sha256": "3672b8d9e57e47b97a22c06afd7bccada2da657e57c534d2bbee3b352b53706c"
+   "bytes": 29702,
+   "sha256": "6fab59f0cd137f46f2dfe684d1a7011f2f3c172749721cf12ba9491bca6fab73"
   },
   {
    "path": "SPEC.md",
-   "bytes": 79295,
-   "sha256": "3977403db70bd1c475afd8cd69b139af2615e0e7c3bb99da260b411848bb4f0b"
+   "bytes": 132960,
+   "sha256": "36a23b1f32b26a32099c09582a5f8456fedc92fb760d716b125ddbbe04957a41"
   },
   {
    "path": "TEST_REPORT.md",
-   "bytes": 6538,
-   "sha256": "445cdbe14dbb5066fad2002c818f791d12fa5e4c42c17c209ece1545682dacbe"
+   "bytes": 7014,
+   "sha256": "c23e21aeb9160998ee9cecd306fbab079177a5573bffbebe1181d87c75fd9ca4"
   },
   {
    "path": "config.json",
-   "bytes": 6361,
-   "sha256": "cff9fd7e4f04c8fe69ebf8cea0937274c0d69df5084efedeac90ff57b521f861"
+   "bytes": 6417,
+   "sha256": "7f5433aa7f6a5d45c5c3cfe79904185a0c7301a5da972fc8790739988360a12a"
   },
   {
    "path": "coverage.json",
-   "bytes": 602948,
-   "sha256": "ca39f01e067aa4a4db66a9a546127af743a9d60fd5b803b0f9e41f3a92de23ef"
+   "bytes": 602949,
+   "sha256": "e1aa7a39976158ecad061815896964d58aa47bcb93bdaced0374ebf12f2f600a"
   },
   {
    "path": "criteria_audit.json",
-   "bytes": 4493,
-   "sha256": "bfa8b9839f6866f463412510cbd409d94e74c3d1973d55ec4ea6ed7e10dfdc3a"
+   "bytes": 4494,
+   "sha256": "04301fcb63a187a21a208ceca3627440fa504e19e87cc37045f8b14b0b480100"
   },
   {
    "path": "definitions.json",
-   "bytes": 473564,
-   "sha256": "bfb64835d8221a0adfdc81d5b8dd386e456f278c26247ad105b583515506cc10"
+   "bytes": 523248,
+   "sha256": "44d915da4642151834640139bcda791facecbe502e2f9f9ee83e095f97298f1d"
   },
   {
    "path": "evaluation_spec.json",
-   "bytes": 4120245,
-   "sha256": "7d4d5ad057b4c0e30ced51305cd341a400ed0ea73ea8f89f6f8224a258c540ce"
+   "bytes": 4283614,
+   "sha256": "e66e7fe9e7a857c4b7e606bdc8aaf11e065b47ed7d1d4a11956a4f77c3ff2b50"
   },
   {
    "path": "example_output.json",
-   "bytes": 13873,
-   "sha256": "6fd36d6862a0605d77e113d363e66668930e536a37ed35338f7a529e0d4826c5"
+   "bytes": 16286,
+   "sha256": "641f6c4e36afcbe500436c1c8aa9f029d534097ca16092d6a99441164802b062"
   },
   {
    "path": "input_fields.json",
-   "bytes": 8995,
-   "sha256": "987829a27da698feab2db0a2e546b4a8fba660b1f60badc70db76e70e9fa039c"
+   "bytes": 16860,
+   "sha256": "e194598aa64829fed43f678269f2595a8e614969847086c224e804d7c42f5853"
   },
   {
    "path": "normalized_corpus.json",
-   "bytes": 7467004,
-   "sha256": "22a19fb4689cea0c2e6493d1adfb684090c237f40b4d41f3f9e93fb826452056"
+   "bytes": 7532638,
+   "sha256": "a36d293f126bc62230d5a843546ebdd03887a063357add7df0d383adb25ef91c"
   },
   {
    "path": "pair_support_tags.json",
@@ -127,13 +127,13 @@
   },
   {
    "path": "precedence.json",
-   "bytes": 68095,
-   "sha256": "964e5b429e38dc0710adade6272203c9634c5b22ec1104916590dd9c36c72bc3"
+   "bytes": 68117,
+   "sha256": "f91a78cb97577b763193fbc63c90785da15b5f59cca96097fcabf6b70d482295"
   },
   {
    "path": "profiles.json",
-   "bytes": 1191820,
-   "sha256": "9a9b6e19be1aaa0dbf90e86fdea5410c2ae1b4b8639e4e4d2c06b4e6a7d209ed"
+   "bytes": 1188315,
+   "sha256": "17ae64465175367d64549aa98d0d19eabca9b31e10d1f69a0f9c5cf1023708e7"
   },
   {
    "path": "requirements.txt",
@@ -142,23 +142,23 @@
   },
   {
    "path": "schema.json",
-   "bytes": 19454,
-   "sha256": "a86d9db5415411d3f77935b73601581b2b6d7e299d337d4363a5db0ce99667a3"
+   "bytes": 20735,
+   "sha256": "5acda4b5e93cb7574856230c559e12fb7eaead8552bb53cf1ba441d37663d96f"
   },
   {
    "path": "validate.py",
-   "bytes": 132136,
-   "sha256": "3064989fd4aa59f348724bba2c54f265a97547fc44ce925dfc0d3838a3b353d8"
+   "bytes": 168352,
+   "sha256": "cb88fca708c6513e9127a3a056e945f77bb2523deaad9530ecd125573a9dd880"
   },
   {
    "path": "validation_report.json",
-   "bytes": 397545,
-   "sha256": "97295e817e0ce8c85bda5f4dc93fab01413453e835ffb413cfa309423729f1c2"
+   "bytes": 593491,
+   "sha256": "972850b82a3282cf6f502ff20f8cd2677630748362f85b1cce7bd7d533d62244"
   },
   {
    "path": "variants.json",
-   "bytes": 124821,
-   "sha256": "878efb543009130a5a43c4a6f1c84b14037987b46402eeec774b70142c307bf2"
+   "bytes": 125849,
+   "sha256": "9272e739011d7797368fdcdca03fa5f31be86a584cee278ca70a6edf9ef3f903"
   }
  ],
  "frozen_pass7b_manifest": "frozen_pass7b/FROZEN_PASS7B_MANIFEST.json",
@@ -181,11 +181,12 @@
  "evaluation_spec": {
   "json": "evaluation_spec.json",
   "md": "EVALUATION_SPEC.md",
-  "spec_version": "7D-FINAL-1.0.1",
+  "spec_version": "7D-FINAL-1.0.2",
   "status": "FINAL"
  },
- "backup_manifest_sha256": "60e9ab7a2c067bcad86ca540dccbd8829cfab56f9e1bcdaa4302a713d41805f7",
+ "backup_manifest_sha256": "6dce5803a82e9002b5327293f4fe39ec7656f9b3af9b5589eb52206c98d26eae",
  "earlier_backups": [
+  "../architecture_7dfinal_1.0.0_backup_20261113/",
   "../architecture_pass4c_backup_20261113/"
  ]
 }

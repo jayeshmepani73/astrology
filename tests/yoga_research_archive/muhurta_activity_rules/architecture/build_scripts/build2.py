@@ -1,6 +1,7 @@
 import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 from common import *
 import hashlib,models as MD
+import daycount as DCNT,definitions as DEFS2
 P=ROOT;V='4.0.0'
 def jl(n):return json.loads((P/n).read_text())
 def dump(n,x):(P/n).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
@@ -29,8 +30,15 @@ for x in N['records']:
         for a in (x['model'].get('alternatives') or {}).values():reg(a)
 for e in EDGES:
     if e['runtime'] and e['runtime'].get('guard'):reg(e['runtime']['guard'])
+_DERIVED=set(DCNT.derived_fields())
+for _f in _DERIVED:fields.pop(_f,None)  # 7D-FINAL-1.0.2: derived ordinals are computed by the evaluator, never caller inputs
+for _f,_d in DCNT.date_fields().items():fields[_f]={'type':'civil_date','observed_values':set()}
 ENUMS={'nakshatra.name':MD.NAK,'masa.name':MD.MASA,'vara':['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'],'paksha':['Shukla','Krishna'],'ayana':['Uttarayana','Dakshinayana'],'lagna.sign':SIGNS,'navamsha.sign':SIGNS,'sun.sign':SIGNS,'travel.direction':['east','south','west','north'],'time.day_or_night':['day','night'],'lagna.category':['movable','fixed','dual'],'pregnancy.month_system':['solar','lunar','savana','unspecified_by_caller'],'child.sex':['son','daughter'],'simanta.samskara_view':['woman_samskara','foetus_samskara'],'scope.performer':['father','other_pure_performer','other'],'scope.actor':['king','other'],'navamsha.category':['movable','fixed','dual'],'ritu':['Vasanta','Grishma','Varsha','Sharad','Hemanta','Shishira']}
-RANGES={'tithi.ordinal':(1,15),'birth.relative_day':(1,None),'custom.selected_relative_day':(1,None),'pregnancy.month_ordinal':(1,10),'panchaka.remainder':(0,8),'travel.days_since_return_entry':(0,None),'travel.years_since_previous_departure':(0,None),'travel.months_since_previous_departure':(0,None),'travel.days_since_previous_departure':(0,None)}
+RANGES={'tithi.ordinal':(1,15),'custom.selected_relative_day':(1,None),'pregnancy.month_ordinal':(1,10),'panchaka.remainder':(0,8),'travel.years_since_previous_departure':(0,None),'travel.months_since_previous_departure':(0,None)}
+TITHI_NOTE={'tithi.ordinal':'1..15 within the paksha. 7D-FINAL-1.0.2: a port holding a panchang tithi number n (1..30 from Shukla pratipad) sets ordinal = n for n <= 15, n - 15 otherwise (definitions.json tithi_input; flagged).',
+ 'tithi.is_purnima':'Caller field; the evaluator never derives it. 7D-FINAL-1.0.2: the port may set it from n = 15 (Muhurta Prakasha vv.10-11 "पूर्णिमा शुक्लपक्षेऽन्त्या", pinned; numeral 15 from the modern gloss, flagged).',
+ 'tithi.is_amavasya':'Caller field; the evaluator never derives it. 7D-FINAL-1.0.2: the port may set it from n = 30 (Muhurta Prakasha vv.10-11 "कृष्णपक्षे त्वमा स्मृता", pinned; numeral 30 from the modern gloss, flagged).',
+ 'paksha':'7D-FINAL-1.0.2: from a panchang tithi number n: Shukla for n <= 15, Krishna for n >= 16 (definitions.json tithi_input).'}
 out={}
 for f,d in sorted(fields.items()):
     spec={'type':d['type']}
@@ -42,13 +50,16 @@ for f,d in sorted(fields.items()):
         if hi is not None:spec['maximum']=hi
     if f=='wife.pregnancy_months_elapsed':spec['minimum']=0
     if f=='lagna.degree_in_sign':spec['minimum']=0;spec['exclusive_maximum']=30;spec['unit']='degree of arc within the lagna sign (exact rational, 0 <= d < 30)';spec['note']='PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it, behind include_cross_source_definitions; boundary 15 = 30/2 exact, the point 15 itself NOT_STATED (J-18). 7D-FINAL-1.0.1: sign length 30 bhagas stated in the corpus (Martandavallabha "राशिभागास्त्रिंशत् ३०", definitions.json sign_length_basis, sha256-pinned).'
+    if d['type']=='civil_date':spec['format']='YYYY-MM-DD';spec['calendar']='proleptic Gregorian';spec['note']=DCNT.date_fields()[f]['note']
+    if f=='custom.selected_relative_day':spec['note']='7D-FINAL-1.0.2: the day number the family custom names (e.g. 6 or 7), in the text\'s own count; compared with birth.day_ordinal under each reading (A and B), never converted.'
+    if f in TITHI_NOTE:spec['note']=TITHI_NOTE[f]
     if d['type']=='string_set':spec['note']='Caller-declared set of named segments containing the candidate instant; boundaries NOT_STATED_IN_TEXTS. Empty array = no named segment.'
     for k,v in (('vara',None),):pass
     out[f]=spec
 for f,spec in out.items():
     if 'enum' in spec and f in fields and fields[f]['type'] in ('string','string_set'):
         miss=set(fields[f]['observed_values'])-set(spec['enum']);assert not miss,(f,miss)
-dump('input_fields.json',{'kind':'input_fields','version':V,'fields':out,'unknown_fields_policy':'Unregistered keys are ignored and never executable. A registered key absent or null makes dependent predicates UNKNOWN (three-state).','exact_arithmetic':'Integers must be JSON integers within +/-9007199254740991; exact quantities as {"numerator":"..","denominator":".."} strings; floats rejected.'})
+dump('input_fields.json',{'kind':'input_fields','version':V,'fields':out,'derived_fields':DCNT.derived_fields(),'day_count':{'readings':DCNT.READINGS,'elapsed':'date(candidate.civil_date).toordinal() - date(<event date>).toordinal(), exact integer days; negative -> INVALID_INPUT.INVALID_FACTS','day_boundary':DCNT.DAY_BOUNDARY},'tithi_input':{k:v for k,v in DEFS2.tithi_input().items() if k!='witness_pins'},'unknown_fields_policy':'Unregistered keys are ignored and never executable. A registered key absent or null makes dependent predicates UNKNOWN (three-state).','exact_arithmetic':'Integers must be JSON integers within +/-9007199254740991; exact quantities as {"numerator":"..","denominator":".."} strings; floats rejected.'})
 FLAGS={'apply_in_source_edges':True,'apply_newentry_navamsha_exception':True,'apply_short_travel_panchaka_exception':True,'apply_dikshula_remedy_cancellations':True,'enable_profile_local_permissions':True,'include_modern_and_documentary_profiles':False,
  'include_adjacent_verse_tags':True,'include_cross_source_definitions':True,'include_cross_source_readings':True,'include_synonym_gloss_decodings':True}  # PASS7D evidence switches (relayed by J): default ON
 cfg={'kind':'config','version':V,'mode':'EXTRACT','evaluation_mode':'WITH_CANCELLATIONS','optional_flags':FLAGS,'disabled_rule_ids':[],'tradition_selection':{g['id']:'ALL_UNRESOLVED' for g in GROUPS},'profile_selection':{a:'ALL_PROFILES' for a in RAW},
@@ -68,7 +79,7 @@ def fields_of(n,acc):
     return acc
 DEFS_J=jl('definitions.json');DEFD={d['id']:d for d in DEFS_J['definitions']};SWITCH_FLAGS=['include_adjacent_verse_tags','include_cross_source_definitions','include_cross_source_readings','include_synonym_gloss_decodings']
 GD={g['id']:g for g in GROUPS}
-SPEC_VERSION='7D-FINAL-1.0.1'
+SPEC_VERSION='7D-FINAL-1.0.2'
 def fields_all(n,acc):
     if not n:return acc
     if 'field' in n:acc.add(n['field'])
@@ -88,7 +99,7 @@ def verdict_map(effect):
             'CANCEL_GUARD':{'TRUE':'targets CANCELLED (PROHIBITION_CANCELLED_IN_SOURCE)','FALSE':'targets stand','UNKNOWN':'targets UNKNOWN (GUARD_UNKNOWN)'}}[effect]
 def field_spec(f):
     sp=dict(out.get(f,{'type':'UNREGISTERED'}));sp.pop('referenced_values',None);sp.pop('note',None)
-    if 'unit' not in sp:sp['unit']={'integer':'count / ordinal (see field name)','exact':'exact rational {numerator,denominator} strings','boolean':'none','string':'enumerated name','string_set':'set of caller-declared named segments'}.get(sp.get('type'),'none')
+    if 'unit' not in sp:sp['unit']={'integer':'count / ordinal (see field name)','civil_date':'civil date YYYY-MM-DD (proleptic Gregorian)','exact':'exact rational {numerator,denominator} strings','boolean':'none','string':'enumerated name','string_set':'set of caller-declared named segments'}.get(sp.get('type'),'none')
     return dict(field=f,**sp)
 def defs_used(x):
     out_=[]
@@ -115,6 +126,7 @@ for act in PRIOR+[a for a in RAW if a not in PRIOR]:
             if not mdl:checks.append(dict({'priority':None,'record_id':rid,'executable':False,'state':x['execution_state'],'verdict':'BLOCKED: condition stated but not computable -> profile not certified (UNKNOWN.PROFILE_NOT_CERTIFIED unless an executable FORBID fires)','blocker_code':x['blocker_code'],'blocker_detail':x['blocker_detail'],'citation':x['raw']['citation'],'url':x['raw']['url'],'quote_kind':x['raw']['quote_kind'],'interpretation_verbatim':x['raw']['interpretation'],'factor':x['factor_normalized'],'variant_group_ids':x['variant_group_ids']},**sw));continue
             fs=fields_all(mdl['predicate'],set());fields_all(mdl['applicability'],fs)
             for a in (mdl.get('alternatives') or {}).values():fields_all(a,fs)
+            if mdl.get('day_count'):fs.discard(mdl['day_count']['ordinal_field']);fs|={mdl['day_count']['event_date_field'],mdl['day_count']['candidate_date_field']}
             pin|=fs
             if x['execution_state']=='EXECUTABLE':req|=fs
             checks.append(dict({'priority':PRI[mdl['effect']],'record_id':rid,'executable':x['execution_state']=='EXECUTABLE','state':x['execution_state'],'effect':mdl['effect'],'verdict':verdict_map(mdl['effect']),'grade':mdl.get('grade'),
@@ -148,7 +160,21 @@ CHANGE_101={'version':'7D-FINAL-1.0.1','date_ist':'2026-11-13','pass':'PASS7D pa
   'Other day-count records using the caller convention listed for J (SPEC §0.2f; validation_report.json reported_for_j), not changed: 14 CHHATHI_SHASHTHI_PUJA records, TRAVEL-093, TRAVEL-094.',
   'Counts 1.0.0 -> 1.0.1: deciding EXECUTABLE 281 -> 280, NON_EXECUTABLE 116 -> 117; certificates PARTIAL 98 -> 97, UNRESOLVED 209 -> 210; COMPLETE 40 (default 35) unchanged in every switch scenario; records 1886, profiles 441, edges 52 (16 executable), variant groups 92, checks 105 unchanged; fixtures 1529 -> 1564 (+47 new: J-18 sign length and cross-source-off split, CRADLING hold, J-20; -12 CRADLING execution fixtures removed).',
   'validate.py: new fixture categories j18_sign_length, cradling_hold, j20; split fixtures evaluate the switch-specialised predicate; report adds reported_for_j.']}
+CHANGE_101['status']='superseded by 7D-FINAL-1.0.2'
+CHANGE_102={'version':'7D-FINAL-1.0.2','date_ist':'2026-11-13','pass':'PASS7D patch (J decisions relayed by J, 18:41 and 18:50 IST)','status':'FINAL','changes':[
+  'Spec version 7D-FINAL-1.0.1 -> 7D-FINAL-1.0.2; 1.0.1 backed up in ../architecture_7dfinal_1.0.1_backup_20261113/ (frozen trees referenced by hash). J decisions recorded in SPEC.md §0.2g as relayed by J.',
+  'J-18 CONFIRMED by J as built (sign length / dual-sign split behind include_cross_source_definitions, default ON); no data change.',
+  'Day-count origin (J): 17 records (CRADLING-001-P3C01; CHHATHI_SHASHTHI_PUJA-005, -007, -013, -015, -017, -018, -021, -032, -039, -040, -044, -046, -049, -050; TRAVEL-093, TRAVEL-094). Own-text search: no record states whether the event day is day 0 or day 1 (8 name the event only, pinned); all are DUAL_READING: reading A event day = day 1, reading B next day = day 1; different outcomes -> VARIANT "counting origin not stated in text", both outcomes, no default. CRADLING hold lifted (NON_EXECUTABLE -> EXECUTABLE). 31 other day-counting records checked and listed, none included (not formalized, non-resolving, or not a count from an event).',
+  'Inputs: new civil_date fields birth.civil_date, travel.previous_departure_civil_date, travel.return_entry_civil_date, candidate.civil_date (YYYY-MM-DD, proleptic Gregorian; candidate before event -> INVALID_FACTS); derived ordinals birth.day_ordinal, travel.day_ordinal_from_previous_departure, travel.day_ordinal_from_return_entry (input_fields.json derived_fields) replace the caller-convention fields birth.relative_day, travel.days_since_previous_departure, travel.days_since_return_entry (removed). Day boundary NOT_STATED_IN_TEXTS (caller-declared civil dates).',
+  'Evaluator: evaluate_rule evaluates dual-reading records under A and B; evaluate_profile adds one DAY_COUNT_ORIGIN dimension per profile (J-21) and returns VARIANT.COUNTING_ORIGIN_NOT_STATED (new terminal) with origin_outcomes when the certified per-reading results differ. Certificates: dual-reading records are EXECUTABLE; no new certificate status (J-26).',
+  'Sign-category table (J): definitions.json sign_category_table from the corpus only — Vidyamadhaviya 1.17 root (12 signs), Muhurtadipika split (dual signs by half), Jyotirnibandha quoting Jyotishprakasha (12 signs, J-31), Muhurta Chintamani Piyushadhara (movable and dual stated; fixed NOT_STATED, J-27); 10 new witnesses pinned; new definitions DEF-SIGN-{CHARA,STHIRA,UBHAYA}_SIGN-JN, DEF-SIGN-CHARA_SIGN-PD, DEF-SIGN-UBHAYA_SIGN-PD; navamsha application stated only for the movable class (Piyushadhara "उपलक्षणत्वात्तदंशा अपि", J-28). No new conflict; the split stays the only definition variant.',
+  'Wiring: GRIHA_PRAVESH_NEW-022 (Muhurta Ganapati 22.11) now reads lagna.sign / navamsha.sign through the table (cross_source, alternatives chara_sign=JN+PD+VM / chara_sign=SPLIT, group P4C-DEFVAR-GRIHA_PRAVESH_NEW-022): EXECUTABLE -> PARTIAL (DEFINITION_MEMBER_NOT_STATED, the split\'s point 15), as every record resolving chara via the split. Raman records keep caller lagna.category (J-29); navamsha.category input removed (no model reads it).',
+  'Tithi (J): the pass-3 note on VIVAH-011-C01 / TRAVEL-002 governs formalization only; reworded. definitions.json/input_fields.json tithi_input: the port may convert a panchang tithi number n (1..30): n<=15 Shukla ordinal n, else Krishna ordinal n-15; is_purnima = n==15, is_amavasya = n==30 (Muhurta Prakasha vv.10-11 pinned; numerals 15/30 from the modern gloss and the printed "पर्वाणि १५।३०" — flagged). The evaluator never derives the booleans.',
+  'New judgment calls J-21..J-31 opened for J (SPEC §0.2g).',
+  'Box restore (~18:50 IST): 34 frozen_pass7 __pycache__/*.pyc entries of FROZEN_MANIFEST.json were not restored; validate.py now checks all other entries strictly and reports these by path in a separate check; nothing recreated.',
+  'Counts vs 1.0.1: gating records EXECUTABLE 280 (CRADLING-001-P3C01 +1, GRIHA_PRAVESH_NEW-022 -1), PARTIAL 33->34, NON_EXECUTABLE 117->116; certificates COMPLETE 40 (unchanged; default 35), PARTIAL 97->98, UNRESOLVED 210->209 (cradling Muhurta Chintamani profile UNRESOLVED->PARTIAL); variant groups 92->93; edges 52 unchanged; definitions 91->96; witnesses 31->41; checks 105->107; fixtures 1564->2157 (PASS4_ARCHITECTURE_CHANGELOG.md).']}
 CHANGELOG=[
+ CHANGE_102,
  CHANGE_101,
  {'version':'7D-FINAL-1.0.0','date_ist':'2026-11-13','pass':'PASS7D','status':'superseded by 7D-FINAL-1.0.1',
   'changes':['frozen_pass7d corpus (rules, precedence_pass7, conflicts_pass7/7d, page transcriptions) replaces frozen_pass7 for those files',
@@ -171,7 +197,11 @@ PORTING=['Load evaluation_spec.json, input_fields.json, config.json, definitions
  'Run checks in priority order P1..P9 (single forward pass; RETURN at the first terminal); apply only executable SAME_SOURCE edges; expand variant groups as dimensions, never pick one silently.',
  'Return RESULT {status, valid, computed_value, reason, rejected_candidates}; every (status, reason) pair in validate.py TERMINALS is unique.',
  'Conformance: run every fixture of validation_report.json (name, category, expected [status, reason]) through the port and compare; the port is conformant only when all pass. Python reference: validate.py.',
- 'Iterate lists in file order; never rely on hash-map order. Keep NOT_STATED distinct from UNKNOWN and from modern_factor_out_of_scope.']
+ 'Iterate lists in file order; never rely on hash-map order. Keep NOT_STATED distinct from UNKNOWN and from modern_factor_out_of_scope.',
+ '7D-FINAL-1.0.2 day counts: validate every civil_date field as "YYYY-MM-DD" (proleptic Gregorian, real calendar date); for each event in input_fields.json derived_fields compute elapsed = ordinal(candidate.civil_date) - ordinal(event date) with exact integers (Python date.toordinal; Dart: days from a fixed epoch in int); elapsed < 0 -> INVALID_INPUT.INVALID_FACTS. Derived ordinal: reading A = elapsed + 1, reading B = elapsed. A caller-supplied derived key is ignored (unregistered). If the event date is absent the derived ordinal is absent (UNKNOWN).',
+ '7D-FINAL-1.0.2 dual reading: a record with model.day_count.evaluation = DUAL_READING is evaluated under A and under B; equal outcomes -> that outcome; different -> outcome VARIANT with reading_outcomes {A, B} and default_reading null. A profile containing a dual-reading gating record is evaluated once per reading (one reading for all its records, J-21); if the certified per-reading results differ -> VARIANT.COUNTING_ORIGIN_NOT_STATED with label "counting origin not stated in text", origin_outcomes {A, B}, no default; otherwise the common result.',
+ '7D-FINAL-1.0.2 tithi: the evaluator reads paksha, tithi.ordinal, tithi.is_purnima, tithi.is_amavasya only; a port holding a panchang number n (1..30) converts it first: n <= 15 -> Shukla, ordinal n; n >= 16 -> Krishna, ordinal n - 15; is_purnima = (n == 15); is_amavasya = (n == 30) (tithi_input; flagged: the 1..30 numerals are from the modern gloss).',
+ '7D-FINAL-1.0.2 signs: lagna.sign / navamsha.sign are caller inputs; categories come from definitions (sign_category_table); only the modern Raman records still read caller lagna.category.']
 dump('evaluation_spec.json',{'kind':'evaluation_spec','version':V,'spec_version':SPEC_VERSION,'status':'FINAL','pass':'7D','independent_primary_verification':0,
  'verification_note':'independent primary verification = 0: citations, quotes and statuses are source-claimed by the research passes and re-read from the frozen copies; no primary source was independently verified in this run.',
  'changelog':CHANGELOG,
@@ -188,6 +218,11 @@ dump('evaluation_spec.json',{'kind':'evaluation_spec','version':V,'spec_version'
  'definitions':[{'id':i,'term':DEFD[i]['term'],'kind':DEFD[i]['kind'],'field':DEFD[i]['field'],'status':DEFD[i]['status'],'layer':DEFD[i]['layer'],'predicate':DEFD[i]['predicate'],'switches':DEFD[i]['switches'],
    'tokens':[{k:t[k] for k in ('token','decoding_kind','deciding','rows','members','tables','reading')} for t in (DEFD[i]['tokens'] or [])],'split':DEFD[i]['split'],
    'citation':DEFD[i]['source']['citation'],'file':DEFD[i]['source']['file'],'lines':[DEFD[i]['source']['line_start'],DEFD[i]['source']['line_end']],'pdf_page':DEFD[i]['source'].get('pdf_page'),'quote_sha256':DEFD[i]['source']['quote_sha256'],'conflicts_with':DEFD[i]['conflicts_with']} for i in used_defs],
+ 'day_count_origin':{'decided_by':'J (relayed by J, 7D-FINAL-1.0.2, 18:41 IST)','policy':'Each record\'s own source text was searched for a stated counting origin; where none is stated (or the event is named without saying whether its day is day 0 or day 1) the record is evaluated under reading A (event day = day 1) and reading B (next day = day 1); different outcomes -> VARIANT "counting origin not stated in text", both outcomes, no default. No caller convention.',
+   'readings':DCNT.READINGS,'variant_label':DCNT.LABEL,'day_boundary':DCNT.DAY_BOUNDARY,'records':{rid:REC[rid]['model']['day_count'] for rid in DCNT.DAY_RECORDS if REC[rid]['model']},'stated_origin_records':sorted(rid for rid in DCNT.DAY_RECORDS if REC[rid]['model'] and REC[rid]['model']['day_count']['origin_statement']),
+   'not_included':DCNT.NOT_INCLUDED,'certificate_classification':'A dual-reading record is EXECUTABLE (both readings fully specified). A profile whose only open item is the dual reading keeps certificate COMPLETE and returns VARIANT.COUNTING_ORIGIN_NOT_STATED with both outcomes - the same semantics as a COMPLETE profile with an unresolved IN_SOURCE variant group (VARIANT.VARIANT_OUTCOMES_DIFFER, no default). No new certificate status (J-26).'},
+ 'sign_category_table':{k:v for k,v in DEFS_J['sign_category_table'].items()},
+ 'tithi_input':DEFS_J['tithi_input'],
  'portability':'Predicates are a closed whitelist (MEMBER, CONTAINS, EQ_FIELDS, GE, GT, CMP, ALL, ANY, NOT, NOT_STATED, SWITCH); integers only, rationals as numerator/denominator strings; no eval. Python reference: validate.py; Dart port: same AST walk with int/BigInt and a rational class.',
  'activities':spec_acts})
 print('spec ok',len(spec_acts),len(out),'fields')

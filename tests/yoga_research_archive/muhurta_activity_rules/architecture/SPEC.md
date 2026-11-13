@@ -71,7 +71,18 @@
 - **J-19**: NEW (PASS7D, for J): GRIHA_PRAVESH_AFTER_TRAVEL-002 (moved to travel by PASS7D) and TRAVEL-019 state the same MC 11.80-81 exception in the same profile (P7D-N02). It is kept (ID and evidence) as NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02 and counted once, through TRAVEL-019 (the record already modelled as the P4-EDGE-021/022 guard). No precedence between them is asserted. 7D-FINAL-1.0.1: AGREED by J (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): keep as implemented.
 - **J-2**: "three Uttaras"/"the Uttaras" and "three Purvas"/"Purvas" are read literally as the three Uttara/Purva nakshatras (as in the pass-7 hand models SAGAI-006..008, VIVAH-100); this upgrades pass-3 PARTIAL models GRIHA_PRAVESH_NEW-016 and GRIHA_PRAVESH_OLD-006 that left them unexpanded.
 - **J-20**: NEW (PASS7D, for J): SURGERY_MEDICAL-001-P3C05 (KP p.162) and SURGERY_MEDICAL-005 (Raman p.167) now state that 4th/9th/14th are PRESCRIBED; encoded ALLOW tithi.ordinal ∈ {4,9,14} (J-1: prescribed → ALLOW, not REQUIRE). Previously SURGERY_MEDICAL-001-P3C05 resolved "Rikta" through cross-source definitions; the numbers are now in the record. 7D-FINAL-1.0.1: AGREED by J (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): surgery tithis encoded ALLOW; REQUIRE only if the text says "only". Check: KP p.162 ("operations with surgical instruments should commence on … coinciding with Chathurthi, Navami, or Chathurdhasi") and Raman p.167 ("All surgical operations should be commenced on … coinciding with the 4th, 9th or 14th lunar day") are English; neither has "only"/"solely"/"exclusively" (and no एव/केवल/ही — no Sanskrit or Hindi text in either record). ALLOW kept.
+- **J-21**: NEW (7D-FINAL-1.0.2, for J): one counting reading per profile per evaluation — all day-count records of a profile are read under A together or under B together (a single source is taken to count one way); readings are never mixed across records of one profile.
+- **J-22**: NEW (7D-FINAL-1.0.2, for J): ablatives and "after" phrases that name the event (जन्मतः, जननात्, शिशुजननात्, जननाशौच-, सूतके पुत्रजन्मनि, निर्गमात्, प्रवेशात्, જન્મ પછી, Samskara Kaustubha "तत्र प्रथमे नैमित्तिकश्राद्धादौ") are read as naming the event only; none says whether the event day is day 0 or day 1, so every listed record is dual-reading.
+- **J-23**: NEW (7D-FINAL-1.0.2, for J): Samskara Ganapati p.449 quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" (five days beginning with the birth, then the sixth midnight) — inclusive counting for that authority's own rule. It is not applied to the other authorities quoted on the same page (Viramitrodaya -039/-040, Markandeya -044, Narada -046). If J wants it applied to the whole host profile, -039/-040/-044/-046 become stated-origin (reading A).
+- **J-24**: NEW (7D-FINAL-1.0.2, for J): records that count days but are NOT_FORMALIZED (CRADLING-002, KARNAVEDHA-008, GRIHA_PRAVESH_AFTER_TRAVEL-026, NAMKARANA-016/-017 and others listed in SPEC §0.2g) are not formalized in this patch; the dual-reading model would apply to them unchanged if J asks for them to be formalized.
+- **J-25**: NEW (7D-FINAL-1.0.2, for J): TRAVEL-093 month and year parts (नवमे वर्षे मासे वा) keep caller-declared integer counts; their origin is equally unstated but they are not day counts and were not in scope.
+- **J-26**: NEW (7D-FINAL-1.0.2, for J): certificate classification — a dual-reading record is EXECUTABLE (both readings fully specified), so a profile whose only open item is the dual reading stays COMPLETE and returns VARIANT.COUNTING_ORIGIN_NOT_STATED with both outcomes; same semantics as an IN_SOURCE variant group in a COMPLETE profile (VARIANT_OUTCOMES_DIFFER). No new certificate status.
+- **J-27**: NEW (7D-FINAL-1.0.2, for J): sign-category table — the Piyushadhara states the movable signs (मेषकर्कतुलामकराः) and, by referring to the "मीनचाप…" verse, the dual signs (Pisces, Sagittarius, Gemini, Virgo), and says only "अन्यानि स्थिराणि द्विस्वभावानि च" for the rest; its fixed signs are NOT_STATED (not derived by subtraction).
+- **J-28**: NEW (7D-FINAL-1.0.2, for J): navamsha — the only text found that maps navamsha signs to a class is the Piyushadhara (other lines use the class words for navamshas without naming signs: MC "द्व्यङ्गे चरे तनुलवे", Piyushadhara "स्थिरद्विस्वभावनवांशा ग्राह्या न चरांशाः"): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (the movable lagnas are Aries, Cancer, Libra, Capricorn; by implication their amshas too), plus Shripati quoted there ("मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः"). Read as: a navamsha whose sign is Aries/Cancer/Libra/Capricorn is a movable navamsha. It is stated for the movable class only; fixed/dual navamshas stay NOT_STATED. Same-text for the MC family; for other works cross_source behind include_cross_source_definitions.
+- **J-29**: NEW (7D-FINAL-1.0.2, for J): Raman (Muhurtha, modern) records keep the caller-declared lagna.category / navamsha.category: modern records do not resolve classical class terms (existing policy), so they are not wired to the table.
 - **J-3**: Applicability stage for new models whose text does not name a stage: inherit the single stage already used by every existing model of the same profile (or the activity stage named by the text, e.g. "new house"); otherwise no stage restriction.
+- **J-30**: NEW (7D-FINAL-1.0.2, for J): amavasya/purnima — the evaluator never derives tithi.is_amavasya / tithi.is_purnima; the port may set them from a 1..30 tithi number by the mapping in EVALUATION_SPEC (Muhurta Prakasha v.11 "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता", pinned). The numerals 15 / 30 themselves appear only in the Hindi tika and in the printed MP line "पर्वाणि १५।३०" (authorial or editorial not determinable) — flagged.
+- **J-31**: NEW (7D-FINAL-1.0.2, for J): Jyotirnibandha (quoting Jyotishprakasha) "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" names the three classes in order from Aries; its 12-sign mapping is read cyclically (Aries chara, Taurus sthira, Gemini dual, Cancer chara, …). The text does not spell out the repetition (the Vidyamadhaviya commentary does: "चतुरावृत्त्या"). Same mapping as the Vidyamadhaviya 3-cycle.
 - **J-4**: Muhurta Chintamani star classes (dhruva, mridu, chara, ugra, mishra, tikshna) are expanded only for Muhurta Chintamani ROOT records, from the frozen same-source binding star_class_bindings_pass4.json (MC 2.2-8). "kshipra" is not used by the formalizer (binding includes Abhijit, which is not a 27-nakshatra name in nakshatra.name). PASS4C: kept for MC root as same_text; class terms in other works now resolve only through build_scripts/definitions.py under J's PASS4C instruction (a) (same text first, then cited cross_source classical definition; modern never defines).
 - **J-5**: Leading authority attributions "X:", "X (quoted):", "Quoted X:" are stripped and the clause is attributed to the record source profile (as pass-3 did); any other prefix (stage/purpose such as "Enemy peace treaty:", "For that royal-service stage:") blocks auto-formalization.
 - **J-6**: Auto-formalized negative lists use FORBID; the record must contain no hedge/qualifier tokens (reading, Interp., ?, unless, except, middling, translation, time-of-day words, etc.) anywhere in its interpretation.
@@ -101,13 +112,24 @@
 | J-15 | ANSWERED (relayed by J, PASS7D): separate profiles | ANSWERED by J (relayed by J, PASS7D): AND CHHATHI_SHASHTHI_PUJA-006 and -010 only if they come from the same text (one profile); different sources stay in separate profiles and are never combined. Verified: -006 is the Brahmakarmasamuccaya procedure itself; -010 is a mediated quotation of the Samskararatnamala (witness_relationship=mediated_quotation, attributed_authority=Samskararatnamala) → diff |
 | J-16 | AGREED (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): kept as implemented | NEW (PASS7D, for J): decoding_kind=synonym_gloss is applied to every token decoded only through a gloss/synonym/ordinal, not only the three J named (also NS सूर्य/द्विदैवत्य/अम्बुप/अहि/अन्त्य, VVS सर्प/सुरसचिव/अन्त्य, NP dvidaivatya/antya/ahi). Tokens no cited table decodes (VVS पुरन्दर, कोणप, शिव, अम्बुजयोनि, सौम्य, श्वसनसख; NP sūrayā, indu) are NOT_STATED members; OCR-damaged VVS forms PASS7D di |
 | J-17 | AGREED (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): kept as implemented | NEW (PASS7D, for J): cross-source class resolution uses the classical definitions whose every token is decoded without a switch (no undecoded/unconfirmed/gloss-only token, no J-14 alignment) when at least one exists; definitions with undecoded tokens are silent on those members and are not counted as conflicting. If none is fully decoded, all usable definitions are used (conflicts → variants). 7D- |
-| J-18 | ANSWERED (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): 30° sign stated in the corpus (Martandavallabha, pinned) — split kept, behind include_cross_source_definitions | NEW (PASS7D, for J): the Vidyamadhaviya commentary split of dual signs ("तस्य पूर्वमर्धं स्थिरमन्यच्चरम्") is encoded with the half-sign boundary at 15° of the sign (exact 15/1), assuming the standard 30° sign, which the quote does not state; the point 15° itself is NOT_STATED (no endpoint convention in the text). Applied to lagna.sign via lagna.degree_in_sign; for other sign fields the dual-sign  |
+| J-18 | CONFIRMED as built (relayed by J, 2026-11-13 18:41 IST, spec 7D-FINAL-1.0.2): the 30-bhaga sign length and the dual-sign half-split sit behind include_cross_source_definitions, default ON. (Earlier: ANSWERED, relayed by J, 7D-FINAL-1.0.1 — 30° sign stated in the corpus, Martandavallabha, pinned.) | NEW (PASS7D, for J): the Vidyamadhaviya commentary split of dual signs ("तस्य पूर्वमर्धं स्थिरमन्यच्चरम्") is encoded with the half-sign boundary at 15° of the sign (exact 15/1), assuming the standard 30° sign, which the quote does not state; the point 15° itself is NOT_STATED (no endpoint convention in the text). Applied to lagna.sign via lagna.degree_in_sign; for other sign fields the dual-sign  |
 | J-19 | AGREED (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): kept as implemented | NEW (PASS7D, for J): GRIHA_PRAVESH_AFTER_TRAVEL-002 (moved to travel by PASS7D) and TRAVEL-019 state the same MC 11.80-81 exception in the same profile (P7D-N02). It is kept (ID and evidence) as NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02 and counted once, through TRAVEL-019 (the record already modelled as the P4-EDGE-021/022 guard). No precedence between them is asserted. 7D-FINAL-1.0.1: AGREED by J ( |
 | J-20 | AGREED (relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1): ALLOW kept (no "only" word in either quote) | NEW (PASS7D, for J): SURGERY_MEDICAL-001-P3C05 (KP p.162) and SURGERY_MEDICAL-005 (Raman p.167) now state that 4th/9th/14th are PRESCRIBED; encoded ALLOW tithi.ordinal ∈ {4,9,14} (J-1: prescribed → ALLOW, not REQUIRE). Previously SURGERY_MEDICAL-001-P3C05 resolved "Rikta" through cross-source definitions; the numbers are now in the record. 7D-FINAL-1.0.1: AGREED by J (relayed by J, 2026-11-13 18:2 |
+| J-21 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): one counting reading per profile per evaluation — all day-count records of a profile are read under A together or under B together (a single source is taken to count one way); readings are never mixed across records of one profile. |
+| J-22 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): ablatives and "after" phrases that name the event (जन्मतः, जननात्, शिशुजननात्, जननाशौच-, सूतके पुत्रजन्मनि, निर्गमात्, प्रवेशात्, જન્મ પછી, Samskara Kaustubha "तत्र प्रथमे नैमित्तिकश्राद्धादौ") are read as naming the event only; none says whether the event day is day 0 or day 1, so every listed record is dual-reading. |
+| J-23 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): Samskara Ganapati p.449 quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" (five days beginning with the birth, then the sixth midnight) — inclusive counting for that authority's own rule. It is not applied to the other authorities quoted on the same page (Viramitrodaya -039/-040, Markandeya -044, Narada -046). If J wants it applied to the whole host profile, - |
+| J-24 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): records that count days but are NOT_FORMALIZED (CRADLING-002, KARNAVEDHA-008, GRIHA_PRAVESH_AFTER_TRAVEL-026, NAMKARANA-016/-017 and others listed in SPEC §0.2g) are not formalized in this patch; the dual-reading model would apply to them unchanged if J asks for them to be formalized. |
+| J-25 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): TRAVEL-093 month and year parts (नवमे वर्षे मासे वा) keep caller-declared integer counts; their origin is equally unstated but they are not day counts and were not in scope. |
+| J-26 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): certificate classification — a dual-reading record is EXECUTABLE (both readings fully specified), so a profile whose only open item is the dual reading stays COMPLETE and returns VARIANT.COUNTING_ORIGIN_NOT_STATED with both outcomes; same semantics as an IN_SOURCE variant group in a COMPLETE profile (VARIANT_OUTCOMES_DIFFER). No new certificate status. |
+| J-27 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): sign-category table — the Piyushadhara states the movable signs (मेषकर्कतुलामकराः) and, by referring to the "मीनचाप…" verse, the dual signs (Pisces, Sagittarius, Gemini, Virgo), and says only "अन्यानि स्थिराणि द्विस्वभावानि च" for the rest; its fixed signs are NOT_STATED (not derived by subtraction). |
+| J-28 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): navamsha — the only text found that maps navamsha signs to a class is the Piyushadhara (other lines use the class words for navamshas without naming signs: MC "द्व्यङ्गे चरे तनुलवे", Piyushadhara "स्थिरद्विस्वभावनवांशा ग्राह्या न चरांशाः"): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (the movable lagnas are Aries, Cancer, Libra, Capricorn; by implication their  |
+| J-29 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): Raman (Muhurtha, modern) records keep the caller-declared lagna.category / navamsha.category: modern records do not resolve classical class terms (existing policy), so they are not wired to the table. |
+| J-30 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): amavasya/purnima — the evaluator never derives tithi.is_amavasya / tithi.is_purnima; the port may set them from a 1..30 tithi number by the mapping in EVALUATION_SPEC (Muhurta Prakasha v.11 "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता", pinned). The numerals 15 / 30 themselves appear only in the Hindi tika and in the printed MP line "पर्वाणि १५।३०" (authorial or |
+| J-31 | OPEN for J (7D-FINAL-1.0.2) | NEW (7D-FINAL-1.0.2, for J): Jyotirnibandha (quoting Jyotishprakasha) "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" names the three classes in order from Aries; its 12-sign mapping is read cyclically (Aries chara, Taurus sthira, Gemini dual, Cancer chara, …). The text does not spell out the repetition (the Vidyamadhaviya commentary does: "चतुरावृत्त्या"). Same mapping as the Vidyamadhaviya 3-cycle. |
 
 **Class-term resolution policy (J's PASS4C instruction (a))**: a class term in a record resolves only from a definition stated in a classical text of the frozen corpus — the record's own text (and its commentary layer) first; else, only when the record's own text states none, a cited cross_source classical definition tagged with citation and tradition. Conflicting cross_source definitions become selectable DEFINITION_VARIANT groups (no default). Modern sources never define; a record of a modern text type never gets terms resolved. A same-text definition that is illegible in the frozen scan blocks the fallback (NOT_STATED). No definition → NOT_STATED (unknown is never allow).
 
-Registry: `definitions.json` (91 definitions: OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS 5, READING_UNCERTAIN 2, USABLE 84; 31 witnesses, every quote re-read from the frozen files and sha256-pinned in validate.py).
+Registry: `definitions.json` (96 definitions: OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS 5, READING_UNCERTAIN 2, USABLE 89; 41 witnesses, every quote re-read from the frozen files and sha256-pinned in validate.py).
 
 Terms left undefined:
 
@@ -232,10 +254,206 @@ Records whose model reads birth.relative_day, custom.selected_relative_day, trav
 
 Month/year counts (pregnancy.month_ordinal, wife.pregnancy_months_elapsed, travel.months_since_previous_departure, travel.years_since_previous_departure) are also caller-declared (§0.3) and unchanged.
 
+### 0.2g 7D-FINAL-1.0.2 (J's decisions relayed by J, 2026-11-13 18:41 IST and 18:50 IST)
+
+Patch to spec 7D-FINAL-1.0.1. The 1.0.1 architecture is backed up in `../architecture_7dfinal_1.0.1_backup_20261113/` (BACKUP_MANIFEST.json; frozen trees referenced by manifest hash, not copied). §0.2f above is reproduced verbatim as released in 1.0.1; where 1.0.2 changes it (CRADLING hold, the caller-convention list), this section governs. Independent primary verification = 0.
+
+| item | J's decision (relayed by J) | implementation in 1.0.2 |
+|---|---|---|
+| J-18 | confirmed as built: sign length / dual-sign half-split behind include_cross_source_definitions, default ON (18:41 IST) | J_STATUS J-18 = CONFIRMED; no data change |
+| day-count origin | treat every day-count record the same way: search each record's own text for a stated origin; if stated, execute with it (cited, sha256-pinned); if stated but not clear on day 0 vs day 1, treat as not stated; otherwise evaluate under reading A (event day = day 1) and reading B (next day = day 1): same verdict → return it, different → VARIANT "counting origin not stated in text" with both outcomes and no default; never the caller's convention, never NON_EXECUTABLE (18:41 IST) | 17 records dual-reading (below); none states its origin; CRADLING hold lifted |
+| sign-to-category table | build a cited chara/sthira/dvisvabhava table for the 12 rashis from the corpus only; NOT_STATED where a source is silent; conflicts as definition variants; same_text / cross_source scopes; navamsha only if a text says so; wire caller-category records where allowed; keep the dual-sign split consistent (18:50 IST) | 4 source rows, 12 witnesses pinned; GRIHA_PRAVESH_NEW-022 wired (below) |
+| amavasya / purnima | say what the "do not silently infer Krishna ordinal15 → amavasya" note governs; cite texts equating amavasya / purnima with tithi 30 / 15; state the port input and the 1..30 mapping with citation or flag; fix the note wording (18:50 IST) | note governs formalization only; mapping with citation and flags (below); note reworded on VIVAH-011-C01 and TRAVEL-002 |
+
+#### Day-count inputs and readings
+
+- Caller inputs (type `civil_date`, "YYYY-MM-DD", proleptic Gregorian): `birth.civil_date`, `candidate.civil_date`, `travel.previous_departure_civil_date`, `travel.return_entry_civil_date`. A candidate date before its event date → INVALID_INPUT.INVALID_FACTS.
+- elapsed = date(candidate.civil_date) − date(event date), whole days, exact integers (`date.toordinal`). Derived ordinals (never caller inputs; a caller-supplied value is ignored): `birth.day_ordinal` (event birth, from `birth.civil_date`); `travel.day_ordinal_from_previous_departure` (event previous_departure, from `travel.previous_departure_civil_date`); `travel.day_ordinal_from_return_entry` (event return_entry, from `travel.return_entry_civil_date`).
+- Reading A: ordinal = elapsed + 1 (the event day is day 1). Reading B: ordinal = elapsed (the next day is day 1).
+- NOT_STATED_IN_TEXTS: no searched text states where a civil day begins (sunrise, midnight or other) for these counts. The caller declares both civil dates under one boundary of its choice; elapsed = date(candidate) - date(event) in whole days (proleptic Gregorian day numbers, exact integers). Night-time conditions (sixth night, first watch of the night) take the civil date the caller assigns to the candidate instant (flagged).
+- custom.selected_relative_day (CHHATHI-005/-018) stays a caller integer: the day number the family custom names, in the text's own count; it is compared with birth.day_ordinal under each reading.
+- Record level: equal outcomes under A and B → that outcome; different → outcome VARIANT (reason COUNTING_ORIGIN_NOT_STATED) with reading_outcomes {A, B}, default_reading null.
+- Profile level: one reading for all records of a profile (J-21). If the certified per-reading status sets differ → VARIANT.COUNTING_ORIGIN_NOT_STATED, label "counting origin not stated in text", origin_outcomes {A, B}, no default; otherwise the usual result. Uncertified profiles keep the existing rule (FORBIDDEN only if every combination under both readings is FORBIDDEN, else UNKNOWN.PROFILE_NOT_CERTIFIED).
+- Certificates: A dual-reading record is EXECUTABLE (both readings fully specified). A profile whose only open item is the dual reading keeps certificate COMPLETE and returns VARIANT.COUNTING_ORIGIN_NOT_STATED with both outcomes - the same semantics as a COMPLETE profile with an unresolved IN_SOURCE variant group (VARIANT.VARIANT_OUTCOMES_DIFFER, no default). No new certificate status (J-26).
+
+#### Per record: origin search and divergence
+
+"Event named" = the record's own text names the event it counts from but not whether that day is day 0 or day 1 (treated as not stated, per J). Diverging elapsed = the elapsed day counts at which reading A and reading B give different truth values for the day condition (exact; computed from the predicate and re-checked by validate.py).
+
+| record | event | origin in own text | event-naming phrase | pins (phrase sha256 / file) | readings can diverge | diverging elapsed |
+|---|---|---|---|---|---|---|
+| CHHATHI_SHASHTHI_PUJA-005 | birth | NOT_STATED → dual reading | शिशुजननात् | "शिशुजननात्षष्ठे सप्तमे वाह्नि" (`682789b505c5…`, pass2/brahmakarma_21.txt ×1) | yes | predicate.args[0]: [5, 7]; predicate.args[1]: wherever exactly one of elapsed+1, elapsed equals custom.selected_relative_day |
+| CHHATHI_SHASHTHI_PUJA-007 | birth | NOT_STATED → dual reading | — (no event in the clause) | record quote only (source not in frozen corpus) | yes | predicate: [5, 6] |
+| CHHATHI_SHASHTHI_PUJA-013 | birth | NOT_STATED → dual reading | जन्मतः | record quote only (source not in frozen corpus) | yes | predicate: [4, 5] |
+| CHHATHI_SHASHTHI_PUJA-015 | birth | NOT_STATED → dual reading | जन्मतः (same verse, MG 14.42) | record quote only (source not in frozen corpus) | yes | predicate: [5, 6] |
+| CHHATHI_SHASHTHI_PUJA-017 | birth | NOT_STATED → dual reading | જન્મ પછી | "sixth day after a child is born" (`cd71db3fc9d5…`, pass5/gujarat_chhathi_lead.html ×3) | yes | predicate: [5, 6] |
+| CHHATHI_SHASHTHI_PUJA-018 | birth | NOT_STATED → dual reading | शिशुजननात् | "शिशुजननात्षष्ठे सप्तमे वाह्नि" (`682789b505c5…`, pass2/brahmakarma_21.txt ×1) | yes | predicate.args[0]: [5, 7]; predicate.args[1]: wherever exactly one of elapsed+1, elapsed equals custom.selected_relative_day |
+| CHHATHI_SHASHTHI_PUJA-021 | birth | NOT_STATED → dual reading | — (no event in the clause) | "पञ्चमे षष्ठे च दिने षष्ठे एव वा" (`2491a4676067…`, pass5/scan_checks/transcriptions_pass5.txt ×1) | yes | predicate: [4, 6]; alternatives.FIVE_AND_SIX: [4, 6]; alternatives.SIX_ONLY: [5, 6] |
+| CHHATHI_SHASHTHI_PUJA-032 | birth | NOT_STATED → dual reading | जननाशौच | "जननाशौचमध्ये प्रथमपञ्चमषष्ठदशमदिनेषु" (`04e3ad891bf3…`, pass5/scan_checks/transcriptions_pass5.txt ×1) | yes | predicate.args[0]: [0, 1, 4, 6, 9, 10] |
+| CHHATHI_SHASHTHI_PUJA-039 | birth | NOT_STATED → dual reading | सूतके पुत्रजन्मनि | "प्रथमे दिवसे षष्ठे दशमे चैव सर्वदा । त्रिष्वाशौचं न कुर्वीत सूतके पुत्रजन्मनि" (`1f54b4b1ae45…`, pass6/scan_checks/transcriptions_pass6.txt ×1) | yes | predicate.args[0]: [0, 1, 5, 6, 9, 10] |
+| CHHATHI_SHASHTHI_PUJA-040 | birth | NOT_STATED → dual reading | — (no event in the clause) | "दद्यात्तु प्रथमे हेम षष्ठे वा सप्तमेऽपि वा" (`885e787a51bf…`, pass6/scan_checks/transcriptions_pass6.txt ×1) | yes | predicate.args[0].args[1]: [0, 1, 5, 7]; predicate.args[1].args[1]: [9, 10] |
+| CHHATHI_SHASHTHI_PUJA-044 | birth | NOT_STATED → dual reading | — (no event in the clause) | "रक्षणीया तथा षष्ठी निशा तत्र विशेषतः" (`99c2f390c5cd…`, pass6/scan_checks/transcriptions_pass6.txt ×1) | yes | predicate.args[0]: [5, 6] |
+| CHHATHI_SHASHTHI_PUJA-046 | birth | NOT_STATED → dual reading | जननात् | "जननात्सप्तमे वाऽह्नि मृत्युरायाति घातकः" (`ca3449bb07c5…`, pass6/scan_checks/transcriptions_pass6.txt ×1) | yes | predicate: [6, 7] |
+| CHHATHI_SHASHTHI_PUJA-049 | birth | NOT_STATED → dual reading | — (no event in the clause) | "पंचमादिदिने रात्रेः प्रथमयामे" (`a85fbc0aadbe…`, pass6/scan_checks/transcriptions_pass6.txt ×1); "तचप्रथमेनैमित्तिकश्राद्धादौ" (`525e6a4cd2dc…`, pass5/samskara_kaustubha_djvu.txt ×1) | yes | predicate.args[0]: [4] |
+| CHHATHI_SHASHTHI_PUJA-050 | birth | NOT_STATED → dual reading | — (no event in the clause) | "चकारात्पंचमाष्टमयोरपि" (`0c805401f088…`, pass6/scan_checks/transcriptions_pass6.txt ×1); "प्रथमेहनिषष्ठेवादशमेचैवसर्वदा" (`4277f9f9b95e…`, pass6/scan_checks/transcriptions_pass6.txt ×1) | yes | predicate: [0, 1, 4, 6, 7, 8, 9, 10] |
+| CRADLING-001-P3C01 | birth | NOT_STATED → dual reading | — (no event in the clause) | "दन्तार्कभूपधृतिदिङ्मितवासरे" (`e04b6269ca9b…`, pass6/typed/mc_raw.txt ×1) | yes | predicate: [9, 10, 11, 12, 15, 16, 17, 18, 31, 32] |
+| TRAVEL-093 | previous_departure | NOT_STATED → dual reading | निर्गमात् | "निर्गमान्नवमे वर्षे मासे वा दिवसेऽपि वा" (`a261e7f86078…`, pass5/vishvakarma_sanskrit_1_20.txt ×1); "नवम दिनमें" (`f766efe8b068…`, pass5/vishvakarma10_1_20.txt ×1) | yes | predicate.args[2]: [8, 9] |
+| TRAVEL-094 | return_entry | NOT_STATED → dual reading | प्रवेशात् | "नवमदिनं प्रवेशाद्यत्प्रयाण नवमी च नवमदिनम्" (`1136008a6da5…`, pass2/vasishtha1_djvu.txt ×1); "प्रवेश से नवमदिन प्रयाण नवमी" (`66bea3d4df34…`, pass2/vasishtha1_djvu.txt ×1) | yes | predicate: [8, 9] |
+
+Notes per record:
+
+- **CHHATHI_SHASHTHI_PUJA-007**: Modern webpage; quote "किसी विशेष मुहूर्त की आवश्यकता नहीं होती है।" states no day and no origin; the sixth day is the record interpretation.
+- **CHHATHI_SHASHTHI_PUJA-013**: Quote "जन्मतः पंचमे घस्रे" names the event ("from birth", one of J's example phrases) but not whether the birth day is day 0 or day 1 -> treated as NOT stated for that part.
+- **CHHATHI_SHASHTHI_PUJA-015**: "षष्ठेह्नि षष्ठिका पूज्या": day number only; the event is named in the same verse ("जन्मतः"), origin not stated.
+- **CHHATHI_SHASHTHI_PUJA-017**: Quote "જન્મ પછી છઠ્ઠીના દિવસે" ("after birth, on the day of the Chhathi") names the event; whether the birth day counts is not stated.
+- **CHHATHI_SHASHTHI_PUJA-021**: The full DjVu text of the same book was searched for जन्मदिनात्/जन्मदिवसात्/जननादारभ्य/प्रसवात्/जातादि: the hits are other rites or other quoted authorities (Rajamartanda birth-month rule "आरभ्य जन्मदिवसात्", Paraskara naming "प्रसवाद्दशम्यां रात्र्यामतीतायाम्", Nibandhasara "जातादिपञ्चके"), none in this record's clause.
+- **CHHATHI_SHASHTHI_PUJA-039**: Same printed page (Samskara Ganapati pdf 507 = printed 449) also quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" ("after the five [days] beginning with the birth, at the sixth midnight"), which reads as inclusive counting for Nibandhasara's own sixth-night rule; it is another quoted authority, and no record models that line, so it is not applied to this record (J-23).
+- **CHHATHI_SHASHTHI_PUJA-040**: Same printed page (Samskara Ganapati pdf 507 = printed 449) also quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" ("after the five [days] beginning with the birth, at the sixth midnight"), which reads as inclusive counting for Nibandhasara's own sixth-night rule; it is another quoted authority, and no record models that line, so it is not applied to this record (J-23).
+- **CHHATHI_SHASHTHI_PUJA-044**: Same printed page (Samskara Ganapati pdf 507 = printed 449) also quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" ("after the five [days] beginning with the birth, at the sixth midnight"), which reads as inclusive counting for Nibandhasara's own sixth-night rule; it is another quoted authority, and no record models that line, so it is not applied to this record (J-23).
+- **CHHATHI_SHASHTHI_PUJA-046**: Same printed page (Samskara Ganapati pdf 507 = printed 449) also quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" ("after the five [days] beginning with the birth, at the sixth midnight"), which reads as inclusive counting for Nibandhasara's own sixth-night rule; it is another quoted authority, and no record models that line, so it is not applied to this record (J-23).
+- **CHHATHI_SHASHTHI_PUJA-049**: Samskara Kaustubha glosses the first-day exemption "तत्र प्रथमे नैमित्तिकश्राद्धादौ" (the first day: for the occasional shraddha etc.); it does not state whether the birth day is day 1, so the origin stays NOT_STATED (J-22).
+- **CHHATHI_SHASHTHI_PUJA-050**: Samskara Kaustubha glosses the first-day exemption "तत्र प्रथमे नैमित्तिकश्राद्धादौ" (the first day: for the occasional shraddha etc.); it does not state whether the birth day is day 1, so the origin stays NOT_STATED (J-22).
+- **CRADLING-001-P3C01**: MC 5.15 and the Piyushadhara ("एतन्मितदिवसेषु") give day numbers only; the Prayogaparijata/Dharmasindhu line gives no origin in Sanskrit; the Marathi "जन्मदिवसापासून" is a modern translation; Kalaprakashika "after its birth" is another work in English and names the event only (1.0.1 search, repeated).
+- **TRAVEL-093**: Only the day part is a day count. The year and month parts stay caller-declared integers (travel.years_since_previous_departure, travel.months_since_previous_departure) — not changed in 1.0.2 (J-25).
+
+Stated-origin records: none. The code path (model.day_count.evaluation = SINGLE_READING with origin_convention STATED_EVENT_DAY_IS_DAY_1 / STATED_NEXT_DAY_IS_DAY_1) is implemented and covered by synthetic fixtures (category daycount_stated_origin).
+
+#### Other records that count days (checked; not included)
+
+| record | reason |
+|---|---|
+| BRIDE_ENTRY-003 | NOT_FORMALIZED (inclusive/exclusive sixteenth-day endpoint not repaired) |
+| BRIDE_ENTRY-012 | counts days from the wedding but the quote ("…daśame saptame dine") does not carry the 6th/8th days of the interpretation; NOT_FORMALIZED |
+| CHHATHI_SHASHTHI_PUJA-001 | counts days from birth (षष्ठाहे) but NON_RESOLVING_EVIDENCE (narrative/PASS7B tag); no model is attached |
+| CHHATHI_SHASHTHI_PUJA-002 | counts days (एकविंशतिवासरे) but NON_RESOLVING_EVIDENCE; no model |
+| CHHATHI_SHASHTHI_PUJA-004 | counts days (षष्ठाहे) but NON_RESOLVING_EVIDENCE; no model |
+| CHHATHI_SHASHTHI_PUJA-034 | narrative (Brahma Purana), NON_RESOLVING_EVIDENCE |
+| CHHATHI_SHASHTHI_PUJA-035 | narrative (Vishnu Purana), NON_RESOLVING_EVIDENCE |
+| CRADLING-002 | counts days from birth (Muhurta Ganapati 18/12/16/10/32) but NOT_FORMALIZED (FACTOR_KIND_NOT_ENUMERABLE); formalizing it is a new modelling step (J-24) |
+| GARBHADHANA-013 | counts menstrual days/nights from onset; NOT_FORMALIZED (night counting, menstrual epoch) |
+| GARBHADHANA-017 | as GARBHADHANA-013 |
+| GRIHA_PRAVESH_AFTER_TRAVEL-026 | same verse as TRAVEL-093 (निर्गमान्नवमे … दिवसे) but NOT_FORMALIZED in its profile (J-24) |
+| GRIHA_PRAVESH_AFTER_TRAVEL-088 | defines pravesha-navami (नवमदिनं निर्गमतः); the prohibited act (यात्रायाम्) is a journey, not an entry; NOT_FORMALIZED |
+| GRIHA_PRAVESH_NEW-105 | "निर्गमनादिकः" (departure etc.) leaves the event open; NOT_FORMALIZED |
+| JATAKARMA-010 | NOT_FORMALIZED; alternative to "at birth" (JATAKARMA-009), which is not a day count |
+| KARNAVEDHA-001-P3C01 | जन्माहात् … दिवसे names the event, but the record is NOT_FORMALIZED (unparsed month/year/weekday/star parts) |
+| KARNAVEDHA-008 | counts days from birth (12th/16th) but NOT_FORMALIZED; an alternative to the month option KARNAVEDHA-009 (not formalized) (J-24) |
+| NAMKARANA-001 | NOT_FORMALIZED (varna-category day lists; historical categories) |
+| NAMKARANA-006 | NOT_FORMALIZED (modern; "otherwise auspicious day") |
+| NAMKARANA-013 | NOT_FORMALIZED (procedure condition) |
+| NAMKARANA-014 | NOT_FORMALIZED (hedged second half) |
+| NAMKARANA-016 | eleventh day, event not stated in the record; NOT_FORMALIZED (variant group P3-C04) |
+| NAMKARANA-017 | tenth day, event not stated in the record; NOT_FORMALIZED (variant group P3-C04) |
+| NAMKARANA-018 | NOT_FORMALIZED (custom alternative) |
+| NAMKARANA-019 | end of sutaka, no day number |
+| NAMKARANA-026 | NOT_FORMALIZED; "dvādaśyām" may be a tithi |
+| NISHKRAMANA-001-P3C01 | NOT_FORMALIZED (fourth month or twelfth day) |
+| NISHKRAMANA-007 | जन्मतो द्वादशाहे वा names the event, but NOT_FORMALIZED (alternative to the fourth month) |
+| SAGAI_VAGDANA-047 | event-relative (death after vagdana) but no day count |
+| SIMANTONNAYANA-088 | previous day / next day (adjacent-day order, boolean ritual.nandimukha_on_previous_day); not a count from an event |
+| TRAVEL-052 | NOT_FORMALIZED (verbatim conflict, unresolved) |
+| VIVAH-186 | event-relative (death after vagdana) but no day count; period not stated |
+
+#### Sign-to-category table (definitions.json `sign_category_table`)
+
+| source | Ari | Tau | Gem | Can | Leo | Vir | Lib | Sco | Sag | Cap | Aqu | Pis |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Vidyamadhaviya 1.17 (root, Vidyamadhava; PASS7D page reading) | chara | sthira | dvisv. | chara | sthira | dvisv. | chara | sthira | dvisv. | chara | sthira | dvisv. |
+| Vidyamadhaviya 1.17, Muhurtadipika (commentary: dual signs split by half) | chara | sthira | split | chara | sthira | split | chara | sthira | split | chara | sthira | split |
+| Jyotirnibandha (quoting Jyotishprakasha) | chara | sthira | dvisv. | chara | sthira | dvisv. | chara | sthira | dvisv. | chara | sthira | dvisv. |
+| Muhurta Chintamani, Piyushadhara commentary | chara | NOT_STATED | dvisv. | chara | NOT_STATED | dvisv. | chara | NOT_STATED | dvisv. | chara | NOT_STATED | dvisv. |
+
+"split" = Muhurtadipika: first half of a dual sign sthira, second half chara (boundary degree 15/1; point 15 NOT_STATED; sign length cross_source behind include_cross_source_definitions, J-18).
+
+- Every source that states a sign agrees with the 3-cycle from Aries (chara, sthira, dvisvabhava); the only conflict is the Muhurtadipika half-split of the dual signs, kept as the existing definition variant (DEF-SIGN-*-VM-SPLIT; J-18).
+- W-PD-others "अन्यानि स्थिराणि द्विस्वभावानि च" (the rest are fixed and dual) — members of the fixed class not named in the Piyushadhara; NOT_STATED (J-27)
+- Dual-sign half-split: consistent: the split operates on the same dual signs (Gemini, Virgo, Sagittarius, Pisces) that every source lists as dual; its base members equal the 3-cycle chara/sthira members.
+- Navamsha: "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (Piyushadhara on MC 13): the movable lagnas are Aries, Cancer, Libra, Capricorn — by implication (उपलक्षण) their amshas too; Shripati quoted there: "मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः" → a navamsha whose sign is Aries/Cancer/Libra/Capricorn is a movable navamsha (J-28). Fixed and dual navamshas: NOT_STATED (no text maps navamsha signs to those classes). Scope: same_text for the Muhurta Chintamani family; cross_source (behind include_cross_source_definitions) for other works.
+- Scopes: each source's own records resolve same_text (Vidyamadhaviya, Jyotirnibandha) or same_tradition (Muhurta Chintamani root → Piyushadhara commentary); other works resolve cross_source behind include_cross_source_definitions, with the split as a definition variant (P4C-DEFVAR-*).
+
+Pinned quotes:
+
+- **W-JN-signclass** — Jyotirnibandha (Anandashram 85), lagna section v.26, quoting Jyotishprakasha: "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" (OCR "योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌"); line 4569; quote `॥ २५] योतिष्यकाशे-चरस्थिरद्विस्वभावा मेषाद्या रायः क्रमात्‌ । क्रूरकमेणि `; quote sha256 `831968c21b7c5a95a44f4bb36b503944809b8278430ff52b90614671f3168843`; file sha256 `0be9aedad4f3de2ae89dd9608dd347443a09d9e617d7f0f7f5f7bc91b5491aac`.
+- **W-PD-chara-lagna** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary on MC 13 (griha pravesha): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (OCR "मेषककतुरामकराः"); line 46184; quote `उपलक्षणल्वाद्ग्धतिथयोऽपि । चरलग्नानि मेषककतुरामकराः उपलक्षणत्वात्तदंशा अपि । `; quote sha256 `872fb4bc215e3e012d355e2fd39dfda7d16c67b48779b93dfa0711a9505614ce`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-chara-rashi-a** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — another passage: "चरराशयः मेषकर्कतुलामकराः" (OCR "मेषकर्फतुलामकरा"); line 24327; quote `दिने दिवसे तथा चरराशयः मेषकर्फतुलामकरास्तद्रहिते शभस्वामिके वृपमिथुनकल्याधतुर्मानाना- `; quote sha256 `0c596a43f8c27627c117d284bd527de63937f42922f6f308f629c89bf672fe21`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-chara-rashi-b** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — another passage: "चरराशिभिः मेषकर्कतुलामकर…"; line 44641; quote `कप्रत्ययः" 1 विगतं पञ्चक गरस्मिन्तेवंविषे च काले सत्ति 1 चरोनें चरराशिमिः मेषकर्कतुलामकर- `; quote sha256 `4a67dc5683e89a4b00f5f9b9cbef1345dff387c16f826058a0160f087f47619b`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-dual-ref** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — commentary: "'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः" (by "मीनचाप…" the dual signs are prohibited); line 44436; quote `अस्यायमाशयः 1 'मीनचाप' इत्यादिना द्विस्वभावराशयो निषिद्धाः रोको धान्यम्‌ `; quote sha256 `dc36ece01ce987c38bb226986c9c2fba9babaf3888baf22d6669fba14118542f`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-dual-verse** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — the verse referred to: "मीनचापमिथुनाङ्गनागते" (Pisces, Sagittarius, Gemini, Virgo); line 44211; quote `शोकजननाशमशनुते। मीनचापमिथुना ङ्गनागते कारयेत्तु गृहमेव भास्करे इति 1 ककसहिते `; quote sha256 `211ed4c5fb26ddf1fa1302731777de9dbf1809d10de770698a34b9d3917d264e`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-others** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — same passage, a few lines on: "अन्यानि स्थिराणि द्विस्वभावानि च" (the others are fixed and dual) — members of each not named; line 46203; quote `इति । अन्यानि स्थिराणि द्विस्वभावानि च । उक्तं च वसिष्ठेन-- पञ्चः ङ्गसंशृद्धदिने निशेश- `; quote sha256 `49816a60d4ee4ee87392e4c8928234427f31e2a9d3e2b1ed90ae096e1a7628f1`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-PD-shripati-amsha** — Muhurta Chintamani with Piyushadhara (Govinda) and Pitambara, archive.org djvu OCR (frozen pass2/piyushadhara_djvu.txt) — Shripati quoted on house entry: "मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः"; line 46195; quote ` नजनीयाः । मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः' इति । `; quote sha256 `c6fc11ebce04f2133a5f95c9fcc06539e9342158e6af9ebbefef2d61f8633ab0`; file sha256 `6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97`.
+- **W-VM-1.17** — Vidyamadhaviya 1.17 root (DLI 2015.325850); line 4035; quote `परे दिनवदखा दिधा अष उदेत्यथाजाद्रयो  /  /  / नृयोषिदभिधाश्चरस्थिरचरोभयाख्या : कमात्‌ ।॥१७ `; quote sha256 `87d5e6ce3086d63dfb5f4433bb8303faab05ddee35048caa4810a22d921cb770`; file sha256 `5d676302c7e7f1643fa4af24f7570536615efd63d46ae7b9a0f9af21bd29cd9c`.
+- **W-VM-1.17-comm** — Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary (same printed edition); line 4075; quote `त्सज्ञाः क्रमात्‌ षडावृस्या मवन्ति । विषमाः पुज्ञाः | समाः  / ° स््ीसेज्ञा" इवर्थः । तेषु पुराशयः क्रूराः । सीराशयः सोम्या-  / स्युः । अपरि च मेषराद्याल्लयस्रयः क्रमात्‌ चतुरावृत्या चरस्थिरो- `; quote sha256 `4784d61ff46e570ffe579222dca537410f4b585b315cbb8f57333cddfefd947a`; file sha256 `5d676302c7e7f1643fa4af24f7570536615efd63d46ae7b9a0f9af21bd29cd9c`.
+- **W-VM-1.17-comm-p7d** — Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription; line 54; quote `मेषादयस्सर्वे नरयोषित्संज्ञाः क्रमात् षडावृत्त्या भवन्ति । विषमाः पुंसंज्ञाः । समाः / अपि च मेषाद्यास्त्रयस्त्रयः क्रमात् चतुरावृत्त्या चरस्थिरो- / भयाख्या भवन्ति । तथाच वराहमिहिरः-- / अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय। / तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् । / तथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥ इति ।`; quote sha256 `a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a`; file sha256 `5587fad114d404ed0fd999742c33fb4622882cb3fd8f39941faab8c0cd841530`.
+- **W-VM-1.17-p7d** — Vidyamadhaviya 1.17 root, DLI 2015.325850 leaf 58 = printed 28 — PASS7D page transcription (reading "चरस्थिरचरोभयाख्याः" confirmed on the page); line 48; quote `धनुःप्रथमकर्कटौ वृषमृगौ च पृष्ठोदया- / स्त एव सयमा निशाबलभृतोऽथ मूर्धोदयाः। / परे दिनबला द्विधा झष उदेत्यथाजाद्द्वयो / नृयोषिदभिधाश्चरस्थिरचरोभयाख्याः क्रमात्।।१७`; quote sha256 `6e9a58b6068d5e6f4d314a888ee79ca75a301937eac029c58196030bc4281b9a`; file sha256 `5587fad114d404ed0fd999742c33fb4622882cb3fd8f39941faab8c0cd841530`.
+
+Wiring (records that needed a caller-supplied category):
+
+- **GRIHA_PRAVESH_NEW-022** — wired: 7D-FINAL-1.0.2: "चरे लग्ने चरांशस्थे" (Muhurta Ganapati 22.11) — movable lagna AND movable navamsha; the movable class of the lagna sign and of the navamsha sign is now read from the cited sign table (no MG definition: cross_source; navamsha application stated only in the Piyushadhara, cross_source). State now PARTIAL/DEFINITION_MEMBER_NOT_STATED (1.0.1: EXECUTABLE with caller categories).
+- **GRIHA_PRAVESH_NEW-003-P3C05** — not wired: MC 13.3-4 "Avoid movable lagna": NON_RESOLVING_EVIDENCE (no model executes); it would resolve same_tradition to DEF-SIGN-CHARA_SIGN-PD
+- **GRIHA_PRAVESH_NEW-007-C01** — not wired: Raman (modern_compilation): modern records do not resolve class terms; caller lagna.category kept (J-29)
+- **GRIHA_PRAVESH_NEW-007-C02** — not wired: as -007-C01 (J-29)
+- **GRIHA_PRAVESH_NEW-007-C03-P4C01** — not wired: as -007-C01 (J-29)
+
+Effect on records already using sign classes through the registry: MC-family records resolve "movable"/"dual" same_tradition from the Piyushadhara (no switch dependency); other works' cross-source variant keys now read `chara_sign=JN+PD+VM` / `sthira_sign=JN+VM` / `ubhaya` (same members as before, more cited sources). Count changes are in the table below.
+
+#### Amavasya / purnima: conclusion for J
+
+- The pass-3 note "do not silently infer … a Krishna ordinal15→amavasya mapping" (VIVAH-011-C01; similar TRAVEL-002) governs formalization only: a text that says "amavasya" is encoded as tithi.is_amavasya, not rewritten as Krishna ∧ tithi.ordinal 15, and a text that says "Krishna 15th" would be encoded as such, not as amavasya. It does not forbid the port from setting the booleans from n = 15 / n = 30; the note wording was corrected in 7D-FINAL-1.0.2.
+- The evaluator reads only these four caller fields. It never derives tithi.is_purnima / tithi.is_amavasya from tithi.ordinal (or the reverse) and never checks them against each other.
+- Port input: A panchang tithi number n (JSON integer 1..30, counted from Shukla pratipad) for the tithi in force at the candidate instant. The port converts it BEFORE evaluation; n itself is not an evaluator field.
+- Mapping: n 1..14 → paksha Shukla, tithi.ordinal n, is_purnima false, is_amavasya false; n 15 → paksha Shukla, tithi.ordinal 15, is_purnima true, is_amavasya false; n 16..29 → paksha Krishna, tithi.ordinal n - 15, is_purnima false, is_amavasya false; n 30 → paksha Krishna, tithi.ordinal 15, is_purnima false, is_amavasya true.
+- Basis: W-MP-tithi-10-11 (classical verse (OCR)): the fourteen tithis प्रतिपद् … चतुर्दशी, then "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता": purnima is the last (15th) tithi of the Shukla paksha, amā(vasya) the last (15th) of the Krishna paksha; W-MP-tithi-gloss (modern Hindi gloss (never supplies members; cited for the numerals only)): "शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है"; W-MP-parva (numerals printed in the Muhurta Prakasha line; authorial or editorial not determinable): "पर्वाणि १५।३०".
+- FLAG: the continuous 1..30 numbering (Krishna tithis 16..30, amavasya = 30) is stated only in the modern gloss and in numerals of uncertain status; the classical verse gives only "last of Shukla = purnima, last of Krishna = amavasya". The mapping is the panchang convention, consistent with that verse; flagged, not text-derived.
+- FLAG: when a tithi begins or ends (and whether the tithi at sunrise or at the instant governs) is NOT_STATED_IN_TEXTS; the caller declares the tithi in force at the candidate instant.
+- FLAG: purnimanta vs amanta month naming does not affect this mapping (n counts tithis within the paksha pair from Shukla pratipad).
+- Pins: W-MP-parva lines 3633-3634, quote sha256 `e49282d141d1669ac9fd44e777f5845e15c46d56b54107d64fa747fccff6812e`; W-MP-tithi-10-11 lines 1380-1387, quote sha256 `800461ee099b2fcec737c2a1235fc784f72e9360bca3fc54144727fd8934db64`; W-MP-tithi-gloss lines 1396-1397, quote sha256 `0f5989e7226de5323918c3f1c5cf1f4ec013b3e1c044a0fb72d103d7e349b616`.
+- Corrected note (VIVAH-011-C01): "Krishna 11–14, or amavasya. The text names amavasya, so the formalization reads tithi.is_amavasya and does not rewrite it as Krishna ∧ tithi.ordinal 15; the evaluator never derives tithi.is_amavasya from tithi.ordinal. This is a formalization rule only: the port may set tithi.is_amavasya from a 1..30 panchang tithi number (n = 30) by EVALUATION_SPEC tithi_input (Muhurta Prakasha vv.10-11, pinned; the numeral 30 is from the modern gloss — flagged). When a tithi begins or ends (phase boundary) is NOT_STATED_IN_TEXTS. [wording corrected in 7D-FINAL-1.0.2]"
+
+#### Counts (7D-FINAL-1.0.1 → 1.0.2)
+
+| quantity | value |
+|---|---|
+| records | 1886 |
+| deciding | 1368 |
+| profiles | 441 |
+| edges | 52 |
+| edges_exec | 16 |
+| groups | 92 → 93 (+1) |
+| deciding EXECUTABLE | 280 |
+| deciding PARTIAL | 33 → 34 (+1) |
+| deciding NON_EXECUTABLE | 117 → 116 (-1) |
+| deciding NOT_FORMALIZED | 938 |
+| certificate COMPLETE | 40 |
+| certificate PARTIAL | 97 → 98 (+1) |
+| certificate UNRESOLVED | 210 → 209 (-1) |
+| COMPLETE, default (modern off) | 35 |
+
+Checks and fixtures: see PASS4_ARCHITECTURE_CHANGELOG.md (7D-FINAL-1.0.2) and TEST_REPORT.md.
+
+#### Judgment calls opened in 1.0.2 (awaiting J)
+
+- **J-21** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): one counting reading per profile per evaluation — all day-count records of a profile are read under A together or under B together (a single source is taken to count one way); readings are never mixed across records of one profile.
+- **J-22** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): ablatives and "after" phrases that name the event (जन्मतः, जननात्, शिशुजननात्, जननाशौच-, सूतके पुत्रजन्मनि, निर्गमात्, प्रवेशात्, જન્મ પછી, Samskara Kaustubha "तत्र प्रथमे नैमित्तिकश्राद्धादौ") are read as naming the event only; none says whether the event day is day 0 or day 1, so every listed record is dual-reading.
+- **J-23** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): Samskara Ganapati p.449 quotes Nibandhasara "जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्" (five days beginning with the birth, then the sixth midnight) — inclusive counting for that authority's own rule. It is not applied to the other authorities quoted on the same page (Viramitrodaya -039/-040, Markandeya -044, Narada -046). If J wants it applied to the whole host profile, -039/-040/-044/-046 become stated-origin (reading A).
+- **J-24** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): records that count days but are NOT_FORMALIZED (CRADLING-002, KARNAVEDHA-008, GRIHA_PRAVESH_AFTER_TRAVEL-026, NAMKARANA-016/-017 and others listed in SPEC §0.2g) are not formalized in this patch; the dual-reading model would apply to them unchanged if J asks for them to be formalized.
+- **J-25** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): TRAVEL-093 month and year parts (नवमे वर्षे मासे वा) keep caller-declared integer counts; their origin is equally unstated but they are not day counts and were not in scope.
+- **J-26** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): certificate classification — a dual-reading record is EXECUTABLE (both readings fully specified), so a profile whose only open item is the dual reading stays COMPLETE and returns VARIANT.COUNTING_ORIGIN_NOT_STATED with both outcomes; same semantics as an IN_SOURCE variant group in a COMPLETE profile (VARIANT_OUTCOMES_DIFFER). No new certificate status.
+- **J-27** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): sign-category table — the Piyushadhara states the movable signs (मेषकर्कतुलामकराः) and, by referring to the "मीनचाप…" verse, the dual signs (Pisces, Sagittarius, Gemini, Virgo), and says only "अन्यानि स्थिराणि द्विस्वभावानि च" for the rest; its fixed signs are NOT_STATED (not derived by subtraction).
+- **J-28** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): navamsha — the only text found that maps navamsha signs to a class is the Piyushadhara (other lines use the class words for navamshas without naming signs: MC "द्व्यङ्गे चरे तनुलवे", Piyushadhara "स्थिरद्विस्वभावनवांशा ग्राह्या न चरांशाः"): "चरलग्नानि मेषकर्कतुलामकराः उपलक्षणत्वात्तदंशा अपि" (the movable lagnas are Aries, Cancer, Libra, Capricorn; by implication their amshas too), plus Shripati quoted there ("मेषः कुलीरो मकरस्तुला च त्याज्याः प्रवेशे हि तथा तदंशाः"). Read as: a navamsha whose sign is Aries/Cancer/Libra/Capricorn is a movable navamsha. It is stated for the movable class only; fixed/dual navamshas stay NOT_STATED. Same-text for the MC family; for other works cross_source behind include_cross_source_definitions.
+- **J-29** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): Raman (Muhurtha, modern) records keep the caller-declared lagna.category / navamsha.category: modern records do not resolve classical class terms (existing policy), so they are not wired to the table.
+- **J-30** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): amavasya/purnima — the evaluator never derives tithi.is_amavasya / tithi.is_purnima; the port may set them from a 1..30 tithi number by the mapping in EVALUATION_SPEC (Muhurta Prakasha v.11 "पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता", pinned). The numerals 15 / 30 themselves appear only in the Hindi tika and in the printed MP line "पर्वाणि १५।३०" (authorial or editorial not determinable) — flagged.
+- **J-31** [OPEN for J (7D-FINAL-1.0.2)]: NEW (7D-FINAL-1.0.2, for J): Jyotirnibandha (quoting Jyotishprakasha) "चरस्थिरद्विस्वभावा मेषाद्या राशयः क्रमात्" names the three classes in order from Aries; its 12-sign mapping is read cyclically (Aries chara, Taurus sthira, Gemini dual, Cancer chara, …). The text does not spell out the repetition (the Vidyamadhaviya commentary does: "चतुरावृत्त्या"). Same mapping as the Vidyamadhaviya 3-cycle.
+
+- **J-18** [CONFIRMED as built (relayed by J, 2026-11-13 18:41 IST, spec 7D-FINAL-1.0.2): the 30-bhaga sign length and the dual-sign half-split sit behind include_cross_source_definitions, default ON. (Earlier: ANSWERED, relayed by J, 7D-FINAL-1.0.1 — 30° sign stated in the corpus, Martandavallabha, pinned.)]
+
+#### Box restore during this release
+
+The box was restored during the release (~18:50 IST). Every architecture file and both backups were re-verified by sha256 after the restore. The 34 Python bytecode caches listed in frozen_pass7/FROZEN_MANIFEST.json (`__pycache__/*.pyc` of frozen research scripts; derived files, not research inputs) were not restored and are not recreated (they would not be byte-identical). validate.py checks every other manifest entry strictly (`frozen_inputs_unchanged_vs_FROZEN_MANIFEST`) and reports the absent cache entries by path in `frozen_pass7_bytecode_caches_lost_in_box_restore_20261113`.
+
 ### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)
 
 - Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.
-- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts. 7D-FINAL-1.0.1: CRADLING-001-P3C01 is held at UNKNOWN until a corpus text states its origin; the other day-count records are listed in §0.2f and unchanged.
+- Day counts from an event (7D-FINAL-1.0.2): the caller gives civil dates (event and candidate); no text states the counting origin, so every day-count record is evaluated under reading A (event day = day 1) and reading B (next day = day 1), VARIANT with both outcomes when they differ (§0.2g). The day boundary is not stated by the texts: the caller assigns civil dates under one boundary of its choice. Month ordinals (pregnancy.month_ordinal) and month/year counts since departure stay caller-declared integers; their counting convention (month system) is not stated by the texts.
 - Natal-star, circumstance and performer facts are caller-declared booleans/enums.
 - Class terms (rikta, dhruva, kshipra, parva, movable/fixed/male lagna…) are executable only through `definitions.json` (§0.2d): same text first, else tagged cross_source classical definition, conflicts as variants; benefics, puṇya and other undefined terms stay NOT_STATED; "Purvas"/"Uttaras" read literally as the three nakshatras each.
 
@@ -282,18 +500,18 @@ Certification overlay: an uncertified profile (PARTIAL/UNRESOLVED) returns FORBI
 | active role NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D | 16 |
 | active role SUBTYPE_UNBOUND_EVIDENCE | 3 |
 | gating execution EXECUTABLE | 280 |
-| gating execution NON_EXECUTABLE | 117 |
+| gating execution NON_EXECUTABLE | 116 |
 | gating execution NOT_FORMALIZED | 938 |
-| gating execution PARTIAL | 33 |
+| gating execution PARTIAL | 34 |
 | profiles COMPLETE | 40 |
 | profiles NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 5 |
 | profiles NO_GATING_CONDITION | 36 |
 | profiles NO_RESOLVING_EVIDENCE | 53 |
-| profiles PARTIAL | 97 |
-| profiles UNRESOLVED | 210 |
+| profiles PARTIAL | 98 |
+| profiles UNRESOLVED | 209 |
 | profiles total | 441 |
 | precedence edges (incl. legacy EX-RAMAN) | 52; executable 16; executable cancellation/restriction 6 |
-| variant groups | 92 (IN_SOURCE 22, CROSS_SOURCE 61) |
+| variant groups | 93 (IN_SOURCE 22, CROSS_SOURCE 61) |
 
 ## 3. Full universal PSEUDOCODE and algorithm contract
 
@@ -445,7 +663,7 @@ FUNCTION variant_dimensions(profile, config)
   IF statuses differ: profile VARIANT / VARIANT_OUTCOMES_DIFFER
 ```
 
-Default for all 92 groups: ALL_UNRESOLVED. Joint option EDGE:P7-EDGE-001 in P7-C09 enables all members with the in-source edge applied.
+Default for all 93 groups: ALL_UNRESOLVED. Joint option EDGE:P7-EDGE-001 in P7-C09 enables all members with the in-source edge applied.
 
 ### 3.6 Profile certification, activity aggregation and candidate comparison
 
@@ -474,29 +692,30 @@ Every terminal path has a unique (status, reason) pair; each is reached by at le
 | T12 | CANCELLED | PROHIBITION_CANCELLED_IN_SOURCE |
 | T13 | NOT_STATED | ALL_APPLICABLE_RULES_SILENT |
 | T14 | VARIANT | VARIANT_OUTCOMES_DIFFER |
-| T15 | UNKNOWN | PROFILE_NOT_CERTIFIED |
-| T16 | FORBIDDEN | FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE |
-| T17 | NOT_STATED | PROFILE_HAS_NO_GATING_CONDITION |
-| T18 | NOT_STATED | PROFILE_EXCLUDED_BY_FLAG |
-| T19 | NOT_STATED | PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED |
-| T20 | NOT_STATED | PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF |
-| T21 | UNKNOWN | ACTIVITY_NO_CERTIFIED_PROFILE |
-| T22 | NOT_STATED | ACTIVITY_VOTING_PROFILES_SILENT |
-| T23 | UNKNOWN | ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE |
-| T24 | VARIANT | ACTIVITY_PROFILES_DISAGREE |
-| T25 | FORBIDDEN | ACTIVITY_VOTING_PROFILES_AGREE |
-| T26 | NONE | NO_CANDIDATES |
-| T27 | NONE | NO_ELIGIBLE_CANDIDATE |
-| T28 | SELECTED | BEST_ELIGIBLE_CANDIDATE |
-| T29 | STATED | FACTOR_STATED_IN_SOURCE |
-| T30 | NOT_STATED_IN_TEXTS | FACTOR_SILENT_IN_TEXTS |
-| T31 | modern_factor_out_of_scope | MODERN_FACTOR_NOT_TEXT_TIED |
-| T32 | TEXT_TIED_RETAINED | MODERN_FACTOR_TEXT_TIED_RETAIN |
-| T33 | UNKNOWN | UNREGISTERED_FACTOR |
-| T34 | NOT_ACTIVE | EXCLUDED_BY_RULE_ARCHITECT |
-| T35 | NOT_ACTIVE | SOURCE_BUNDLE_PROVENANCE |
-| T36 | RESOLVED | SUBTYPE_ACTIVITY_FILE |
-| T37 | RESOLVED | SUBTYPE_SHARES_ACTIVITY_FILE_NAMING_VARIANT |
+| T15 | VARIANT | COUNTING_ORIGIN_NOT_STATED |
+| T16 | UNKNOWN | PROFILE_NOT_CERTIFIED |
+| T17 | FORBIDDEN | FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE |
+| T18 | NOT_STATED | PROFILE_HAS_NO_GATING_CONDITION |
+| T19 | NOT_STATED | PROFILE_EXCLUDED_BY_FLAG |
+| T20 | NOT_STATED | PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED |
+| T21 | NOT_STATED | PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF |
+| T22 | UNKNOWN | ACTIVITY_NO_CERTIFIED_PROFILE |
+| T23 | NOT_STATED | ACTIVITY_VOTING_PROFILES_SILENT |
+| T24 | UNKNOWN | ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE |
+| T25 | VARIANT | ACTIVITY_PROFILES_DISAGREE |
+| T26 | FORBIDDEN | ACTIVITY_VOTING_PROFILES_AGREE |
+| T27 | NONE | NO_CANDIDATES |
+| T28 | NONE | NO_ELIGIBLE_CANDIDATE |
+| T29 | SELECTED | BEST_ELIGIBLE_CANDIDATE |
+| T30 | STATED | FACTOR_STATED_IN_SOURCE |
+| T31 | NOT_STATED_IN_TEXTS | FACTOR_SILENT_IN_TEXTS |
+| T32 | modern_factor_out_of_scope | MODERN_FACTOR_NOT_TEXT_TIED |
+| T33 | TEXT_TIED_RETAINED | MODERN_FACTOR_TEXT_TIED_RETAIN |
+| T34 | UNKNOWN | UNREGISTERED_FACTOR |
+| T35 | NOT_ACTIVE | EXCLUDED_BY_RULE_ARCHITECT |
+| T36 | NOT_ACTIVE | SOURCE_BUNDLE_PROVENANCE |
+| T37 | RESOLVED | SUBTYPE_ACTIVITY_FILE |
+| T38 | RESOLVED | SUBTYPE_SHARES_ACTIVITY_FILE_NAMING_VARIANT |
 | — | NOT_STATED | ACTIVITY_NO_GATING_TEXT (reachable after PASS7B:  have no deciding gating record) |
 | — | INVALID_INPUT | VARIANT_COMBINATION_LIMIT (unreachable: max 4 ≤ 4096; checked) |
 
@@ -517,7 +736,7 @@ See CRITERIA_AUDIT.md / criteria_audit.json (all 15 listed verbatim with evidenc
 
 ## 7. EXTRACT GAPS / source-work next steps
 
-- 938 gating records NOT_FORMALIZED, 117 NON_EXECUTABLE, 33 PARTIAL (see PRIORITY_BLOCKERS.*).
+- 938 gating records NOT_FORMALIZED, 116 NON_EXECUTABLE, 34 PARTIAL (see PRIORITY_BLOCKERS.*).
 - 34 same-source edges not executable (guard/winner/target not formalized).
 - Class-term definitions (rikta, dhruva, male stars, benefics, movable lagna) missing from the stating sources; tables not extracted; cross-references unresolved; ritu–month mapping not stated.
 - Independent primary verification: 0 in this run.

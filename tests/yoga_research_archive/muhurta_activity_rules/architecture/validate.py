@@ -6,6 +6,7 @@ Writes validation_report.json, TEST_REPORT.md, example_output.json. Reads only f
 directory and frozen_pass7/ (never modifies them). Exact arithmetic only: ints and Fraction; floats rejected.
 """
 import json, itertools, hashlib, itertools, collections, re, sys
+from datetime import date
 from fractions import Fraction
 from pathlib import Path
 
@@ -25,6 +26,10 @@ PROFILES = {p['id']: p for p in load('profiles.json')['profiles']}
 EDGES = load('precedence.json')['edges']
 GROUPS = {g['id']: g for g in load('variants.json')['groups']}
 CONFIG = load('config.json'); FIELDS = load('input_fields.json')['fields']
+DERIVED = load('input_fields.json')['derived_fields']   # 7D-FINAL-1.0.2: day ordinals computed from two civil dates, never caller inputs
+FIELDS_SYN = dict(FIELDS, **{k: {'type': 'integer', 'minimum': 1} for k in DERIVED})  # fixture synthesis only (ordinal >= 1 is valid under both readings)
+READINGS = ('A', 'B'); ORIGIN_LABEL = 'counting origin not stated in text'
+STATED_READING = {'STATED_EVENT_DAY_IS_DAY_1': 'A', 'STATED_NEXT_DAY_IS_DAY_1': 'B'}
 COVERAGE = load('coverage.json'); SPEC = load('evaluation_spec.json'); SCHEMA = load('schema.json')
 ACTIVITIES = sorted({r['activity_id'] for r in CORPUS['records']})
 PROFILES_OF = collections.defaultdict(list)
@@ -67,8 +72,33 @@ def validate_facts(facts):
         elif t == 'string_set':
             bad = (not isinstance(v, list) or len(set(map(str, v))) != len(v) or any(not isinstance(x, str) or not x for x in v)
                    or ('enum' in spec and any(x not in spec['enum'] for x in v)))
+        elif t == 'civil_date':
+            bad = parse_civil_date(v) is None
         if bad: errs.append('MALFORMED_FIELD:' + k)
+    for k, d in sorted(DERIVED.items()):   # 7D-FINAL-1.0.2: a candidate date before the event date is invalid
+        e_, c_ = parse_civil_date(facts.get(d['event_date_field'])), parse_civil_date(facts.get(d['candidate_date_field']))
+        if e_ is not None and c_ is not None and c_ < e_: errs.append('CANDIDATE_BEFORE_EVENT:' + d['event_date_field'])
     return errs
+
+CIVIL_RE = re.compile(r'^[0-9]{4}-[0-9]{2}-[0-9]{2}$')
+def parse_civil_date(v):
+    """'YYYY-MM-DD' (proleptic Gregorian, a real calendar date) -> datetime.date; anything else -> None."""
+    if not isinstance(v, str) or not CIVIL_RE.match(v): return None
+    try: return date(int(v[0:4]), int(v[5:7]), int(v[8:10]))
+    except ValueError: return None
+def elapsed_days(facts, d):
+    e_, c_ = parse_civil_date(facts.get(d['event_date_field'])), parse_civil_date(facts.get(d['candidate_date_field']))
+    return None if e_ is None or c_ is None else c_.toordinal() - e_.toordinal()   # exact integer day count
+def derive(facts, reading):
+    """Strip caller-supplied derived keys; under a reading, add each derived ordinal: A = elapsed + 1 (event day = day 1), B = elapsed (next day = day 1)."""
+    out = {k: v for k, v in facts.items() if k not in DERIVED}
+    if reading is None: return out
+    for k, d in DERIVED.items():
+        e = elapsed_days(facts, d)
+        if e is not None: out[k] = e + 1 if reading == 'A' else e
+    return out
+def is_dual(rid):
+    m = REC[rid]['model']; return bool(m and m.get('day_count') and m['day_count']['evaluation'] == 'DUAL_READING')
 
 def validate_config(cfg):
     errs = []
@@ -156,8 +186,17 @@ def fields_in(n, acc=None):
     return acc
 
 # ------------------------------------------------------------------ rule evaluation (criterion 3: named booleans)
-def evaluate_rule(rid, facts, alternative=None, flags=None):
+def evaluate_rule(rid, facts, alternative=None, flags=None, reading=None):
     rec = REC[rid]; m = rec['model']; flags = CONFIG['optional_flags'] if flags is None else flags
+    if is_dual(rid):   # 7D-FINAL-1.0.2: counting origin not stated -> both readings; agree -> that outcome; differ -> VARIANT, no default
+        if reading is None:
+            ra, rb = evaluate_rule(rid, facts, alternative, flags, 'A'), evaluate_rule(rid, facts, alternative, flags, 'B')
+            if ra['outcome'] == rb['outcome']: return dict(ra, reading=None, readings_agree=True, reading_outcomes={'A': ra['outcome'], 'B': rb['outcome']})
+            return dict(ra, outcome='VARIANT', reason='COUNTING_ORIGIN_NOT_STATED', variant_label=ORIGIN_LABEL, reading=None, readings_agree=False, reading_outcomes={'A': ra['outcome'], 'B': rb['outcome']}, default_reading=None,
+                        missing_fields=sorted(set(ra['missing_fields']) | set(rb['missing_fields'])))
+    dc0 = m.get('day_count')
+    if dc0 and dc0['evaluation'] == 'SINGLE_READING': reading = STATED_READING[dc0['origin_convention']]   # origin stated in the record's own text
+    facts = derive(facts, reading if dc0 else None)
     pred = specialize(m['alternatives'][alternative] if alternative else m['predicate'], flags)
     app_value = True if m['applicability'] is None else ev(m['applicability'], facts)
     pred_value = ev(pred, facts)
@@ -165,6 +204,8 @@ def evaluate_rule(rid, facts, alternative=None, flags=None):
     is_app_unknown = app_value is None
     is_true, is_false = pred_value is True, pred_value is False
     missing = sorted(x for x in fields_in(pred) | fields_in(m['applicability']) if facts.get(x) is None)
+    if m.get('day_count') and m['day_count']['ordinal_field'] in missing:   # report the caller fields, not the derived ordinal
+        dc = m['day_count']; missing = sorted((set(missing) - {dc['ordinal_field']}) | {dc['event_date_field'], dc['candidate_date_field']})
     eff = m['effect']
     if is_not_applicable: out = 'NOT_APPLICABLE'
     elif is_app_unknown: out = 'MISSING_FACT'
@@ -176,7 +217,7 @@ def evaluate_rule(rid, facts, alternative=None, flags=None):
     elif eff == 'QUALIFIED': out = 'QUALIFIED_MATCHED' if is_true else 'QUALIFIED_NOT_MATCHED'
     else: raise ValueError(eff)
     return {'record_id': rid, 'effect': eff, 'outcome': out, 'alternative': alternative, 'missing_fields': missing if out in ('MISSING_FACT', 'GUARD_UNKNOWN') else [],
-            'citation': rec['raw']['citation'], 'grade': m.get('grade')}
+            'citation': rec['raw']['citation'], 'grade': m.get('grade'), 'reading': reading if dc0 else None}
 
 # ------------------------------------------------------------------ selection (criterion 7)
 def variant_dimensions(prof, cfg):
@@ -214,7 +255,7 @@ def select_profiles(activity, cfg):
     return sorted(PROFILES_OF[activity]) if sel == ALL_PROFILES else [sel]
 
 # ------------------------------------------------------------------ evaluation of one profile under one variant combination
-def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
+def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option, reading=None):
     flags = cfg['optional_flags']
     edges_on = flags['apply_in_source_edges'] and cfg['evaluation_mode'] == 'WITH_CANCELLATIONS'
     perms_on = flags['enable_profile_local_permissions']
@@ -225,7 +266,7 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
         if rec_role_state(rid, flags)[1] != 'EXECUTABLE': continue
         if rid in skip: outs[rid] = {'record_id': rid, 'outcome': 'DISABLED', 'effect': rec['model']['effect']}; continue
         if rec['model']['effect'] in ('ALLOW', 'RECOMMEND') and not perms_on: outs[rid] = {'record_id': rid, 'outcome': 'SKIPPED_BY_FLAG', 'effect': rec['model']['effect']}; continue
-        outs[rid] = evaluate_rule(rid, facts, alts.get(rid), flags)
+        outs[rid] = evaluate_rule(rid, facts, alts.get(rid), flags, reading)
     applied_edges = []
     for e in EDGES:
         rt = e['runtime']
@@ -237,7 +278,7 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
             cancel_true = guard_state == 'GUARD_TRUE'; cancel_unknown = guard_state == 'GUARD_UNKNOWN'
         else:  # RESTRICT: targets cancelled only if guard TRUE and exception record matched
             if rt.get('guard_source_record') in skip: continue  # caller selected an option that disables the record whose conditions form this guard
-            gv = ev(specialize(rt['guard'], flags), facts)
+            gv = ev(specialize(rt['guard'], flags), derive(facts, reading))
             if rt.get('exception_record'):
                 x = outs.get(rt['exception_record'])
                 exc_ok = x is not None and x['outcome'] == 'ALLOW_MATCHED'
@@ -283,22 +324,25 @@ def evaluate_profile(pid, facts, cfg):
     if cert == 'NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF':  # PASS7D: include_adjacent_verse_tags=false and only adjacent-verse evidence remained
         return result('NOT_STATED', 'PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF', **base)
     dims, sel_disabled = variant_dimensions(prof, cfg)
+    dual = [r for r in gating_ids(prof, flags) if rec_role_state(r, flags)[1] == 'EXECUTABLE' and is_dual(r)]
+    if dual: dims = dims + [('DAY_COUNT_ORIGIN', 'ORIGIN', None, list(READINGS))]   # one reading for every record of the profile (J-21)
     n = 1
     for d in dims: n *= len(d[3])
     if n > MAX_VARIANT_COMBINATIONS: return result('INVALID_INPUT', 'VARIANT_COMBINATION_LIMIT', valid=False, **base)
     combos = []
     for choice in itertools.product(*[d[3] for d in dims]):
-        disabled, alts, label, edge_opt = set(sel_disabled), {}, {}, None
+        disabled, alts, label, edge_opt, reading = set(sel_disabled), {}, {}, None, None
         for d, opt in zip(dims, choice):
             gid, kind, rel, _ = d; label[gid] = opt
             if kind == 'ALT': alts[next(iter(rel[opt]))] = opt
             elif kind == 'COND': pass
+            elif kind == 'ORIGIN': reading = opt
             else: disabled |= set().union(*rel.values()) - rel[opt]
         for d, opt in zip(dims, choice):  # conditional-scope readings resolved after every other label is fixed
             if d[1] == 'COND':
                 dep = label.get(d[2]['depends_on_group'])
                 if dep is None or dep not in d[2]['applies_when'][opt]: disabled.add(d[2]['record'])
-        combos.append((label, evaluate_combination(prof, facts, cfg, disabled, alts, edge_opt)))
+        combos.append((label, evaluate_combination(prof, facts, cfg, disabled, alts, edge_opt, reading)))
     statuses = sorted({c[1]['status'] for c in combos})
     first = combos[0][1]
     detail = dict(base, variant_outcomes=[{'selection': l, 'status': c['status'], 'reason': c['reason'], 'rejected': c['rejected'], 'applied_edges': c['applied_edges']} for l, c in combos] if len(combos) > 1 else [],
@@ -309,6 +353,13 @@ def evaluate_profile(pid, facts, cfg):
     if not certified:
         if all_forbidden: return result('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE', rejected=first['rejected'], **detail)
         return result('UNKNOWN', 'PROFILE_NOT_CERTIFIED', value=statuses, **detail)
+    if dual:
+        by_r = {R: sorted({c['status'] for l, c in combos if l['DAY_COUNT_ORIGIN'] == R}) for R in READINGS}
+        if by_r['A'] != by_r['B']:   # certified profile; the readings disagree -> VARIANT with both outcomes, no default (J-26)
+            def _one(R):
+                cs = [c for l, c in combos if l['DAY_COUNT_ORIGIN'] == R]; st = by_r[R]
+                return {'status': st[0] if len(st) == 1 else 'VARIANT', 'reason': (sorted({c['reason'] for c in cs})[0] if len({c['reason'] for c in cs}) == 1 else cs[0]['reason']) if len(st) == 1 else 'VARIANT_OUTCOMES_DIFFER', 'statuses': st}
+            return result('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', value=statuses, variant_label=ORIGIN_LABEL, origin_outcomes={R: _one(R) for R in READINGS}, default_reading=None, dual_reading_record_ids=dual, **detail)
     if len(statuses) > 1: return result('VARIANT', 'VARIANT_OUTCOMES_DIFFER', value=statuses, **detail)
     reasons = sorted({c[1]['reason'] for c in combos})
     return result(first['status'], reasons[0] if len(reasons) == 1 else first['reason'], rejected=first['rejected'], **detail)
@@ -326,7 +377,8 @@ def evaluate_activity(activity, facts, cfg=None):
     has_gating_text = any(gating_ids(PROFILES[p], cfg['optional_flags']) for p in pids)
     S = sorted({r['status'] for r in voters} - {'NOT_STATED'})
     rejected = [dict(x, profile_id=r['profile_id']) for r in voters for x in r['rejected_candidates']]
-    common = {'profiles': prs, 'voting_profile_ids': [r['profile_id'] for r in voters], 'activity_id': activity}
+    common = {'profiles': prs, 'voting_profile_ids': [r['profile_id'] for r in voters], 'activity_id': activity,
+              'counting_origin_variant_profile_ids': [r['profile_id'] for r in voters if r['reason'] == 'COUNTING_ORIGIN_NOT_STATED']}
     if not has_gating_text: return result('NOT_STATED', 'ACTIVITY_NO_GATING_TEXT', **common)
     if not voters: return result('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE', **common)
     if not S: return result('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT', **common)
@@ -386,7 +438,12 @@ def structural_checks():
     # drift against frozen manifest
     man = json.loads((FROZEN / 'FROZEN_MANIFEST.json').read_text())
     drift = [x['path'] for x in man['files'] if not (FROZEN / x['path']).exists() or sha(FROZEN / x['path']) != x['sha256']]
-    check('frozen_inputs_unchanged_vs_FROZEN_MANIFEST', not drift, {'files': len(man['files']), 'drifted': drift[:20], 'manifest_sha256': sha(FROZEN / 'FROZEN_MANIFEST.json')})
+    # 7D-FINAL-1.0.2: the box restore of 2026-11-13 (~18:50 IST) did not restore Python bytecode caches under frozen_pass7; they cannot be recreated byte-identically.
+    # Every other manifest entry is still checked strictly; the lost cache entries are reported by name in a separate check (absent files only, never a hash change).
+    lost_pyc = sorted(x for x in drift if '/__pycache__/' in '/' + x and x.endswith('.pyc') and not (FROZEN / x).exists())
+    strict = [x for x in drift if x not in lost_pyc]
+    check('frozen_inputs_unchanged_vs_FROZEN_MANIFEST', not strict, {'files': len(man['files']), 'checked_strictly': len(man['files']) - len(lost_pyc), 'drifted': strict[:20], 'manifest_sha256': sha(FROZEN / 'FROZEN_MANIFEST.json')})
+    check('frozen_pass7_bytecode_caches_lost_in_box_restore_20261113', len(lost_pyc) in (0, 34), {'missing_pyc_entries': len(lost_pyc), 'paths': lost_pyc, 'note': 'derived bytecode caches of frozen research scripts; not research inputs; absent since the box restore (2026-11-13 ~18:50 IST); not recreated (would not be byte-identical)'})
     # floats nowhere in models/fields
     def no_float(o):
         if isinstance(o, float): return False
@@ -394,7 +451,7 @@ def structural_checks():
         if isinstance(o, list): return all(no_float(v) for v in o)
         return True
     check('no_floats_in_models_edges_fields', no_float([r['model'] for r in REC.values()]) and no_float(EDGES) and no_float(FIELDS))
-    unreg = sorted({f for r in REC.values() if r['model'] for f in fields_in(r['model']['predicate']) | fields_in(r['model']['applicability'])} - set(FIELDS))
+    unreg = sorted({f for r in REC.values() if r['model'] for f in fields_in(r['model']['predicate']) | fields_in(r['model']['applicability'])} - set(FIELDS) - set(DERIVED))
     check('every_model_field_registered', not unreg, unreg)
     ops = set()
     def walk(n):
@@ -462,7 +519,7 @@ def count_checks():
 
 # ------------------------------------------------------------------ fixture synthesis
 def other_value(field, values):
-    spec = FIELDS[field]; t = spec['type']
+    spec = FIELDS_SYN[field]; t = spec['type']
     if t == 'boolean': return (not values[0]) if len(values) == 1 else None
     if t == 'integer':
         lo = spec.get('minimum', -SAFE_INT); hi = spec.get('maximum', SAFE_INT)
@@ -483,7 +540,7 @@ def synth(n, want):
         o = other_value(n['field'], n['values']); return [] if o is None else [{n['field']: o}]
     if op == 'CONTAINS': return [{n['field']: [n['value']] if want else []}]
     if op == 'GE':
-        t = n['threshold']; lo = FIELDS[n['field']].get('minimum', -SAFE_INT)
+        t = n['threshold']; lo = FIELDS_SYN[n['field']].get('minimum', -SAFE_INT)
         return [{n['field']: t}] if want else ([{n['field']: t - 1}] if t - 1 >= lo else [])
     if op == 'GT': return [{n['field']: n['threshold'] + 1}] if want else [{n['field']: n['threshold']}]
     if op == 'EQ_FIELDS': return [{n['left']: 6, n['right']: 6}] if want else [{n['left']: 6, n['right']: 7}]
@@ -526,7 +583,7 @@ def fx(name, category, got, expect_status, expect_reason=None):
     return got
 
 def field_domain(field):
-    spec = FIELDS[field]; t = spec['type']
+    spec = FIELDS_SYN[field]; t = spec['type']
     if 'enum' in spec: return list(spec['enum'])
     if t == 'boolean': return [True, False]
     if t == 'integer':
@@ -549,6 +606,19 @@ def exhaustive_fail_search(pred, app, cap=200000):
         if (app is None or ev(app, f) is True) and ev(pred, f) is False: return ('FOUND', f)
     return ('NONE_EXISTS', size)
 
+BASE_DATE = date(2026, 1, 1)
+def iso(d): return '%04d-%02d-%02d' % (d.year, d.month, d.day)
+def from_ordinal(n, reading): return date.fromordinal(BASE_DATE.toordinal() + (n - 1 if reading == 'A' else n))
+def to_dates(f, rid, reading):
+    """7D-FINAL-1.0.2: synthesized facts carry the derived ordinal; give the caller fields instead (event date BASE_DATE, candidate date with that ordinal under the reading)."""
+    dc = REC[rid]['model']['day_count']; out = dict(f)
+    if dc['ordinal_field'] in out:
+        o = out.pop(dc['ordinal_field']); out[dc['event_date_field']] = iso(BASE_DATE); out[dc['candidate_date_field']] = iso(from_ordinal(o, reading))
+    return out
+def run_rule(rid, f, alt, flags):
+    """[(name suffix, result)]: one evaluation, or one per reading for a dual-reading record."""
+    if not is_dual(rid): return [('', evaluate_rule(rid, f, alt, flags))]
+    return [(':reading=' + R, evaluate_rule(rid, to_dates(f, rid, R), alt, flags, R)) for R in READINGS]
 def gen_for_spec(rid, tag, flags, m, alts, stats, bnodes):
     for alt, pred in alts.items():
         for want in (True, False):
@@ -560,17 +630,17 @@ def gen_for_spec(rid, tag, flags, m, alts, stats, bnodes):
                 else:
                     fx('rule:%s%s:%s:no_failing_fixture_exists' % (rid, tag, alt), 'unsynthesizable_fail_documented', {'status': res}, 'NONE_EXISTS'); stats['unsynthesizable_fail_documented'] += 1; continue
             if f is None: stats['unsynthesizable_' + ('pass' if want else 'fail')] += 1; continue
-            fx('rule:%s%s:%s:%s' % (rid, tag, alt, want), 'generated_rule_' + ('pass' if want else 'fail'), evaluate_rule(rid, f, alt, flags), EXPECT[(m['effect'], want)]); stats['generated'] += 1
+            for sx, res_ in run_rule(rid, f, alt, flags): fx('rule:%s%s:%s:%s%s' % (rid, tag, alt, want, sx), 'generated_rule_' + ('pass' if want else 'fail'), res_, EXPECT[(m['effect'], want)]); stats['generated'] += 1
         fapp = first_valid(pred, m['applicability'], True)
         if fapp is not None:
             pf = fields_in(pred) - fields_in(m['applicability'])
             miss = {k: v for k, v in fapp.items() if k not in pf}
             if pf and ev(pred, miss) is None:
-                fx('rule:%s%s:%s:missing' % (rid, tag, alt), 'generated_rule_missing', evaluate_rule(rid, miss, alt, flags), 'GUARD_UNKNOWN' if m['effect'] == 'CANCEL_GUARD' else 'MISSING_FACT'); stats['generated'] += 1
+                for sx, res_ in run_rule(rid, miss, alt, flags): fx('rule:%s%s:%s:missing%s' % (rid, tag, alt, sx), 'generated_rule_missing', res_, 'GUARD_UNKNOWN' if m['effect'] == 'CANCEL_GUARD' else 'MISSING_FACT'); stats['generated'] += 1
         if m['applicability'] is not None:
             na = first_valid(m['applicability'], None, False)
             if na is not None:
-                fx('rule:%s%s:%s:not_applicable' % (rid, tag, alt), 'generated_rule_not_applicable', evaluate_rule(rid, na, alt, flags), 'NOT_APPLICABLE'); stats['generated'] += 1
+                for sx, res_ in run_rule(rid, na, alt, flags): fx('rule:%s%s:%s:not_applicable%s' % (rid, tag, alt, sx), 'generated_rule_not_applicable', res_, 'NOT_APPLICABLE'); stats['generated'] += 1
     ex = lambda q: {'numerator': str(q.numerator), 'denominator': str(q.denominator)}
     for b in bnodes(m['predicate']):
         if b['op'] == 'CMP':  # PASS7D exact-rational boundary (Vidyamadhaviya dual-sign half): at, just below, just above
@@ -620,43 +690,55 @@ def P(act, work, ed='single', layer='root'): return '%s::%s::%s::%s' % (act, wor
 def outcome_of(res, rid):
     return next((o['outcome'] for o in (res.get('rule_outcomes') or []) if o['record_id'] == rid), None)
 
+def BE(e):
+    """7D-FINAL-1.0.2 fixtures: birth on BASE_DATE, candidate e days later (reading A ordinal e+1, reading B ordinal e)."""
+    return {'birth.civil_date': iso(BASE_DATE), 'candidate.civil_date': iso(date.fromordinal(BASE_DATE.toordinal() + e))}
+def TE(e): return {'travel.return_entry_civil_date': iso(BASE_DATE), 'candidate.civil_date': iso(date.fromordinal(BASE_DATE.toordinal() + e))}
+def TD(e): return {'travel.previous_departure_civil_date': iso(BASE_DATE), 'candidate.civil_date': iso(date.fromordinal(BASE_DATE.toordinal() + e))}
+def OO(res):
+    """(status, reason, reading A status, reading B status) of a profile result; reading statuses None when the readings agree."""
+    oo = res.get('origin_outcomes') or {}
+    return {'status': (res['status'], res['reason'], (oo.get('A') or {}).get('status'), (oo.get('B') or {}).get('status'))}
 def hand_fixtures():
     E = evaluate_profile; A = evaluate_activity
     MODON = {'include_modern_and_documentary_profiles': True}; CFG_MOD = cfg_with(flags=MODON)
     # ---------- CHHATHI ----------
     bv = P('chhathi_shashthi_puja', 'Brahmavaivartapurana')
-    fx('chhathi BV records tagged narrative by PASS7B -> profile has no gating', 'pass7b', E(bv, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
+    fx('chhathi BV records tagged narrative by PASS7B -> profile has no gating', 'pass7b', E(bv, {'scope.stage': 'neonatal_shashthi', **BE(5)}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
     fx('CHHATHI-003 tagged narrative_attestation_not_rule (PASS7B answers.3), non-deciding', 'pass7b', {'status': (REC['CHHATHI_SHASHTHI_PUJA-003']['pair_support_effective'], REC['CHHATHI_SHASHTHI_PUJA-003']['role'])}, ('narrative_attestation_not_rule', 'NON_RESOLVING_EVIDENCE'))
-    fx('chhathi day0 invalid', 'zero', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
-    fx('chhathi day -1 invalid', 'negative', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': -1}), 'INVALID_INPUT', 'INVALID_FACTS')
-    fx('chhathi day 6.0 float invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6.0}), 'INVALID_INPUT', 'INVALID_FACTS')
-    fx('chhathi day True invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': True}), 'INVALID_INPUT', 'INVALID_FACTS')
-    fx('chhathi day beyond safe int invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': SAFE_INT + 1}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi candidate date = birth date valid (elapsed 0)', 'zero', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-01-01', 'candidate.civil_date': '2026-01-01'})['status'] != 'INVALID_INPUT' and {'status': 'VALID'} or {'status': 'INVALID_INPUT'}, 'VALID')
+    fx('chhathi candidate one day before birth invalid', 'negative', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-01-02', 'candidate.civil_date': '2026-01-01'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi civil date as float invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-01-01', 'candidate.civil_date': 6.0}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi civil date True invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': True, 'candidate.civil_date': '2026-01-06'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi civil date 2026-02-30 (no such date) invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-02-25', 'candidate.civil_date': '2026-02-30'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi civil date 2026-1-06 (not YYYY-MM-DD) invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-01-01', 'candidate.civil_date': '2026-1-06'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('chhathi civil date as integer 20260106 invalid', 'malformed', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.civil_date': '2026-01-01', 'candidate.civil_date': 20260106}), 'INVALID_INPUT', 'INVALID_FACTS')
     sg = P('chhathi_shashthi_puja', 'Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)')
-    f5 = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 5, 'time.named_segments': ['purvaratra']}
-    fx('chhathi SG day5 alternatives unresolved -> VARIANT', 'variant', E(sg, f5, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
-    fx('chhathi SG day5 select FIVE_AND_SIX', 'variant_selection', E(sg, f5, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX'})), 'ALLOWED')
+    f5 = {'scope.stage': 'neonatal_shashthi', **BE(4), 'time.named_segments': ['purvaratra']}
+    fx('chhathi SG elapsed 4 (A day 5 / B day 4): A alternatives unresolved VARIANT, B FORBIDDEN -> VARIANT counting origin', 'variant', OO(E(sg, f5, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'VARIANT', 'FORBIDDEN'))
+    fx('chhathi SG elapsed 4 select FIVE_AND_SIX: A ALLOWED, B FORBIDDEN -> VARIANT counting origin', 'variant_selection', OO(E(sg, f5, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX'}))), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'ALLOWED', 'FORBIDDEN'))
     fx('chhathi SG day5 select SIX_ONLY', 'variant_selection', E(sg, f5, cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     fx('chhathi cross-source P5-C09 select CHHATHI-001 disables SG-021 (caller choice)', 'variant_selection', {'status': 'CHHATHI_SHASHTHI_PUJA-021' in E(sg, f5, cfg_with(select={'P5-C09': 'CHHATHI_SHASHTHI_PUJA-001'}))['disabled_by_selection']}, True)
-    fx('chhathi activity day6 sources disagree on time window -> activity VARIANT', 'variant', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['pradosha']}), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
-    s6 = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'time.named_segments': []}
+    fx('chhathi activity day6 sources disagree on time window -> activity VARIANT', 'variant', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(5), 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['pradosha']}), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
+    s6 = {'scope.stage': 'neonatal_shashthi', **BE(5), 'time.named_segments': []}
     J7 = 'P4C-ALT-CHHATHI-022-SCOPE'
     fx('chhathi SG day6 empty segment set: purvaratra scope NOT_STATED (J-7 rejected) -> VARIANT', 'empty_set', E(sg, s6, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
     fx('J-7 revert: FIVE_AND_SIX selected, no scope reading -> VARIANT (no default reading)', 'pass4c_j7', E(sg, s6, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX'})), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
     fx('J-7 reading (i) governs only SIX_ONLY + FIVE_AND_SIX -> ALLOWED (022 not applied)', 'pass4c_j7', E(sg, s6, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX', J7: 'GOVERNS_SIX_ONLY_OPTION'})), 'ALLOWED')
     fx('J-7 reading (ii) governs both + FIVE_AND_SIX -> FORBIDDEN (022 unmet)', 'pass4c_j7', E(sg, s6, cfg_with(select={'P7A-ALT-CHHATHI-021': 'FIVE_AND_SIX', J7: 'GOVERNS_BOTH_OPTIONS'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     fx('J-7 reading (i) + SIX_ONLY, no purvaratra -> FORBIDDEN', 'pass4c_j7', E(sg, s6, cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY', J7: 'GOVERNS_SIX_ONLY_OPTION'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
-    fx('J-7 reading (i) + SIX_ONLY + purvaratra -> ALLOWED', 'pass4c_j7', E(sg, dict(s6, **{'time.named_segments': ['purvaratra']}), cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY', J7: 'GOVERNS_SIX_ONLY_OPTION'})), 'ALLOWED')
+    fx('J-7 reading (i) + SIX_ONLY + purvaratra: A (day 6) ALLOWED, B (day 5) FORBIDDEN', 'pass4c_j7', OO(E(sg, dict(s6, **{'time.named_segments': ['purvaratra']}), cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY', J7: 'GOVERNS_SIX_ONLY_OPTION'}))), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'ALLOWED', 'FORBIDDEN'))
     fx('J-7 SIX_ONLY under both readings, no purvaratra -> FORBIDDEN', 'pass4c_j7', E(sg, s6, cfg_with(select={'P7A-ALT-CHHATHI-021': 'SIX_ONLY'})), 'FORBIDDEN', 'REQUIREMENT_UNMET')
-    fx('J-7 segments missing: reading (i)+FIVE_AND_SIX ALLOWED vs others UNKNOWN -> VARIANT', 'missing', E(sg, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}, CONFIG), 'VARIANT', 'VARIANT_OUTCOMES_DIFFER')
+    fx('J-7 segments missing, elapsed 5: per reading the J-7/alternative combinations differ (VARIANT under A and under B) and the two readings\' status sets differ -> VARIANT counting origin', 'missing', OO(E(sg, {'scope.stage': 'neonatal_shashthi', **BE(5)}, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'VARIANT', 'VARIANT'))
     fx('J-7 scope group default ALL_UNRESOLVED (no default reading)', 'pass4c_j7', {'status': (GROUPS[J7]['default'], CONFIG['tradition_selection'][J7])}, ('ALL_UNRESOLVED', 'ALL_UNRESOLVED'))
     fx('J-7 scope group malformed selection -> INVALID_CONFIG', 'malformed', A('chhathi_shashthi_puja', s6, cfg_with(select={J7: 'GOVERNS_NOTHING'})), 'INVALID_INPUT', 'INVALID_CONFIG')
     sk = P('chhathi_shashthi_puja', 'Samskara Kaustubha (Anantadeva)')
-    fx('chhathi SK day5 first watch (GE closed endpoint)', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 5, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'ALLOWED')
+    fx('chhathi SK elapsed 4 first watch: A day 5 (GE 5 closed) ALLOWED, B day 4 FORBIDDEN', 'endpoint', OO(E(sk, {'scope.stage': 'neonatal_shashthi', **BE(4), 'time.named_segments': ['first_watch_of_night']}, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'ALLOWED', 'FORBIDDEN'))
+    fx('chhathi SK elapsed 5 first watch: day 6 (A) / day 5 (B) both >= 5 -> ALLOWED (readings agree)', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', **BE(5), 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'ALLOWED')
     fx('chhathi SK day missing -> UNKNOWN', 'missing', E(sk, {'scope.stage': 'neonatal_shashthi', 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'UNKNOWN', 'MISSING_FACT')
-    fx('chhathi SK day4 barely fail', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 4, 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('chhathi SK elapsed 3: day 4 (A) / day 3 (B) both below 5 -> FORBIDDEN (readings agree)', 'endpoint', E(sk, {'scope.stage': 'neonatal_shashthi', **BE(3), 'time.named_segments': ['first_watch_of_night']}, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     bks = P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya')
-    fb = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night']}
+    fb = {'scope.stage': 'neonatal_shashthi', **BE(5), 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night']}
     fx('BKS window group dropped (PASS7B answers.2b)', 'pass7b', {'status': 'P7A-ALT-CHHATHI-BKS-WINDOW' in GROUPS}, False)
     fx('CHHATHI-006/-010 retained, unranked, no shared group', 'pass7b', {'status': ('P7A-ALT-CHHATHI-BKS-WINDOW' in REC['CHHATHI_SHASHTHI_PUJA-006']['variant_group_ids'] + REC['CHHATHI_SHASHTHI_PUJA-010']['variant_group_ids'], REC['CHHATHI_SHASHTHI_PUJA-006']['active'], REC['CHHATHI_SHASHTHI_PUJA-010']['active'])}, (False, True, True))
     fx('CHHATHI-006/-010 direct_activity (frozen 7D value, mirrored in tag file) -> both deciding', 'pass7c', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['role'], REC['CHHATHI_SHASHTHI_PUJA-010']['role'], REC['CHHATHI_SHASHTHI_PUJA-006']['pair_support_origin'])}, ('GATING_CONDITION', 'GATING_CONDITION', 'FROZEN_PASS7D_CORPUS_MIRRORED_IN_TAG_FILE'))
@@ -665,7 +747,7 @@ def hand_fixtures():
     bkq = P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala')
     fx('J-15 verified: CHHATHI-006 and -010 are different sources (own text vs mediated quotation)', 'pass7d:j15', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006'].get('source_witness_relationship'), REC['CHHATHI_SHASHTHI_PUJA-010'].get('source_witness_relationship'), REC['CHHATHI_SHASHTHI_PUJA-010'].get('attributed_authority'))}, (None, 'mediated_quotation', 'Samskararatnamala'))
     fx('J-15: -006 and -010 in separate profiles', 'pass7d:j15', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['profile_id'] == bks, REC['CHHATHI_SHASHTHI_PUJA-010']['profile_id'] == bkq, 'CHHATHI_SHASHTHI_PUJA-010' in PROFILES[bks]['gating_record_ids'])}, (True, True, False))
-    fx('J-15: chhathi BKS first yama only -> ALLOWED (pradosha REQUIRE of the quotation not combined)', 'pass7d:j15', E(bks, fb, CONFIG), 'ALLOWED')
+    fx('J-15: chhathi BKS first yama only, elapsed 5, custom day 6: A (day 6) ALLOWED (pradosha REQUIRE of the quotation not combined), B (day 5) FORBIDDEN', 'pass7d:j15', OO(E(bks, fb, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'ALLOWED', 'FORBIDDEN'))
     fx('J-15: chhathi BKS pradosha only -> FORBIDDEN (own first-yama REQUIRE unmet)', 'pass7d:j15', E(bks, dict(fb, **{'time.named_segments': ['pradosha']}), CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     fx('J-15: chhathi BKS-quoting-Samskararatnamala first yama only -> FORBIDDEN (pradosha REQUIRE unmet)', 'pass7d:j15', E(bkq, fb, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
     fx('J-15: chhathi BKS-quoting-Samskararatnamala pradosha -> ALLOWED', 'pass7d:j15', E(bkq, dict(fb, **{'time.named_segments': ['pradosha']}), CONFIG), 'ALLOWED')
@@ -806,10 +888,12 @@ def hand_fixtures():
     fx('travel Raman remainder 9 invalid', 'endpoint', A('travel', dict(fr, **{'panchaka.remainder': 9})), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('travel Raman exemption never crosses into MG', 'precedence_within_source', E(mg, dict(ft, **{'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': True}), CONFIG), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
     vt = P('travel', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
-    fx('travel VS 9th day after return', 'priority:travel', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
-    fx('travel VS day 8 barely silent', 'endpoint', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 8, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
-    fx('travel VS day 0 valid', 'zero', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 0, 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
-    fx('travel disable TRAVEL-094 via config', 'flag', E(vt, {'scope.stage': 'departure', 'travel.days_since_return_entry': 9, 'nakshatra.is_natal': False}, cfg_with(disabled_rule_ids=['TRAVEL-094'])), 'NOT_STATED', 'NO_APPLICABLE_RULE')
+    fx('travel VS elapsed 9 after entry: A day 10 silent, B day 9 FORBIDDEN -> VARIANT counting origin', 'priority:travel', OO(E(vt, {'scope.stage': 'departure', **TE(9), 'nakshatra.is_natal': False}, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'NOT_STATED', 'FORBIDDEN'))
+    fx('travel VS elapsed 8: A day 9 FORBIDDEN, B day 8 silent -> VARIANT counting origin', 'endpoint', OO(E(vt, {'scope.stage': 'departure', **TE(8), 'nakshatra.is_natal': False}, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'FORBIDDEN', 'NOT_STATED'))
+    fx('travel VS elapsed 7: day 8 (A) / day 7 (B) both silent (readings agree)', 'endpoint', E(vt, {'scope.stage': 'departure', **TE(7), 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel VS elapsed 10: day 11 (A) / day 10 (B) both silent (readings agree)', 'endpoint', E(vt, {'scope.stage': 'departure', **TE(10), 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel VS day 0 valid', 'zero', E(vt, {'scope.stage': 'departure', **TE(0), 'nakshatra.is_natal': False}, CONFIG), 'NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT')
+    fx('travel disable TRAVEL-094 via config', 'flag', E(vt, {'scope.stage': 'departure', **TE(9), 'nakshatra.is_natal': False}, cfg_with(disabled_rule_ids=['TRAVEL-094'])), 'NOT_STATED', 'NO_APPLICABLE_RULE')
     ny = P('travel', 'Narada Samhita (Jyotisha)')
     fx('travel Narada Revati', 'priority:travel', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, CONFIG), 'ALLOWED')
     fx('travel Narada permissions off', 'flag', E(ny, {'scope.stage': 'departure', 'nakshatra.name': 'Revati'}, cfg_with(flags={'enable_profile_local_permissions': False})), 'NOT_STATED', 'NO_APPLICABLE_RULE')
@@ -827,8 +911,10 @@ def hand_fixtures():
     fx('vacuous profile', 'terminal', E(next(p for p in sorted(PROFILES) if PROFILES[p]['certificate'] == 'NO_GATING_CONDITION'), {}, CONFIG), 'NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION')
     cgv = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')}, flags=MODON)
     cdk = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Drik')}, flags=MODON)
-    fx('activity single voter agrees (Vishwakosh, switch on)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, cgv), 'FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE')
-    fx('activity voters silent (Drik, switch on)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, cdk), 'NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT')
+    fx('activity single voter agrees (Vishwakosh, switch on; elapsed 7 = day 8 (A) / day 7 (B), both FORBIDDEN)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(7)}, cgv), 'FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE')
+    fx('activity voters silent (Drik, switch on; elapsed 7, both readings silent)', 'terminal', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(7)}, cdk), 'NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT')
+    r_ = A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(6)}, cgv)
+    fx('activity: single voter VARIANT counting origin (Vishwakosh, elapsed 6: A day 7 FORBIDDEN, B day 6 ALLOWED) -> activity VARIANT, origin profile listed', 'daycount_activity', {'status': (r_['status'], r_.get('counting_origin_variant_profile_ids'))}, ('VARIANT', [P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')]))
     fx('activity missing fact in voter (Drik, switch on)', 'missing', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi'}, cdk), 'UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE')
     fv = {'scope.stage': 'marriage', 'nakshatra.name': 'Pushya', 'abhijit.active': False, 'ayana': 'Uttarayana', 'nakshatra.is_natal': False, 'circumstance.death_in_either_family_after_vagdana': False, 'girl.is_praudha': False, 'circumstance.famine_realm_collapse_or_parental_danger': False}
     fx('activity vivah sources disagree', 'terminal', A('vivah', fv), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
@@ -842,9 +928,12 @@ def hand_fixtures():
     fx('SYNTHETIC certified copy of Apastamba vivah: VIVAH-101 qualified', 'synthetic_terminal', q, 'QUALIFIED', 'QUALIFIED_MATCHED')
     fx('compare empty candidates', 'empty_set', compare_candidates('vivah', []), 'NONE', 'NO_CANDIDATES')
     sel = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')}, flags=MODON)
-    c = compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}, {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6}], sel)
-    fx('compare picks day 6', 'candidate', c, 'SELECTED', 'BEST_ELIGIBLE_CANDIDATE'); fx('compare picks index 1, rejects index 0', 'candidate', {'status': (c['computed_value'], [r['candidate_index'] for r in c['rejected_candidates']])}, (1, [0]))
-    fx('compare none eligible', 'candidate', compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 7}], sel), 'NONE', 'NO_ELIGIBLE_CANDIDATE')
+    c = compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', **BE(6)}, {'scope.stage': 'neonatal_shashthi', **BE(5)}], sel)
+    fx('compare Vishwakosh elapsed 6 / 5: each candidate VARIANT counting origin -> none eligible (no default reading)', 'candidate', {'status': (c['status'], [(r['candidate_index'], r['status']) for r in c['rejected_candidates']])}, ('NONE', [(0, 'VARIANT'), (1, 'VARIANT')]))
+    sbr = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala')})
+    c = compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', 'time.named_segments': []}, {'scope.stage': 'neonatal_shashthi', 'time.named_segments': ['pradosha']}], sbr)
+    fx('compare picks the pradosha candidate (Samskararatnamala quotation)', 'candidate', c, 'SELECTED', 'BEST_ELIGIBLE_CANDIDATE'); fx('compare picks index 1, rejects index 0', 'candidate', {'status': (c['computed_value'], [r['candidate_index'] for r in c['rejected_candidates']])}, (1, [0]))
+    fx('compare none eligible', 'candidate', compare_candidates('chhathi_shashthi_puja', [{'scope.stage': 'neonatal_shashthi', **BE(6)}], sel), 'NONE', 'NO_ELIGIBLE_CANDIDATE')
     fx('record excluded', 'exclusion', record_status(next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_ARCHITECT_EXCLUDED')), 'NOT_ACTIVE', 'EXCLUDED_BY_RULE_ARCHITECT')
     fx('record bundle', 'exclusion', record_status(next(i for i, r in REC.items() if r['ledger'] == 'PROVENANCE_SOURCE_BUNDLE')), 'NOT_ACTIVE', 'SOURCE_BUNDLE_PROVENANCE')
     fx('record unknown', 'malformed', record_status('NOPE'), 'INVALID_INPUT', 'UNKNOWN_RECORD')
@@ -855,7 +944,7 @@ def hand_fixtures():
 
 TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONFIG'), ('INVALID_INPUT', 'UNKNOWN_ACTIVITY'), ('INVALID_INPUT', 'UNKNOWN_RECORD'), ('INVALID_INPUT', 'UNKNOWN_SUBTYPE'),
     ('NOT_STATED', 'NO_APPLICABLE_RULE'), ('FORBIDDEN', 'FORBID_MATCHED'), ('FORBIDDEN', 'REQUIREMENT_UNMET'), ('UNKNOWN', 'MISSING_FACT'), ('QUALIFIED', 'QUALIFIED_MATCHED'),
-    ('ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'), ('CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'), ('NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'), ('VARIANT', 'VARIANT_OUTCOMES_DIFFER'),
+    ('ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'), ('CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'), ('NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'), ('VARIANT', 'VARIANT_OUTCOMES_DIFFER'), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED'),
     ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'), ('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED'), ('NOT_STATED', 'PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF'),
     ('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE'), ('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT'), ('UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE'), ('VARIANT', 'ACTIVITY_PROFILES_DISAGREE'),
     ('FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE'), ('NONE', 'NO_CANDIDATES'), ('NONE', 'NO_ELIGIBLE_CANDIDATE'), ('SELECTED', 'BEST_ELIGIBLE_CANDIDATE'),
@@ -1060,7 +1149,7 @@ def pass7d_checks():
             fl = flags_of(key); role, state = r['role'], r['execution_state']
             if role == 'GATING_CONDITION' and r.get('pair_support_evidence_tier') == 'ADJACENT_VERSE_BLOCK_TOPIC' and not fl['include_adjacent_verse_tags']: role = 'NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF'
             m = r['model']
-            if m and state in ('EXECUTABLE', 'PARTIAL') and (r['formalization_trace'] or {}).get('origin') == 'PASS4B_TEXT_FORMALIZER' and r['raw']['status'] != 'W':
+            if m and state in ('EXECUTABLE', 'PARTIAL') and (r['formalization_trace'] or {}).get('origin') in ('PASS4B_TEXT_FORMALIZER', 'SIGN_TABLE_7D_FINAL_1_0_2') and r['raw']['status'] != 'W':
                 ps = list(m['alternatives'].values()) if m.get('alternatives') else [m['predicate']]
                 state = 'PARTIAL' if any(has_ns(specialize(x, fl)) for x in ps) else 'EXECUTABLE'
             if (role, state) != rec_role_state(rid, fl): badr.append((rid, key))
@@ -1082,25 +1171,7 @@ def pass7d_checks():
     fx('overlap: GP_AFTER_TRAVEL-002 non-gating, TRAVEL-019 gating, same profile', 'pass7d_overlap', {'status': (REC['GRIHA_PRAVESH_AFTER_TRAVEL-002']['role'], REC['TRAVEL-019']['role'], REC['GRIHA_PRAVESH_AFTER_TRAVEL-002']['profile_id'] == REC['TRAVEL-019']['profile_id'])}, ('NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02', 'GATING_CONDITION', True))
     tp = REC['TRAVEL-019']['profile_id']; ro = evaluate_combination(PROFILES[tp], {}, CONFIG, set(), {}, None)['rule_outcomes']
     fx('overlap: profile evaluation counts the exception once (TRAVEL-019 evaluated, GP_AFTER_TRAVEL-002 not)', 'pass7d_overlap', {'status': sorted(o['record_id'] for o in ro if o['record_id'] in ('TRAVEL-019', 'GRIHA_PRAVESH_AFTER_TRAVEL-002'))}, ['TRAVEL-019'])
-    # ---- (10) CRADLING-001-P3C01 day count from birth
-    # 7D-FINAL-1.0.1 (relayed by J): held at UNKNOWN — NON_EXECUTABLE until a corpus text states the counting origin
-    cr = REC['CRADLING-001-P3C01']; cm = cr['formalization_trace']['held_model']
-    fx('CRADLING held: NON_EXECUTABLE / DAY_COUNT_ORIGIN_NOT_STATED, no executable model', 'cradling_hold', {'status': (cr['role'], cr['execution_state'], cr['blocker_code'], cr['model'])}, ('GATING_CONDITION', 'NON_EXECUTABLE', 'DAY_COUNT_ORIGIN_NOT_STATED', None))
-    fx('CRADLING held: same under all 16 switch keys', 'cradling_hold', {'status': sorted({rec_role_state('CRADLING-001-P3C01', flags_of(k)) for k in all_keys()})}, [('GATING_CONDITION', 'NON_EXECUTABLE')])
-    fx('CRADLING held model kept for the record: day count from birth, origin NOT_STATED', 'cradling_hold', {'status': (cm['day_count']['event'], cm['day_count']['origin_convention'], cm['predicate']['values'])}, ('birth', 'NOT_STATED', [32, 12, 16, 18, 10]))
-    cpid = cr['profile_id']
-    fx('CRADLING MC profile not COMPLETE under any switch key', 'cradling_hold', {'status': sorted({PROFILES[cpid]['certificate_by_switch'][k] for k in all_keys()})}, [PROFILES[cpid]['certificate']])
-    fx('CRADLING MC profile certificate UNRESOLVED', 'cradling_hold', {'status': PROFILES[cpid]['certificate']}, 'UNRESOLVED')
-    for d_ in (10, 12, 16, 18, 32, 11):
-        r_ = evaluate_profile(cpid, {'birth.relative_day': d_}, CONFIG)
-        fx('CRADLING MC profile day %d -> UNKNOWN (not executed with the caller convention)' % d_, 'cradling_hold', r_, 'UNKNOWN')
-    fx('CRADLING: no generated rule fixture executes the held record', 'cradling_hold', {'status': [f['name'] for f in FIXTURES if f['name'].startswith('rule:CRADLING-001-P3C01')]}, [])
-    # other day-count records using the caller's convention: listed for J, not changed (7D-FINAL-1.0.1)
-    DAYF = {'birth.relative_day', 'custom.selected_relative_day', 'travel.days_since_previous_departure', 'travel.days_since_return_entry'}
-    dayrecs = sorted(i for i, r in REC.items() if r['model'] and (fields_in(r['model']['predicate']) | fields_in(r['model']['applicability'])) & DAYF)
-    fx('day-count records: none other carries a held/blocked day count; the list is reported for J', 'cradling_hold', {'status': (len(dayrecs) > 0, 'CRADLING-001-P3C01' in dayrecs, sorted({REC[i]['execution_state'] for i in dayrecs if REC[i]['role'] == 'GATING_CONDITION'} - {'EXECUTABLE', 'PARTIAL'}))}, (True, False, []))
-    REPORT_EXTRA['day_count_records_caller_convention'] = [{'record_id': i, 'activity': REC[i]['activity_id'], 'profile_id': REC[i]['profile_id'], 'role': REC[i]['role'], 'execution_state': REC[i]['execution_state'],
-        'fields': sorted((fields_in(REC[i]['model']['predicate']) | fields_in(REC[i]['model']['applicability'])) & DAYF), 'day_count_declared': REC[i]['model'].get('day_count')} for i in dayrecs]
+    # ---- (10) 7D-FINAL-1.0.2: day counts (CRADLING + 14 CHHATHI + TRAVEL-093/094) -> daycount_fixtures()
     # ---- 7D-FINAL-1.0.1 J-20 (relayed by J): ALLOW unless the text says "only"
     import re as _re
     for rid in ('SURGERY_MEDICAL-001-P3C05', 'SURGERY_MEDICAL-005'):
@@ -1110,8 +1181,8 @@ def pass7d_checks():
         fx('J-20 %s: effect ALLOW on tithi 4/9/14' % rid, 'j20', {'status': (REC[rid]['execution_state'], REC[rid]['model']['effect'], REC[rid]['model']['predicate'])}, ('EXECUTABLE', 'ALLOW', {'op': 'MEMBER', 'field': 'tithi.ordinal', 'values': [4, 9, 14]}))
         for t_, want in [(4, 'ALLOW_MATCHED'), (9, 'ALLOW_MATCHED'), (14, 'ALLOW_MATCHED'), (5, 'ALLOW_NOT_MATCHED'), (15, 'ALLOW_NOT_MATCHED')]:
             fx('J-20 %s tithi %d -> %s (not REQUIRE: no FORBID/UNMET outcome)' % (rid, t_, want), 'j20', evaluate_rule(rid, {'tithi.ordinal': t_}), want)
-    fx('CRADLING day 0 invalid', 'zero', A_('cradling', {'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
-    fx('CRADLING day -10 invalid', 'negative', A_('cradling', {'birth.relative_day': -10}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('CRADLING candidate one day before birth invalid', 'negative', A_('cradling', {'birth.civil_date': '2026-03-02', 'candidate.civil_date': '2026-03-01'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('CRADLING candidate ten days before birth invalid', 'negative', A_('cradling', {'birth.civil_date': '2026-03-11', 'candidate.civil_date': '2026-03-01'}), 'INVALID_INPUT', 'INVALID_FACTS')
     # ---- (11) P7D variants kept verbatim and selectable
     c7d = json.loads((FROZEN7D / 'conflicts_pass7d.json').read_text())['conflicts']
     fx('P7D-C01..C03 present as UNRESOLVED variant groups', 'pass7d_variants', {'status': [(c['id'], GROUPS[c['id']]['status'], GROUPS[c['id']]['default']) for c in c7d]}, [(c['id'], 'UNRESOLVED', 'ALL_UNRESOLVED') for c in c7d])
@@ -1226,9 +1297,196 @@ def pass4c_checks():
     fx('definition variant: unknown option -> INVALID_CONFIG', 'malformed', evaluate_activity('simantonnayana', sh8, cfg_with(select={g: 'parva=NONE'})), 'INVALID_INPUT', 'INVALID_CONFIG')
     check('pass4c_unlocked_records_listed', len(unlocked) > 0, {'unlocked_by_definitions': len(unlocked)})
 
+
+# ------------------------------------------------------------------ 7D-FINAL-1.0.2 (relayed by J): day-count origin, sign-category table, tithi input
+DAY_RECORDS_102 = ['CRADLING-001-P3C01'] + ['CHHATHI_SHASHTHI_PUJA-%03d' % k for k in (5, 7, 13, 15, 17, 18, 21, 32, 39, 40, 44, 46, 49, 50)] + ['TRAVEL-093', 'TRAVEL-094']
+def _rule_at(rid, base, e, alt=None, reading=None):
+    dc = REC[rid]['model']['day_count']; f = dict(base)
+    f[dc['event_date_field']] = iso(BASE_DATE); f[dc['candidate_date_field']] = iso(date.fromordinal(BASE_DATE.toordinal() + e))
+    return evaluate_rule(rid, f, alt, None, reading)
+def daycount_checks():
+    SP = SPEC['day_count_origin']
+    # records in scope, states, declarations
+    fx('1.0.2 day-count records: exactly the 17 J named carry a dual-reading day_count', 'daycount_scope', {'status': sorted(r for r in REC if REC[r]['model'] and REC[r]['model'].get('day_count'))}, sorted(DAY_RECORDS_102))
+    for rid in DAY_RECORDS_102:
+        dc = REC[rid]['model']['day_count']
+        fx('%s: GATING_CONDITION / EXECUTABLE, DUAL_READING, origin NOT_STATED, no default' % rid, 'daycount_scope', {'status': (REC[rid]['role'], REC[rid]['execution_state'], dc['evaluation'], dc['origin_convention'], dc['default_reading'], dc['variant_label'])},
+           ('GATING_CONDITION', 'EXECUTABLE', 'DUAL_READING', 'NOT_STATED', None, ORIGIN_LABEL))
+        fx('%s: EXECUTABLE under all 16 switch keys' % rid, 'daycount_scope', {'status': sorted({rec_role_state(rid, flags_of(k))[1] for k in all_keys()})}, ['EXECUTABLE'])
+        bad = []
+        for pn in dc['search']['pins']:
+            fp = HERE / pn['tree'] / 'sources' / pn['file']; b = fp.read_bytes()
+            if hashlib.sha256(b).hexdigest() != pn['file_sha256'] or b.decode('utf-8').count(pn['phrase']) != pn['occurrences'] or hashlib.sha256(pn['phrase'].encode()).hexdigest() != pn['phrase_sha256']: bad.append(pn['phrase'])
+        fx('%s: origin-search phrases re-read from the frozen files and sha256-pinned (%d pins)' % (rid, len(dc['search']['pins'])), 'daycount_pins', {'status': bad}, [])
+        # divergence recomputed independently from the predicate
+        f_ = dc['ordinal_field']; conds = []
+        def walk(n):
+            if not isinstance(n, dict): return
+            if n.get('op') == 'MEMBER' and n.get('field') == f_: conds.append(set(n['values']))
+            if n.get('op') == 'GE' and n.get('field') == f_: conds.append(('GE', n['threshold']))
+            for a in n.get('args') or []: walk(a)
+        walk(REC[rid]['model']['predicate'])
+        for a in (REC[rid]['model'].get('alternatives') or {}).values(): walk(a)
+        rec_div = [d['diverging_elapsed'] for d in dc['divergence'] if d['op'] in ('MEMBER', 'GE')]
+        mine = [sorted(e for e in range(0, max(c) + 2) if ((e + 1) in c) != (e in c)) if isinstance(c, set) else [c[1] - 1] for c in conds]
+        fx('%s: divergence (elapsed days where A and B differ) recomputed' % rid, 'daycount_divergence', {'status': mine}, rec_div)
+        fx('%s: readings can diverge' % rid, 'daycount_divergence', {'status': dc['readings_can_diverge']}, True)
+    # boundary days: every threshold value v of every MEMBER/GE day condition, elapsed v-2 .. v (A ordinal v-1..v+1, B ordinal v-2..v), under A, under B, and dual
+    n_b = 0
+    for rid in DAY_RECORDS_102:
+        m = REC[rid]['model']; alts = m.get('alternatives') or {None: m['predicate']}
+        for alt, pred in sorted(alts.items(), key=lambda kv: str(kv[0])):
+            base = first_valid(pred, m['applicability'], True)
+            if base is None: continue
+            base = {k: v for k, v in base.items() if k != m['day_count']['ordinal_field']}
+            vals = sorted({v for d in m['day_count']['divergence'] for v in (d.get('ordinals') or ([d['minimum_ordinal']] if d['op'] == 'GE' else []))})
+            for v in vals:
+                for e in sorted({max(0, v - 2), max(0, v - 1), v}):
+                    exp = {}
+                    for R, o in (('A', e + 1), ('B', e)):
+                        exp[R] = EXPECT[(m['effect'], ev(pred, dict(base, **{m['day_count']['ordinal_field']: o})) is True)]
+                        fx('boundary %s alt=%s value %d elapsed %d reading %s (ordinal %d)' % (rid, alt, v, e, R, o), 'daycount_boundary_' + R, _rule_at(rid, base, e, alt, R), exp[R]); n_b += 1
+                    r_ = _rule_at(rid, base, e, alt)
+                    want = exp['A'] if exp['A'] == exp['B'] else 'VARIANT'
+                    fx('boundary %s alt=%s value %d elapsed %d dual -> %s' % (rid, alt, v, e, want), 'daycount_agree' if want != 'VARIANT' else 'daycount_disagree', {'status': (r_['outcome'], r_.get('reading_outcomes'))}, (want, {'A': exp['A'], 'B': exp['B']})); n_b += 1
+    check('daycount_boundary_fixtures_generated', n_b > 0, n_b)
+    # hand-computed agree / disagree cases (independent of the generator)
+    R46 = lambda e: _rule_at('CHHATHI_SHASHTHI_PUJA-046', {'scope.stage': 'seventh_day_vighnesha_protection'}, e)
+    for e, want in [(5, ('REQUIREMENT_UNMET', None)), (6, ('VARIANT', {'A': 'REQUIREMENT_MET', 'B': 'REQUIREMENT_UNMET'})), (7, ('VARIANT', {'A': 'REQUIREMENT_UNMET', 'B': 'REQUIREMENT_MET'})), (8, ('REQUIREMENT_UNMET', None))]:
+        r_ = R46(e); fx('CHHATHI-046 REQUIRE day 7, elapsed %d -> %s' % (e, want[0]), 'daycount_agree' if want[1] is None else 'daycount_disagree', {'status': (r_['outcome'], r_['reading_outcomes'] if r_['outcome'] == 'VARIANT' else None, r_.get('default_reading'), r_.get('variant_label'))}, (want[0], want[1], None, ORIGIN_LABEL if want[1] else None))
+    R94 = lambda e: _rule_at('TRAVEL-094', {'scope.stage': 'departure'}, e)
+    for e, want in [(0, 'FORBID_NOT_TRIGGERED'), (7, 'FORBID_NOT_TRIGGERED'), (8, ('FORBID_MATCHED', 'FORBID_NOT_TRIGGERED')), (9, ('FORBID_NOT_TRIGGERED', 'FORBID_MATCHED')), (10, 'FORBID_NOT_TRIGGERED')]:
+        r_ = R94(e); fx('TRAVEL-094 FORBID 9th day from entry, elapsed %d' % e, 'daycount_agree' if isinstance(want, str) else 'daycount_disagree', {'status': r_['outcome'] if isinstance(want, str) else (r_['outcome'], r_['reading_outcomes'])}, want if isinstance(want, str) else ('VARIANT', {'A': want[0], 'B': want[1]}))
+    R93 = lambda e, **kw: _rule_at('TRAVEL-093', dict({'scope.stage': 'entry', 'travel.years_since_previous_departure': 1, 'travel.months_since_previous_departure': 2}, **kw), e)
+    fx('TRAVEL-093 elapsed 8: A day 9 FORBID, B day 8 not -> VARIANT', 'daycount_disagree', {'status': (R93(8)['outcome'], R93(8)['reading_outcomes'])}, ('VARIANT', {'A': 'FORBID_MATCHED', 'B': 'FORBID_NOT_TRIGGERED'}))
+    fx('TRAVEL-093 elapsed 8 but 9th month declared -> FORBID_MATCHED under both readings (agree)', 'daycount_agree', R93(8, **{'travel.months_since_previous_departure': 9}), 'FORBID_MATCHED')
+    fx('TRAVEL-093 previous departure date missing, month 9 declared -> FORBID_MATCHED (ANY true without the day)', 'daycount_agree', evaluate_rule('TRAVEL-093', {'scope.stage': 'entry', 'travel.years_since_previous_departure': 1, 'travel.months_since_previous_departure': 9}), 'FORBID_MATCHED')
+    r_ = evaluate_rule('TRAVEL-093', {'scope.stage': 'entry', 'travel.years_since_previous_departure': 1, 'travel.months_since_previous_departure': 2})
+    fx('TRAVEL-093 dates missing, no 9 declared -> MISSING_FACT naming the two civil dates', 'daycount_missing', {'status': (r_['outcome'], r_['missing_fields'])}, ('MISSING_FACT', ['candidate.civil_date', 'travel.previous_departure_civil_date']))
+    RC = lambda e: _rule_at('CRADLING-001-P3C01', {}, e)
+    for e, want in [(0, 'ALLOW_NOT_MATCHED'), (9, ('ALLOW_MATCHED', 'ALLOW_NOT_MATCHED')), (10, ('ALLOW_NOT_MATCHED', 'ALLOW_MATCHED')), (11, ('ALLOW_MATCHED', 'ALLOW_NOT_MATCHED')), (12, ('ALLOW_NOT_MATCHED', 'ALLOW_MATCHED')), (13, 'ALLOW_NOT_MATCHED'), (14, 'ALLOW_NOT_MATCHED'), (31, ('ALLOW_MATCHED', 'ALLOW_NOT_MATCHED')), (32, ('ALLOW_NOT_MATCHED', 'ALLOW_MATCHED')), (33, 'ALLOW_NOT_MATCHED')]:
+        r_ = RC(e); fx('CRADLING day count elapsed %d' % e, 'daycount_agree' if isinstance(want, str) else 'daycount_disagree', {'status': r_['outcome'] if isinstance(want, str) else (r_['outcome'], r_['reading_outcomes'])}, want if isinstance(want, str) else ('VARIANT', {'A': want[0], 'B': want[1]}))
+    R32 = lambda e: _rule_at('CHHATHI_SHASHTHI_PUJA-032', {'scope.stage': 'birth_impurity_gift_exchange', 'gift.is_food': False}, e)
+    fx('CHHATHI-032 elapsed 5: day 6 (A) and day 5 (B) both listed -> ALLOW_MATCHED (agree)', 'daycount_agree', R32(5), 'ALLOW_MATCHED')
+    fx('CHHATHI-032 elapsed 0: A day 1 listed, B day 0 not -> VARIANT', 'daycount_disagree', {'status': (R32(0)['outcome'], R32(0)['reading_outcomes'])}, ('VARIANT', {'A': 'ALLOW_MATCHED', 'B': 'ALLOW_NOT_MATCHED'}))
+    R49 = lambda e: _rule_at('CHHATHI_SHASHTHI_PUJA-049', {'scope.stage': 'neonatal_shashthi', 'time.named_segments': ['first_watch_of_night']}, e)
+    for e, want in [(3, 'REQUIREMENT_UNMET'), (4, ('REQUIREMENT_MET', 'REQUIREMENT_UNMET')), (5, 'REQUIREMENT_MET'), (40, 'REQUIREMENT_MET')]:
+        r_ = R49(e); fx('CHHATHI-049 GE 5 (closed), elapsed %d' % e, 'daycount_agree' if isinstance(want, str) else 'daycount_disagree', {'status': r_['outcome'] if isinstance(want, str) else (r_['outcome'], r_['reading_outcomes'])}, want if isinstance(want, str) else ('VARIANT', {'A': want[0], 'B': want[1]}))
+    # EQ_FIELDS with the custom day number (text count) under each reading
+    R05 = lambda e, s: _rule_at('CHHATHI_SHASHTHI_PUJA-005', {'scope.stage': 'neonatal_shashthi', 'custom.selected_relative_day': s}, e)
+    fx('CHHATHI-005 custom day 7, elapsed 6: A day 7 = custom -> MATCHED, B day 6 != 7 -> NOT_MATCHED', 'daycount_disagree', {'status': (R05(6, 7)['outcome'], R05(6, 7)['reading_outcomes'])}, ('VARIANT', {'A': 'ALLOW_MATCHED', 'B': 'ALLOW_NOT_MATCHED'}))
+    fx('CHHATHI-005 custom day 6, elapsed 9 -> NOT_MATCHED under both', 'daycount_agree', R05(9, 6), 'ALLOW_NOT_MATCHED')
+    # derived keys are never caller inputs; missing / invalid dates
+    fx('caller-supplied birth.day_ordinal without dates is ignored -> MISSING_FACT', 'daycount_missing', R46_ := evaluate_rule('CHHATHI_SHASHTHI_PUJA-046', {'scope.stage': 'seventh_day_vighnesha_protection', 'birth.day_ordinal': 7}), 'MISSING_FACT')
+    r_ = evaluate_rule('CHHATHI_SHASHTHI_PUJA-046', {'scope.stage': 'seventh_day_vighnesha_protection', 'birth.day_ordinal': 7, **BE(0)})
+    fx('caller-supplied birth.day_ordinal 7 with dates elapsed 0 is overridden (A day 1, B day 0) -> REQUIREMENT_UNMET', 'daycount_agree', r_, 'REQUIREMENT_UNMET')
+    fx('missing birth date -> MISSING_FACT naming birth.civil_date', 'daycount_missing', {'status': (lambda q: (q['outcome'], q['missing_fields']))(evaluate_rule('CHHATHI_SHASHTHI_PUJA-046', {'scope.stage': 'seventh_day_vighnesha_protection', 'candidate.civil_date': '2026-01-07'}))}, ('MISSING_FACT', ['birth.civil_date', 'candidate.civil_date']))
+    fx('candidate before return entry -> INVALID_FACTS', 'negative', evaluate_activity('travel', {'scope.stage': 'departure', 'travel.return_entry_civil_date': '2026-05-10', 'candidate.civil_date': '2026-05-09'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('candidate before previous departure -> INVALID_FACTS', 'negative', evaluate_activity('travel', {'scope.stage': 'entry', 'travel.previous_departure_civil_date': '2026-05-10', 'candidate.civil_date': '2026-05-01'}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('leap day 2028-02-29 valid; 2027-02-29 invalid', 'malformed', {'status': (parse_civil_date('2028-02-29') is not None, parse_civil_date('2027-02-29'))}, (True, None))
+    fx('elapsed across a leap year exact (2028-02-28 -> 2028-03-01 = 2 days)', 'daycount_exact', {'status': elapsed_days({'birth.civil_date': '2028-02-28', 'candidate.civil_date': '2028-03-01'}, DERIVED['birth.day_ordinal'])}, 2)
+    fx('elapsed across a year boundary exact (2026-12-31 -> 2027-01-01 = 1 day)', 'daycount_exact', {'status': elapsed_days({'birth.civil_date': '2026-12-31', 'candidate.civil_date': '2027-01-01'}, DERIVED['birth.day_ordinal'])}, 1)
+    # profile level: COMPLETE profile, readings agree / disagree; one reading per profile (J-21)
+    vk = P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara'); MODON = cfg_with(flags={'include_modern_and_documentary_profiles': True})
+    r_ = evaluate_profile(vk, {'scope.stage': 'neonatal_shashthi', **BE(5)}, MODON)
+    fx('Vishwakosh (COMPLETE) elapsed 5: A day 6 ALLOWED, B day 5 FORBIDDEN -> VARIANT.COUNTING_ORIGIN_NOT_STATED, no default', 'daycount_profile', r_, 'VARIANT', 'COUNTING_ORIGIN_NOT_STATED')
+    fx('Vishwakosh elapsed 5: origin outcomes carry both verdicts, label, default null, certificate COMPLETE', 'daycount_profile', {'status': (r_['certificate'], r_['origin_outcomes']['A']['status'], r_['origin_outcomes']['B']['status'], r_['default_reading'], r_['variant_label'])}, ('COMPLETE', 'ALLOWED', 'FORBIDDEN', None, ORIGIN_LABEL))
+    fx('Vishwakosh elapsed 8: both readings FORBIDDEN -> FORBIDDEN (readings agree)', 'daycount_profile', evaluate_profile(vk, {'scope.stage': 'neonatal_shashthi', **BE(8)}, MODON), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    sg = P('chhathi_shashthi_puja', 'Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)')
+    r_ = evaluate_profile(sg, {'scope.stage': 'neonatal_shashthi', **BE(5), 'time.named_segments': ['purvaratra']}, CONFIG)
+    fx('J-21: one reading per profile — every combination carries a single DAY_COUNT_ORIGIN label (A or B), 2x the other dimensions', 'daycount_profile', {'status': sorted({vo['selection']['DAY_COUNT_ORIGIN'] for vo in r_['variant_outcomes']})}, ['A', 'B'])
+    sk = P('chhathi_shashthi_puja', 'Samskara Kaustubha (Anantadeva)')
+    fx('SK profile, two dual records (-049, -050) evaluated under the same reading: elapsed 0, exemption stage -> A day 1 listed (ALLOWED), B day 0 silent', 'daycount_profile', OO(evaluate_profile(sk, {'scope.stage': 'birth_impurity_exemption', **BE(0)}, CONFIG)), ('VARIANT', 'COUNTING_ORIGIN_NOT_STATED', 'ALLOWED', 'NOT_STATED'))
+    cr = REC['CRADLING-001-P3C01']['profile_id']
+    fx('CRADLING MC profile PARTIAL (P3C02/P3C03 not formalized): uncertified -> UNKNOWN.PROFILE_NOT_CERTIFIED', 'daycount_profile', evaluate_profile(cr, BE(11), CONFIG), 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
+    fx('CRADLING record EXECUTABLE (1.0.1 hold lifted) and the profile certificate is computed as before', 'daycount_profile', {'status': (REC['CRADLING-001-P3C01']['execution_state'], PROFILES[cr]['certificate'])}, ('EXECUTABLE', 'PARTIAL'))
+    fx('activity: single voter VARIANT counting origin (Vishwakosh elapsed 5) -> activity VARIANT', 'daycount_activity', evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(5)}, cfg_with(profile={'chhathi_shashthi_puja': vk}, flags={'include_modern_and_documentary_profiles': True})), 'VARIANT', 'ACTIVITY_VOTING_PROFILES_AGREE')
+    # stated-origin code path (no record in the corpus states its origin; pure-function fixture on a synthetic copy)
+    syn = json.loads(json.dumps(REC['CHHATHI_SHASHTHI_PUJA-046'])); saved = REC['CHHATHI_SHASHTHI_PUJA-046']
+    for conv, e, want in [('STATED_EVENT_DAY_IS_DAY_1', 6, 'REQUIREMENT_MET'), ('STATED_EVENT_DAY_IS_DAY_1', 7, 'REQUIREMENT_UNMET'), ('STATED_NEXT_DAY_IS_DAY_1', 6, 'REQUIREMENT_UNMET'), ('STATED_NEXT_DAY_IS_DAY_1', 7, 'REQUIREMENT_MET')]:
+        syn['model']['day_count'] = dict(syn['model']['day_count'], evaluation='SINGLE_READING', origin_convention=conv); REC['CHHATHI_SHASHTHI_PUJA-046'] = syn
+        try: r_ = _rule_at('CHHATHI_SHASHTHI_PUJA-046', {'scope.stage': 'seventh_day_vighnesha_protection'}, e)
+        finally: REC['CHHATHI_SHASHTHI_PUJA-046'] = saved
+        fx('SYNTHETIC stated origin %s, elapsed %d -> %s (single reading, never VARIANT)' % (conv, e, want), 'daycount_stated_origin', {'status': (r_['outcome'], r_['reading'])}, (want, STATED_READING[conv]))
+    fx('stated-origin records in the corpus: none (every searched text names at most the event)', 'daycount_stated_origin', {'status': SP['stated_origin_records']}, [])
+    fx('terminal VARIANT.COUNTING_ORIGIN_NOT_STATED (Vishwakosh elapsed 6)', 'daycount_profile', evaluate_profile(vk, {'scope.stage': 'neonatal_shashthi', **BE(6)}, MODON), 'VARIANT', 'COUNTING_ORIGIN_NOT_STATED')
+    # no model reads a caller day convention any more; records that count days but are not included
+    old = {'birth.relative_day', 'travel.days_since_previous_departure', 'travel.days_since_return_entry'}
+    fx('no model or input field uses the 1.0.1 caller-convention day fields', 'daycount_scope', {'status': sorted({f for r in REC.values() if r['model'] for f in fields_in(r['model']['predicate']) | fields_in(r['model']['applicability']) | {g for a in (r['model'].get('alternatives') or {}).values() for g in fields_in(a)}} & old | (set(FIELDS) & old))}, [])
+    ni = SP['not_included']
+    fx('records that count days but are not included: listed with reasons; none executes a day model', 'daycount_scope', {'status': sorted(i for i in ni if REC.get(i) and REC[i]['model'] and REC[i]['execution_state'] == 'EXECUTABLE' and fields_in(REC[i]['model']['predicate']) & set(DERIVED))}, [])
+    REPORT_EXTRA['day_count_records_1_0_2'] = [{'record_id': i, 'profile_id': REC[i]['profile_id'], 'profile_certificate': (PROFILES.get(REC[i]['profile_id']) or {}).get('certificate'), 'execution_state': REC[i]['execution_state'],
+        'event': REC[i]['model']['day_count']['event'], 'event_named_in_text': REC[i]['model']['day_count']['event_named_in_text'], 'origin': 'NOT_STATED -> DUAL_READING',
+        'search_result': REC[i]['model']['day_count']['search']['result'], 'readings_can_diverge': REC[i]['model']['day_count']['readings_can_diverge'],
+        'diverging_elapsed': [d.get('diverging_elapsed') for d in REC[i]['model']['day_count']['divergence']]} for i in DAY_RECORDS_102]
+    REPORT_EXTRA['day_count_records_not_included'] = ni
+
+def sign_table_checks():
+    T = DEFJ['sign_category_table']; D = {d['id']: d for d in DEFJ['definitions']}; W = DEFJ['witnesses']
+    SG = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
+    cyc = {s: ['chara_sign', 'sthira_sign', 'ubhaya_sign'][i % 3] for i, s in enumerate(SG)}
+    rows = {r['source'].split(' (')[0].split(',')[0]: r for r in T['rows']}
+    fx('sign table: 4 source rows (VM root, VM Muhurtadipika split, Jyotirnibandha, MC Piyushadhara), 12 signs each', 'sign_table', {'status': [len(r['mapping']) for r in T['rows']]}, [12, 12, 12, 12])
+    fx('sign table: VM 1.17 root states all 12 signs by the 3-cycle', 'sign_table', {'status': T['rows'][0]['mapping']}, cyc)
+    fx('sign table: Jyotirnibandha states all 12 signs by the 3-cycle (J-31)', 'sign_table', {'status': T['rows'][2]['mapping']}, cyc)
+    fx('sign table: Piyushadhara movable/dual stated, fixed NOT_STATED', 'sign_table', {'status': T['rows'][3]['mapping']}, {s: ('NOT_STATED' if c == 'sthira_sign' else c) for s, c in cyc.items()})
+    agree = all(v == cyc[s] or v == 'NOT_STATED' or v.startswith('DUAL_SPLIT') for r in T['rows'] for s, v in r['mapping'].items())
+    fx('sign table: no source conflicts with the 3-cycle except the dual-sign half-split (definition variant)', 'sign_table', {'status': agree}, True)
+    fx('sign table: dual-sign half-split operates on exactly the dual signs every source lists', 'sign_table', {'status': (D['DEF-SIGN-CHARA_SIGN-VM-SPLIT']['split']['dual_signs'] == sorted(D['DEF-SIGN-UBHAYA_SIGN-PD']['predicate']['values'] if D['DEF-SIGN-UBHAYA_SIGN-PD']['predicate'] else [], key=SG.index) == [s for s in SG if cyc[s] == 'ubhaya_sign'])}, True)
+    bad = {w: verify_witness(W[w]) for w in T['pins'] if verify_witness(W[w]) or T['pins'][w]['quote_sha256'] != W[w]['quote_sha256']}
+    fx('sign table: every pinned quote re-read from the frozen file and sha256-matched (%d)' % len(T['pins']), 'sign_table', {'status': bad}, {})
+    for w, frag_ in [('W-JN-signclass', 'चरस्थिरद्विस्वभावा मेषाद्या'), ('W-PD-chara-lagna', 'चरलग्नानि'), ('W-PD-chara-lagna', 'तदंशा अपि'), ('W-PD-dual-ref', 'द्विस्वभावराशयो'), ('W-PD-dual-verse', 'मीनचापमिथुना'), ('W-PD-others', 'अन्यानि स्थिराणि द्विस्वभावानि'), ('W-PD-shripati-amsha', 'तथा तदंशाः')]:
+        fx('sign table: %s quote contains "%s"' % (w, frag_), 'sign_table', {'status': frag_ in W[w]['quote_span']}, True)
+    # resolution scopes
+    sys.path.insert(0, str(HERE / 'build_scripts')); import definitions as DEFS
+    for tok, work, layer, want in [('movable', 'Muhurta Chintamani', 'root', ('RESOLVED', 'same_tradition', ['DEF-SIGN-CHARA_SIGN-PD'])), ('dual', 'Muhurta Chintamani', 'root', ('RESOLVED', 'same_tradition', ['DEF-SIGN-UBHAYA_SIGN-PD'])),
+                                   ('movable', 'Jyotirnibandha', 'root', ('RESOLVED', 'same_text', ['DEF-SIGN-CHARA_SIGN-JN'])), ('fixed', 'Muhurta Chintamani', 'root', ('RESOLVED', 'cross_source', ['DEF-SIGN-STHIRA_SIGN-JN', 'DEF-SIGN-STHIRA_SIGN-VM', 'DEF-SIGN-STHIRA_SIGN-VM-SPLIT'])),
+                                   ('movable', 'Vidyamadhaviya (Vidyamadhava)', 'root', ('RESOLVED', 'same_text', ['DEF-SIGN-CHARA_SIGN-VM']))]:
+        r_ = DEFS.resolve(tok, 'sign', work, layer)
+        fx('sign resolution: %s in %s (%s) -> %s' % (tok, work, layer, want[1]), 'sign_table', {'status': (r_['status'], r_['scope'], r_['definition_ids'])}, want)
+    fx('navamsha: movable navamsha stated (Piyushadhara) -> same_tradition for MC root, cross_source behind the switch for MG; fixed/dual NOT_STATED', 'sign_table',
+       {'status': (DEFS.resolve_navamsha('movable', 'Muhurta Chintamani', 'root')['scope'], DEFS.resolve_navamsha('movable', 'Muhurta Ganapati', 'root')['scope'], DEFS.resolve_navamsha('movable', 'Muhurta Ganapati', 'root').get('switch'), DEFS.resolve_navamsha('fixed', 'Muhurta Ganapati', 'root')['status'], DEFS.resolve_navamsha('dual', 'Muhurta Chintamani', 'root')['status'])},
+       ('same_tradition', 'cross_source', 'include_cross_source_definitions', 'NOT_STATED', 'NOT_STATED'))
+    # GPN-022 wired: lagna.sign / navamsha.sign, alternatives per definition variant
+    rid = 'GRIHA_PRAVESH_NEW-022'; m = REC[rid]['model']; ks = sorted(m['alternatives'])
+    fx('GPN-022 wired to lagna.sign / navamsha.sign; no caller category field', 'sign_wiring', {'status': (sorted({f for a in m['alternatives'].values() for f in fields_in(a)}), ks, REC[rid]['formalization_trace']['origin'])}, (['lagna.degree_in_sign', 'lagna.sign', 'navamsha.sign'], ['chara_sign=JN+PD+VM', 'chara_sign=SPLIT'], 'SIGN_TABLE_7D_FINAL_1_0_2'))
+    fx('GPN-022 state: PARTIAL / DEFINITION_MEMBER_NOT_STATED (split variant: degree 15 of a dual sign NOT_STATED), as every record resolving chara via the split', 'sign_wiring', {'status': (REC[rid]['execution_state'], REC[rid]['blocker_code'])}, ('PARTIAL', 'DEFINITION_MEMBER_NOT_STATED'))
+    base = {'scope.stage': 'new_house_entry'}
+    for alt, f, want in [('chara_sign=JN+PD+VM', {'lagna.sign': 'Aries', 'navamsha.sign': 'Cancer'}, 'QUALIFIED_MATCHED'), ('chara_sign=JN+PD+VM', {'lagna.sign': 'Taurus', 'navamsha.sign': 'Cancer'}, 'QUALIFIED_NOT_MATCHED'),
+                         ('chara_sign=JN+PD+VM', {'lagna.sign': 'Aries', 'navamsha.sign': 'Taurus'}, 'QUALIFIED_NOT_MATCHED'), ('chara_sign=JN+PD+VM', {'lagna.sign': 'Aries'}, 'MISSING_FACT'),
+                         ('chara_sign=SPLIT', {'lagna.sign': 'Gemini', 'lagna.degree_in_sign': 20, 'navamsha.sign': 'Libra'}, 'QUALIFIED_MATCHED'), ('chara_sign=SPLIT', {'lagna.sign': 'Gemini', 'lagna.degree_in_sign': 10, 'navamsha.sign': 'Libra'}, 'QUALIFIED_NOT_MATCHED'),
+                         ('chara_sign=SPLIT', {'lagna.sign': 'Gemini', 'lagna.degree_in_sign': 15, 'navamsha.sign': 'Libra'}, 'MISSING_FACT')]:
+        fx('GPN-022 %s %s -> %s' % (alt, f, want), 'sign_wiring', evaluate_rule(rid, dict(base, **f), alt), want)
+    off = dict(CONFIG['optional_flags'], include_cross_source_definitions=False)
+    fx('GPN-022 cross-source definitions off -> MISSING_FACT (NOT_STATED) and record PARTIAL', 'sign_wiring', {'status': (evaluate_rule(rid, dict(base, **{'lagna.sign': 'Aries', 'navamsha.sign': 'Cancer'}), 'chara_sign=JN+PD+VM', off)['outcome'], rec_role_state(rid, off)[1])}, ('MISSING_FACT', 'PARTIAL'))
+    fx('Raman records keep caller lagna.category (modern, J-29)', 'sign_wiring', {'status': sorted(i for i in REC if REC[i]['model'] and 'lagna.category' in fields_in(REC[i]['model']['predicate']))}, sorted(i for i in REC if REC[i]['model'] and 'lagna.category' in fields_in(REC[i]['model']['predicate']) and REC[i]['raw'].get('text_type') in MODERN_TEXT_TYPES))
+    fx('navamsha.category no longer read by any model', 'sign_wiring', {'status': 'navamsha.category' in FIELDS}, False)
+
+def tithi_from_panchang(n):
+    """7D-FINAL-1.0.2 port reference (definitions.json tithi_input): panchang tithi number 1..30 -> the four evaluator fields; None if invalid."""
+    if type(n) is not int or not 1 <= n <= 30: return None
+    return {'paksha': 'Shukla' if n <= 15 else 'Krishna', 'tithi.ordinal': n if n <= 15 else n - 15, 'tithi.is_purnima': n == 15, 'tithi.is_amavasya': n == 30}
+def tithi_checks():
+    TI = DEFJ['tithi_input']; W = DEFJ['witnesses']
+    for n, want in [(1, ('Shukla', 1, False, False)), (14, ('Shukla', 14, False, False)), (15, ('Shukla', 15, True, False)), (16, ('Krishna', 1, False, False)), (29, ('Krishna', 14, False, False)), (30, ('Krishna', 15, False, True))]:
+        t = tithi_from_panchang(n); fx('tithi mapping n=%d' % n, 'tithi_mapping', {'status': (t['paksha'], t['tithi.ordinal'], t['tithi.is_purnima'], t['tithi.is_amavasya'])}, want)
+    for n in (0, 31, -1, True, 15.0, '15'):
+        fx('tithi mapping n=%r invalid' % (n,), 'malformed', {'status': tithi_from_panchang(n)}, None)
+    fx('tithi mapping: every mapped fact set passes input validation (30/30)', 'tithi_mapping', {'status': sum(1 for n in range(1, 31) if not validate_facts(tithi_from_panchang(n)))}, 30)
+    fx('tithi mapping rows in definitions.json match the reference function', 'tithi_mapping', {'status': [(r['n'], r['paksha'], r['tithi.is_purnima'], r['tithi.is_amavasya']) for r in TI['mapping']]}, [('1..14', 'Shukla', False, False), ('15', 'Shukla', True, False), ('16..29', 'Krishna', False, False), ('30', 'Krishna', False, True)])
+    for w, frag_ in [('W-MP-tithi-10-11', 'पूर्णिमा'), ('W-MP-tithi-gloss', 'अमावास्या ३०'), ('W-MP-parva', '१५।३०')]:
+        fx('tithi basis: %s re-read, pinned, contains "%s"' % (w, frag_), 'tithi_mapping', {'status': (verify_witness(W[w]), frag_ in W[w]['quote_span'], TI['witness_pins'][w]['quote_sha256'] == W[w]['quote_sha256'])}, (None, True, True))
+    rid = 'VIVAH-011-C01'
+    for n, want in [(30, 'FORBID_MATCHED'), (29, 'FORBID_MATCHED'), (26, 'FORBID_MATCHED'), (25, 'FORBID_NOT_TRIGGERED'), (15, 'FORBID_NOT_TRIGGERED'), (11, 'FORBID_NOT_TRIGGERED')]:
+        fx('VIVAH-011-C01 via panchang n=%d -> %s' % (n, want), 'tithi_mapping', evaluate_rule(rid, tithi_from_panchang(n)), want)
+    fx('VIVAH-011-C01 Krishna ordinal 15 without is_amavasya -> MISSING_FACT (evaluator never derives amavasya)', 'tithi_mapping', evaluate_rule(rid, {'paksha': 'Krishna', 'tithi.ordinal': 15}), 'MISSING_FACT')
+    lim = ' '.join(REC[rid]['model']['limitations'])
+    fx('VIVAH-011-C01 note corrected: formalization-only scope stated, old wording gone', 'tithi_mapping', {'status': ('do not silently infer' in lim, 'formalization rule only' in lim)}, (False, True))
+    fx('TRAVEL-002 note corrected', 'tithi_mapping', {'status': ('guessed ordinal15' in ' '.join(REC['TRAVEL-002']['model']['limitations']), 'formalization rule only' in ' '.join(REC['TRAVEL-002']['model']['limitations']))}, (False, True))
+
 def main():
     structural_checks(); info = count_checks()
-    gen = generated_rule_fixtures(); hand_fixtures(); pass4b_checks(); pass4c_checks(); SWITCH_COMPLETE = pass7d_checks()
+    gen = generated_rule_fixtures(); hand_fixtures(); pass4b_checks(); pass4c_checks(); SWITCH_COMPLETE = pass7d_checks(); daycount_checks(); sign_table_checks(); tithi_checks()
     seen = {tuple(f['got']) for f in FIXTURES if isinstance(f['got'][0], str)}
     missing_terminals = [t for t in TERMINALS if t not in seen]
     check('every_terminal_path_reached', not missing_terminals, missing_terminals)
@@ -1257,7 +1515,7 @@ def main():
               'edges': {'total': len(EDGES), 'executable': len(edges_exec), 'cancellation_edges_executable': cancel_edges}, 'variant_groups': len(GROUPS), 'max_variant_combinations': maxc,
               'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'complete_profiles_by_switch_key': SWITCH_COMPLETE, 'switch_key_order': SWITCH_FLAGS, 'reported_for_j': REPORT_EXTRA, 'checks': CHECKS, 'fixtures': FIXTURES}
     (HERE / 'validation_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1, default=list) + '\n')
-    ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
+    ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', **BE(5), 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
           'travel_mg_disha_shool_with_remedy': evaluate_profile(P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': True, 'remedy.weekday_food_taken': True, 'nakshatra.name': 'Hasta', 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}, CONFIG),
           'vivah_mm_variant': evaluate_profile(P('vivah', 'Muhurta Martanda (Narayana)', layer='commentary'), {'scope.stage': 'marriage', 'circumstance.death_in_either_family_after_vagdana': True, 'circumstance.shanti_performed': True, 'circumstance.cow_gift_performed': True, 'circumstance.vagdana_redone': True, 'girl.is_praudha': True, 'circumstance.famine_realm_collapse_or_parental_danger': False}, cfg_with(select={'P7-C09': 'EDGE:P7-EDGE-001'}))}
     (HERE / 'example_output.json').write_text(json.dumps(ex, ensure_ascii=False, indent=1) + '\n')

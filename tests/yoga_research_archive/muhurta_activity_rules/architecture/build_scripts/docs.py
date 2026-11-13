@@ -123,52 +123,70 @@ L+=['','### 0.2e PASS7D (J\'s answers relayed by J, 2026-11-13 17:49 IST; single
 'COMPLETE profiles by scenario (total; voting under that scenario\'s modern setting): '+'; '.join('%s: %d; %d'%(k,a,b) for k,(a,b) in ST.scen(_S7).items())+'.','',
 '#### PASS7D discrepancies (files followed)','']+['%d. %s'%(i+1,d) for i,d in enumerate(DISC7D)]+['',
 '#### Judgment calls J-16..J-20 (opened in PASS7D; answered by J in 7D-FINAL-1.0.1, see §0.2f)','']+['- **%s**: %s'%(k,M4B.JUDGMENT_CALLS[k]) for k in ('J-16','J-17','J-18','J-19','J-20')]
-# ---- §0.2f 7D-FINAL-1.0.1 ----
-_SLB=_DEF['sign_length_basis'];_WJ=_DEF['witnesses']
-_DAYF={'birth.relative_day','custom.selected_relative_day','travel.days_since_previous_departure','travel.days_since_return_entry'}
-def _flds(n,acc):
-    if n is None:return acc
-    for k in ('field','left','right'):
-        if k in n:acc.add(n[k])
-    for k in ('if_on','if_off','arg'):
-        if k in n:_flds(n[k],acc)
-    for a in n.get('args',[]):_flds(a,acc)
-    return acc
-_dayrecs=sorted(i for i,r in REC.items() if r['model'] and (_flds(r['model']['predicate'],set())|_flds(r['model']['applicability'],set()))&_DAYF)
-_cr=REC['CRADLING-001-P3C01']
-L+=['','### 0.2f 7D-FINAL-1.0.1 (J\'s answers relayed by J, 2026-11-13 18:28 IST)','',
-'Patch to spec 7D-FINAL-1.0.0. The 1.0.0 architecture is backed up in `../architecture_7dfinal_1.0.0_backup_20261113/` (BACKUP_MANIFEST.json; frozen trees referenced by manifest hash, not copied). Independent primary verification = 0.','',
-'| # | J\'s answer (relayed by J) | Implementation in 1.0.1 |','|---|---|---|',
-'| J-16 | agreed; keep as implemented | unchanged |',
-'| J-17 | agreed; keep as implemented | unchanged |',
-'| J-19 | agreed; keep as implemented | unchanged |',
-'| J-18 | use a 30° sign only if a corpus text states it (e.g. rashi = 30 bhaga/amsha); search the frozen corpus; if found cite and pin by quote and hash, otherwise the boundary and everything depending on it stays NOT_STATED | FOUND (below). Sign length 30 pinned (definitions.json `sign_length_basis`); boundary 15 = 30/2 exact; the point 15 stays NOT_STATED. The sign length comes from other works than the Vidyamadhaviya, so the dual-half part sits behind include_cross_source_definitions (default ON; OFF → NOT_STATED for every dual-sign degree). |',
-'| J-20 | agreed: surgery tithis ALLOW; REQUIRE only if the text says "only"; check SURGERY_MEDICAL-001-P3C05 and -005 | no "only" word in either quote → ALLOW kept (below) |',
-'| CRADLING-001-P3C01 | hold at UNKNOWN, not executable with the caller\'s convention; executable only if a corpus text states the counting origin; list (do not change) the other day-count records | held: %s / %s; profile certificate %s; no corpus text states the origin (below) |'%(_cr['execution_state'],_cr['blocker_code'],PD[_cr['profile_id']]['certificate']),'',
-'#### J-18 search result: FOUND','',
-'Searched frozen_pass7/sources, frozen_pass7c/sources and frozen_pass7d/sources (Devanagari त्रिंशद्भाग/त्रिंशांश/त्रिंशत्/३० अंश/तीस अंश/राशिभाग/पंचदशभाग, IAST triṃśadbhāga/triṃśāṃśa/rāśi…triṃś, English "30 degrees"/"thirty degrees"). Statements found and pinned (quote sha256 = sha256 of the exact frozen span):','']
-for _w in _SLB['witnesses']:
-    _x=_WJ[_w];L.append('- **%s** — %s. File `%s`%s; quote `%s`; quote sha256 `%s`; file sha256 `%s`.'%(_w,_x['citation'],((_x.get('tree') or 'frozen_pass7')+'/sources/'+_x['file']),(' lines %s-%s'%(_x['line_start'],_x['line_end'])) if _x.get('line_start') else (' pdf page %s'%_x.get('pdf_page')),_x['quote_span'].replace('\n',' / ').replace('`',"'"),_x['quote_sha256'],_x['file_sha256']))
-L+=['','Reading: '+_SLB['statement']+'. '+_SLB['reading_status']+'. Not used: '+'; '.join(_SLB['not_used'])+'.','',
-'#### J-20 check: no "only" word','',
-'- SURGERY_MEDICAL-001-P3C05 (Kalaprakasika tr. Iyer p.162, English): "%s" — no "only"/"solely"/"exclusively"; no Sanskrit/Hindi text in the record, so no एव/केवल/ही/मात्र.'%REC['SURGERY_MEDICAL-001-P3C05']['raw']['quote'],
-'- SURGERY_MEDICAL-005 (Raman, Muhurtha 1948 p.167, English): "%s" — no "only"/"solely"/"exclusively"; no एव/केवल/ही/मात्र.'%REC['SURGERY_MEDICAL-005']['raw']['quote'],
-'- Both stay ALLOW tithi.ordinal ∈ {4, 9, 14} (validate.py fixtures category `j20`).','',
-'#### CRADLING-001-P3C01 search result: origin not stated','',
-'- MC 5.15 (typed e-text): "दन्तार्कभूपधृतिदिङ्मितवासरे … दोलाधिरूढिः" — day numbers only.',
-'- Piyushadhara on MC 5.15: "दन्ता द्वात्रिंशत्, अर्काः द्वादश, भूपाः षोडश, धृतयोऽष्टादश, दिशो दश, एतन्मितदिवसेषु" — no origin; it quotes the Prayogaparijata (Guru) "दोलारोहस्तु कर्तव्यो दशमे द्वादशेऽपि वा । षोडशे दिवसे वापि …" — no origin.',
-'- Dharmasindhu (transliteral.org page z130710000356, frozen): same Sanskrit line, no origin; only its Marathi translation adds "जन्मदिवसापासून" (modern, never defines). Dharmasindhu 1907 (frozen_pass7d) "आंदोलाशयने पुंसो द्वादशो दिवसः शुभः" — no origin.',
-'- Kalaprakashika (Iyer tr.): "the 10th, 12th, 16th or the 32nd day after its birth" — another work, an English translation; it names the event but not whether the birth day is day 0 or day 1.',
-'- Result: no corpus text states the counting origin for MC 5.15 → the record stays held (NON_EXECUTABLE, DAY_COUNT_ORIGIN_NOT_STATED; the hand model is kept in formalization_trace.held_model, never executed).','',
-'#### Other day-count records using the caller\'s convention (listed for J; not changed)','',
-'Records whose model reads birth.relative_day, custom.selected_relative_day, travel.days_since_previous_departure or travel.days_since_return_entry. None declares a counting origin; all count with the caller\'s convention, as CRADLING did in 1.0.0.','',
-'| record | profile | state | fields | predicate |','|---|---|---|---|---|']
-for _i in _dayrecs:
-    _r=REC[_i];L.append('| %s | %s | %s | %s | %s |'%(_i,_r['profile_id'],_r['execution_state'],', '.join(sorted((_flds(_r['model']['predicate'],set())|_flds(_r['model']['applicability'],set()))&_DAYF)),rp(_r['model']['predicate']).replace('|','/')))
-L+=['','Month/year counts (pregnancy.month_ordinal, wife.pregnancy_months_elapsed, travel.months_since_previous_departure, travel.years_since_previous_departure) are also caller-declared (§0.3) and unchanged.']
+# ---- §0.2f: reproduced verbatim from the 7D-FINAL-1.0.1 release (stats7d.section_101 reads the 1.0.1 backup read-only) ----
+import stats7d as ST7, models_4b as M4B2, daycount as DCN
+L+=['']+ST7.section_101()
+# ---- §0.2g 7D-FINAL-1.0.2 ----
+_DCO=SPEC['day_count_origin'];_SCT=_DEF['sign_category_table'];_TI=_DEF['tithi_input'];_WJ2=_DEF['witnesses']
+_S0=ST7.stats(ST7.BASE101);_S1=ST7.stats(A)
+def _two(a,b):return str(a) if a==b else '%s → %s (%+d)'%(a,b,b-a) if isinstance(a,int) and isinstance(b,int) else '%s → %s'%(a,b)
+L+=['','### 0.2g 7D-FINAL-1.0.2 (J\'s decisions relayed by J, 2026-11-13 18:41 IST and 18:50 IST)','',
+'Patch to spec 7D-FINAL-1.0.1. The 1.0.1 architecture is backed up in `../architecture_7dfinal_1.0.1_backup_20261113/` (BACKUP_MANIFEST.json; frozen trees referenced by manifest hash, not copied). §0.2f above is reproduced verbatim as released in 1.0.1; where 1.0.2 changes it (CRADLING hold, the caller-convention list), this section governs. Independent primary verification = 0.','',
+'| item | J\'s decision (relayed by J) | implementation in 1.0.2 |','|---|---|---|',
+'| J-18 | confirmed as built: sign length / dual-sign half-split behind include_cross_source_definitions, default ON (18:41 IST) | J_STATUS J-18 = CONFIRMED; no data change |',
+'| day-count origin | treat every day-count record the same way: search each record\'s own text for a stated origin; if stated, execute with it (cited, sha256-pinned); if stated but not clear on day 0 vs day 1, treat as not stated; otherwise evaluate under reading A (event day = day 1) and reading B (next day = day 1): same verdict → return it, different → VARIANT "counting origin not stated in text" with both outcomes and no default; never the caller\'s convention, never NON_EXECUTABLE (18:41 IST) | 17 records dual-reading (below); none states its origin; CRADLING hold lifted |',
+'| sign-to-category table | build a cited chara/sthira/dvisvabhava table for the 12 rashis from the corpus only; NOT_STATED where a source is silent; conflicts as definition variants; same_text / cross_source scopes; navamsha only if a text says so; wire caller-category records where allowed; keep the dual-sign split consistent (18:50 IST) | 4 source rows, 12 witnesses pinned; GRIHA_PRAVESH_NEW-022 wired (below) |',
+'| amavasya / purnima | say what the "do not silently infer Krishna ordinal15 → amavasya" note governs; cite texts equating amavasya / purnima with tithi 30 / 15; state the port input and the 1..30 mapping with citation or flag; fix the note wording (18:50 IST) | note governs formalization only; mapping with citation and flags (below); note reworded on VIVAH-011-C01 and TRAVEL-002 |','',
+'#### Day-count inputs and readings','',
+'- Caller inputs (type `civil_date`, "YYYY-MM-DD", proleptic Gregorian): '+', '.join('`%s`'%f for f in sorted(DCN.date_fields()))+'. A candidate date before its event date → INVALID_INPUT.INVALID_FACTS.',
+'- elapsed = date(candidate.civil_date) − date(event date), whole days, exact integers (`date.toordinal`). Derived ordinals (never caller inputs; a caller-supplied value is ignored): '+'; '.join('`%s` (event %s, from `%s`)'%(k,v['event'],v['event_date_field']) for k,v in sorted(DCN.derived_fields().items()))+'.',
+'- Reading A: ordinal = elapsed + 1 (the event day is day 1). Reading B: ordinal = elapsed (the next day is day 1).',
+'- '+DCN.DAY_BOUNDARY,
+'- custom.selected_relative_day (CHHATHI-005/-018) stays a caller integer: the day number the family custom names, in the text\'s own count; it is compared with birth.day_ordinal under each reading.',
+'- Record level: equal outcomes under A and B → that outcome; different → outcome VARIANT (reason COUNTING_ORIGIN_NOT_STATED) with reading_outcomes {A, B}, default_reading null.',
+'- Profile level: one reading for all records of a profile (J-21). If the certified per-reading status sets differ → VARIANT.COUNTING_ORIGIN_NOT_STATED, label "%s", origin_outcomes {A, B}, no default; otherwise the usual result. Uncertified profiles keep the existing rule (FORBIDDEN only if every combination under both readings is FORBIDDEN, else UNKNOWN.PROFILE_NOT_CERTIFIED).'%DCN.LABEL,
+'- Certificates: '+_DCO['certificate_classification'],'',
+'#### Per record: origin search and divergence','',
+'"Event named" = the record\'s own text names the event it counts from but not whether that day is day 0 or day 1 (treated as not stated, per J). Diverging elapsed = the elapsed day counts at which reading A and reading B give different truth values for the day condition (exact; computed from the predicate and re-checked by validate.py).','',
+'| record | event | origin in own text | event-naming phrase | pins (phrase sha256 / file) | readings can diverge | diverging elapsed |','|---|---|---|---|---|---|---|']
+for _i in DCN.DAY_RECORDS:
+    _dc=REC[_i]['model']['day_count'];_o=DCN.ORIGIN[_i]
+    L.append('| %s | %s | NOT_STATED → dual reading | %s | %s | %s | %s |'%(_i,_dc['event'],_dc['event_named_in_text'] or '— (no event in the clause)',
+      '; '.join('"%s" (`%s…`, %s ×%d)'%(p['phrase'],p['phrase_sha256'][:12],p['file'],p['occurrences']) for p in _dc['search']['pins']) or 'record quote only (source not in frozen corpus)',
+      'yes' if _dc['readings_can_diverge'] else 'no','; '.join(('%s: %s'%(d['where'],d.get('diverging_elapsed'))) if d['op']!='EQ_FIELDS' else '%s: wherever exactly one of elapsed+1, elapsed equals %s'%(d['where'],d['other_field']) for d in _dc['divergence'])))
+L+=['','Notes per record:','']+['- **%s**: %s'%(_i,DCN.ORIGIN[_i]['note']) for _i in DCN.DAY_RECORDS if DCN.ORIGIN[_i]['note']]
+L+=['','Stated-origin records: none. The code path (model.day_count.evaluation = SINGLE_READING with origin_convention STATED_EVENT_DAY_IS_DAY_1 / STATED_NEXT_DAY_IS_DAY_1) is implemented and covered by synthetic fixtures (category daycount_stated_origin).','',
+'#### Other records that count days (checked; not included)','','| record | reason |','|---|---|']+['| %s | %s |'%(k,v) for k,v in sorted(DCN.NOT_INCLUDED.items())]
+L+=['','#### Sign-to-category table (definitions.json `sign_category_table`)','',
+'| source | '+' | '.join(s[:3] for s in ['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces'])+' |','|---|'+'---|'*12]
+_ab={'chara_sign':'chara','sthira_sign':'sthira','ubhaya_sign':'dvisv.','NOT_STATED':'NOT_STATED'}
+for _r in _SCT['rows']:L.append('| %s | %s |'%(_r['source'],' | '.join(_ab.get(v,'split') for v in _r['mapping'].values())))
+L+=['','"split" = Muhurtadipika: first half of a dual sign sthira, second half chara (boundary degree 15/1; point 15 NOT_STATED; sign length cross_source behind include_cross_source_definitions, J-18).','',
+'- '+_SCT['agreement'],'- '+_SCT['others_statement'],'- Dual-sign half-split: '+_SCT['dual_sign_half_split']+'.',
+'- Navamsha: '+_SCT['navamsha']['chara_sign']['statement']+' → '+_SCT['navamsha']['chara_sign']['reading']+'. Fixed and dual navamshas: NOT_STATED (no text maps navamsha signs to those classes). Scope: same_text for the Muhurta Chintamani family; cross_source (behind include_cross_source_definitions) for other works.',
+'- Scopes: each source\'s own records resolve same_text (Vidyamadhaviya, Jyotirnibandha) or same_tradition (Muhurta Chintamani root → Piyushadhara commentary); other works resolve cross_source behind include_cross_source_definitions, with the split as a definition variant (P4C-DEFVAR-*).','','Pinned quotes:','']
+for _w,_x in sorted(_SCT['pins'].items()):L.append('- **%s** — %s; line %s; quote `%s`; quote sha256 `%s`; file sha256 `%s`.'%(_w,_WJ2[_w]['citation'],_x['line_start'],_x['quote_span'].replace('\n',' / ').replace('`',"'"),_x['quote_sha256'],_x['file_sha256']))
+L+=['','Wiring (records that needed a caller-supplied category):','']+['- **%s** — wired: %s State now %s/%s (1.0.1: EXECUTABLE with caller categories).'%(k,v,REC[k]['execution_state'],REC[k]['blocker_code']) for k,v in sorted(_SCT['wired_records'].items())]+['- **%s** — not wired: %s'%(k,v) for k,v in sorted(_SCT['not_wired'].items())]
+L+=['','Effect on records already using sign classes through the registry: MC-family records resolve "movable"/"dual" same_tradition from the Piyushadhara (no switch dependency); other works\' cross-source variant keys now read `chara_sign=JN+PD+VM` / `sthira_sign=JN+VM` / `ubhaya` (same members as before, more cited sources). Count changes are in the table below.','',
+'#### Amavasya / purnima: conclusion for J','',
+'- '+_TI['note_scope'],'- '+_TI['evaluator_rule'],'- Port input: '+_TI['port_may_use'],
+'- Mapping: '+'; '.join('n %s → paksha %s, tithi.ordinal %s, is_purnima %s, is_amavasya %s'%(r['n'],r['paksha'],r['tithi.ordinal'],str(r['tithi.is_purnima']).lower(),str(r['tithi.is_amavasya']).lower()) for r in _TI['mapping'])+'.',
+'- Basis: '+'; '.join('%s (%s): %s'%(b['witness'],b['status'],b['states']) for b in _TI['basis'])+'.']+['- '+f for f in _TI['flags']]
+L+=['- Pins: '+'; '.join('%s lines %s-%s, quote sha256 `%s`'%(w,x['line_start'],x['line_end'],x['quote_sha256']) for w,x in sorted(_TI['witness_pins'].items()))+'.',
+'- Corrected note (VIVAH-011-C01): "%s"'%REC['VIVAH-011-C01']['model']['limitations'][0],'']
+L+=['#### Counts (7D-FINAL-1.0.1 → 1.0.2)','','| quantity | value |','|---|---|']
+for _k in ('records','deciding','profiles','edges','edges_exec','groups'):L.append('| %s | %s |'%(_k,_two(_S0[_k],_S1[_k])))
+for _st in ('EXECUTABLE','PARTIAL','NON_EXECUTABLE','NOT_FORMALIZED'):L.append('| deciding %s | %s |'%(_st,_two(_S0['dec_states'].get(_st,0),_S1['dec_states'].get(_st,0))))
+for _ce in ('COMPLETE','PARTIAL','UNRESOLVED'):L.append('| certificate %s | %s |'%(_ce,_two(_S0['certs'].get(_ce,0),_S1['certs'].get(_ce,0))))
+L.append('| COMPLETE, default (modern off) | %s |'%_two(len(_S0['complete_default']),len(_S1['complete_default'])))
+L+=['','Checks and fixtures: see PASS4_ARCHITECTURE_CHANGELOG.md (7D-FINAL-1.0.2) and TEST_REPORT.md.','',
+'#### Judgment calls opened in 1.0.2 (awaiting J)','']+['- **%s** [%s]: %s'%(k,M4B2.J_STATUS[k],M4B2.JUDGMENT_CALLS[k]) for k in sorted(M4B2.NEW_102,key=lambda x:int(x[2:]))]
+L+=['','- **J-18** [%s]'%M4B2.J_STATUS['J-18'],'',
+'#### Box restore during this release','',
+'The box was restored during the release (~18:50 IST). Every architecture file and both backups were re-verified by sha256 after the restore. The 34 Python bytecode caches listed in frozen_pass7/FROZEN_MANIFEST.json (`__pycache__/*.pyc` of frozen research scripts; derived files, not research inputs) were not restored and are not recreated (they would not be byte-identical). validate.py checks every other manifest entry strictly (`frozen_inputs_unchanged_vs_FROZEN_MANIFEST`) and reports the absent cache entries by path in `frozen_pass7_bytecode_caches_lost_in_box_restore_20261113`.']
 L+=['','### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)','',
 '- Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.',
-'- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts. 7D-FINAL-1.0.1: CRADLING-001-P3C01 is held at UNKNOWN until a corpus text states its origin; the other day-count records are listed in §0.2f and unchanged.',
+'- Day counts from an event (7D-FINAL-1.0.2): the caller gives civil dates (event and candidate); no text states the counting origin, so every day-count record is evaluated under reading A (event day = day 1) and reading B (next day = day 1), VARIANT with both outcomes when they differ (§0.2g). The day boundary is not stated by the texts: the caller assigns civil dates under one boundary of its choice. Month ordinals (pregnancy.month_ordinal) and month/year counts since departure stay caller-declared integers; their counting convention (month system) is not stated by the texts.',
 '- Natal-star, circumstance and performer facts are caller-declared booleans/enums.',
 '- Class terms (rikta, dhruva, kshipra, parva, movable/fixed/male lagna…) are executable only through `definitions.json` (§0.2d): same text first, else tagged cross_source classical definition, conflicts as variants; benefics, puṇya and other undefined terms stay NOT_STATED; "Purvas"/"Uttaras" read literally as the three nakshatras each.','',
 '## 1. Numbered justified priorities','',
@@ -369,7 +387,14 @@ L+=['- `%s`: %s'%(k,v) for k,v in SW['meaning'].items()]+['']
 L+=['## Input fields (types and units)','','| field | type | unit | domain |','|---|---|---|---|']
 for f,sp in sorted(SPEC['input_fields'].items()):
     dom=('enum: '+', '.join(map(str,sp['enum']))) if 'enum' in sp else ' '.join(x for x in [('min %s'%sp['minimum']) if 'minimum' in sp else '',('max %s'%sp['maximum']) if 'maximum' in sp else '',('< %s'%sp['exclusive_maximum']) if 'exclusive_maximum' in sp else '','open domain' if sp.get('open_domain') else ''] if x) or '—'
-    L.append('| %s | %s | %s | %s |'%(f,sp['type'],sp.get('unit') or {'integer':'count / ordinal','exact':'exact rational','boolean':'—','string':'name','string_set':'set of named segments'}.get(sp['type'],'—'),dom))
+    L.append('| %s | %s | %s | %s |'%(f,sp['type'],sp.get('unit') or {'integer':'count / ordinal','exact':'exact rational','boolean':'—','string':'name','string_set':'set of named segments','civil_date':'civil date YYYY-MM-DD (proleptic Gregorian)'}.get(sp['type'],'—'),dom))
+_IFJ=jl('input_fields.json');_DCO=SPEC['day_count_origin']
+L+=['','Derived fields (computed by the evaluator, never caller inputs): '+'; '.join('`%s` = elapsed days from `%s` to `%s` + 1 under reading A, + 0 under reading B'%(k,v['event_date_field'],v['candidate_date_field']) for k,v in sorted(_IFJ['derived_fields'].items()))+'.','',
+'## Day-count origin (7D-FINAL-1.0.2)','',_DCO['policy'],'','- Readings: '+'; '.join('%s = %s (ordinal = %s)'%(k,v['label'],v['ordinal']) for k,v in _DCO['readings'].items())+'.','- Label when they differ: "%s"; default: none.'%_DCO['variant_label'],'- Day boundary: '+_DCO['day_boundary'],'- Certificates: '+_DCO['certificate_classification'],
+'- Records ('+str(len(_DCO['records']))+'): '+'; '.join('%s (event %s; can diverge %s)'%(k,v['event'],'yes' if v['readings_can_diverge'] else 'no') for k,v in sorted(_DCO['records'].items()))+'.','- Stated-origin records: '+(', '.join(_DCO['stated_origin_records']) or 'none')+'.','- Day-counting records not included: '+'; '.join('%s (%s)'%kv for kv in sorted(_DCO['not_included'].items()))+'.','',
+'## Sign-category table (7D-FINAL-1.0.2)','','| source | '+' | '.join(list(SPEC['sign_category_table']['rows'][0]['mapping']))+' |','|---|'+'---|'*12]+['| %s | %s |'%(r['source'],' | '.join(r['mapping'].values())) for r in SPEC['sign_category_table']['rows']]+['',
+'- '+SPEC['sign_category_table']['agreement'],'- '+SPEC['sign_category_table']['others_statement'],'- Navamsha: '+SPEC['sign_category_table']['navamsha']['chara_sign']['reading']+'; fixed/dual navamsha NOT_STATED.','- Wired: '+', '.join(SPEC['sign_category_table']['wired_records'])+'; not wired: '+'; '.join('%s (%s)'%kv for kv in sorted(SPEC['sign_category_table']['not_wired'].items()))+'.','',
+'## Tithi input (7D-FINAL-1.0.2)','',SPEC['tithi_input']['evaluator_rule'],'',SPEC['tithi_input']['port_may_use'],'','| n | paksha | tithi.ordinal | is_purnima | is_amavasya |','|---|---|---|---|---|']+['| %s | %s | %s | %s | %s |'%(r['n'],r['paksha'],r['tithi.ordinal'],str(r['tithi.is_purnima']).lower(),str(r['tithi.is_amavasya']).lower()) for r in SPEC['tithi_input']['mapping']]+['']+['- Basis: %s (%s): %s'%(b['witness'],b['status'],b['states']) for b in SPEC['tithi_input']['basis']]+['- '+f for f in SPEC['tithi_input']['flags']]+['- Note scope: '+SPEC['tithi_input']['note_scope']]
 L+=['','## Definitions used by checks','','| id | term | field | status | layer | switches | citation | quote sha256 |','|---|---|---|---|---|---|---|---|']
 for d in SPEC['definitions']:
     L.append('| %s | %s | %s | %s | %s | %s | %s | `%s` |'%(d['id'],d['term'],d['field'],d['status'],d['layer'],', '.join(d['switches']) or '—',d['citation'],d['quote_sha256'][:16]))
@@ -400,7 +425,7 @@ for a in SPEC['activities']:
                 L.append('- P%s %s [%s]%s%s: IF %s THEN %s — applies when %s — endpoints: %s — verdict: TRUE→%s; FALSE→%s; UNKNOWN→%s — cite: %s%s%s%s%s'%(c['priority'],c['record_id'],c['state'],(' grade='+c['grade']) if c.get('grade') else '',(' switches='+','.join(c['switch_sensitive_flags'])) if c['switch_sensitive_flags'] else '',rp(c['predicate']),c['effect'],rp(c['applicability']),c['endpoints'],c['verdict']['TRUE'],c['verdict']['FALSE'],c['verdict']['UNKNOWN'],c['citation'],
                   (' — alternatives: '+'; '.join('%s: %s'%(k,rp(v)) for k,v in c['alternatives'].items())) if c.get('alternatives') else '',
                   (' — definitions: '+'; '.join('%s→%s [%s] (%s)'%(d['token'],'/'.join(d['definition_ids']) or 'none',d['scope'] or d['status'],'; '.join(d['citations'][:3])) for d in c['definitions_used'])) if c.get('definitions_used') else '',
-                  (' — day count: event %s, origin %s'%(c['day_count']['event'],c['day_count']['origin_convention'])) if c.get('day_count') else '',
+                  (' — day count: event %s (%s → %s), origin %s → %s A/B, "%s", no default; diverging elapsed %s'%(c['day_count']['event'],c['day_count']['event_date_field'],c['day_count']['candidate_date_field'],c['day_count']['origin_convention'],c['day_count']['evaluation'],c['day_count']['variant_label'],'; '.join(str(d.get('diverging_elapsed','EQ_FIELDS')) for d in c['day_count']['divergence']))) if c.get('day_count') else '',
                   '' if c['gating_by_default'] else ' — not gating under default switches'))
             else:
                 L.append('- BLOCKED %s %s/%s factor=%s%s — %s — cite: %s'%(c['record_id'],c['state'],c['blocker_code'],c['factor'],(' switches='+','.join(c['switch_sensitive_flags'])) if c['switch_sensitive_flags'] else '',c['verdict'],c['citation']))

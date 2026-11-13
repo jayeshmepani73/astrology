@@ -2,11 +2,11 @@
 
 Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)
 
-- Result: **FAIL**
-- Checks: 105 total, 1 failed
-- Fixtures: 1564 total, 0 failed
-- Generated fixture stats: {"switch_specialisations": 282, "generated": 1042, "fail_synthesized_by_exhaustive_search": 4, "endpoint_nodes": 1, "unsynthesizable_fail_documented": 3}
-- Terminal (status, reason) paths required: 37; all reached: True
+- Result: **PASS**
+- Checks: 107 total, 0 failed
+- Fixtures: 2157 total, 0 failed
+- Generated fixture stats: {"switch_specialisations": 282, "generated": 1112, "fail_synthesized_by_exhaustive_search": 4, "endpoint_nodes": 1, "unsynthesizable_fail_documented": 3}
+- Terminal (status, reason) paths required: 38; all reached: True
 - Max variant combinations in any profile: 4 (limit 4096)
 - Independent primary-source verification in this run: 0 (all source claims are as recorded in the frozen corpus).
 
@@ -14,25 +14,36 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 
 | category | count |
 |---|---|
-| candidate | 3 |
-| cradling_hold | 13 |
+| candidate | 4 |
+| daycount_activity | 2 |
+| daycount_agree | 57 |
+| daycount_boundary_A | 110 |
+| daycount_boundary_B | 110 |
+| daycount_disagree | 84 |
+| daycount_divergence | 34 |
+| daycount_exact | 2 |
+| daycount_missing | 3 |
+| daycount_pins | 17 |
+| daycount_profile | 8 |
+| daycount_scope | 37 |
+| daycount_stated_origin | 5 |
 | dni | 5 |
 | empty_set | 5 |
-| endpoint | 8 |
+| endpoint | 11 |
 | endpoint_barely_fail | 13 |
 | endpoint_barely_pass | 13 |
 | exclusion | 3 |
 | flag | 5 |
-| generated_rule_fail | 288 |
-| generated_rule_missing | 290 |
-| generated_rule_not_applicable | 173 |
-| generated_rule_pass | 291 |
+| generated_rule_fail | 306 |
+| generated_rule_missing | 308 |
+| generated_rule_not_applicable | 189 |
+| generated_rule_pass | 309 |
 | hora | 4 |
 | j18_sign_length | 20 |
 | j20 | 14 |
-| malformed | 33 |
+| malformed | 42 |
 | missing | 53 |
-| negative | 6 |
+| negative | 9 |
 | not_stated | 1 |
 | out_of_scope | 5 |
 | pass4c_cross_source | 4 |
@@ -64,14 +75,17 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | priority:travel | 5 |
 | priority:vivah | 2 |
 | retain | 3 |
+| sign_table | 20 |
+| sign_wiring | 12 |
 | subtype | 5 |
 | support | 1 |
 | synthetic_terminal | 3 |
 | terminal | 8 |
+| tithi_mapping | 20 |
 | unsynthesizable_fail_documented | 3 |
 | variant | 4 |
 | variant_selection | 15 |
-| zero | 8 |
+| zero | 7 |
 
 ## Checks
 
@@ -85,7 +99,8 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | schema:input_fields | True |
 | schema:evaluation_spec | True |
 | schema:definitions | True |
-| frozen_inputs_unchanged_vs_FROZEN_MANIFEST | False |
+| frozen_inputs_unchanged_vs_FROZEN_MANIFEST | True |
+| frozen_pass7_bytecode_caches_lost_in_box_restore_20261113 | True |
 | no_floats_in_models_edges_fields | True |
 | every_model_field_registered | True |
 | ast_ops_whitelisted | True |
@@ -155,6 +170,7 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | pass7d_deity_table_quotes_are_contiguous_in_frozen_span (5 PASS7D tables) | True |
 | pass7d_per_switch_record_states_recomputed | True |
 | pass7d_per_switch_certificates_recomputed | True |
+| daycount_boundary_fixtures_generated | True |
 | every_terminal_path_reached | True |
 | terminal_pairs_unique | True |
 | variant_combinations_within_limit | True |
@@ -182,7 +198,3 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | unknown_is_not_allow_empty_facts | True |
 | deterministic_forward_pass | True |
 | all_fixtures_pass | True |
-
-## Failures
-
-- frozen_inputs_unchanged_vs_FROZEN_MANIFEST: {"files": 1997, "drifted": ["__pycache__/finalize_pass3.cpython-313.pyc", "__pycache__/finalize_pass4.cpython-313.pyc", "__pycache__/pass2_update.cpython-313.pyc", "__pycache__/pass3_atomicity.cpython-313.pyc", "__pycache__/pass3_evidence.cpython-313.pyc", "__pycache__/pass3_narada_extra.cpython-313.pyc", "__pycache__/pass3_update.cpython-313.pyc", "__pycache__/pass4_update.cpython-313.pyc", "__pycache__/pass5_update.cpython-313.pyc", "__pycache__/pass6_update.cpython-313.pyc", "__pycache__/pass7_update.cpython-313.pyc", "pass5_work/__pycache__/ev_batch1_vp_by.cpython-313.pyc", "pass5_work/__p

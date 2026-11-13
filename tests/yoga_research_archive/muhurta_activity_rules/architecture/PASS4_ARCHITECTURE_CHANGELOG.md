@@ -367,3 +367,69 @@ Patch to spec 7D-FINAL-1.0.0. Baseline = `../architecture_7dfinal_1.0.0_backup_2
 Added COMPLETE: none
 Removed COMPLETE: none
 
+
+## 7D-FINAL-1.0.2 (2026-11-13, J's decisions relayed by J at 18:41 IST and 18:50 IST; local only; no research-input edits, no generators, no repo writes, no messages)
+
+Patch to spec 7D-FINAL-1.0.1. Baseline = `../architecture_7dfinal_1.0.1_backup_20261113/` (BACKUP_MANIFEST.json sha256 `6dce5803a82e9002b5327293f4fe39ec7656f9b3af9b5589eb52206c98d26eae`; frozen trees referenced by hash). Independent primary verification = 0. SPEC §0.2g records the decisions, the per-record origin search, the sign table and the tithi conclusion.
+
+- Spec version 7D-FINAL-1.0.1 -> 7D-FINAL-1.0.2; 1.0.1 backed up in ../architecture_7dfinal_1.0.1_backup_20261113/ (frozen trees referenced by hash). J decisions recorded in SPEC.md §0.2g as relayed by J.
+- J-18 CONFIRMED by J as built (sign length / dual-sign split behind include_cross_source_definitions, default ON); no data change.
+- Day-count origin (J): 17 records (CRADLING-001-P3C01; CHHATHI_SHASHTHI_PUJA-005, -007, -013, -015, -017, -018, -021, -032, -039, -040, -044, -046, -049, -050; TRAVEL-093, TRAVEL-094). Own-text search: no record states whether the event day is day 0 or day 1 (8 name the event only, pinned); all are DUAL_READING: reading A event day = day 1, reading B next day = day 1; different outcomes -> VARIANT "counting origin not stated in text", both outcomes, no default. CRADLING hold lifted (NON_EXECUTABLE -> EXECUTABLE). 31 other day-counting records checked and listed, none included (not formalized, non-resolving, or not a count from an event).
+- Inputs: new civil_date fields birth.civil_date, travel.previous_departure_civil_date, travel.return_entry_civil_date, candidate.civil_date (YYYY-MM-DD, proleptic Gregorian; candidate before event -> INVALID_FACTS); derived ordinals birth.day_ordinal, travel.day_ordinal_from_previous_departure, travel.day_ordinal_from_return_entry (input_fields.json derived_fields) replace the caller-convention fields birth.relative_day, travel.days_since_previous_departure, travel.days_since_return_entry (removed). Day boundary NOT_STATED_IN_TEXTS (caller-declared civil dates).
+- Evaluator: evaluate_rule evaluates dual-reading records under A and B; evaluate_profile adds one DAY_COUNT_ORIGIN dimension per profile (J-21) and returns VARIANT.COUNTING_ORIGIN_NOT_STATED (new terminal) with origin_outcomes when the certified per-reading results differ. Certificates: dual-reading records are EXECUTABLE; no new certificate status (J-26).
+- Sign-category table (J): definitions.json sign_category_table from the corpus only — Vidyamadhaviya 1.17 root (12 signs), Muhurtadipika split (dual signs by half), Jyotirnibandha quoting Jyotishprakasha (12 signs, J-31), Muhurta Chintamani Piyushadhara (movable and dual stated; fixed NOT_STATED, J-27); 10 new witnesses pinned; new definitions DEF-SIGN-{CHARA,STHIRA,UBHAYA}_SIGN-JN, DEF-SIGN-CHARA_SIGN-PD, DEF-SIGN-UBHAYA_SIGN-PD; navamsha application stated only for the movable class (Piyushadhara "उपलक्षणत्वात्तदंशा अपि", J-28). No new conflict; the split stays the only definition variant.
+- Wiring: GRIHA_PRAVESH_NEW-022 (Muhurta Ganapati 22.11) now reads lagna.sign / navamsha.sign through the table (cross_source, alternatives chara_sign=JN+PD+VM / chara_sign=SPLIT, group P4C-DEFVAR-GRIHA_PRAVESH_NEW-022): EXECUTABLE -> PARTIAL (DEFINITION_MEMBER_NOT_STATED, the split's point 15), as every record resolving chara via the split. Raman records keep caller lagna.category (J-29); navamsha.category input removed (no model reads it).
+- Tithi (J): the pass-3 note on VIVAH-011-C01 / TRAVEL-002 governs formalization only; reworded. definitions.json/input_fields.json tithi_input: the port may convert a panchang tithi number n (1..30): n<=15 Shukla ordinal n, else Krishna ordinal n-15; is_purnima = n==15, is_amavasya = n==30 (Muhurta Prakasha vv.10-11 pinned; numerals 15/30 from the modern gloss and the printed "पर्वाणि १५।३०" — flagged). The evaluator never derives the booleans.
+- New judgment calls J-21..J-31 opened for J (SPEC §0.2g).
+- Box restore (~18:50 IST): 34 frozen_pass7 __pycache__/*.pyc entries of FROZEN_MANIFEST.json were not restored; validate.py now checks all other entries strictly and reports these by path in a separate check; nothing recreated.
+- Counts vs 1.0.1: gating records EXECUTABLE 280 (CRADLING-001-P3C01 +1, GRIHA_PRAVESH_NEW-022 -1), PARTIAL 33->34, NON_EXECUTABLE 117->116; certificates COMPLETE 40 (unchanged; default 35), PARTIAL 97->98, UNRESOLVED 210->209 (cradling Muhurta Chintamani profile UNRESOLVED->PARTIAL); variant groups 92->93; edges 52 unchanged; definitions 91->96; witnesses 31->41; checks 105->107; fixtures 1564->2157 (PASS4_ARCHITECTURE_CHANGELOG.md).
+
+### Counts (7D-FINAL-1.0.1 → 1.0.2)
+
+| quantity | value |
+|---|---|
+| records | 1886 |
+| deciding | 1368 |
+| latent | 16 |
+| profiles | 441 |
+| edges | 52 |
+| edges_exec | 16 |
+| groups | 92→93 |
+| checks | 105→107 |
+| fixtures | 1564→2157 |
+| deciding EXECUTABLE | 280 |
+| deciding PARTIAL | 33→34 |
+| deciding NON_EXECUTABLE | 117→116 |
+| deciding NOT_FORMALIZED | 938 |
+| certificate COMPLETE | 40 |
+| certificate PARTIAL | 97→98 |
+| certificate UNRESOLVED | 210→209 |
+| certificate NO_GATING_CONDITION | 36 |
+| certificate NO_RESOLVING_EVIDENCE | 53 |
+| certificate NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 5 |
+| certificate NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF | 0 |
+| COMPLETE, default (modern off) | 35 |
+| COMPLETE, all switches on, modern off (default) | 40 total; 35 voting |
+| COMPLETE, adjacent-verse off | 40 total; 35 voting |
+| COMPLETE, synonym-gloss off | 40 total; 35 voting |
+| COMPLETE, cross-source definitions off | 40 total; 35 voting |
+| COMPLETE, cross-source readings (J-14) off | 40 total; 35 voting |
+| COMPLETE, all four evidence switches off | 40 total; 35 voting |
+| COMPLETE, modern on (evidence switches default) | 40 total; 40 voting |
+
+| activity | gating | exec | partial | unres | profiles | complete | partial | unres | no-gating | pair-unres-only | latent |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sagai_vagdana | 35 | 13 | 2 | 20 | 14 | 6 | 5 | 1 | 2 | 0 | 0 |
+| simantonnayana | 142 | 68 | 3 | 71 | 36 | 14 | 15 | 6 | 1 | 0 | 2 |
+| chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 14 | 7 | 1 | 0 | 6 | 0 | 0 |
+| griha_pravesh_new | 75 | 25→24 | 5→6 | 45 | 29 | 1 | 9 | 7 | 12 | 0 | 0 |
+| griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 | 0 | 0 |
+| griha_pravesh_old | 29 | 6 | 0 | 23 | 14 | 0 | 3 | 5 | 6 | 0 | 0 |
+| vivah | 173 | 41 | 2 | 130 | 31 | 5 | 13 | 5 | 8 | 0 | 0 |
+| travel | 101 | 24 | 5 | 72 | 20 | 3 | 7 | 3 | 6 | 1 | 1 |
+| cradling | 5 | 0→1 | 0 | 5→4 | 2 | 0 | 0→1 | 2→1 | 0 | 0 | 0 |
+| **all 59** | 1368 | 280 | 33→34 | 1055→1054 | 441 | 40 | 97→98 | 210→209 | 89 | 5 | 16 |
+
+Added COMPLETE: none
+Removed COMPLETE: none
+

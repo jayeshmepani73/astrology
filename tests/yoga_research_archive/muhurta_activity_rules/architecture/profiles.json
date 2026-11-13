@@ -5568,20 +5568,14 @@
     "CRADLING-001-P3C02",
     "CRADLING-001-P3C03"
    ],
-   "executable_record_ids": [],
+   "executable_record_ids": [
+    "CRADLING-001-P3C01"
+   ],
    "non_gating_record_ids": [],
    "non_resolving_record_ids": [],
    "not_deciding_record_ids": [],
-   "certificate": "UNRESOLVED",
+   "certificate": "PARTIAL",
    "blockers": [
-    {
-     "record_id": "CRADLING-001-P3C01",
-     "execution_state": "NON_EXECUTABLE",
-     "code": "DAY_COUNT_ORIGIN_NOT_STATED",
-     "detail": "J (relayed by J, 7D-FINAL-1.0.1): hold at UNKNOWN; MC 5.15 counts days (\"दन्तार्कभूपधृतिदिङ्मितवासरे\") but no corpus text states the counting origin (whether the birth day is day 0 or day 1), so the record is not executed with the caller's convention. Becomes executable only if a corpus text states the origin.",
-     "citation": "MC 5.14–15",
-     "factor": "event_relative_day"
-    },
     {
      "record_id": "CRADLING-001-P3C02",
      "execution_state": "NOT_FORMALIZED",
@@ -5600,22 +5594,22 @@
     }
    ],
    "certificate_by_switch": {
-    "1111": "UNRESOLVED",
-    "1110": "UNRESOLVED",
-    "1101": "UNRESOLVED",
-    "1100": "UNRESOLVED",
-    "1011": "UNRESOLVED",
-    "1010": "UNRESOLVED",
-    "1001": "UNRESOLVED",
-    "1000": "UNRESOLVED",
-    "0111": "UNRESOLVED",
-    "0110": "UNRESOLVED",
-    "0101": "UNRESOLVED",
-    "0100": "UNRESOLVED",
-    "0011": "UNRESOLVED",
-    "0010": "UNRESOLVED",
-    "0001": "UNRESOLVED",
-    "0000": "UNRESOLVED"
+    "1111": "PARTIAL",
+    "1110": "PARTIAL",
+    "1101": "PARTIAL",
+    "1100": "PARTIAL",
+    "1011": "PARTIAL",
+    "1010": "PARTIAL",
+    "1001": "PARTIAL",
+    "1000": "PARTIAL",
+    "0111": "PARTIAL",
+    "0110": "PARTIAL",
+    "0101": "PARTIAL",
+    "0100": "PARTIAL",
+    "0011": "PARTIAL",
+    "0010": "PARTIAL",
+    "0001": "PARTIAL",
+    "0000": "PARTIAL"
    },
    "switch_key_order": [
     "include_adjacent_verse_tags",
@@ -10871,8 +10865,7 @@
     "GRIHA_PRAVESH_NEW-016",
     "GRIHA_PRAVESH_NEW-017",
     "GRIHA_PRAVESH_NEW-019",
-    "GRIHA_PRAVESH_NEW-020",
-    "GRIHA_PRAVESH_NEW-022"
+    "GRIHA_PRAVESH_NEW-020"
    ],
    "non_gating_record_ids": [
     "GRIHA_PRAVESH_NEW-013",
@@ -10899,6 +10892,14 @@
      "detail": "Explicit amavasya subcondition compiled; rikta taxonomy binding not silently imported into this model.",
      "citation": "Muhurta Ganapati 22.10",
      "factor": "tithi"
+    },
+    {
+     "record_id": "GRIHA_PRAVESH_NEW-022",
+     "execution_state": "PARTIAL",
+     "code": "DEFINITION_MEMBER_NOT_STATED",
+     "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
+     "citation": "Muhurta Ganapati 22.11",
+     "factor": "lagna"
     },
     {
      "record_id": "GRIHA_PRAVESH_NEW-023",
@@ -10935,7 +10936,7 @@
     {
      "edge_id": "P4-EDGE-008",
      "code": "IN_SOURCE_EDGE_NOT_EXECUTABLE",
-     "detail": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023"
+     "detail": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023,GRIHA_PRAVESH_NEW-022"
     }
    ],
    "certificate_by_switch": {
@@ -10966,6 +10967,7 @@
    "executable_edges": [],
    "variant_group_ids": [
     "P4-C04",
+    "P4C-DEFVAR-GRIHA_PRAVESH_NEW-022",
     "P7-C02",
     "P7-C04"
    ],
@@ -29476,18 +29478,18 @@
     "1110": "PARTIAL",
     "1101": "PARTIAL",
     "1100": "PARTIAL",
-    "1011": "UNRESOLVED",
-    "1010": "UNRESOLVED",
-    "1001": "UNRESOLVED",
-    "1000": "UNRESOLVED",
+    "1011": "PARTIAL",
+    "1010": "PARTIAL",
+    "1001": "PARTIAL",
+    "1000": "PARTIAL",
     "0111": "PARTIAL",
     "0110": "PARTIAL",
     "0101": "PARTIAL",
     "0100": "PARTIAL",
-    "0011": "UNRESOLVED",
-    "0010": "UNRESOLVED",
-    "0001": "UNRESOLVED",
-    "0000": "UNRESOLVED"
+    "0011": "PARTIAL",
+    "0010": "PARTIAL",
+    "0001": "PARTIAL",
+    "0000": "PARTIAL"
    },
    "switch_key_order": [
     "include_adjacent_verse_tags",
@@ -29495,120 +29497,7 @@
     "include_cross_source_readings",
     "include_synonym_gloss_decodings"
    ],
-   "gating_record_ids_by_switch": {
-    "1111": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1110": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1101": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1100": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1011": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1010": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1001": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "1000": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0111": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0110": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0101": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0100": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0011": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0010": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0001": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ],
-    "0000": [
-     "STARTING_MEDICINE-001-P3C01",
-     "STARTING_MEDICINE-001-P3C02",
-     "STARTING_MEDICINE-001-P3C03",
-     "STARTING_MEDICINE-001-P3C04",
-     "STARTING_MEDICINE-001-P3C05"
-    ]
-   },
+   "gating_record_ids_by_switch": null,
    "executable_edges": [],
    "variant_group_ids": [],
    "stages": [],

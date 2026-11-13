@@ -7053,7 +7053,6 @@
     "executable": [
      "GRIHA_PRAVESH_NEW-007-C01",
      "GRIHA_PRAVESH_NEW-007-C02",
-     "GRIHA_PRAVESH_NEW-022",
      "GRIHA_PRAVESH_NEW-007-C03-P4C01"
     ],
     "non_resolving_or_nongating_ids": [
@@ -15444,7 +15443,9 @@
      "CRADLING-001-P3C01",
      "CRADLING-002"
     ],
-    "executable": [],
+    "executable": [
+     "CRADLING-001-P3C01"
+    ],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
@@ -22740,8 +22741,8 @@
    "provenance_only": 10,
    "active": 126,
    "gating": 75,
-   "models_complete": 25,
-   "models_partial": 5,
+   "models_complete": 24,
+   "models_partial": 6,
    "models_unresolved": 45,
    "non_gating": 18,
    "non_resolving": 33,
@@ -23456,15 +23457,15 @@
    "provenance_only": 1,
    "active": 5,
    "gating": 5,
-   "models_complete": 0,
+   "models_complete": 1,
    "models_partial": 0,
-   "models_unresolved": 5,
+   "models_unresolved": 4,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 2,
    "profiles_complete": [],
-   "profiles_partial": 0,
-   "profiles_unresolved": 2,
+   "profiles_partial": 1,
+   "profiles_unresolved": 1,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
    "not_deciding_gating_latent": 0

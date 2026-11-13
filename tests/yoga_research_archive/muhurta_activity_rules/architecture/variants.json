@@ -4143,16 +4143,16 @@
    ],
    "options": [
     {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
+     "id": "sthira_sign=JN+VM",
+     "label": "definition reading sthira_sign=JN+VM",
      "member_record_ids": [
       "GRAIN_STORAGE-002-P3C03"
      ],
      "dropped_inactive_ids": []
     },
     {
-     "id": "sthira_sign=VM",
-     "label": "definition reading sthira_sign=VM",
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
      "member_record_ids": [
       "GRAIN_STORAGE-002-P3C03"
      ],
@@ -4162,6 +4162,40 @@
    "scope": "DEFINITION_VARIANT",
    "sources": [
     "Nirnayasindhu::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-GRIHA_PRAVESH_NEW-022",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRIHA_PRAVESH_NEW-022",
+   "title_verbatim": "Movable lagna AND movable navamsha adverse; not an unconditional movable-sign ban.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "GRIHA_PRAVESH_NEW-022",
+   "definition_terms": [
+    "chara_sign"
+   ],
+   "options": [
+    {
+     "id": "chara_sign=JN+PD+VM",
+     "label": "definition reading chara_sign=JN+PD+VM",
+     "member_record_ids": [
+      "GRIHA_PRAVESH_NEW-022"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "chara_sign=SPLIT",
+     "label": "definition reading chara_sign=SPLIT",
+     "member_record_ids": [
+      "GRIHA_PRAVESH_NEW-022"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Muhurta Ganapati::1910_claimed_typed::root"
    ]
   },
   {
@@ -4177,16 +4211,16 @@
    ],
    "options": [
     {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
+     "id": "sthira_sign=JN+VM",
+     "label": "definition reading sthira_sign=JN+VM",
      "member_record_ids": [
       "GRIHA_PRAVESH_NEW-077"
      ],
      "dropped_inactive_ids": []
     },
     {
-     "id": "sthira_sign=VM",
-     "label": "definition reading sthira_sign=VM",
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
      "member_record_ids": [
       "GRIHA_PRAVESH_NEW-077"
      ],
@@ -4211,16 +4245,16 @@
    ],
    "options": [
     {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
+     "id": "sthira_sign=JN+VM",
+     "label": "definition reading sthira_sign=JN+VM",
      "member_record_ids": [
       "HARVEST-001-P3C02"
      ],
      "dropped_inactive_ids": []
     },
     {
-     "id": "sthira_sign=VM",
-     "label": "definition reading sthira_sign=VM",
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
      "member_record_ids": [
       "HARVEST-001-P3C02"
      ],
@@ -4371,16 +4405,16 @@
    ],
    "options": [
     {
-     "id": "chara_sign=SPLIT",
-     "label": "definition reading chara_sign=SPLIT",
+     "id": "chara_sign=JN+PD+VM",
+     "label": "definition reading chara_sign=JN+PD+VM",
      "member_record_ids": [
       "SIMANTONNAYANA-086"
      ],
      "dropped_inactive_ids": []
     },
     {
-     "id": "chara_sign=VM",
-     "label": "definition reading chara_sign=VM",
+     "id": "chara_sign=SPLIT",
+     "label": "definition reading chara_sign=SPLIT",
      "member_record_ids": [
       "SIMANTONNAYANA-086"
      ],

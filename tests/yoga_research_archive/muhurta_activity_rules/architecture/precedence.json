@@ -280,7 +280,7 @@
    ],
    "runtime": null,
    "executable": false,
-   "not_executable_reason": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023",
+   "not_executable_reason": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023,GRIHA_PRAVESH_NEW-022",
    "precedence_scope": "source_local_only",
    "tier": "T4"
   },

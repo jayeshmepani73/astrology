@@ -7,7 +7,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | sagai_vagdana | 35 | 13 | 2 | 20 | 14 | 6 | 5 | 1 | 2 |
 | simantonnayana | 142 | 68 | 3 | 71 | 36 | 14 | 15 | 6 | 1 |
 | chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 14 | 7 | 1 | 0 | 6 |
-| griha_pravesh_new | 75 | 25 | 5 | 45 | 29 | 1 | 9 | 7 | 12 |
+| griha_pravesh_new | 75 | 24 | 6 | 45 | 29 | 1 | 9 | 7 | 12 |
 | griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 |
 | griha_pravesh_old | 29 | 6 | 0 | 23 | 14 | 0 | 3 | 5 | 6 |
 | vivah | 173 | 41 | 2 | 130 | 31 | 5 | 13 | 5 | 8 |
@@ -26,7 +26,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | cattle_trade | 7 | 0 | 0 | 7 | 5 | 0 | 0 | 5 | 0 |
 | coin_minting | 6 | 0 | 1 | 5 | 2 | 0 | 0 | 2 | 0 |
 | contracts | 11 | 3 | 0 | 8 | 9 | 0 | 1 | 3 | 2 |
-| cradling | 5 | 0 | 0 | 5 | 2 | 0 | 0 | 2 | 0 |
+| cradling | 5 | 1 | 0 | 4 | 2 | 0 | 1 | 1 | 0 |
 | debt_repayment | 7 | 0 | 0 | 7 | 4 | 0 | 0 | 4 | 0 |
 | diksha | 14 | 1 | 0 | 13 | 2 | 0 | 1 | 1 | 0 |
 | dviragamana | 12 | 2 | 1 | 9 | 3 | 0 | 2 | 1 | 0 |
@@ -68,7 +68,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | vidyarambha | 13 | 2 | 1 | 10 | 6 | 0 | 2 | 3 | 1 |
 | well_digging | 14 | 3 | 0 | 11 | 5 | 0 | 1 | 4 | 0 |
 | yajna_havan | 11 | 0 | 0 | 11 | 7 | 0 | 0 | 4 | 3 |
-| **total** | 1368 | 280 | 33 | 1055 | 441 | 40 | 97 | 210 | 89 |
+| **total** | 1368 | 280 | 34 | 1054 | 441 | 40 | 98 | 209 | 89 |
 
 ## sagai_vagdana
 
@@ -188,7 +188,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | griha_pravesh_new::Muhurta Chintamani with Pramitakshara commentary::single::commentary | PARTIAL | 3 | 1 | P7-C04 | P7-EDGE-002 |
 | griha_pravesh_new::Muhurta Chintamani::single::root | PARTIAL | 5 | 3 | NEW_ENTRY_LAGNA, NEW_ENTRY_STARS, P7-C02, P7-C04 | P4-EDGE-005 |
 | griha_pravesh_new::Muhurta Ganapati::1885_naval_kishore_scan::root | PARTIAL | 6 | 1 | P4-C04, P7-C02 | P4-EDGE-006 |
-| griha_pravesh_new::Muhurta Ganapati::1910_claimed_typed::root | PARTIAL | 14 | 8 | P4-C04, P7-C02, P7-C04 | P4-EDGE-008 |
+| griha_pravesh_new::Muhurta Ganapati::1910_claimed_typed::root | PARTIAL | 14 | 7 | P4-C04, P4C-DEFVAR-GRIHA_PRAVESH_NEW-022, P7-C02, P7-C04 | P4-EDGE-008 |
 | griha_pravesh_new::Muhurta Martanda (Narayana)::single::commentary | NO_GATING_CONDITION | 0 | 0 | — | — |
 | griha_pravesh_new::Muhurta Martanda (Narayana)::single::root | UNRESOLVED | 1 | 0 | P7-C02 | — |
 | griha_pravesh_new::Muhurta Prakasha (Chaturthi Lal, with Bhashatika)::single::root | NO_RESOLVING_EVIDENCE | 0 | 0 | — | — |
