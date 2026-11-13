@@ -1,588 +1,8 @@
 {
  "kind": "pair_support_tags",
- "version": "4.0.0-pass4c-pass7c",
- "policy": "J decision 4 (relayed by J, 2026-11-12): records with no source_activity_pair_support tag in the frozen pass-7 corpus are NOT activity-deciding until tagged. Add entries to 'tags' as {record_id: {value, evidence, tagged_by}}; value must be one of the frozen corpus vocabulary values (validated by build_scripts/pair_tags.py and validate.py). Rebuild with build_scripts/build.py. Any record left untagged does not decide. PASS7B research files are NOT read automatically; their content must be transcribed here deliberately. PASS7B (consumed per parent steering message): 116 decided tags transcribed in \"tags\"; 583 records PASS7B could not decide are listed in \"unresolved\" and stay NOT_STATED evidence, never activity-deciding. PASS7C (frozen_pass7c/, applied as a separate PASS4C step): 562 of the 583 PASS7B-unresolved records received tags from the frozen PASS7C rules.json; 21 remain unresolved (not deciding). Only direct_activity decides; other tag values are non-resolving.",
+ "version": "4.0.0-pass7d",
+ "policy": "J decision 4 (relayed by J, 2026-11-12): records with no source_activity_pair_support tag in the frozen pass-7 corpus are NOT activity-deciding until tagged. Add entries to 'tags' as {record_id: {value, evidence, tagged_by}}; value must be one of the frozen corpus vocabulary values (validated by build_scripts/pair_tags.py and validate.py). Rebuild with build_scripts/build.py. Any record left untagged does not decide. PASS7B research files are NOT read automatically; their content must be transcribed here deliberately. PASS7B (consumed per parent steering message): 116 decided tags transcribed in \"tags\"; 583 records PASS7B could not decide are listed in \"unresolved\" and stay NOT_STATED evidence, never activity-deciding. PASS7C (frozen_pass7c/, applied as a separate PASS4C step): 562 of the 583 PASS7B-unresolved records received tags from the frozen PASS7C rules.json; 21 remain unresolved (not deciding). Only direct_activity decides; other tag values are non-resolving. PASS7D (frozen_pass7d/, relayed by J 2026-11-13): the frozen 7D corpus now carries a pair-support value on every active record; this file MIRRORS those values (validate.py fails on any difference, TAG_DIFFERS_FROM_FROZEN_PASS7D). 6 tags changed in 7D (changed_in=PASS7D, previous_value kept). The unresolved list equals the 18 records whose 7D value is \"unresolved\"; they never decide. The 18 PASS7C tags resting on an adjacent verse of the same block carry evidence_tier=ADJACENT_VERSE_BLOCK_TOPIC; they decide by default and stop deciding when include_adjacent_verse_tags=false (14 direct_activity; 4 contextual_activity are non-resolving either way).",
  "tags": {
-  "ANNAPRASHANA-008-P3C01": {
-   "value": "contextual_activity",
-   "evidence": "quote names the activity in a list: \"बालान्नभुक्तौ व्रतबंधने च राजाभिषेके\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "ANNAPRASHANA-008-P3C02": {
-   "value": "contextual_activity",
-   "evidence": "quote names the activity in a list: \"बालान्नभुक्तौ व्रतबंधने च राजाभिषेके\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "ANNAPRASHANA-012": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"anna.prāśanam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "ANNAPRASHANA-015": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"anna.prāśanam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "ANNAPRASHANA-016": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"anna.prāśanam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BHOOMI_PUJAN_SHILANYAS-005": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"शिलान्यासः\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C05": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C06": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "BUSINESS_SHOP_OPENING-001-P3C07": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CATTLE_TRADE-002": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Go-kraya-vikraya-adi section\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CATTLE_TRADE-003": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Go-kraya-vikraya-adi section\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-001": {
-   "value": "narrative_attestation_not_rule",
-   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-002": {
-   "value": "narrative_attestation_not_rule",
-   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-003": {
-   "value": "narrative_attestation_not_rule",
-   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction; and the quote \"प्रतिमासेषु शुक्लषष्ठ्यां\" is the monthly Shukla-shashthi festival (v.45: \"…शुक्लषष्ठ्यां महोत्सवम् । षष्ठ्या देव्याश्च…\"), a different observance from the newborn sixth-day rite of v.46",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-004": {
-   "value": "narrative_attestation_not_rule",
-   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-007": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Drik Shashthi-puja note\"); quote is a clause from that section (modern website)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CHHATHI_SHASHTHI_PUJA-008": {
-   "value": "narrative_attestation_not_rule",
-   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CONTRACTS-012": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CONTRACTS-013": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CONTRACTS-014": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CONTRACTS-015": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "CONTRACTS-016": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "DEBT_REPAYMENT-001": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Rnamoksha\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GARBHADHANA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"गर्भाधानं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GARBHADHANA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"गर्भाधानं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_AFTER_TRAVEL-001": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"यात्रानिवृत्तौ … प्रवेशनं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_NEW-002-P3C01": {
-   "value": "general_entry_rule_entry_type_not_specified",
-   "evidence": "quote names entry (\"वेशनं\") but not the entry type (new/old/after travel)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_NEW-002-P3C02": {
-   "value": "general_entry_rule_entry_type_not_specified",
-   "evidence": "quote names entry (\"वेशनं\") but not the entry type (new/old/after travel)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_NEW-008-P3C01": {
-   "value": "general_entry_rule_entry_type_not_specified",
-   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_NEW-008-P3C02": {
-   "value": "general_entry_rule_entry_type_not_specified",
-   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "GRIHA_PRAVESH_NEW-008-P3C03": {
-   "value": "general_entry_rule_entry_type_not_specified",
-   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-001-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-001-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-004-P3C01": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-004-P3C02": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "IDOL_PRATISHTHA-004-P3C03": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "JATAKARMA-001": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"जातकर्मादि\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "KARNAVEDHA-005": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"vedhyau ca karṇāv\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "KESHANTA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"केशान्तं\" (P3C02: text-stated cross-reference \"चौलोक्तदिवसे\")",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "KESHANTA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"केशान्तं\" (P3C02: text-stated cross-reference \"चौलोक्तदिवसे\")",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "LOANS-002-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "LOANS-002-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "LOANS-002-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "LOANS-002-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "LOANS-002-P3C05": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "MUNDAN_CHUDAKARANA-013": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"caulam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "MUNDAN_CHUDAKARANA-016": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"caulaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C01": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C02": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C03": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C04": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C05": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C06": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C07": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C08": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C09": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-002-P3C10": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-009": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"nāma ca asmai dadyur\" (give him a name)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-011": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"nakṣatranāma ca nirdiśati\" (declares a star-name)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-014": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"nāmadheyaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NAMKARANA-015": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"guhyam eva nāma\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NEW_CLOTHES-002": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"वस्त्रं धार्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NEW_GRAIN_EATING-002": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"āgrayaṇam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NISHKRAMANA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NISHKRAMANA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "NISHKRAMANA-005": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-009-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-009-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-009-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-009-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "PUMSAVANA-016": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"puṃsuvanaṃ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SAMAVARTANA-001": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"समावर्तनमिष्यते\" (text-stated cross-reference \"व्रतोक्तदिवसादौ\")",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SAMAVARTANA-002-P3C01": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SAMAVARTANA-002-P3C02": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SAMAVARTANA-002-P3C03": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SAMAVARTANA-002-P3C04": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SHAVING-002": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"kṣurakarma\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सीमन्तो…\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सीमन्तो…\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-001-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सीमन्तो…\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-001-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"सीमन्तो…\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-013": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"sīmanta.unnayanam\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-023": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-024": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-025": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-026": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SIMANTONNAYANA-027": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Simantonnayana v8\"); quote is a clause from that section",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "SOWING-003": {
-   "value": "contextual_activity",
-   "evidence": "quote names the activity in a list: \"kṛṣi bīja gṛha āśraya…\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "STARTING_MEDICINE-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"भैषज्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "STARTING_MEDICINE-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"भैषज्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "STARTING_MEDICINE-001-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"भैषज्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "STARTING_MEDICINE-001-P3C04": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"भैषज्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "STARTING_MEDICINE-001-P3C05": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"भैषज्यं\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "TRAVEL-008-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"याने\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "TRAVEL-008-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"याने\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "TRAVEL-008-P3C03": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"याने\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "TRAVEL-009": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"yāyāt\" (should go)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VASTU_SHANTI-001": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"वास्त्वर्चनं भूतबलिं च\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VEHICLE_PURCHASE-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"buying a new vehicle\" (modern website)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VEHICLE_PURCHASE-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"buying a new vehicle\" (modern website)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VEHICLE_PURCHASE-004": {
-   "value": "direct_activity",
-   "evidence": "citation section heading names the activity (\"Drik 2026 vehicle calendar\"); quote is a clause from that section (modern website)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VIVAH-001-P3C01": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"शुभो विवाहः\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VIVAH-001-P3C02": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"शुभो विवाहः\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VIVAH-014": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"marriage and Upanayana ceremonies\" (modern website)",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VIVAH-015": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"विवाहे\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "VIVAH-019": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"vivāham\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "YAJNA_HAVAN-004": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"होमादौ\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
-  "YAJNA_HAVAN-005": {
-   "value": "direct_activity",
-   "evidence": "quote names the activity: \"juhuyāt\"",
-   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
-  },
   "ANNAPRASHANA-001-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"बालकाऽन्नाशनं सत्\" | pair evidence: बालकाऽन्नाशनं सत् | locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -636,22 +56,26 @@
   "ANNAPRASHANA-006-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.17 names the activity (\"बालकाऽन्नाशनं सत्\"); the quoted verse continues it without repeating the name | pair evidence: बालकाऽन्नाशनं सत् | locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "ANNAPRASHANA-006-P3C02": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.17 names the activity (\"बालकाऽन्नाशनं सत्\"); the quoted verse continues it without repeating the name | pair evidence: बालकाऽन्नाशनं सत् | locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "ANNAPRASHANA-006-P3C03": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.17 names the activity (\"बालकाऽन्नाशनं सत्\"); the quoted verse continues it without repeating the name | pair evidence: बालकाऽन्नाशनं सत् | locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "ANNAPRASHANA-006-P3C04": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.17 names the activity (\"बालकाऽन्नाशनं सत्\"); the quoted verse continues it without repeating the name | pair evidence: बालकाऽन्नाशनं सत् | locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "ANNAPRASHANA-007-P3C01": {
    "value": "direct_activity",
@@ -673,6 +97,16 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names the activity: \"अन्नप्राशनं\" | pair evidence: नवान्नप्राशनंशुभं | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Jyotirnibandha",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "ANNAPRASHANA-008-P3C01": {
+   "value": "contextual_activity",
+   "evidence": "quote names the activity in a list: \"बालान्नभुक्तौ व्रतबंधने च राजाभिषेके\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "ANNAPRASHANA-008-P3C02": {
+   "value": "contextual_activity",
+   "evidence": "quote names the activity in a list: \"बालान्नभुक्तौ व्रतबंधने च राजाभिषेके\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "ANNAPRASHANA-009": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: continues the \"First Feeding on Rice ( Annaprasana )\" section begun on p.59 (\"this function\") | pair evidence: First Feeding on Rice ( Annaprasana ):—Let the first feeding on rice be done in the 6th, 8th, 9th, or 12th month | locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)",
@@ -688,6 +122,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman \"First Feeding on Rice ( Annaprasana )\" paragraph | pair evidence: First Feeding on Rice ( Annaprasana ):—Let the first feeding on rice be done in the 6th, 8th, 9th, or 12th month | locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "ANNAPRASHANA-012": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"anna.prāśanam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "ANNAPRASHANA-013": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra sequence (khaṇḍa) names the rite: \"ṣaṣṭhe.māsy.anna.prāśanam (1.16.1)\" | pair evidence: ṣaṣṭhe.māsy.anna.prāśanam | locator: AGS 1.16.6 (GRETIL typed e-text)",
@@ -697,6 +136,16 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the first feeding of the child (\"… odanam … kumāraṃ prāśayet\"); the compound annaprāśana is not used | pair evidence: kumāraṃ prāśayet | locator: ĀpGS 16.1 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "ANNAPRASHANA-015": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"anna.prāśanam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "ANNAPRASHANA-016": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"anna.prāśanam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "ANNAPRASHANA-017": {
    "value": "direct_activity",
@@ -752,6 +201,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"गेहविधौ … खाते\" | pair evidence: गेहविधौ | locator: MC 12.19 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "BHOOMI_PUJAN_SHILANYAS-005": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"शिलान्यासः\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "BHOOMI_PUJAN_SHILANYAS-006": {
    "value": "direct_activity",
@@ -828,6 +282,41 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"वधप्रवेशः सन्नेष्टो\" | pair evidence: वधप्रवेशः सन्नेष्टो | locator: MC 7.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "BUSINESS_SHOP_OPENING-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C05": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C06": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "BUSINESS_SHOP_OPENING-001-P3C07": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विपणिः\" (shop/market)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "BUSINESS_SHOP_OPENING-002-C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: section names buying for business (trade stock) | pair evidence: Buying for Business :—Thursday, the 10th lunar day and the constellation of Pushyami are the best. Tuesday should be completely rejected. | locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)",
@@ -873,6 +362,36 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"गवां … क्रयो विक्रयः\" | pair evidence: गवां शस्तः क्रयो विक्रयः | locator: MC 2.13 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "CATTLE_TRADE-002": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Go-kraya-vikraya-adi section\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CATTLE_TRADE-003": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Go-kraya-vikraya-adi section\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-001": {
+   "value": "narrative_attestation_not_rule",
+   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-002": {
+   "value": "narrative_attestation_not_rule",
+   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-003": {
+   "value": "narrative_attestation_not_rule",
+   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction; and the quote \"प्रतिमासेषु शुक्लषष्ठ्यां\" is the monthly Shukla-shashthi festival (v.45: \"…शुक्लषष्ठ्यां महोत्सवम् । षष्ठ्या देव्याश्च…\"), a different observance from the newborn sixth-day rite of v.46",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-004": {
+   "value": "narrative_attestation_not_rule",
+   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "CHHATHI_SHASHTHI_PUJA-005": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: the same sentence names the rite: \"षष्ठीपूजां करिष्ये\" | pair evidence: षष्ठीपूजां करिष्ये | locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 \"षष्ठीपूजा\" (typed e-text, sources/pass2/brahmakarma_21.txt)",
@@ -882,6 +401,16 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: the same sentence names the rite: \"षष्ठीपूजां करिष्ये\" | pair evidence: षष्ठीपूजां करिष्ये | locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 \"षष्ठीपूजा\" (typed e-text, sources/pass2/brahmakarma_21.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-007": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Drik Shashthi-puja note\"); quote is a clause from that section (modern website)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CHHATHI_SHASHTHI_PUJA-008": {
+   "value": "narrative_attestation_not_rule",
+   "evidence": "cited verse (local copy sources/pass2) is narrative: the king \"कारयामास\" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "CHHATHI_SHASHTHI_PUJA-009": {
    "value": "direct_activity",
@@ -953,6 +482,31 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"सन्धानम्\" (alliance/agreement) | pair evidence: सन्धानमिष्यते | locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "CONTRACTS-012": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CONTRACTS-013": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CONTRACTS-014": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CONTRACTS-015": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "CONTRACTS-016": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Lekhyaprakarana (written documents)\"); quote is a clause from that section; CONTRACTS-012 quote also names \"lekhyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "CONTRACTS-020": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names सन्धि (alliance/treaty) in a list of acts for Krittika (अग्निभे) | pair evidence: सन्धि विग्रह | locator: Vriddha Vasishtha Samhita (Raina vol.1), printed p.203, quoting Kashyapa-samhita 14.5–10 (sources/pass2/vasishtha1.pdf pdf 231, page image)",
@@ -972,6 +526,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"दोलारोहे / दोलाधिरूढिः\" | pair evidence: दोलारोहे | locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "DEBT_REPAYMENT-001": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Rnamoksha\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "DEBT_REPAYMENT-002-P3C01": {
    "value": "direct_activity",
@@ -1078,6 +637,16 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: MC section heading names the activity: \"द्विरागमनप्रकरणम् ८\"; 8.3 lists exemptions (\"नववधूप्रवेशने\") | pair evidence: द्विरागमनप्रकरणम् ८ | locator: MC 8.2–3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "GARBHADHANA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"गर्भाधानं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "GARBHADHANA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"गर्भाधानं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "GARBHADHANA-002-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"गर्भाधानं\" | pair evidence: गर्भाधानं | locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -1141,27 +710,32 @@
   "GARBHADHANA-005-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.6 names the activity (\"गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्\"); the quoted verse continues it without repeating the name | pair evidence: गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् | locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "GARBHADHANA-005-P3C02": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.6 names the activity (\"गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्\"); the quoted verse continues it without repeating the name | pair evidence: गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् | locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "GARBHADHANA-005-P3C03": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.6 names the activity (\"गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्\"); the quoted verse continues it without repeating the name | pair evidence: गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् | locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "GARBHADHANA-005-P3C04": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.6 names the activity (\"गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्\"); the quoted verse continues it without repeating the name | pair evidence: गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् | locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "GARBHADHANA-005-P3C05": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.6 names the activity (\"गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्\"); the quoted verse continues it without repeating the name | pair evidence: गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् | locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "GARBHADHANA-006": {
    "value": "direct_activity",
@@ -1213,10 +787,17 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names the activity: \"बीजंधार्यं\" (Marathi: \"धान्य सांठवावें\") | pair evidence: बीजंधार्यं | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Candeshvara",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "GRIHA_PRAVESH_AFTER_TRAVEL-001": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"यात्रानिवृत्तौ … प्रवेशनं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "GRIHA_PRAVESH_AFTER_TRAVEL-002": {
-   "value": "related_rite_context_not_activity_named",
-   "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: MC 11.80–81 (travel chapter) concern a king's same-day departure from and entry into a CITY (\"महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ\"); entry into a house after travel is not named | pair evidence: महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ | locator: MC 11.81 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt) | pass7c_quote_conflict: FILING: record is filed under house entry after travel; the verses speak of entering a city (पुरे), not a house",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: MC 11.80 names the journey and city entry: \"पुरात् पुरे … गमनप्रवेशकौ\" | 7D source quote: महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ | moved by PASS7D from activity griha_pravesh_after_travel",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "related_rite_context_not_activity_named",
+   "changed_in": "PASS7D"
   },
   "GRIHA_PRAVESH_NEW-001-P3C01": {
    "value": "direct_activity",
@@ -1227,6 +808,20 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"यत्रानिवृतौ नृपतेर्नवे गृहे\" | pair evidence: यत्रानिवृतौ नृपतेर्नवे गृहे | locator: MC 13.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "GRIHA_PRAVESH_NEW-002-P3C01": {
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: MC 13.1 names the new house: \"नृपतेर्नवे गृहे\" (the same verse also names a king's return from a journey, \"यात्रानिवृत्तौ\") | 7D source quote: नृपतेर्नवे गृहे",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "general_entry_rule_entry_type_not_specified",
+   "changed_in": "PASS7D"
+  },
+  "GRIHA_PRAVESH_NEW-002-P3C02": {
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: MC 13.1 names the new house: \"नृपतेर्नवे गृहे\" (the same verse also names a king's return from a journey, \"यात्रानिवृत्तौ\") | 7D source quote: नृपतेर्नवे गृहे",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "general_entry_rule_entry_type_not_specified",
+   "changed_in": "PASS7D"
   },
   "GRIHA_PRAVESH_NEW-003-P3C01": {
    "value": "general_entry_rule_entry_type_not_specified",
@@ -1338,6 +933,21 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman p.135–136 house-entry passage names the new house (\"in the new house before they enter\"; \"When entry into a new house is effected\") | pair evidence: When entry into a new house is effected under such a combination, prosperity and long life are said to be conferred on the person concerned. | locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "GRIHA_PRAVESH_NEW-008-P3C01": {
+   "value": "general_entry_rule_entry_type_not_specified",
+   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "GRIHA_PRAVESH_NEW-008-P3C02": {
+   "value": "general_entry_rule_entry_type_not_specified",
+   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "GRIHA_PRAVESH_NEW-008-P3C03": {
+   "value": "general_entry_rule_entry_type_not_specified",
+   "evidence": "citation heading \"griha-pravesha notes\" (modern website) names house entry but not the entry type",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "GRIHA_PRAVESH_NEW-009": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman p.135–136 house-entry passage names the new house (\"in the new house before they enter\"; \"When entry into a new house is effected\"); this sentence itself says only \"Griha Pravesam\" | pair evidence: When entry into a new house is effected under such a combination, prosperity and long life are said to be conferred on the person concerned. | locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)",
@@ -1403,30 +1013,69 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Rajamartanda verse names the activity in a list of three field acts: \"सस्यानांवपने … लवने … रोपणे\" (sowing, reaping, transplanting) | pair evidence: जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "IDOL_PRATISHTHA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "IDOL_PRATISHTHA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "IDOL_PRATISHTHA-001-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "IDOL_PRATISHTHA-001-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सुरप्रतिष्ठा\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "IDOL_PRATISHTHA-002-P3C01": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 2.61 names deity installation in a list (\"जलाशयारामसुरप्रतिष्ठा\": reservoirs, gardens, deities); 2.62 continues it | pair evidence: जलाशयारामसुरप्रतिष्ठा | locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "IDOL_PRATISHTHA-002-P3C02": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 2.61 names deity installation in a list (\"जलाशयारामसुरप्रतिष्ठा\": reservoirs, gardens, deities); 2.62 continues it | pair evidence: जलाशयारामसुरप्रतिष्ठा | locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "IDOL_PRATISHTHA-002-P3C03": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 2.61 names deity installation in a list (\"जलाशयारामसुरप्रतिष्ठा\": reservoirs, gardens, deities); 2.62 continues it | pair evidence: जलाशयारामसुरप्रतिष्ठा | locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "IDOL_PRATISHTHA-002-P3C04": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 2.61 names deity installation in a list (\"जलाशयारामसुरप्रतिष्ठा\": reservoirs, gardens, deities); 2.62 continues it | pair evidence: जलाशयारामसुरप्रतिष्ठा | locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "IDOL_PRATISHTHA-003": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"शिवो … देव्यः\" (lagna by deity installed); the act is named in 2.61 \"सुरप्रतिष्ठा\" | pair evidence: शिवो नृयुग्मे द्वितनौ च देव्यः | locator: MC 2.63 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "IDOL_PRATISHTHA-004-P3C01": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "IDOL_PRATISHTHA-004-P3C02": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "IDOL_PRATISHTHA-004-P3C03": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Murtipratishtha\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "IDOL_PRATISHTHA-005": {
    "value": "direct_activity",
@@ -1437,6 +1086,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Nirnayasindhu section heading names the activity: \"अथमूर्तिप्रतिष्ठा\"; the quoted verse does not repeat it; the tithi verses describe the प्रतिष्ठा with feminine predicates | pair evidence: अथमूर्तिप्रतिष्ठा | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Matsya",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "JATAKARMA-001": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"जातकर्मादि\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "JATAKARMA-002-P3C01": {
    "value": "direct_activity",
@@ -1452,6 +1106,27 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names the activity: \"जातकर्म\" | pair evidence: जातकर्मयथाविधि | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051529_body.txt), Jatakarma, Baijavapa via Hemadri",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "JATAKARMA-004-P3C01": {
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\" | 7D source quote: ज्योतिष्टोम यज्ञाची जर दीक्षा घेतलेली असेल, तर ती घेणारानें स्वतः अथवा दुसर्‍याकडून जातकर्म करुं किंवा करवूं नये. यज्ञाच्या शेवटीं अवमृथस्नान होऊन दीक्षा संपल्यावर स्वतःच तें (जातकर्म) करावें.",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "unresolved",
+   "changed_in": "PASS7D"
+  },
+  "JATAKARMA-004-P3C02": {
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\" | 7D source quote: मृताशौच (सुतक) असतांना जर जनन होईल, तर सुतक फिटल्यावर जातकर्म करावें असें कांहीं ग्रंथकार सांगतात.",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "unresolved",
+   "changed_in": "PASS7D"
+  },
+  "JATAKARMA-004-P3C03": {
+   "value": "direct_activity",
+   "evidence": "PASS7D basis: TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\" | 7D source quote: सपिंडाचें सोयर असतांनाच जर जनन होईल, तर पित्याला-स्नान, दान व जातकर्म करण्यास तत्काळ शुद्धि आहे.",
+   "tagged_by": "PASS7D (frozen_pass7d/rules.json sha256 212bf16b825ab0ff; PASS7D_REPORT.md \"Pair-tag changes: 6\")",
+   "previous_value": "unresolved",
+   "changed_in": "PASS7D"
   },
   "JATAKARMA-005": {
    "value": "direct_activity",
@@ -1531,27 +1206,46 @@
   "KARNAVEDHA-004-C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.24 names the activity (\"कर्णवेधः प्रशस्तः\"); the quoted verse continues it without repeating the name | pair evidence: कर्णवेधः प्रशस्तः | locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "KARNAVEDHA-004-C02": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.24 names the activity (\"कर्णवेधः प्रशस्तः\"); the quoted verse continues it without repeating the name | pair evidence: कर्णवेधः प्रशस्तः | locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "KARNAVEDHA-004-C03": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.24 names the activity (\"कर्णवेधः प्रशस्तः\"); the quoted verse continues it without repeating the name | pair evidence: कर्णवेधः प्रशस्तः | locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "KARNAVEDHA-004-C04": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.24 names the activity (\"कर्णवेधः प्रशस्तः\"); the quoted verse continues it without repeating the name | pair evidence: कर्णवेधः प्रशस्तः | locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
+  },
+  "KARNAVEDHA-005": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"vedhyau ca karṇāv\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "KARNAVEDHA-006": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: section names the activity: \"Ear Boring ( Karnavedha )\" | pair evidence: Ear Boring ( Karnavedha ) :— | locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "KESHANTA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"केशान्तं\" (P3C02: text-stated cross-reference \"चौलोक्तदिवसे\")",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "KESHANTA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"केशान्तं\" (P3C02: text-stated cross-reference \"चौलोक्तदिवसे\")",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "KESHANTA-002": {
    "value": "direct_activity",
@@ -1642,6 +1336,31 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"द्रव्यप्रयोगः\" | pair evidence: द्रव्यप्रयोगः शुभः | locator: MC 2.27 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "LOANS-002-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "LOANS-002-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "LOANS-002-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "LOANS-002-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "LOANS-002-P3C05": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"न च बुधे देयं कदाचिद्धनम्\" (giving money)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "LOANS-003-C01": {
    "value": "direct_activity",
@@ -1868,6 +1587,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the activity in a list of four rites: \"caula.karma.upanayana.godāna.vivāhāḥ\" | pair evidence: caula.karma.upanayana.godāna.vivāhāḥ | locator: AGS 1.4.1 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "MUNDAN_CHUDAKARANA-013": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"caulam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "MUNDAN_CHUDAKARANA-014": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra sequence (khaṇḍa) names the rite: \"tṛjīye.varṣe.caulam (1.17.1)\" | pair evidence: tṛjīye.varṣe.caulam | locator: AGS 1.17.18 (GRETIL typed e-text)",
@@ -1877,6 +1601,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the activity: \"caulaṃ\" | pair evidence: caulaṃ punarvasvoḥ | locator: ĀpGS 16.3 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "MUNDAN_CHUDAKARANA-016": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"caulaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "MUNDAN_CHUDAKARANA-017": {
    "value": "direct_activity",
@@ -1902,6 +1631,56 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sentence names the activity: \"नामकरण\" | pair evidence: ब्राह्मणाचें नामकरण | locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "NAMKARANA-002-P3C01": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C02": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C03": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C04": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C05": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C06": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C07": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C08": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C09": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-002-P3C10": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Namakarana\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "NAMKARANA-003": {
    "value": "direct_activity",
@@ -1933,10 +1712,20 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman \"Namakarana\" paragraph | pair evidence: Namakarana or naming the child:—The proper day for this ceremony would be the 10th, 12th or 16th day of the child's birth. | locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "NAMKARANA-009": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"nāma ca asmai dadyur\" (give him a name)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "NAMKARANA-010": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra sequence (khaṇḍa) names the rite: \"nāma.ca.asmai.dadyur (1.15.4)\" | pair evidence: nāma.ca.asmai.dadyur | locator: AGS 1.15.5 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "NAMKARANA-011": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"nakṣatranāma ca nirdiśati\" (declares a star-name)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "NAMKARANA-012": {
    "value": "direct_activity",
@@ -1948,10 +1737,25 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the naming: \"putrasya nāma dadhāti\" | pair evidence: putrasya nāma dadhāti | locator: ĀpGS 15.8 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "NAMKARANA-014": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"nāmadheyaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NAMKARANA-015": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"guhyam eva nāma\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "NEW_CLOTHES-001": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"… सुवर्णवस्त्रम् / धार्यं\" | pair evidence: धार्यं | locator: MC 2.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "NEW_CLOTHES-002": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"वस्त्रं धार्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "NEW_GRAIN_EATING-001-P3C01": {
    "value": "direct_activity",
@@ -1983,6 +1787,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"नवान्नं\" | pair evidence: नवान्नं | locator: MC 2.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "NEW_GRAIN_EATING-002": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"āgrayaṇam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "NEW_JOB-001": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"सेवा कार्या\" | pair evidence: सेवा कार्या स्वामिनः सेवकेन | locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -2012,6 +1821,16 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sentence names occupation (the record's new-job scope) | pair evidence: When an election is to do with occupation, avoid Raja panchaka. | locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "NISHKRAMANA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "NISHKRAMANA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "NISHKRAMANA-002-P3C01": {
    "value": "direct_activity",
@@ -2052,6 +1871,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names the activity: \"निष्क्रमणं\" | pair evidence: कुर्यान्निष्क्रमणंशिशो | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "NISHKRAMANA-005": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"निष्क्रमणं\"/\"niṣkramaṇaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "PLOUGHING-001-P3C01": {
    "value": "direct_activity",
@@ -2158,6 +1982,16 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: activity named in a list of acts | pair evidence: But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception. | locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "PUMSAVANA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "PUMSAVANA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "PUMSAVANA-002": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"पुंसवनं\" | pair evidence: पूर्वोदितैः पुंसवनं विधेयं | locator: MC 5.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -2228,6 +2062,26 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph) | pair evidence: The ceremony of Pumsavanam should be celebrated in the 3rd month when signs of pregnancy are evident. | locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "PUMSAVANA-009-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "PUMSAVANA-009-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "PUMSAVANA-009-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "PUMSAVANA-009-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"पुंसवनंभवेत्\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "PUMSAVANA-010": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: quoted verse names the activity: \"पुंसवने\" | pair evidence: मृतप्रजापुंसवनेबुधस्य | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051105_body.txt), Pumsavana, Vasishtha via Jyotirnibandha",
@@ -2257,6 +2111,11 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra sequence (khaṇḍa) names the rite: \"upaniṣadi.garbha.lambhanam.puṃsavanam (1.13.1); puṃsavanam.puṃsavanam (1.13.3)\" | pair evidence: upaniṣadi.garbha.lambhanam.puṃsavanam.anavalobhanam.ca | locator: AGS 1.13.2 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "PUMSAVANA-016": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"puṃsuvanaṃ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "PUMSAVANA-017": {
    "value": "direct_activity",
@@ -2373,6 +2232,31 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"वरवृतिं वस्त्रयज्ञोपवीतादिना\" | pair evidence: वरवृतिं वस्त्रयज्ञोपवीतादिना | locator: MC 6.11 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "SAMAVARTANA-001": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"समावर्तनमिष्यते\" (text-stated cross-reference \"व्रतोक्तदिवसादौ\")",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SAMAVARTANA-002-P3C01": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SAMAVARTANA-002-P3C02": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SAMAVARTANA-002-P3C03": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SAMAVARTANA-002-P3C04": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Samavartana, Sureshvara\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "SAMAVARTANA-003-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Nirnayasindhu section heading names the activity: \"अथसमावर्तनं\"; the quoted verse does not repeat it (स्नान = the samāvartana bath) | pair evidence: अथसमावर्तनं | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726003514_body.txt), Samavartana, Vasishtha",
@@ -2387,6 +2271,31 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"दन्तक्षौरनखक्रिया\" | pair evidence: दन्तक्षौरनखक्रियाऽत्र विहिता चौलोदिते वारभे | locator: MC 5.34 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "SHAVING-002": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"kṣurakarma\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सीमन्तो…\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सीमन्तो…\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-001-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सीमन्तो…\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-001-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"सीमन्तो…\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "SIMANTONNAYANA-002": {
    "value": "direct_activity",
@@ -2488,6 +2397,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: commentary names the activity: \"सीमन्तोन्नयनमुहूर्ते\" | pair evidence: सीमन्तोन्नयनमुहूर्ते | locator: Piyushadhara on MC 5.8, printed p.234 (sources/pass2/piyushadhara_text.pdf pdf 288, page image) | pass7c_quote_conflict: RULE: the same commentary goes on: \"यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात्\" — for simanta, which has three allowed months, a time free of Venus-combustion etc. is to be taken where possible; no fault only when family custom fixes one time (\"कुलाचारवशात्…नियत एव कालो…तदा न दोषः\"). The record states combustion is simply not a defect for simanta; the text restricts that.",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "SIMANTONNAYANA-013": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"sīmanta.unnayanam\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "SIMANTONNAYANA-014": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra continues khaṇḍa AGS 1.14, whose opening sutra 1.14.1 names the rite (\"caturthe.garbha.māse.sīmanta.unnayanam\"); the sutra itself does not repeat the name | pair evidence: caturthe.garbha.māse.sīmanta.unnayanam. | locator: AGS 1.14.2 (GRETIL)",
@@ -2533,6 +2447,31 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity in a list: \"विवाहसीमन्तयात्रादिषु मंगलेषु\" | pair evidence: शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।। | locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image) | pass7c_quote_conflict: QUOTE: existing record quote \"निन्द्यं\" is NOT on the cited page; the verse reads \"शुभं त्वनिष्टं सततं\" (अनिष्टं, \"inauspicious\"); the sense (birth star inauspicious) agrees with the record, the quoted word does not",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "SIMANTONNAYANA-023": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-024": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-025": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-026": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Simantonnayana section v1\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "SIMANTONNAYANA-027": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Simantonnayana v8\"); quote is a clause from that section",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "SOWING-001-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"बीजोप्तिः\" | pair evidence: बीजोप्तिर्गदिता | locator: MC 2.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -2548,6 +2487,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"बीजोप्तिः\" | pair evidence: बीजोप्तिर्गदिता | locator: MC 2.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "SOWING-003": {
+   "value": "contextual_activity",
+   "evidence": "quote names the activity in a list: \"kṛṣi bīja gṛha āśraya…\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "SOWING-004-P3C01": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Rajamartanda verse names the activity in a list of three field acts: \"सस्यानांवपने … लवने … रोपणे\" (sowing, reaping, transplanting) | pair evidence: जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda",
@@ -2562,6 +2506,31 @@
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Rajamartanda verse names the activity in a list of three field acts: \"सस्यानांवपने … लवने … रोपणे\" (sowing, reaping, transplanting) | pair evidence: जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे | locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "STARTING_MEDICINE-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"भैषज्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "STARTING_MEDICINE-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"भैषज्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "STARTING_MEDICINE-001-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"भैषज्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "STARTING_MEDICINE-001-P3C04": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"भैषज्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "STARTING_MEDICINE-001-P3C05": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"भैषज्यं\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "STARTING_MEDICINE-002-P3C01": {
    "value": "direct_activity",
@@ -2773,6 +2742,26 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"यात्रा कार्या\" | pair evidence: यात्रा कार्या | locator: MC 11.93 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "TRAVEL-008-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"याने\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "TRAVEL-008-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"याने\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "TRAVEL-008-P3C03": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"याने\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "TRAVEL-009": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"yāyāt\" (should go)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "TRAVEL-011": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity in a list: \"विवाहसीमन्तयात्रादिषु मंगलेषु\" | pair evidence: शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।। | locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image) | pass7c_quote_conflict: QUOTE: existing record quote \"निन्द्यं\" is NOT on the cited page; the verse reads \"शुभं त्वनिष्टं सततं\" (अनिष्टं, \"inauspicious\"); the sense (birth star inauspicious) agrees with the record, the quoted word does not",
@@ -2881,7 +2870,8 @@
   "UPANAYANA-005-P3C06": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: adjacent verse 5.46 (बटु = upanayana boy; the verse also covers the bride, कन्या) names the activity (\"बटु\"); the quoted verse continues it without repeating the name | pair evidence: बटुकन्याजन्मराशेस्त्रिकोणायद्विसप्तगः | locator: MC 5.47 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
-   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+   "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)",
+   "evidence_tier": "ADJACENT_VERSE_BLOCK_TOPIC"
   },
   "UPANAYANA-006": {
    "value": "direct_activity",
@@ -3033,6 +3023,11 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"उपवेशयेत्\" | pair evidence: रुपवेशयेत्कौ | locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "VASTU_SHANTI-001": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"वास्त्वर्चनं भूतबलिं च\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "VASTU_SHANTI-002-P3C01": {
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"वास्त्वर्चनं\" | pair evidence: वास्त्वर्चनं भूतबलिं च कारयेत् | locator: MC 13.3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
@@ -3057,6 +3052,21 @@
    "value": "direct_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"वेदक्रमात्\" | pair evidence: वेदक्रमाच्छशिशिवाहिकरत्रिमूलपूर्वासु | locator: MC 5.57 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "VEHICLE_PURCHASE-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"buying a new vehicle\" (modern website)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "VEHICLE_PURCHASE-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"buying a new vehicle\" (modern website)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "VEHICLE_PURCHASE-004": {
+   "value": "direct_activity",
+   "evidence": "citation section heading names the activity (\"Drik 2026 vehicle calendar\"); quote is a clause from that section (modern website)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "VIDYARAMBHA-001-P3C01": {
    "value": "direct_activity",
@@ -3107,6 +3117,16 @@
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: activity named in a list of acts | pair evidence: But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception. | locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "VIVAH-001-P3C01": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"शुभो विवाहः\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "VIVAH-001-P3C02": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"शुभो विवाहः\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "VIVAH-002": {
    "value": "direct_activity",
@@ -3248,6 +3268,16 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: Raman section/running head names the activity: \"TIME FOR MARRIAGE\" (printed p.101; text continues on p.102) | pair evidence: TIME FOR MARRIAGE | locator: Raman, Muhurtha 1948, printed p.102 (sources/raman.pdf pdf 95, page image)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "VIVAH-014": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"marriage and Upanayana ceremonies\" (modern website)",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "VIVAH-015": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"विवाहे\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "VIVAH-016": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the activity in a list of four rites: \"caula.karma.upanayana.godāna.vivāhāḥ\" | pair evidence: vivāhāḥ | locator: AGS 1.4.1 (GRETIL typed e-text)",
@@ -3262,6 +3292,11 @@
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: sutra names the activity in a list of four rites: \"caula.karma.upanayana.godāna.vivāhāḥ\" | pair evidence: vivāhāḥ | locator: AGS 1.4.1 (GRETIL typed e-text)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
+  },
+  "VIVAH-019": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"vivāham\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
   },
   "VIVAH-020": {
    "value": "direct_activity",
@@ -3388,6 +3423,16 @@
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: verse names the activity: \"अग्निहोत्रविधिः\" | pair evidence: स्यादग्निहोत्रविधिरुत्तरगे दिनेशे | locator: MC 9.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)",
    "tagged_by": "PASS7C (research pass, frozen and hash-checked; applied by Rule Architect PASS4C separate step)"
   },
+  "YAJNA_HAVAN-004": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"होमादौ\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
+  "YAJNA_HAVAN-005": {
+   "value": "direct_activity",
+   "evidence": "quote names the activity: \"juhuyāt\"",
+   "tagged_by": "pass7b (frozen_pass7b/rules_post_pass7b.json sha256 9d626b6bad37ff02; counts cross-checked with frozen_pass7b/pass7b_answers.json sha256 133ca6efe1e31c17)"
+  },
   "YAJNA_HAVAN-006": {
    "value": "contextual_activity",
    "evidence": "PASS7C (frozen_pass7c/rules.json, sha 3c5c4d89d3d0): basis: activity named in a list of acts | pair evidence: But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception. | locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)",
@@ -3427,87 +3472,93 @@
  "unresolved": {
   "CHHATHI_SHASHTHI_PUJA-012": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Drik Panchang Hindi Shashthi-puja note (modern web page) has no copy in sources/; nothing to re-read",
-   "pass7b_reason": "quote \"देवी कात्यायनी अर्थात छठी दुर्गा\" identifies Katyayani as the sixth Durga; it does not name the newborn sixth-day rite although the citation heading says Shashthi-puja"
+   "pass7b_reason": "quote \"देवी कात्यायनी अर्थात छठी दुर्गा\" identifies Katyayani as the sixth Durga; it does not name the newborn sixth-day rite although the citation heading says Shashthi-puja",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-001": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: BS 99.3–4 (GRETIL, VQ \"samprīti^mitra^varaṇāni ca kaulave … syuḥ\"; \"vaṇiji … vaṇig^yutayaḥ\") name friendship/choice of friends and commerce, not contracts; record already says thematic only",
-   "pass7b_reason": "quote names friendship/alliance (\"samprīti mitra varaṇāni\"), not contracts"
+   "pass7b_reason": "quote names friendship/alliance (\"samprīti mitra varaṇāni\"), not contracts",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-008": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: MC 2.16 names buying and selling (\"क्रयर्क्षे विक्रयो नेष्टो\"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair",
-   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-009": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: MC 2.16 names buying and selling (\"क्रयर्क्षे विक्रयो नेष्टो\"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair",
-   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 with Piyushadhara/Pitambara, printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-010": {
    "reason": "PASS7C re-read: still unresolved: no_source_passage: editorial disambiguation record; there is no single cited page to quote from",
-   "pass7b_reason": "no_quote_on_record: citation \"Editorial disambiguation based on MC2.16–17,27,42 and Manu8.4–7\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Editorial disambiguation based on MC2.16–17,27,42 and Manu8.4–7\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-011": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage \"Selling for Profit\" (\"Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling.\"); contracts/agreements are not named",
-   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha first-edition1948, printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha first-edition1948, printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-017": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage \"Selling for Profit\" (\"Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling.\"); contracts/agreements are not named",
-   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-018": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage \"Selling for Profit\" (\"Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling.\"); contracts/agreements are not named",
-   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-019": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage \"Selling for Profit\" (\"Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling.\"); contracts/agreements are not named",
-   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Raman Muhurtha1948 printed112/PDF105\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "CONTRACTS-021": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: MC 2.16 names buying and selling (\"क्रयर्क्षे विक्रयो नेष्टो\"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair",
-   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 commentary printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"MC2.16 commentary printed84–85/PDF138–139\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "GOLD_JEWELLERY_PURCHASE-002": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: MC 2.16 names buying in general (\"क्रये शुभाः\"); gold/jewellery not named",
-   "pass7b_reason": "quote names purchase in general (\"क्रये शुभाः\"), not gold/jewellery"
-  },
-  "JATAKARMA-004-P3C01": {
-   "reason": "PASS7C re-read: still unresolved: source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"Jatakarma\") but the record carries no quote, so the rule wording cannot be checked. Split child of JATAKARMA-004 (parent quote not used: decided from own quote only)."
-  },
-  "JATAKARMA-004-P3C02": {
-   "reason": "PASS7C re-read: still unresolved: source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"Jatakarma\") but the record carries no quote, so the rule wording cannot be checked. Split child of JATAKARMA-004 (parent quote not used: decided from own quote only)."
-  },
-  "JATAKARMA-004-P3C03": {
-   "reason": "PASS7C re-read: still unresolved: source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"Jatakarma\") but the record carries no quote, so the rule wording cannot be checked. Split child of JATAKARMA-004 (parent quote not used: decided from own quote only)."
+   "pass7b_reason": "quote names purchase in general (\"क्रये शुभाः\"), not gold/jewellery",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "SIMANTONNAYANA-005-P3C01": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: re-read MC 5.9 (typed e-text): \"स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव\" names marriage and the CLASS \"गर्भसंस्कार\", not simanta by name; the verse does not say which rites the class contains",
-   "pass7b_reason": "quote names the class \"गर्भसंस्कार\" (and विवाह), not simanta by name; citation verse number only"
+   "pass7b_reason": "quote names the class \"गर्भसंस्कार\" (and विवाह), not simanta by name; citation verse number only",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "SIMANTONNAYANA-005-P3C02": {
    "reason": "PASS7C re-read: still unresolved: activity_not_named: re-read MC 5.9 (typed e-text): \"स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव\" names marriage and the CLASS \"गर्भसंस्कार\", not simanta by name; the verse does not say which rites the class contains",
-   "pass7b_reason": "quote names the class \"गर्भसंस्कार\" (and विवाह), not simanta by name; citation verse number only"
+   "pass7b_reason": "quote names the class \"गर्भसंस्कार\" (and विवाह), not simanta by name; citation verse number only",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "TRAVEL-010": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Shri BhumaNiketan ShubhMuhurt (web page, imprint unidentified) has no copy in sources/; nothing to re-read",
-   "pass7b_reason": "no_quote_on_record: citation \"Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from."
+   "pass7b_reason": "no_quote_on_record: citation \"Shri BhumaNiketan ShubhMuhurt, Chandra-vasa section\" gives work/chapter/verse or page only and does not name the activity; no quote to decide from.",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "VEHICLE_PURCHASE-002-P3C01": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-002 (parent quote not used: decided from own quote only)."
+   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-002 (parent quote not used: decided from own quote only).",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "VEHICLE_PURCHASE-002-P3C02": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-002 (parent quote not used: decided from own quote only)."
+   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-002 (parent quote not used: decided from own quote only).",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "VEHICLE_PURCHASE-003-P3C02": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-003 (parent quote not used: decided from own quote only)."
+   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-003 (parent quote not used: decided from own quote only).",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   },
   "VEHICLE_PURCHASE-003-P3C03": {
    "reason": "PASS7C re-read: still unresolved: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/",
-   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-003 (parent quote not used: decided from own quote only)."
+   "pass7b_reason": "no_quote_on_record: the citation section heading names the activity (\"vehicle purchase\") but the record carries no quote, so the rule wording cannot be checked. Split child of VEHICLE_PURCHASE-003 (parent quote not used: decided from own quote only).",
+   "pass7d_status": "still unresolved in frozen_pass7d/rules.json (value \"unresolved\"); not deciding"
   }
  },
  "provenance": {
@@ -3519,6 +3570,40 @@
    "frozen_manifest_sha256": "30fb954a7edbd7fef595c12db78f83f11eea152ea6193dbf65f48e7cd5cc67ca",
    "moved_to_tags": 562,
    "still_unresolved": 21
+  },
+  "pass7d": {
+   "frozen_manifest": "frozen_pass7d/FROZEN_PASS7D_MANIFEST.json",
+   "frozen_manifest_sha256": "15e4d86a89594d7477bdc00af15e9e53e41fe0c39e9399e04881157409a20117",
+   "rules_sha256": "212bf16b825ab0ff696aa191202f7962a99a61fa5b4d6a024596f666f1aba83b",
+   "changed_tags": [
+    "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+    "GRIHA_PRAVESH_NEW-002-P3C01",
+    "GRIHA_PRAVESH_NEW-002-P3C02",
+    "JATAKARMA-004-P3C01",
+    "JATAKARMA-004-P3C02",
+    "JATAKARMA-004-P3C03"
+   ],
+   "still_unresolved": 18,
+   "adjacent_verse_tier_records": [
+    "ANNAPRASHANA-006-P3C01",
+    "ANNAPRASHANA-006-P3C02",
+    "ANNAPRASHANA-006-P3C03",
+    "ANNAPRASHANA-006-P3C04",
+    "GARBHADHANA-005-P3C01",
+    "GARBHADHANA-005-P3C02",
+    "GARBHADHANA-005-P3C03",
+    "GARBHADHANA-005-P3C04",
+    "GARBHADHANA-005-P3C05",
+    "IDOL_PRATISHTHA-002-P3C01",
+    "IDOL_PRATISHTHA-002-P3C02",
+    "IDOL_PRATISHTHA-002-P3C03",
+    "IDOL_PRATISHTHA-002-P3C04",
+    "KARNAVEDHA-004-C01",
+    "KARNAVEDHA-004-C02",
+    "KARNAVEDHA-004-C03",
+    "KARNAVEDHA-004-C04",
+    "UPANAYANA-005-P3C06"
+   ]
   }
  }
 }

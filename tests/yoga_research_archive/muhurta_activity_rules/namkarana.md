@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NAMKARANA-001
@@ -21,7 +21,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
+- [VQ] “ब्राह्मणाचें नामकरण बाराव्या किंवा क्वचित्‌ अकराव्या दिवशीं करावें.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names the activity: "नामकरण"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NAMKARANA-001@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-002
@@ -63,7 +73,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
+- [VQ] “सोमवार, बुधवार, गुरुवार व शुक्रवार हे शुभ होत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NAMKARANA-003@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-004
@@ -82,7 +102,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
+- [VQ] “अश्विनी, तीन उत्तरा, रोहिणी, मृग, पुनर्वसु, पुष्य, हस्त, स्वाती, अनुराधा, श्रवण, धनिष्ठा, शततारका व रेवती”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NAMKARANA-004@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-005
@@ -101,7 +131,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
+- [VQ] “वृषभ, सिंह व वृश्चिक हीं लग्नें प्रशस्त होत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NAMKARANA-005@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-006
@@ -120,7 +160,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Namakarana or naming the child:—The proper day for this ceremony would be the 10th, 12th or 16th day of the child's birth.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Namakarana"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NAMKARANA-006@pass2
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
+
+- pass7c_note: continues "If this is not possible, then an auspicious day must be fixed for the purpose."
 
 
 ### NAMKARANA-007
@@ -139,6 +191,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The 4th, 6th, 8th, 9th, 12th, 14th lunar days and Full Moon and New Moon should be avoided.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Namakarana" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
+
 
 ### NAMKARANA-008
 
@@ -155,6 +217,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “As far as possible, the lagna must be rendered strong and the 8th house should be unoccupied.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Namakarana" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
 
 
 ### NAMKARANA-009
@@ -175,6 +247,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “nāma.ca.asmai.dadyur”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "nāma ca asmai dadyur" (give him a name)
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### NAMKARANA-010
 
@@ -193,6 +271,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “catur.akṣaram.vā.”
+
+- Context quote (pass7c) [VQ] “catur.akṣaram.vā./”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "nāma.ca.asmai.dadyur (1.15.4)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.15.5 (GRETIL typed e-text)
 
 
 ### NAMKARANA-011
@@ -213,6 +301,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “nakṣatranāma ca nirdiśati”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "nakṣatranāma ca nirdiśati" (declares a star-name)
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### NAMKARANA-012
 
@@ -231,6 +325,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
 
 - [VQ] “tadrahasyaṃ bhavati”
+
+- Context quote (pass7c) [VQ] “tadrahasyaṃ bhavati // ĀpGs_15.3 //”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "nakṣatranāma ca nirdiśati (15.2)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 15.3 (GRETIL typed e-text)
 
 
 ### NAMKARANA-013
@@ -251,6 +355,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “daśamyāmutthitāyāṃ snātāyāṃ”
 
+- Context quote (pass7c) [VQ] “daśamyāmutthitāyāṃ snātāyāṃ putrasya nāma dadhāti pitā māteti”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the naming: "putrasya nāma dadhāti"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 15.8 (GRETIL typed e-text)
+
 
 ### NAMKARANA-014
 
@@ -269,6 +383,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm
 
 - [VQ] “nāmadheyaṃ daśamyāṃ tu dvādaśyāṃ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "nāmadheyaṃ"
+
+- source_activity_pair_support_revision: pass7b
 
 
 ### NAMKARANA-015
@@ -289,6 +409,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “tad asyaitad guhyam eva nāma bhavati”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "guhyam eva nāma"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### NAMKARANA-002-P3C01
 
@@ -307,6 +433,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NAMKARANA-002
 
@@ -333,6 +465,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NAMKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -357,6 +495,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NAMKARANA-002
 
@@ -383,6 +527,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NAMKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -407,6 +557,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NAMKARANA-002
 
@@ -433,6 +589,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NAMKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -457,6 +619,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NAMKARANA-002
 
@@ -483,6 +651,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NAMKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -507,6 +681,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z80517015359/view
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NAMKARANA-002
 
@@ -533,6 +713,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NAMKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -558,6 +744,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “अहन्येकादशे नाम”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -578,6 +766,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०
 
 - [VQ] “पितैव दशमेहनि”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -600,6 +790,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “બારમા દિવસે”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -618,6 +810,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
@@ -642,6 +836,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -665,6 +861,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -687,6 +885,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
@@ -713,6 +913,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “चंद्रताराबलोपेते”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -738,6 +940,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “चंद्रताराबलोपेते”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -760,6 +964,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
 
@@ -785,6 +991,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
 
 - [VQ] “athāto nāmakarma pūrvapakṣe puṇye nakṣatre dvādaśayāṃ vā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### COIN_MINTING-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730235453/view
 
+- [VQ] “मृदुध्रुवक्षिप्रचरेषुभेषुयोगेप्रशस्तेशनि चंद्रवर्ज्ये वारेतिथौपूर्णजयाह्वयेचमुद्राप्रतिष्ठाशुभदाहिराज्ञाम्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "मुद्राप्रतिष्ठा" (Marathi: "टांकशाळेंत नाणें पाडावें")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: COIN_MINTING-002@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Rajamudra
 
 
 ### COIN_MINTING-001-P3C01
@@ -61,11 +71,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मुद्राणां पातनं सद्ध्रुवमृदुचरभक्षिप्रभैर्वीन्दुसौरे घस्रे पूर्णाजयाख्ये न च गुरुभृगुजास्ते विलग्ने शुभैः स्यात् वस्त्राणां क्षालनं सद्वसुहयदिनकृत्पञ्चकादित्यपुष्ये नो रिक्तापर्वषष्ठीपितृदिनरविजज्ञेषु कार्यं कदापि २०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "मुद्राणां पातनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: COIN_MINTING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of COIN_MINTING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.20 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### COIN_MINTING-001-P3C02
@@ -84,11 +104,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मुद्राणां पातनं सद्ध्रुवमृदुचरभक्षिप्रभैर्वीन्दुसौरे घस्रे पूर्णाजयाख्ये न च गुरुभृगुजास्ते विलग्ने शुभैः स्यात् वस्त्राणां क्षालनं सद्वसुहयदिनकृत्पञ्चकादित्यपुष्ये नो रिक्तापर्वषष्ठीपितृदिनरविजज्ञेषु कार्यं कदापि २०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "मुद्राणां पातनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: COIN_MINTING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of COIN_MINTING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.20 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### COIN_MINTING-001-P3C03
@@ -107,11 +137,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मुद्राणां पातनं सद्ध्रुवमृदुचरभक्षिप्रभैर्वीन्दुसौरे घस्रे पूर्णाजयाख्ये न च गुरुभृगुजास्ते विलग्ने शुभैः स्यात् वस्त्राणां क्षालनं सद्वसुहयदिनकृत्पञ्चकादित्यपुष्ये नो रिक्तापर्वषष्ठीपितृदिनरविजज्ञेषु कार्यं कदापि २०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "मुद्राणां पातनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: COIN_MINTING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of COIN_MINTING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.20 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### COIN_MINTING-001-P3C04
@@ -130,11 +170,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मुद्राणां पातनं सद्ध्रुवमृदुचरभक्षिप्रभैर्वीन्दुसौरे घस्रे पूर्णाजयाख्ये न च गुरुभृगुजास्ते विलग्ने शुभैः स्यात् वस्त्राणां क्षालनं सद्वसुहयदिनकृत्पञ्चकादित्यपुष्ये नो रिक्तापर्वषष्ठीपितृदिनरविजज्ञेषु कार्यं कदापि २०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "मुद्राणां पातनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: COIN_MINTING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of COIN_MINTING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.20 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### COIN_MINTING-001-P3C05
@@ -153,11 +203,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मुद्राणां पातनं सद्ध्रुवमृदुचरभक्षिप्रभैर्वीन्दुसौरे घस्रे पूर्णाजयाख्ये न च गुरुभृगुजास्ते विलग्ने शुभैः स्यात् वस्त्राणां क्षालनं सद्वसुहयदिनकृत्पञ्चकादित्यपुष्ये नो रिक्तापर्वषष्ठीपितृदिनरविजज्ञेषु कार्यं कदापि २०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "मुद्राणां पातनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: COIN_MINTING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of COIN_MINTING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.20 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ## Unindexed factors

@@ -2,7 +2,7 @@
 
 Event-triggered birth rite is not an elective birth-delivery or Caesarean timing rule.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### JATAKARMA-001
@@ -22,6 +22,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “तज्जातकर्मादि शिशोर्विधेयं”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "जातकर्मादि"
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: JATAKARMA-001@pass2
 
@@ -63,7 +69,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130624051529/view
 
+- [VQ] “जन्मतोनंतरंकार्यंजातकर्मयथाविधि दैवादतीतकालंचेदतीतेसूतकेभवेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "जातकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: JATAKARMA-003@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051529_body.txt), Jatakarma, Baijavapa via Hemadri
 
 
 ### JATAKARMA-004
@@ -105,6 +121,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “kumāram.jātam.purā.anyair.ālambhāt”
 
+- Context quote (pass7c) [VQ] “kumāram.jātam.purā.anyair.ālambhāt.sarpir.madhunī.hiraṇya.nikāṣam.hiraṇyena.prāśayet”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the newborn and the birth-feeding rite ("kumāram.jātam … prāśayet"); the word jātakarma is not used
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.15.1 (GRETIL typed e-text)
+
 
 ### JATAKARMA-006
 
@@ -123,6 +149,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm
 
 - [VQ] “prāṅ nābhivardhanāt”
+
+- Context quote (pass7c) [VQ] “prāṅ nābhivardhanāt puṃso jātakarma vidhīyate”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "jātakarma"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Manu 2.29 (GRETIL typed e-text)
 
 
 ### JATAKARMA-007
@@ -143,6 +179,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “jāte 'gnim”
 
+- Context quote (pass7c) [VQ] “jāte 'gnim upasamādhāyāṅka ādhāya kaṃse pṛṣadājyaṃ saṃnīya pṛṣadājyasyopaghātaṃ juhoti”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names the occasion: "jāte" (on birth)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: BAU 6.4.24 (GRETIL typed e-text)
+
 
 ### JATAKARMA-008
 
@@ -162,6 +208,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “dakṣiṇaṃ karṇam abhinidhāya vāg vāg iti triḥ”
 
+- Context quote (pass7c) [VQ] “athāsya dakṣiṇaṃ karṇam abhinidhāya vāg vāg iti triḥ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: birth-rite sequence opened by 6.4.24 "jāte"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: BAU 6.4.25 (GRETIL typed e-text)
+
 
 ### JATAKARMA-002-P3C01
 
@@ -179,11 +235,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तज्जातकर्मादि शिशोर्विधेयं पर्वाख्यरिक्तोनतिथौ शुभेऽह्नि एकादशे द्वादशकेऽपि घस्रे मृदुध्रुवक्षिप्रवरोडुषु स्यात् ११”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जातकर्मादि"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: JATAKARMA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.11 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### JATAKARMA-002-P3C02
@@ -202,11 +268,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तज्जातकर्मादि शिशोर्विधेयं पर्वाख्यरिक्तोनतिथौ शुभेऽह्नि एकादशे द्वादशकेऽपि घस्रे मृदुध्रुवक्षिप्रवरोडुषु स्यात् ११”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जातकर्मादि"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: JATAKARMA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.11 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### JATAKARMA-004-P3C01
@@ -215,7 +291,7 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: pass7d / changed_pass7d
 
 - [Interp.] Father under Jyotishtoma initiation: defer until avabhrtha.
 
@@ -225,11 +301,27 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512021020/view
 
+- [VQ] “ज्योतिष्टोम यज्ञाची जर दीक्षा घेतलेली असेल, तर ती घेणारानें स्वतः अथवा दुसर्‍याकडून जातकर्म करुं किंवा करवूं नये. यज्ञाच्या शेवटीं अवमृथस्नान होऊन दीक्षा संपल्यावर स्वतःच तें (जातकर्म) करावें.”
+
+- Sanskrit witness (pass7d) [TRANSCRIBED] “ज्योतिष्टोमादिदीक्षावता स्वयमन्येन वा जातकर्म न कार्यं किं तु अवभृथस्नानांते दीक्षां विसृज्य स्वयं कार्यम् ॥” — Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 "अथ जातकर्म" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/pass7d/ds_khemraj1907_n172.jpg)
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "धर्मसिंधु - जातकर्मसंस्कारविधि" names the rite and the sentence names "जातकर्म"
+
+- source_activity_pair_support_revision: pass7d
+
 - split_from: JATAKARMA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7d_note: Marathi prints "अवमृथस्नान" for अवभृथस्नान; the Sanskrit has "अवभृथस्नानांते"
+
+- pass7d_source_local_copy: sources/pass7d/z80512021020_body.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, local_copy, pass7d_note, pass7d_sanskrit_witness_local_copy, pass7d_sanskrit_witness_locator, pass7d_sanskrit_witness_quote, pass7d_sanskrit_witness_quote_kind, quote, quote_kind, revision, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision, source_activity_pair_support_unresolved_reason
 
 
 ### JATAKARMA-004-P3C02
@@ -238,7 +330,7 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: pass7d / changed_pass7d
 
 - [Interp.] Some authorities defer under death impurity until it ends.
 
@@ -248,11 +340,25 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512021020/view
 
+- [VQ] “मृताशौच (सुतक) असतांना जर जनन होईल, तर सुतक फिटल्यावर जातकर्म करावें असें कांहीं ग्रंथकार सांगतात.”
+
+- Sanskrit witness (pass7d) [TRANSCRIBED] “केचिन्मृताशौचे पुत्रजनने जातकर्माशौचांते कार्यमित्याहुः ॥” — Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 "अथ जातकर्म" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/pass7d/ds_khemraj1907_n172.jpg)
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "धर्मसिंधु - जातकर्मसंस्कारविधि" names the rite and the sentence names "जातकर्म"
+
+- source_activity_pair_support_revision: pass7d
+
 - split_from: JATAKARMA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7d_source_local_copy: sources/pass7d/z80512021020_body.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, local_copy, pass7d_sanskrit_witness_local_copy, pass7d_sanskrit_witness_locator, pass7d_sanskrit_witness_quote, pass7d_sanskrit_witness_quote_kind, quote, quote_kind, revision, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision, source_activity_pair_support_unresolved_reason
 
 
 ### JATAKARMA-004-P3C03
@@ -261,7 +367,7 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: pass7d / changed_pass7d
 
 - [Interp.] Birth impurity has an immediate-purification provision; distinguish from death impurity.
 
@@ -271,11 +377,27 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512021020/view
 
+- [VQ] “सपिंडाचें सोयर असतांनाच जर जनन होईल, तर पित्याला-स्नान, दान व जातकर्म करण्यास तत्काळ शुद्धि आहे.”
+
+- Sanskrit witness (pass7d) [TRANSCRIBED] “अन्यसपिंडाशौचमध्ये जननेपि पितुस्तात्कालिकी स्नानदानादौ जातकर्मणि च शुद्धिः ॥” — Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 "अथ जातकर्म" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/pass7d/ds_khemraj1907_n172.jpg)
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "धर्मसिंधु - जातकर्मसंस्कारविधि" names the rite and the sentence names "जातकर्म"
+
+- source_activity_pair_support_revision: pass7d
+
 - split_from: JATAKARMA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7d_note: Marathi "सपिंडाचें सोयर" (a sapinda's birth impurity); the Sanskrit says "अन्यसपिंडाशौचमध्ये" (during another sapinda's impurity) without naming birth, and contrasts it with "मृताशौचे" in the next sentence
+
+- pass7d_source_local_copy: sources/pass7d/z80512021020_body.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, local_copy, pass7d_note, pass7d_sanskrit_witness_local_copy, pass7d_sanskrit_witness_locator, pass7d_sanskrit_witness_quote, pass7d_sanskrit_witness_quote_kind, quote, quote_kind, revision, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision, source_activity_pair_support_unresolved_reason
 
 
 ### JATAKARMA-009
@@ -295,6 +417,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “पिता तत्कालमाचरेत्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -321,6 +445,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “एकादशेह्नि वा”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -345,6 +471,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “कालातिक्रमणे विदुः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -371,6 +499,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “प्रसवे जातकर्म”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -394,6 +524,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “श्राद्धं चाभ्युदयात्मकम्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -414,6 +546,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 
@@ -441,6 +575,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
 - [TRANSCRIBED] “पितृपूजनपूर्वकम्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### PLOUGHING-001
@@ -63,11 +63,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-001-P3C02
@@ -86,11 +96,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-001-P3C03
@@ -109,11 +129,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-001-P3C04
@@ -132,11 +162,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-001-P3C05
@@ -155,11 +195,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-002-P3C01
@@ -178,11 +228,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-002-P3C02
@@ -201,11 +261,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मूलद्वीशमघाचरध्रुवमृदुक्षिप्रैर्विनाऽर्क शनिं पापैर्हीनबलैर्विधौ जललवे शुक्रे विधौ मांसले लग्ने देवगुरौ हलप्रवहणं शस्तं न सिंहे घटे कर्काजैणधटे तनौ क्षयकरं रिक्तासु षष्ठ्यां तथा २८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "हलप्रवहणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PLOUGHING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PLOUGHING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.28 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### PLOUGHING-003
@@ -225,6 +295,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “हलप्रवहणं शुभम्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -247,6 +319,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -267,6 +341,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -291,6 +367,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “kṣetram.prakarṣayed.uttaraiḥ.proṣṭhapadaiḥ.phālgunībhī.rohiṇyā.vā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -312,6 +390,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “puṇyāhe lāṅgalayojanaṃ jyeṣṭhayā vendradaivatyam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -332,6 +412,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
 
 - [VQ] “rohiṇyāṃ kṛṣikarmāṇi kārayet”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

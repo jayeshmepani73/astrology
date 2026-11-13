@@ -2,7 +2,7 @@
 
 Separate first ritual/first union from later union; historical sex-prediction claims are not medical guidance.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### GARBHADHANA-001
@@ -65,7 +65,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GARBHADHANA-003@pass1
+
+- pass7c_quote_locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004
@@ -128,6 +138,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “trirātrānta āplutya”
 
+- Context quote (pass7c) [VQ] “atha yasya jāyām ārtavaṃ vindet tryahaṃ kaṃse na pibet | ahatavāsāḥ | naināṃ vṛṣalo na vṛṣaly apahanyāt | trirātrānta āplutya vrīhīn avaghātayet”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: BAU 6.4 conception section; the act is named "garbhaṃ dadhāmi" (6.4.21–22)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: BAU 6.4.13 (GRETIL typed e-text)
+
 
 ### GARBHADHANA-007
 
@@ -147,6 +167,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “athābhiprātar eva”
 
+- Context quote (pass7c) [VQ] “athābhiprātar eva sthālīpākāvṛtājyaṃ ceṣṭitvā sthālīpākasyopaghātaṃ juhoty”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: BAU 6.4 conception section; the act is named "garbhaṃ dadhāmi" (6.4.21–22)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: BAU 6.4.19 (GRETIL typed e-text)
+
 
 ### GARBHADHANA-001-P3C01
 
@@ -165,6 +195,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: GARBHADHANA-001
 
@@ -191,6 +227,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: GARBHADHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -214,11 +256,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-002-P3C02
@@ -237,11 +289,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-002-P3C03
@@ -260,11 +322,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-002-P3C04
@@ -283,11 +355,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C01
@@ -306,11 +388,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C02
@@ -329,11 +421,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C03
@@ -352,11 +454,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C04
@@ -375,11 +487,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C05
@@ -398,11 +520,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C06
@@ -421,11 +553,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-004-P3C07
@@ -444,11 +586,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गण्डान्तं त्रिविधं त्यजेन्निधनजन्मर्क्षे च मूलान्तकं दास्रं पौष्णमघोपरागदिवसान् पातं तथा वैधृतिम् पित्रोः श्राद्धदिनं दिवा च परिघाद्यर्धं स्वपत्नीगमे भान्युत्पातहतानि मृत्युभवनं जन्मर्क्षतः पापभम् ५ भद्राषष्ठीपर्वरिक्ताश्च सन्ध्याभौमार्कार्कीनाद्यरात्रीश्चतस्रः गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत् ६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "स्वपत्नीगमे"; 5.6 "गर्भाधानं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.5–6 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-005-P3C01
@@ -467,11 +619,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणेषु शुभैश्च पापैस्त्र्यायारिगैः पुंग्रहदृष्टलग्ने ओजांशगेऽब्जेऽपि च युग्मरात्रौ चित्रादितीज्याश्विषु मध्यमं स्यात् ७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.6 names the activity ("गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-005-P3C02
@@ -490,11 +652,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणेषु शुभैश्च पापैस्त्र्यायारिगैः पुंग्रहदृष्टलग्ने ओजांशगेऽब्जेऽपि च युग्मरात्रौ चित्रादितीज्याश्विषु मध्यमं स्यात् ७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.6 names the activity ("गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-005-P3C03
@@ -513,11 +685,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणेषु शुभैश्च पापैस्त्र्यायारिगैः पुंग्रहदृष्टलग्ने ओजांशगेऽब्जेऽपि च युग्मरात्रौ चित्रादितीज्याश्विषु मध्यमं स्यात् ७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.6 names the activity ("गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-005-P3C04
@@ -536,11 +718,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणेषु शुभैश्च पापैस्त्र्यायारिगैः पुंग्रहदृष्टलग्ने ओजांशगेऽब्जेऽपि च युग्मरात्रौ चित्रादितीज्याश्विषु मध्यमं स्यात् ७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.6 names the activity ("गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-005-P3C05
@@ -559,11 +751,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणेषु शुभैश्च पापैस्त्र्यायारिगैः पुंग्रहदृष्टलग्ने ओजांशगेऽब्जेऽपि च युग्मरात्रौ चित्रादितीज्याश्विषु मध्यमं स्यात् ७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.6 names the activity ("गर्भाधानं त्र्युत्तरेन्द्वर्कमैत्रब्राह्मस्वातीविष्णुवस्वम्बुपे सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GARBHADHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GARBHADHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.7 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GARBHADHANA-008
@@ -583,6 +785,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “जन्मर्क्षभरणीमूलं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -609,6 +813,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “व्यतीपातं वैधृतिं”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -633,6 +839,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “परिघाऽर्धकम्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -659,6 +867,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पित्रोः श्राद्धदिनं”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -683,6 +893,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “संध्यां दिवा”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -709,6 +921,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “आर्त्तवाहश्चतुष्कं”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -733,6 +947,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “विष्टिरिक्तार्कसंक्रमान्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -759,6 +975,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “अर्कसंक्रमान्”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -783,6 +1001,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “स्वातौ हस्तेऽनुराधायां”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -809,6 +1029,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “समरात्रिषु”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -833,6 +1055,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “शस्ते चंद्रे युगांशके”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -859,6 +1083,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “चित्रापुनर्वसूपुष्ये”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -883,6 +1109,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “न तत्र गुरुशुक्रास्त”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -909,6 +1137,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मलमासादिदूषणम्”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -934,6 +1164,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “गर्भाधानमृतौ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -954,6 +1186,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf130_crop.png
 

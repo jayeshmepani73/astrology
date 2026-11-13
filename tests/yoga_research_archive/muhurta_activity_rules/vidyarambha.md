@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VIDYARAMBHA-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: VIDYARAMBHA-002@pass2
+
+- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-003
@@ -61,7 +71,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: VIDYARAMBHA-003@pass2
+
+- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-004
@@ -101,7 +121,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130726001917/view
 
+- [VQ] “पक्षेपूर्णनिशाकरेप्रंतिपदंरिक्तांविहायाष्टमींषष्ठीमष्टमशुद्धभाजिभवनेप्रोक्ताक्षरस्वीकृतिः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: VIDYARAMBHA-005@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Shridhara
 
 
 ### VIDYARAMBHA-006
@@ -120,6 +150,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: activity named in a list of acts
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+
 
 ### VIDYARAMBHA-001-P3C01
 
@@ -137,11 +177,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-001-P3C02
@@ -160,11 +210,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-001-P3C03
@@ -183,11 +243,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-004-P3C01
@@ -206,11 +276,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130726001917/view
 
+- [VQ] “अक्षरस्वीकृतिंकुर्यात्प्राप्तेपंचमहायने उत्तरायणगेसूर्येकुंभमासंविवर्जयेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-004-P3C02
@@ -229,11 +309,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130726001917/view
 
+- [VQ] “अक्षरस्वीकृतिंकुर्यात्प्राप्तेपंचमहायने उत्तरायणगेसूर्येकुंभमासंविवर्जयेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-004-P3C03
@@ -252,11 +342,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130726001917/view
 
+- [VQ] “अक्षरस्वीकृतिंकुर्यात्प्राप्तेपंचमहायने उत्तरायणगेसूर्येकुंभमासंविवर्जयेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VIDYARAMBHA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VIDYARAMBHA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-007
@@ -276,6 +376,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “सौम्यायने”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -300,6 +402,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “आर्द्राख्ये श्रवणे हस्ते”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -322,6 +426,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “पंचमाब्दे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -346,6 +452,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “દેવપ્રબોધિનીથી દેવશયની”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -364,6 +472,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 

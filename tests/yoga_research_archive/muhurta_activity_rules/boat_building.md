@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BOAT_BUILDING-001
@@ -63,11 +63,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “याम्यत्रयविशाखेन्द्रसार्पपित्र्येशभिन्नभे भृग्वीज्यार्कदिने नौकाघटनं सत्तनौ शुभम् ३८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BOAT_BUILDING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BOAT_BUILDING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-001-P3C02
@@ -86,11 +96,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “याम्यत्रयविशाखेन्द्रसार्पपित्र्येशभिन्नभे भृग्वीज्यार्कदिने नौकाघटनं सत्तनौ शुभम् ३८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BOAT_BUILDING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BOAT_BUILDING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-001-P3C03
@@ -109,11 +129,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “याम्यत्रयविशाखेन्द्रसार्पपित्र्येशभिन्नभे भृग्वीज्यार्कदिने नौकाघटनं सत्तनौ शुभम् ३८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BOAT_BUILDING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BOAT_BUILDING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-002-P3C01
@@ -132,11 +162,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730235453/view
 
+- [VQ] “पौष्णाश्विनीतुरगवारुणमित्रचित्राशीतोष्णरश्मिवसवोनलवंत्यमूनि वारेचजीवभृगुनंदनकेप्रशस्तनौकादिसंघटनवाहनमेषुकुर्यात्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "नौकादिसंघटन"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BOAT_BUILDING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BOAT_BUILDING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
 
 
 ### BOAT_BUILDING-002-P3C02
@@ -155,11 +195,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730235453/view
 
+- [VQ] “पौष्णाश्विनीतुरगवारुणमित्रचित्राशीतोष्णरश्मिवसवोनलवंत्यमूनि वारेचजीवभृगुनंदनकेप्रशस्तनौकादिसंघटनवाहनमेषुकुर्यात्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "नौकादिसंघटन"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BOAT_BUILDING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BOAT_BUILDING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
 
 
 ### BOAT_BUILDING-003
@@ -204,6 +254,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
 
 - [VQ] “नावो घट्टनं तारणं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

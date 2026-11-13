@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VASTU_SHANTI-001
@@ -22,6 +22,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “मृदु ध्रुवक्षिप्रचरेषु मूलभे वास्त्वर्चनं भूतबलिं च कारयेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "वास्त्वर्चनं भूतबलिं च"
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: VASTU_SHANTI-001@pass2
 
@@ -63,7 +69,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000521/view
 
+- [VQ] “जीर्णोद्धारेतथोद्यानेतथा गृहनिवेशने नवप्रासादभवनेप्रासादपरिवर्तने द्वाराभिवर्तनेतद्वत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "वास्तूपशमनंकुर्यात्"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: VASTU_SHANTI-003@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000521_body.txt), Grihapravesha, Matsya quoted
 
 
 ### VASTU_SHANTI-004
@@ -84,6 +100,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya”
 
+- Context quote (pass7c) [VQ] “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya brāhmaṇān bhojayed”
+
+- source_activity_pair_support: related_rite_context_not_activity_named
+
+- source_activity_pair_support_basis: the sprinkling closes the house-building and entry rite of ĀpGS 17; vāstu-śānti as such is not named
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 17.13 (GRETIL typed e-text)
+
 
 ### VASTU_SHANTI-002-P3C01
 
@@ -101,11 +127,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मृदु ध्रुवक्षिप्रचरेषु मूलभे वास्त्वर्चनं भूतबलिं च कारयेत् त्रिकोणकेन्द्रायधनत्रिगैः शुभैर्लग्ने त्रिषष्ठायगतैश्च पापकैः ३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वास्त्वर्चनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VASTU_SHANTI-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VASTU_SHANTI-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: the lagna half of the verse may also govern the entry of 13.4
 
 
 ### VASTU_SHANTI-002-P3C02
@@ -124,11 +162,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मृदु ध्रुवक्षिप्रचरेषु मूलभे वास्त्वर्चनं भूतबलिं च कारयेत् त्रिकोणकेन्द्रायधनत्रिगैः शुभैर्लग्ने त्रिषष्ठायगतैश्च पापकैः ३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वास्त्वर्चनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: VASTU_SHANTI-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VASTU_SHANTI-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: the lagna half of the verse may also govern the entry of 13.4
 
 
 ### VASTU_SHANTI-005
@@ -148,6 +198,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “वास्तोरभ्यर्चनं शस्तं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -172,6 +224,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “बलिदानपुरःसरम्”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -195,6 +249,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “वास्तुहोमं तु कारयेत्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -215,6 +271,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
 
 - [VQ] “puṇye nakṣatre gṛhaśāntimārabhetā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### WELL_DIGGING-001
@@ -21,7 +21,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मित्रार्कध्रुववासवाम्बुपमघातोयान्त्यपुष्येन्दुभिः पापैर्हीनबलैस्तनौ सुरगुरौ ज्ञे वा भृगौ खे विधौ आप्ये सर्वजलाशयस्य खननं व्यम्भोमघैः सेन्द्रभै स्तैर्नृत्यं हिबुके शुभैस्तनुगृहे ज्ञेऽब्जे ज्ञराशौ शुभम् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जलाशयस्य खननं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: WELL_DIGGING-001@pass2
+
+- pass7c_quote_locator: MC 2.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### WELL_DIGGING-002
@@ -84,7 +94,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नकालनियमस्तत्रसलिलंतत्रकारणम्‍”
 
+- Context quote (pass7c) [VQ] “तस्मिन्सलिलसंपूर्णेकार्तिकेतुविशेषतः मुनयः केचिदिच्छंतिव्यतीतेचोत्तरायणे नकालनियमस्तत्रसलिलंतत्रकारणम्”
+
+- source_activity_pair_support: related_rite_context_not_activity_named
+
+- source_activity_pair_support_basis: the verse is about consecrating a reservoir already full of water (Marathi: "जलाशयाची प्रतिष्ठा"); digging is not named
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: WELL_DIGGING-004@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Bhavishya via Hemadri; Dipika
 
 
 ### WELL_DIGGING-002-P3C01
@@ -103,11 +123,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मित्रार्कध्रुववासवाम्बुपमघातोयान्त्यपुष्येन्दुभिः पापैर्हीनबलैस्तनौ सुरगुरौ ज्ञे वा भृगौ खे विधौ आप्ये सर्वजलाशयस्य खननं व्यम्भोमघैः सेन्द्रभै स्तैर्नृत्यं हिबुके शुभैस्तनुगृहे ज्ञेऽब्जे ज्ञराशौ शुभम् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जलाशयस्य खननं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### WELL_DIGGING-002-P3C02
@@ -126,11 +156,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मित्रार्कध्रुववासवाम्बुपमघातोयान्त्यपुष्येन्दुभिः पापैर्हीनबलैस्तनौ सुरगुरौ ज्ञे वा भृगौ खे विधौ आप्ये सर्वजलाशयस्य खननं व्यम्भोमघैः सेन्द्रभै स्तैर्नृत्यं हिबुके शुभैस्तनुगृहे ज्ञेऽब्जे ज्ञराशौ शुभम् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जलाशयस्य खननं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### WELL_DIGGING-002-P3C03
@@ -149,11 +189,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मित्रार्कध्रुववासवाम्बुपमघातोयान्त्यपुष्येन्दुभिः पापैर्हीनबलैस्तनौ सुरगुरौ ज्ञे वा भृगौ खे विधौ आप्ये सर्वजलाशयस्य खननं व्यम्भोमघैः सेन्द्रभै स्तैर्नृत्यं हिबुके शुभैस्तनुगृहे ज्ञेऽब्जे ज्ञराशौ शुभम् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जलाशयस्य खननं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### WELL_DIGGING-002-P3C04
@@ -172,11 +222,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मित्रार्कध्रुववासवाम्बुपमघातोयान्त्यपुष्येन्दुभिः पापैर्हीनबलैस्तनौ सुरगुरौ ज्ञे वा भृगौ खे विधौ आप्ये सर्वजलाशयस्य खननं व्यम्भोमघैः सेन्द्रभै स्तैर्नृत्यं हिबुके शुभैस्तनुगृहे ज्ञेऽब्जे ज्ञराशौ शुभम् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जलाशयस्य खननं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### WELL_DIGGING-003-P3C01
@@ -195,11 +255,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “हस्तेचांबुपपौष्णकेशवमघामित्रोत्तरारोहिणीदेवेज्येषुच”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "कूपतडागकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-003-P3C02
@@ -218,11 +288,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “हस्तोमृगानुराधापुष्यधनिष्ठोत्तराणिरोहिण्यः शतभिषगित्यारंभेकूपानांशस्यतेभगणः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "आरंभेकूपानां"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-003-P3C03
@@ -241,11 +321,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “शुक्रसौम्यशशभृद्वागीशवारांशके”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "कूपतडागकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-003-P3C04
@@ -264,11 +354,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “रिक्तांछिद्रतिथिंविहाय”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "कूपतडागकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-003-P3C05
@@ -287,11 +387,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “वृषभेनक्रेकुलीरेघटेमीने”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "कूपतडागकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-003-P3C06
@@ -310,11 +420,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004009/view
 
+- [VQ] “शंसंतिशुद्धष्टमे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "कूपतडागकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: WELL_DIGGING-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of WELL_DIGGING-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004009_body.txt), Kshudrakala, Varaha
 
 
 ### WELL_DIGGING-005
@@ -334,6 +454,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “वापीकूपतडागाद्या”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
@@ -358,6 +480,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “वापीकूपतडागानामारंभः”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -378,6 +502,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf78.png
 

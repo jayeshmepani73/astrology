@@ -2,7 +2,7 @@
 
 Earth worship, digging, foundation and full building start are distinct events; MC geharambha is direct for building commencement, not every modern bhoomi pujan.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BHOOMI_PUJAN_SHILANYAS-001
@@ -21,7 +21,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “कुम्भेऽर्के फाल्गुने प्रागपरमुखगृहं श्रावणे सिंहककर्योः पौषे नक्रे च याम्योत्तरमुखसदनं गोजगेऽर्के च राधे मार्गे जूकालिगे सद् ध्रुवमृदुवरुणस्वातिवस्वर्कपुष्यैः सूतीगेहं त्वदित्यां हरिभविधिभयोस्तत्र शस्तः प्रवेशः १५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "प्रागपरमुखगृहं" in the vāstu chapter
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-001@pass2
+
+- pass7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: same verse: "सूतीगेहं … तत्र शस्तः प्रवेशः"
 
 
 ### BHOOMI_PUJAN_SHILANYAS-002
@@ -42,7 +54,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके”
 
+- Context quote (pass7c) [VQ] “भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके व्यष्टान्त्यस्थैः शुभैर्गेहारम्भस्त्र्यायारिगैः खलैः १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गेहारम्भः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-002@pass2
+
+- pass7c_quote_locator: MC 12.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BHOOMI_PUJAN_SHILANYAS-003
@@ -61,7 +83,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “कुम्भेऽर्के फाल्गुने प्रागपरमुखगृहं श्रावणे सिंहककर्योः पौषे नक्रे च याम्योत्तरमुखसदनं गोजगेऽर्के च राधे मार्गे जूकालिगे सद् ध्रुवमृदुवरुणस्वातिवस्वर्कपुष्यैः सूतीगेहं त्वदित्यां हरिभविधिभयोस्तत्र शस्तः प्रवेशः १५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "प्रागपरमुखगृहं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-003@pass2
+
+- pass7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 12.16 (alternative authors, "गेहं") and 12.17 (lunar-fortnight facing) continue
 
 
 ### BHOOMI_PUJAN_SHILANYAS-004
@@ -80,7 +114,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “देवालये गेहविधौ जलाशये राहोर्मुखं शम्भुदिशो विलोमतः मीनार्कसिंहार्कमगार्कतस्त्रिभे खाते मुखात् पृष्ठविदिक्शुभा भवेत् १९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गेहविधौ … खाते"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-004@pass2
+
+- pass7c_quote_locator: MC 12.19 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 12.13–14 ("गेहाद्यारम्भे") also cited
 
 
 ### BHOOMI_PUJAN_SHILANYAS-005
@@ -101,6 +147,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “सूत्रारंभः शिलान्यासः स्तंभारंभः प्रशस्यते”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "शिलान्यासः"
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-005@pass2
 
 
@@ -120,7 +172,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000349/view
 
+- [VQ] “पौषाषाढनिषेधस्तुप्रधानगृहपरः नप्रधानगृहारंभंकुर्यात्पौषेशुचावपीतितत्रैवोक्तेः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "गृहारंभं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: BHOOMI_PUJAN_SHILANYAS-006@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000349_body.txt), Griharambha, Kaladarsha / Karanatantra
 
 
 ### BHOOMI_PUJAN_SHILANYAS-007
@@ -141,6 +203,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “dakṣiṇāpratyakpravaṇam”
 
+- Context quote (pass7c) [VQ] “dakṣiṇāpratyakpravaṇamagarāvakāśamuddhatya”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the house site ("agarāvakāśam", typed e-text spelling) at the start of the house-building rite
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 17.1 (GRETIL typed e-text)
+
 
 ### BHOOMI_PUJAN_SHILANYAS-008
 
@@ -158,6 +230,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “In elections bearing on house building, avoid both Raja and Agni panchaka.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names house building
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+
+- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+
 
 ### BHOOMI_PUJAN_SHILANYAS-009
 
@@ -174,6 +258,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “In elections bearing on house building, avoid both Raja and Agni panchaka.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names house building
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+
+- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### BHOOMI_PUJAN_SHILANYAS-010
@@ -193,6 +289,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “गृहारंभप्रवेशनम्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
@@ -215,6 +313,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -235,6 +335,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf205.png
 
@@ -259,6 +361,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -281,6 +385,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf209.png
 
@@ -305,6 +411,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -327,6 +435,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf211.png
 
@@ -353,6 +463,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “śālāṃ kārayiṣyamāṇa āpūryamāṇapakṣe puṇye nakṣatre”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -373,6 +485,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm
 
 - [VQ] “śālāṃ kārayiṣyannudagayana āpūryamāṇapakṣe rohiṇyāṃ triṣu cottareṣv”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -395,6 +509,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “puṇyāhe śālāṃ kārayet”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -415,6 +531,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
 
 - [VQ] “na pratyagdvāraṃ kurvīta”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -437,6 +555,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “māsāḥ syurgṛhanirmāṇe putrārogyadhanapradāḥ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -457,6 +577,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “mṛdudhruvakṣiprabheṣu riktāmāvarjite dine”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -479,6 +601,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “māghaṃ caiva parityajya śeṣamāse gṛhaṃ śubhaṃ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -500,6 +624,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “svātī hastānurādhā ca gṛhārambhe praśasyate”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -520,6 +646,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
 
 - [VQ] “siṃharāśigate jīve gurvāditye malimluce”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

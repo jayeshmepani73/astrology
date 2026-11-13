@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### DVIRAGAMANA-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “दैत्येज्यो ह्यभिमुखदक्षिणे यदि स्याद् गच्छेयुर्न हि शिशुगर्भिणीनवोढाः बालश्चेद्व्रजति विपद्यते नवोढा चेद्वन्ध्या भवति च गर्भिणी त्वगर्भा २ नगरप्रवेशविषयाद्यपद्रवे करपीडने विबुधतीर्थयात्रयोः नृपपीडने नववधूप्रवेशने प्रतिभार्गवो भवति दोषकृन्न हि ३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC section heading names the activity: "द्विरागमनप्रकरणम् ८"; 8.3 lists exemptions ("नववधूप्रवेशने")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: DVIRAGAMANA-002@pass2
+
+- pass7c_quote_locator: MC 8.2–3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C01
@@ -61,11 +71,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C02
@@ -84,11 +104,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C03
@@ -107,11 +137,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C04
@@ -130,11 +170,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C05
@@ -153,11 +203,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-001-P3C06
@@ -176,11 +236,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चरेदथौजहायने घटालिमेषगे रवौ रवीज्यशुद्धियोगतः शुभग्रहस्य वासरे नृयुग्ममीनकन्यकातुलावृषे विलग्नके द्विरागमं लघुध्रुवे चरेऽस्रपे मृदूडुनि १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "द्विरागमं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DVIRAGAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DVIRAGAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 8.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### DVIRAGAMANA-003
@@ -200,6 +270,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-17
 
 - [VQ] “विवाहाद्विषमे वर्षे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -224,6 +296,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “कुंभमेषालिगे रवौ”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -246,6 +320,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-17
 
 - [VQ] “कन्यामीनतुलायुग्मे वृषे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -270,6 +346,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “शुभो दीपोत्सवे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -292,6 +370,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “yātrā vaivāhikī śubhā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

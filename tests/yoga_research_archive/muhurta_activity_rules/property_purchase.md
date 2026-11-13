@@ -2,7 +2,7 @@
 
 Separate negotiation, purchase, possession, registration, disputed possession; no automatic equation.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### PROPERTY_PURCHASE-001
@@ -105,7 +105,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “To Buy Land and Cattle—Monday, Tuesday, Wednesday and Saturday are good.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: PROPERTY_PURCHASE-005@pass2
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-004-C01
@@ -124,9 +134,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “At the time of making the final negotiations, let preferably a fixed sign rise and let Jupiter occupy a kendra or thrikona.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C02
@@ -145,9 +165,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “At the time of making the final negotiations, let preferably a fixed sign rise and let Jupiter occupy a kendra or thrikona.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C03
@@ -166,9 +196,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Mars should be placed in the 11th house and he should not be in lagna.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C04
@@ -187,9 +227,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Mars should be placed in the 11th house and he should not be in lagna.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C05
@@ -208,9 +258,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The lords of lagna and the 7th should be harmoniously disposed.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C06
@@ -229,9 +289,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Avoid the 11th lord in the 12th.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-003-C01
@@ -250,9 +320,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying Lands for Buildings:—The best asterisms for buying a land are Aswini, Rohini, Mrigasira, Punarvasu, Pushyami, Uttara, Hasta, Swati, Anooradha, Uttarashadha, Sravana, Dhanishta, Satabhisha and Uttarabhadra.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Buying Lands for Buildings"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-003; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-003-C02
@@ -271,9 +351,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “*Riktha Thithies must be scrupulously avoided.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-003; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-006
@@ -292,6 +382,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: activity named in a list of acts
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+
 
 ### PROPERTY_PURCHASE-001-P3C01
 
@@ -309,11 +409,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “To Buy Land and Cattle—Monday, Tuesday, Wednesday and Saturday are good.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PROPERTY_PURCHASE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-001-P3C02
@@ -332,11 +442,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “The lord of the day, in question, should occupy the rising sign at the moment of the transaction.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle"); this sentence continues the same paragraph
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PROPERTY_PURCHASE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-002-P3C01
@@ -355,11 +475,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Monday, Wednesday, Thursday and Saturday are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PROPERTY_PURCHASE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-002-P3C02
@@ -378,11 +508,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Some ancient astrological works recommend Tuesday also as suitable. But in our humble view, Tuesday should be rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PROPERTY_PURCHASE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PROPERTY_PURCHASE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-007
@@ -402,6 +542,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
 
 - [VQ] “जीवे शुक्रे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -426,6 +568,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नंदासु पूर्णायां”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -448,6 +592,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “क्रयविक्रयणं भुवः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

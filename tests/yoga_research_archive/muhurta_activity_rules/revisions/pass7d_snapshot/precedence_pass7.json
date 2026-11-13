@@ -1,0 +1,221 @@
+{
+  "revision": "pass7",
+  "edges": [
+    {
+      "id": "P7-EDGE-001",
+      "winner_record_ids": [
+        "VIVAH-188",
+        "VIVAH-187"
+      ],
+      "target_record_ids": [
+        "VIVAH-186"
+      ],
+      "guard": "Grown girl (प्रौढायां कन्यकायां), the adverse event after vagdana including even the death of the parents (पित्रोर्मरणेपि: पित्रोः = मातापित्रोः, mother and father; मरणेपि = \"even on the death\", no \"only\"), AND all VIVAH-187 conditions: marriage within a month (मासमंतरात्), after performing a shanti (शान्तिंविधाय), after giving a cow (गांदत्त्वा), with the vagdana etc. performed again (वाग्दानादिचरेत्पुनः)",
+      "relation": "commentary_restriction_source_local",
+      "citation_record_ids": [
+        "VIVAH-188",
+        "VIVAH-187"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Martandavallabha on 4.51: \"इत्येतत्\" (this) refers back to the Jyotishprakasha allowance (VIVAH-187), which is said to apply to a grown girl, even on the death of the parents. Where the guard holds, the VIVAH-187 allowance (with all its conditions) displaces the Bhrigu prohibition (VIVAH-186); otherwise VIVAH-186 stands. The text has no \"only\" and names both parents (gloss \"मातापित्रोः\"). Source-local only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev7_batch1_muhurta_martanda",
+      "guard_conditions": [
+        {
+          "term": "प्रौढायांकन्यकायां",
+          "reading": "the girl is grown (praudha)",
+          "record": "VIVAH-188"
+        },
+        {
+          "term": "पित्रोर्मरणेपि",
+          "reading": "even on the death of the parents (mother and father); \"अपि\" = even, not \"only\"",
+          "record": "VIVAH-188"
+        },
+        {
+          "term": "मासमंतरात्",
+          "reading": "within a month",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "शान्तिंविधाय",
+          "reading": "after performing a shanti",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "गांदत्त्वा",
+          "reading": "after giving a cow",
+          "record": "VIVAH-187"
+        },
+        {
+          "term": "वाग्दानादिचरेत्पुनः",
+          "reading": "the vagdana etc. performed again",
+          "record": "VIVAH-187"
+        }
+      ],
+      "guard_source_lines": [
+        "प्रतिकूलेपिकर्तव्योविवाहोमासमंतरात् शान्तिंविधायगांदत्त्वावाग्दानादिचरेत्पुनः",
+        "इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्"
+      ],
+      "guard_source_local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt (lines 15–16; Muhurta Martanda 4.51 comm., printed p.144, n161)",
+      "pass7c_fix": {
+        "revision": "pass7c",
+        "timestamp": "2026-11-12 11:17 IST",
+        "previous": {
+          "winner_record_ids": [
+            "VIVAH-188"
+          ],
+          "citation_record_ids": [
+            "VIVAH-188"
+          ],
+          "guard": "Grown girl (praudha) when a parent has died",
+          "limitations": "Martandavallabha states that the Jyotishprakasha exception (V3) applies to a praudha girl on a parent's death; Bhrigu (V1) stands otherwise. Source-local only."
+        },
+        "reason": "pass7b check 2c: guard omitted VIVAH-187 conditions and over-read \"मरणेपि\" as \"only … a parent\""
+      }
+    },
+    {
+      "id": "P7-EDGE-002",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_OLD-068"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-093"
+      ],
+      "guard": "Dakshinayana months Shravana etc.",
+      "relation": "commentary_vyavastha_source_local",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_OLD-068"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Pramitakshara assigns the dakshinayana months to old-house entry and the uttarayana months to all three; source-local only.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev7_batch2_pramitakshara"
+    },
+    {
+      "id": "P7-EDGE-003",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-149"
+      ],
+      "target_record_ids": [
+        "SIMANTONNAYANA-148"
+      ],
+      "guard": "Simanta as foetus-samskara vs woman-samskara",
+      "relation": "commentary_vyavastha_source_local",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-149"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Hemadri: once (Harita) under the woman-samskara view; every pregnancy (Vishnu) under the foetus-samskara view. Source-local, alternatives preserved; not a winner over the other view.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
+      "batch": "ev7_batch4_hemadri_sgs"
+    }
+  ],
+  "source_stated_precedence_statements": [
+    {
+      "record_id": "VIVAH-188",
+      "statement": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti and gift of a cow, vagdana redone) applies to a grown girl, even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\"); Bhrigu's bar stands otherwise (commentary-local)",
+      "precedence_scope": "source_local_only",
+      "pass7d_history": [
+        {
+          "revision": "pass7d",
+          "field": "statement",
+          "before": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti) applies to a grown girl on a parent's death; Bhrigu's bar stands otherwise (commentary-local)",
+          "after": "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti and gift of a cow, vagdana redone) applies to a grown girl, even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\"); Bhrigu's bar stands otherwise (commentary-local)",
+          "basis": "\"a parent's death\" → even on the death of the parents (mother and father)"
+        }
+      ]
+    },
+    {
+      "record_id": "TRAVEL-095",
+      "statement": "Muhurta Martanda 7.12: facing Venus/Mercury is no fault in the listed cases and gotras (source-local exception)",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "TRAVEL-097",
+      "statement": "Muhurta Martanda 7.13: in necessity travel by reversing Venus (urgent-travel branch)",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "GRIHA_PRAVESH_OLD-068",
+      "statement": "Pramitakshara on MC 13.2 rows 8-9: uttarayana months for all three entries; dakshinayana months (Shravana etc.) for old-house entry; Narada Margashirsha/Kartika middling for new, hence excellent for old",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "TRAVEL-099",
+      "statement": "Vidyamadhaviya (Guru quoted): vishti arriving in regular order always avoided; out of order auspicious",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "SIMANTONNAYANA-135",
+      "statement": "Vidyamadhaviya commentary (Guru quoted): month-prescribed rites by solar months",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "SIMANTONNAYANA-149",
+      "statement": "Hemadri: simanta once (woman-samskara view, Harita) vs every pregnancy (foetus-samskara view, Vishnu) — vyavastha by view",
+      "precedence_scope": "source_local_only"
+    },
+    {
+      "record_id": "SIMANTONNAYANA-150",
+      "statement": "Hemadri (Satyavrata quoted): if delivery precedes simanta, the rite is done later with the child",
+      "precedence_scope": "source_local_only"
+    }
+  ],
+  "pass6_edges": "precedence_pass6.json, with P6-EDGE-003 and P6-EDGE-006 superseded by p6_edge_fixes below",
+  "p6_edge_fixes": [
+    {
+      "id": "P6-EDGE-003",
+      "winner_record_ids": [
+        "SIMANTONNAYANA-095"
+      ],
+      "target_record_ids": [],
+      "guard": "Asvalayana simanta: instructions of aged Brahmin women",
+      "relation": "custom_deference_no_target_source_local",
+      "citation_record_ids": [
+        "SIMANTONNAYANA-095"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "AGS-local deference to women's custom; content of the custom unstated.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "no_target_clause_stated_by_source: AGS 1.14.8 defers to the instruction of aged Brahmin women without naming the clause(s) it overrides; edge kept as a source-stated custom deference with no target (not a precedence override of any record). Placeholder removed in pass7; no target guessed.",
+      "batch": "ev6_batch4_grhya_simanta_return",
+      "pass7_fix": true
+    },
+    {
+      "id": "P6-EDGE-006",
+      "winner_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-076",
+        "GRIHA_PRAVESH_OLD-057"
+      ],
+      "target_record_ids": [
+        "GRIHA_PRAVESH_NEW-087"
+      ],
+      "guard": "sapurva (GRIHA_PRAVESH_AFTER_TRAVEL) and dvandva (GRIHA_PRAVESH_OLD-057) entries only",
+      "relation": "kalashuddhi_not_required_source_local",
+      "citation_record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-076",
+        "GRIHA_PRAVESH_OLD-057"
+      ],
+      "target_clause_selector": null,
+      "source_status": "Interp.",
+      "precedence_scope": "source_local_only",
+      "limitations": "Vasishtha-Samhita-local; which factors make up kalashuddhi is not enumerated here (Interp.); other works (e.g. MC 13.1, Vishvakarma 10.11) state month rules for royal return-entry — conflict kept.",
+      "unresolved_target_placeholders": [],
+      "target_resolution": "explicit pass7 target: Vasishtha 38.1 (GRIHA_PRAVESH_NEW-087, the v.1 uttarayana/Jupiter-Venus/period conditions) is the kalashuddhi that 38.2 waives for sapurva and dvandva entry; equating v.1 with \"kalashuddhi\" stays Interp. as in pass6. Same source work (Vasishtha Samhita) only. GT placeholders ayana/masa/guru_shukra_asta removed: Vasishtha has no GT records for them.",
+      "batch": "ev6_batch9_vasishtha",
+      "pass7_fix": true
+    }
+  ],
+  "policy": "Edges/statements are source-local research readings, not automatic AST rules. No cross-source hierarchy. Placeholders that matched no same-source record are kept in unresolved_target_placeholders."
+}

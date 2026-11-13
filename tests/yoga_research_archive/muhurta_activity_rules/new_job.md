@@ -2,7 +2,7 @@
 
 Classical seva is joining service under a master, not every modern employment contract.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NEW_JOB-001
@@ -23,7 +23,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे”
 
+- Context quote (pass7c) [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NEW_JOB-001@pass2
+
+- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002
@@ -63,6 +73,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “When an election is to do with occupation, avoid Raja panchaka.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names occupation (the record's new-job scope)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+
+- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+
 
 ### NEW_JOB-002-P3C01
 
@@ -80,11 +102,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NEW_JOB-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C02
@@ -103,11 +135,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NEW_JOB-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C03
@@ -126,11 +168,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NEW_JOB-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C04
@@ -149,11 +201,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NEW_JOB-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NEW_JOB-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-004
@@ -173,6 +235,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
 
 - [VQ] “हस्तद्वयेऽनुराधायां”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -196,6 +260,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
 
 - [VQ] “बुधे गुरौ शुक्रे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

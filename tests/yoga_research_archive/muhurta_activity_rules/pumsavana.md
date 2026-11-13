@@ -2,7 +2,7 @@
 
 Historical ritual timing only. No biological/medical claim that rituals change fetal sex is endorsed.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### PUMSAVANA-001
@@ -44,7 +44,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पूर्वोदितैः पुंसवनं विधेयं मासे तृतीये त्वथ विष्णुपूजा मासेऽष्टमे विष्णुविधातृजीवैर्लग्ने शुभे मृत्युगृहे च शुद्धे १०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "पुंसवनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: PUMSAVANA-002@pass2
+
+- pass7c_quote_locator: MC 5.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: "पूर्वोदितैः" refers back to the 5.8 simanta factors
 
 
 ### PUMSAVANA-003
@@ -147,7 +159,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “All signs except Gemini, Cancer and Virgo are auspicious.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: PUMSAVANA-007@pass2
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-008
@@ -212,7 +234,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “स्त्रीपुत्रलाभोरविभौमजीवैः”
 
+- Context quote (pass7c) [VQ] “मृत्युश्चसौरेस्तनहानिरिंदोर्मृतप्रजापुंसवनेबुधस्य काकीववंध्याभवतीहशुक्रेस्त्रीपुत्रलाभोरविभौमजीवैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "पुंसवने"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: PUMSAVANA-010@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051105_body.txt), Pumsavana, Vasishtha via Jyotirnibandha
 
 
 ### PUMSAVANA-011
@@ -231,6 +263,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The ceremony of Pumsavanam should be celebrated in the 3rd month when signs of pregnancy are evident.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names the activity: "Pumsavanam"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+
 
 ### PUMSAVANA-012
 
@@ -247,6 +289,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “All lunar days except the 4th, 6th, 8th, 9th, 12th, 14th, Full Moon and New Moon days are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-013
@@ -265,6 +317,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Monday, Wednesday, Thursday and Friday are beneficial.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+
 
 ### PUMSAVANA-008-C01
 
@@ -282,9 +344,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The 8th house from the ascendant”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+
+- pass7c_note: sentence continues on p.57: "should be vacant."
 
 
 ### PUMSAVANA-008-C02
@@ -303,9 +377,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Benefics should be disposed in quadrants or trines.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-008-C03
@@ -324,9 +408,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The Moon's presence in lagna or the 12th and the ascendant being aspected by Venus brings on prosperity.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-008-C04
@@ -345,9 +439,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The Moon's presence in lagna or the 12th and the ascendant being aspected by Venus brings on prosperity.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-014
@@ -368,6 +472,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “tṛtīye.garbha.māse”
 
+- Context quote (pass7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "upaniṣadi.garbha.lambhanam.puṃsavanam (1.13.1); puṃsavanam.puṃsavanam (1.13.3)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
+
 
 ### PUMSAVANA-015
 
@@ -386,6 +500,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “tiṣyeṇa”
+
+- Context quote (pass7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "upaniṣadi.garbha.lambhanam.puṃsavanam (1.13.1); puṃsavanam.puṃsavanam (1.13.3)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
 
 
 ### PUMSAVANA-016
@@ -406,6 +530,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “puṃsuvanaṃ vyakte garbhe tiṣyeṇa”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "puṃsuvanaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### PUMSAVANA-017
 
@@ -425,6 +555,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “तृतीयेऽथवा”
 
+- Context quote (pass7c) [TRANSCRIBED] “कुर्यात्पुंसवनं प्रसिद्धविषये गर्भे तृतीयेऽथवा। मासि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+
 
 ### PUMSAVANA-018
 
@@ -441,6 +581,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
+
+- [TRANSCRIBED] “तुषारकिरणे पुष्येऽथ वा वैष्णवे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+
+- pass7c_note: वैष्णव = Shravana
 
 
 ### PUMSAVANA-019
@@ -459,6 +611,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
 
+- [TRANSCRIBED] “हित्वा कर्कटकं नृयुगममबला”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+
+- pass7c_note: printed ligature "नृयुगम" read as नृयुग्मम् (Gemini); अबला = Virgo
+
 
 ### PUMSAVANA-020
 
@@ -475,6 +639,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
+
+- [TRANSCRIBED] “नृयुगममबलामन्येऽप्यरिक्ते तिथौ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
 
 
 ### PUMSAVANA-021
@@ -493,6 +667,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
 
+- [TRANSCRIBED] “शुद्धे नैधनधाम्नि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+
 
 ### PUMSAVANA-022
 
@@ -509,6 +693,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
+
+- [TRANSCRIBED] “शुक्रशशभृद्विन्मंत्रिणां वासरे।।१।।”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+
+- pass7c_note: Venus, Moon, Mercury, Jupiter = Fri/Mon/Wed/Thu, as in the record
 
 
 ### PUMSAVANA-001-P3C01
@@ -528,6 +724,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “पूर्वोदितैः पुंसवनं विधेयं मासे तृतीये”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनं"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: PUMSAVANA-001
 
@@ -554,6 +756,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पूर्वोदितैः पुंसवनं विधेयं मासे तृतीये”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनं"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: PUMSAVANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -577,11 +785,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “गर्भाचें स्पष्ट ज्ञान झाल्यावर दुसर्‍या, चौथ्या, सहाव्या अथवा आठव्या महिन्यांत करावा, किंवा सीमन्तोन्नयनाबरोबरही करावा.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-003-P3C02
@@ -600,11 +818,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “पुंसवन व अनवलोभन हे गर्भसंस्कार असल्यानें प्रत्येक गर्भारपणांत करावेत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names the activity: "पुंसवन"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-004-P3C01
@@ -623,11 +851,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “शुद्धपक्षांतल्या पंचमीपासून वद्यपक्षांतल्या पंचमीपर्यंतच्या-चतुर्थी, नवमी, चतुर्दशी आणि पौर्णिमा या तिथींखेरीजकरुन बाकीच्या तिथि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-004-P3C02
@@ -646,11 +884,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “शुद्धपक्षांतल्या पंचमीपासून वद्यपक्षांतल्या पंचमीपर्यंतच्या-चतुर्थी, नवमी, चतुर्दशी आणि पौर्णिमा या तिथींखेरीजकरुन बाकीच्या तिथि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-005-P3C01
@@ -669,11 +917,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “रविवार, मंगळवार आणि गुरुवार हे दिवस-शुभ होत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-005-P3C02
@@ -692,11 +950,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “क्वचित् ग्रंथांत-सोमवार, बुधवार व शुक्रवार हेही सांगितले आहेत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-006-P3C01
@@ -715,11 +983,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “पुष्य, श्रवण, हस्त, पुनर्वसु, मृग, अभिजित, मूळ, अनुराधा आणि अश्विनी.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-006-P3C02
@@ -738,11 +1016,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
+- [VQ] “यांतलें पुष्यनक्षत्र मुख्य आहे. त्याच्या अभावीं श्रवण, त्याच्या अभावीं हस्त असा क्रम घ्यावा.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: PUMSAVANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-009-P3C01
@@ -762,6 +1050,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130624051105/view
 
 - [VQ] “द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: PUMSAVANA-009
 
@@ -788,6 +1082,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: PUMSAVANA-009
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-009. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -812,6 +1112,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130624051105/view
 
 - [VQ] “द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: PUMSAVANA-009
 
@@ -838,6 +1144,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: PUMSAVANA-009
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of PUMSAVANA-009. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -862,6 +1174,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “द्वितीये वा तृतीये”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -888,6 +1202,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पुनर्वसुद्वये मूले”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -912,6 +1228,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “गुरुभौमार्कवारेषु”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -938,6 +1256,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “शुक्रे चंद्रे बुधे गुरौ”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -963,6 +1283,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “स्पन्दनात्पुरा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -983,6 +1305,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf130_crop.png
 
@@ -1011,6 +1335,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “त्याच्या अभावीं श्रवण”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1031,6 +1357,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
 - [VQ] “puṣyeṇa.śravaṇena.vā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1053,6 +1381,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “tiṣyeṇa vā hastena vānurādhairvottarairvā proṣṭhapadair”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1073,6 +1403,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
 
 - [VQ] “caturthe māsi puṃsavanaṃ bhavati śuklapakṣe śuddhe 'hani pūrvāhne”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### KESHANTA-001
@@ -44,7 +44,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम् व्रतोक्तदिवसादौ हि समावर्तनमिष्यते ६०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "केशान्तं षोडशे वर्षे"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: KESHANTA-002@pass2
+
+- pass7c_quote_locator: MC 5.60 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KESHANTA-003
@@ -65,6 +75,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+
+- pass7c_note: godāna = keśānta
+
 
 ### KESHANTA-004
 
@@ -83,6 +105,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “āpūryamāṇa.pakṣe”
+
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+
+- pass7c_note: godāna = keśānta
 
 
 ### KESHANTA-005
@@ -103,6 +137,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “kalyāṇe.nakṣatre”
 
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+
+- pass7c_note: godāna = keśānta
+
 
 ### KESHANTA-006
 
@@ -121,6 +167,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “ṣoḍaśe.varṣe.”
+
+- Context quote (pass7c) [VQ] “etena.go.dānam./ (AsvGS_1.18-1) ṣoḍaśe.varṣe./”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names godāna (= keśānta, first shaving of the beard, 1.18.3 "śmaśru")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.18.1–2 (GRETIL typed e-text)
 
 
 ### KESHANTA-007
@@ -141,6 +197,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ṣoḍaśe varṣe”
 
+- Context quote (pass7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names godāna (= keśānta)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
+
 
 ### KESHANTA-008
 
@@ -159,6 +225,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
 
 - [VQ] “anyasminnapi nakṣatre”
+
+- Context quote (pass7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names godāna (= keśānta)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
 
 
 ### KESHANTA-009
@@ -179,6 +255,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
+- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of five rites
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
+
 
 ### KESHANTA-001-P3C01
 
@@ -197,6 +283,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "केशान्तं" (P3C02: text-stated cross-reference "चौलोक्तदिवसे")
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: KESHANTA-001
 
@@ -223,6 +315,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "केशान्तं" (P3C02: text-stated cross-reference "चौलोक्तदिवसे")
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: KESHANTA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KESHANTA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -248,6 +346,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “षोडशेऽब्दके”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -270,6 +370,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “चौलोक्तसमये”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### DIKSHA-001
@@ -21,7 +21,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “The effects of learning a Manthra vary according to the month in which the initiation takes place.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: DIKSHA-001@pass2
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+
+- pass7c_note: the month-by-month list follows on p.61; spellings in the print, e.g. "Pushya" (= Pausha month)
 
 
 ### DIKSHA-002
@@ -82,7 +94,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “No Manthra should be commenced during the months of Ashada, Badhrapadha, Margasira and Magha which are known as Pithur-Masa.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: DIKSHA-004@pass2
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+
+- pass7c_note: same page also has "Magha tends to intellectual growth", confirming the record's note that the print both praises and forbids Magha
 
 
 ### DIKSHA-002-P3C01
@@ -101,11 +125,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “The most fruitful asterisms for starting to learn a Manthra are:—Rohini, Ardhra, Punarvasu, Pushya, Magha, Utharapalguni, Hastha, Chithra, Swathi, Anuradha, Jyeshta, Mula, Utharashada. Sravana, Sravishta, Utharabadhrapadha and Revathi.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
 
 ### DIKSHA-002-P3C02
@@ -124,11 +158,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “and the 10th and 19th asterisms therefrom, the Sankaranthi day, i.e., the day of the Sun's transit from one sign into another, are beneficial, as also Wednesday.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
+
+- pass7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
 
 
 ### DIKSHA-002-P3C03
@@ -147,11 +193,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “and the 10th and 19th asterisms therefrom, the Sankaranthi day, i.e., the day of the Sun's transit from one sign into another, are beneficial, as also Wednesday.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
+
+- pass7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
 
 
 ### DIKSHA-003-P3C01
@@ -170,11 +228,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Ashtami and New-Moon ; reject Tuesday.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+
+- pass7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
 
 
 ### DIKSHA-003-P3C02
@@ -193,11 +263,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Ashtami and New-Moon ; reject Tuesday.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+
+- pass7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
 
 
 ### DIKSHA-003-P3C03
@@ -216,11 +298,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Movable signs are good ; Common signs are neutral ; Fixed signs are useless for this function.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+
+- pass7c_note: print says movable "good", the record says "best"; order of preference is the same
 
 
 ### DIKSHA-003-P3C04
@@ -239,11 +333,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “The 8th house from the rising sign at the time of initiation should be vacant.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
 
 ### DIKSHA-003-P3C05
@@ -262,11 +366,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Before starting to learn a Manthra the devotee should make use of the following diagram in order to understand whether the Manthra that he is to recite will produce the desired result”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
 
 
 ### DIKSHA-003-P3C06
@@ -285,11 +399,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “the test of the squares may be dispensed with.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.64 continues Chapter X ("Exception:—In the case of the Manthras for Narasimha …")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DIKSHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DIKSHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.64 (sources/kalaprakashika.pdf pdf 94, page image)
 
 
 ### DIKSHA-005
@@ -309,6 +433,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “रोहिण्यां त्र्युत्तरे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -333,6 +459,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ग्रहणेप्यागमोदिता”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -353,6 +481,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
 
 - URL: https://archive.org/details/Kalaprakashika
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

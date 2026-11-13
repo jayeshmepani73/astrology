@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### MEDICINE_PREPARATION-001
@@ -63,6 +63,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The 6th, 7th and 8th houses should be unoccupied.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+
 
 ### MEDICINE_PREPARATION-004
 
@@ -79,6 +89,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “Sunday, Monday, Wednesday, Thursday and Friday are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
 
 ### MEDICINE_PREPARATION-005
@@ -97,6 +117,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Auspicious lunar days are the 1st, 6th, 8th, 4th, 9th, 14th and 11th.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+
 
 ### MEDICINE_PREPARATION-002-C01
 
@@ -114,9 +144,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “To Prepare Medicines :—Preparation of medicines should be commenced when the lagna is Chara or Dwiswabhava. Common signs should be invariably rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "To Prepare Medicines"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+
+- pass7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
 
 
 ### MEDICINE_PREPARATION-002-C02
@@ -135,9 +177,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “To Prepare Medicines :—Preparation of medicines should be commenced when the lagna is Chara or Dwiswabhava. Common signs should be invariably rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "To Prepare Medicines"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+
+- pass7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
 
 
 ### MEDICINE_PREPARATION-001-P3C01
@@ -156,11 +210,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Shashti; Ashtami, Chathurthi, Chathurdhasi, Navami are good Thithis ; Dhwithiyai and Dhwadhasi should be avoided ; Prathamai, Shashti and Ekadhasi are also commended by some writers as good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C02
@@ -179,11 +243,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Shashti; Ashtami, Chathurthi, Chathurdhasi, Navami are good Thithis ; Dhwithiyai and Dhwadhasi should be avoided ; Prathamai, Shashti and Ekadhasi are also commended by some writers as good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C03
@@ -202,11 +276,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Shashti; Ashtami, Chathurthi, Chathurdhasi, Navami are good Thithis ; Dhwithiyai and Dhwadhasi should be avoided ; Prathamai, Shashti and Ekadhasi are also commended by some writers as good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C04
@@ -225,11 +309,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Movable signs are the best; fixed signs should be avoided; Common signs are neutral.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C05
@@ -248,11 +342,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “The 6th, 7th, and 8th houses, from the rising sign, should be vacant”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C06
@@ -271,11 +375,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “All Sthira Karanas and Nithya-Yogas are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C07
@@ -294,11 +408,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “All Sthira Karanas and Nithya-Yogas are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C08
@@ -317,11 +441,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Vishti should be rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MEDICINE_PREPARATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-006
@@ -341,6 +475,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “विजन्मभे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -364,6 +500,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf78.png
 

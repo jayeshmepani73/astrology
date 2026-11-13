@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CATTLE_TRADE-001
@@ -21,7 +21,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राधामूलमृदुध्रुवर्क्षवरुणक्षिप्रैर्लतापादपा रोपोऽथो नृपदर्शनं ध्रुवमृदुक्षिप्रश्रवोवासवैः तीक्ष्णोप्राम्बुपभेषु मद्यमुदितं क्षिप्रान्त्यवह्नीन्द्रमा दित्येन्द्राम्बुपवासवेषु हि गवां शस्तः क्रयो विक्रयः १३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "गवां … क्रयो विक्रयः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CATTLE_TRADE-001@pass2
+
+- pass7c_quote_locator: MC 2.13 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 2.14 ("रक्षा पशूनां") and 2.16 also cited
 
 
 ### CATTLE_TRADE-002
@@ -42,6 +54,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “रिक्तासु”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Go-kraya-vikraya-adi section"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### CATTLE_TRADE-003
 
@@ -61,6 +79,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “संक्रान्ति”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Go-kraya-vikraya-adi section"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### CATTLE_TRADE-004
 
@@ -79,6 +103,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “विक्रयं महिषोष्ट्राणां”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
 
@@ -103,6 +129,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पशूनां क्रयविक्रयौ”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -124,6 +152,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -144,6 +174,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

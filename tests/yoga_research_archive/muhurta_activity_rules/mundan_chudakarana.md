@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### MUNDAN_CHUDAKARANA-001
@@ -63,7 +63,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: MUNDAN_CHUDAKARANA-003@pass2
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004
@@ -166,7 +176,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “शुक्लपक्षःशुभःप्रोक्तःकृष्णश्चान्त्यत्रिकविना”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: MUNDAN_CHUDAKARANA-008@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-009
@@ -185,7 +205,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “द्वितीयाथतृतीयाचपञ्चमीसप्तमीशुभा । दशम्येकादशीवापित्रयोदश्यपिशस्यते”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: MUNDAN_CHUDAKARANA-009@pass2
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.4
 
 
 ### MUNDAN_CHUDAKARANA-010
@@ -206,6 +236,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+
 
 ### MUNDAN_CHUDAKARANA-011
 
@@ -224,6 +264,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “āpūryamāṇa.pakṣe”
+
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-012
@@ -244,6 +294,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “kalyāṇe.nakṣatre”
 
+- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+
 
 ### MUNDAN_CHUDAKARANA-013
 
@@ -262,6 +322,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “tṛjīye.varṣe.caulam.yathā.kula.dharmam.vā.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "caulam"
+
+- source_activity_pair_support_revision: pass7b
 
 
 ### MUNDAN_CHUDAKARANA-014
@@ -282,6 +348,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “yathā.kula.dharmam.keśa.veśān.kārayet.”
 
+- Context quote (pass7c) [VQ] “yathā.kula.dharmam.keśa.veśān.kārayet./”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "tṛjīye.varṣe.caulam (1.17.1)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.17.18 (GRETIL typed e-text)
+
+- pass7c_note: e-text spells "tṛjīye" (for tṛtīye)
+
 
 ### MUNDAN_CHUDAKARANA-015
 
@@ -300,6 +378,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
 
 - [VQ] “janmano 'dhi tṛtīye varṣe”
+
+- Context quote (pass7c) [VQ] “janmano 'dhi tṛtīye varṣe caulaṃ punarvasvoḥ”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the activity: "caulaṃ"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 16.3 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-016
@@ -320,6 +408,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “caulaṃ punarvasvoḥ”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "caulaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### MUNDAN_CHUDAKARANA-017
 
@@ -338,6 +432,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
 
 - [VQ] “kuladharmaḥ syāt”
+
+- Context quote (pass7c) [VQ] “keśān vinīya yatharṣi śikhā nidadhāti // ĀpGs_16.6 //”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "caulaṃ (16.3)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 16.6–7 (GRETIL typed e-text)
+
+- pass7c_note: 16.7 "yathā vaiṣāṃ kuladharmaḥ syāt"
 
 
 ### MUNDAN_CHUDAKARANA-018
@@ -358,6 +464,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
+- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of five rites
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
+
 
 ### MUNDAN_CHUDAKARANA-019
 
@@ -376,6 +492,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm
 
 - [VQ] “prathame 'bde tṛtīye vā”
+
+- Context quote (pass7c) [VQ] “cūḍākarma dvijātīnāṃ sarveṣām eva dharmataḥ prathame 'bde tṛtīye vā”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "cūḍākarma"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Manu 2.35 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-020
@@ -396,6 +522,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “शुभं”
 
+- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+
 
 ### MUNDAN_CHUDAKARANA-001-P3C01
 
@@ -413,11 +549,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-001-P3C02
@@ -436,11 +582,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-001-P3C03
@@ -459,11 +615,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-002-P3C01
@@ -482,11 +648,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-002-P3C02
@@ -505,11 +681,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004-P3C01
@@ -528,11 +714,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004-P3C02
@@ -551,11 +747,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C01
@@ -574,11 +780,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९ क्षीणचन्द्रकुजसौरिभास्करैर्मृत्युशस्त्रमृतिपङ्गुताज्वराः स्युः क्रमेण बुधजीवभार्गवैः केन्द्रगैश्च शुभमिष्टतारया ३०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C02
@@ -597,11 +813,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९ क्षीणचन्द्रकुजसौरिभास्करैर्मृत्युशस्त्रमृतिपङ्गुताज्वराः स्युः क्रमेण बुधजीवभार्गवैः केन्द्रगैश्च शुभमिष्टतारया ३०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C03
@@ -620,11 +846,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “चूडा वर्षात्तृतीयात्प्रभवति विषमेऽष्टार्करिक्ताद्यषष्ठी पर्वोनाहे विचैत्रोदगयनसमये ज्ञेन्दुशुक्रेज्यकानाम् वारे लग्नांशयोश्चास्वभनिधनतनौ नैधने शुद्धियुक्ते शाक्रोपेतैर्विमैत्रैर्मृदुचरलघुभैरायषट्त्रिस्थपापैः २९ क्षीणचन्द्रकुजसौरिभास्करैर्मृत्युशस्त्रमृतिपङ्गुताज्वराः स्युः क्रमेण बुधजीवभार्गवैः केन्द्रगैश्च शुभमिष्टतारया ३०”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चूडा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C01
@@ -643,11 +879,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पञ्चमासाधिके मातुर्गर्भे चौलं शिशोर्न सत् षञ्चवर्षाधिकस्येष्टं गर्भिण्यामपि मातरि ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चौलं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C02
@@ -666,11 +912,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पञ्चमासाधिके मातुर्गर्भे चौलं शिशोर्न सत् षञ्चवर्षाधिकस्येष्टं गर्भिण्यामपि मातरि ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चौलं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C03
@@ -689,11 +945,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “ऋतुमत्याः सूतिकायाः सूनोश्चौलादि नाऽऽचरेत् ज्येष्ठापत्यस्य न ज्येष्ठे कैश्चिन्मार्गेऽपि नेष्यते ३३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चौलादि"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.33 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C04
@@ -712,11 +978,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तारादौष्ट्येऽब्जे त्रिकोणोच्चगे वा क्षौरं सत्स्यात्सौम्यमित्रस्ववर्गे सौम्ये भेऽब्जे शोभने दुष्टतारा शस्ता ज्ञेया क्षौरयात्रादिकृत्ये ३२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "क्षौरं" (tonsure within the chaula block 5.29–33)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.32 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 5.32 also extends the rule to "क्षौरयात्रादिकृत्ये"
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C01
@@ -735,11 +1013,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “जन्मतोगर्भतोवाब्देप्रथमेऽथद्वितीयके । तृतीयेपञ्चमेवापिचौलकर्मप्रशस्यते”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "चौलकर्म"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.1–2
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C02
@@ -758,11 +1046,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “माघफाल्गुनवैशाखज्येष्ठेमासिशुभंस्मृतम्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.2
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C03
@@ -781,11 +1079,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “जन्ममासेऽधिमासेनज्येष्ठेज्येष्ठस्यनोभवेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C04
@@ -804,11 +1112,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “जन्ममासेऽधिमासेनज्येष्ठेज्येष्ठस्यनोभवेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C05
@@ -827,11 +1145,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
+- [VQ] “जन्ममासेऽधिमासेनज्येष्ठेज्येष्ठस्यनोभवेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: MUNDAN_CHUDAKARANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MUNDAN_CHUDAKARANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-021
@@ -851,6 +1179,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “चौले चौपनये”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
 
@@ -875,6 +1205,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “संवत्सरे पूर्णे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -897,6 +1229,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “सौम्यायने”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -921,6 +1255,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “विचैत्रे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -943,6 +1279,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “ज्ञेज्यशुक्रेंदुवासरे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -967,6 +1305,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पंचमासाधिके”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -989,6 +1329,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “पंचवर्षाधिकस्येष्टं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -1013,6 +1355,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “चूडां कुर्य्याद्यथाकुलम्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1031,6 +1375,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
@@ -1055,6 +1401,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1077,6 +1425,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
@@ -1101,6 +1451,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1123,6 +1475,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
@@ -1147,6 +1501,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1169,6 +1525,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
 
@@ -1195,6 +1553,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “शुभदं जन्मनक्षत्र”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1218,6 +1578,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “cauḍakamuttarāyaṇe pakṣa āpūryamāṇe puṃnāmny”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1239,6 +1601,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “udagayane jyautsne puṇye nakṣatre 'nyatra navābhyām”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1259,6 +1623,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
 
 - [VQ] “kumārakarmāṇi śukla udagayane puṇye nakṣatre navamīvarjam”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

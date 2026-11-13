@@ -1,6 +1,8 @@
 import json,re,collections
 from pathlib import Path
-ROOT=Path('/workspace/research/muhurta_activity_rules/architecture');S=ROOT/'frozen_pass7'
+ROOT=Path('/workspace/research/muhurta_activity_rules/architecture')
+S=ROOT/'frozen_pass7d'   # PASS7D: build ONLY from the frozen 7D state (rules, precedence_pass7, conflicts_pass7/7d, factor matrix)
+S7=ROOT/'frozen_pass7'    # files PASS7D did not re-issue (precedence/conflicts pass4-6, star bindings, sources) - byte-identical to the research dir at freeze time
 RAW=json.loads((S/'rules.json').read_text())
 ALL={r['id']:r for a in RAW.values() for r in a['rules']}
 ACT_OF={r['id']:a for a,v in RAW.items() for r in v['rules']}

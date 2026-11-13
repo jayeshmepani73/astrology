@@ -1188,5 +1188,299 @@
       }
     },
     "edge_fix": "P7-EDGE-001 winners/citations VIVAH-188+VIVAH-187, guard includes the four VIVAH-187 conditions, \"even on the death of the parents\"; guard lines verified in sources/pass7/scan_checks/transcriptions_pass7.txt"
+  },
+  "pass7d": {
+    "timestamp": "2026-11-13 17:47 IST",
+    "apply_timestamp": "2026-11-12 11:28 IST",
+    "scope": "pass7d text-wins corrections of 19 records, Dharmasindhu jatakarma settlement, J12 decoding check; derived pages/matrix/coverage regenerated",
+    "validation_ok": true,
+    "validation_errors": [],
+    "checks": {
+      "rules.json parses as JSON and ends with a newline": {
+        "ok": true,
+        "detail": null
+      },
+      "no duplicate IDs": {
+        "ok": true,
+        "detail": []
+      },
+      "ID set identical to the pass7c snapshot": {
+        "ok": true,
+        "detail": []
+      },
+      "activity set identical to the pass7c snapshot": {
+        "ok": true,
+        "detail": null
+      },
+      "changed records are exactly the 19 pass7d edits": {
+        "ok": true,
+        "detail": [
+          "ANNAPRASHANA-017",
+          "CRADLING-001",
+          "CRADLING-001-P3C01",
+          "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+          "GRIHA_PRAVESH_NEW-002-P3C01",
+          "GRIHA_PRAVESH_NEW-002-P3C02",
+          "JATAKARMA-004-P3C01",
+          "JATAKARMA-004-P3C02",
+          "JATAKARMA-004-P3C03",
+          "SAGAI_VAGDANA-048",
+          "SIMANTONNAYANA-012",
+          "SIMANTONNAYANA-022",
+          "SURGERY_MEDICAL-001",
+          "SURGERY_MEDICAL-001-P3C05",
+          "SURGERY_MEDICAL-005",
+          "TRAVEL-011",
+          "VIVAH-022",
+          "VIVAH-187",
+          "VIVAH-188"
+        ]
+      },
+      "only GRIHA_PRAVESH_AFTER_TRAVEL-002 changed activity (→ travel)": {
+        "ok": true,
+        "detail": [
+          "GRIHA_PRAVESH_AFTER_TRAVEL-002"
+        ]
+      },
+      "every pass7d_history before-value equals the pass7c snapshot value": {
+        "ok": true,
+        "detail": []
+      },
+      "every changed field is recorded in pass7d_history (or is pass7d metadata)": {
+        "ok": true,
+        "detail": []
+      },
+      "apply log field changes recorded in history": {
+        "ok": true,
+        "detail": {
+          "log": 72,
+          "history_entries": 110
+        }
+      },
+      "all pass7d quotes string-match their local copies; quote_kind VQ/TRANSCRIBED": {
+        "ok": true,
+        "detail": []
+      },
+      "scope 1: the 7 pass7c quote/rule/filing conflicts are corrected (status corrected_in_pass7d, history kept)": {
+        "ok": true,
+        "detail": [
+          "VIVAH-022",
+          "SIMANTONNAYANA-012",
+          "SIMANTONNAYANA-022",
+          "ANNAPRASHANA-017",
+          "TRAVEL-011",
+          "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+          "CRADLING-001-P3C01"
+        ]
+      },
+      "scope 2: GRIHA_PRAVESH_NEW-002-P3C01/-P3C02 direct_activity": {
+        "ok": true,
+        "detail": null
+      },
+      "scope 3: SURGERY_MEDICAL-005 and -001-P3C05 prescribed_not_avoided": {
+        "ok": true,
+        "detail": null
+      },
+      "scope 4: VIVAH-187/-188 say \"the parents (mother and father)\" and \"even on\"": {
+        "ok": true,
+        "detail": null
+      },
+      "scope 5: JATAKARMA-004-P3C01..03 settled (direct_activity, no unresolved reason, Sanskrit witness)": {
+        "ok": true,
+        "detail": null
+      },
+      "scope 6: J12 verification file written with no quote errors": {
+        "ok": true,
+        "detail": {
+          "clean_text_decodings_checked": 22,
+          "clean_confirmed": 22,
+          "clean_corrected": 0,
+          "clean_uncertain": 0,
+          "ocr_items_checked": 32,
+          "ocr_confirmed": 31,
+          "ocr_corrected": 1,
+          "ocr_still_uncertain": 0,
+          "ocr_items_by_group": {
+            "NS": 23,
+            "VMO": 7,
+            "VM 1.17": 1,
+            "VVS": 1
+          },
+          "j12_notes_corrected": 2,
+          "deity_tables": 5,
+          "text_differences": 3
+        }
+      },
+      "precedence_pass7.json / conflicts_pass7.json wording changes carry pass7d_history": {
+        "ok": true,
+        "detail": null
+      },
+      "conflicts_pass7d.json record_ids exist": {
+        "ok": true,
+        "detail": null
+      },
+      "59 activity pages regenerated, each lists all its records": {
+        "ok": true,
+        "detail": {
+          "stale": [],
+          "missing": []
+        }
+      },
+      "matrix rows = activities; coverage rows = activities": {
+        "ok": true,
+        "detail": null
+      },
+      "GRIHA_PRAVESH_AFTER_TRAVEL-002 appears on travel.md only": {
+        "ok": true,
+        "detail": null
+      },
+      "J12 file read-only: unchanged since j12_verify.py read it (it is not in the pass7d start manifest: added to architecture/ later by the Rule Architect)": {
+        "ok": true,
+        "detail": {
+          "in_start_manifest": false,
+          "mtime": "2026-11-12 11:25 IST"
+        }
+      }
+    },
+    "counts": {
+      "activities": 59,
+      "activity_records": 1886,
+      "active_records": 1753,
+      "records_changed": 19,
+      "source_bundle_records_changed": 2,
+      "field_changes": 72,
+      "field_changes_by_field": {
+        "interpretation": 13,
+        "quote": 6,
+        "source_activity_pair_support": 6,
+        "source_activity_pair_support_basis": 6,
+        "source_activity_pair_support_revision": 6,
+        "scope_note": 3,
+        "quote_kind": 3,
+        "local_copy": 3,
+        "source_activity_pair_support_unresolved_reason": 3,
+        "pass7d_sanskrit_witness_quote": 3,
+        "pass7d_sanskrit_witness_quote_kind": 3,
+        "pass7d_sanskrit_witness_locator": 3,
+        "pass7d_sanskrit_witness_local_copy": 3,
+        "pass7d_polarity": 2,
+        "pass7d_note": 2,
+        "pass7d_limit_quotes": 1,
+        "pass7d_limit_quote_kind": 1,
+        "pass7d_limit_quote_local_copy": 1,
+        "pass7d_gloss_quote": 1,
+        "pass7d_gloss_quote_kind": 1,
+        "factor": 1,
+        "activity": 1
+      },
+      "records_moved": 1,
+      "factor_changes": 1,
+      "pair_tag_changes": [
+        {
+          "id": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+          "before": "related_rite_context_not_activity_named",
+          "after": "direct_activity"
+        },
+        {
+          "id": "GRIHA_PRAVESH_NEW-002-P3C01",
+          "before": "general_entry_rule_entry_type_not_specified",
+          "after": "direct_activity"
+        },
+        {
+          "id": "GRIHA_PRAVESH_NEW-002-P3C02",
+          "before": "general_entry_rule_entry_type_not_specified",
+          "after": "direct_activity"
+        },
+        {
+          "id": "JATAKARMA-004-P3C01",
+          "before": "unresolved",
+          "after": "direct_activity"
+        },
+        {
+          "id": "JATAKARMA-004-P3C02",
+          "before": "unresolved",
+          "after": "direct_activity"
+        },
+        {
+          "id": "JATAKARMA-004-P3C03",
+          "before": "unresolved",
+          "after": "direct_activity"
+        }
+      ],
+      "active_by_tag_before": {
+        "direct_activity": 1517,
+        "general_entry_rule_entry_type_not_specified": 90,
+        "contextual_activity": 57,
+        "unresolved": 21,
+        "narrative_attestation_not_rule": 17,
+        "general_rule_all_acts_scope_stated_by_source": 15,
+        "cross_reference_interp": 11,
+        "related_rite_context_not_activity_named": 11,
+        "general_rule_auspicious_acts_scope_stated_by_source": 9,
+        "related_neonatal_period_not_day_named": 2,
+        "general_grhya_paribhasha_not_activity_named": 1,
+        "general_rule_no_activity_scope_stated": 1,
+        "contextual_activity_only": 1
+      },
+      "active_by_tag_after": {
+        "direct_activity": 1523,
+        "general_entry_rule_entry_type_not_specified": 88,
+        "contextual_activity": 57,
+        "unresolved": 18,
+        "narrative_attestation_not_rule": 17,
+        "general_rule_all_acts_scope_stated_by_source": 15,
+        "cross_reference_interp": 11,
+        "related_rite_context_not_activity_named": 10,
+        "general_rule_auspicious_acts_scope_stated_by_source": 9,
+        "related_neonatal_period_not_day_named": 2,
+        "general_grhya_paribhasha_not_activity_named": 1,
+        "general_rule_no_activity_scope_stated": 1,
+        "contextual_activity_only": 1
+      },
+      "artifact_wording_changes": 2,
+      "new_conflicts": 3,
+      "notes": 3,
+      "quote_conflicts_corrected": 7,
+      "jatakarma_settled": 3,
+      "unresolved_active_before": 21,
+      "unresolved_active_after": 18,
+      "pages_regenerated": 59,
+      "matrix_cell_changes": [
+        {
+          "activity": "cradling",
+          "factor": "masa",
+          "before": "A",
+          "after": "U"
+        }
+      ],
+      "j12": {
+        "clean_text_decodings_checked": 22,
+        "clean_confirmed": 22,
+        "clean_corrected": 0,
+        "clean_uncertain": 0,
+        "ocr_items_checked": 32,
+        "ocr_confirmed": 31,
+        "ocr_corrected": 1,
+        "ocr_still_uncertain": 0,
+        "ocr_items_by_group": {
+          "NS": 23,
+          "VMO": 7,
+          "VM 1.17": 1,
+          "VVS": 1
+        },
+        "j12_notes_corrected": 2,
+        "deity_tables": 5,
+        "text_differences": 3
+      }
+    },
+    "architecture_files_unchanged_during_pass7d": false,
+    "architecture_note": "architecture/ differs from the pass7d start manifest (0 changed/removed, 1 added): ['architecture/J12_DECODINGS_FOR_REVIEW.md'] — pass7d scripts never write there (concurrent Rule Architect work)",
+    "architecture_between_pass7c_and_pass7d_start": {
+      "added": 41,
+      "removed": 0,
+      "changed": 26,
+      "note": "concurrent Rule Architect work, not this research pass"
+    },
+    "resume_note": "pass7d stopped at 2026-11-12 11:28 IST after writing rules.json/precedence_pass7.json/conflicts_pass7.json/conflicts_pass7d.json; on resume (2026-11-13) a dry re-run of apply7d.py from the pass7c snapshot reproduced those four files byte-for-byte, so no restore was needed and nothing was reapplied"
   }
 }

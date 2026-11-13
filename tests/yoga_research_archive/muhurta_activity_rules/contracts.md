@@ -2,7 +2,7 @@
 
 Written agreement has modern explicit Mercury-hora evidence. Classical sandhana concerns friendship/alliance; buying, selling, lending and borrowing retain distinct subtypes. None implies a universal signature-time whitelist.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CONTRACTS-001
@@ -22,6 +22,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm
 
 - [VQ] “samprīti^mitra^varaṇāni ca kaulave[k.kaulabe] syuḥ”
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: BS 99.3–4 (GRETIL, VQ "samprīti^mitra^varaṇāni ca kaulave … syuḥ"; "vaṇiji … vaṇig^yutayaḥ") name friendship/choice of friends and commerce, not contracts; record already says thematic only
 
 - supersedes: CONTRACTS-001@pass2
 
@@ -61,6 +69,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- [VQ] “सुरेज्यमित्रभाग्येषु चाष्टम्यां तैतिले हरौ शुक्रदृष्टतनौ सौम्यवारे सन्धानमिष्यते ४२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+
 
 ### CONTRACTS-004
 
@@ -77,6 +97,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+
+- [VQ] “सुरेज्यमित्रभाग्येषु चाष्टम्यां तैतिले हरौ शुक्रदृष्टतनौ सौम्यवारे सन्धानमिष्यते ४२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-005
@@ -95,6 +127,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- [VQ] “सुरेज्यमित्रभाग्येषु चाष्टम्यां तैतिले हरौ शुक्रदृष्टतनौ सौम्यवारे सन्धानमिष्यते ४२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+
 
 ### CONTRACTS-006
 
@@ -111,6 +155,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+
+- [VQ] “सुरेज्यमित्रभाग्येषु चाष्टम्यां तैतिले हरौ शुक्रदृष्टतनौ सौम्यवारे सन्धानमिष्यते ४२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-007
@@ -129,6 +185,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- [VQ] “सुरेज्यमित्रभाग्येषु चाष्टम्यां तैतिले हरौ शुक्रदृष्टतनौ सौम्यवारे सन्धानमिष्यते ४२”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+
 
 ### CONTRACTS-008
 
@@ -145,6 +213,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
 
 
 ### CONTRACTS-009
@@ -163,6 +239,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
+
 
 ### CONTRACTS-010
 
@@ -180,6 +264,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: no_source_passage: editorial disambiguation record; there is no single cited page to quote from
+
 
 ### CONTRACTS-011
 
@@ -196,6 +288,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
 
 ### CONTRACTS-012
@@ -216,6 +316,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “lekhyaṃ tu sākṣimat kāryaṃ”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### CONTRACTS-013
 
@@ -234,6 +340,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/4_dharma/smrti/yajn2_pu.htm
 
 - [VQ] “dhanikapūrvakam”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
+
+- source_activity_pair_support_revision: pass7b
 
 
 ### CONTRACTS-014
@@ -254,6 +366,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “samāmāsatadardhāhar-”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### CONTRACTS-015
 
@@ -272,6 +390,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/6_sastra/4_dharma/smrti/yajn2_pu.htm
 
 - [VQ] “ṛṇī nāma svahastena niveśayet”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
+
+- source_activity_pair_support_revision: pass7b
 
 
 ### CONTRACTS-016
@@ -292,6 +416,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “sākṣiṇaś ca svahastena”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### CONTRACTS-017
 
@@ -308,6 +438,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
 
 ### CONTRACTS-018
@@ -326,6 +464,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
+
 
 ### CONTRACTS-019
 
@@ -342,6 +488,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
 
 ### CONTRACTS-020
@@ -360,6 +514,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-1-chander-mauli-raina
 
+- [TRANSCRIBED] “सन्धि विग्रह वादित्रयविषादाश्चाग्निभे शुभाः।”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: quoted verse names सन्धि (alliance/treaty) in a list of acts for Krittika (अग्निभे)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.1), printed p.203, quoting Kashyapa-samhita 14.5–10 (sources/pass2/vasishtha1.pdf pdf 231, page image)
+
+- pass7c_note: सन्धि is treaty/alliance; mapping to "contracts" is the record's own and is limited as its interpretation says
+
 
 ### CONTRACTS-021
 
@@ -376,6 +542,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
 
 
 ### CONTRACTS-022
@@ -395,6 +569,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “संधिविग्रहौ”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
@@ -419,6 +595,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “अनुराधामघापुष्ये”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -441,6 +619,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=2
 
 - [VQ] “तिथ्यर्द्धे तैतिलाभिधे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -465,6 +645,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “लग्ने सद्दृष्टिगे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -488,6 +670,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “अष्टम्यां द्वादश्यां”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -508,6 +692,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

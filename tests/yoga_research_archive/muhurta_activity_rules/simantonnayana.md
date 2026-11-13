@@ -2,11 +2,11 @@
 
 Godh bharai is a modern regional label; identity with Vedic simanta must be a setting, not presumed.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SIMANTONNAYANA-001
@@ -48,7 +48,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “जीवार्कारदिने मृगेज्यनिरृतिश्रोत्रादितिब्रघ्नभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सीमन्तोऽष्टमषष्ठमासि"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-002@pass3
+
+- pass7c_quote_locator: MC 5.8 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -89,7 +99,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “जीवार्कारदिने मृगेज्यनिरृतिश्रोत्रादितिब्रघ्नभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सीमन्तोऽष्टमषष्ठमासि"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-003@pass3
+
+- pass7c_quote_locator: MC 5.8 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: later clause "र्लाभारित्रिषु वा ध्रुवान्त्यसदहे लग्ने च पुंभांशके"
 
 - Scope contract (pass4):
 ```json
@@ -130,7 +152,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तामार्करसाष्टवर्ज्यतिथिभिर्मासाधिपे पीवरे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सीमन्तोऽष्टमषष्ठमासि"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-004@pass3
+
+- pass7c_quote_locator: MC 5.8 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -236,7 +268,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “So far as this particular ceremony is concerned, the month ranks first in importance. Hence even if Jupiter and Venus are combust, such a circumstance may be ignored.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: continuation of the Seemantha paragraph from p.57 ("this particular ceremony"); chapter VIII starts after it
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-008@pass3
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
 
 - Scope contract (pass4):
 ```json
@@ -277,7 +319,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Sunday, Tuesday and Saturday should be avoided. The rest of the week days are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman running head and sentence name the activity ("SEEMANTHA"; "ceremony named Seemantha")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-009@pass3
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 - Scope contract (pass4):
 ```json
@@ -350,9 +402,9 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: pass7d / changed_pass7d
 
-- [Interp.] Piyushadhara quotes Brhaspati: Guru/Shukra combustion not a defect in month-prescribed rites; applied here in simanta commentary.
+- [Interp.] Piyushadhara on MC 5.8: for the simanta muhurta "शुक्रास्तादिदोषविचारो नास्ति, नियतमासविहितत्वात्", quoting Guru that combustion of Guru/Shukra is no fault in month-prescribed rites. LIMIT (same commentary): where simanta has a choice of three times (4th/6th/8th month), a time free of Venus-combustion etc. is to be taken where possible ("तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात्"); there is no fault only when family custom fixes a single time ("कुलाचारवशात् … नियत एव कालो … तदा न दोषः").
 
 - Citation: MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288
 
@@ -360,7 +412,29 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/muhurta-chintamani-kedar-datt-joshi
 
+- [TRANSCRIBED] “एवं निर्णीते सीमन्तोन्नयनमुहूर्ते शुक्रास्तादिदोषविचारो नास्ति, नियतमासविहितत्वात् ।”
+
+- Limit quote (pass7d) [TRANSCRIBED] “यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात् ।”
+
+- Limit quote (pass7d) [TRANSCRIBED] “स क्वचित्तु कुलाचारवशात्सीमन्तादौ नियत एव कालो विवक्षितो भवेत्तदा न दोषः ।”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: commentary names the activity: "सीमन्तोन्नयनमुहूर्ते"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-012@pass3
+
+- pass7c_quote_locator: Piyushadhara on MC 5.8, printed p.234 (sources/pass2/piyushadhara_text.pdf pdf 288, page image)
+
+- pass7c_quote_conflict: RULE: the same commentary goes on: "यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात्" — for simanta, which has three allowed months, a time free of Venus-combustion etc. is to be taken where possible; no fault only when family custom fixes one time ("कुलाचारवशात्…नियत एव कालो…तदा न दोषः"). The record states combustion is simply not a defect for simanta; the text restricts that.
+
+- pass7c_quote_conflict_status: corrected_in_pass7d
+
+- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, pass7d_limit_quote_kind, pass7d_limit_quote_local_copy, pass7d_limit_quotes, revision
 
 - Scope contract (pass4):
 ```json
@@ -401,11 +475,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “There is another ceremony named Seemantha immediately following Pumsavanam, being performed in the 5th or 7th month.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman running head and sentence name the activity ("SEEMANTHA"; "ceremony named Seemantha")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-007
 
 - supersedes: SIMANTONNAYANA-007-C01@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 - Scope contract (pass4):
 ```json
@@ -448,11 +532,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “This is ordained only in regard to first conceptions.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman running head and sentence name the activity ("SEEMANTHA"; "ceremony named Seemantha")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-007
 
 - supersedes: SIMANTONNAYANA-007-C02@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 - Scope contract (pass4):
 ```json
@@ -493,11 +587,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “If the time-schedule cannot be kept up, it should not be abandoned, but the function must be performed at least before delivery. This is the view of sage Sankha.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman running head and sentence name the activity ("SEEMANTHA"; "ceremony named Seemantha")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-007
 
 - supersedes: SIMANTONNAYANA-007-C03@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SIMANTONNAYANA-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 - Scope contract (pass4):
 ```json
@@ -542,6 +646,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “caturthe.garbha.māse.sīmanta.unnayanam.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "sīmanta.unnayanam"
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: SIMANTONNAYANA-013@pass3
 
 - Scope contract (pass4):
@@ -585,7 +695,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “āpūryamāṇa.pakṣe”
 
+- Context quote (pass7c) [VQ] “āpūryamāṇa.pakṣe.yadā.puṃsā.nakṣatreṇa.candramā.yuktaḥ.syāt.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra continues khaṇḍa AGS 1.14, whose opening sutra 1.14.1 names the rite ("caturthe.garbha.māse.sīmanta.unnayanam"); the sutra itself does not repeat the name
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-014@pass3
+
+- pass7c_quote_locator: AGS 1.14.2 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -628,7 +748,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “puṃsā.nakṣatreṇa.candramā.yuktaḥ”
 
+- Context quote (pass7c) [VQ] “āpūryamāṇa.pakṣe.yadā.puṃsā.nakṣatreṇa.candramā.yuktaḥ.syāt.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra continues khaṇḍa AGS 1.14, whose opening sutra 1.14.1 names the rite ("caturthe.garbha.māse.sīmanta.unnayanam"); the sutra itself does not repeat the name
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-015@pass3
+
+- pass7c_quote_locator: AGS 1.14.2 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -671,7 +801,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “yad.yad.upadiśeyus.tat.tat.kuryuḥ.”
 
+- Context quote (pass7c) [VQ] “brāhmaṇyaś.ca.vṛddhā.jīva.patyo.jīva.prajā.yad.yad.upadiśeyus.tat.tat.kuryuḥ.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra continues khaṇḍa AGS 1.14, whose opening sutra 1.14.1 names the rite ("caturthe.garbha.māse.sīmanta.unnayanam"); the sutra itself does not repeat the name
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-016@pass3
+
+- pass7c_quote_locator: AGS 1.14.8 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -714,7 +854,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “caturthe māsi”
 
+- Context quote (pass7c) [VQ] “sīmantonnayanaṃ prathame garbhe caturthe māsi”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the activity
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-017@pass3
+
+- pass7c_quote_locator: ĀpGS 14.1 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -757,7 +907,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “prathame garbhe”
 
+- Context quote (pass7c) [VQ] “sīmantonnayanaṃ prathame garbhe caturthe māsi”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the activity
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-018@pass3
+
+- pass7c_quote_locator: ĀpGS 14.1 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -800,7 +960,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “saptame.māsi.prathama.garbhe.”
 
+- Context quote (pass7c) [VQ] “saptame.māsi.prathama.garbhe.sīmanta.unnayanam”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the activity
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-019@pass3
+
+- pass7c_quote_locator: ŚGS 1.22.1 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -843,7 +1013,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
+- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: sutra names the activity in a list of five rites
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-020@pass3
+
+- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -884,7 +1064,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
 
+- [TRANSCRIBED] “विहितमथ चतुर्थे मासि षष्ठाष्टमे वा।।”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section head and verse name the activity ("सीमन्तोन्नयन संस्कार"; "सीमन्त कर्म")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SIMANTONNAYANA-021@pass3
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.4, printed p.20 (sources/pass2/vasishtha2.pdf pdf 34, page image)
 
 - Scope contract (pass4):
 ```json
@@ -915,9 +1105,9 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: pass7d / changed_pass7d
 
-- [Interp.] Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.
+- [Interp.] VVS 27.5: the birth star ("जन्मधिष्ण्यम्") is auspicious for chaula, annaprashana, vratabandha and coronation, "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु" — but always inauspicious (अनिष्टं) in marriage, simanta, travel and similar auspicious acts; preserve named scope.
 
 - Citation: VrddhaVasisthaSamhita27.5; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed28/PDF42
 
@@ -925,9 +1115,27 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
 
-- [TRANSCRIBED] “निन्द्यं”
+- [TRANSCRIBED] “शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।”
+
+- Context quote (pass7c) [TRANSCRIBED] “शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: verse names the activity in a list: "विवाहसीमन्तयात्रादिषु मंगलेषु"
+
+- source_activity_pair_support_revision: pass7c
 
 - supersedes: SIMANTONNAYANA-022@pass3
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+
+- pass7c_quote_conflict: QUOTE: existing record quote "निन्द्यं" is NOT on the cited page; the verse reads "शुभं त्वनिष्टं सततं" (अनिष्टं, "inauspicious"); the sense (birth star inauspicious) agrees with the record, the quoted word does not
+
+- pass7c_quote_conflict_status: corrected_in_pass7d
+
+- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, quote, revision
 
 - Scope contract (pass4):
 ```json
@@ -969,6 +1177,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
 
 - [TRANSCRIBED] “चतुर्थे मासि षष्ठे वाऽष्टमे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Simantonnayana section v1"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: SIMANTONNAYANA-023@pass3
 
@@ -1013,6 +1227,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “कुजं”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Simantonnayana section v1"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: SIMANTONNAYANA-024@pass3
 
 - Scope contract (pass4):
@@ -1055,6 +1275,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
 
 - [TRANSCRIBED] “भास्कर”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Simantonnayana section v1"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: SIMANTONNAYANA-025@pass3
 
@@ -1099,6 +1325,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “शनैश्चरौ”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Simantonnayana section v1"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: SIMANTONNAYANA-026@pass3
 
 - Scope contract (pass4):
@@ -1142,6 +1374,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सिते पक्षे”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Simantonnayana v8"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: SIMANTONNAYANA-027@pass3
 
 - Scope contract (pass4):
@@ -1184,6 +1422,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “सीमन्तोऽष्टमषष्ठमासि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सीमन्तो…"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: SIMANTONNAYANA-001
 
@@ -1234,6 +1478,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सीमन्तोऽष्टमषष्ठमासि”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सीमन्तो…"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: SIMANTONNAYANA-001
 
 - supersedes: SIMANTONNAYANA-001-P3C02@pass3
@@ -1282,6 +1532,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “सीमन्तोऽष्टमषष्ठमासि”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सीमन्तो…"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: SIMANTONNAYANA-001
 
@@ -1332,6 +1588,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सीमन्तोऽष्टमषष्ठमासि”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सीमन्तो…"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: SIMANTONNAYANA-001
 
 - supersedes: SIMANTONNAYANA-001-P3C04@pass3
@@ -1380,6 +1642,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोः”
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: re-read MC 5.9 (typed e-text): "स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव" names marriage and the CLASS "गर्भसंस्कार", not simanta by name; the verse does not say which rites the class contains
 
 - split_from: SIMANTONNAYANA-005
 
@@ -1430,6 +1700,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोः”
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: re-read MC 5.9 (typed e-text): "स्त्रीणां विधोर्बलमुशन्ति विवाहगर्भसंस्कारयोरितरकर्मसु भर्तुरेव" names marriage and the CLASS "गर्भसंस्कार", not simanta by name; the verse does not say which rites the class contains
+
 - split_from: SIMANTONNAYANA-005
 
 - supersedes: SIMANTONNAYANA-005-P3C02@pass3
@@ -1477,6 +1755,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “सीमन्तोऽष्टमषष्ठमासि शुभदैः केन्द्रत्रिकोणे खलै”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सीमन्तोऽष्टमषष्ठमासि"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-006
 
 - supersedes: SIMANTONNAYANA-006-P3C01@pass3
@@ -1484,6 +1770,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SIMANTONNAYANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.8 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1524,6 +1812,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “र्लाभारित्रिषु वा ध्रुवान्त्यसदहे लग्ने च पुंभांशके”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "सीमन्तोऽष्टमषष्ठमासि"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-006
 
 - supersedes: SIMANTONNAYANA-006-P3C02@pass3
@@ -1531,6 +1827,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SIMANTONNAYANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.8 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: "खलै-र्लाभारित्रिषु": malefics in 11/6/3
 
 - Scope contract (pass4):
 ```json
@@ -1571,6 +1871,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “हा सीमन्तोन्नयनसंस्कार गर्भिणीच्या चौथ्या, आठव्या, सहाव्या पांचव्या अथवा नवव्या महिन्यांत करावा.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-010
 
 - supersedes: SIMANTONNAYANA-010-P3C01@pass3
@@ -1578,6 +1886,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SIMANTONNAYANA-010. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1618,6 +1928,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “याचा मर्यादा काल पोटांतून गर्भ बाहेर येईपर्यंतचा (गर्भविमोचन) आहे.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-010
 
 - supersedes: SIMANTONNAYANA-010-P3C02@pass3
@@ -1625,6 +1943,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SIMANTONNAYANA-010. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1667,6 +1987,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “हा सीमन्तोन्नयनसंस्कार केल्यावांचून जर स्त्री बाळंत होईल तर तिला हातांत पुत्र घेऊन यथाविधि संस्कार करण्याची योग्यता येते.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-010
 
 - supersedes: SIMANTONNAYANA-010-P3C03@pass3
@@ -1674,6 +2002,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SIMANTONNAYANA-010. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1717,6 +2047,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “षष्ठेष्टमे वाद्यगर्भे”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: SIMANTONNAYANA-028@pass3
 
@@ -1767,6 +2099,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “मासेशे सबले चंद्रे”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: SIMANTONNAYANA-029@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -1816,6 +2150,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “षष्ठेऽष्टमे वा सीमन्तः”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: SIMANTONNAYANA-030@pass3
 
 - execution_status: research_only_scope_compilation_required
@@ -1862,6 +2198,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gujarativishwakosh.org/સંસ્કાર/
 
 - [VQ] “છઠ્ઠે કે આઠમે મહિને”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: SIMANTONNAYANA-031@pass3
 
@@ -1910,6 +2248,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “પુરુષનક્ષત્રમાં”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: SIMANTONNAYANA-032@pass3
 
 - execution_status: research_only_scope_compilation_required
@@ -1956,6 +2296,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gujarativishwakosh.org/સંસ્કાર/
 
 - [VQ] “એક જ વાર થાય છે”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: SIMANTONNAYANA-033@pass3
 
@@ -2004,6 +2346,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सातव्या महिन्यात”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: SIMANTONNAYANA-034@pass3
 
 - execution_status: research_only_scope_compilation_required
@@ -2048,6 +2392,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
@@ -2098,6 +2444,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
 - supersedes: SIMANTONNAYANA-036@pass3
@@ -2147,6 +2495,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
 - supersedes: SIMANTONNAYANA-037@pass3
@@ -2195,6 +2545,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
@@ -2247,6 +2599,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “कुजजीवार्कवासरे”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
 - supersedes: SIMANTONNAYANA-039@pass3
@@ -2295,6 +2649,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
@@ -2345,6 +2701,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
 - supersedes: SIMANTONNAYANA-041@pass3
@@ -2393,6 +2751,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf131_crop.png
 
@@ -2443,6 +2803,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 
 - supersedes: SIMANTONNAYANA-043@pass3
@@ -2491,6 +2853,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 
@@ -2541,6 +2905,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf132_crop.png
 
 - supersedes: SIMANTONNAYANA-045@pass3
@@ -2590,6 +2956,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: SIMANTONNAYANA-046@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2636,6 +3004,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 
@@ -2686,9 +3056,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “या संस्कारासाठीं पक्ष तिथि, वार व नक्षत्रें--जीं पुंसवनासाठीं (मागें) सांगितलीं तीच प्रशस्त होत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"; text-stated cross-reference to its Pumsavana section
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2729,9 +3109,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “क्वचित् जागीं कृष्णपक्षांतल्या दशमीपर्यंतही घेण्यास सांगितलें आहे.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2772,9 +3162,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “षष्ठी, अष्टमी, द्वादशी, चतुर्दशी व पौर्णिमा या तिथि अडचणीच्या वेळीं घ्याव्या.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2817,9 +3217,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “षष्ठी, अष्टमी आणि द्वादशी या तिथि अनुक्रमें ८,१४ व १० घटका वर्ज्य करुन घ्याव्या.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2860,9 +3270,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “पुरुषनक्षत्रें जर न मिळतील, तर रोहिणी, रेवती व तीन उत्तरा-हीं नक्षत्रें घ्यावींत.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2905,9 +3325,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
+- [VQ] “उक्त नक्षत्रांचा पहिला व चौथा असे दोन पाद सोडून मधले दोन पाद घेण्यास सांगितले आहे.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Dharmasindhu Simanta section names the activity: "हा सीमन्तोन्नयनसंस्कार"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SIMANTONNAYANA-011
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Dharmasindhu, Simantakala (TransLiteral typed Marathi Dharmasindhu, sources/z80512015839_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -2947,6 +3377,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: TransLiteral Marathi witness, Simantakala / Pumsavana sections; original Sanskrit and print edition not independently collated
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -2990,6 +3422,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: TransLiteral Marathi witness, Simantakala / Pumsavana sections; original Sanskrit and print edition not independently collated
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3036,6 +3470,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “हा संस्कार एकदांच”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -3078,6 +3514,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.transliteral.org/pages/z80512015839/view
 
 - [VQ] “प्रत्येक गर्भारपणांत”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3122,6 +3560,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “month ranks first in importance”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass2/scan_checks/Raman_pdf63.png
 
 - execution_status: research_only_scope_compilation_required
@@ -3165,6 +3605,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass2/scan_checks/Raman_pdf62.png
 
 - execution_status: research_only_scope_compilation_required
@@ -3207,6 +3649,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: 1948 first-edition catalog witness; physical scan pagination as given, imprint not newly title-page collated
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass2/scan_checks/Raman_pdf62.png
 
@@ -3253,6 +3697,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “prathamagarbhe māse ṣaṣṭhe 'ṣṭame vā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3292,6 +3738,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
 
 - [VQ] “caturthe māsi ṣaṣṭhe 'ṣṭame vā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3333,6 +3781,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “athāsyāścaturthe māsi ṣaṣṭhe vā sīmantonnayanam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3372,6 +3822,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
 
 - [VQ] “saptame māsi prathamagarbhe sīmantonnayanam”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3413,6 +3865,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “tṛtīye garbhamāse sīmantaṃ kārayate”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3452,6 +3906,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/kathgs/kathg.htm
 
 - [VQ] “śuddhapakṣasya puṇyāhe parvaṇi vā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3493,6 +3949,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “prathamagarbhāyāścaturthe māsi sīmantonnayanam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3532,6 +3990,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
 
 - [VQ] “prathamagarbhiṇyāścaturthe māsi sīmantaṃ kurvantyāpūryamāṇapakṣe puṇye nakṣatre”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3573,6 +4033,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “prathamagarbhāyāścaturthe māsyāpūryamāṇapakṣe puṇye nakṣatre”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3612,6 +4074,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/agngs/agngs.htm
 
 - [VQ] “prathamagarbhāyāścaturthe māsyāpūryamāṇapakṣe puṇye nakṣatre”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3653,6 +4117,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “sīmantonnayanaṃ caturthe māsi ṣaṣṭhe 'ṣṭame vā pūrvapakṣe puṇye nakṣatre hastottarābhirvā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3692,6 +4158,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm
 
 - [VQ] “puṇye nakṣatre hastottarābhirvā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3733,6 +4201,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “garbhādhānādyaṣṭame māsi sīmantonnayanaṃ kuryātpakṣo dinaṃ ca vyākhyātaṃ pūrvavad”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3772,6 +4242,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
 
 - [VQ] “śuklapakṣe śuddhe 'hani pūrvāhne”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3813,6 +4285,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “caturthe māsi ṣaṣṭe vāpyaṣṭame vā tadīśvare”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3852,6 +4326,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “daṃpatyoścandratārābalānvite”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3893,6 +4369,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “candratārābalānvite”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3932,6 +4410,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “ariktāparvadivase”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3973,6 +4453,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “kujajīvārkavāsare”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -4012,6 +4494,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “tīkṣṇamiśrārkavarjyeṣu”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4053,6 +4537,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “puṃbhāṃśerātrināyake”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -4092,6 +4578,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “krūragrahāṇāmekopi lagnādantyātmajāṣṭagaḥ”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4343,6 +4831,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमन्ते त्वष्टमो मतः”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4384,6 +4874,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/shighrabodha
 
 - [TRANSCRIBED] “आर्द्रात्रयं भाद्रयुग्मं मृगः पूषा श्रुतिः करः”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
 
@@ -4427,6 +4919,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “कुजार्केज्या वारा”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4468,6 +4962,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/shighrabodha
 
 - [TRANSCRIBED] “रिक्तां विना तिथिः”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
 
@@ -4511,6 +5007,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “चरवर्जितलग्नकम्”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf57.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4553,6 +5051,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “atha caturthe māsi sīmantonnayanaṃ kartavyam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4592,6 +5092,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
 
 - [VQ] “nāndīmukhaṃ pūrve 'hani tataḥ pare 'hanyuṣasi snātvā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4633,6 +5135,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “pare 'hanyuṣasi snātvā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4672,6 +5176,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm
 
 - [VQ] “tato brāhmaṇabhojanaṃ tato brāhmaṇabhojanam”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4713,6 +5219,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “ṣaṣṭhe 'ṣṭame vā sīmanto”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4752,6 +5260,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNusmRti.htm
 
 - [VQ] “'ṣṭame vā māsi sīmantonnayanam”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: UNVERIFIED reading (unclear or corrupt e-text); do not compute from this record
 
@@ -4795,6 +5305,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “paścād.asya.anaḍuham.carma.āstīrya.prāg.grīvam.uttara.loma”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4835,6 +5347,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “dhātā.dadātu.dāśuṣa.iti.dvābhyām.rākām.aham.iti.dvābhyām”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4874,6 +5388,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “brāhmaṇyaś.ca.vṛddhā.jīva.patyo.jīva.prajā.yad.yad.upadiśeyus.tat.tat.kuryuḥ”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4917,6 +5433,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “prajāpaterhutvā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4956,6 +5474,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
 
 - [VQ] “paścādagnerbʰadrapīṭʰa upaviṣṭāyā”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4997,6 +5517,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “caturtʰe māsi ṣaṣṭhe 'ṣṭame vā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5036,6 +5558,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
 
 - [VQ] “prātaḥ saśiraskā ''pluto”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5077,6 +5601,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “paścād agner udagagreṣu darbʰeṣu prācy upaviśati”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5116,6 +5642,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm
 
 - [VQ] “sīmantam ūrdʰvam unnayati bʰūr iti darbʰapiñjūlībʰir eva pratʰamaṃ”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5157,6 +5685,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “brāhmaṇānbʰojayitvāśiṣo vācayitvāgnerupasamādʰānād”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5196,6 +5726,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
 
 - [VQ] “pariṣecanāntaṃ kr̥tvāpareṇāgniṃ prācīnamupaveśya”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5237,6 +5769,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “vācaṃ yaccʰatyānakṣatrebʰyaḥ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5276,6 +5810,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm
 
 - [VQ] “uditeṣu nakṣatreṣu prācīmudīcīṃ vā diśamupaniṣkramya vatsamanvārabʰya”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5317,6 +5853,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “maṇḍalāgāre prācīmupaveśya”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5357,6 +5895,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “rākāmaham \ yāste rāke”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5396,6 +5936,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “पूर्वपूर्वासंभवे उत्तरोत्तरे मासि कार्यम्”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5438,6 +5980,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “तृतीये गर्भमासे सीमन्तं कारयेदिति”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Laugakshi
 
@@ -5483,6 +6027,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमन्तोन्नयनं चतुर्थे पञ्चमे षष्ठे वाऽपीति”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Baijavapa
 
 - execution_status: research_only_scope_compilation_required
@@ -5526,6 +6072,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “चतुर्थे सप्तमे मासि षष्ठे वाऽप्यथवाऽष्टमे”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Jyotir-Vasishtha
 
@@ -5571,6 +6119,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “कुर्यान्नान्दीमुखादिकम्”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Baudhayana
 
 - execution_status: research_only_scope_compilation_required
@@ -5613,6 +6163,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “मासश्चात्र सौरः सावनो वा । तत्र सौरः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -5652,6 +6204,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “सौरेण गर्भे प्रथमे विधेयम्”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Kalavidhana
 
@@ -5695,6 +6249,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सौरेणैव चतुर्थे स्यान्मासे षष्ठाष्टमेऽपि वा”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Barhaspatya
 
 - execution_status: research_only_scope_compilation_required
@@ -5736,6 +6292,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “पूर्वपक्षः शुभः प्रोक्तः कृष्णे चान्त्यत्रिकं विना”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Brihaspati
 
@@ -5779,6 +6337,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “पक्षच्छिद्रां च रिक्तां च विना पञ्चदशी शुभाः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Brihaspati
 
 - execution_status: research_only_scope_compilation_required
@@ -5820,6 +6380,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “पौर्णमासीं प्रशंसन्ति केचित् सीमन्तकर्मणि”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Kalanirnaya
 
@@ -5863,6 +6425,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “वर्ज्या रिक्ताऽष्टमी षष्ठी सीमन्तोन्नयने सदा”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Nrsimha
 
 - execution_status: research_only_scope_compilation_required
@@ -5904,6 +6468,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “रात्रिश्चन्द्रोऽष्टमो नाशत्रिजन्मविपदारयः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Nrsimha
 
@@ -5947,6 +6513,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “विप्रक्षत्रिययोः कुर्याद्दिवा सीमन्तकर्म तत्”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Narada
 
 - execution_status: research_only_scope_compilation_required
@@ -5988,6 +6556,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/viramitrodaya
 
 - [TRANSCRIBED] “पुरुषग्रहवाराः स्युः शुभाः सीमन्तकर्मणि”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Vyasa
 
@@ -6031,6 +6601,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “प्रथमकमपरं तुर्यषष्ठाष्टमेषु”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -6070,6 +6642,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/muhurta-martanda_202112
 
 - [TRANSCRIBED] “पर्वरिक्तोनतिथ्याम्”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -6111,6 +6685,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमंताख्यंच सत्सुव्ययसुतगृहयोः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -6150,6 +6726,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/muhurta-martanda_202112
 
 - [TRANSCRIBED] “प्रोक्तंपुङ्भलग्नं ग्रहबलमनयोर्योज्यमाद्यश्च पक्षः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -6191,6 +6769,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “प्रोक्तंपुङ्भलग्नं ग्रहबलमनयोर्योज्यमाद्यश्च पक्षः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -6230,6 +6810,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/muhurta-martanda_202112
 
 - [TRANSCRIBED] “योज्यमाद्यश्च पक्षः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -6315,6 +6897,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “चित्राश्विवायुवसुवारुणमैत्रयुक्तं त्याज्यं गणं च परिहृत्य गणश्शुभोऽन्यः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -6355,6 +6939,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमन्तकर्माणि न कीटहरी प्रशस्तौ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -6394,6 +6980,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “रोहिण्यां चैव तिष्ये च हस्तादित्युत्तरासु च”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Vasishtha
 
@@ -6439,6 +7027,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “चतुर्थे चाद्यगर्भाया मासि सीमन्तमुन्नयेत्”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Atri
 
 - commentary_layer: Muhurtadipika (Vishnusharman)
@@ -6482,6 +7072,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “रिक्तां दर्शं च वर्जयेत्”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Atri
 
@@ -6527,6 +7119,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अत्र अन्यत्र च मासप्रोक्तकर्मणि सर्वत्र सौरेण व्यवहारः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Guru
 
 - commentary_layer: Muhurtadipika (Vishnusharman)
@@ -6570,6 +7164,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “अत्र पञ्चदशी चेन्न शुभा”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Guru
 
@@ -6615,6 +7211,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “तिथीनां विंशतिः प्रोक्ता रिक्ताविष्टिविवर्जिताः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Guru
 
 - commentary_layer: Muhurtadipika (Vishnusharman)
@@ -6659,6 +7257,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “पञ्चदश्यां च संप्रोक्तं चन्द्रे तु शुभकर्मणि”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Muhurtadipika (Vishnusharman)
 
 - execution_status: research_only_scope_compilation_required
@@ -6700,6 +7300,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “चतुर्थे गर्भमासे सीमन्तोन्नयनं षष्ठाष्टमयोर्वा”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Shaunaka
 
@@ -6743,6 +7345,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “पूर्यमाणपक्षे”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Shaunaka
 
 - execution_status: research_only_scope_compilation_required
@@ -6784,6 +7388,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “यदा पुंसा नक्षत्रेण चन्द्रमा युक्तः स्यात्”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Shaunaka
 
@@ -6827,6 +7433,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अथ सीमन्तकरणं प्रथमे गर्भे चतुर्थे मासि षष्ठेऽष्टमे वा”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Gobhila
 
 - execution_status: research_only_scope_compilation_required
@@ -6868,6 +7476,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “गर्भस्पन्दने सीमन्तोन्नयनं यावद्वा न प्रसवः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Shankha
 
@@ -6911,6 +7521,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमन्तोन्नयनं कुर्यान्मासे षष्ठेऽष्टमेऽपि वा”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Jyotihshastra
 
 - execution_status: research_only_scope_compilation_required
@@ -6952,6 +7564,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “पुन्नामर्क्षगते चन्द्रे”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Jyotihshastra
 
@@ -6995,6 +7609,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “नरभवननवांशोदये कामिनीनाम्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -7035,6 +7651,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “क्रूरैः केन्द्र-त्रिकोण-व्यय-निधनबहिर्गर्भपुष्टिं करोति”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -7074,6 +7692,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “सकृत्संस्कृतसंस्काराः सीमन्तेन द्विजस्त्रियः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Harita
 
@@ -7119,6 +7739,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “केचिद्गर्भस्य संस्काराद्गर्भे गर्भे प्रयुञ्जते”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Vishnu
 
 - execution_status: research_only_scope_compilation_required
@@ -7163,6 +7785,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “स्त्री यदाऽकृतसीमन्ता प्रसूयेत कथञ्चन”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Satyavrata
 
 - execution_status: research_only_scope_compilation_required
@@ -7204,6 +7828,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “विष्णुः । षष्ठेऽष्टमे मासि सीमन्तोन्नयनं”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Vishnu
 
@@ -7247,6 +7873,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सीमा षष्ठेऽष्टमे मासि”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Brihaspati
 
 - execution_status: research_only_scope_compilation_required
@@ -7289,6 +7917,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अथ सीमन्तोन्नयनं मासि चतुर्थे पञ्चमे षष्ठे वा”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Baijavapa
 
 - execution_status: research_only_scope_compilation_required
@@ -7330,6 +7960,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.405504
 
 - [TRANSCRIBED] “सोमः । षष्ठे सीमन्तोन्नयनं”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Soma (as printed)
 

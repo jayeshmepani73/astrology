@@ -2,11 +2,11 @@
 
 Neonatal day-relative Shashthi puja now attested in primary-work typed witnesses; sixth/seventh-night options preserved. Not Kartika solar Chhath or a generic lunar-Shashthi election. Printed editions of these typed witnesses remain uncollated.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### CHHATHI_SHASHTHI_PUJA-001
@@ -26,6 +26,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
 
 - [VQ] “बालानां सूतिकागारे षष्ठाहे यत्‍नपूर्वकम्”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-001@pass3
 
@@ -71,6 +77,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “चैकविंशतिवासरे”
 
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-002@pass3
 
 - Scope contract (pass4):
@@ -114,6 +126,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.satsangdhara.net/brahmaV/adhyaya-02-43.htm
 
 - [VQ] “प्रतिमासेषु शुक्लषष्ठ्यां”
+
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction; and the quote "प्रतिमासेषु शुक्लषष्ठ्यां" is the monthly Shukla-shashthi festival (v.45: "…शुक्लषष्ठ्यां महोत्सवम् । षष्ठ्या देव्याश्च…"), a different observance from the newborn sixth-day rite of v.46
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-003@pass3
 
@@ -159,6 +177,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “बालानां सूतिकागारे षष्ठाहे”
 
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-004@pass3
 
 - Scope contract (pass4):
@@ -203,7 +227,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शिशुजननात्षष्ठे सप्तमे वाह्नि यथाचारं”
 
+- Context quote (pass7c) [VQ] “शिशुजननात्षष्ठे सप्तमे वाह्नि यथाचारं”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: the same sentence names the rite: "षष्ठीपूजां करिष्ये"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-005@pass3
+
+- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt)
 
 - Scope contract (pass4):
 ```json
@@ -247,7 +281,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “रात्रेः प्रथमयामे”
 
+- Context quote (pass7c) [VQ] “रात्रेः प्रथमयामे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: the same sentence names the rite: "षष्ठीपूजां करिष्ये"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-006@pass3
+
+- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt)
 
 - Scope contract (pass4):
 ```json
@@ -290,6 +334,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
 
 - [VQ] “किसी विशेष मुहूर्त की आवश्यकता नहीं होती है।”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Drik Shashthi-puja note"); quote is a clause from that section (modern website)
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-007@pass3
 
@@ -335,6 +385,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सूतिकागारे”
 
+- source_activity_pair_support: narrative_attestation_not_rule
+
+- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-008@pass3
 
 - Scope contract (pass4):
@@ -379,7 +435,19 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शालग्रामे घटे वाऽथ वटमूले”
 
+- Context quote (pass7c) [VQ] “शालग्रामे घटे वाऽथ वटमूलेऽथवा मुने । भित्त्यां पुत्तलिकां कृत्वा पूजयेद्वा विचक्षणः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter colophon/heading names Ṣaṣṭhī-devī worship ("षष्ठीदेव्युत्पत्तितत्पूजास्तोत्रादिक"); v.49 opens the worship procedure ("पूजाविधानं", v.48)
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-009@pass3
+
+- pass7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/pass2/brahmavaivarta_2_43.txt) v.49
+
+- pass7c_note: the sixth-day occasion appears only in the narrative v.46 ("सूतिकागारे षष्ठाहे … कारयामास"); v.49 itself names no day
 
 - Scope contract (pass4):
 ```json
@@ -421,7 +489,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/
 
+- [VQ] “विघ्नेशो जन्मदा षष्ठीदेवी जीवन्तिका तथा । प्रदोषे पूजनीयाश्च”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the Ṣaṣṭhī-devī worship, quoted inside section 21 "षष्ठीपूजा"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-010@pass3
+
+- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt), quoting "सं॰ रत्नमालायाम्"
 
 - Scope contract (pass4):
 ```json
@@ -465,7 +543,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “देवसेनाभिधा च सा”
 
+- Context quote (pass7c) [VQ] “मातृकासु च विख्याता देवसेनाभिधा च सा । प्राणाधिकप्रिया साध्वी स्कन्दभार्या च सुव्रता”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse identifies the deity of the rite (v.4 "सा च षष्ठी प्रकीर्तिता"); deity identity, no day named
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-011@pass3
+
+- pass7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/pass2/brahmavaivarta_2_43.txt) v.5
 
 - Scope contract (pass4):
 ```json
@@ -508,6 +596,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.drikpanchang.com/shubh-dates/sanskara/shashthi-puja/shashthi-puja-dates.html?lang=hi
 
 - [VQ] “देवी कात्यायनी अर्थात छठी दुर्गा”
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang Hindi Shashthi-puja note (modern web page) has no copy in sources/; nothing to re-read
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-012@pass3
 
@@ -552,6 +648,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “जन्मतः पंचमे घस्रे”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-013@pass3
 
@@ -601,6 +699,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “जीवंत्याः पूजनं निशि”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-014@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -648,6 +748,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “षष्ठेह्नि षष्ठिका पूज्या”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: CHHATHI_SHASHTHI_PUJA-015@pass3
 
@@ -697,6 +799,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “गीतैर्जागरणादिभिः”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-016@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -745,6 +849,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “જન્મ પછી છઠ્ઠીના દિવસે”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: CHHATHI_SHASHTHI_PUJA-017@pass3
 
 - execution_status: research_only_scope_compilation_required
@@ -791,6 +897,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “यथाचारं रात्रेः प्रथमयामे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -832,6 +940,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Vishvasa typed Samskarakanda21; print imprint U; not direct Baudhayana Grhyasutra
 
 - URL: https://vishvasa.github.io/vedAH_yajuH/taittirIyam/sUtram/baudhAyanaH/gRhyam/paddhatiH/brahma-karma-samuchchayaH/2_saMskArakANDam/21_ShaShThIpUjA/
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -919,6 +1029,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “पञ्चमे षष्ठे च दिने षष्ठे एव वा”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -960,6 +1072,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “षष्ठे एव वा पूर्वरात्रे”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
 
@@ -1003,6 +1117,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “तदङ्गतया निर्विघ्नार्थं गणपतिपूजनं कलशस्थापनं च करिष्ये”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1044,6 +1160,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “गृहद्वारमागत्य गणपतिं पूजयेत्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
 
@@ -1087,6 +1205,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “ततो द्वारदक्षिणप्रदेशे क्षेत्रपालं पूजयेत्”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1128,6 +1248,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “ततो वामद्वारप्रदेशे दुर्गां पूजयेत्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
 
@@ -1171,6 +1293,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “ततो द्वारे नन्दिन्यादिसप्तमातृपूजनम्”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1212,6 +1336,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “ततो गृहमध्ये प्रविश्य षष्ठीं देवीं पूजयेत्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
 
@@ -1255,6 +1381,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “नवसूतिकागृहं भूषितं कार्यम्”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1296,6 +1424,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “एतेषां पूजनादि कश्चिद्देशाचारः”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
 
@@ -1339,6 +1469,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “षष्ठीदेव्याः जीवन्तिकायाश्च”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1381,6 +1513,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “जननाशौचमध्ये प्रथमपञ्चमषष्ठदशमदिनेषु दाने प्रतिग्रहे च न दोषः”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -1422,6 +1556,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “अस्यां रात्रौ कृतषष्ठीपूजनसाङ्गतासिद्ध्यर्थं”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
 
@@ -1633,6 +1769,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सूतिकावासनिलया जन्मदा नाम देवताः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Vyasa
 
 - execution_status: research_only_scope_compilation_required
@@ -1675,6 +1813,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “प्रथमे दिवसे षष्ठे दशमे चैव सर्वदा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -1715,6 +1855,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “दद्यात्तु प्रथमे हेम षष्ठे वा सप्तमेऽपि वा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -1754,6 +1896,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “जातादिपञ्चके षष्ठे निशीथे बलिमाहरेत्”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Nibandhasara
 
@@ -1797,6 +1941,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अर्चयेदष्टदिक्पालान्”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Nibandhasara
 
 - execution_status: research_only_scope_compilation_required
@@ -1838,6 +1984,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “कृत्वा जागरणं दीपैः सूक्तैश्च शान्तिपाठकैः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Nibandhasara
 
@@ -1881,6 +2029,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “रक्षणीया तथा षष्ठी निशा तत्र विशेषतः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Markandeya Purana (as quoted)
 
 - execution_status: research_only_scope_compilation_required
@@ -1922,6 +2072,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “पुरुषाः शस्त्रहस्ताश्च नृत्यगीतैश्च योषितः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Markandeya Purana (as quoted)
 
@@ -1965,6 +2117,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “जननात्सप्तमे वाऽह्नि मृत्युरायाति घातकः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Narada
 
 - execution_status: research_only_scope_compilation_required
@@ -2006,6 +2160,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485512
 
 - [TRANSCRIBED] “सायाह्ने पूज्य विघ्नेशमपूपैश्च पृथग्विधैः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Narada
 
@@ -2049,6 +2205,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “सायाह्ने पूज्य विघ्नेशमपूपैश्च पृथग्विधैः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Narada
 
 - execution_status: research_only_scope_compilation_required
@@ -2091,6 +2249,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “पंचमादिदिने रात्रेः प्रथमयामे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2130,6 +2290,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
 
 - [TRANSCRIBED] “चकारात्पंचमाष्टमयोरपि”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -2171,6 +2333,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “स्कंदस्वराकादीनांजन्मदानांजीवंतिकायाश्चपूजनंकरिष्ये”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2211,6 +2375,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “ततःकुड्यादिलिखितप्रतिमासुतंदुलपुंजेषुवाजन्मदाः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2250,6 +2416,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916
 
 - [TRANSCRIBED] “कुमारस्यपित्रादिराचमनादिदेशकालसंकीर्तनांते”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

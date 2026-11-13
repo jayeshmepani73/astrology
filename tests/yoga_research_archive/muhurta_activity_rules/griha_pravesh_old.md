@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_OLD-001
@@ -25,7 +25,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “जीर्णे गृहेऽग्न्यादिभयान्नवेऽपि मार्गोर्जयोः श्रावणिकेऽपि सन् स्यात्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहे"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GRIHA_PRAVESH_OLD-001@pass3
+
+- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -66,7 +76,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “वेशोऽम्बुपेज्यानिलवासवेषु नावश्यमस्तादिविचारणाऽत्र”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहेऽग्न्यादिभयान्नवेऽपि"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GRIHA_PRAVESH_OLD-002@pass3
+
+- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -109,7 +129,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “नावश्यमस्तादिविचारणाऽत्र”
 
+- Context quote (pass7c) [VQ] “वेशोऽम्बुपेज्यानिलवासवेषु नावश्यमस्तादिविचारणाऽत्र”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहेऽग्न्यादिभयान्नवेऽपि"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GRIHA_PRAVESH_OLD-003@pass3
+
+- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -153,6 +183,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “पुनर्विनिर्मिते जीर्णे”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_OLD-004@pass3
 
@@ -200,6 +232,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “आवश्यके प्रवेशे”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_OLD-005@pass3
 
@@ -250,6 +284,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “प्रविशेज्जीर्णमंदिरम्”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_OLD-006@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -297,6 +333,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सपूर्वस्तु प्रवासांते”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -339,6 +377,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “पूर्वाऽपूर्वोश्विनीमूलश्रवोपेतैः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -553,6 +593,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “द्वन्द्वसौपूर्विकगृहे मासदोषो न विद्यते”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -592,6 +634,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.transliteral.org/pages/z100409052847/view
 
 - [VQ] “द्वन्द्वसौपूर्विकगृहे मासदोषो न विद्यते”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -635,6 +679,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “पुष्यस्वातीयुतैस्तैश्च जीर्णे स्याद्वासवद्वये”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -674,6 +720,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.transliteral.org/pages/z100409053001/view
 
 - [VQ] “नित्ययाने गृहे जीर्णे प्राशने परिधानके”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -715,6 +763,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “क्रूरयुक्तं क्रूरविद्धं मुक्तं क्रूरग्रहेण च”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: v.32 names all three entry types (pravese trividhe)
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -755,6 +807,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “प्रवेशे त्रिविधे त्याज्यं ग्रहणेनाभिदूषितम”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: v.32 names all three entry types (pravese trividhe)
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -794,6 +850,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.transliteral.org/pages/z100409053001/view
 
 - [VQ] “लत्तया निहतं यच्च क्रान्तिसाम्येन दूषितम”
+
+- source_activity_pair_support: direct_activity
+
+- scope_note: v.32 names all three entry types (pravese trividhe)
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1256,6 +1316,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “मार्गोर्जयोः श्रावणिकेऽपि सन् स्यात्”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1801,6 +1863,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “जीर्णे पुरातने ऽन्येनिर्मिते गृहे”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Pramitakshara
 
 - execution_status: research_only_scope_compilation_required
@@ -1842,6 +1906,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “मार्गोर्जयोः मार्गशीर्षकार्तिकयोः”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Pramitakshara
 
@@ -1886,6 +1952,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “अत्र सामान्यतो गृहारंभोदिता मासा गृहप्रवेशेऽभिहिताः”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Sanatkumara
 
@@ -1933,6 +2001,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “श्रावणकार्त्तिकमार्गशीर्षाणामुत्तरायणत्वाभावात्”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Pramitakshara
 
 - execution_status: research_only_scope_compilation_required
@@ -1977,6 +2047,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “द्वन्द्वाह्वयं चाग्निभयादिजातं”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Jyotishprakasha
 
 - execution_status: research_only_scope_compilation_required
@@ -2019,6 +2091,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “ऽन्योऽश्विमूलाच्युतारम्भधिष्ण्यैः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Jyotishprakasha (continuing)
 
 - execution_status: research_only_scope_compilation_required
@@ -2060,6 +2134,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H
 
 - [TRANSCRIBED] “पुष्यस्वातियुतैस्तैश्च जीर्णं तु वासवद्वये”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Sharngadhara
 
@@ -2407,6 +2483,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “नवप्रवेशेऽप्यथ कालशुद्धिर्न द्वंद्वसौपूर्वकयोः कदाचित्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2489,6 +2567,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “विवर्ज्जनीयं त्रिविधप्रवेशे”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: source names the three entry types (trividha pravesha)
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2529,6 +2611,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “दग्धतिथिं दिनेशभूसूनुषड्गेमिनेंदुदृष्टिम्”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: source names the three entry types (trividha pravesha)
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -2568,6 +2654,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/zvcn-vasishtha-samhita-vasishtha
 
 - [TRANSCRIBED] “आयुर्धनारोग्यसुपुत्रपौत्रसुकीर्तिदः स्यात्त्रिविधः प्रवेशः”
+
+- source_activity_pair_support: direct_activity
+
+- scope_note: source names the three entry types (trividha pravesha)
 
 - execution_status: research_only_scope_compilation_required
 
@@ -2651,6 +2741,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “च्युतमूलदस्रसहितैरारंभभैर्द्व्यात्मकः”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: dvyatmaka/dvandva subtype of old/emergency entry
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -2690,6 +2784,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/muhurta-martanda_202112
 
 - [TRANSCRIBED] “द्व्यात्मकोनाम अग्न्यादिनानष्टगृहे पुनर्यःक्रियते”
+
+- source_activity_pair_support: direct_activity
+
+- scope_note: dvyatmaka/dvandva subtype
 
 - commentary_layer: Martandavallabha
 
@@ -2817,6 +2915,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “विधानादुत्तरायणीयमासास्त्रिविधगृहप्रवेशे शुभाः”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Pramitakshara
 
 - execution_status: research_only_scope_compilation_required
@@ -2858,6 +2958,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “दक्षिणायनीयमासाः श्रावणादयस्तु जीर्णगृहप्रवेशविषयाः”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Pramitakshara
 
@@ -2903,6 +3005,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अर्थाज्जीर्णगृहप्रवेशे उत्कृष्टत्व”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Pramitakshara
 
 - execution_status: research_only_scope_compilation_required
@@ -2944,6 +3048,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “नावश्यमस्तादिविचारणात्र”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Pramitakshara
 

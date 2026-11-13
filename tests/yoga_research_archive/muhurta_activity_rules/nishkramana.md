@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NISHKRAMANA-001
@@ -86,7 +86,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “कुर्यान्निष्क्रमणंशिशोर्बुधगुरौशुक्रेविरिक्तेतिथौकन्याकुंभतुलामृगारिभवनेसौम्यग्रहालोकिते”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: NISHKRAMANA-004@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-005
@@ -107,6 +117,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “caturthe māsi kartavyaṃ śiśor niṣkramaṇaṃ gṛhāt”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### NISHKRAMANA-001-P3C01
 
@@ -125,6 +141,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “निष्क्रमणं चतुर्थमासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: NISHKRAMANA-001
 
@@ -151,6 +173,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “निष्क्रमणं चतुर्थमासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात्”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: NISHKRAMANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -174,11 +202,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “तृतीयेवाचतुर्थेवामासिनिष्क्रमणंभवेत्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama via Jyotirnibandha
 
 
 ### NISHKRAMANA-002-P3C02
@@ -197,11 +235,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “ततस्तृतीये कर्तव्यंमासिसूर्यस्यदर्शनं”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथनिष्क्रमणं"; the quoted verse does not repeat it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
 
 
 ### NISHKRAMANA-002-P3C03
@@ -220,11 +268,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “चतुर्थेमासिकर्तव्यंशिशोश्चंद्रस्यदर्शनं”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथनिष्क्रमणं"; the quoted verse does not repeat it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
 
 
 ### NISHKRAMANA-002-P3C04
@@ -243,11 +301,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “अन्नप्राशनकालेवाकुर्यान्निष्क्रमणक्रियां”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणक्रियां"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Madanaratna
 
 
 ### NISHKRAMANA-003-P3C01
@@ -266,11 +334,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “मैत्रेपुष्यपुनर्वसुप्रथमभेपौष्णेनुकूलेविधौहस्तेचैवसुरेश्वरेचमृगभेतारासुशस्तासुच”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-003-P3C02
@@ -289,11 +367,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “मैत्रेपुष्यपुनर्वसुप्रथमभेपौष्णेनुकूलेविधौहस्तेचैवसुरेश्वरेचमृगभेतारासुशस्तासुच”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-003-P3C03
@@ -312,11 +400,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
+- [VQ] “मैत्रेपुष्यपुनर्वसुप्रथमभेपौष्णेनुकूलेविधौहस्तेचैवसुरेश्वरेचमृगभेतारासुशस्तासुच”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: NISHKRAMANA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NISHKRAMANA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-006
@@ -336,6 +434,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “तुर्ये निष्क्रमणं मासि”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -360,6 +460,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “जन्मतो द्वादशाहे वा”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -383,6 +485,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “यात्रोक्तदिवसे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -405,6 +509,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
 
 - [VQ] “चतुर्थे मासि निष्क्रमः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_NEW-001
@@ -197,7 +197,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Griha Pravesam should not be done when the wife is in advanced pregnancy (above 6 months).”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected"); this sentence itself says only "Griha Pravesam"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GRIHA_PRAVESH_NEW-009@pass3
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -238,11 +248,23 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The lagna or the ascendant should be a fixed sign.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C01@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
+
+- pass7c_note: text: fixed sign "should be"; record wording "best"
 
 - Scope contract (pass4):
 ```json
@@ -283,11 +305,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Common signs are ordinary”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C02@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -353,11 +385,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The 8th house from the lagna should be vacant.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C04@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -398,11 +440,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Griha Pravesam done in one's own Janma Rasi, Janma Nakshatra or Janma Lagna, will produce highly beneficial results.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C05@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -443,11 +495,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Griha Pravesam done in one's own Janma Rasi, Janma Nakshatra or Janma Lagna, will produce highly beneficial results.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C06@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -488,11 +550,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Griha Pravesam done in one's own Janma Rasi, Janma Nakshatra or Janma Lagna, will produce highly beneficial results.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007
 
 - supersedes: GRIHA_PRAVESH_NEW-007-C07@pass3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -535,7 +607,17 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “uttarapūrvadeśe”
 
+- Context quote (pass7c) [VQ] “yajuṣāgāraṃ prapādyottarapūrvadeśe 'gārasyottarayāgniṃ pratiṣṭhāpayati”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: ĀpGS 17.1–17.7 is one sequence: the house is laid out and built (17.1 "agarāvakāśam", 17.3 sthūṇā, 17.5 vaṃśa) and the fire is then led into that house ("agāraṃ prapādya"); the newly built house is the text's subject, the word "new" is not used
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: GRIHA_PRAVESH_NEW-010@pass3
+
+- pass7c_quote_locator: ĀpGS 17.7 (GRETIL)
 
 - Scope contract (pass4):
 ```json
@@ -576,6 +658,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “सौम्यायने ज्येष्ठतपोऽन्त्यमाधवे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "यत्रानिवृतौ नृपतेर्नवे गृहे"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-001
 
 - supersedes: GRIHA_PRAVESH_NEW-001-P3C01@pass3
@@ -583,6 +673,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: the same verse also covers a king returning from an expedition ("यत्रानिवृतौ नृपतेः", typed e-text spelling)
 
 - Scope contract (pass4):
 ```json
@@ -623,6 +717,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “सौम्यायने ज्येष्ठतपोऽन्त्यमाधवे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "यत्रानिवृतौ नृपतेर्नवे गृहे"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-001
 
 - supersedes: GRIHA_PRAVESH_NEW-001-P3C02@pass3
@@ -630,6 +732,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -660,7 +764,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: pass7d / changed_pass7d
 
 - [Interp.] Mridu/dhruva stars.
 
@@ -672,6 +776,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “स्याद्वेशनं द्वाःस्थमृदुध्रुवोऽडुभिर्जन्मर्क्षलग्नोपचयोदये स्थिरे”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC 13.1 names the new house: "नृपतेर्नवे गृहे" (the same verse also names a king's return from a journey, "यात्रानिवृत्तौ")
+
+- source_activity_pair_support_revision: pass7d
+
 - split_from: GRIHA_PRAVESH_NEW-002
 
 - supersedes: GRIHA_PRAVESH_NEW-002-P3C01@pass3
@@ -679,6 +789,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, revision, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision
 
 - Scope contract (pass4):
 ```json
@@ -709,7 +823,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: pass7d / changed_pass7d
 
 - [Interp.] Fixed rising sign in natal lagna/Moon upachaya; relative-frame qualifier retained.
 
@@ -721,6 +835,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “स्याद्वेशनं द्वाःस्थमृदुध्रुवोऽडुभिर्जन्मर्क्षलग्नोपचयोदये स्थिरे”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC 13.1 names the new house: "नृपतेर्नवे गृहे" (the same verse also names a king's return from a journey, "यात्रानिवृत्तौ")
+
+- source_activity_pair_support_revision: pass7d
+
 - split_from: GRIHA_PRAVESH_NEW-002
 
 - supersedes: GRIHA_PRAVESH_NEW-002-P3C02@pass3
@@ -728,6 +848,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, revision, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision
 
 - Scope contract (pass4):
 ```json
@@ -768,6 +892,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C01@pass3
@@ -775,6 +907,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -815,6 +949,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C02@pass3
@@ -822,6 +964,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -862,6 +1006,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “व्यर्काररिक्ताचरदर्शचैत्रे”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C03@pass3
@@ -869,6 +1021,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -909,6 +1063,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “व्यर्काररिक्ताचरदर्शचैत्रे”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C04@pass3
@@ -916,6 +1078,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -956,6 +1120,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “व्यर्काररिक्ताचरदर्शचैत्रे”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C05@pass3
@@ -963,6 +1135,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1003,6 +1177,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “व्यर्काररिक्ताचरदर्शचैत्रे”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house entry ("विशेद्वेश्म") in the house-entry chapter but not the entry type; the type is named only in 13.1 (new) and 13.2 (old)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-003
 
 - supersedes: GRIHA_PRAVESH_NEW-003-P3C06@pass3
@@ -1010,6 +1192,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.4 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1050,6 +1234,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पूर्णे तिथौ प्राग्वदने गृहे शुभो”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house-door facing for entry in the house-entry chapter but not the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-004
 
 - supersedes: GRIHA_PRAVESH_NEW-004-P3C01@pass3
@@ -1057,6 +1249,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.5 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1097,6 +1291,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “नन्दादिके याम्यजलोत्तरानने”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house-door facing for entry in the house-entry chapter but not the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-004
 
 - supersedes: GRIHA_PRAVESH_NEW-004-P3C02@pass3
@@ -1104,6 +1306,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.5 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1144,6 +1348,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “नन्दादिके याम्यजलोत्तरानने”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house-door facing for entry in the house-entry chapter but not the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-004
 
 - supersedes: GRIHA_PRAVESH_NEW-004-P3C03@pass3
@@ -1151,6 +1363,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.5 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1191,6 +1405,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “नन्दादिके याम्यजलोत्तरानने”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: verse names house-door facing for entry in the house-entry chapter but not the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-004
 
 - supersedes: GRIHA_PRAVESH_NEW-004-P3C04@pass3
@@ -1198,6 +1420,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 13.5 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1238,6 +1462,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z130731000521/view
 
+- [VQ] “पुष्येधनिष्ठामृगवारुणेषुस्वायंभुवर्क्षेत्रिषुचोत्तरासु”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: Nirnayasindhu section "अथगृहप्रवेशः" names house entry; the quoted verse does not name the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-005
 
 - supersedes: GRIHA_PRAVESH_NEW-005-P3C01@pass3
@@ -1245,6 +1477,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III purvardha, Grihapravesha, Ratnakosha quoted (TransLiteral typed Nirnayasindhu with Marathi, sources/z130731000521_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1285,6 +1519,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z130731000521/view
 
+- [VQ] “रिक्तातिथिश्चापिमृदुध्रुवर्क्षेसौम्य”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: Nirnayasindhu section "अथगृहप्रवेशः" names house entry; the quoted verse does not name the entry type ("प्रविशेद्गृहाणि")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-005
 
 - supersedes: GRIHA_PRAVESH_NEW-005-P3C02@pass3
@@ -1292,6 +1534,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III purvardha, Grihapravesha, Vrddha Gargya quoted (TransLiteral typed Nirnayasindhu with Marathi, sources/z130731000521_body.txt)
+
+- pass7c_note: typed e-text has a split "सौम्य यनेचप्रविशेद्गृहाणि"; the text names Vṛddha-Gārgya ("वृद्धगार्ग्यः")
 
 - Scope contract (pass4):
 ```json
@@ -1332,6 +1578,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z130731000521/view
 
+- [VQ] “चंद्रजार्यसितवासरेषुचश्रीकरंसुतमहार्थलाभदं”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: Nirnayasindhu section "अथगृहप्रवेशः" names house entry; the quoted verse does not name the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-006
 
 - supersedes: GRIHA_PRAVESH_NEW-006-P3C01@pass3
@@ -1339,6 +1593,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III purvardha, Grihapravesha, Vasishtha quoted (TransLiteral typed Nirnayasindhu with Marathi, sources/z130731000521_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1379,6 +1635,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://www.transliteral.org/pages/z130731000521/view
 
+- [VQ] “सूर्यसूनुदिवसेस्थिरप्रदंकिंतुचौरभयमत्रनिर्दिशेत्”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: Nirnayasindhu section "अथगृहप्रवेशः" names house entry; the quoted verse does not name the entry type
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-006
 
 - supersedes: GRIHA_PRAVESH_NEW-006-P3C02@pass3
@@ -1386,6 +1650,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRIHA_PRAVESH_NEW-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III purvardha, Grihapravesha, Vasishtha quoted (TransLiteral typed Nirnayasindhu with Marathi, sources/z130731000521_body.txt)
 
 - Scope contract (pass4):
 ```json
@@ -1427,6 +1693,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
 
 - [VQ] “All days during Leaped Lunar month are also removed during Panchangam Shuddhi.”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: citation heading "griha-pravesha notes" (modern website) names house entry but not the entry type
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: GRIHA_PRAVESH_NEW-008
 
@@ -1477,6 +1749,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “All days during Leaped Lunar month are also removed during Panchangam Shuddhi.”
 
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: citation heading "griha-pravesha notes" (modern website) names house entry but not the entry type
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: GRIHA_PRAVESH_NEW-008
 
 - supersedes: GRIHA_PRAVESH_NEW-008-P3C02@pass3
@@ -1525,6 +1803,12 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.drikpanchang.com/shubh-dates/griha-pravesh-dates-with-muhurat.html?year=2026
 
 - [VQ] “All days during Leaped Lunar month are also removed during Panchangam Shuddhi.”
+
+- source_activity_pair_support: general_entry_rule_entry_type_not_specified
+
+- source_activity_pair_support_basis: citation heading "griha-pravesha notes" (modern website) names house entry but not the entry type
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: GRIHA_PRAVESH_NEW-008
 
@@ -1575,6 +1859,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “गृहारंभप्रवेशनम्”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
 - supersedes: GRIHA_PRAVESH_NEW-011@pass3
@@ -1621,6 +1907,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “नवगेहस्य”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-012@pass3
 
@@ -1669,6 +1957,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “कृत्वा प्राग्वास्तुपूजनम्”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-013@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -1715,6 +2005,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “माघफाल्गुनवैशाखज्येष्ठाः”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-014@pass3
 
@@ -1763,6 +2055,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “श्रावणो मार्गः कार्त्तिकोपि”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-015@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -1809,6 +2103,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “चित्रायां प्रविशेद्गेहं”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-016@pass3
 
@@ -1857,6 +2153,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “गुरुशुक्रबुधाख्येषु”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-017@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -1903,6 +2201,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “शनौ स्थैर्यं”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-018@pass3
 
@@ -1951,6 +2251,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “चैत्रो मासः”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-019@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -1997,6 +2299,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “कुजार्कौ”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-020@pass3
 
@@ -2045,6 +2349,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “रिक्ता दग्धास्त्वमा”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-021@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2091,6 +2397,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “चरे लग्ने चरांशस्थे”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-022@pass3
 
@@ -2141,6 +2449,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “चरेपि सत्”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-023@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2190,6 +2500,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शुभैः केंद्रत्रिकोणायद्विगैः”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-024@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2236,6 +2548,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “आयत्रिषष्ठगैः पापैः”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-025@pass3
 
@@ -2284,6 +2598,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शुद्धेऽष्टमे तुर्ये”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-026@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2330,6 +2646,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “अनाच्छन्नं नवं गृहम्”
+
+- source_activity_pair_support: direct_activity
 
 - supersedes: GRIHA_PRAVESH_NEW-027@pass3
 
@@ -2378,6 +2696,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “कपाटरहितं”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-028@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2425,6 +2745,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “वास्तुपूजनवर्जितम्”
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-029@pass3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
@@ -2470,6 +2792,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - supersedes: GRIHA_PRAVESH_NEW-030@pass3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -2514,6 +2838,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 
@@ -2561,6 +2887,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 
@@ -2611,6 +2939,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “नो वा बाल्यास्तवार्धे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -2656,6 +2986,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “नवगेहप्रवेशादीन्न कुर्याद्दक्षिणायने”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -2699,11 +3031,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “movable signs should be scrupulously avoided.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007-C03
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -2746,11 +3088,21 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Provided, however, the Navamsa Lagna is Taurus, a movable sign may be selected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman p.135–136 house-entry passage names the new house ("in the new house before they enter"; "When entry into a new house is effected")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRIHA_PRAVESH_NEW-007-C03
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GRIHA_PRAVESH_NEW-007; source bundle remains authoritative.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.136 (sources/raman.pdf pdf 129, page image)
 
 - Scope contract (pass4):
 ```json
@@ -2795,6 +3147,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “सपूर्वस्तु प्रवासांते”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -2837,6 +3191,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “रिक्ता दग्धास्त्वमा मृतिः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -2881,6 +3237,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “भद्रा प्रत्यङ्मुखे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass4):
@@ -2923,6 +3281,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-22
 
 - [VQ] “विजनुर्भाष्टमेंगके”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -2967,6 +3327,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “svagrāmyasthirabhodaye subhavanaṃ kāryaṃ praveśo 'pi vā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3006,6 +3368,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
 
 - [VQ] “agārapraveśaṃ vyākhyāsyāma āpūryamāṇapakṣe puṇye nakṣatre”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3047,6 +3411,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “āpūryamāṇapakṣe puṇye nakṣatre 'ntarāgāre”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3086,6 +3452,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
 - [VQ] “bṛhato.apara.ahṇe”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3127,6 +3495,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “jyeṣṭham.putram.ādāya.jāyām.ca.sahadhānyaḥ.prapadyeta”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3166,6 +3536,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm
 
 - [VQ] “jyeṣṭhaṃ putramādāya jāyayā saddadhānyāḥ prapadyate”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3207,6 +3579,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “bījavato.gṛhān.prapadyeta”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3246,6 +3620,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm
 
 - [VQ] “niṣṭhitāṃ prapadyate”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3329,6 +3705,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “ādau saumyāyane kāryaṃnavavāstupraveśanam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3368,6 +3746,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “vidhāya pūrvadivase vāstupūjābalikriyām”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3409,6 +3789,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “praveśo madhyamo jñeyaḥ saumyakārtikamāsayoḥ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3448,6 +3830,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “śaśījyānteṣu varuṇatvāṣṭramitrasthiroḍuṣu”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3489,6 +3873,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “devejyaśukrayorddṛśyamānayoḥ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3528,6 +3914,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “vyarkāravāre”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3569,6 +3957,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “tithiṣu riktāmāvarjiteṣu ca”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3608,6 +3998,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “divā vā yadi vā rātrau praveśo maṅgalapradaḥ”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3649,6 +4041,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “pūrvāhne śobhane dine”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3688,6 +4082,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “sthiralagne sthirāṃśe ca”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3729,6 +4125,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “trikoṇakendrasaṃsthaiś saumyaistryāyārigaiḥ paraiḥ”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3768,6 +4166,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “karturṣā janmabhe lagne tābhyāmupacaye”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -3809,6 +4209,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “kṛtvārkaṃ vāmato vidvānbhṛṅgāraṃ cāgrato viśet”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3849,6 +4251,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “akṛtvā vāstupūjāṃ yaḥ praviśennavamandiram”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -3888,6 +4292,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “akapāṭamanācchannamadattabalibhojanam”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4097,6 +4503,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “gṛhapraveśanaṃ kuryāddhaniṣṭhottaravāruṇe”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -4136,6 +4544,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
 
 - [VQ] “saṅgrahe tṛṇakāṣṭhānāṃ kṛte śravaṇapañcake”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4177,6 +4587,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “gurvāditye malimluce”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass5):
@@ -4216,6 +4628,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_agnipurANa.htm
 
 - [VQ] “bāle vṛddhe 'stage śukre gṛhakarma vivarjayet”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4343,6 +4757,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “विशाखा भरणी हेयाऽऽश्लेषाख्या च मृगस्तथा”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4384,6 +4800,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/shighrabodha
 
 - [TRANSCRIBED] “अमावास्या च रिक्ता च”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
@@ -4427,6 +4845,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “वारौ भौमरवी तथा”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4468,6 +4888,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/shighrabodha
 
 - [TRANSCRIBED] “गृहप्रवेशो वैशाखे श्रावणे फाल्गुने तथा”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
@@ -4511,6 +4933,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “स्थिरे लग्ने”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
 - execution_status: research_only_scope_compilation_required
@@ -4552,6 +4976,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/shighrabodha
 
 - [TRANSCRIBED] “सिते दले”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass5/scan_checks/sb_pdf65.jpg
 
@@ -4639,6 +5065,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “प्रवेशे त्रिविधे त्याज्यं ग्रहणेनाभिदूषितम”
 
+- source_activity_pair_support: direct_activity
+
+- scope_note: v.32 names all three entry types (pravese trividhe)
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4678,6 +5108,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://www.transliteral.org/pages/z100409052847/view
 
 - [VQ] “दद्याद्दीपं पूर्वदिने वास्तुपूजां ततश्चरेत”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4719,6 +5151,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “नववेश्मप्रवेशं तु सर्वथा परिवर्जयेत”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4758,6 +5192,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kezava-kauzikapaddhati.htm
 
 - [VQ] “ityṛcodakumbhasahitāṃ patnīmabhimantrya bāhyato gṛhaṃ praveśayanti”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -4799,6 +5235,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “śrāddhaṃ ca kecit paścāt kurvanti kecit pūrvaṃ kurvanti”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4838,6 +5276,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “नूतनजीर्णगृहप्रवेशव्यवस्था”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Pramitakshara
 
@@ -4881,6 +5321,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अपूर्वः प्रवेशो गृहारम्भधिष्ण्ये विधेयः”
 
+- source_activity_pair_support: direct_activity
+
 - quoted_authority: Jyotishprakasha (continuing)
 
 - execution_status: research_only_scope_compilation_required
@@ -4923,6 +5365,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “अथ प्रवेशो नवसद्मनश्च सौम्यायने जीवसिते बलाढ्ये”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass6):
@@ -4962,6 +5406,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/zvcn-vasishtha-samhita-vasishtha
 
 - [TRANSCRIBED] “माघेऽर्थलाभः प्रथमप्रवेशे”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5003,6 +5449,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “प्रारंभोदितभैःप्रवेश उदितोऽपूर्वः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -5042,6 +5490,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/muhurta-martanda_202112
 
 - [TRANSCRIBED] “अपूर्वोनामनूतनगृहेप्रथमःप्रवेश”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Martandavallabha
 
@@ -5169,6 +5619,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “विधानादुत्तरायणीयमासास्त्रिविधगृहप्रवेशे शुभाः”
 
+- source_activity_pair_support: direct_activity
+
 - commentary_layer: Pramitakshara
 
 - execution_status: research_only_scope_compilation_required
@@ -5212,6 +5664,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.344819
 
 - [TRANSCRIBED] “नारदो मार्गशीर्षकार्तिकयोर्नूतनप्रवेशे मध्यमत्वमाह”
+
+- source_activity_pair_support: direct_activity
 
 - quoted_authority: Narada (as reported)
 
@@ -5257,6 +5711,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “शस्तास्स्थिराश्च मृदवश्च गृहप्रवेशे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -5297,6 +5753,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “श्रेष्ठो वृषास्स्थिरगृहास्सशुभाश्च सर्वे वर्ज्याश्चरा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -5336,6 +5794,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “नवगृहस्य प्रवेशे स्थिराख्या मृद्वाख्याश्चाष्टौ ताराश्शस्ताः”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Muhurtadipika (Vishnusharman)
 
@@ -5378,6 +5838,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “त्याज्यौ कुजार्कयोर्वारौ शनेर्मध्यम इष्यते”
+
+- source_activity_pair_support: direct_activity
 
 - commentary_layer: Muhurtadipika (Vishnusharman)
 
@@ -5555,6 +6017,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “गेहं न प्रविशेन्नवं घटवधूकर्किस्थिते भास्करे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -5594,6 +6058,10 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “श्रेष्ठो दक्षिणपृष्ठभागनिरतः शुक्रोऽत्र वर्ज्योऽन्यगः”
+
+- source_activity_pair_support: direct_activity
+
+- scope_note: Venus direction rule; not an asta (combustion) rule
 
 - execution_status: research_only_scope_compilation_required
 
@@ -5635,6 +6103,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “कर्तुस्तत्र शुभप्रदान्युपचयस्थानान्यथो नूतने”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - Scope contract (pass7):
@@ -5674,6 +6144,8 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 - URL: https://archive.org/details/in.ernet.dli.2015.485552
 
 - [TRANSCRIBED] “त्याज्यो निर्गमनादिकोऽत्र नवमो मासस्तथा वासरः”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

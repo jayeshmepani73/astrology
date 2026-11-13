@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### SHAVING-001
@@ -21,7 +21,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “दन्तक्षौरनखक्रियाऽत्र विहिता चौलोदिते वारभे पातंग्याररवीन्विहाय नवमं घस्रं च सन्ध्यां तथा रिक्तां पर्व निशां निरासनरणग्रामप्रयाणोद्यत स्नाताभ्यक्तकृताशनैर्नहि पुनः कार्या हितप्रेप्सुभिः ३४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "दन्तक्षौरनखक्रिया"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SHAVING-001@pass2
+
+- pass7c_quote_locator: MC 5.34 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 5.35–36 continue (क्षुरकर्म, श्मश्रुकर्म)
 
 
 ### SHAVING-002
@@ -42,6 +54,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “sarveṣu śastaṃ kṣurakarma bheṣu//”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "kṣurakarma"
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: SHAVING-002@pass2
 
 
@@ -60,6 +78,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf82.png
 

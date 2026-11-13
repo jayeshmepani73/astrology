@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### JEWELLERY_MANUFACTURE-001
@@ -21,7 +21,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “स्याद् भूषाघटनं त्रिपुष्करचरक्षिप्रध्रुवे रत्नयुक् तत्तीक्ष्णोग्रविहीनभे रविकुजे मेषालिसिंहे तनौ तन्मुक्तासहितं चरध्रुवमृदुक्षिप्रे शुभे सत्तनौ तीक्ष्णोग्राश्विमृगे द्विदैवदहने शस्त्रं शुभं घट्टितम् १९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "भूषाघटनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: JEWELLERY_MANUFACTURE-001@pass2
+
+- pass7c_quote_locator: MC 2.19 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ## Unindexed factors

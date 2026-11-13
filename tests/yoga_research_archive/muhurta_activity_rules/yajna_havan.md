@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### YAJNA_HAVAN-001
@@ -42,7 +42,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “क्षिप्रध्रुवान्त्यचरमैत्रमघासु शस्तं स्याच्छान्तिकं च सह मङ्गलपौष्टिकाभ्याम् खेऽर्के विधौ सुखगते तनुगे गुरौ नो मौढ्यादिदुष्टसमये शुभदं निमित्ते ३४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "शान्तिकं … पौष्टिक"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: YAJNA_HAVAN-002@pass2
+
+- pass7c_quote_locator: MC 2.34 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: śānti/pauṣṭika rites; homa itself is named in 2.35–36
 
 
 ### YAJNA_HAVAN-003
@@ -84,6 +96,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नित्येनैमित्तिकेदुर्गाहोमादौनविचारयेत्”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "होमादौ"
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: YAJNA_HAVAN-004@pass2
 
 
@@ -105,6 +123,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “atha.sāyam.prātaḥ.siddhasya.haviṣyasya.juhuyāt.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "juhuyāt"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### YAJNA_HAVAN-006
 
@@ -121,6 +145,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: activity named in a list of acts
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### YAJNA_HAVAN-001-P3C01
@@ -139,11 +173,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “सूर्यभात् त्रित्रिभे चान्द्रे सूर्यविच्छुक्रपङ्गवः चन्द्रारेज्यागुशिखिनो नेष्टा होमाहुतिः खले ३५ सैका तिथिर्वारयुता कृताप्ता शेषे गुणेऽभ्रे भुवि वह्निवासः सौख्याय होमे शशियुग्मशेषे प्राणार्थनाशौ दिवि भूतले च ३६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "होमाहुतिः / होमे"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.35–36 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-001-P3C02
@@ -162,11 +206,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “सूर्यभात् त्रित्रिभे चान्द्रे सूर्यविच्छुक्रपङ्गवः चन्द्रारेज्यागुशिखिनो नेष्टा होमाहुतिः खले ३५ सैका तिथिर्वारयुता कृताप्ता शेषे गुणेऽभ्रे भुवि वह्निवासः सौख्याय होमे शशियुग्मशेषे प्राणार्थनाशौ दिवि भूतले च ३६”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "होमाहुतिः / होमे"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.35–36 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-003-P3C01
@@ -185,11 +239,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “स्यादग्निहोत्रविधिरुत्तरगे दिनेशे मिश्रध्रुवान्त्यशशिशक्रसुरेज्यधिष्ण्ये रिक्तासु नो शशिकुजेज्मभृगौ न नीचे नास्तं गते न विजिते न च शत्रुगेहे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "अग्निहोत्रविधिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 9.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-003-P3C02
@@ -208,11 +272,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “स्यादग्निहोत्रविधिरुत्तरगे दिनेशे मिश्रध्रुवान्त्यशशिशक्रसुरेज्यधिष्ण्ये रिक्तासु नो शशिकुजेज्मभृगौ न नीचे नास्तं गते न विजिते न च शत्रुगेहे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "अग्निहोत्रविधिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 9.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-003-P3C03
@@ -231,11 +305,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “स्यादग्निहोत्रविधिरुत्तरगे दिनेशे मिश्रध्रुवान्त्यशशिशक्रसुरेज्यधिष्ण्ये रिक्तासु नो शशिकुजेज्मभृगौ न नीचे नास्तं गते न विजिते न च शत्रुगेहे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "अग्निहोत्रविधिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 9.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-003-P3C04
@@ -254,11 +338,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “स्यादग्निहोत्रविधिरुत्तरगे दिनेशे मिश्रध्रुवान्त्यशशिशक्रसुरेज्यधिष्ण्ये रिक्तासु नो शशिकुजेज्मभृगौ न नीचे नास्तं गते न विजिते न च शत्रुगेहे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "अग्निहोत्रविधिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: YAJNA_HAVAN-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of YAJNA_HAVAN-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 9.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### YAJNA_HAVAN-007
@@ -278,6 +372,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “प्रत्येकं भत्रयं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -302,6 +398,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “तिथिवारयुतिं सैकां”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -325,6 +423,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “कुण्डेष्वब्जानि होमयेत्”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -346,6 +446,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “सहस्रं शतमेव वा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -366,6 +468,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “उत्तरदिग्भागे शान्तिहोमं”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

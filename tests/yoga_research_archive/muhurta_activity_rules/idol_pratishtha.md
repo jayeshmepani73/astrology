@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### IDOL_PRATISHTHA-001
@@ -65,7 +65,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शिवो नृयुग्मे द्वितनौ च देव्यः क्षुद्राश्चरे सर्व इमे स्थिरर्क्षे पुष्ये ग्रहा विघ्नपयक्षसर्पभूतादयोऽन्त्ये श्रवणे जिनश्च ६३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "शिवो … देव्यः" (lagna by deity installed); the act is named in 2.61 "सुरप्रतिष्ठा"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: IDOL_PRATISHTHA-003@pass2
+
+- pass7c_quote_locator: MC 2.63 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-004
@@ -109,7 +119,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “मातृभैरववाराहनरसिंहत्रिविक्रमाः”
 
+- Context quote (pass7c) [VQ] “मातृभैरववाराहनरसिंहत्रिविक्रमाः माहिषासुरहत्र्त्रीचस्थाप्यावैदक्षिणायने”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "स्थाप्या"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: IDOL_PRATISHTHA-005@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Vaikhanasa via Madhaviya
 
 
 ### IDOL_PRATISHTHA-006
@@ -128,7 +148,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130727004730/view
 
+- [VQ] “चतुर्थ्यांनाशमाप्नोति यमस्यस्यात्सुखावहा विनायकस्यदेवस्यतथातत्रहितप्रदा”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथमूर्तिप्रतिष्ठा"; the quoted verse does not repeat it; the tithi verses describe the प्रतिष्ठा with feminine predicates
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: IDOL_PRATISHTHA-006@pass2
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Matsya
 
 
 ### IDOL_PRATISHTHA-001-P3C01
@@ -148,6 +178,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -174,6 +210,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: IDOL_PRATISHTHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -198,6 +240,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -224,6 +272,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: IDOL_PRATISHTHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -247,11 +301,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: IDOL_PRATISHTHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C02
@@ -270,11 +334,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: IDOL_PRATISHTHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C03
@@ -293,11 +367,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: IDOL_PRATISHTHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C04
@@ -316,11 +400,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: IDOL_PRATISHTHA-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-004-P3C01
@@ -340,6 +434,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130727004730/view
 
 - [VQ] “नारदस्तुचैत्रंनिषेधति”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: IDOL_PRATISHTHA-004
 
@@ -366,6 +466,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नारदस्तुचैत्रंनिषेधति”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: IDOL_PRATISHTHA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of IDOL_PRATISHTHA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -390,6 +496,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130727004730/view
 
 - [VQ] “नारदस्तुचैत्रंनिषेधति”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: IDOL_PRATISHTHA-004
 
@@ -416,6 +528,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “देवतास्थापनं”
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
@@ -438,6 +552,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-23
 
 - [VQ] “प्रतिष्ठाथोत्तरायणे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -462,6 +578,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “शस्तो विचैत्रके”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -484,6 +602,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-23
 
 - [VQ] “मध्यमः कैश्चिदीरितः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -508,6 +628,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “शुक्ले”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -530,6 +652,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-23
 
 - [VQ] “याम्यायनेपि”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -554,6 +678,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “स्त्रियां हरिः”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -577,6 +703,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “चैत्रे वा फाल्गुने”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -597,6 +725,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४
 
 - [VQ] “पक्षं शुभं शुक्लम्”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -619,6 +749,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “अतीते दक्षिणायने”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -639,6 +771,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४
 
 - [VQ] “पञ्चमी च द्वितीया”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -661,6 +795,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “एभिर्निरीक्षितं लग्नं”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -681,6 +817,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४
 
 - [VQ] “उत्तरेवापि पूर्वे वा”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -703,6 +841,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “त्रिरात्रमेकरात्रं वा”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -723,6 +863,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_९५
 
 - [VQ] “ताञ्चरेत् सर्वदा मुक्तौ”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -745,6 +887,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “प्रतिष्ठा मासपञ्चके”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -765,6 +909,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_९५
 
 - [VQ] “गुरुशुक्रोदये”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -787,6 +933,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “कृष्णे वा पञ्चमन्दिनं”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -807,6 +955,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_९५
 
 - [VQ] “चतुर्थी नवमीं षष्ठीं”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -829,6 +979,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “तुलास्त्रीवृषधन्विनां”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -849,6 +1001,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_९५
 
 - [VQ] “गुरुशुक्रबुधास्तत्र”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -871,6 +1025,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “त्रयेकादशचतुर्थस्था”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -891,6 +1047,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_६२
 
 - [VQ] “स्थापयेदष्ट वै घटा”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -913,6 +1071,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नेत्रे चोन्मीलयेच्छ्रियाः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -933,6 +1093,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “द्रव्यसङ्ग्रहणं पूर्वं”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -955,6 +1117,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पश्चान्मण्डपनिर्माणं”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -975,6 +1139,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “सुमुहूर्ते सुलग्ने”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -997,6 +1163,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “उत्तराभिमुखो गुरुः”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1017,6 +1185,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “अष्टोत्तरं शतम्”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1039,6 +1209,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नेत्रद्वययुतर्क्षे”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1059,6 +1231,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/
 
 - [VQ] “बिम्बं प्राङ्मुखं”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1081,6 +1255,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “प्रथमं दक्षिणं नेत्रं”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1102,6 +1278,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “जलाधिवासनं रत्नन्यासं”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1120,6 +1298,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1141,6 +1321,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
@@ -1165,6 +1347,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1187,6 +1371,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
@@ -1211,6 +1397,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1233,6 +1421,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf195.png
 
@@ -1257,6 +1447,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1279,6 +1471,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
@@ -1303,6 +1497,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1325,6 +1521,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
@@ -1349,6 +1547,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1371,6 +1571,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
@@ -1395,6 +1597,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf197.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1418,6 +1622,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1440,6 +1646,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf197.png
 
@@ -1465,6 +1673,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “vicaitreṣveva māseṣu māghādiṣu ca pañcasu”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### ROYAL_CORONATION-001
@@ -65,6 +65,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “शुभं”
 
+- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+
 
 ### ROYAL_CORONATION-004
 
@@ -81,6 +91,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: activity named in a list of acts
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### ROYAL_CORONATION-001-P3C01
@@ -99,11 +119,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C02
@@ -122,11 +152,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C03
@@ -145,11 +185,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C04
@@ -168,11 +218,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C05
@@ -191,11 +251,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C06
@@ -214,11 +284,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C07
@@ -237,11 +317,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C08
@@ -260,11 +350,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “राजाभिषेकः शुभ उत्तरायणे गुर्विन्दुशुक्रैरुदितैर्बलान्वितैः भौमार्कलग्नेशदशेशजन्मपैर्नो चैत्ररिक्तारनिशामलिम्लुचे १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C01
@@ -283,11 +383,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शाक्रश्रवः क्षिप्रमृदुध्रुवोडुभिः शीर्षोदये वोयचये शुभे तनौ पापैस्त्रिषष्ठायगतैः शुभग्रहैः केन्द्रत्रिकोणायधनत्रिसंस्थितैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C02
@@ -306,11 +416,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शाक्रश्रवः क्षिप्रमृदुध्रुवोडुभिः शीर्षोदये वोयचये शुभे तनौ पापैस्त्रिषष्ठायगतैः शुभग्रहैः केन्द्रत्रिकोणायधनत्रिसंस्थितैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C03
@@ -329,11 +449,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शाक्रश्रवः क्षिप्रमृदुध्रुवोडुभिः शीर्षोदये वोयचये शुभे तनौ पापैस्त्रिषष्ठायगतैः शुभग्रहैः केन्द्रत्रिकोणायधनत्रिसंस्थितैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C04
@@ -352,11 +482,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “शाक्रश्रवः क्षिप्रमृदुध्रुवोडुभिः शीर्षोदये वोयचये शुभे तनौ पापैस्त्रिषष्ठायगतैः शुभग्रहैः केन्द्रत्रिकोणायधनत्रिसंस्थितैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ROYAL_CORONATION-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ROYAL_CORONATION-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-005
@@ -401,6 +541,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
 - [TRANSCRIBED] “शुभदं जन्मनक्षत्र”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

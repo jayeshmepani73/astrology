@@ -2,7 +2,7 @@
 
 Historical ritual timing. Infant feeding and safe food choices follow paediatric guidance; source ritual recipes are not recommendations.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### ANNAPRASHANA-001
@@ -65,7 +65,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: ANNAPRASHANA-003@pass2
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004
@@ -191,7 +201,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The most important factor in this function is the month: hence one should not mind even if Jupiter and Venus are combust.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: continues the "First Feeding on Rice ( Annaprasana )" section begun on p.59 ("this function")
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: ANNAPRASHANA-009@pass2
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
 
 
 ### ANNAPRASHANA-010
@@ -210,6 +230,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “First Feeding on Rice ( Annaprasana ):—Let the first feeding on rice be done in the 6th, 8th, 9th, or 12th month”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "First Feeding on Rice ( Annaprasana )"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
+
 
 ### ANNAPRASHANA-011
 
@@ -226,6 +256,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “The 10th house must be unoccupied.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "First Feeding on Rice ( Annaprasana )" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
 
 
 ### ANNAPRASHANA-002-C01
@@ -244,9 +284,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-002-C02
@@ -265,9 +315,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-002-C03
@@ -286,9 +346,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-012
@@ -309,6 +379,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ṣaṣṭhe.māsy.anna.prāśanam.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### ANNAPRASHANA-013
 
@@ -327,6 +403,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
 
 - [VQ] “āvṛtā.eva.kumāryai.”
+
+- Context quote (pass7c) [VQ] “āvṛtā.eva.kumāryai./ (AsvGS_1.16-6)”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "ṣaṣṭhe.māsy.anna.prāśanam (1.16.1)"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: AGS 1.16.6 (GRETIL typed e-text)
 
 
 ### ANNAPRASHANA-014
@@ -347,6 +433,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “janmano 'dhi ṣaṣṭhe māsi”
 
+- Context quote (pass7c) [VQ] “janmano 'dhi ṣaṣṭhe māsi brāhmaṇān bhojayitvā'śiṣo vācayitvā dadhi madhu ghṛtamodanamiti saṃsṛjyottarairmantraiḥ kumāraṃ prāśayet”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sutra names the first feeding of the child ("… odanam … kumāraṃ prāśayet"); the compound annaprāśana is not used
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: ĀpGS 16.1 (GRETIL typed e-text)
+
 
 ### ANNAPRASHANA-015
 
@@ -365,6 +461,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
 - [VQ] “ṣaṣṭhe.māsy.anna.prāśanam”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
+
+- source_activity_pair_support_revision: pass7b
 
 
 ### ANNAPRASHANA-016
@@ -385,6 +487,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ṣaṣṭhe 'nnaprāśanaṃ māsi”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
+
+- source_activity_pair_support_revision: pass7b
+
 
 ### ANNAPRASHANA-017
 
@@ -392,15 +500,35 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: pass7d / changed_pass7d
 
-- [Interp.] Even month from sixth OR after a year, for boys; keep timing alternatives rather than automatic intersection with all named-month lists.
+- [Interp.] Boys: even months from the sixth ("षष्ठमासात्"), "संवत्सरे वा" — or in the year; Raina's Hindi gloss on the same page: even months after six months, up to a year ("वर्ष पर्यन्त"). The text does not say "after" a year. Keep timing alternatives rather than automatic intersection with all named-month lists.
 
 - Citation: VrddhaVasisthaSamhita27.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed27/PDF41
 
 - Edition: VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
+
+- [TRANSCRIBED] “युग्मेषु मासेषु च षष्ठमासात्संवत्सरे वा नियतं शिशूनाम्।”
+
+- Gloss quote (pass7d) [TRANSCRIBED] “छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS section heading names the activity ("अन्नप्राशन का समय") and verse 27.1 names it ("नवान्नसंप्राशनम्")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/pass2/vasishtha2.pdf pdf 41, page image)
+
+- pass7c_quote_conflict: RULE: the record reads the second alternative as "after a year"; the verse has "संवत्सरे वा" ("or in the year") and Raina's Hindi gloss on the same page reads "वर्ष पर्यन्त" ("up to a year"). Neither says "after" a year. Rule not changed.
+
+- pass7c_quote_conflict_status: corrected_in_pass7d
+
+- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, pass7d_gloss_quote, pass7d_gloss_quote_kind, revision
 
 
 ### ANNAPRASHANA-018
@@ -418,6 +546,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U
 
 - URL: https://archive.org/details/vriddha-vasishtha-samhita-vol-2-chander-mauli-raina
+
+- [TRANSCRIBED] “च कन्यकानां नवान्नसंप्राशनमिष्टमेतत्।।१।।”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: VVS section heading names the activity ("अन्नप्राशन का समय") and verse 27.1 names it ("नवान्नसंप्राशनम्")
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/pass2/vasishtha2.pdf pdf 41, page image)
+
+- pass7c_note: the preceding word ("अयुग्ममासेषु", odd months) is printed in an unclear ligature and not quoted; the Hindi gloss on the page reads "कन्याओं का विषम मासों में"
 
 
 ### ANNAPRASHANA-019
@@ -438,6 +578,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “शुभं”
 
+- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+
 
 ### ANNAPRASHANA-020
 
@@ -454,6 +604,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- [TRANSCRIBED] “But in regard to nuptials, sacrifices, first feeding, agriculture, upanayanam, coronation, buying lands, learning the alphabet, Janma Nakshatra is favourable without exception.”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: activity named in a list of acts
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### ANNAPRASHANA-001-P3C01
@@ -474,11 +634,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे”
 
+- Context quote (pass7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-001-P3C02
@@ -499,11 +669,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे”
 
+- Context quote (pass7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004-P3C01
@@ -522,11 +702,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004-P3C02
@@ -545,11 +735,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-005-P3C01
@@ -568,11 +768,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-005-P3C02
@@ -591,11 +801,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-005
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C01
@@ -614,11 +834,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C02
@@ -637,11 +867,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C03
@@ -660,11 +900,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C04
@@ -683,11 +933,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-006
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-006. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-007-P3C01
@@ -706,11 +966,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
+- [VQ] “जन्मतोमासिषष्ठेस्यात्सौरेणान्नाशनंपरं तदभावेऽष्टमेमासिनवमेदशमेपिवा द्वादशेवापिकुर्वीतप्रथमान्नाशनंपरं संवत्सरेवासंपूर्णेकेचिदिच्छंतिपंडिताः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अन्नाशनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Parijata
 
 
 ### ANNAPRASHANA-007-P3C02
@@ -729,11 +999,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
+- [VQ] “षष्ठेन्नप्राशनंजातेषुदंतेषुवेति”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Laugakshi via Madanaratna
 
 
 ### ANNAPRASHANA-007-P3C03
@@ -752,11 +1032,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
+- [VQ] “संवत्सरेऽन्नप्राशनमर्धसंवत्सरेवेति”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनम्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Shankha
 
 
 ### ANNAPRASHANA-007-P3C04
@@ -775,11 +1065,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
+- [VQ] “षष्ठेवाप्यष्टमेमासिपुंसांस्त्रीणांतुपंचमे सप्तमेमासिवाकार्यंनवान्नप्राशनंशुभं”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनं"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: ANNAPRASHANA-007
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Jyotirnibandha
 
 
 ### ANNAPRASHANA-008-P3C01
@@ -799,6 +1099,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
 - [VQ] “बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: quote names the activity in a list: "बालान्नभुक्तौ व्रतबंधने च राजाभिषेके"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: ANNAPRASHANA-008
 
@@ -825,6 +1131,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं”
 
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: quote names the activity in a list: "बालान्नभुक्तौ व्रतबंधने च राजाभिषेके"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: ANNAPRASHANA-008
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of ANNAPRASHANA-008. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -849,6 +1161,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “तथाऽन्नप्राशने शिशोः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -875,6 +1189,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “रेवतीद्वितये पुष्ये”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -899,6 +1215,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “मीनमेषालिभिन्नभे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -925,6 +1243,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “षष्ठान्मासि समे पुंसः”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -949,6 +1269,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “पंचमाद्विषमे स्त्रियाः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -975,6 +1297,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “नेत्येके शतभे स्वाती”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -1000,6 +1324,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “षष्ठेऽन्नप्राशनं मासि”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
@@ -1020,6 +1346,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
 
@@ -1046,6 +1374,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1070,6 +1400,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
 
@@ -1096,6 +1428,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1121,6 +1455,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
 
+- source_activity_pair_support: direct_activity
+
 - scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
@@ -1145,6 +1481,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
 
@@ -1173,6 +1511,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “शुभदं जन्मनक्षत्र”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
@@ -1198,6 +1538,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ṣaṣṭhe māse 'nnaprāśanaṃ danteṣu vā jāteṣu”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -1218,6 +1560,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/vaikhgs/vaikh.htm
 
 - [VQ] “ṣaṣṭhe māsyannaprāśanaṃ śuklapakṣe dine śuddhe”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

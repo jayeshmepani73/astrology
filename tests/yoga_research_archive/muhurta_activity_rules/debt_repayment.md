@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### DEBT_REPAYMENT-001
@@ -22,6 +22,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.transliteral.org/pages/z130730235453/view
 
 - [VQ] “रिक्तासुमंददिवसेकुलिकोदयेच”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Rnamoksha"); quote is a clause from that section
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: DEBT_REPAYMENT-001@pass2
 
@@ -63,6 +69,18 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/crzy-muhurta-martanda-with-martanda-vallabha-commentary
 
+- [TRANSCRIBED] “क्षिप्रैर्ऋणच्छेदः कुजेहितः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "ऋणच्छेदः" (cutting off a debt) is good on Tuesday (कुजे)
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Muhurta Martanda, commentary on miscellaneous v14, printed p.128 (sources/pass2/martanda_text.pdf pdf 132, page image)
+
+- pass7c_note: also, a few lines later: "ऋणछेदं कुजे कुर्यात्"
+
 
 ### DEBT_REPAYMENT-002-P3C01
 
@@ -80,11 +98,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “on a Tuesday, Saturday or Sunday, coinciding with Navami, Chathurdhasi and Chathurthi respectively.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "TO PAY UP DEBTS." (printed p.165)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DEBT_REPAYMENT-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DEBT_REPAYMENT-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
+
+- pass7c_note: sentence opens "Mark the location of Gulika in the rising sign (at the time of discharging debt)"
 
 
 ### DEBT_REPAYMENT-002-P3C02
@@ -103,11 +133,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Vishti Karana ruled by Gulika on Sunday, Tuesday or Saturday, coinciding with Chathurthi, Navami or Chathurdhasi is a very unfortunate time for starting to liquidate a debt.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names the activity: "to liquidate a debt"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: DEBT_REPAYMENT-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of DEBT_REPAYMENT-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
 
 
 ### DEBT_REPAYMENT-004
@@ -127,6 +167,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “ऋणच्छेदं तथा कुर्यात्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -151,6 +193,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [TRANSCRIBED] “Moon holds the rising sign”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -171,6 +215,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/Kalaprakashika
 
 - [TRANSCRIBED] “A Movable sign on a Saturday”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### SOWING-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “एतेषु श्रुतिवारुणादितिविशाखोडूनि भौमं विना बीजोप्तिर्गदिता शुभा त्वगुभतोऽष्टाग्नीन्दुरामेन्दवः रामेन्द्वग्नियुगान्यसच्छुभकराण्युप्तौ हलेऽर्कोज्झिताद् भाद्रामाष्टनवाष्टभानि मुनिभिः प्रोक्तान्यसत्सन्ति च २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बीजोप्तिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: SOWING-002@pass2
+
+- pass7c_quote_locator: MC 2.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### SOWING-003
@@ -62,6 +72,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm
 
 - [VQ] “kṛṣi^bīja^gṛha^āśraya^jāni gare”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: quote names the activity in a list: "kṛṣi bīja gṛha āśraya…"
+
+- source_activity_pair_support_revision: pass7b
 
 - supersedes: SOWING-003@pass2
 
@@ -103,11 +119,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “एतेषु श्रुतिवारुणादितिविशाखोडूनि भौमं विना बीजोप्तिर्गदिता शुभा त्वगुभतोऽष्टाग्नीन्दुरामेन्दवः रामेन्द्वग्नियुगान्यसच्छुभकराण्युप्तौ हलेऽर्कोज्झिताद् भाद्रामाष्टनवाष्टभानि मुनिभिः प्रोक्तान्यसत्सन्ति च २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बीजोप्तिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SOWING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SOWING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### SOWING-001-P3C02
@@ -126,11 +152,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “एतेषु श्रुतिवारुणादितिविशाखोडूनि भौमं विना बीजोप्तिर्गदिता शुभा त्वगुभतोऽष्टाग्नीन्दुरामेन्दवः रामेन्द्वग्नियुगान्यसच्छुभकराण्युप्तौ हलेऽर्कोज्झिताद् भाद्रामाष्टनवाष्टभानि मुनिभिः प्रोक्तान्यसत्सन्ति च २९”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "बीजोप्तिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SOWING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SOWING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### SOWING-004-P3C01
@@ -149,11 +185,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “प्राजेशश्रवणोत्तरादितिमघामार्तंडतिष्याश्विनीपौष्णानुष्णमरीचयः”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SOWING-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SOWING-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### SOWING-004-P3C02
@@ -172,11 +218,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SOWING-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SOWING-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### SOWING-004-P3C03
@@ -195,11 +251,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: SOWING-004
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SOWING-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### SOWING-005
@@ -219,6 +285,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “बीजारोपविभूषाद्य”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
@@ -243,6 +311,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “बीजोप्ति”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -266,6 +336,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “असच्छुभं क्रमाज्ज्ञेयं”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -286,6 +358,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

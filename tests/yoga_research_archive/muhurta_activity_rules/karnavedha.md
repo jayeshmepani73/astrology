@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### KARNAVEDHA-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: KARNAVEDHA-002@pass2
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003
@@ -105,6 +115,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “vedhyau ca karṇāv amarejyalagne puṣya^indu^citrā^hari^pauṣṇa^bheṣu//”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "vedhyau ca karṇāv"
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: KARNAVEDHA-005@pass2
 
 
@@ -124,6 +140,16 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “either in the forenoon or in the afternoon but never during night.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Ear Boring ( Karnavedha )"
+
+- source_activity_pair_support_revision: pass7c
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
+
 
 ### KARNAVEDHA-004-C01
 
@@ -141,9 +167,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “संशुद्धे मृतिभवने त्रिकोणकेन्द्रत्र्यायस्थैः शुभखचरैः कवीज्यलग्ने पापाख्यैररिसहजायगेहसंस्थैर्लग्नस्थे त्रिदशगुरौ शुभावहः स्यात् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C02
@@ -162,9 +198,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “संशुद्धे मृतिभवने त्रिकोणकेन्द्रत्र्यायस्थैः शुभखचरैः कवीज्यलग्ने पापाख्यैररिसहजायगेहसंस्थैर्लग्नस्थे त्रिदशगुरौ शुभावहः स्यात् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C03
@@ -183,9 +229,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “संशुद्धे मृतिभवने त्रिकोणकेन्द्रत्र्यायस्थैः शुभखचरैः कवीज्यलग्ने पापाख्यैररिसहजायगेहसंस्थैर्लग्नस्थे त्रिदशगुरौ शुभावहः स्यात् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C04
@@ -204,9 +260,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “संशुद्धे मृतिभवने त्रिकोणकेन्द्रत्र्यायस्थैः शुभखचरैः कवीज्यलग्ने पापाख्यैररिसहजायगेहसंस्थैर्लग्नस्थे त्रिदशगुरौ शुभावहः स्यात् २५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
+
+- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C01
@@ -225,11 +291,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C02
@@ -248,11 +324,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C03
@@ -271,11 +357,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C04
@@ -294,11 +390,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C05
@@ -317,11 +423,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C06
@@ -340,11 +456,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003-P3C01
@@ -363,11 +489,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003-P3C02
@@ -386,11 +522,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “हित्वैतांश्चैत्रपौषावमहरिशयनं जन्ममासं च रिक्तां युग्माब्दं जन्मतारामृतुमुनिवसुभिः सम्मिते मास्यथो वा जन्माहात्सूर्यभूपैः परिमितदिवसे ज्ञेज्यशुक्रेन्दुवारेऽ थौजाब्दे विष्णुयुग्मादितिमृदुलघुभैः कर्णवेधः प्रशस्तः २४”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: KARNAVEDHA-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of KARNAVEDHA-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-007
@@ -410,6 +556,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “श्रवणद्वितये चित्रामृगे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -434,6 +582,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “द्वादशे षोडशे दिने”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -456,6 +606,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “षष्ठसप्ताष्टमेपि वा”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -480,6 +632,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “युग्माब्दं जन्ममासं च”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -503,6 +657,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “हरेः शयम्”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -525,6 +681,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14?page=2
 
 - [VQ] “जन्मतारां विहाय”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

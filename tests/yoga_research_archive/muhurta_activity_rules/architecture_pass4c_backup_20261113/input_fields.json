@@ -1,0 +1,461 @@
+{
+ "kind": "input_fields",
+ "version": "4.0.0",
+ "fields": {
+  "abhijit.active": {
+   "type": "boolean"
+  },
+  "ayana": {
+   "type": "string",
+   "enum": [
+    "Uttarayana",
+    "Dakshinayana"
+   ]
+  },
+  "birth.relative_day": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "child.sex": {
+   "type": "string",
+   "enum": [
+    "son",
+    "daughter"
+   ]
+  },
+  "circumstance.cow_gift_performed": {
+   "type": "boolean"
+  },
+  "circumstance.death_in_either_family_after_vagdana": {
+   "type": "boolean"
+  },
+  "circumstance.famine_realm_collapse_or_parental_danger": {
+   "type": "boolean"
+  },
+  "circumstance.shanti_performed": {
+   "type": "boolean"
+  },
+  "circumstance.vagdana_redone": {
+   "type": "boolean"
+  },
+  "custom.prescribes_candidate": {
+   "type": "boolean"
+  },
+  "custom.selected_relative_day": {
+   "type": "integer",
+   "minimum": 1
+  },
+  "day.is_surya_sankranti": {
+   "type": "boolean"
+  },
+  "entry.is_urgent": {
+   "type": "boolean"
+  },
+  "gift.is_food": {
+   "type": "boolean"
+  },
+  "girl.is_praudha": {
+   "type": "boolean"
+  },
+  "godhuli.active": {
+   "type": "boolean"
+  },
+  "karana.name": {
+   "type": "string",
+   "referenced_values": [
+    "Taitila",
+    "Vishti"
+   ],
+   "open_domain": true
+  },
+  "lagna.category": {
+   "type": "string",
+   "enum": [
+    "movable",
+    "fixed",
+    "dual"
+   ]
+  },
+  "lagna.sign": {
+   "type": "string",
+   "enum": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  "masa.name": {
+   "type": "string",
+   "enum": [
+    "Chaitra",
+    "Vaishakha",
+    "Jyeshtha",
+    "Ashadha",
+    "Shravana",
+    "Bhadrapada",
+    "Ashvina",
+    "Kartika",
+    "Margashirsha",
+    "Pausha",
+    "Magha",
+    "Phalguna"
+   ]
+  },
+  "nakshatra.name": {
+   "type": "string",
+   "enum": [
+    "Ashvini",
+    "Bharani",
+    "Krittika",
+    "Rohini",
+    "Mrigashira",
+    "Ardra",
+    "Punarvasu",
+    "Pushya",
+    "Ashlesha",
+    "Magha",
+    "PurvaPhalguni",
+    "UttaraPhalguni",
+    "Hasta",
+    "Chitra",
+    "Swati",
+    "Vishakha",
+    "Anuradha",
+    "Jyeshtha",
+    "Mula",
+    "PurvaAshadha",
+    "UttaraAshadha",
+    "Shravana",
+    "Dhanishtha",
+    "Shatabhisha",
+    "PurvaBhadrapada",
+    "UttaraBhadrapada",
+    "Revati"
+   ]
+  },
+  "named_window.source_profile": {
+   "type": "string",
+   "referenced_values": [
+    "Narada1906_29_144"
+   ],
+   "open_domain": true
+  },
+  "navamsha.category": {
+   "type": "string",
+   "enum": [
+    "movable",
+    "fixed",
+    "dual"
+   ]
+  },
+  "navamsha.sign": {
+   "type": "string",
+   "enum": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  "paksha": {
+   "type": "string",
+   "enum": [
+    "Shukla",
+    "Krishna"
+   ]
+  },
+  "panchaka.namespace": {
+   "type": "string",
+   "referenced_values": [
+    "Raman_arithmetic_mod9"
+   ],
+   "open_domain": true
+  },
+  "panchaka.remainder": {
+   "type": "integer",
+   "minimum": 0,
+   "maximum": 8
+  },
+  "pregnancy.delivered": {
+   "type": "boolean"
+  },
+  "pregnancy.is_first": {
+   "type": "boolean"
+  },
+  "pregnancy.month_ordinal": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 10
+  },
+  "pregnancy.month_system": {
+   "type": "string",
+   "enum": [
+    "solar",
+    "lunar",
+    "savana",
+    "unspecified_by_caller"
+   ]
+  },
+  "pregnancy.quickening_occurred": {
+   "type": "boolean"
+  },
+  "remedy.weekday_food_taken": {
+   "type": "boolean"
+  },
+  "rite.omitted_before_birth": {
+   "type": "boolean"
+  },
+  "ritu": {
+   "type": "string",
+   "enum": [
+    "Vasanta",
+    "Grishma",
+    "Varsha",
+    "Sharad",
+    "Hemanta",
+    "Shishira"
+   ]
+  },
+  "ritual.holding_son": {
+   "type": "boolean"
+  },
+  "ritual.nandimukha_on_previous_day": {
+   "type": "boolean"
+  },
+  "ritual.pumsavana_previously_performed": {
+   "type": "boolean"
+  },
+  "scope.actor": {
+   "type": "string",
+   "enum": [
+    "king",
+    "other"
+   ]
+  },
+  "scope.performer": {
+   "type": "string",
+   "enum": [
+    "father",
+    "other_pure_performer",
+    "other"
+   ]
+  },
+  "scope.stage": {
+   "type": "string",
+   "referenced_values": [
+    "bali_and_food_gift",
+    "birth_impurity_exemption",
+    "birth_impurity_gift_exchange",
+    "brhat_oblations",
+    "bride_carried_away",
+    "bride_gift_cows_taken",
+    "departure",
+    "dohale_jevan_as_described",
+    "dvandva_entry",
+    "entry",
+    "generic_purchase",
+    "gold_gift",
+    "jivanti_fifth_day",
+    "kanya_samvarana",
+    "kanya_varana",
+    "kanyapradana",
+    "marriage",
+    "marriage_after_vagdana",
+    "neonatal_shashthi",
+    "new_house_entry",
+    "old_or_emergency_entry",
+    "rathantara_oblations",
+    "re_vagdana_after_death",
+    "rebuilt_old_house",
+    "sandhana_friendship_alliance",
+    "sapurva_return_entry",
+    "selling_for_profit",
+    "seventh_day_vighnesha_protection",
+    "simanta",
+    "simanta_day_bath",
+    "simanta_postpartum_missed",
+    "sixth_night_protection",
+    "vagdana",
+    "vamadevya_oblations",
+    "vara_varana",
+    "varana_wooing"
+   ],
+   "open_domain": true
+  },
+  "simanta.performed_in_earlier_pregnancy": {
+   "type": "boolean"
+  },
+  "simanta.samskara_view": {
+   "type": "string",
+   "enum": [
+    "woman_samskara",
+    "foetus_samskara"
+   ]
+  },
+  "source.authority_branch": {
+   "type": "string",
+   "referenced_values": [
+    "Nirnayasindhu_quoted_Mandavya_disciples",
+    "Nirnayasindhu_quoted_Raibhya",
+    "Raman_some_Chaitra_authorities",
+    "Raman_some_Pausha_authorities"
+   ],
+   "open_domain": true
+  },
+  "sun.sign": {
+   "type": "string",
+   "enum": [
+    "Aries",
+    "Taurus",
+    "Gemini",
+    "Cancer",
+    "Leo",
+    "Virgo",
+    "Libra",
+    "Scorpio",
+    "Sagittarius",
+    "Capricorn",
+    "Aquarius",
+    "Pisces"
+   ]
+  },
+  "time.day_or_night": {
+   "type": "string",
+   "enum": [
+    "day",
+    "night"
+   ]
+  },
+  "time.named_segments": {
+   "type": "string_set",
+   "referenced_values": [
+    "afternoon",
+    "first_watch_of_night",
+    "first_yama_of_night",
+    "forenoon",
+    "midday",
+    "pradosha",
+    "pratah",
+    "purvaratra",
+    "sayahna",
+    "usas"
+   ],
+   "open_domain": true,
+   "note": "Caller-declared set of named segments containing the candidate instant; boundaries NOT_STATED_IN_TEXTS. Empty array = no named segment."
+  },
+  "tithi.is_amavasya": {
+   "type": "boolean"
+  },
+  "tithi.is_purnima": {
+   "type": "boolean"
+  },
+  "tithi.ordinal": {
+   "type": "integer",
+   "minimum": 1,
+   "maximum": 15
+  },
+  "travel.days_since_previous_departure": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "travel.days_since_return_entry": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "travel.direction": {
+   "type": "string",
+   "enum": [
+    "east",
+    "south",
+    "west",
+    "north"
+   ]
+  },
+  "travel.is_necessary": {
+   "type": "boolean"
+  },
+  "travel.is_same_day_town_to_town": {
+   "type": "boolean"
+  },
+  "travel.is_same_day_village_to_village": {
+   "type": "boolean"
+  },
+  "travel.months_since_previous_departure": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "travel.named_departure_period": {
+   "type": "string",
+   "referenced_values": [
+    "abhijit",
+    "dawn",
+    "godhuli",
+    "midnight"
+   ],
+   "open_domain": true
+  },
+  "travel.years_since_previous_departure": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "vara": {
+   "type": "string",
+   "enum": [
+    "Sunday",
+    "Monday",
+    "Tuesday",
+    "Wednesday",
+    "Thursday",
+    "Friday",
+    "Saturday"
+   ]
+  },
+  "wife.pregnancy_months_elapsed": {
+   "type": "exact",
+   "minimum": 0
+  },
+  "yoga.name": {
+   "type": "string",
+   "referenced_values": [
+    "Atiganda",
+    "Dhruva",
+    "Ganda",
+    "Mrityu",
+    "Parigha",
+    "Shula",
+    "Vaidhriti",
+    "Vajra",
+    "Vishkambha",
+    "Vyaghata",
+    "Vyatipata"
+   ],
+   "open_domain": true
+  },
+  "yoga.namespace": {
+   "type": "string",
+   "referenced_values": [
+    "Raman_printed_marriage_yoga_list"
+   ],
+   "open_domain": true
+  }
+ },
+ "unknown_fields_policy": "Unregistered keys are ignored and never executable. A registered key absent or null makes dependent predicates UNKNOWN (three-state).",
+ "exact_arithmetic": "Integers must be JSON integers within +/-9007199254740991; exact quantities as {\"numerator\":\"..\",\"denominator\":\"..\"} strings; floats rejected."
+}

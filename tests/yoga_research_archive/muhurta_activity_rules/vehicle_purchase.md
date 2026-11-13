@@ -2,7 +2,7 @@
 
 Modern cars/bikes: use explicit modern compilation; classical animal mounting is an analogy only.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VEHICLE_PURCHASE-001
@@ -88,6 +88,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “No Auspicious Muhurat due to Pitru Paksha”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: citation section heading names the activity ("Drik 2026 vehicle calendar"); quote is a clause from that section (modern website)
+
+- source_activity_pair_support_revision: pass7b
+
 - supersedes: VEHICLE_PURCHASE-004@pass2
 
 
@@ -108,6 +114,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
 
 - [VQ] “Chara and Dwiswabhava Lagna are good for driving and buying a new vehicle.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "buying a new vehicle" (modern website)
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: VEHICLE_PURCHASE-001
 
@@ -134,6 +146,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “Chara and Dwiswabhava Lagna are good for driving and buying a new vehicle.”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "buying a new vehicle" (modern website)
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: VEHICLE_PURCHASE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VEHICLE_PURCHASE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -157,6 +175,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
+
 - split_from: VEHICLE_PURCHASE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VEHICLE_PURCHASE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -179,6 +205,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
 - split_from: VEHICLE_PURCHASE-002
 
@@ -226,6 +260,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
+
 - split_from: VEHICLE_PURCHASE-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of VEHICLE_PURCHASE-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -248,6 +290,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: U — printed edition/imprint not independently identified; see literal citation and source register
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
+
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
 - split_from: VEHICLE_PURCHASE-003
 
@@ -273,6 +323,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm
 
 - [VQ] “atha rathārohaṇaṃ yadi rathaṃ labhata āpūryamāṇapakṣe puṇye nakṣatre”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

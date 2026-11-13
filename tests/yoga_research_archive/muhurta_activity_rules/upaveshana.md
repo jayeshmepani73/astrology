@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### UPAVESHANA-001
@@ -42,11 +42,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: UPAVESHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of UPAVESHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C02
@@ -65,11 +75,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: UPAVESHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of UPAVESHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C03
@@ -88,11 +108,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: UPAVESHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of UPAVESHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C04
@@ -111,11 +141,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: UPAVESHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of UPAVESHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C05
@@ -134,11 +174,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: UPAVESHANA-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of UPAVESHANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-002
@@ -158,6 +208,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “मासि पंचमे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -182,6 +234,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “कुजे शुद्धे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -204,6 +258,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “वाराहं धरणीं”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

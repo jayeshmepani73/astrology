@@ -1,0 +1,15 @@
+{
+ "STAMP": "2026-11-13 17:45 IST",
+ "pages": 59,
+ "matrix_rows": 59,
+ "factors": 47,
+ "matrix_cell_changes_vs_previous_file": [
+  {
+   "activity": "cradling",
+   "factor": "masa",
+   "before": "A",
+   "after": "U"
+  }
+ ],
+ "coverage_rows": 59
+}

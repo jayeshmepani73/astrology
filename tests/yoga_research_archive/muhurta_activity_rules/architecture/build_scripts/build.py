@@ -7,13 +7,13 @@ import formalize as FZ
 import pair_tags as PT
 import definitions as DEFS
 TAGS_DOC=PT.load_tags();TAG_ERRS=PT.validate_tags(TAGS_DOC,ALL);assert not TAG_ERRS,TAG_ERRS;TAGS=TAGS_DOC['tags'];UNRES=TAGS_DOC.get('unresolved',{})
-MCB={k.lower():[FZ.NAK_AL[v.lower()] for v in vs] for k,vs in json.loads((S/'star_class_bindings_pass4.json').read_text())['groups'].items() if k.lower()!='kshipra'}
+MCB={k.lower():[FZ.NAK_AL[v.lower()] for v in vs] for k,vs in json.loads((S7/'star_class_bindings_pass4.json').read_text())['groups'].items() if k.lower()!='kshipra'}
 AUTO_LOG=[];DEFVAR={}
 def has_not_stated(n):
     if not n:return False
     if n['op']=='NOT_STATED':return True
     return any(has_not_stated(a) for a in n.get('args',[])) or has_not_stated(n.get('arg'))
-P=ROOT;BK=ROOT.parent/'architecture_pass3_backup_20261112';V='4.0.0'
+P=ROOT;BK=Path(__file__).resolve().parent/'legacy';V='4.0.0'
 def dump(n,x):(P/n).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
 def jl(p):return json.loads(Path(p).read_text())
 P3=jl(Path(__file__).resolve().parent/'p3_models.json')
@@ -123,7 +123,7 @@ for x in records:
 # ---------------- edges ----------------
 EDGES=[];raw_edges={}
 for f in ['precedence_pass4.json','precedence_pass5.json','precedence_pass6.json','precedence_pass7.json']:
-    xx=json.loads((S/f).read_text())
+    xx=json.loads(((S if f=='precedence_pass7.json' else S7)/f).read_text())
     for e in xx['edges']:raw_edges.setdefault(e['id'],[]).append((f,'edges',e))
     for e in xx.get('p6_edge_fixes',[]):raw_edges.setdefault(e['id'],[]).append((f,'p6_edge_fixes',e))
 RUNTIME={'P4-EDGE-007':('CANCEL','GRIHA_PRAVESH_NEW-007-C03-P4C02','apply_newentry_navamsha_exception'),'P4-EDGE-021':('CANCEL','TRAVEL-019',None),'P4-EDGE-022':('CANCEL','TRAVEL-019',None),
@@ -163,15 +163,15 @@ EDGES.append({'id':'EX-RAMAN-SHORT-TRAVEL-PANCHAKA','raw':{'winner_record_ids':[
 retired=[{'id':'EX-RAMAN-NEWENTRY-NAVAMSHA','replaced_by':'P4-EDGE-007','reason':'pass4 split GRIHA_PRAVESH_NEW-007-C03 into -P4C01 (ban) and -P4C02 (Taurus-navamsha exception); flag apply_newentry_navamsha_exception now gates P4-EDGE-007'}]
 # ---------------- variants ----------------
 groups=[]
-old=jl(BK/'variants.json')['groups']
+old=jl(BK/'pass3_variants.json')['groups']  # legacy pass1-3 register, copied byte-identical from architecture_pass3_backup_20261112/variants.json
 for g in old:
     opts=[]
     for o in g['options']:
         ids=[i for i in o['active_rule_ids'] if i in REC and REC[i]['active']];gone=[i for i in o['active_rule_ids'] if i not in ids]
         opts.append({'id':o['id'],'label':o['label'],'member_record_ids':ids,'dropped_inactive_ids':gone})
     groups.append({'id':g['id'],'origin':'pass1-3 register (carried from architecture backup)','title_verbatim':g.get('conflict_or_shared_id'),'status':'UNRESOLVED','default':'ALL_UNRESOLVED','options':opts})
-for f in ['conflicts_pass4.json','conflicts_pass5.json','conflicts_pass6.json','conflicts_pass7.json']:
-    for c in json.loads((S/f).read_text())['conflicts']:
+for f in ['conflicts_pass4.json','conflicts_pass5.json','conflicts_pass6.json','conflicts_pass7.json','conflicts_pass7d.json']:
+    for c in json.loads(((S if f in ('conflicts_pass7.json','conflicts_pass7d.json') else S7)/f).read_text())['conflicts']:
         groups.append({'id':c['id'],'origin':f,'title_verbatim':c['title'],'note_verbatim':c['note'],'status':c['status'],'default':'ALL_UNRESOLVED','options':[{'id':rid,'label':REC[rid]['raw']['citation'],'member_record_ids':[rid] if REC[rid]['active'] else [],'dropped_inactive_ids':[] if REC[rid]['active'] else [rid]} for rid in c['record_ids']]})
 member_of=collections.defaultdict(set)
 for g in groups:

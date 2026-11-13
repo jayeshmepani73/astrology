@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BRIDE_ENTRY-001
@@ -63,11 +63,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “समाद्रिपञ्चाङ्कदिने विवाहाद्वधूप्रवेशोऽष्टिदिनान्तराले शुभः परस्ताद्विषमाद्बमासदिनेऽक्षवर्षात्परतो यथेष्टम् १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधूप्रवेशोऽष्टिदिनान्तराले"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BRIDE_ENTRY-001-P3C02
@@ -86,11 +96,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “समाद्रिपञ्चाङ्कदिने विवाहाद्वधूप्रवेशोऽष्टिदिनान्तराले शुभः परस्ताद्विषमाद्बमासदिनेऽक्षवर्षात्परतो यथेष्टम् १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधूप्रवेशोऽष्टिदिनान्तराले"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BRIDE_ENTRY-001-P3C03
@@ -109,11 +129,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “समाद्रिपञ्चाङ्कदिने विवाहाद्वधूप्रवेशोऽष्टिदिनान्तराले शुभः परस्ताद्विषमाद्बमासदिनेऽक्षवर्षात्परतो यथेष्टम् १”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधूप्रवेशोऽष्टिदिनान्तराले"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### BRIDE_ENTRY-002-P3C01
@@ -132,11 +162,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “ध्रुवक्षिप्रमृदुश्रोत्रवसुमूलमघानिले वधप्रवेशः सन्नेष्टो रिक्तारार्के बुधे परैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधप्रवेशः सन्नेष्टो"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: typed e-text spells "वधप्रवेशः" (for वधूप्रवेशः)
 
 
 ### BRIDE_ENTRY-002-P3C02
@@ -155,11 +197,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “ध्रुवक्षिप्रमृदुश्रोत्रवसुमूलमघानिले वधप्रवेशः सन्नेष्टो रिक्तारार्के बुधे परैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधप्रवेशः सन्नेष्टो"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: typed e-text spells "वधप्रवेशः" (for वधूप्रवेशः)
 
 
 ### BRIDE_ENTRY-002-P3C03
@@ -178,11 +232,23 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “ध्रुवक्षिप्रमृदुश्रोत्रवसुमूलमघानिले वधप्रवेशः सन्नेष्टो रिक्तारार्के बुधे परैः २”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वधप्रवेशः सन्नेष्टो"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BRIDE_ENTRY-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BRIDE_ENTRY-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 7.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: typed e-text spells "वधप्रवेशः" (for वधूप्रवेशः)
 
 
 ### BRIDE_ENTRY-003
@@ -202,6 +268,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-16
 
 - [VQ] “प्राक्च षोडशात्”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -226,6 +294,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “सोमे शुक्रे गुरौ शनौ”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -248,6 +318,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-16
 
 - [VQ] “मध्यो बुधे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -272,6 +344,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “aparasminnahaḥ saṃdhau gṛhānpratipādayīta”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -292,6 +366,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm
 
 - [VQ] “rohiṇyā mūlena vā yadvā puṇyoktam”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -314,6 +390,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “revatyā rohiṇyā yadvā puṇyoktam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -334,6 +412,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_vArAhagRhyasUtra.htm
 
 - [VQ] “aparasyāhnaḥ saṃdhikāle gṛhān prapādayet”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 
@@ -356,6 +436,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “rohiṇyā mūlena vā yad vā puṇyoktam”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -377,6 +459,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “gobhiḥ sahāstāmite grāmaṃ praviśanti brāhmaṇavacanādvā”
 
+- source_activity_pair_support: direct_activity
+
 - execution_status: research_only_scope_compilation_required
 
 
@@ -397,6 +481,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_nAradapurANa.htm
 
 - [VQ] “vadhūpraveśa saṃpattyaidaśame saptame dine”
+
+- source_activity_pair_support: direct_activity
 
 - execution_status: research_only_scope_compilation_required
 

@@ -6,7 +6,7 @@ def jl(n):return json.loads((P/n).read_text())
 def dump(n,x):(P/n).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
 N=jl('normalized_corpus.json');REC={x['id']:x for x in N['records']};PROF={p['id']:p for p in jl('profiles.json')['profiles']};EDGES=jl('precedence.json')['edges'];GROUPS=jl('variants.json')['groups'];COV=jl('coverage.json')
 SIGNS=['Aries','Taurus','Gemini','Cancer','Leo','Virgo','Libra','Scorpio','Sagittarius','Capricorn','Aquarius','Pisces']
-old=json.loads((ROOT.parent/'architecture_pass3_backup_20261112/input_fields.json').read_text())['fields']
+old=json.loads((Path(__file__).resolve().parent/'legacy'/'pass3_input_fields.json').read_text())['fields']
 fields={}
 def reg(n):
     if not n:return

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### HARVEST-001
@@ -42,7 +42,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तीक्ष्णाजपादकरवह्निवसुश्रुतीन्दु स्वातीमघोत्तरजलान्तकतक्षपुष्ये मन्दाररिक्तरहिते दिवसेऽतिशस्ता धान्यच्छिदा निगदिता स्थिरभे विलग्ने ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यच्छिदा"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: HARVEST-002@pass2
+
+- pass7c_quote_locator: MC 2.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### HARVEST-003
@@ -82,11 +92,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तीक्ष्णाजपादकरवह्निवसुश्रुतीन्दु स्वातीमघोत्तरजलान्तकतक्षपुष्ये मन्दाररिक्तरहिते दिवसेऽतिशस्ता धान्यच्छिदा निगदिता स्थिरभे विलग्ने ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यच्छिदा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### HARVEST-001-P3C02
@@ -105,11 +125,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तीक्ष्णाजपादकरवह्निवसुश्रुतीन्दु स्वातीमघोत्तरजलान्तकतक्षपुष्ये मन्दाररिक्तरहिते दिवसेऽतिशस्ता धान्यच्छिदा निगदिता स्थिरभे विलग्ने ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यच्छिदा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### HARVEST-001-P3C03
@@ -128,11 +158,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तीक्ष्णाजपादकरवह्निवसुश्रुतीन्दु स्वातीमघोत्तरजलान्तकतक्षपुष्ये मन्दाररिक्तरहिते दिवसेऽतिशस्ता धान्यच्छिदा निगदिता स्थिरभे विलग्ने ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यच्छिदा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### HARVEST-001-P3C04
@@ -151,11 +191,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “तीक्ष्णाजपादकरवह्निवसुश्रुतीन्दु स्वातीमघोत्तरजलान्तकतक्षपुष्ये मन्दाररिक्तरहिते दिवसेऽतिशस्ता धान्यच्छिदा निगदिता स्थिरभे विलग्ने ३१”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यच्छिदा"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### HARVEST-003-P3C01
@@ -174,11 +224,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “प्राजेशश्रवणोत्तरादितिमघामार्तंडतिष्याश्विनीपौष्णानुष्णमरीचयः”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### HARVEST-003-P3C02
@@ -197,11 +257,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### HARVEST-003-P3C03
@@ -220,11 +290,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे”
+
+- source_activity_pair_support: contextual_activity
+
+- source_activity_pair_support_basis: Rajamartanda verse names the activity in a list of three field acts: "सस्यानांवपने … लवने … रोपणे" (sowing, reaping, transplanting)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: HARVEST-003
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of HARVEST-003. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Rajamartanda
 
 
 ### HARVEST-004
@@ -244,6 +324,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “हित्वा भौमशनैश्चरौ”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -267,6 +349,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “रिक्तां हित्वा”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

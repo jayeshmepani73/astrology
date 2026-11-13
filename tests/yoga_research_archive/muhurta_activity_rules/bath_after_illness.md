@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BATH_AFTER_ILLNESS-001
@@ -42,11 +42,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
+- [VQ] “इंदोर्वारेभार्गवेच ध्रुवेषुसार्पादित्यस्वातियुक्तेषुभेषु पित्र्येचांतेवापिकुर्यात्कदाचिन्नैवस्नानंरोगनिर्मुक्तजंतुः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "स्नानंरोगनिर्मुक्तजंतुः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BATH_AFTER_ILLNESS-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BATH_AFTER_ILLNESS-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ### BATH_AFTER_ILLNESS-001-P3C02
@@ -65,11 +75,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
+- [VQ] “इंदोर्वारेभार्गवेच ध्रुवेषुसार्पादित्यस्वातियुक्तेषुभेषु पित्र्येचांतेवापिकुर्यात्कदाचिन्नैवस्नानंरोगनिर्मुक्तजंतुः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "स्नानंरोगनिर्मुक्तजंतुः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BATH_AFTER_ILLNESS-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BATH_AFTER_ILLNESS-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ### BATH_AFTER_ILLNESS-001-P3C03
@@ -88,11 +108,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
+- [VQ] “चरेविलग्नेरविभौमवारेरिक्तेतिथौस्याद्बहुलेचपक्षे”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "स्नानंनराणांनिरुजत्वकारि" (bath of the sick, under the heading "अथारोग्यस्नानम्")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BATH_AFTER_ILLNESS-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BATH_AFTER_ILLNESS-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ## Unindexed factors

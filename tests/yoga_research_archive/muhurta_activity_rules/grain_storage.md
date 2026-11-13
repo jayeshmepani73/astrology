@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### GRAIN_STORAGE-001
@@ -63,11 +63,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मिश्रोग्ररौद्रभुजगेन्द्रविभिन्नभेषु कर्काजतौलिरहिते च तनौ शुभाहे धान्यस्थितिः शुभकरी गदिता ध्रुवेज्य द्वीशेन्द्रदस्र चरभेषु च धान्यवृद्धिः ३३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यस्थितिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.33 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GRAIN_STORAGE-001-P3C02
@@ -86,11 +96,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मिश्रोग्ररौद्रभुजगेन्द्रविभिन्नभेषु कर्काजतौलिरहिते च तनौ शुभाहे धान्यस्थितिः शुभकरी गदिता ध्रुवेज्य द्वीशेन्द्रदस्र चरभेषु च धान्यवृद्धिः ३३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यस्थितिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.33 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GRAIN_STORAGE-001-P3C03
@@ -109,11 +129,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “मिश्रोग्ररौद्रभुजगेन्द्रविभिन्नभेषु कर्काजतौलिरहिते च तनौ शुभाहे धान्यस्थितिः शुभकरी गदिता ध्रुवेज्य द्वीशेन्द्रदस्र चरभेषु च धान्यवृद्धिः ३३”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "धान्यस्थितिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 2.33 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### GRAIN_STORAGE-002-P3C01
@@ -132,11 +162,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “हस्तचित्रादितिस्वातीरेवत्यांश्रवणत्रये स्थिरलग्नेगुरोर्वारेबीजंधार्यंज्ञशुक्रयोः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "बीजंधार्यं" (Marathi: "धान्य सांठवावें")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Candeshvara
 
 
 ### GRAIN_STORAGE-002-P3C02
@@ -155,11 +195,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “हस्तचित्रादितिस्वातीरेवत्यांश्रवणत्रये स्थिरलग्नेगुरोर्वारेबीजंधार्यंज्ञशुक्रयोः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "बीजंधार्यं" (Marathi: "धान्य सांठवावें")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Candeshvara
 
 
 ### GRAIN_STORAGE-002-P3C03
@@ -178,11 +228,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130730234637/view
 
+- [VQ] “हस्तचित्रादितिस्वातीरेवत्यांश्रवणत्रये स्थिरलग्नेगुरोर्वारेबीजंधार्यंज्ञशुक्रयोः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "बीजंधार्यं" (Marathi: "धान्य सांठवावें")
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GRAIN_STORAGE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of GRAIN_STORAGE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730234637_body.txt), Krshi, Candeshvara
 
 
 ### GRAIN_STORAGE-003
@@ -202,6 +262,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “पुनर्भे मृगशीर्षेन्त्ये”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -225,6 +287,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “गुरौ शुक्रे रवींद्वोः”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

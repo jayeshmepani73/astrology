@@ -2,7 +2,7 @@
 
 Acquisition, manufacture, storage and wearing are separate. Most classical jewellery verses concern wearing/manufacture, not buying.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### GOLD_JEWELLERY_PURCHASE-001
@@ -44,6 +44,14 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “पौष्णाम्बुपाश्विनीवातश्रवश्चित्राः क्रये शुभाः”
 
+- source_activity_pair_support: unresolved
+
+- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+
+- source_activity_pair_support_revision: pass7c
+
+- source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying in general ("क्रये शुभाः"); gold/jewellery not named
+
 - supersedes: GOLD_JEWELLERY_PURCHASE-002@pass2
 
 
@@ -63,9 +71,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying Jewellery:—The Sun and the Moon should be well situated and aspected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Buying Jewellery"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GOLD_JEWELLERY_PURCHASE-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GOLD_JEWELLERY_PURCHASE-001; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.110 (sources/raman.pdf pdf 103, page image)
 
 
 ### GOLD_JEWELLERY_PURCHASE-001-C02
@@ -84,9 +102,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying Jewellery:—The Sun and the Moon should be well situated and aspected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Buying Jewellery"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: GOLD_JEWELLERY_PURCHASE-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent GOLD_JEWELLERY_PURCHASE-001; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.110 (sources/raman.pdf pdf 103, page image)
 
 
 ## Unindexed factors

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CRADLING-001
@@ -11,9 +11,9 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: pass7d / changed_pass7d
 
-- [Interp.] Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.
+- [Interp.] Cradle raising on day 32/12/16/18/10 ("दन्तार्कभूपधृतिदिङ्मितवासरे"), auspicious day, mridu/laghu/dhruva. Solar-star cradle chakra separate.
 
 - Citation: MC 5.14–15
 
@@ -25,16 +25,20 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - split_children: ['CRADLING-001-P3C01', 'CRADLING-001-P3C02', 'CRADLING-001-P3C03']
 
+- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, revision
+
 
 ### CRADLING-001-P3C01
 
-- Factor/status/class: `masa` / `P` / `jyotisha`
+- Factor/status/class: `event_relative_day` / `P` / `jyotisha`
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: pass7d / changed_pass7d
 
-- [Interp.] Cradle day alternatives 12/16/6/10 in this witness; retain against Ganapati’s differing 18/12/16/10/32.
+- [Interp.] MC 5.15 "दन्तार्कभूपधृतिदिङ्मितवासरे": cradle-mounting (दोलाधिरूढि) on day 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति) or 10 (दिक्) — day alternatives. Same set as Muhurta Ganapati 14.52 (CRADLING-002: 18/12/16/10/32); the earlier claim that the two differ is withdrawn.
 
 - Citation: MC 5.14–15
 
@@ -42,11 +46,29 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “दोलारोहेऽर्कभात् पञ्चशरपञ्चेषुसप्तभैः नैरुज्यं मरणं कार्श्यं व्याधिः सौख्यं क्रमाच्छिशोः १४ दन्तार्कभूपधृतिदिङ्मितवासरे स्याद् द्वारे शुभे मृदुलघुध्रुवभैः शिशूनाम् दोलाधिरूढिरथ निष्क्रमणं चतुर्थ मासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात् १५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: CRADLING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_quote_conflict: RULE: MC 5.15 reads "दन्तार्कभूपधृतिदिङ्मितवासरे" = days 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति), 10 (दिक्); the record gives 12/16/6/10 "against Ganapati's differing 18/12/16/10/32" — the typed MC verse itself matches the 32/12/16/18/10 list and has no 6
+
+- pass7c_quote_conflict_status: corrected_in_pass7d
+
+- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+
+- pass7d changes (before values kept in rules.json pass7d_history): change_status, factor, interpretation, revision
 
 
 ### CRADLING-001-P3C02
@@ -65,11 +87,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “दोलारोहेऽर्कभात् पञ्चशरपञ्चेषुसप्तभैः नैरुज्यं मरणं कार्श्यं व्याधिः सौख्यं क्रमाच्छिशोः १४ दन्तार्कभूपधृतिदिङ्मितवासरे स्याद् द्वारे शुभे मृदुलघुध्रुवभैः शिशूनाम् दोलाधिरूढिरथ निष्क्रमणं चतुर्थ मासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात् १५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: CRADLING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### CRADLING-001-P3C03
@@ -88,11 +120,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “दोलारोहेऽर्कभात् पञ्चशरपञ्चेषुसप्तभैः नैरुज्यं मरणं कार्श्यं व्याधिः सौख्यं क्रमाच्छिशोः १४ दन्तार्कभूपधृतिदिङ्मितवासरे स्याद् द्वारे शुभे मृदुलघुध्रुवभैः शिशूनाम् दोलाधिरूढिरथ निष्क्रमणं चतुर्थ मासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात् १५”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: CRADLING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of CRADLING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
 
 
 ### CRADLING-002
@@ -112,6 +154,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
 
 - [VQ] “धृत्य १८ र्क १२”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -136,6 +180,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ततः पंचदशस्व १५”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -143,4 +189,4 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 ## Unindexed factors
 
-tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, time_of_day; absence is not permission.
+tithi, paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, procedure, ritual_direction, ritual_location, sequence, time_of_day; absence is not permission.

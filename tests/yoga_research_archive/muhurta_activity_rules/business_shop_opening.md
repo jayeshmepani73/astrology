@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BUSINESS_SHOP_OPENING-001
@@ -65,9 +65,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying for Business :—Thursday, the 10th lunar day and the constellation of Pushyami are the best. Tuesday should be completely rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names buying for business (trade stock)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C02
@@ -86,9 +98,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying for Business :—Thursday, the 10th lunar day and the constellation of Pushyami are the best. Tuesday should be completely rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names buying for business (trade stock)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C03
@@ -107,9 +131,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying for Business :—Thursday, the 10th lunar day and the constellation of Pushyami are the best. Tuesday should be completely rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names buying for business (trade stock)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C04
@@ -128,9 +164,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Buying for Business :—Thursday, the 10th lunar day and the constellation of Pushyami are the best. Tuesday should be completely rejected.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names buying for business (trade stock)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C05
@@ -149,9 +197,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Mercury, the 2nd lord and the 2nd house should all be fortified.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying for Business" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C06
@@ -170,9 +230,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Mercury, the 2nd lord and the 2nd house should all be fortified.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying for Business" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C07
@@ -191,9 +263,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Mercury, the 2nd lord and the 2nd house should all be fortified.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Buying for Business" paragraph
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C08
@@ -212,9 +296,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Avoid buying for trade when Mercury is afflicted by Mars”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: sentence names buying for trade
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+
+- pass7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-001-P3C01
@@ -234,6 +330,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -260,6 +362,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: BUSINESS_SHOP_OPENING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BUSINESS_SHOP_OPENING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -284,6 +392,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -310,6 +424,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: BUSINESS_SHOP_OPENING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BUSINESS_SHOP_OPENING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -334,6 +454,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -360,6 +486,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: BUSINESS_SHOP_OPENING-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of BUSINESS_SHOP_OPENING-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -384,6 +516,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 

@@ -1,0 +1,941 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "$id": "urn:jayesh:muhurta-activity-extract:4.0.0",
+ "title": "Muhurta activity rules \u2014 pass-4 architecture on frozen pass-7 corpus",
+ "description": "Validate an artifact with {\"$ref\":\"#/$defs/<artifact>\"}. Exact arithmetic: integers within +/-9007199254740991; no floats anywhere.",
+ "$defs": {
+  "field": {
+   "type": "string",
+   "pattern": "^[a-z_]+(\\.[a-z_]+)*$"
+  },
+  "scalar": {
+   "oneOf": [
+    {
+     "type": "string"
+    },
+    {
+     "type": "boolean"
+    },
+    {
+     "type": "integer",
+     "minimum": -9007199254740991,
+     "maximum": 9007199254740991
+    }
+   ]
+  },
+  "predicate": {
+   "oneOf": [
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "field",
+      "values"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "MEMBER"
+      },
+      "field": {
+       "$ref": "#/$defs/field"
+      },
+      "values": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/$defs/scalar"
+       }
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "field",
+      "value"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "CONTAINS"
+      },
+      "field": {
+       "$ref": "#/$defs/field"
+      },
+      "value": {
+       "type": "string"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "field",
+      "threshold"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "enum": [
+        "GE",
+        "GT"
+       ]
+      },
+      "field": {
+       "$ref": "#/$defs/field"
+      },
+      "threshold": {
+       "type": "integer",
+       "minimum": -9007199254740991,
+       "maximum": 9007199254740991
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "left",
+      "right"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "EQ_FIELDS"
+      },
+      "left": {
+       "$ref": "#/$defs/field"
+      },
+      "right": {
+       "$ref": "#/$defs/field"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "args"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "enum": [
+        "ALL",
+        "ANY"
+       ]
+      },
+      "args": {
+       "type": "array",
+       "minItems": 1,
+       "items": {
+        "$ref": "#/$defs/predicate"
+       }
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "arg"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "NOT"
+      },
+      "arg": {
+       "$ref": "#/$defs/predicate"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "term",
+      "reason"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "NOT_STATED"
+      },
+      "term": {
+       "type": "string"
+      },
+      "reason": {
+       "type": "string"
+      }
+     }
+    }
+   ]
+  },
+  "model": {
+   "type": "object",
+   "required": [
+    "effect",
+    "predicate",
+    "applicability",
+    "grade",
+    "limitations",
+    "endpoints",
+    "formalization",
+    "model_origin"
+   ],
+   "properties": {
+    "effect": {
+     "enum": [
+      "FORBID",
+      "REQUIRE",
+      "ALLOW",
+      "RECOMMEND",
+      "QUALIFIED",
+      "CANCEL_GUARD"
+     ]
+    },
+    "predicate": {
+     "$ref": "#/$defs/predicate"
+    },
+    "applicability": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "#/$defs/predicate"
+      }
+     ]
+    },
+    "grade": {
+     "type": [
+      "string",
+      "null"
+     ]
+    },
+    "limitations": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "endpoints": {
+     "type": "string",
+     "minLength": 1
+    },
+    "formalization": {
+     "type": "string",
+     "minLength": 1
+    },
+    "model_origin": {
+     "type": "string",
+     "minLength": 1
+    },
+    "alternatives": {
+     "type": "object",
+     "additionalProperties": {
+      "$ref": "#/$defs/predicate"
+     }
+    },
+    "alternative_group": {
+     "type": "string"
+    }
+   }
+  },
+  "record": {
+   "type": "object",
+   "required": [
+    "id",
+    "activity_id",
+    "raw",
+    "ledger",
+    "active",
+    "profile_id",
+    "role",
+    "execution_state",
+    "model",
+    "variant_group_ids",
+    "profile_certificate",
+    "support_class",
+    "factor_normalized"
+   ],
+   "properties": {
+    "id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "activity_id": {
+     "type": "string",
+     "minLength": 1
+    },
+    "raw": {
+     "type": "object",
+     "required": [
+      "id",
+      "factor",
+      "interpretation",
+      "citation"
+     ]
+    },
+    "ledger": {
+     "enum": [
+      "ACTIVE",
+      "PROVENANCE_SOURCE_BUNDLE",
+      "PROVENANCE_ARCHITECT_EXCLUDED",
+      "PROVENANCE_SOURCE_BUNDLE_AND_ARCHITECT_EXCLUDED"
+     ]
+    },
+    "active": {
+     "type": "boolean"
+    },
+    "role": {
+     "anyOf": [
+      {
+       "enum": [
+        "PROVENANCE_ONLY",
+        "NON_RESOLVING_EVIDENCE",
+        "SUBTYPE_UNBOUND_EVIDENCE",
+        "MODERN_FACTOR_OUT_OF_SCOPE",
+        "GATING_CONDITION",
+        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+        "NOT_DECIDING:UNTAGGED_PAIR_SUPPORT"
+       ]
+      },
+      {
+       "type": "string",
+       "pattern": "^NON_GATING:[A-Z_]+$"
+      }
+     ]
+    },
+    "execution_state": {
+     "enum": [
+      null,
+      "EXECUTABLE",
+      "PARTIAL",
+      "NON_EXECUTABLE",
+      "NOT_FORMALIZED"
+     ]
+    },
+    "model": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "#/$defs/model"
+      }
+     ]
+    },
+    "variant_group_ids": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "hora_term_semantics": {
+     "enum": [
+      null,
+      "CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA",
+      "D2_VARGA_DIVISION_NOT_PLANETARY_HORA",
+      "AMBIGUOUS_NOT_IMPLEMENTED"
+     ]
+    }
+   },
+   "allOf": [
+    {
+     "if": {
+      "properties": {
+       "execution_state": {
+        "const": "EXECUTABLE"
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "model": {
+        "$ref": "#/$defs/model"
+       }
+      }
+     }
+    },
+    {
+     "if": {
+      "properties": {
+       "execution_state": {
+        "enum": [
+         "NON_EXECUTABLE",
+         "NOT_FORMALIZED",
+         "PARTIAL"
+        ]
+       }
+      }
+     },
+     "then": {
+      "properties": {
+       "blocker_code": {
+        "type": "string",
+        "minLength": 1
+       }
+      },
+      "required": [
+       "blocker_code"
+      ]
+     }
+    }
+   ]
+  },
+  "normalized_corpus": {
+   "type": "object",
+   "required": [
+    "kind",
+    "version",
+    "records",
+    "counts"
+   ],
+   "properties": {
+    "kind": {
+     "const": "normalized_corpus"
+    },
+    "version": {
+     "const": "4.0.0"
+    },
+    "records": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/record"
+     }
+    }
+   }
+  },
+  "profile": {
+   "type": "object",
+   "required": [
+    "id",
+    "activity_id",
+    "work_key",
+    "edition_family",
+    "layer",
+    "gating_record_ids",
+    "certificate",
+    "blockers",
+    "variant_group_ids"
+   ],
+   "properties": {
+    "certificate": {
+     "enum": [
+      "COMPLETE",
+      "PARTIAL",
+      "UNRESOLVED",
+      "NO_GATING_CONDITION",
+      "NO_RESOLVING_EVIDENCE",
+      "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
+     ]
+    },
+    "layer": {
+     "enum": [
+      "root",
+      "commentary"
+     ]
+    }
+   }
+  },
+  "profiles": {
+   "type": "object",
+   "required": [
+    "kind",
+    "profiles"
+   ],
+   "properties": {
+    "profiles": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/profile"
+     }
+    }
+   }
+  },
+  "edge": {
+   "type": "object",
+   "required": [
+    "id",
+    "raw",
+    "source_relation",
+    "target_profiles",
+    "runtime",
+    "executable"
+   ],
+   "properties": {
+    "source_relation": {
+     "enum": [
+      "SAME_SOURCE",
+      "CROSS_SOURCE_NOT_APPLIED",
+      "CROSS_EDITION_OR_LAYER_NOT_APPLIED"
+     ]
+    },
+    "runtime": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "object",
+       "required": [
+        "mode",
+        "targets"
+       ],
+       "properties": {
+        "mode": {
+         "enum": [
+          "CANCEL",
+          "RESTRICT",
+          "NON_CANCELLATION_ASSERTION",
+          "ENCODED_IN_APPLICABILITY",
+          "ATTRIBUTED_ALTERNATIVE_VARIANT",
+          "NO_TARGET_REMEDY",
+          "NO_TARGET_CUSTOM_DEFERENCE",
+          "CROSS_ACTIVITY_SCOPE_CONFIRMATION"
+         ]
+        },
+        "guard": {
+         "oneOf": [
+          {
+           "type": "null"
+          },
+          {
+           "$ref": "#/$defs/predicate"
+          }
+         ]
+        }
+       }
+      }
+     ]
+    }
+   },
+   "if": {
+    "properties": {
+     "source_relation": {
+      "not": {
+       "const": "SAME_SOURCE"
+      }
+     }
+    }
+   },
+   "then": {
+    "properties": {
+     "executable": {
+      "const": false
+     },
+     "runtime": {
+      "type": "null"
+     }
+    }
+   }
+  },
+  "precedence": {
+   "type": "object",
+   "required": [
+    "kind",
+    "edges"
+   ],
+   "properties": {
+    "edges": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/edge"
+     }
+    }
+   }
+  },
+  "variant_group": {
+   "type": "object",
+   "required": [
+    "id",
+    "origin",
+    "status",
+    "default",
+    "options"
+   ],
+   "properties": {
+    "default": {
+     "const": "ALL_UNRESOLVED"
+    },
+    "options": {
+     "type": "array",
+     "minItems": 2,
+     "items": {
+      "type": "object",
+      "required": [
+       "id",
+       "label",
+       "member_record_ids"
+      ],
+      "properties": {
+       "member_record_ids": {
+        "type": "array",
+        "items": {
+         "type": "string"
+        }
+       }
+      }
+     }
+    }
+   }
+  },
+  "variants": {
+   "type": "object",
+   "required": [
+    "kind",
+    "groups"
+   ],
+   "properties": {
+    "groups": {
+     "type": "array",
+     "items": {
+      "$ref": "#/$defs/variant_group"
+     }
+    }
+   }
+  },
+  "config": {
+   "type": "object",
+   "required": [
+    "kind",
+    "version",
+    "mode",
+    "evaluation_mode",
+    "optional_flags",
+    "disabled_rule_ids",
+    "tradition_selection",
+    "profile_selection"
+   ],
+   "properties": {
+    "mode": {
+     "const": "EXTRACT"
+    },
+    "evaluation_mode": {
+     "enum": [
+      "WITH_CANCELLATIONS",
+      "WITHOUT_CANCELLATIONS"
+     ]
+    },
+    "optional_flags": {
+     "type": "object",
+     "required": [
+      "apply_in_source_edges",
+      "apply_newentry_navamsha_exception",
+      "apply_short_travel_panchaka_exception",
+      "apply_dikshula_remedy_cancellations",
+      "enable_profile_local_permissions",
+      "include_modern_and_documentary_profiles"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "apply_in_source_edges": {
+       "type": "boolean"
+      },
+      "apply_newentry_navamsha_exception": {
+       "type": "boolean"
+      },
+      "apply_short_travel_panchaka_exception": {
+       "type": "boolean"
+      },
+      "apply_dikshula_remedy_cancellations": {
+       "type": "boolean"
+      },
+      "enable_profile_local_permissions": {
+       "type": "boolean"
+      },
+      "include_modern_and_documentary_profiles": {
+       "type": "boolean"
+      }
+     }
+    },
+    "disabled_rule_ids": {
+     "type": "array",
+     "uniqueItems": true,
+     "items": {
+      "type": "string"
+     }
+    },
+    "tradition_selection": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    },
+    "profile_selection": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "string"
+     }
+    }
+   }
+  },
+  "input_fields": {
+   "type": "object",
+   "required": [
+    "kind",
+    "fields"
+   ],
+   "properties": {
+    "fields": {
+     "type": "object",
+     "additionalProperties": {
+      "type": "object",
+      "required": [
+       "type"
+      ],
+      "properties": {
+       "type": {
+        "enum": [
+         "boolean",
+         "integer",
+         "string",
+         "string_set",
+         "exact"
+        ]
+       },
+       "minimum": {
+        "type": "integer"
+       },
+       "maximum": {
+        "type": "integer"
+       }
+      }
+     }
+    }
+   }
+  },
+  "evaluation_spec": {
+   "type": "object",
+   "required": [
+    "kind",
+    "verdicts",
+    "activities"
+   ],
+   "properties": {
+    "activities": {
+     "type": "array",
+     "minItems": 59,
+     "maxItems": 59,
+     "items": {
+      "type": "object",
+      "required": [
+       "activity_id",
+       "priority",
+       "required_inputs_executable",
+       "factor_status",
+       "profiles",
+       "complete_profile_ids"
+      ]
+     }
+    }
+   }
+  },
+  "result": {
+   "type": "object",
+   "required": [
+    "status",
+    "valid",
+    "computed_value",
+    "reason",
+    "rejected_candidates"
+   ],
+   "properties": {
+    "status": {
+     "enum": [
+      "ALLOWED",
+      "FORBIDDEN",
+      "QUALIFIED",
+      "VARIANT",
+      "NOT_STATED",
+      "CANCELLED",
+      "UNKNOWN",
+      "INVALID_INPUT",
+      "SELECTED",
+      "NONE",
+      "STATED",
+      "NOT_STATED_IN_TEXTS",
+      "modern_factor_out_of_scope",
+      "TEXT_TIED_RETAINED",
+      "NOT_ACTIVE",
+      "RECORD_STATUS",
+      "RESOLVED"
+     ]
+    },
+    "valid": {
+     "type": "boolean"
+    },
+    "reason": {
+     "type": "string",
+     "minLength": 1
+    },
+    "rejected_candidates": {
+     "type": "array"
+    }
+   }
+  },
+  "definition": {
+   "type": "object",
+   "required": [
+    "id",
+    "term",
+    "kind",
+    "field",
+    "members",
+    "predicate",
+    "not_stated_members",
+    "status",
+    "judgment_calls",
+    "source",
+    "scope_rule",
+    "conflicts_with",
+    "unlocks"
+   ],
+   "properties": {
+    "kind": {
+     "enum": [
+      "tithi",
+      "nak",
+      "sign"
+     ]
+    },
+    "status": {
+     "enum": [
+      "USABLE",
+      "READING_UNCERTAIN",
+      "OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS"
+     ]
+    },
+    "members": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "type": "array",
+       "items": {
+        "type": [
+         "integer",
+         "string"
+        ]
+       }
+      }
+     ]
+    },
+    "predicate": {
+     "oneOf": [
+      {
+       "type": "null"
+      },
+      {
+       "$ref": "#/$defs/predicate"
+      }
+     ]
+    },
+    "source": {
+     "type": "object",
+     "required": [
+      "witness_id",
+      "work",
+      "same_text_works",
+      "author_group",
+      "tradition",
+      "citation",
+      "file",
+      "line_start",
+      "line_end",
+      "quote_span",
+      "quote_sha256",
+      "file_sha256",
+      "classical"
+     ],
+     "properties": {
+      "classical": {
+       "const": true
+      },
+      "quote_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "file_sha256": {
+       "type": "string",
+       "pattern": "^[0-9a-f]{64}$"
+      },
+      "quote_span": {
+       "type": "string",
+       "minLength": 1
+      },
+      "line_start": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      },
+      "line_end": {
+       "type": [
+        "integer",
+        "null"
+       ]
+      }
+     }
+    },
+    "conflicts_with": {
+     "type": "array",
+     "items": {
+      "type": "string"
+     }
+    },
+    "unlocks": {
+     "type": "array",
+     "items": {
+      "type": "object",
+      "required": [
+       "record_id",
+       "scope"
+      ],
+      "properties": {
+       "scope": {
+        "enum": [
+         "same_text",
+         "same_tradition",
+         "cross_source"
+        ]
+       }
+      }
+     }
+    }
+   }
+  },
+  "definitions": {
+   "type": "object",
+   "required": [
+    "kind",
+    "version",
+    "policy",
+    "token_map",
+    "excluded_tokens",
+    "witnesses",
+    "definitions",
+    "terms_not_stated_in_records"
+   ],
+   "properties": {
+    "kind": {
+     "const": "definitions_registry"
+    },
+    "definitions": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "$ref": "#/$defs/definition"
+     }
+    }
+   }
+  }
+ }
+}

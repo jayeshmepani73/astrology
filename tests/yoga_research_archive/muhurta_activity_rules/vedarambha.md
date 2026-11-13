@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VEDARAMBHA-001
@@ -21,7 +21,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
+- [VQ] “वेदक्रमाच्छशिशिवाहिकरत्रिमूलपूर्वासु पौष्णकरमैत्रमृगादितीज्ये ध्रौवेषु चाश्विवसुपुष्यकरोत्तरेशकर्णे मृगान्त्यलघुमैत्रधनादितौ सत् ५७”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: verse names the activity: "वेदक्रमात्"
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: VEDARAMBHA-001@pass2
+
+- pass7c_quote_locator: MC 5.57 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+
+- pass7c_note: 5.38 ("अधीतिः") is the general study verse also cited
 
 
 ## Unindexed factors

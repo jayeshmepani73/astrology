@@ -2,7 +2,7 @@
 
 Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### STARTING_MEDICINE-001
@@ -65,7 +65,17 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/Kalaprakashika
 
+- [TRANSCRIBED] “Medical treatment should begin under the following asterisms:—Aswini, Rohini; Mrigasirsha, Punarvasu, Pushya, Utharapalguni, Utharashada, Utharabadhrapadha Hastha, Chithra, Swathi, Anuradha, Sravana, Sravishta, Sathabis and Revathi.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: chapter heading names the activity: "TO TAKE TREATMENT" (Chapter XXXI)
+
+- source_activity_pair_support_revision: pass7c
+
 - supersedes: STARTING_MEDICINE-003@pass2
+
+- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.160 (sources/kalaprakashika.pdf pdf 190, page image)
 
 
 ### STARTING_MEDICINE-001-P3C01
@@ -85,6 +95,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -111,6 +127,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: STARTING_MEDICINE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of STARTING_MEDICINE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -135,6 +157,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
+
+- source_activity_pair_support_revision: pass7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -161,6 +189,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: STARTING_MEDICINE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of STARTING_MEDICINE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -186,6 +220,12 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
 
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
+
+- source_activity_pair_support_revision: pass7b
+
 - split_from: STARTING_MEDICINE-001
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of STARTING_MEDICINE-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
@@ -209,11 +249,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
+- [VQ] “मूलानुराधमृगतिष्यपुनर्वसौचपौष्णाश्विनीश्रवणशक्रकरत्रयेच वारेषुवाक्पतिसितेंदुदिनेषुशस्तंभैषज्यभक्षणममीषुहितंनराणाम्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "भैषज्यभक्षणम्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: STARTING_MEDICINE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of STARTING_MEDICINE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
 
 
 ### STARTING_MEDICINE-002-P3C02
@@ -232,11 +282,21 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
+- [VQ] “मूलानुराधमृगतिष्यपुनर्वसौचपौष्णाश्विनीश्रवणशक्रकरत्रयेच वारेषुवाक्पतिसितेंदुदिनेषुशस्तंभैषज्यभक्षणममीषुहितंनराणाम्”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: quoted verse names the activity: "भैषज्यभक्षणम्"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: STARTING_MEDICINE-002
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of STARTING_MEDICINE-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
+
+- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
 
 
 ### STARTING_MEDICINE-004
@@ -256,6 +316,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://archive.org/details/MuhurtaGanapati1885NavalKishorePress
 
 - [TRANSCRIBED] “कुर्यादौषधसेवनम्”
+
+- source_activity_pair_support: direct_activity
 
 - scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
 
@@ -282,6 +344,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “विजन्मभे”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -306,6 +370,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “द्विःस्वभावे”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
@@ -332,6 +398,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - [VQ] “ज्ञेंदुशुक्रेज्यसूर्याणां”
 
+- source_activity_pair_support: direct_activity
+
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
@@ -356,6 +424,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
 
 - [VQ] “शुद्धे द्यूनमृतिव्यये”
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 

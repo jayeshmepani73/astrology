@@ -2,7 +2,7 @@
 
 
 
-Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### LEGAL_MATTERS-001
@@ -63,9 +63,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Filing Lawsuits :—Avoid the usual unfavourable lunar days. Aswini, Rohini, Mrigasira, Pushya, Uttara, Hastha, Chitta, Anuradha, Dhanistha and Revati are good.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: section names the activity: "Filing Lawsuits"
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-001; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-001-C02
@@ -84,9 +94,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Tuesday and Saturday should be avoided.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-001; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C01
@@ -105,9 +125,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Strengthen the lagna by placing Jupiter in a Trikona.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C02
@@ -126,9 +156,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “Let there be no malefic in the 6th house.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C03
@@ -147,9 +187,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The lords of lagna and the 6th should be as far apart as possible.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C04
@@ -168,9 +218,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “The lagna or at least the Navamsa must be Aries in order to assure success to the litigation.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C05
@@ -189,9 +249,19 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
+- [TRANSCRIBED] “If benefics occupy kendras or occupying the male signs, have beneficial aspects, there will be peace between the parties.”
+
+- source_activity_pair_support: direct_activity
+
+- source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
+
+- source_activity_pair_support_revision: pass7c
+
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
+
+- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-003
@@ -209,6 +279,8 @@ Revision pass7. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANS
 - Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
 
 - URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- source_activity_pair_support: direct_activity
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
