@@ -2,10 +2,10 @@
 
 Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from architecture/)
 
-- Result: **PASS**
-- Checks: 105 total, 0 failed
-- Fixtures: 1529 total, 0 failed
-- Generated fixture stats: {"switch_specialisations": 283, "generated": 1045, "fail_synthesized_by_exhaustive_search": 4, "endpoint_nodes": 1, "unsynthesizable_fail_documented": 3}
+- Result: **FAIL**
+- Checks: 105 total, 1 failed
+- Fixtures: 1564 total, 0 failed
+- Generated fixture stats: {"switch_specialisations": 282, "generated": 1042, "fail_synthesized_by_exhaustive_search": 4, "endpoint_nodes": 1, "unsynthesizable_fail_documented": 3}
 - Terminal (status, reason) paths required: 37; all reached: True
 - Max variant combinations in any profile: 4 (limit 4096)
 - Independent primary-source verification in this run: 0 (all source claims are as recorded in the frozen corpus).
@@ -15,20 +15,23 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | category | count |
 |---|---|
 | candidate | 3 |
+| cradling_hold | 13 |
 | dni | 5 |
 | empty_set | 5 |
 | endpoint | 8 |
-| endpoint_barely_fail | 17 |
-| endpoint_barely_pass | 16 |
+| endpoint_barely_fail | 13 |
+| endpoint_barely_pass | 13 |
 | exclusion | 3 |
 | flag | 5 |
-| generated_rule_fail | 289 |
-| generated_rule_missing | 291 |
+| generated_rule_fail | 288 |
+| generated_rule_missing | 290 |
 | generated_rule_not_applicable | 173 |
-| generated_rule_pass | 292 |
+| generated_rule_pass | 291 |
 | hora | 4 |
+| j18_sign_length | 20 |
+| j20 | 14 |
 | malformed | 33 |
-| missing | 54 |
+| missing | 53 |
 | negative | 6 |
 | not_stated | 1 |
 | out_of_scope | 5 |
@@ -45,7 +48,6 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | pass7d:j15 | 9 |
 | pass7d_adjacent | 4 |
 | pass7d_bharani | 3 |
-| pass7d_cradling | 1 |
 | pass7d_definition_conflict | 2 |
 | pass7d_deity_tables | 2 |
 | pass7d_j14 | 9 |
@@ -83,7 +85,7 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | schema:input_fields | True |
 | schema:evaluation_spec | True |
 | schema:definitions | True |
-| frozen_inputs_unchanged_vs_FROZEN_MANIFEST | True |
+| frozen_inputs_unchanged_vs_FROZEN_MANIFEST | False |
 | no_floats_in_models_edges_fields | True |
 | every_model_field_registered | True |
 | ast_ops_whitelisted | True |
@@ -180,3 +182,7 @@ Command: `/workspace/.venv-muhurta-schema/bin/python validate.py` (run from arch
 | unknown_is_not_allow_empty_facts | True |
 | deterministic_forward_pass | True |
 | all_fixtures_pass | True |
+
+## Failures
+
+- frozen_inputs_unchanged_vs_FROZEN_MANIFEST: {"files": 1997, "drifted": ["__pycache__/finalize_pass3.cpython-313.pyc", "__pycache__/finalize_pass4.cpython-313.pyc", "__pycache__/pass2_update.cpython-313.pyc", "__pycache__/pass3_atomicity.cpython-313.pyc", "__pycache__/pass3_evidence.cpython-313.pyc", "__pycache__/pass3_narada_extra.cpython-313.pyc", "__pycache__/pass3_update.cpython-313.pyc", "__pycache__/pass4_update.cpython-313.pyc", "__pycache__/pass5_update.cpython-313.pyc", "__pycache__/pass6_update.cpython-313.pyc", "__pycache__/pass7_update.cpython-313.pyc", "pass5_work/__pycache__/ev_batch1_vp_by.cpython-313.pyc", "pass5_work/__p

@@ -81,7 +81,7 @@
    "minimum": 0,
    "exclusive_maximum": 30,
    "unit": "degree of arc within the lagna sign (exact rational, 0 <= d < 30)",
-   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it; boundary 15 = NOT_STATED (J-18). 30-degree sign assumed."
+   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it, behind include_cross_source_definitions; boundary 15 = 30/2 exact, the point 15 itself NOT_STATED (J-18). 7D-FINAL-1.0.1: sign length 30 bhagas stated in the corpus (Martandavallabha \"राशिभागास्त्रिंशत् ३०\", definitions.json sign_length_basis, sha256-pinned)."
   },
   "lagna.sign": {
    "type": "string",

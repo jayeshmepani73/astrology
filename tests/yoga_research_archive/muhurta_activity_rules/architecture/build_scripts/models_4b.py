@@ -89,3 +89,29 @@ for rid, txt in [('SURGERY_MEDICAL-001-P3C05', 'KP p.162: operations … should 
                  ('SURGERY_MEDICAL-005', 'Raman p.167: surgery to be commenced on the 4th, 9th or 14th lunar day. PRESCRIBED, not avoided.')]:
     M(rid, 'ALLOW', m('tithi.ordinal', [4, 9, 14]), None, 'PASS7D: ' + txt + ' Prescribed values → ALLOW (J-1, J-20). tithi.ordinal is the paksha ordinal 1..15 (both pakshas; the text names no paksha).', ['J-1', 'J-20'],
       supersedes_state='EXECUTABLE (ALLOW via cross-source rikta)' if rid.endswith('P3C05') else 'NOT_FORMALIZED')
+
+# ---- 7D-FINAL-1.0.1: J's answers to J-16..J-20 and the CRADLING hold (relayed by J, 2026-11-13 18:28 IST) ----
+J101_RELAYED = 'relayed by J, 2026-11-13 18:28 IST, spec 7D-FINAL-1.0.1'
+for k in ('J-16', 'J-17', 'J-19'):
+    JUDGMENT_CALLS[k] += ' 7D-FINAL-1.0.1: AGREED by J (%s): keep as implemented.' % J101_RELAYED
+    J_STATUS[k] = 'AGREED (%s): kept as implemented' % J101_RELAYED
+JUDGMENT_CALLS['J-18'] += (' 7D-FINAL-1.0.1: ANSWERED by J (%s): use a 30° sign only if a corpus text states it; otherwise the boundary and everything that depends on it stays NOT_STATED.'
+    ' Search result: FOUND. The Martandavallabha (Narayana\'s commentary on Muhurta Martanda) states "राशिभागास्त्रिंशत् ३०" (the bhagas of a rashi are thirty) in three frozen OCR copies'
+    ' (W-MM-comm-rashi30, -kh1904, -ia2021) and gives the hora as the first and the other 15 bhagas (W-MM-comm-hora15-ia2021); Vriddha-Vasishtha Samhita shadvarga v.95 "त्रंशदभागं [= त्रिंशद्भागं] लग्नमितं तदर्द्धतुलिता तु होराख्या" corroborates (W-VVS-6.95).'
+    ' All pinned by quote and sha256. The sign length 30 is a cross-source constant for the Vidyamadhaviya split, so the dual-half part decides only while include_cross_source_definitions=true (default true);'
+    ' off → NOT_STATED. Boundary 15 = 30/2 exact; the point 15 stays NOT_STATED.') % J101_RELAYED
+J_STATUS['J-18'] = 'ANSWERED (%s): 30° sign stated in the corpus (Martandavallabha, pinned) — split kept, behind include_cross_source_definitions' % J101_RELAYED
+JUDGMENT_CALLS['J-20'] += (' 7D-FINAL-1.0.1: AGREED by J (%s): surgery tithis encoded ALLOW; REQUIRE only if the text says "only".'
+    ' Check: KP p.162 ("operations with surgical instruments should commence on … coinciding with Chathurthi, Navami, or Chathurdhasi") and Raman p.167 ("All surgical operations should be commenced on … coinciding with the 4th, 9th or 14th lunar day")'
+    ' are English; neither has "only"/"solely"/"exclusively" (and no एव/केवल/ही — no Sanskrit or Hindi text in either record). ALLOW kept.') % J101_RELAYED
+J_STATUS['J-20'] = 'AGREED (%s): ALLOW kept (no "only" word in either quote)' % J101_RELAYED
+J20_RECORDS = ['SURGERY_MEDICAL-001-P3C05', 'SURGERY_MEDICAL-005']
+J20_ONLY_WORDS = ['only', 'solely', 'exclusively', 'एव', 'केवल', 'ही', 'मात्र']
+CRADLING_NOTE = ('7D-FINAL-1.0.1 (%s): CRADLING-001-P3C01 is held at UNKNOWN — NON_EXECUTABLE, blocker DAY_COUNT_ORIGIN_NOT_STATED — not executable with the caller\'s day-count convention.'
+    ' It becomes executable only if a corpus text states the counting origin. Search result: no text states it for MC 5.15 — the verse ("दन्तार्कभूपधृतिदिङ्मितवासरे") and the Piyushadhara ("एतन्मितदिवसेषु")'
+    ' give day numbers only; the Prayogaparijata/Dharmasindhu line ("दोलारोहस्तु कर्तव्यो दशमे द्वादशेऽपि वा …") gives none in Sanskrit (the Marathi translation adds "जन्मदिवसापासून", modern);'
+    ' Kalaprakashika (Iyer tr.) says "the 10th, 12th, 16th or the 32nd day after its birth" — another work, an English translation, and it names the event, not whether the birth day is day 0 or day 1.'
+    ' Other day-count records using the caller\'s convention are listed for J and not changed.') % J101_RELAYED
+CRADLING_HOLD = {'code': 'DAY_COUNT_ORIGIN_NOT_STATED',
+    'detail': 'J (relayed by J, 7D-FINAL-1.0.1): hold at UNKNOWN; MC 5.15 counts days ("दन्तार्कभूपधृतिदिङ्मितवासरे") but no corpus text states the counting origin (whether the birth day is day 0 or day 1), so the record is not executed with the caller\'s convention. Becomes executable only if a corpus text states the origin.'}
+H['CRADLING-001-P3C01']['hold'] = CRADLING_HOLD

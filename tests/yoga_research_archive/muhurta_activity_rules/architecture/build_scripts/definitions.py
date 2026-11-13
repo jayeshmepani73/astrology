@@ -12,7 +12,20 @@ SRC = FROZEN / 'sources'
 FROZEN7D = Path(__file__).resolve().parent.parent / 'frozen_pass7d'
 import decodings as DEC
 SW_GLOSS = 'include_synonym_gloss_decodings'; SW_XREAD = 'include_cross_source_readings'; SW_XSRC = 'include_cross_source_definitions'
-DUAL_SIGN_HALF = {'numerator': '15', 'denominator': '1'}   # J-18: half (अर्ध) of a 30-degree sign; 30-degree sign length not stated in the quote
+from fractions import Fraction
+# 7D-FINAL-1.0.1 (J-18, relayed by J): a 30-degree sign is used only because a corpus text states it (SIGN_LENGTH_BASIS, pinned by quote and sha256).
+SIGN_LENGTH = {'numerator': '30', 'denominator': '1'}
+SIGN_LENGTH_BASIS = {'statement': 'राशिभागास्त्रिंशत् ३० — "the bhagas (degrees) of a rashi are thirty" (Martandavallabha, Narayana\'s commentary on Muhurta Martanda, dvadashamsha explanation: 30 / 12 = 2 1/2)',
+    'witnesses': ['W-MM-comm-rashi30', 'W-MM-comm-rashi30-kh1904', 'W-MM-comm-rashi30-ia2021', 'W-MM-comm-hora15-ia2021', 'W-VVS-6.95'],
+    'primary_witness': 'W-MM-comm-rashi30',
+    'corroboration': ['W-MM-comm-hora15-ia2021: hora = first 15 bhagas / other 15 bhagas of the sign (प्रथमपंचदशभागेषु … अपरपंचदशभागेषु)',
+                      'W-VVS-6.95: Vriddha-Vasishtha Samhita shadvarga v.95 "त्रंशदभागं [OCR for त्रिंशद्भागं] लग्नमितं तदर्द्धतुलिता तु होराख्या" (lagna = 30 bhagas; hora = its half)'],
+    'reading_status': 'OCR witnesses (no PASS7D page check); the numeral ३० is legible in all three Martandavallabha copies; independent primary verification = 0',
+    'scope': 'cross_source (the Vidyamadhaviya split states only "half"; the sign length comes from other works) -> decides only while include_cross_source_definitions=true',
+    'not_used': ['Kalaprakashika translator\'s Introduction ("each sign is 30 degrees") — modern editorial prose', 'Hindi bhashatika glosses (Muhurta Prakasha, Narada Samhita, Piyushadhara "एक राशि में तीस अंश होते हैं") — modern glosses',
+                 'MC 6.41 trimshamsha portions 5+5+8+7+5 — sum implied, not stated']}
+_HALF = Fraction(int(SIGN_LENGTH['numerator']), int(SIGN_LENGTH['denominator'])) / 2
+DUAL_SIGN_HALF = {'numerator': str(_HALF.numerator), 'denominator': str(_HALF.denominator)}   # J-18: half (अर्ध) of the stated 30-bhaga sign = 15/1 exact
 DEGREE_FIELD = {'lagna.sign': 'lagna.degree_in_sign'}
 MC_FAMILY = ['Muhurta Chintamani', 'Muhurta Chintamani with Piyushadhara and Pitambara', 'Muhurta Chintamani with Pramitakshara commentary']
 VARAHA = ['Brhat Samhita (Varahamihira)', 'Brhadyatra (Varahamihira)', 'Vivahapatala (Varahamihira)', 'Yogayatra (Varahamihira)', 'Tikanikayatra (Varahamihira)']
@@ -41,6 +54,13 @@ W = {
  'W-MP-parva': dict(work='Muhurta Prakasha (Chaturthi Lal, with Bhashatika)', same_text_works=['Muhurta Prakasha (Chaturthi Lal, with Bhashatika)'], author_group='Muhurta Prakasha', tradition='jyotisha_muhurta', file='pass5/muhurta_prakasha_djvu.txt', anchor='रिक्ता ४।९।१४ षष्ठी', n=2, citation='Muhurta Prakasha (archive.org scan) chudakarana v.44 — Sanskrit verse line with printed numerals'),
 }
 TR7D = 'pass7d/transcriptions_pass7d.txt'
+# 7D-FINAL-1.0.1 (J-18): corpus statements that a rashi is 30 bhagas (sign length for the Vidyamadhaviya dual-sign split)
+W.update({
+ 'W-MM-comm-rashi30-kh1904': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass6/ia_texts/gxdx-muhurta-martanda-with-martandavallabha-and-martand__Hindi Jyotisha Mumbai 1904 - Khemraj Shrikrishnadas_djvu.txt', anchor='तयथा राशिभागाखिशत्‌ ३०', n=1, citation='Muhurta Martanda with Martandavallabha, Khemraj Shrikrishnadas, Mumbai 1904 (archive.org gxdx…, djvu OCR) — Martandavallabha on the dvadashamsha: "राशिभागास्त्रिंशत् ३०" (OCR राशिभागाखिशत्‌ ३०)'),
+ 'W-MM-comm-rashi30-ia2021': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass6/ia_texts/muhurta-martanda_202112__Muhurta Martanda_djvu.txt', anchor='राशिभागास्त्रिशत ३०', n=1, citation='Muhurta Martanda with Martandavallabha (archive.org muhurta-martanda_202112, edition not identified; tesseract OCR) — "राशिभागास्त्रिंशत् ३०" (OCR राशिभागास्त्रिशत ३०)'),
+ 'W-MM-comm-hora15-ia2021': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass6/ia_texts/muhurta-martanda_202112__Muhurta Martanda_djvu.txt', anchor='नोहेरिक्रमेणभवत: । प्रथमपंचदशभागेषु', n=3, citation='Muhurta Martanda with Martandavallabha (archive.org muhurta-martanda_202112) — hora: first 15 bhagas / other 15 bhagas of a sign'),
+ 'W-VVS-6.95': dict(work='Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)', same_text_works=['Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)'], author_group='Vriddha-Vasishtha', tradition='jyotisha_samhita', file='pass2/vasishtha1_djvu.txt', anchor='त्रंशदभागं लग्नमितं', n=2, citation='Vriddha-Vasishtha Samhita (Raina ed.) vol.1, shadvarga v.95 (pdf p.351; djvu OCR; Sanskrit lines only, Hindi gloss not used)'),
+})
 # PASS7D page transcriptions (frozen_pass7d/sources): the readings PASS7D confirmed on the page images
 W.update({
  'W-NS-6.33-34-p7d': dict(tree='frozen_pass7d', work='Narada Samhita (Jyotisha)', same_text_works=['Narada Samhita (Jyotisha)'], author_group='Narada Samhita', tradition='jyotisha_samhita', file=TR7D, anchor='स्थिरं रोहिण्युत्तराभं क्षिप्रं सूर्याश्विपुष्यभम् ॥', n=7, citation='Narada Samhita 1906 (Khemraj) printed p.74 (pdf 84) vv.33-34 with Hindi gloss — PASS7D page transcription (page image sources/pass7d/narada1906_pdf84_p74.png)'),
@@ -142,8 +162,8 @@ for term, base, half in [('sthira_sign', SG[1::3], 'FIRST'), ('chara_sign', SG[0
     add('DEF-SIGN-%s-VM-SPLIT' % term.upper(), term, 'sign', 'W-VM-1.17-comm-p7d', members=base, names_in_quote=(['fixed', 'sthira'] if term == 'sthira_sign' else ['movable', 'moveable', 'chara', 'cara']),
         decoding=['Muhurtadipika on VM 1.17: "अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय। तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् । तथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥"',
                   'members: the %s signs %s (3-cycle, same commentary) plus the %s half of each dual sign (Gemini, Virgo, Sagittarius, Pisces)' % ('fixed' if half == 'FIRST' else 'movable', base, 'first' if half == 'FIRST' else 'second'),
-                  'boundary: half of the sign = degree_in_sign 15 (exact 15/1, J-18); the point 15 itself is NOT_STATED (the text gives no endpoint convention)'],
-        calls=['J-12', 'J-18'], layer='commentary', split=dict(dual_signs=SG[2::3], half=half, boundary=DUAL_SIGN_HALF, boundary_point='NOT_STATED', quote=SPLIT_QUOTE),
+                  'boundary: half of the sign = degree_in_sign 15 (exact 30/2 = 15/1, J-18); sign length 30 bhagas from the Martandavallabha (W-MM-comm-rashi30 etc., cross_source, behind include_cross_source_definitions; 7D-FINAL-1.0.1); the point 15 itself is NOT_STATED (the text gives no endpoint convention)'],
+        calls=['J-12', 'J-18'], layer='commentary', split=dict(dual_signs=SG[2::3], half=half, boundary=DUAL_SIGN_HALF, boundary_point='NOT_STATED', quote=SPLIT_QUOTE, sign_length=SIGN_LENGTH, sign_length_basis=list(SIGN_LENGTH_BASIS['witnesses']), sign_length_scope='cross_source', sign_length_switch=SW_XSRC),
         note='PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").')
     D[-1]['reading_witness'] = 'W-VM-1.17-comm-p7d'
 # ---- parva (conflicting classical definitions -> selectable variants)
@@ -155,7 +175,8 @@ add('DEF-PARVA-VP', 'parva', 'tithi', 'W-VP-3.11.118', names_in_quote=['parva', 
     decoding=['caturdaśī aṣṭamī (no paksha restriction) -> 8 and 14 of both pakshas', 'amā(vāsyā)', 'pūrṇimā', 'ravi-saṃkrānti'], calls=['J-12'])
 add('DEF-PARVA-MP', 'parva', 'tithi', 'W-MP-parva', names_in_quote=['parva', 'parvan'], pred={'op': 'ANY', 'args': [m('tithi.is_amavasya', [True]), m('tithi.is_purnima', [True])]},
     decoding=['पर्वाणि १५।३० -> 15th (purnima) and 30th (amavasya)'], calls=['J-12'], note='numerals printed inside the verse line; whether they are authorial or editorial is not determinable from the scan text')
-JSON_W = {'W-MM-comm-rikta': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass2/martanda_pages_ocr.json', page=11, substring='रित्ताचतुर्थीन वसी चतुद्रयः', citation='Muhurta Martanda, Martandavallabha commentary (archive.org martanda pdf p.11 OCR)')}
+JSON_W = {'W-MM-comm-rashi30': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass2/martanda_pages_ocr.json', page=64, substring='तद्यथा राशिभागास्त्रि्ात्\u200c ३०', citation='Muhurta Martanda, Martandavallabha commentary (archive.org martanda pdf p.64 OCR; same scan as W-MM-comm-rikta) — "राशिभागास्त्रिंशत् ३०" (OCR राशिभागास्त्रि्ात्‌ ३०)'),
+          'W-MM-comm-rikta': dict(work='Muhurta Martanda (Narayana)', same_text_works=['Muhurta Martanda (Narayana)'], author_group='Muhurta Martanda', tradition='jyotisha_muhurta', file='pass2/martanda_pages_ocr.json', page=11, substring='रित्ताचतुर्थीन वसी चतुद्रयः', citation='Muhurta Martanda, Martandavallabha commentary (archive.org martanda pdf p.11 OCR)')}
 add('DEF-TITHI-RIKTA-MM', 'rikta', 'tithi', 'W-MM-comm-rikta', members=[4, 9, 14], names_in_quote=['rikta'], decoding=['रिक्ता चतुर्थी नवमी चतुर्दश्यः (OCR रित्ताचतुर्थीन वसी चतुद्रयः) -> 4, 9, 14'], calls=[],
     note='definition is in the Martandavallabha commentary layer of the same printed edition -> scope same_tradition for root records')
 def read_json_witness(wid):
@@ -186,9 +207,11 @@ def _split_frag(d, field):
     if deg is None:
         return {'op': 'ANY', 'args': [base, {'op': 'ALL', 'args': [dual, NS_('dual-sign half', 'DUAL_SIGN_HALF_NOT_EVALUABLE:%s: the split needs the degree within the sign; no degree input is defined for %s' % (d['id'], field))]}]}
     rel = 'LT' if sp['half'] == 'FIRST' else 'GT'
-    return {'op': 'ANY', 'args': [base,
+    on = {'op': 'ANY', 'args': [
         {'op': 'ALL', 'args': [dual, {'op': 'CMP', 'field': deg, 'rel': rel, 'value': dict(sp['boundary'])}]},
         {'op': 'ALL', 'args': [dual, {'op': 'CMP', 'field': deg, 'rel': 'EQ', 'value': dict(sp['boundary'])}, NS_('dual-sign half boundary', 'BOUNDARY_POINT_NOT_STATED:%s: whether degree 15 of a dual sign belongs to the first or the second half is not stated' % d['id'])]}]}
+    off = {'op': 'ALL', 'args': [dual, NS_('dual-sign half', 'SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:%s: the 30-bhaga sign length is stated only in other works (%s); include_cross_source_definitions=false' % (d['id'], ', '.join(sp['sign_length_basis'])))]}
+    return {'op': 'ANY', 'args': [base, SWITCH(SW_XSRC, on, off)]}
 def frag(d, field):
     if d['predicate']: return d['predicate']
     if d.get('split'): return _split_frag(d, field)

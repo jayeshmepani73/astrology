@@ -405,10 +405,10 @@ Decoding kinds: gloss_only_member 1, not_stated_member 1, plain_name 38, reading
 - Citation: Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription
 - File: `frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt` lines 54-59, pdf page None, quote sha256 `a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a`
 - Reading witness: Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription (`frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt` lines 54-59, sha256 `a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a`)
-- Sure members: Taurus, Leo, Scorpio, Aquarius; NOT_STATED members: none; switches: none
+- Sure members: Taurus, Leo, Scorpio, Aquarius; NOT_STATED members: none; switches: include_cross_source_definitions
   - Muhurtadipika on VM 1.17: "अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय। तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् । तथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥"
   - members: the fixed signs ['Taurus', 'Leo', 'Scorpio', 'Aquarius'] (3-cycle, same commentary) plus the first half of each dual sign (Gemini, Virgo, Sagittarius, Pisces)
-  - boundary: half of the sign = degree_in_sign 15 (exact 15/1, J-18); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
+  - boundary: half of the sign = degree_in_sign 15 (exact 30/2 = 15/1, J-18); sign length 30 bhagas from the Martandavallabha (W-MM-comm-rashi30 etc., cross_source, behind include_cross_source_definitions; 7D-FINAL-1.0.1); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
 - Split: dual signs Gemini, Virgo, Sagittarius, Pisces, FIRST half, boundary 15/1, boundary point NOT_STATED; quote "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
 - Note: PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").
 - Conflicts with (member level): DEF-SIGN-STHIRA_SIGN-VM
@@ -417,10 +417,10 @@ Decoding kinds: gloss_only_member 1, not_stated_member 1, plain_name 38, reading
 - Citation: Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription
 - File: `frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt` lines 54-59, pdf page None, quote sha256 `a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a`
 - Reading witness: Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription (`frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt` lines 54-59, sha256 `a41577714506e2fd3b689cb540235f369597f0fb513b284a8078466c871c622a`)
-- Sure members: Aries, Cancer, Libra, Capricorn; NOT_STATED members: none; switches: none
+- Sure members: Aries, Cancer, Libra, Capricorn; NOT_STATED members: none; switches: include_cross_source_definitions
   - Muhurtadipika on VM 1.17: "अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय। तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् । तथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥"
   - members: the movable signs ['Aries', 'Cancer', 'Libra', 'Capricorn'] (3-cycle, same commentary) plus the second half of each dual sign (Gemini, Virgo, Sagittarius, Pisces)
-  - boundary: half of the sign = degree_in_sign 15 (exact 15/1, J-18); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
+  - boundary: half of the sign = degree_in_sign 15 (exact 30/2 = 15/1, J-18); sign length 30 bhagas from the Martandavallabha (W-MM-comm-rashi30 etc., cross_source, behind include_cross_source_definitions; 7D-FINAL-1.0.1); the point 15 itself is NOT_STATED (the text gives no endpoint convention)
 - Split: dual signs Gemini, Virgo, Sagittarius, Pisces, SECOND half, boundary 15/1, boundary point NOT_STATED; quote "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
 - Note: PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").
 - Conflicts with (member level): DEF-SIGN-CHARA_SIGN-VM

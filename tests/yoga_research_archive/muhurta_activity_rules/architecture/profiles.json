@@ -5568,14 +5568,20 @@
     "CRADLING-001-P3C02",
     "CRADLING-001-P3C03"
    ],
-   "executable_record_ids": [
-    "CRADLING-001-P3C01"
-   ],
+   "executable_record_ids": [],
    "non_gating_record_ids": [],
    "non_resolving_record_ids": [],
    "not_deciding_record_ids": [],
-   "certificate": "PARTIAL",
+   "certificate": "UNRESOLVED",
    "blockers": [
+    {
+     "record_id": "CRADLING-001-P3C01",
+     "execution_state": "NON_EXECUTABLE",
+     "code": "DAY_COUNT_ORIGIN_NOT_STATED",
+     "detail": "J (relayed by J, 7D-FINAL-1.0.1): hold at UNKNOWN; MC 5.15 counts days (\"दन्तार्कभूपधृतिदिङ्मितवासरे\") but no corpus text states the counting origin (whether the birth day is day 0 or day 1), so the record is not executed with the caller's convention. Becomes executable only if a corpus text states the origin.",
+     "citation": "MC 5.14–15",
+     "factor": "event_relative_day"
+    },
     {
      "record_id": "CRADLING-001-P3C02",
      "execution_state": "NOT_FORMALIZED",
@@ -5594,22 +5600,22 @@
     }
    ],
    "certificate_by_switch": {
-    "1111": "PARTIAL",
-    "1110": "PARTIAL",
-    "1101": "PARTIAL",
-    "1100": "PARTIAL",
-    "1011": "PARTIAL",
-    "1010": "PARTIAL",
-    "1001": "PARTIAL",
-    "1000": "PARTIAL",
-    "0111": "PARTIAL",
-    "0110": "PARTIAL",
-    "0101": "PARTIAL",
-    "0100": "PARTIAL",
-    "0011": "PARTIAL",
-    "0010": "PARTIAL",
-    "0001": "PARTIAL",
-    "0000": "PARTIAL"
+    "1111": "UNRESOLVED",
+    "1110": "UNRESOLVED",
+    "1101": "UNRESOLVED",
+    "1100": "UNRESOLVED",
+    "1011": "UNRESOLVED",
+    "1010": "UNRESOLVED",
+    "1001": "UNRESOLVED",
+    "1000": "UNRESOLVED",
+    "0111": "UNRESOLVED",
+    "0110": "UNRESOLVED",
+    "0101": "UNRESOLVED",
+    "0100": "UNRESOLVED",
+    "0011": "UNRESOLVED",
+    "0010": "UNRESOLVED",
+    "0001": "UNRESOLVED",
+    "0000": "UNRESOLVED"
    },
    "switch_key_order": [
     "include_adjacent_verse_tags",

@@ -31,7 +31,8 @@ for d in DEF['definitions']:
     L.append('')
 (A/'J12_DECODINGS_FOR_REVIEW.md').write_text('\n'.join(L)+'\n')
 # ---------------- PASS7D changelog section ----------------
-B=ST.stats(ST.BASE);D=ST.stats(A)
+B=ST.stats(ST.BASE);D=ST.stats(ST.BASE100)  # PASS7D section = 4C+7C -> 7D-FINAL-1.0.0 (frozen in the 1.0.0 backup)
+N1=ST.stats(A)
 def two(a,b):return ' | '.join('%s→%s'%(x,y) if x!=y else str(x) for x,y in zip(a,b))
 L=['','## PASS7D (2026-11-13, local only; no research-input edits, no generators, no repo writes, no messages)','',
 'Single clean rebuild on `frozen_pass7d/` (FROZEN_PASS7D_MANIFEST sha256 `%s`). Baseline = 4C+7C outputs backed up in `../architecture_pass4c_backup_20261113/`. Independent primary verification = 0.'%sha(A/'frozen_pass7d'/'FROZEN_PASS7D_MANIFEST.json'),'',
@@ -49,14 +50,30 @@ L+=['','| activity | gating | exec | partial | unres | profiles | complete | par
 for p in ST.PRI:L.append('| %s | %s |'%(p,two(ST.row(B['acts'][p]),ST.row(D['acts'][p]))))
 L.append('| **all 59** | %s |'%two(ST.tot(B),ST.tot(D)))
 L+=['','Added COMPLETE: '+(', '.join(sorted(set(D['complete'])-set(B['complete']))) or 'none'),'Removed COMPLETE: '+(', '.join(sorted(set(B['complete'])-set(D['complete']))) or 'none'),'']
+# ---------------- 7D-FINAL-1.0.1 changelog section (1.0.0 -> 1.0.1) ----------------
+SPECJ=json.loads((A/'evaluation_spec.json').read_text());CH=SPECJ['changelog'][0];BM=A.parent/'architecture_7dfinal_1.0.0_backup_20261113'/'BACKUP_MANIFEST.json'
+L2=['','## 7D-FINAL-1.0.1 (2026-11-13, J\'s answers relayed by J at 18:28 IST; local only; no research-input edits, no generators, no repo writes, no messages)','',
+'Patch to spec 7D-FINAL-1.0.0. Baseline = `../architecture_7dfinal_1.0.0_backup_20261113/` (BACKUP_MANIFEST.json sha256 `%s`; frozen trees referenced by hash). Independent primary verification = 0. SPEC §0.2f records the answers and the search results.'%sha(BM),'']
+L2+=['- '+x for x in CH['changes']]
+L2+=['','### Counts (7D-FINAL-1.0.0 → 1.0.1)','','| quantity | value |','|---|---|']
+for k in ('records','deciding','latent','profiles','edges','edges_exec','groups','checks','fixtures'):L2.append('| %s | %s |'%(k,two([D[k]],[N1[k]])))
+for st in ('EXECUTABLE','PARTIAL','NON_EXECUTABLE','NOT_FORMALIZED'):L2.append('| deciding %s | %s |'%(st,two([D['dec_states'].get(st,0)],[N1['dec_states'].get(st,0)])))
+for ce in ('COMPLETE','PARTIAL','UNRESOLVED','NO_GATING_CONDITION','NO_RESOLVING_EVIDENCE','NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED','NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF'):L2.append('| certificate %s | %s |'%(ce,two([D['certs'].get(ce,0)],[N1['certs'].get(ce,0)])))
+L2.append('| COMPLETE, default (modern off) | %s |'%two([len(D['complete_default'])],[len(N1['complete_default'])]))
+S0,S1=ST.scen(D),ST.scen(N1)
+for k in S1:L2.append('| COMPLETE, %s | %s total; %s voting |'%(k,two([S0[k][0]],[S1[k][0]]),two([S0[k][1]],[S1[k][1]])))
+L2+=['','| activity | gating | exec | partial | unres | profiles | complete | partial | unres | no-gating | pair-unres-only | latent |','|---|'+'---|'*11]
+for p_ in ST.PRI+['cradling','surgery_medical']:L2.append('| %s | %s |'%(p_,two(ST.row(D['acts'][p_]),ST.row(N1['acts'][p_]))))
+L2.append('| **all 59** | %s |'%two(ST.tot(D),ST.tot(N1)))
+L2+=['','Added COMPLETE: '+(', '.join(sorted(set(N1['complete'])-set(D['complete']))) or 'none'),'Removed COMPLETE: '+(', '.join(sorted(set(D['complete'])-set(N1['complete']))) or 'none'),'']
 p=A/'PASS4_ARCHITECTURE_CHANGELOG.md';t=p.read_text()
-if '\n## PASS7D' in t:t=t[:t.index('\n## PASS7D')]
-p.write_text(t.rstrip('\n')+'\n'+'\n'.join(L)+'\n')
+if '\n## PASS7D' in t:t=t[:t.index('\n## PASS7D')]   # strips the PASS7D and 7D-FINAL-1.0.1 sections (both generated here) -> idempotent
+p.write_text(t.rstrip('\n')+'\n'+'\n'.join(L)+'\n'+'\n'.join(L2)+'\n')
 # ---------------- manifest.json ----------------
 m=json.loads((A/'manifest.json').read_text())
-m['architecture_pass']='pass-7D single clean rebuild (pass-4 architecture) on frozen PASS7D corpus; EVALUATION_SPEC FINAL for pass 7D'
+m['architecture_pass']='pass-7D single clean rebuild (pass-4 architecture) on frozen PASS7D corpus; EVALUATION_SPEC FINAL for pass 7D, patched to 7D-FINAL-1.0.1 (J answers relayed by J)'
 m['frozen_pass7d_manifest']='frozen_pass7d/FROZEN_PASS7D_MANIFEST.json';m['frozen_pass7d_manifest_sha256']=sha(A/'frozen_pass7d'/'FROZEN_PASS7D_MANIFEST.json')
-m['backup']='../architecture_pass4c_backup_20261113/';m['owner_decisions']='relayed by J, 2026-11-12 and 2026-11-13 (SPEC.md §0.1, §0.2b, §0.2d, §0.2e)'
+m['backup']='../architecture_7dfinal_1.0.0_backup_20261113/';m['backup_manifest_sha256']=sha(BM);m['earlier_backups']=['../architecture_pass4c_backup_20261113/'];m['owner_decisions']='relayed by J, 2026-11-12 and 2026-11-13 (SPEC.md §0.1, §0.2b, §0.2d, §0.2e, §0.2f)'
 m['independent_primary_verification_in_this_run']=0;m['evaluation_spec']={'json':'evaluation_spec.json','md':'EVALUATION_SPEC.md','spec_version':json.loads((A/'evaluation_spec.json').read_text())['spec_version'],'status':'FINAL'}
 m['generator_policy']='No research input modified and no research generator run. PASS7B/7C/7D research files copied read-only into frozen_pass7b/7c/7d. Architecture build scripts read frozen trees and write only architecture/ files; rebuild is byte-reproducible.'
 m['build_order']=['build_scripts/update_tags_pass7d.py (rebuilds pair_support_tags.json; idempotent)','build_scripts/build.py','build_scripts/build2.py','build_scripts/schema_build.py','build_scripts/docs.py','validate.py','build_scripts/finalize7d.py']

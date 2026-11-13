@@ -1,7 +1,7 @@
 """Counts for PASS7D reports (reads architecture outputs; baseline = ../architecture_pass4c_backup_20261113, read-only)."""
 import json,collections
 from pathlib import Path
-A=Path(__file__).resolve().parent.parent;BASE=A.parent/'architecture_pass4c_backup_20261113'
+A=Path(__file__).resolve().parent.parent;BASE=A.parent/'architecture_pass4c_backup_20261113';BASE100=A.parent/'architecture_7dfinal_1.0.0_backup_20261113'  # 7D-FINAL-1.0.0 backup (read-only)
 MOD={'modern_compilation','modern_custom_note','regional_press_custom_documentation','regional_encyclopedic_custom_documentation'}
 PRI=['sagai_vagdana','simantonnayana','chhathi_shashthi_puja','griha_pravesh_new','griha_pravesh_after_travel','griha_pravesh_old','vivah','travel']
 K=['gating','models_complete','models_partial','models_unresolved','profiles','profiles_complete','profiles_partial','profiles_unresolved','profiles_no_gating','profiles_pair_support_unresolved_only','not_deciding_gating_latent']

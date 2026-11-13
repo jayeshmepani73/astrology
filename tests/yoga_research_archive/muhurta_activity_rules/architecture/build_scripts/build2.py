@@ -41,7 +41,7 @@ for f,d in sorted(fields.items()):
         lo,hi=RANGES[f];spec['minimum']=lo
         if hi is not None:spec['maximum']=hi
     if f=='wife.pregnancy_months_elapsed':spec['minimum']=0
-    if f=='lagna.degree_in_sign':spec['minimum']=0;spec['exclusive_maximum']=30;spec['unit']='degree of arc within the lagna sign (exact rational, 0 <= d < 30)';spec['note']='PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it; boundary 15 = NOT_STATED (J-18). 30-degree sign assumed.'
+    if f=='lagna.degree_in_sign':spec['minimum']=0;spec['exclusive_maximum']=30;spec['unit']='degree of arc within the lagna sign (exact rational, 0 <= d < 30)';spec['note']='PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it, behind include_cross_source_definitions; boundary 15 = 30/2 exact, the point 15 itself NOT_STATED (J-18). 7D-FINAL-1.0.1: sign length 30 bhagas stated in the corpus (Martandavallabha "राशिभागास्त्रिंशत् ३०", definitions.json sign_length_basis, sha256-pinned).'
     if d['type']=='string_set':spec['note']='Caller-declared set of named segments containing the candidate instant; boundaries NOT_STATED_IN_TEXTS. Empty array = no named segment.'
     for k,v in (('vara',None),):pass
     out[f]=spec
@@ -68,7 +68,7 @@ def fields_of(n,acc):
     return acc
 DEFS_J=jl('definitions.json');DEFD={d['id']:d for d in DEFS_J['definitions']};SWITCH_FLAGS=['include_adjacent_verse_tags','include_cross_source_definitions','include_cross_source_readings','include_synonym_gloss_decodings']
 GD={g['id']:g for g in GROUPS}
-SPEC_VERSION='7D-FINAL-1.0.0'
+SPEC_VERSION='7D-FINAL-1.0.1'
 def fields_all(n,acc):
     if not n:return acc
     if 'field' in n:acc.add(n['field'])
@@ -137,8 +137,20 @@ for act in PRIOR+[a for a in RAW if a not in PRIOR]:
       'complete_profile_ids':[p['profile_id'] for p in plist if p['certificate']=='COMPLETE'],
       'complete_profile_ids_by_switch':{k:[p['profile_id'] for p in plist if p['certificate_by_switch'][k]=='COMPLETE'] for k in sorted(plist[0]['certificate_by_switch'],reverse=True)} if plist else {}})
 used_defs=sorted({i for a in spec_acts for p in a['profiles'] for c in p['ordered_checks'] for d in (c.get('definitions_used') or []) for i in d['definition_ids']})
+CHANGE_101={'version':'7D-FINAL-1.0.1','date_ist':'2026-11-13','pass':'PASS7D patch (J answers relayed by J, 18:28 IST)','status':'FINAL','changes':[
+  'Spec version 7D-FINAL-1.0.0 -> 7D-FINAL-1.0.1; 1.0.0 backed up in ../architecture_7dfinal_1.0.0_backup_20261113/ (frozen trees referenced by hash). J answers recorded in SPEC.md §0.2f as relayed by J.',
+  'J-16, J-17, J-19: agreed by J (relayed by J); kept as implemented; no data change.',
+  'J-18: corpus search FOUND a 30-bhaga sign: Martandavallabha (Narayana, commentary on Muhurta Martanda) "राशिभागास्त्रिंशत् ३०" in three frozen OCR copies, hora = first/other 15 bhagas, and Vriddha-Vasishtha Samhita shadvarga v.95 "त्रंशदभागं लग्नमितं"; 5 witnesses added and sha256-pinned (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); definitions.json gains sign_length_basis.',
+  'J-18: DEF-SIGN-STHIRA_SIGN-VM-SPLIT and DEF-SIGN-CHARA_SIGN-VM-SPLIT: split.sign_length 30/1 with its basis; boundary 15/1 = 30/2 (unchanged value); the dual-half part (CMP on lagna.degree_in_sign) now sits behind SWITCH include_cross_source_definitions (OFF -> NOT_STATED for every dual-sign degree); boundary point 15 stays NOT_STATED. Models of GRIHA_PRAVESH_NEW-077, HARVEST-001-P3C02, GRAIN_STORAGE-002-P3C03, SIMANTONNAYANA-086 re-derived (still PARTIAL under every switch key).',
+  'J-18: input field lagna.degree_in_sign: note now cites the pinned 30-bhaga basis; type, minimum 0 and exclusive_maximum 30 unchanged.',
+  'J-20: agreed by J (relayed by J): surgery tithis stay ALLOW tithi.ordinal in {4,9,14}; no "only" word (only/solely/exclusively/एव/केवल/ही/मात्र) in SURGERY_MEDICAL-001-P3C05 or -005; no data change.',
+  'CRADLING-001-P3C01: held at UNKNOWN as instructed by J (relayed by J): EXECUTABLE -> NON_EXECUTABLE, blocker DAY_COUNT_ORIGIN_NOT_STATED; no corpus text states the day-count origin; the hand model is kept in formalization_trace.held_model and never executed. Profile cradling::Muhurta Chintamani PARTIAL -> UNRESOLVED (all 16 switch keys).',
+  'Other day-count records using the caller convention listed for J (SPEC §0.2f; validation_report.json reported_for_j), not changed: 14 CHHATHI_SHASHTHI_PUJA records, TRAVEL-093, TRAVEL-094.',
+  'Counts 1.0.0 -> 1.0.1: deciding EXECUTABLE 281 -> 280, NON_EXECUTABLE 116 -> 117; certificates PARTIAL 98 -> 97, UNRESOLVED 209 -> 210; COMPLETE 40 (default 35) unchanged in every switch scenario; records 1886, profiles 441, edges 52 (16 executable), variant groups 92, checks 105 unchanged; fixtures 1529 -> 1564 (+47 new: J-18 sign length and cross-source-off split, CRADLING hold, J-20; -12 CRADLING execution fixtures removed).',
+  'validate.py: new fixture categories j18_sign_length, cradling_hold, j20; split fixtures evaluate the switch-specialised predicate; report adds reported_for_j.']}
 CHANGELOG=[
- {'version':'7D-FINAL-1.0.0','date_ist':'2026-11-13','pass':'PASS7D','status':'FINAL',
+ CHANGE_101,
+ {'version':'7D-FINAL-1.0.0','date_ist':'2026-11-13','pass':'PASS7D','status':'superseded by 7D-FINAL-1.0.1',
   'changes':['frozen_pass7d corpus (rules, precedence_pass7, conflicts_pass7/7d, page transcriptions) replaces frozen_pass7 for those files',
              '6 pair-support tag changes; 18 unresolved records stay non-deciding',
              'J-11..J-15 answers relayed by J; new judgment calls J-16..J-20 open for J',

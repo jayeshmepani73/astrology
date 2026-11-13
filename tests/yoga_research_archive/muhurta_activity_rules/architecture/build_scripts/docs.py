@@ -101,7 +101,7 @@ DISC7D=[
  'J-15: CHHATHI_SHASHTHI_PUJA-010 is a mediated quotation (Brahmakarmasamuccaya quoting the Samskararatnamala), -006 is the Brahmakarmasamuccaya procedure itself: different sources, so they are separate profiles and never combined. The same rule split the old simantonnayana::Jyotirnibandha profile (JN quoting Narada / quoting Kaladipika) and moved CONTRACTS-020 (VVS quoting Kasyapasamhita).',
  'The VVS 14.1 root names 27 lords (no Brahma for Abhijit); its Hindi gloss and MC 2.1 / BS 97.4-5 name 28 (PASS7D text_differences).',
  'The MC 2.1 typed e-text has the corrupt form "अहिर्बुÞय" (row 26); PASS7D quotes it as is; the row is decoded through BS/VVS.',
- 'The Vidyamadhaviya commentary says the dual sign\'s first "half" is sthira and the rest chara; 15° assumes a 30° sign (J-18). Its boundary point is NOT_STATED.',
+ 'The Vidyamadhaviya commentary says the dual sign\'s first "half" is sthira and the rest chara; 15° assumes a 30° sign (J-18). Its boundary point is NOT_STATED. (7D-FINAL-1.0.1: the 30-bhaga sign is stated in the Martandavallabha and pinned; §0.2f.)',
  'P7D-N02: GRIHA_PRAVESH_AFTER_TRAVEL-002 cites MC 11.80–82 while TRAVEL-019 cites 11.80–81; both state the same exception (J-19).',
  'PASS7D_REPORT says the tag file still carried the old values for the 6 changed records; pair_support_tags.json is now rebuilt from frozen_pass7d/rules.json (build_scripts/update_tags_pass7d.py) and must equal it.',
  'VIVAH-187/188 PASS7D wording is consistent with the existing P7-EDGE-001 model; no change.',
@@ -122,10 +122,53 @@ L+=['','### 0.2e PASS7D (J\'s answers relayed by J, 2026-11-13 17:49 IST; single
 'PASS7D items: 6 pair-tag changes applied (GRIHA_PRAVESH_AFTER_TRAVEL-002, GRIHA_PRAVESH_NEW-002-P3C01/02 → direct_activity; JATAKARMA-004-P3C01..03 unresolved → direct_activity); 18 records with PASS7D value `unresolved` stay non-deciding (verified: 18, all active); P7D-N02 overlap counted once (J-19); Vidyamadhaviya dual-sign split from the same-source commentary (W-VM-1.17-comm-p7d) with the boundary 15/1 exact and the boundary point NOT_STATED (J-18); P7D-C01..C03 kept verbatim as selectable variants (P7D-C03 is a reading variant of one NOT_FORMALIZED record, inert); CRADLING-001-P3C01 counts days from birth with origin NOT_STATED.','',
 'COMPLETE profiles by scenario (total; voting under that scenario\'s modern setting): '+'; '.join('%s: %d; %d'%(k,a,b) for k,(a,b) in ST.scen(_S7).items())+'.','',
 '#### PASS7D discrepancies (files followed)','']+['%d. %s'%(i+1,d) for i,d in enumerate(DISC7D)]+['',
-'#### New judgment calls for J (PASS7D)','']+['- **%s**: %s'%(k,M4B.JUDGMENT_CALLS[k]) for k in ('J-16','J-17','J-18','J-19','J-20')]
+'#### Judgment calls J-16..J-20 (opened in PASS7D; answered by J in 7D-FINAL-1.0.1, see §0.2f)','']+['- **%s**: %s'%(k,M4B.JUDGMENT_CALLS[k]) for k in ('J-16','J-17','J-18','J-19','J-20')]
+# ---- §0.2f 7D-FINAL-1.0.1 ----
+_SLB=_DEF['sign_length_basis'];_WJ=_DEF['witnesses']
+_DAYF={'birth.relative_day','custom.selected_relative_day','travel.days_since_previous_departure','travel.days_since_return_entry'}
+def _flds(n,acc):
+    if n is None:return acc
+    for k in ('field','left','right'):
+        if k in n:acc.add(n[k])
+    for k in ('if_on','if_off','arg'):
+        if k in n:_flds(n[k],acc)
+    for a in n.get('args',[]):_flds(a,acc)
+    return acc
+_dayrecs=sorted(i for i,r in REC.items() if r['model'] and (_flds(r['model']['predicate'],set())|_flds(r['model']['applicability'],set()))&_DAYF)
+_cr=REC['CRADLING-001-P3C01']
+L+=['','### 0.2f 7D-FINAL-1.0.1 (J\'s answers relayed by J, 2026-11-13 18:28 IST)','',
+'Patch to spec 7D-FINAL-1.0.0. The 1.0.0 architecture is backed up in `../architecture_7dfinal_1.0.0_backup_20261113/` (BACKUP_MANIFEST.json; frozen trees referenced by manifest hash, not copied). Independent primary verification = 0.','',
+'| # | J\'s answer (relayed by J) | Implementation in 1.0.1 |','|---|---|---|',
+'| J-16 | agreed; keep as implemented | unchanged |',
+'| J-17 | agreed; keep as implemented | unchanged |',
+'| J-19 | agreed; keep as implemented | unchanged |',
+'| J-18 | use a 30° sign only if a corpus text states it (e.g. rashi = 30 bhaga/amsha); search the frozen corpus; if found cite and pin by quote and hash, otherwise the boundary and everything depending on it stays NOT_STATED | FOUND (below). Sign length 30 pinned (definitions.json `sign_length_basis`); boundary 15 = 30/2 exact; the point 15 stays NOT_STATED. The sign length comes from other works than the Vidyamadhaviya, so the dual-half part sits behind include_cross_source_definitions (default ON; OFF → NOT_STATED for every dual-sign degree). |',
+'| J-20 | agreed: surgery tithis ALLOW; REQUIRE only if the text says "only"; check SURGERY_MEDICAL-001-P3C05 and -005 | no "only" word in either quote → ALLOW kept (below) |',
+'| CRADLING-001-P3C01 | hold at UNKNOWN, not executable with the caller\'s convention; executable only if a corpus text states the counting origin; list (do not change) the other day-count records | held: %s / %s; profile certificate %s; no corpus text states the origin (below) |'%(_cr['execution_state'],_cr['blocker_code'],PD[_cr['profile_id']]['certificate']),'',
+'#### J-18 search result: FOUND','',
+'Searched frozen_pass7/sources, frozen_pass7c/sources and frozen_pass7d/sources (Devanagari त्रिंशद्भाग/त्रिंशांश/त्रिंशत्/३० अंश/तीस अंश/राशिभाग/पंचदशभाग, IAST triṃśadbhāga/triṃśāṃśa/rāśi…triṃś, English "30 degrees"/"thirty degrees"). Statements found and pinned (quote sha256 = sha256 of the exact frozen span):','']
+for _w in _SLB['witnesses']:
+    _x=_WJ[_w];L.append('- **%s** — %s. File `%s`%s; quote `%s`; quote sha256 `%s`; file sha256 `%s`.'%(_w,_x['citation'],((_x.get('tree') or 'frozen_pass7')+'/sources/'+_x['file']),(' lines %s-%s'%(_x['line_start'],_x['line_end'])) if _x.get('line_start') else (' pdf page %s'%_x.get('pdf_page')),_x['quote_span'].replace('\n',' / ').replace('`',"'"),_x['quote_sha256'],_x['file_sha256']))
+L+=['','Reading: '+_SLB['statement']+'. '+_SLB['reading_status']+'. Not used: '+'; '.join(_SLB['not_used'])+'.','',
+'#### J-20 check: no "only" word','',
+'- SURGERY_MEDICAL-001-P3C05 (Kalaprakasika tr. Iyer p.162, English): "%s" — no "only"/"solely"/"exclusively"; no Sanskrit/Hindi text in the record, so no एव/केवल/ही/मात्र.'%REC['SURGERY_MEDICAL-001-P3C05']['raw']['quote'],
+'- SURGERY_MEDICAL-005 (Raman, Muhurtha 1948 p.167, English): "%s" — no "only"/"solely"/"exclusively"; no एव/केवल/ही/मात्र.'%REC['SURGERY_MEDICAL-005']['raw']['quote'],
+'- Both stay ALLOW tithi.ordinal ∈ {4, 9, 14} (validate.py fixtures category `j20`).','',
+'#### CRADLING-001-P3C01 search result: origin not stated','',
+'- MC 5.15 (typed e-text): "दन्तार्कभूपधृतिदिङ्मितवासरे … दोलाधिरूढिः" — day numbers only.',
+'- Piyushadhara on MC 5.15: "दन्ता द्वात्रिंशत्, अर्काः द्वादश, भूपाः षोडश, धृतयोऽष्टादश, दिशो दश, एतन्मितदिवसेषु" — no origin; it quotes the Prayogaparijata (Guru) "दोलारोहस्तु कर्तव्यो दशमे द्वादशेऽपि वा । षोडशे दिवसे वापि …" — no origin.',
+'- Dharmasindhu (transliteral.org page z130710000356, frozen): same Sanskrit line, no origin; only its Marathi translation adds "जन्मदिवसापासून" (modern, never defines). Dharmasindhu 1907 (frozen_pass7d) "आंदोलाशयने पुंसो द्वादशो दिवसः शुभः" — no origin.',
+'- Kalaprakashika (Iyer tr.): "the 10th, 12th, 16th or the 32nd day after its birth" — another work, an English translation; it names the event but not whether the birth day is day 0 or day 1.',
+'- Result: no corpus text states the counting origin for MC 5.15 → the record stays held (NON_EXECUTABLE, DAY_COUNT_ORIGIN_NOT_STATED; the hand model is kept in formalization_trace.held_model, never executed).','',
+'#### Other day-count records using the caller\'s convention (listed for J; not changed)','',
+'Records whose model reads birth.relative_day, custom.selected_relative_day, travel.days_since_previous_departure or travel.days_since_return_entry. None declares a counting origin; all count with the caller\'s convention, as CRADLING did in 1.0.0.','',
+'| record | profile | state | fields | predicate |','|---|---|---|---|---|']
+for _i in _dayrecs:
+    _r=REC[_i];L.append('| %s | %s | %s | %s | %s |'%(_i,_r['profile_id'],_r['execution_state'],', '.join(sorted((_flds(_r['model']['predicate'],set())|_flds(_r['model']['applicability'],set()))&_DAYF)),rp(_r['model']['predicate']).replace('|','/')))
+L+=['','Month/year counts (pregnancy.month_ordinal, wife.pregnancy_months_elapsed, travel.months_since_previous_departure, travel.years_since_previous_departure) are also caller-declared (§0.3) and unchanged.']
 L+=['','### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)','',
 '- Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.',
-'- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts.',
+'- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts. 7D-FINAL-1.0.1: CRADLING-001-P3C01 is held at UNKNOWN until a corpus text states its origin; the other day-count records are listed in §0.2f and unchanged.',
 '- Natal-star, circumstance and performer facts are caller-declared booleans/enums.',
 '- Class terms (rikta, dhruva, kshipra, parva, movable/fixed/male lagna…) are executable only through `definitions.json` (§0.2d): same text first, else tagged cross_source classical definition, conflicts as variants; benefics, puṇya and other undefined terms stay NOT_STATED; "Purvas"/"Uttaras" read literally as the three nakshatras each.','',
 '## 1. Numbered justified priorities','',

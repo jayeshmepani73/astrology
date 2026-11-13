@@ -1,17 +1,35 @@
 {
  "kind": "evaluation_spec",
  "version": "4.0.0",
- "spec_version": "7D-FINAL-1.0.0",
+ "spec_version": "7D-FINAL-1.0.1",
  "status": "FINAL",
  "pass": "7D",
  "independent_primary_verification": 0,
  "verification_note": "independent primary verification = 0: citations, quotes and statuses are source-claimed by the research passes and re-read from the frozen copies; no primary source was independently verified in this run.",
  "changelog": [
   {
+   "version": "7D-FINAL-1.0.1",
+   "date_ist": "2026-11-13",
+   "pass": "PASS7D patch (J answers relayed by J, 18:28 IST)",
+   "status": "FINAL",
+   "changes": [
+    "Spec version 7D-FINAL-1.0.0 -> 7D-FINAL-1.0.1; 1.0.0 backed up in ../architecture_7dfinal_1.0.0_backup_20261113/ (frozen trees referenced by hash). J answers recorded in SPEC.md §0.2f as relayed by J.",
+    "J-16, J-17, J-19: agreed by J (relayed by J); kept as implemented; no data change.",
+    "J-18: corpus search FOUND a 30-bhaga sign: Martandavallabha (Narayana, commentary on Muhurta Martanda) \"राशिभागास्त्रिंशत् ३०\" in three frozen OCR copies, hora = first/other 15 bhagas, and Vriddha-Vasishtha Samhita shadvarga v.95 \"त्रंशदभागं लग्नमितं\"; 5 witnesses added and sha256-pinned (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); definitions.json gains sign_length_basis.",
+    "J-18: DEF-SIGN-STHIRA_SIGN-VM-SPLIT and DEF-SIGN-CHARA_SIGN-VM-SPLIT: split.sign_length 30/1 with its basis; boundary 15/1 = 30/2 (unchanged value); the dual-half part (CMP on lagna.degree_in_sign) now sits behind SWITCH include_cross_source_definitions (OFF -> NOT_STATED for every dual-sign degree); boundary point 15 stays NOT_STATED. Models of GRIHA_PRAVESH_NEW-077, HARVEST-001-P3C02, GRAIN_STORAGE-002-P3C03, SIMANTONNAYANA-086 re-derived (still PARTIAL under every switch key).",
+    "J-18: input field lagna.degree_in_sign: note now cites the pinned 30-bhaga basis; type, minimum 0 and exclusive_maximum 30 unchanged.",
+    "J-20: agreed by J (relayed by J): surgery tithis stay ALLOW tithi.ordinal in {4,9,14}; no \"only\" word (only/solely/exclusively/एव/केवल/ही/मात्र) in SURGERY_MEDICAL-001-P3C05 or -005; no data change.",
+    "CRADLING-001-P3C01: held at UNKNOWN as instructed by J (relayed by J): EXECUTABLE -> NON_EXECUTABLE, blocker DAY_COUNT_ORIGIN_NOT_STATED; no corpus text states the day-count origin; the hand model is kept in formalization_trace.held_model and never executed. Profile cradling::Muhurta Chintamani PARTIAL -> UNRESOLVED (all 16 switch keys).",
+    "Other day-count records using the caller convention listed for J (SPEC §0.2f; validation_report.json reported_for_j), not changed: 14 CHHATHI_SHASHTHI_PUJA records, TRAVEL-093, TRAVEL-094.",
+    "Counts 1.0.0 -> 1.0.1: deciding EXECUTABLE 281 -> 280, NON_EXECUTABLE 116 -> 117; certificates PARTIAL 98 -> 97, UNRESOLVED 209 -> 210; COMPLETE 40 (default 35) unchanged in every switch scenario; records 1886, profiles 441, edges 52 (16 executable), variant groups 92, checks 105 unchanged; fixtures 1529 -> 1564 (+47 new: J-18 sign length and cross-source-off split, CRADLING hold, J-20; -12 CRADLING execution fixtures removed).",
+    "validate.py: new fixture categories j18_sign_length, cradling_hold, j20; split fixtures evaluate the switch-specialised predicate; report adds reported_for_j."
+   ]
+  },
+  {
    "version": "7D-FINAL-1.0.0",
    "date_ist": "2026-11-13",
    "pass": "PASS7D",
-   "status": "FINAL",
+   "status": "superseded by 7D-FINAL-1.0.1",
    "changes": [
     "frozen_pass7d corpus (rules, precedence_pass7, conflicts_pass7/7d, page transcriptions) replaces frozen_pass7 for those files",
     "6 pair-support tag changes; 18 unresolved records stay non-deciding",
@@ -197,7 +215,7 @@
    "minimum": 0,
    "exclusive_maximum": 30,
    "unit": "degree of arc within the lagna sign (exact rational, 0 <= d < 30)",
-   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it; boundary 15 = NOT_STATED (J-18). 30-degree sign assumed."
+   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it, behind include_cross_source_definitions; boundary 15 = 30/2 exact, the point 15 itself NOT_STATED (J-18). 7D-FINAL-1.0.1: sign length 30 bhagas stated in the corpus (Martandavallabha \"राशिभागास्त्रिंशत् ३०\", definitions.json sign_length_basis, sha256-pinned)."
   },
   "lagna.sign": {
    "type": "string",
@@ -801,61 +819,92 @@
       ]
      },
      {
-      "op": "ALL",
-      "args": [
-       {
-        "op": "MEMBER",
-        "field": "lagna.sign",
-        "values": [
-         "Gemini",
-         "Virgo",
-         "Sagittarius",
-         "Pisces"
-        ]
-       },
-       {
-        "op": "CMP",
-        "field": "lagna.degree_in_sign",
-        "rel": "GT",
-        "value": {
-         "numerator": "15",
-         "denominator": "1"
+      "op": "SWITCH",
+      "flag": "include_cross_source_definitions",
+      "if_on": {
+       "op": "ANY",
+       "args": [
+        {
+         "op": "ALL",
+         "args": [
+          {
+           "op": "MEMBER",
+           "field": "lagna.sign",
+           "values": [
+            "Gemini",
+            "Virgo",
+            "Sagittarius",
+            "Pisces"
+           ]
+          },
+          {
+           "op": "CMP",
+           "field": "lagna.degree_in_sign",
+           "rel": "GT",
+           "value": {
+            "numerator": "15",
+            "denominator": "1"
+           }
+          }
+         ]
+        },
+        {
+         "op": "ALL",
+         "args": [
+          {
+           "op": "MEMBER",
+           "field": "lagna.sign",
+           "values": [
+            "Gemini",
+            "Virgo",
+            "Sagittarius",
+            "Pisces"
+           ]
+          },
+          {
+           "op": "CMP",
+           "field": "lagna.degree_in_sign",
+           "rel": "EQ",
+           "value": {
+            "numerator": "15",
+            "denominator": "1"
+           }
+          },
+          {
+           "op": "NOT_STATED",
+           "term": "dual-sign half boundary",
+           "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-CHARA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+          }
+         ]
         }
-       }
-      ]
-     },
-     {
-      "op": "ALL",
-      "args": [
-       {
-        "op": "MEMBER",
-        "field": "lagna.sign",
-        "values": [
-         "Gemini",
-         "Virgo",
-         "Sagittarius",
-         "Pisces"
-        ]
-       },
-       {
-        "op": "CMP",
-        "field": "lagna.degree_in_sign",
-        "rel": "EQ",
-        "value": {
-         "numerator": "15",
-         "denominator": "1"
+       ]
+      },
+      "if_off": {
+       "op": "ALL",
+       "args": [
+        {
+         "op": "MEMBER",
+         "field": "lagna.sign",
+         "values": [
+          "Gemini",
+          "Virgo",
+          "Sagittarius",
+          "Pisces"
+         ]
+        },
+        {
+         "op": "NOT_STATED",
+         "term": "dual-sign half",
+         "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-CHARA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
         }
-       },
-       {
-        "op": "NOT_STATED",
-        "term": "dual-sign half boundary",
-        "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-CHARA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-       }
-      ]
+       ]
+      }
      }
     ]
    },
-   "switches": [],
+   "switches": [
+    "include_cross_source_definitions"
+   ],
    "tokens": [],
    "split": {
     "dual_signs": [
@@ -870,7 +919,20 @@
      "denominator": "1"
     },
     "boundary_point": "NOT_STATED",
-    "quote": "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
+    "quote": "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।",
+    "sign_length": {
+     "numerator": "30",
+     "denominator": "1"
+    },
+    "sign_length_basis": [
+     "W-MM-comm-rashi30",
+     "W-MM-comm-rashi30-kh1904",
+     "W-MM-comm-rashi30-ia2021",
+     "W-MM-comm-hora15-ia2021",
+     "W-VVS-6.95"
+    ],
+    "sign_length_scope": "cross_source",
+    "sign_length_switch": "include_cross_source_definitions"
    },
    "citation": "Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription",
    "file": "frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt",
@@ -969,61 +1031,92 @@
       ]
      },
      {
-      "op": "ALL",
-      "args": [
-       {
-        "op": "MEMBER",
-        "field": "lagna.sign",
-        "values": [
-         "Gemini",
-         "Virgo",
-         "Sagittarius",
-         "Pisces"
-        ]
-       },
-       {
-        "op": "CMP",
-        "field": "lagna.degree_in_sign",
-        "rel": "LT",
-        "value": {
-         "numerator": "15",
-         "denominator": "1"
+      "op": "SWITCH",
+      "flag": "include_cross_source_definitions",
+      "if_on": {
+       "op": "ANY",
+       "args": [
+        {
+         "op": "ALL",
+         "args": [
+          {
+           "op": "MEMBER",
+           "field": "lagna.sign",
+           "values": [
+            "Gemini",
+            "Virgo",
+            "Sagittarius",
+            "Pisces"
+           ]
+          },
+          {
+           "op": "CMP",
+           "field": "lagna.degree_in_sign",
+           "rel": "LT",
+           "value": {
+            "numerator": "15",
+            "denominator": "1"
+           }
+          }
+         ]
+        },
+        {
+         "op": "ALL",
+         "args": [
+          {
+           "op": "MEMBER",
+           "field": "lagna.sign",
+           "values": [
+            "Gemini",
+            "Virgo",
+            "Sagittarius",
+            "Pisces"
+           ]
+          },
+          {
+           "op": "CMP",
+           "field": "lagna.degree_in_sign",
+           "rel": "EQ",
+           "value": {
+            "numerator": "15",
+            "denominator": "1"
+           }
+          },
+          {
+           "op": "NOT_STATED",
+           "term": "dual-sign half boundary",
+           "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+          }
+         ]
         }
-       }
-      ]
-     },
-     {
-      "op": "ALL",
-      "args": [
-       {
-        "op": "MEMBER",
-        "field": "lagna.sign",
-        "values": [
-         "Gemini",
-         "Virgo",
-         "Sagittarius",
-         "Pisces"
-        ]
-       },
-       {
-        "op": "CMP",
-        "field": "lagna.degree_in_sign",
-        "rel": "EQ",
-        "value": {
-         "numerator": "15",
-         "denominator": "1"
+       ]
+      },
+      "if_off": {
+       "op": "ALL",
+       "args": [
+        {
+         "op": "MEMBER",
+         "field": "lagna.sign",
+         "values": [
+          "Gemini",
+          "Virgo",
+          "Sagittarius",
+          "Pisces"
+         ]
+        },
+        {
+         "op": "NOT_STATED",
+         "term": "dual-sign half",
+         "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
         }
-       },
-       {
-        "op": "NOT_STATED",
-        "term": "dual-sign half boundary",
-        "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-       }
-      ]
+       ]
+      }
      }
     ]
    },
-   "switches": [],
+   "switches": [
+    "include_cross_source_definitions"
+   ],
    "tokens": [],
    "split": {
     "dual_signs": [
@@ -1038,7 +1131,20 @@
      "denominator": "1"
     },
     "boundary_point": "NOT_STATED",
-    "quote": "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।"
+    "quote": "तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।",
+    "sign_length": {
+     "numerator": "30",
+     "denominator": "1"
+    },
+    "sign_length_basis": [
+     "W-MM-comm-rashi30",
+     "W-MM-comm-rashi30-kh1904",
+     "W-MM-comm-rashi30-ia2021",
+     "W-MM-comm-hora15-ia2021",
+     "W-VVS-6.95"
+    ],
+    "sign_length_scope": "cross_source",
+    "sign_length_switch": "include_cross_source_definitions"
    },
    "citation": "Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription",
    "file": "frozen_pass7d/sources/pass7d/transcriptions_pass7d.txt",
@@ -19429,57 +19535,86 @@
             ]
            },
            {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "GT",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+            "op": "SWITCH",
+            "flag": "include_cross_source_definitions",
+            "if_on": {
+             "op": "ANY",
+             "args": [
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "GT",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                }
+               ]
+              },
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "EQ",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                },
+                {
+                 "op": "NOT_STATED",
+                 "term": "dual-sign half boundary",
+                 "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-CHARA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+                }
+               ]
               }
-             }
-            ]
-           },
-           {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "EQ",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+             ]
+            },
+            "if_off": {
+             "op": "ALL",
+             "args": [
+              {
+               "op": "MEMBER",
+               "field": "lagna.sign",
+               "values": [
+                "Gemini",
+                "Virgo",
+                "Sagittarius",
+                "Pisces"
+               ]
+              },
+              {
+               "op": "NOT_STATED",
+               "term": "dual-sign half",
+               "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-CHARA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
               }
-             },
-             {
-              "op": "NOT_STATED",
-              "term": "dual-sign half boundary",
-              "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-CHARA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-             }
-            ]
+             ]
+            }
            }
           ]
          },
@@ -33828,57 +33963,86 @@
             ]
            },
            {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "LT",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+            "op": "SWITCH",
+            "flag": "include_cross_source_definitions",
+            "if_on": {
+             "op": "ANY",
+             "args": [
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "LT",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                }
+               ]
+              },
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "EQ",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                },
+                {
+                 "op": "NOT_STATED",
+                 "term": "dual-sign half boundary",
+                 "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+                }
+               ]
               }
-             }
-            ]
-           },
-           {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "EQ",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+             ]
+            },
+            "if_off": {
+             "op": "ALL",
+             "args": [
+              {
+               "op": "MEMBER",
+               "field": "lagna.sign",
+               "values": [
+                "Gemini",
+                "Virgo",
+                "Sagittarius",
+                "Pisces"
+               ]
+              },
+              {
+               "op": "NOT_STATED",
+               "term": "dual-sign half",
+               "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
               }
-             },
-             {
-              "op": "NOT_STATED",
-              "term": "dual-sign half boundary",
-              "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-             }
-            ]
+             ]
+            }
            }
           ]
          },
@@ -102337,57 +102501,86 @@
             ]
            },
            {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "LT",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+            "op": "SWITCH",
+            "flag": "include_cross_source_definitions",
+            "if_on": {
+             "op": "ANY",
+             "args": [
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "LT",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                }
+               ]
+              },
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "EQ",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                },
+                {
+                 "op": "NOT_STATED",
+                 "term": "dual-sign half boundary",
+                 "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+                }
+               ]
               }
-             }
-            ]
-           },
-           {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "EQ",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+             ]
+            },
+            "if_off": {
+             "op": "ALL",
+             "args": [
+              {
+               "op": "MEMBER",
+               "field": "lagna.sign",
+               "values": [
+                "Gemini",
+                "Virgo",
+                "Sagittarius",
+                "Pisces"
+               ]
+              },
+              {
+               "op": "NOT_STATED",
+               "term": "dual-sign half",
+               "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
               }
-             },
-             {
-              "op": "NOT_STATED",
-              "term": "dual-sign half boundary",
-              "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-             }
-            ]
+             ]
+            }
            }
           ]
          },
@@ -110092,9 +110285,7 @@
    "activity_id": "cradling",
    "priority": false,
    "griha_pravesh_subtype": null,
-   "required_inputs_executable": [
-    "birth.relative_day"
-   ],
+   "required_inputs_executable": [],
    "always_required": [
     "scope.stage"
    ],
@@ -110153,24 +110344,24 @@
      "work_key": "Muhurta Chintamani",
      "edition_family": "single",
      "layer": "root",
-     "certificate": "PARTIAL",
+     "certificate": "UNRESOLVED",
      "certificate_by_switch": {
-      "1111": "PARTIAL",
-      "1110": "PARTIAL",
-      "1101": "PARTIAL",
-      "1100": "PARTIAL",
-      "1011": "PARTIAL",
-      "1010": "PARTIAL",
-      "1001": "PARTIAL",
-      "1000": "PARTIAL",
-      "0111": "PARTIAL",
-      "0110": "PARTIAL",
-      "0101": "PARTIAL",
-      "0100": "PARTIAL",
-      "0011": "PARTIAL",
-      "0010": "PARTIAL",
-      "0001": "PARTIAL",
-      "0000": "PARTIAL"
+      "1111": "UNRESOLVED",
+      "1110": "UNRESOLVED",
+      "1101": "UNRESOLVED",
+      "1100": "UNRESOLVED",
+      "1011": "UNRESOLVED",
+      "1010": "UNRESOLVED",
+      "1001": "UNRESOLVED",
+      "1000": "UNRESOLVED",
+      "0111": "UNRESOLVED",
+      "0110": "UNRESOLVED",
+      "0101": "UNRESOLVED",
+      "0100": "UNRESOLVED",
+      "0011": "UNRESOLVED",
+      "0010": "UNRESOLVED",
+      "0001": "UNRESOLVED",
+      "0000": "UNRESOLVED"
      },
      "source_classes": [
       "jyotisha"
@@ -110178,63 +110369,22 @@
      "modern_or_documentary": false,
      "mediated_quotation": false,
      "stages": [],
-     "inputs": [
-      {
-       "field": "birth.relative_day",
-       "type": "integer",
-       "minimum": 1,
-       "unit": "count / ordinal (see field name)"
-      }
-     ],
+     "inputs": [],
      "ordered_checks": [
       {
-       "priority": 8,
+       "priority": null,
        "record_id": "CRADLING-001-P3C01",
-       "executable": true,
-       "state": "EXECUTABLE",
-       "effect": "ALLOW",
-       "verdict": {
-        "TRUE": "ALLOWED (ALLOW_MATCHED)",
-        "FALSE": "no verdict from this check (ALLOW_NOT_MATCHED; never FORBIDDEN)",
-        "UNKNOWN": "UNKNOWN (MISSING_FACT)"
-       },
-       "grade": null,
-       "applicability": null,
-       "predicate": {
-        "op": "MEMBER",
-        "field": "birth.relative_day",
-        "values": [
-         32,
-         12,
-         16,
-         18,
-         10
-        ]
-       },
-       "alternatives": null,
-       "endpoints": "CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS",
-       "limitations": [
-        "day_count: event=birth, origin_convention=NOT_STATED (text gives none)"
-       ],
-       "day_count": {
-        "event": "birth",
-        "origin_convention": "NOT_STATED",
-        "basis": "MC 5.15 \"दन्तार्कभूपधृतिदिङ्मितवासरे\" counts days but states no origin (whether the birth day is day 0 or day 1); caller declares birth.relative_day under its own convention (SPEC 0.3)"
-       },
-       "inputs": [
-        "birth.relative_day"
-       ],
-       "definitions_used": [],
+       "executable": false,
+       "state": "NON_EXECUTABLE",
+       "verdict": "BLOCKED: condition stated but not computable -> profile not certified (UNKNOWN.PROFILE_NOT_CERTIFIED unless an executable FORBID fires)",
+       "blocker_code": "DAY_COUNT_ORIGIN_NOT_STATED",
+       "blocker_detail": "J (relayed by J, 7D-FINAL-1.0.1): hold at UNKNOWN; MC 5.15 counts days (\"दन्तार्कभूपधृतिदिङ्मितवासरे\") but no corpus text states the counting origin (whether the birth day is day 0 or day 1), so the record is not executed with the caller's convention. Becomes executable only if a corpus text states the origin.",
        "citation": "MC 5.14–15",
        "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
        "quote_kind": "VQ",
-       "source_status_claim": "P",
-       "independently_primary_verified": false,
        "interpretation_verbatim": "MC 5.15 \"दन्तार्कभूपधृतिदिङ्मितवासरे\": cradle-mounting (दोलाधिरूढि) on day 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति) or 10 (दिक्) — day alternatives. Same set as Muhurta Ganapati 14.52 (CRADLING-002: 18/12/16/10/32); the earlier claim that the two differ is withdrawn.",
        "factor": "event_relative_day",
        "variant_group_ids": [],
-       "blocker_code": null,
-       "blocker_detail": null,
        "switch_sensitive_flags": [],
        "state_by_switch": null,
        "pair_support_evidence_tier": null,
@@ -110341,6 +110491,14 @@
      "non_resolving_record_ids": [],
      "blockers": [
       {
+       "record_id": "CRADLING-001-P3C01",
+       "execution_state": "NON_EXECUTABLE",
+       "code": "DAY_COUNT_ORIGIN_NOT_STATED",
+       "detail": "J (relayed by J, 7D-FINAL-1.0.1): hold at UNKNOWN; MC 5.15 counts days (\"दन्तार्कभूपधृतिदिङ्मितवासरे\") but no corpus text states the counting origin (whether the birth day is day 0 or day 1), so the record is not executed with the caller's convention. Becomes executable only if a corpus text states the origin.",
+       "citation": "MC 5.14–15",
+       "factor": "event_relative_day"
+      },
+      {
        "record_id": "CRADLING-001-P3C02",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
@@ -110357,7 +110515,7 @@
        "factor": "scope"
       }
      ],
-     "profile_verdict": "evaluated; only FORBIDDEN from an executable prohibition is returned, everything else UNKNOWN.PROFILE_NOT_CERTIFIED"
+     "profile_verdict": "as PARTIAL; no executable gating check"
     },
     {
      "profile_id": "cradling::Muhurta Ganapati::1910_claimed_typed::root",
@@ -113793,57 +113951,86 @@
             ]
            },
            {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "LT",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+            "op": "SWITCH",
+            "flag": "include_cross_source_definitions",
+            "if_on": {
+             "op": "ANY",
+             "args": [
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "LT",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                }
+               ]
+              },
+              {
+               "op": "ALL",
+               "args": [
+                {
+                 "op": "MEMBER",
+                 "field": "lagna.sign",
+                 "values": [
+                  "Gemini",
+                  "Virgo",
+                  "Sagittarius",
+                  "Pisces"
+                 ]
+                },
+                {
+                 "op": "CMP",
+                 "field": "lagna.degree_in_sign",
+                 "rel": "EQ",
+                 "value": {
+                  "numerator": "15",
+                  "denominator": "1"
+                 }
+                },
+                {
+                 "op": "NOT_STATED",
+                 "term": "dual-sign half boundary",
+                 "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
+                }
+               ]
               }
-             }
-            ]
-           },
-           {
-            "op": "ALL",
-            "args": [
-             {
-              "op": "MEMBER",
-              "field": "lagna.sign",
-              "values": [
-               "Gemini",
-               "Virgo",
-               "Sagittarius",
-               "Pisces"
-              ]
-             },
-             {
-              "op": "CMP",
-              "field": "lagna.degree_in_sign",
-              "rel": "EQ",
-              "value": {
-               "numerator": "15",
-               "denominator": "1"
+             ]
+            },
+            "if_off": {
+             "op": "ALL",
+             "args": [
+              {
+               "op": "MEMBER",
+               "field": "lagna.sign",
+               "values": [
+                "Gemini",
+                "Virgo",
+                "Sagittarius",
+                "Pisces"
+               ]
+              },
+              {
+               "op": "NOT_STATED",
+               "term": "dual-sign half",
+               "reason": "SIGN_LENGTH_CROSS_SOURCE_SWITCHED_OFF:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: the 30-bhaga sign length is stated only in other works (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); include_cross_source_definitions=false"
               }
-             },
-             {
-              "op": "NOT_STATED",
-              "term": "dual-sign half boundary",
-              "reason": "BOUNDARY_POINT_NOT_STATED:DEF-SIGN-STHIRA_SIGN-VM-SPLIT: whether degree 15 of a dual sign belongs to the first or the second half is not stated"
-             }
-            ]
+             ]
+            }
            }
           ]
          },

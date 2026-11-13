@@ -26,7 +26,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | cattle_trade | 7 | 0 | 0 | 7 | 5 | 0 | 0 | 5 | 0 |
 | coin_minting | 6 | 0 | 1 | 5 | 2 | 0 | 0 | 2 | 0 |
 | contracts | 11 | 3 | 0 | 8 | 9 | 0 | 1 | 3 | 2 |
-| cradling | 5 | 1 | 0 | 4 | 2 | 0 | 1 | 1 | 0 |
+| cradling | 5 | 0 | 0 | 5 | 2 | 0 | 0 | 2 | 0 |
 | debt_repayment | 7 | 0 | 0 | 7 | 4 | 0 | 0 | 4 | 0 |
 | diksha | 14 | 1 | 0 | 13 | 2 | 0 | 1 | 1 | 0 |
 | dviragamana | 12 | 2 | 1 | 9 | 3 | 0 | 2 | 1 | 0 |
@@ -68,7 +68,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | vidyarambha | 13 | 2 | 1 | 10 | 6 | 0 | 2 | 3 | 1 |
 | well_digging | 14 | 3 | 0 | 11 | 5 | 0 | 1 | 4 | 0 |
 | yajna_havan | 11 | 0 | 0 | 11 | 7 | 0 | 0 | 4 | 3 |
-| **total** | 1368 | 281 | 33 | 1054 | 441 | 40 | 98 | 209 | 89 |
+| **total** | 1368 | 280 | 33 | 1055 | 441 | 40 | 97 | 210 | 89 |
 
 ## sagai_vagdana
 

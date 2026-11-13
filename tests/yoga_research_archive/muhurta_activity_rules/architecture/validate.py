@@ -518,6 +518,7 @@ EXPECT = {('FORBID', True): 'FORBID_MATCHED', ('FORBID', False): 'FORBID_NOT_TRI
           ('ALLOW', True): 'ALLOW_MATCHED', ('ALLOW', False): 'ALLOW_NOT_MATCHED', ('RECOMMEND', True): 'ALLOW_MATCHED', ('RECOMMEND', False): 'ALLOW_NOT_MATCHED',
           ('QUALIFIED', True): 'QUALIFIED_MATCHED', ('QUALIFIED', False): 'QUALIFIED_NOT_MATCHED', ('CANCEL_GUARD', True): 'GUARD_TRUE', ('CANCEL_GUARD', False): 'GUARD_FALSE'}
 FIXTURES = []
+REPORT_EXTRA = {}  # 7D-FINAL-1.0.1: lists reported for J (e.g. day-count records using the caller's convention)
 def fx(name, category, got, expect_status, expect_reason=None):
     st = got.get('status', got.get('outcome'))
     ok = st == expect_status and (expect_reason is None or got.get('reason') == expect_reason)
@@ -1009,8 +1010,24 @@ def pass7d_checks():
                                       ('Gemini', X(15), None, None), ('Gemini', X(30, 2), None, None), ('Gemini', X(15001, 1000), False, True), ('Pisces', X(0), True, False), ('Pisces', X(29999, 1000), False, True), ('Virgo', None, None, None)]:
         f = {'lagna.sign': sign}
         if deg is not None: f['lagna.degree_in_sign'] = deg
-        fx('split sthira %s %s -> %s' % (sign, deg, want_s), 'endpoint_barely_pass' if want_s else ('endpoint_barely_fail' if want_s is False else 'missing'), {'status': ev(sp['predicate'], f)}, want_s)
-        fx('split chara %s %s -> %s' % (sign, deg, want_c), 'endpoint_barely_pass' if want_c else ('endpoint_barely_fail' if want_c is False else 'missing'), {'status': ev(cp['predicate'], f)}, want_c)
+        fx('split sthira %s %s -> %s' % (sign, deg, want_s), 'endpoint_barely_pass' if want_s else ('endpoint_barely_fail' if want_s is False else 'missing'), {'status': ev(DPk('DEF-SIGN-STHIRA_SIGN-VM-SPLIT', '1111'), f)}, want_s)
+        fx('split chara %s %s -> %s' % (sign, deg, want_c), 'endpoint_barely_pass' if want_c else ('endpoint_barely_fail' if want_c is False else 'missing'), {'status': ev(DPk('DEF-SIGN-CHARA_SIGN-VM-SPLIT', '1111'), f)}, want_c)
+    # ---- 7D-FINAL-1.0.1 J-18 (relayed by J): the 30-bhaga sign is stated in the corpus (Martandavallabha), pinned by quote and hash; cross-source -> behind include_cross_source_definitions
+    SLB = DEFJ['sign_length_basis']; WJ = DEFJ['witnesses']
+    fx('J-18: sign length basis witnesses re-read from the frozen files and hash-pinned', 'j18_sign_length', {'status': [(w, verify_witness(WJ[w]), SLB['pins'][w]['quote_sha256'] == WJ[w]['quote_sha256'] == hashlib.sha256(WJ[w]['quote_span'].encode()).hexdigest()) for w in SLB['witnesses']]}, [(w, None, True) for w in SLB['witnesses']])
+    fx('J-18: three Martandavallabha copies state राशिभाग… ३० (rashi = 30 bhagas)', 'j18_sign_length', {'status': [('राशिभाग' in WJ[w]['quote_span'] and '३०' in WJ[w]['quote_span']) for w in ('W-MM-comm-rashi30', 'W-MM-comm-rashi30-kh1904', 'W-MM-comm-rashi30-ia2021')]}, [True, True, True])
+    fx('J-18: hora = first / other 15 bhagas (Martandavallabha) and VVS v.95 lagna = 30 bhagas', 'j18_sign_length', {'status': ('प्रथमपंचदशभागेषु' in WJ['W-MM-comm-hora15-ia2021']['quote_span'] and 'अपरपंचदश' in WJ['W-MM-comm-hora15-ia2021']['quote_span'], 'लग्नमितं' in WJ['W-VVS-6.95']['quote_span'] and 'होराख्या' in WJ['W-VVS-6.95']['quote_span'])}, (True, True))
+    fx('J-18: no modern/translator source in the basis', 'j18_sign_length', {'status': sorted({WJ[w]['work'] for w in SLB['witnesses']})}, ['Muhurta Martanda (Narayana)', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)'])
+    half = Fraction(int(SLB['sign_length']['numerator']), int(SLB['sign_length']['denominator'])) / 2
+    fx('J-18: boundary = stated sign length / 2 = 15/1 exact', 'j18_sign_length', {'status': (to_exact(sp['split']['boundary']) == half, to_exact(sp['split']['boundary']) == Fraction(15), sp['split']['sign_length'], sp['split']['sign_length_basis'] == SLB['witnesses'])}, (True, True, {'numerator': '30', 'denominator': '1'}, True))
+    fx('J-18: lagna.degree_in_sign exclusive_maximum = stated sign length 30', 'j18_sign_length', {'status': FIELDS['lagna.degree_in_sign'].get('exclusive_maximum')}, int(SLB['sign_length']['numerator']))
+    fx('J-18: split definitions switch on include_cross_source_definitions', 'j18_sign_length', {'status': (D['DEF-SIGN-STHIRA_SIGN-VM-SPLIT']['switches'], D['DEF-SIGN-CHARA_SIGN-VM-SPLIT']['switches'])}, (['include_cross_source_definitions'], ['include_cross_source_definitions']))
+    for sign, deg, want_s, want_c in [('Taurus', None, True, False), ('Aries', None, False, True), ('Gemini', X(14), None, None), ('Gemini', X(16), None, None), ('Pisces', X(0), None, None), ('Virgo', None, None, None)]:
+        f = {'lagna.sign': sign}
+        if deg is not None: f['lagna.degree_in_sign'] = deg
+        fx('J-18 cross-source off (1011): split sthira %s %s -> %s' % (sign, deg, want_s), 'j18_sign_length', {'status': ev(DPk('DEF-SIGN-STHIRA_SIGN-VM-SPLIT', '1011'), f)}, want_s)
+        fx('J-18 cross-source off (1011): split chara %s %s -> %s' % (sign, deg, want_c), 'j18_sign_length', {'status': ev(DPk('DEF-SIGN-CHARA_SIGN-VM-SPLIT', '1011'), f)}, want_c)
+    fx('J-18: the 4 split records stay PARTIAL under every switch key', 'j18_sign_length', {'status': sorted({rec_role_state(i, flags_of(k))[1] for i in ('GRIHA_PRAVESH_NEW-077', 'HARVEST-001-P3C02', 'GRAIN_STORAGE-002-P3C03', 'SIMANTONNAYANA-086') for k in all_keys()})}, ['PARTIAL'])
     for bad_v, cat in [(30, 'endpoint'), (X(30), 'endpoint'), (-1, 'negative'), (X(-1, 2), 'negative'), (X(15, 0), 'zero'), (15.0, 'malformed'), ('15', 'malformed')]:
         fx('split: lagna.degree_in_sign %r invalid' % (bad_v,), cat, {'status': bool(validate_facts({'lagna.degree_in_sign': bad_v}))}, True)
     fx('split: lagna.degree_in_sign 0 valid (closed lower end)', 'zero', {'status': validate_facts({'lagna.degree_in_sign': 0})}, [])
@@ -1066,11 +1083,33 @@ def pass7d_checks():
     tp = REC['TRAVEL-019']['profile_id']; ro = evaluate_combination(PROFILES[tp], {}, CONFIG, set(), {}, None)['rule_outcomes']
     fx('overlap: profile evaluation counts the exception once (TRAVEL-019 evaluated, GP_AFTER_TRAVEL-002 not)', 'pass7d_overlap', {'status': sorted(o['record_id'] for o in ro if o['record_id'] in ('TRAVEL-019', 'GRIHA_PRAVESH_AFTER_TRAVEL-002'))}, ['TRAVEL-019'])
     # ---- (10) CRADLING-001-P3C01 day count from birth
-    cm = REC['CRADLING-001-P3C01']['model']
-    fx('CRADLING: day count from birth, origin NOT_STATED', 'pass7d_cradling', {'status': (cm['day_count']['event'], cm['day_count']['origin_convention'])}, ('birth', 'NOT_STATED'))
-    for d_, want in [(10, 'ALLOW_MATCHED'), (12, 'ALLOW_MATCHED'), (32, 'ALLOW_MATCHED'), (11, 'ALLOW_NOT_MATCHED'), (9, 'ALLOW_NOT_MATCHED'), (33, 'ALLOW_NOT_MATCHED'), (31, 'ALLOW_NOT_MATCHED')]:
-        fx('CRADLING day %d -> %s' % (d_, want), 'endpoint_barely_pass' if want == 'ALLOW_MATCHED' else 'endpoint_barely_fail', evaluate_rule('CRADLING-001-P3C01', {'birth.relative_day': d_}), want)
-    fx('CRADLING day missing -> MISSING_FACT', 'missing', evaluate_rule('CRADLING-001-P3C01', {}), 'MISSING_FACT')
+    # 7D-FINAL-1.0.1 (relayed by J): held at UNKNOWN — NON_EXECUTABLE until a corpus text states the counting origin
+    cr = REC['CRADLING-001-P3C01']; cm = cr['formalization_trace']['held_model']
+    fx('CRADLING held: NON_EXECUTABLE / DAY_COUNT_ORIGIN_NOT_STATED, no executable model', 'cradling_hold', {'status': (cr['role'], cr['execution_state'], cr['blocker_code'], cr['model'])}, ('GATING_CONDITION', 'NON_EXECUTABLE', 'DAY_COUNT_ORIGIN_NOT_STATED', None))
+    fx('CRADLING held: same under all 16 switch keys', 'cradling_hold', {'status': sorted({rec_role_state('CRADLING-001-P3C01', flags_of(k)) for k in all_keys()})}, [('GATING_CONDITION', 'NON_EXECUTABLE')])
+    fx('CRADLING held model kept for the record: day count from birth, origin NOT_STATED', 'cradling_hold', {'status': (cm['day_count']['event'], cm['day_count']['origin_convention'], cm['predicate']['values'])}, ('birth', 'NOT_STATED', [32, 12, 16, 18, 10]))
+    cpid = cr['profile_id']
+    fx('CRADLING MC profile not COMPLETE under any switch key', 'cradling_hold', {'status': sorted({PROFILES[cpid]['certificate_by_switch'][k] for k in all_keys()})}, [PROFILES[cpid]['certificate']])
+    fx('CRADLING MC profile certificate UNRESOLVED', 'cradling_hold', {'status': PROFILES[cpid]['certificate']}, 'UNRESOLVED')
+    for d_ in (10, 12, 16, 18, 32, 11):
+        r_ = evaluate_profile(cpid, {'birth.relative_day': d_}, CONFIG)
+        fx('CRADLING MC profile day %d -> UNKNOWN (not executed with the caller convention)' % d_, 'cradling_hold', r_, 'UNKNOWN')
+    fx('CRADLING: no generated rule fixture executes the held record', 'cradling_hold', {'status': [f['name'] for f in FIXTURES if f['name'].startswith('rule:CRADLING-001-P3C01')]}, [])
+    # other day-count records using the caller's convention: listed for J, not changed (7D-FINAL-1.0.1)
+    DAYF = {'birth.relative_day', 'custom.selected_relative_day', 'travel.days_since_previous_departure', 'travel.days_since_return_entry'}
+    dayrecs = sorted(i for i, r in REC.items() if r['model'] and (fields_in(r['model']['predicate']) | fields_in(r['model']['applicability'])) & DAYF)
+    fx('day-count records: none other carries a held/blocked day count; the list is reported for J', 'cradling_hold', {'status': (len(dayrecs) > 0, 'CRADLING-001-P3C01' in dayrecs, sorted({REC[i]['execution_state'] for i in dayrecs if REC[i]['role'] == 'GATING_CONDITION'} - {'EXECUTABLE', 'PARTIAL'}))}, (True, False, []))
+    REPORT_EXTRA['day_count_records_caller_convention'] = [{'record_id': i, 'activity': REC[i]['activity_id'], 'profile_id': REC[i]['profile_id'], 'role': REC[i]['role'], 'execution_state': REC[i]['execution_state'],
+        'fields': sorted((fields_in(REC[i]['model']['predicate']) | fields_in(REC[i]['model']['applicability'])) & DAYF), 'day_count_declared': REC[i]['model'].get('day_count')} for i in dayrecs]
+    # ---- 7D-FINAL-1.0.1 J-20 (relayed by J): ALLOW unless the text says "only"
+    import re as _re
+    for rid in ('SURGERY_MEDICAL-001-P3C05', 'SURGERY_MEDICAL-005'):
+        raw = REC[rid]['raw']; txt = ' '.join([raw.get('quote') or '', raw.get('pass7d_source_quote') or '', raw.get('interpretation') or ''])
+        hits = [w for w in ('only', 'solely', 'exclusively') if _re.search(r'\b%s\b' % w, txt, _re.I)] + [w for w in ('एव', 'केवल', 'ही', 'मात्र') if w in txt]
+        fx('J-20 %s: no "only" word (only/solely/exclusively/एव/केवल/ही/मात्र) in quote or interpretation' % rid, 'j20', {'status': hits}, [])
+        fx('J-20 %s: effect ALLOW on tithi 4/9/14' % rid, 'j20', {'status': (REC[rid]['execution_state'], REC[rid]['model']['effect'], REC[rid]['model']['predicate'])}, ('EXECUTABLE', 'ALLOW', {'op': 'MEMBER', 'field': 'tithi.ordinal', 'values': [4, 9, 14]}))
+        for t_, want in [(4, 'ALLOW_MATCHED'), (9, 'ALLOW_MATCHED'), (14, 'ALLOW_MATCHED'), (5, 'ALLOW_NOT_MATCHED'), (15, 'ALLOW_NOT_MATCHED')]:
+            fx('J-20 %s tithi %d -> %s (not REQUIRE: no FORBID/UNMET outcome)' % (rid, t_, want), 'j20', evaluate_rule(rid, {'tithi.ordinal': t_}), want)
     fx('CRADLING day 0 invalid', 'zero', A_('cradling', {'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('CRADLING day -10 invalid', 'negative', A_('cradling', {'birth.relative_day': -10}), 'INVALID_INPUT', 'INVALID_FACTS')
     # ---- (11) P7D variants kept verbatim and selectable
@@ -1216,7 +1255,7 @@ def main():
               'terminal_paths': [list(t) for t in TERMINALS], 'counts': CORPUS['counts'],
               'certificates': dict(collections.Counter(p['certificate'] for p in PROFILES.values())),
               'edges': {'total': len(EDGES), 'executable': len(edges_exec), 'cancellation_edges_executable': cancel_edges}, 'variant_groups': len(GROUPS), 'max_variant_combinations': maxc,
-              'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'complete_profiles_by_switch_key': SWITCH_COMPLETE, 'switch_key_order': SWITCH_FLAGS, 'checks': CHECKS, 'fixtures': FIXTURES}
+              'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'complete_profiles_by_switch_key': SWITCH_COMPLETE, 'switch_key_order': SWITCH_FLAGS, 'reported_for_j': REPORT_EXTRA, 'checks': CHECKS, 'fixtures': FIXTURES}
     (HERE / 'validation_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1, default=list) + '\n')
     ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
           'travel_mg_disha_shool_with_remedy': evaluate_profile(P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': True, 'remedy.weekday_food_taken': True, 'nakshatra.name': 'Hasta', 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}, CONFIG),

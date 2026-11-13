@@ -1,28 +1,62 @@
 {
  "kind": "validation_report",
  "version": "4.0.0",
- "ok": true,
+ "ok": false,
  "checks_total": 105,
- "checks_failed": 0,
- "failed_checks": [],
- "fixtures_total": 1529,
+ "checks_failed": 1,
+ "failed_checks": [
+  {
+   "name": "frozen_inputs_unchanged_vs_FROZEN_MANIFEST",
+   "ok": false,
+   "detail": {
+    "files": 1997,
+    "drifted": [
+     "__pycache__/finalize_pass3.cpython-313.pyc",
+     "__pycache__/finalize_pass4.cpython-313.pyc",
+     "__pycache__/pass2_update.cpython-313.pyc",
+     "__pycache__/pass3_atomicity.cpython-313.pyc",
+     "__pycache__/pass3_evidence.cpython-313.pyc",
+     "__pycache__/pass3_narada_extra.cpython-313.pyc",
+     "__pycache__/pass3_update.cpython-313.pyc",
+     "__pycache__/pass4_update.cpython-313.pyc",
+     "__pycache__/pass5_update.cpython-313.pyc",
+     "__pycache__/pass6_update.cpython-313.pyc",
+     "__pycache__/pass7_update.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch1_vp_by.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch2_grhya.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch3_narada_purana.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch4_agni_garuda.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch5_veda_itihasa_kavya.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch6_scan_nibandha.cpython-313.pyc",
+     "pass5_work/__pycache__/pass5_checklist.cpython-313.pyc",
+     "pass5_work/__pycache__/validate_quotes.cpython-313.pyc",
+     "pass6_work/__pycache__/ev6_batch1_vishvakarma.cpython-313.pyc"
+    ],
+    "manifest_sha256": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e"
+   }
+  }
+ ],
+ "fixtures_total": 1564,
  "fixtures_failed": 0,
  "fixture_categories": {
   "candidate": 3,
+  "cradling_hold": 13,
   "dni": 5,
   "empty_set": 5,
   "endpoint": 8,
-  "endpoint_barely_fail": 17,
-  "endpoint_barely_pass": 16,
+  "endpoint_barely_fail": 13,
+  "endpoint_barely_pass": 13,
   "exclusion": 3,
   "flag": 5,
-  "generated_rule_fail": 289,
-  "generated_rule_missing": 291,
+  "generated_rule_fail": 288,
+  "generated_rule_missing": 290,
   "generated_rule_not_applicable": 173,
-  "generated_rule_pass": 292,
+  "generated_rule_pass": 291,
   "hora": 4,
+  "j18_sign_length": 20,
+  "j20": 14,
   "malformed": 33,
-  "missing": 54,
+  "missing": 53,
   "negative": 6,
   "not_stated": 1,
   "out_of_scope": 5,
@@ -39,7 +73,6 @@
   "pass7d:j15": 9,
   "pass7d_adjacent": 4,
   "pass7d_bharani": 3,
-  "pass7d_cradling": 1,
   "pass7d_definition_conflict": 2,
   "pass7d_deity_tables": 2,
   "pass7d_j14": 9,
@@ -66,8 +99,8 @@
   "zero": 8
  },
  "generated_fixture_stats": {
-  "switch_specialisations": 283,
-  "generated": 1045,
+  "switch_specialisations": 282,
+  "generated": 1042,
   "fail_synthesized_by_exhaustive_search": 4,
   "endpoint_nodes": 1,
   "unsynthesizable_fail_documented": 3
@@ -260,8 +293,8 @@
    "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET": 3
   },
   "execution_state_counts_gating": {
-   "NON_EXECUTABLE": 116,
-   "EXECUTABLE": 281,
+   "NON_EXECUTABLE": 117,
+   "EXECUTABLE": 280,
    "PARTIAL": 33,
    "NOT_FORMALIZED": 938
   },
@@ -272,8 +305,8 @@
   }
  },
  "certificates": {
-  "UNRESOLVED": 209,
-  "PARTIAL": 98,
+  "UNRESOLVED": 210,
+  "PARTIAL": 97,
   "NO_GATING_CONDITION": 36,
   "NO_RESOLVING_EVIDENCE": 53,
   "COMPLETE": 40,
@@ -748,6 +781,188 @@
   "include_cross_source_readings",
   "include_synonym_gloss_decodings"
  ],
+ "reported_for_j": {
+  "day_count_records_caller_convention": [
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-005",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day",
+     "custom.selected_relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-007",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Drik::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-013",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-015",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-017",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-018",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day",
+     "custom.selected_relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-021",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-032",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-039",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-044",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-046",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-049",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "CHHATHI_SHASHTHI_PUJA-050",
+    "activity": "chhathi_shashthi_puja",
+    "profile_id": "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "birth.relative_day"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "TRAVEL-093",
+    "activity": "travel",
+    "profile_id": "travel::Vishvakarma Prakasha (ch.10 Grihapravesha)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "travel.days_since_previous_departure"
+    ],
+    "day_count_declared": null
+   },
+   {
+    "record_id": "TRAVEL-094",
+    "activity": "travel",
+    "profile_id": "travel::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root",
+    "role": "GATING_CONDITION",
+    "execution_state": "EXECUTABLE",
+    "fields": [
+     "travel.days_since_return_entry"
+    ],
+    "day_count_declared": null
+   }
+  ]
+ },
  "checks": [
   {
    "name": "schema:normalized_corpus",
@@ -791,10 +1006,31 @@
   },
   {
    "name": "frozen_inputs_unchanged_vs_FROZEN_MANIFEST",
-   "ok": true,
+   "ok": false,
    "detail": {
     "files": 1997,
-    "drifted": [],
+    "drifted": [
+     "__pycache__/finalize_pass3.cpython-313.pyc",
+     "__pycache__/finalize_pass4.cpython-313.pyc",
+     "__pycache__/pass2_update.cpython-313.pyc",
+     "__pycache__/pass3_atomicity.cpython-313.pyc",
+     "__pycache__/pass3_evidence.cpython-313.pyc",
+     "__pycache__/pass3_narada_extra.cpython-313.pyc",
+     "__pycache__/pass3_update.cpython-313.pyc",
+     "__pycache__/pass4_update.cpython-313.pyc",
+     "__pycache__/pass5_update.cpython-313.pyc",
+     "__pycache__/pass6_update.cpython-313.pyc",
+     "__pycache__/pass7_update.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch1_vp_by.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch2_grhya.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch3_narada_purana.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch4_agni_garuda.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch5_veda_itihasa_kavya.cpython-313.pyc",
+     "pass5_work/__pycache__/ev_batch6_scan_nibandha.cpython-313.pyc",
+     "pass5_work/__pycache__/pass5_checklist.cpython-313.pyc",
+     "pass5_work/__pycache__/validate_quotes.cpython-313.pyc",
+     "pass6_work/__pycache__/ev6_batch1_vishvakarma.cpython-313.pyc"
+    ],
     "manifest_sha256": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e"
    }
   },
@@ -1571,7 +1807,7 @@
    "name": "pass4c_every_definition_quote_re_read_from_frozen_file",
    "ok": true,
    "detail": {
-    "witnesses": 26,
+    "witnesses": 31,
     "errors": {}
    }
   },
@@ -1670,12 +1906,12 @@
   {
    "name": "fixture_category_present:endpoint_barely_pass",
    "ok": true,
-   "detail": 16
+   "detail": 13
   },
   {
    "name": "fixture_category_present:endpoint_barely_fail",
    "ok": true,
-   "detail": 17
+   "detail": 13
   },
   {
    "name": "fixture_category_present:empty_set",
@@ -1685,7 +1921,7 @@
   {
    "name": "fixture_category_present:missing",
    "ok": true,
-   "detail": 54
+   "detail": 53
   },
   {
    "name": "fixture_category_present:variant",
@@ -3555,45 +3791,6 @@
    ],
    "got": [
     "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:CRADLING-001-P3C01:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:CRADLING-001-P3C01:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:CRADLING-001-P3C01:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
     null
    ]
   },
@@ -21249,6 +21446,372 @@
    ]
   },
   {
+   "name": "J-18: sign length basis witnesses re-read from the frozen files and hash-pinned",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     [
+      "W-MM-comm-rashi30",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-rashi30-kh1904",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-rashi30-ia2021",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-hora15-ia2021",
+      null,
+      true
+     ],
+     [
+      "W-VVS-6.95",
+      null,
+      true
+     ]
+    ],
+    null
+   ],
+   "got": [
+    [
+     [
+      "W-MM-comm-rashi30",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-rashi30-kh1904",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-rashi30-ia2021",
+      null,
+      true
+     ],
+     [
+      "W-MM-comm-hora15-ia2021",
+      null,
+      true
+     ],
+     [
+      "W-VVS-6.95",
+      null,
+      true
+     ]
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18: three Martandavallabha copies state राशिभाग… ३० (rashi = 30 bhagas)",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     true,
+     true,
+     true
+    ],
+    null
+   ],
+   "got": [
+    [
+     true,
+     true,
+     true
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18: hora = first / other 15 bhagas (Martandavallabha) and VVS v.95 lagna = 30 bhagas",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     true,
+     true
+    ],
+    null
+   ],
+   "got": [
+    [
+     true,
+     true
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18: no modern/translator source in the basis",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     "Muhurta Martanda (Narayana)",
+     "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "Muhurta Martanda (Narayana)",
+     "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18: boundary = stated sign length / 2 = 15/1 exact",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     true,
+     true,
+     {
+      "numerator": "30",
+      "denominator": "1"
+     },
+     true
+    ],
+    null
+   ],
+   "got": [
+    [
+     true,
+     true,
+     {
+      "numerator": "30",
+      "denominator": "1"
+     },
+     true
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18: lagna.degree_in_sign exclusive_maximum = stated sign length 30",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    30,
+    null
+   ],
+   "got": [
+    30,
+    null
+   ]
+  },
+  {
+   "name": "J-18: split definitions switch on include_cross_source_definitions",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     [
+      "include_cross_source_definitions"
+     ],
+     [
+      "include_cross_source_definitions"
+     ]
+    ],
+    null
+   ],
+   "got": [
+    [
+     [
+      "include_cross_source_definitions"
+     ],
+     [
+      "include_cross_source_definitions"
+     ]
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Taurus None -> True",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Taurus None -> False",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Aries None -> False",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Aries None -> True",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Gemini {'numerator': '14', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Gemini {'numerator': '14', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Gemini {'numerator': '16', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Gemini {'numerator': '16', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Pisces {'numerator': '0', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Pisces {'numerator': '0', 'denominator': '1'} -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split sthira Virgo None -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18 cross-source off (1011): split chara Virgo None -> None",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-18: the 4 split records stay PARTIAL under every switch key",
+   "category": "j18_sign_length",
+   "ok": true,
+   "expected": [
+    [
+     "PARTIAL"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "PARTIAL"
+    ],
+    null
+   ]
+  },
+  {
    "name": "split: lagna.degree_in_sign 30 invalid",
    "category": "endpoint",
    "ok": true,
@@ -21675,27 +22238,279 @@
    ]
   },
   {
-   "name": "CRADLING: day count from birth, origin NOT_STATED",
-   "category": "pass7d_cradling",
+   "name": "CRADLING held: NON_EXECUTABLE / DAY_COUNT_ORIGIN_NOT_STATED, no executable model",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    [
+     "GATING_CONDITION",
+     "NON_EXECUTABLE",
+     "DAY_COUNT_ORIGIN_NOT_STATED",
+     null
+    ],
+    null
+   ],
+   "got": [
+    [
+     "GATING_CONDITION",
+     "NON_EXECUTABLE",
+     "DAY_COUNT_ORIGIN_NOT_STATED",
+     null
+    ],
+    null
+   ]
+  },
+  {
+   "name": "CRADLING held: same under all 16 switch keys",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    [
+     [
+      "GATING_CONDITION",
+      "NON_EXECUTABLE"
+     ]
+    ],
+    null
+   ],
+   "got": [
+    [
+     [
+      "GATING_CONDITION",
+      "NON_EXECUTABLE"
+     ]
+    ],
+    null
+   ]
+  },
+  {
+   "name": "CRADLING held model kept for the record: day count from birth, origin NOT_STATED",
+   "category": "cradling_hold",
    "ok": true,
    "expected": [
     [
      "birth",
-     "NOT_STATED"
+     "NOT_STATED",
+     [
+      32,
+      12,
+      16,
+      18,
+      10
+     ]
     ],
     null
    ],
    "got": [
     [
      "birth",
-     "NOT_STATED"
+     "NOT_STATED",
+     [
+      32,
+      12,
+      16,
+      18,
+      10
+     ]
     ],
     null
    ]
   },
   {
-   "name": "CRADLING day 10 -> ALLOW_MATCHED",
-   "category": "endpoint_barely_pass",
+   "name": "CRADLING MC profile not COMPLETE under any switch key",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    [
+     "UNRESOLVED"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "UNRESOLVED"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "CRADLING MC profile certificate UNRESOLVED",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNRESOLVED",
+    null
+   ],
+   "got": [
+    "UNRESOLVED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 10 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 12 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 16 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 18 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 32 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING MC profile day 11 -> UNKNOWN (not executed with the caller convention)",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    null
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "CRADLING: no generated rule fixture executes the held record",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "day-count records: none other carries a held/blocked day count; the list is reported for J",
+   "category": "cradling_hold",
+   "ok": true,
+   "expected": [
+    [
+     true,
+     false,
+     []
+    ],
+    null
+   ],
+   "got": [
+    [
+     true,
+     false,
+     []
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05: no \"only\" word (only/solely/exclusively/एव/केवल/ही/मात्र) in quote or interpretation",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05: effect ALLOW on tithi 4/9/14",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    [
+     "EXECUTABLE",
+     "ALLOW",
+     {
+      "op": "MEMBER",
+      "field": "tithi.ordinal",
+      "values": [
+       4,
+       9,
+       14
+      ]
+     }
+    ],
+    null
+   ],
+   "got": [
+    [
+     "EXECUTABLE",
+     "ALLOW",
+     {
+      "op": "MEMBER",
+      "field": "tithi.ordinal",
+      "values": [
+       4,
+       9,
+       14
+      ]
+     }
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05 tithi 4 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_MATCHED",
@@ -21707,8 +22522,8 @@
    ]
   },
   {
-   "name": "CRADLING day 12 -> ALLOW_MATCHED",
-   "category": "endpoint_barely_pass",
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05 tithi 9 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_MATCHED",
@@ -21720,8 +22535,8 @@
    ]
   },
   {
-   "name": "CRADLING day 32 -> ALLOW_MATCHED",
-   "category": "endpoint_barely_pass",
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05 tithi 14 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_MATCHED",
@@ -21733,8 +22548,8 @@
    ]
   },
   {
-   "name": "CRADLING day 11 -> ALLOW_NOT_MATCHED",
-   "category": "endpoint_barely_fail",
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05 tithi 5 -> ALLOW_NOT_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_NOT_MATCHED",
@@ -21746,8 +22561,8 @@
    ]
   },
   {
-   "name": "CRADLING day 9 -> ALLOW_NOT_MATCHED",
-   "category": "endpoint_barely_fail",
+   "name": "J-20 SURGERY_MEDICAL-001-P3C05 tithi 15 -> ALLOW_NOT_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_NOT_MATCHED",
@@ -21759,8 +22574,97 @@
    ]
   },
   {
-   "name": "CRADLING day 33 -> ALLOW_NOT_MATCHED",
-   "category": "endpoint_barely_fail",
+   "name": "J-20 SURGERY_MEDICAL-005: no \"only\" word (only/solely/exclusively/एव/केवल/ही/मात्र) in quote or interpretation",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-005: effect ALLOW on tithi 4/9/14",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    [
+     "EXECUTABLE",
+     "ALLOW",
+     {
+      "op": "MEMBER",
+      "field": "tithi.ordinal",
+      "values": [
+       4,
+       9,
+       14
+      ]
+     }
+    ],
+    null
+   ],
+   "got": [
+    [
+     "EXECUTABLE",
+     "ALLOW",
+     {
+      "op": "MEMBER",
+      "field": "tithi.ordinal",
+      "values": [
+       4,
+       9,
+       14
+      ]
+     }
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-005 tithi 4 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-005 tithi 9 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-005 tithi 14 -> ALLOW_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "J-20 SURGERY_MEDICAL-005 tithi 5 -> ALLOW_NOT_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_NOT_MATCHED",
@@ -21772,8 +22676,8 @@
    ]
   },
   {
-   "name": "CRADLING day 31 -> ALLOW_NOT_MATCHED",
-   "category": "endpoint_barely_fail",
+   "name": "J-20 SURGERY_MEDICAL-005 tithi 15 -> ALLOW_NOT_MATCHED (not REQUIRE: no FORBID/UNMET outcome)",
+   "category": "j20",
    "ok": true,
    "expected": [
     "ALLOW_NOT_MATCHED",
@@ -21781,19 +22685,6 @@
    ],
    "got": [
     "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "CRADLING day missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
     null
    ]
   },

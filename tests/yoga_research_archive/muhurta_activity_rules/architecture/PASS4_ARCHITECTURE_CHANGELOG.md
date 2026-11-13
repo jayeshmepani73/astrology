@@ -301,3 +301,69 @@ Single clean rebuild on `frozen_pass7d/` (FROZEN_PASS7D_MANIFEST sha256 `15e4d86
 Added COMPLETE: chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root, simantonnayana::Jyotirnibandha quoting Kaladipika::single::root, simantonnayana::Jyotirnibandha quoting Narada (work not specified in quotation)::single::root
 Removed COMPLETE: grain_storage::Nirnayasindhu::single::root, simantonnayana::Jyotirnibandha::single::root
 
+
+## 7D-FINAL-1.0.1 (2026-11-13, J's answers relayed by J at 18:28 IST; local only; no research-input edits, no generators, no repo writes, no messages)
+
+Patch to spec 7D-FINAL-1.0.0. Baseline = `../architecture_7dfinal_1.0.0_backup_20261113/` (BACKUP_MANIFEST.json sha256 `60e9ab7a2c067bcad86ca540dccbd8829cfab56f9e1bcdaa4302a713d41805f7`; frozen trees referenced by hash). Independent primary verification = 0. SPEC §0.2f records the answers and the search results.
+
+- Spec version 7D-FINAL-1.0.0 -> 7D-FINAL-1.0.1; 1.0.0 backed up in ../architecture_7dfinal_1.0.0_backup_20261113/ (frozen trees referenced by hash). J answers recorded in SPEC.md §0.2f as relayed by J.
+- J-16, J-17, J-19: agreed by J (relayed by J); kept as implemented; no data change.
+- J-18: corpus search FOUND a 30-bhaga sign: Martandavallabha (Narayana, commentary on Muhurta Martanda) "राशिभागास्त्रिंशत् ३०" in three frozen OCR copies, hora = first/other 15 bhagas, and Vriddha-Vasishtha Samhita shadvarga v.95 "त्रंशदभागं लग्नमितं"; 5 witnesses added and sha256-pinned (W-MM-comm-rashi30, W-MM-comm-rashi30-kh1904, W-MM-comm-rashi30-ia2021, W-MM-comm-hora15-ia2021, W-VVS-6.95); definitions.json gains sign_length_basis.
+- J-18: DEF-SIGN-STHIRA_SIGN-VM-SPLIT and DEF-SIGN-CHARA_SIGN-VM-SPLIT: split.sign_length 30/1 with its basis; boundary 15/1 = 30/2 (unchanged value); the dual-half part (CMP on lagna.degree_in_sign) now sits behind SWITCH include_cross_source_definitions (OFF -> NOT_STATED for every dual-sign degree); boundary point 15 stays NOT_STATED. Models of GRIHA_PRAVESH_NEW-077, HARVEST-001-P3C02, GRAIN_STORAGE-002-P3C03, SIMANTONNAYANA-086 re-derived (still PARTIAL under every switch key).
+- J-18: input field lagna.degree_in_sign: note now cites the pinned 30-bhaga basis; type, minimum 0 and exclusive_maximum 30 unchanged.
+- J-20: agreed by J (relayed by J): surgery tithis stay ALLOW tithi.ordinal in {4,9,14}; no "only" word (only/solely/exclusively/एव/केवल/ही/मात्र) in SURGERY_MEDICAL-001-P3C05 or -005; no data change.
+- CRADLING-001-P3C01: held at UNKNOWN as instructed by J (relayed by J): EXECUTABLE -> NON_EXECUTABLE, blocker DAY_COUNT_ORIGIN_NOT_STATED; no corpus text states the day-count origin; the hand model is kept in formalization_trace.held_model and never executed. Profile cradling::Muhurta Chintamani PARTIAL -> UNRESOLVED (all 16 switch keys).
+- Other day-count records using the caller convention listed for J (SPEC §0.2f; validation_report.json reported_for_j), not changed: 14 CHHATHI_SHASHTHI_PUJA records, TRAVEL-093, TRAVEL-094.
+- Counts 1.0.0 -> 1.0.1: deciding EXECUTABLE 281 -> 280, NON_EXECUTABLE 116 -> 117; certificates PARTIAL 98 -> 97, UNRESOLVED 209 -> 210; COMPLETE 40 (default 35) unchanged in every switch scenario; records 1886, profiles 441, edges 52 (16 executable), variant groups 92, checks 105 unchanged; fixtures 1529 -> 1564 (+47 new: J-18 sign length and cross-source-off split, CRADLING hold, J-20; -12 CRADLING execution fixtures removed).
+- validate.py: new fixture categories j18_sign_length, cradling_hold, j20; split fixtures evaluate the switch-specialised predicate; report adds reported_for_j.
+
+### Counts (7D-FINAL-1.0.0 → 1.0.1)
+
+| quantity | value |
+|---|---|
+| records | 1886 |
+| deciding | 1368 |
+| latent | 16 |
+| profiles | 441 |
+| edges | 52 |
+| edges_exec | 16 |
+| groups | 92 |
+| checks | 105 |
+| fixtures | 1529→1564 |
+| deciding EXECUTABLE | 281→280 |
+| deciding PARTIAL | 33 |
+| deciding NON_EXECUTABLE | 116→117 |
+| deciding NOT_FORMALIZED | 938 |
+| certificate COMPLETE | 40 |
+| certificate PARTIAL | 98→97 |
+| certificate UNRESOLVED | 209→210 |
+| certificate NO_GATING_CONDITION | 36 |
+| certificate NO_RESOLVING_EVIDENCE | 53 |
+| certificate NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 5 |
+| certificate NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF | 0 |
+| COMPLETE, default (modern off) | 35 |
+| COMPLETE, all switches on, modern off (default) | 40 total; 35 voting |
+| COMPLETE, adjacent-verse off | 40 total; 35 voting |
+| COMPLETE, synonym-gloss off | 40 total; 35 voting |
+| COMPLETE, cross-source definitions off | 40 total; 35 voting |
+| COMPLETE, cross-source readings (J-14) off | 40 total; 35 voting |
+| COMPLETE, all four evidence switches off | 40 total; 35 voting |
+| COMPLETE, modern on (evidence switches default) | 40 total; 40 voting |
+
+| activity | gating | exec | partial | unres | profiles | complete | partial | unres | no-gating | pair-unres-only | latent |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sagai_vagdana | 35 | 13 | 2 | 20 | 14 | 6 | 5 | 1 | 2 | 0 | 0 |
+| simantonnayana | 142 | 68 | 3 | 71 | 36 | 14 | 15 | 6 | 1 | 0 | 2 |
+| chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 14 | 7 | 1 | 0 | 6 | 0 | 0 |
+| griha_pravesh_new | 75 | 25 | 5 | 45 | 29 | 1 | 9 | 7 | 12 | 0 | 0 |
+| griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 | 0 | 0 |
+| griha_pravesh_old | 29 | 6 | 0 | 23 | 14 | 0 | 3 | 5 | 6 | 0 | 0 |
+| vivah | 173 | 41 | 2 | 130 | 31 | 5 | 13 | 5 | 8 | 0 | 0 |
+| travel | 101 | 24 | 5 | 72 | 20 | 3 | 7 | 3 | 6 | 1 | 1 |
+| cradling | 5 | 1→0 | 0 | 4→5 | 2 | 0 | 1→0 | 1→2 | 0 | 0 | 0 |
+| surgery_medical | 20 | 4 | 0 | 16 | 3 | 0 | 2 | 1 | 0 | 0 | 0 |
+| **all 59** | 1368 | 281→280 | 33 | 1054→1055 | 441 | 40 | 98→97 | 209→210 | 89 | 5 | 16 |
+
+Added COMPLETE: none
+Removed COMPLETE: none
+
