@@ -243,3 +243,61 @@ Added by PASS7C: boat_building::Nirnayasindhu::single::root, grain_storage::Nirn
 Removed by PASS7C: simantonnayana::Asvalayana Grhyasutra::single::root (SIMANTONNAYANA-015 "masculine star" now deciding; male nakshatra undefined → NON_EXECUTABLE).
 
 Validation: 96 checks, 1446 fixtures, 0 failed (`/workspace/.venv-muhurta-schema/bin/python validate.py`). Rebuild byte-reproducible.
+
+## PASS7D (2026-11-13, local only; no research-input edits, no generators, no repo writes, no messages)
+
+Single clean rebuild on `frozen_pass7d/` (FROZEN_PASS7D_MANIFEST sha256 `15e4d86a89594d7477bdc00af15e9e53e41fe0c39e9399e04881157409a20117`). Baseline = 4C+7C outputs backed up in `../architecture_pass4c_backup_20261113/`. Independent primary verification = 0.
+
+- J-11..J-15 answers and the adjacent-verse / modern switch decisions recorded in SPEC §0.2e as relayed by J; new judgment calls J-16..J-20 (open for J).
+- New evidence switches (default ON): include_adjacent_verse_tags, include_cross_source_definitions, include_cross_source_readings, include_synonym_gloss_decodings; per-switch record states (records[].by_switch) and certificates (profiles[].certificate_by_switch).
+- Definitions: star classes decoded token by token from sha-pinned deity tables; Bharani (NS) never decides; unconfirmed OCR never decides; VM dual-sign split (CMP on lagna.degree_in_sign, boundary 15/1, point NOT_STATED).
+- Mediated quotations are separate profiles (J-15). P7D-N02 overlap counted once (J-19). P7D-C01..C03 added as variant groups. EVALUATION_SPEC.md / evaluation_spec.json FINAL for pass 7D (spec 7D-FINAL-1.0.0).
+
+### Counts (4C+7C → 7D)
+
+| quantity | value |
+|---|---|
+| records | 1886 |
+| deciding | 1363→1368 |
+| latent | 19→16 |
+| profiles | 439→441 |
+| edges | 52 |
+| edges_exec | 16 |
+| groups | 85→92 |
+| checks | 96→105 |
+| fixtures | 1446→1529 |
+| deciding EXECUTABLE | 283→281 |
+| deciding PARTIAL | 28→33 |
+| deciding NON_EXECUTABLE | 116 |
+| deciding NOT_FORMALIZED | 936→938 |
+| certificate COMPLETE | 39→40 |
+| certificate PARTIAL | 95→98 |
+| certificate UNRESOLVED | 210→209 |
+| certificate NO_GATING_CONDITION | 36 |
+| certificate NO_RESOLVING_EVIDENCE | 53 |
+| certificate NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED | 6→5 |
+| certificate NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF | 0 |
+| COMPLETE, default (modern off) | 34→35 |
+| COMPLETE, all switches on, modern off (default) | 40 total; 35 voting |
+| COMPLETE, adjacent-verse off | 40 total; 35 voting |
+| COMPLETE, synonym-gloss off | 40 total; 35 voting |
+| COMPLETE, cross-source definitions off | 40 total; 35 voting |
+| COMPLETE, cross-source readings (J-14) off | 40 total; 35 voting |
+| COMPLETE, all four evidence switches off | 40 total; 35 voting |
+| COMPLETE, modern on (evidence switches default) | 40 total; 40 voting |
+
+| activity | gating | exec | partial | unres | profiles | complete | partial | unres | no-gating | pair-unres-only | latent |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+| sagai_vagdana | 35 | 13 | 2 | 20 | 14 | 6 | 5 | 1 | 2 | 0 | 0 |
+| simantonnayana | 142 | 70→68 | 1→3 | 71 | 35→36 | 13→14 | 15 | 6 | 1 | 0 | 2 |
+| chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 13→14 | 6→7 | 1 | 0 | 6 | 0 | 0 |
+| griha_pravesh_new | 73→75 | 25 | 4→5 | 44→45 | 29 | 1 | 9 | 7 | 12 | 0 | 0 |
+| griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 | 0 | 0 |
+| griha_pravesh_old | 29 | 6 | 0 | 23 | 14 | 0 | 3 | 5 | 6 | 0 | 0 |
+| vivah | 173 | 41 | 2 | 130 | 31 | 5 | 13 | 5 | 8 | 0 | 0 |
+| travel | 101 | 24 | 5 | 72 | 20 | 3 | 7 | 3 | 6 | 1 | 1 |
+| **all 59** | 1363→1368 | 283→281 | 28→33 | 1052→1054 | 439→441 | 39→40 | 95→98 | 210→209 | 89 | 6→5 | 19→16 |
+
+Added COMPLETE: chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root, simantonnayana::Jyotirnibandha quoting Kaladipika::single::root, simantonnayana::Jyotirnibandha quoting Narada (work not specified in quotation)::single::root
+Removed COMPLETE: grain_storage::Nirnayasindhu::single::root, simantonnayana::Jyotirnibandha::single::root
+

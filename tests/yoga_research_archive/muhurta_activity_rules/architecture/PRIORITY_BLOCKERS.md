@@ -48,7 +48,7 @@ Code counts: UNDEFINED_EVALUATIVE_TERM 13, UNDEFINED_CLASS_IN_SOURCE 3, TEXT_REA
 
 ## simantonnayana — 21 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 15, IN_SOURCE_EDGE_NOT_EXECUTABLE 5, UNDEFINED_EVALUATIVE_TERM 4, CROSS_REFERENCE_UNRESOLVED 2, TEXT_SEMANTICS_NOT_SELECTION 1, TEXT_READING_UNCERTAIN 1, PASS3_PARTIAL 1, IN_SOURCE_CROSS_REFERENCE 1, DO_NOT_IMPLEMENT 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 15, IN_SOURCE_EDGE_NOT_EXECUTABLE 5, UNDEFINED_EVALUATIVE_TERM 4, CROSS_REFERENCE_UNRESOLVED 2, DEFINITION_MEMBER_NOT_STATED 2, TEXT_SEMANTICS_NOT_SELECTION 1, TEXT_READING_UNCERTAIN 1, PASS3_PARTIAL 1, IN_SOURCE_CROSS_REFERENCE 1, DO_NOT_IMPLEMENT 1
 
 ### simantonnayana::Agnivesya Grhyasutra::single::root (UNRESOLVED)
 
@@ -151,6 +151,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 
 - SIMANTONNAYANA-038 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=tara_bala — markers: none — Narada Samhita (Jyotisha) 18.1
 - SIMANTONNAYANA-039 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 root
 - SIMANTONNAYANA-040 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=vara — markers: none — Narada Samhita (Jyotisha) 18.2 Hindi tika
+- SIMANTONNAYANA-041 [PARTIAL/DEFINITION_MEMBER_NOT_STATED] factor=nakshatra — a resolved definition carries a NOT_STATED member or token (see predicate reasons) — Narada Samhita (Jyotisha) 18.2
 - SIMANTONNAYANA-042 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.3
 - SIMANTONNAYANA-043 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
 - SIMANTONNAYANA-044 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna_shuddhi — markers: none — Narada Samhita (Jyotisha) 18.5
@@ -160,6 +161,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 46, UNDEFINED_CLASS_IN_SOURCE 
 
 - SIMANTONNAYANA-083 [NON_EXECUTABLE/IN_SOURCE_CROSS_REFERENCE] factor=nakshatra — v.5 applies all pumsavana rules to simanta; triad expansions also required — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
 - SIMANTONNAYANA-085 [NON_EXECUTABLE/UNDEFINED_CLASS_IN_SOURCE] factor=tithi — rikta not defined in source — Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)
+- SIMANTONNAYANA-086 [PARTIAL/DEFINITION_MEMBER_NOT_STATED] factor=lagna — a resolved definition carries a NOT_STATED member or token (see predicate reasons) — Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)
 
 ### simantonnayana::Vaikhanasa Grhyasutra::single::root (UNRESOLVED)
 
@@ -200,7 +202,7 @@ Code counts: TEXT_READING_UNCERTAIN 1
 
 ## griha_pravesh_new — 16 blocked profiles
 
-Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 32, UNDEFINED_CLASS_IN_SOURCE 4, CROSS_REFERENCE_UNRESOLVED 4, IN_SOURCE_EDGE_NOT_EXECUTABLE 3, TEXT_SEMANTICS_AMBIGUOUS 2, PASS3_PARTIAL 2, TEXT_READING_UNCERTAIN 1, UNDEFINED_EVALUATIVE_TERM 1, UNDEFINED_RANGE 1, PARTIAL_VARIANT_UNSPLIT 1
+Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 33, UNDEFINED_CLASS_IN_SOURCE 4, CROSS_REFERENCE_UNRESOLVED 4, IN_SOURCE_EDGE_NOT_EXECUTABLE 3, TEXT_SEMANTICS_AMBIGUOUS 2, PASS3_PARTIAL 2, TEXT_READING_UNCERTAIN 1, DEFINITION_MEMBER_NOT_STATED 1, UNDEFINED_EVALUATIVE_TERM 1, UNDEFINED_RANGE 1, PARTIAL_VARIANT_UNSPLIT 1
 
 ### griha_pravesh_new::Agni Purana::single::root (PARTIAL)
 
@@ -228,6 +230,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 32, UNDEFINED_CLASS_IN_SOURCE 
 
 ### griha_pravesh_new::Muhurta Chintamani::single::root (PARTIAL)
 
+- GRIHA_PRAVESH_NEW-002-P3C02 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=lagna — markers: none — MC 13.1
 - GRIHA_PRAVESH_NEW-033 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=guru_shukra_asta — markers: none — Muhurta Chintamani 5.26–28 +13.2
 - edge P4-EDGE-005 [IN_SOURCE_EDGE_NOT_EXECUTABLE] — guard/winner/target not formalized: GRIHA_PRAVESH_NEW-033
 
@@ -277,6 +280,7 @@ Code counts: NOT_FORMALIZED_IN_PASS4_ARCHITECTURE 32, UNDEFINED_CLASS_IN_SOURCE 
 ### griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root (PARTIAL)
 
 - GRIHA_PRAVESH_NEW-076 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=masa — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
+- GRIHA_PRAVESH_NEW-077 [PARTIAL/DEFINITION_MEMBER_NOT_STATED] factor=lagna — a resolved definition carries a NOT_STATED member or token (see predicate reasons) — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 - GRIHA_PRAVESH_NEW-078 [NOT_FORMALIZED/NOT_FORMALIZED_IN_PASS4_ARCHITECTURE] factor=paksha — markers: none — Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)
 
 ### griha_pravesh_new::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root (UNRESOLVED)

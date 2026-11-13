@@ -172,8 +172,83 @@
        "type": "string"
       }
      }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "field",
+      "rel",
+      "value"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "CMP"
+      },
+      "field": {
+       "$ref": "#/$defs/field"
+      },
+      "rel": {
+       "enum": [
+        "LT",
+        "EQ",
+        "GT"
+       ]
+      },
+      "value": {
+       "$ref": "#/$defs/exact"
+      }
+     }
+    },
+    {
+     "type": "object",
+     "required": [
+      "op",
+      "flag",
+      "if_on",
+      "if_off"
+     ],
+     "additionalProperties": false,
+     "properties": {
+      "op": {
+       "const": "SWITCH"
+      },
+      "flag": {
+       "enum": [
+        "include_adjacent_verse_tags",
+        "include_cross_source_definitions",
+        "include_cross_source_readings",
+        "include_synonym_gloss_decodings"
+       ]
+      },
+      "if_on": {
+       "$ref": "#/$defs/predicate"
+      },
+      "if_off": {
+       "$ref": "#/$defs/predicate"
+      }
+     }
     }
    ]
+  },
+  "exact": {
+   "type": "object",
+   "required": [
+    "numerator",
+    "denominator"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "numerator": {
+     "type": "string",
+     "pattern": "^-?[0-9]+$"
+    },
+    "denominator": {
+     "type": "string",
+     "pattern": "^[1-9][0-9]*$"
+    }
+   }
   },
   "model": {
    "type": "object",
@@ -243,6 +318,18 @@
     },
     "alternative_group": {
      "type": "string"
+    },
+    "day_count": {
+     "type": "object",
+     "required": [
+      "event",
+      "origin_convention"
+     ],
+     "properties": {
+      "origin_convention": {
+       "const": "NOT_STATED"
+      }
+     }
     }
    }
   },
@@ -301,13 +388,13 @@
         "SUBTYPE_UNBOUND_EVIDENCE",
         "MODERN_FACTOR_OUT_OF_SCOPE",
         "GATING_CONDITION",
-        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B",
+        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D",
         "NOT_DECIDING:UNTAGGED_PAIR_SUPPORT"
        ]
       },
       {
        "type": "string",
-       "pattern": "^NON_GATING:[A-Z_]+$"
+       "pattern": "^NON_GATING:[A-Z0-9_]+$"
       }
      ]
     },
@@ -427,14 +514,18 @@
    ],
    "properties": {
     "certificate": {
-     "enum": [
-      "COMPLETE",
-      "PARTIAL",
-      "UNRESOLVED",
-      "NO_GATING_CONDITION",
-      "NO_RESOLVING_EVIDENCE",
-      "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
-     ]
+     "$ref": "#/$defs/certificate"
+    },
+    "certificate_by_switch": {
+     "type": "object",
+     "minProperties": 16,
+     "maxProperties": 16,
+     "propertyNames": {
+      "pattern": "^[01]{4}$"
+     },
+     "additionalProperties": {
+      "$ref": "#/$defs/certificate"
+     }
     },
     "layer": {
      "enum": [
@@ -443,6 +534,17 @@
      ]
     }
    }
+  },
+  "certificate": {
+   "enum": [
+    "COMPLETE",
+    "PARTIAL",
+    "UNRESOLVED",
+    "NO_GATING_CONDITION",
+    "NO_RESOLVING_EVIDENCE",
+    "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED",
+    "NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF"
+   ]
   },
   "profiles": {
    "type": "object",
@@ -558,7 +660,8 @@
     "origin",
     "status",
     "default",
-    "options"
+    "options",
+    "scope"
    ],
    "properties": {
     "default": {
@@ -631,7 +734,11 @@
       "apply_short_travel_panchaka_exception",
       "apply_dikshula_remedy_cancellations",
       "enable_profile_local_permissions",
-      "include_modern_and_documentary_profiles"
+      "include_modern_and_documentary_profiles",
+      "include_adjacent_verse_tags",
+      "include_cross_source_definitions",
+      "include_cross_source_readings",
+      "include_synonym_gloss_decodings"
      ],
      "additionalProperties": false,
      "properties": {
@@ -651,6 +758,18 @@
        "type": "boolean"
       },
       "include_modern_and_documentary_profiles": {
+       "type": "boolean"
+      },
+      "include_adjacent_verse_tags": {
+       "type": "boolean"
+      },
+      "include_cross_source_definitions": {
+       "type": "boolean"
+      },
+      "include_cross_source_readings": {
+       "type": "boolean"
+      },
+      "include_synonym_gloss_decodings": {
        "type": "boolean"
       }
      }
@@ -705,6 +824,9 @@
        },
        "maximum": {
         "type": "integer"
+       },
+       "exclusive_maximum": {
+        "type": "integer"
        }
       }
      }
@@ -716,9 +838,40 @@
    "required": [
     "kind",
     "verdicts",
-    "activities"
+    "activities",
+    "status",
+    "pass",
+    "spec_version",
+    "independent_primary_verification",
+    "changelog",
+    "conformance_fixtures",
+    "porting_checklist",
+    "switches",
+    "input_fields",
+    "definitions"
    ],
    "properties": {
+    "status": {
+     "const": "FINAL"
+    },
+    "pass": {
+     "const": "7D"
+    },
+    "independent_primary_verification": {
+     "const": 0
+    },
+    "changelog": {
+     "type": "array",
+     "minItems": 1
+    },
+    "porting_checklist": {
+     "type": "array",
+     "minItems": 1,
+     "items": {
+      "type": "string",
+      "minLength": 1
+     }
+    },
     "activities": {
      "type": "array",
      "minItems": 59,
@@ -804,6 +957,20 @@
       "nak",
       "sign"
      ]
+    },
+    "decoding_kinds": {
+     "type": "array",
+     "items": {
+      "enum": [
+       "plain_name",
+       "table_word",
+       "synonym_gloss",
+       "undecodable",
+       "reading_unconfirmed",
+       "not_stated_member",
+       "gloss_only_member"
+      ]
+     }
     },
     "status": {
      "enum": [

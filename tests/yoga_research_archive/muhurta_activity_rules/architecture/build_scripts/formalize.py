@@ -128,7 +128,10 @@ def parse(text,factor,ctx=None,full=None):
     elif kind=='tithi' and any(not isinstance(v,int) for v in seen):return None,'TITHI_MIXED_NUMBER_AND_NAMED_DAY'
     elif seen:parts=[{'op':'MEMBER','field':field,'values':seen}]
     res=[]
+    _seen_terms=set()
     for tok,term in classes:
+        if term in _seen_terms:continue  # PASS7D: two tokens naming the same class term (e.g. "movable (cara)") resolve once, so a definition variant is chosen once
+        _seen_terms.add(term)
         r=DEFS.resolve(tok,ckind,ctx['work'],ctx['layer'],DEFS.author_group_of(ctx['work']),ctx.get('modern',False),field=field if ckind=='sign' else None)
         res.append(r)
     fixed=[];var=[]

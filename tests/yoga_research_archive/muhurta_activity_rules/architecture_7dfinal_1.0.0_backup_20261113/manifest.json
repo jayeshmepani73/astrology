@@ -1,0 +1,187 @@
+{
+ "kind": "manifest",
+ "version": "4.0.0",
+ "architecture_pass": "pass-7D single clean rebuild (pass-4 architecture) on frozen PASS7D corpus; EVALUATION_SPEC FINAL for pass 7D",
+ "frozen_manifest": "frozen_pass7/FROZEN_MANIFEST.json",
+ "frozen_manifest_sha256": "0a56eb3e827d7680ae9b61a2c2594bfbe4bdb87f8c76007459131fbb9643360e",
+ "frozen_at_ist": "2026-11-12T09:59:53.473007",
+ "reported_revision": "UNREPORTED",
+ "revision_independently_verified": false,
+ "frozen_files": 1997,
+ "backup": "../architecture_pass4c_backup_20261113/",
+ "superseded_artifacts": "superseded_pass3_artifacts/",
+ "owner_decisions": "relayed by J, 2026-11-12 and 2026-11-13 (SPEC.md §0.1, §0.2b, §0.2d, §0.2e)",
+ "independent_primary_verification_in_this_run": 0,
+ "generator_policy": "No research input modified and no research generator run. PASS7B/7C/7D research files copied read-only into frozen_pass7b/7c/7d. Architecture build scripts read frozen trees and write only architecture/ files; rebuild is byte-reproducible.",
+ "validate_command": "/workspace/.venv-muhurta-schema/bin/python validate.py",
+ "files": [
+  {
+   "path": "CRITERIA_AUDIT.json",
+   "bytes": 4493,
+   "sha256": "ce3c95b1819b891ce5b223575638a5dcd14f86c239b808e5197b969bad610d49"
+  },
+  {
+   "path": "CRITERIA_AUDIT.md",
+   "bytes": 3629,
+   "sha256": "c6a7ca08386a19b869cec591488cf77c214b9e5b4f44782690a3f02e0d5e2a7c"
+  },
+  {
+   "path": "ENVIRONMENT.md",
+   "bytes": 626,
+   "sha256": "5989bd4b1d18496b4fda857ab0cbb6703c8cfe98ef4029f631118903aeb985ff"
+  },
+  {
+   "path": "EVALUATION_SPEC.md",
+   "bytes": 784890,
+   "sha256": "57dfe3ce2d6e23ba06356e6fe5df82883a89bc8a1a2b3f46e5372ff5e4a4f5f6"
+  },
+  {
+   "path": "J12_DECODINGS_FOR_REVIEW.md",
+   "bytes": 67737,
+   "sha256": "6c38e8a169e578f0c118bee685f0159a6fc05bfbaaccbbdd8045f5dbdaa47464"
+  },
+  {
+   "path": "PASS2_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 11805,
+   "sha256": "f7a6d3258fd95b2fd00d5dd579c02e1aaa84e6aa92d9c9a34fade8d417cb3c08"
+  },
+  {
+   "path": "PASS3_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 16226,
+   "sha256": "0522589ca601f2fd2f120781547916aa0d708ac671bb40ad4a3c7d4846f16243"
+  },
+  {
+   "path": "PASS4_ARCHITECTURE_CHANGELOG.md",
+   "bytes": 24481,
+   "sha256": "668fd3e1ebd2a185b0729d45a974f240378caa809b32a44bdb62ccbc40789282"
+  },
+  {
+   "path": "PRIORITY_BLOCKERS.json",
+   "bytes": 149151,
+   "sha256": "388a44d98f269016a295ebfac0327e1626a5de5867b19debff4b4d65603c3d63"
+  },
+  {
+   "path": "PRIORITY_BLOCKERS.md",
+   "bytes": 81757,
+   "sha256": "713762921619443586803b3f27f6ce4ac9ff2b3df15d84ac3e47f6068d24483f"
+  },
+  {
+   "path": "PRIORITY_COVERAGE.md",
+   "bytes": 29668,
+   "sha256": "f99a4d81dbc7e42a08860ff274dc6b70e14d909a1c487e2662cc228d00b5e4c5"
+  },
+  {
+   "path": "SPEC.md",
+   "bytes": 61408,
+   "sha256": "3862c72d2c746c408d16bd3624885ddd1148c7a3bc1e0ecf921486dad2deb223"
+  },
+  {
+   "path": "TEST_REPORT.md",
+   "bytes": 6501,
+   "sha256": "2ca3ca6c70a396e3bdafdb2deadf9df662f1b5da16f9dfb1bc9852152726d736"
+  },
+  {
+   "path": "config.json",
+   "bytes": 6361,
+   "sha256": "cff9fd7e4f04c8fe69ebf8cea0937274c0d69df5084efedeac90ff57b521f861"
+  },
+  {
+   "path": "coverage.json",
+   "bytes": 602979,
+   "sha256": "8dea7f7a8cff69cef119a07d5cb20e80dce932fcf47a363d2acd9d80b85ff770"
+  },
+  {
+   "path": "criteria_audit.json",
+   "bytes": 4493,
+   "sha256": "ce3c95b1819b891ce5b223575638a5dcd14f86c239b808e5197b969bad610d49"
+  },
+  {
+   "path": "definitions.json",
+   "bytes": 460434,
+   "sha256": "50ed39a8700d340b12667cba07cf241f3671d3df81a29e78e607107d3470d3cf"
+  },
+  {
+   "path": "evaluation_spec.json",
+   "bytes": 4110008,
+   "sha256": "fc1284c83a8814a706e9dd79e66b76af0c4a65e0e23fd7884e1b27c3580743c8"
+  },
+  {
+   "path": "example_output.json",
+   "bytes": 13873,
+   "sha256": "6fd36d6862a0605d77e113d363e66668930e536a37ed35338f7a529e0d4826c5"
+  },
+  {
+   "path": "input_fields.json",
+   "bytes": 8750,
+   "sha256": "a3eb87a13dbe478f403e36ebc4983a00d81af165b0f96299d7cf6307166f8892"
+  },
+  {
+   "path": "normalized_corpus.json",
+   "bytes": 7462313,
+   "sha256": "0d0e6990f09dd6eb61cc940336a4b43c661e8e6b9440907b0871f65d58051fa6"
+  },
+  {
+   "path": "pair_support_tags.json",
+   "bytes": 356339,
+   "sha256": "9b4e979d90a5c2886be2d988abcc7c7dd400640f235f9affc781e06347db19a6"
+  },
+  {
+   "path": "precedence.json",
+   "bytes": 68095,
+   "sha256": "964e5b429e38dc0710adade6272203c9634c5b22ec1104916590dd9c36c72bc3"
+  },
+  {
+   "path": "profiles.json",
+   "bytes": 1191204,
+   "sha256": "87bea1ab76b02bffd57b1aa7d80fa091d383a319840a6a41f4341719e4549c62"
+  },
+  {
+   "path": "requirements.txt",
+   "bytes": 107,
+   "sha256": "5bf6d53930534ae6cbfe3242813b04d60c69599efe0b8bd7b8168ed6330615f0"
+  },
+  {
+   "path": "schema.json",
+   "bytes": 19454,
+   "sha256": "a86d9db5415411d3f77935b73601581b2b6d7e299d337d4363a5db0ce99667a3"
+  },
+  {
+   "path": "validate.py",
+   "bytes": 125115,
+   "sha256": "df97b83acf910700cd7f6090b70c2237cea3639c6b3484cfa5fab9fcfacca0e8"
+  },
+  {
+   "path": "validation_report.json",
+   "bytes": 380757,
+   "sha256": "2cf1194a79d16ccdbcc8844537f2a0dab5ba3f62eb315dd4f21e657de1d2d158"
+  },
+  {
+   "path": "variants.json",
+   "bytes": 124821,
+   "sha256": "878efb543009130a5a43c4a6f1c84b14037987b46402eeec774b70142c307bf2"
+  }
+ ],
+ "frozen_pass7b_manifest": "frozen_pass7b/FROZEN_PASS7B_MANIFEST.json",
+ "frozen_pass7b_manifest_sha256": "524af07754536174751a7eda6c1346e7c82c49783532e6e016648f2d42859db8",
+ "pre_pass7c_snapshot": "pass4c_before_pass7c/",
+ "frozen_pass7c_manifest": "frozen_pass7c/FROZEN_PASS7C_MANIFEST.json",
+ "frozen_pass7c_manifest_sha256": "30fb954a7edbd7fef595c12db78f83f11eea152ea6193dbf65f48e7cd5cc67ca",
+ "definitions_registry": "definitions.json (build_scripts/definitions.py)",
+ "build_order": [
+  "build_scripts/update_tags_pass7d.py (rebuilds pair_support_tags.json; idempotent)",
+  "build_scripts/build.py",
+  "build_scripts/build2.py",
+  "build_scripts/schema_build.py",
+  "build_scripts/docs.py",
+  "validate.py",
+  "build_scripts/finalize7d.py"
+ ],
+ "frozen_pass7d_manifest": "frozen_pass7d/FROZEN_PASS7D_MANIFEST.json",
+ "frozen_pass7d_manifest_sha256": "15e4d86a89594d7477bdc00af15e9e53e41fe0c39e9399e04881157409a20117",
+ "evaluation_spec": {
+  "json": "evaluation_spec.json",
+  "md": "EVALUATION_SPEC.md",
+  "spec_version": "7D-FINAL-1.0.0",
+  "status": "FINAL"
+ }
+}

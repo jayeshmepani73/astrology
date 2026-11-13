@@ -14,8 +14,33 @@
     "computed_value": null,
     "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
     "rejected_candidates": [],
+    "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
+    "certificate": "COMPLETE",
+    "switch_key": "1111",
+    "variant_outcomes": [],
+    "rule_outcomes": [
+     {
+      "record_id": "CHHATHI_SHASHTHI_PUJA-010",
+      "effect": "REQUIRE",
+      "outcome": "REQUIREMENT_MET",
+      "alternative": null,
+      "missing_fields": [],
+      "citation": "Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U",
+      "grade": null
+     }
+    ],
+    "unevaluated_gating_record_ids": [],
+    "disabled_by_selection": []
+   },
+   {
+    "status": "ALLOWED",
+    "valid": true,
+    "computed_value": null,
+    "reason": "ALLOW_OR_REQUIREMENT_SATISFIED",
+    "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
     "certificate": "COMPLETE",
+    "switch_key": "1111",
     "variant_outcomes": [],
     "rule_outcomes": [
      {
@@ -34,15 +59,6 @@
       "alternative": null,
       "missing_fields": [],
       "citation": "Brahmakarmasamuccaya Samskarakanda21 procedure",
-      "grade": null
-     },
-     {
-      "record_id": "CHHATHI_SHASHTHI_PUJA-010",
-      "effect": "REQUIRE",
-      "outcome": "REQUIREMENT_MET",
-      "alternative": null,
-      "missing_fields": [],
-      "citation": "Brahmakarmasamuccaya Samskarakanda21 quoting Samskararatnamala; typed witness, print edition U",
       "grade": null
      },
      {
@@ -65,7 +81,8 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Brahma Purana::single::root",
-    "certificate": "NO_RESOLVING_EVIDENCE"
+    "certificate": "NO_RESOLVING_EVIDENCE",
+    "switch_key": "1111"
    },
    {
     "status": "NOT_STATED",
@@ -74,7 +91,8 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Brahmavaivartapurana::single::root",
-    "certificate": "NO_GATING_CONDITION"
+    "certificate": "NO_GATING_CONDITION",
+    "switch_key": "1111"
    },
    {
     "status": "NOT_STATED",
@@ -83,7 +101,8 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Devibhagavatapurana::single::root",
-    "certificate": "NO_RESOLVING_EVIDENCE"
+    "certificate": "NO_RESOLVING_EVIDENCE",
+    "switch_key": "1111"
    },
    {
     "status": "NOT_STATED",
@@ -92,7 +111,8 @@
     "reason": "PROFILE_EXCLUDED_BY_FLAG",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Drik::single::root",
-    "certificate": "COMPLETE"
+    "certificate": "COMPLETE",
+    "switch_key": "1111"
    },
    {
     "status": "NOT_STATED",
@@ -101,7 +121,8 @@
     "reason": "PROFILE_EXCLUDED_BY_FLAG",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
-    "certificate": "COMPLETE"
+    "certificate": "COMPLETE",
+    "switch_key": "1111"
    },
    {
     "status": "NOT_STATED",
@@ -110,7 +131,8 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Markandeya Purana::single::root",
-    "certificate": "NO_RESOLVING_EVIDENCE"
+    "certificate": "NO_RESOLVING_EVIDENCE",
+    "switch_key": "1111"
    },
    {
     "status": "ALLOWED",
@@ -120,6 +142,7 @@
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
     "certificate": "COMPLETE",
+    "switch_key": "1111",
     "variant_outcomes": [],
     "rule_outcomes": [
      {
@@ -160,7 +183,8 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root",
-    "certificate": "NO_RESOLVING_EVIDENCE"
+    "certificate": "NO_RESOLVING_EVIDENCE",
+    "switch_key": "1111"
    },
    {
     "status": "UNKNOWN",
@@ -172,6 +196,7 @@
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Ramakrishna Pandit)::single::root",
     "certificate": "PARTIAL",
+    "switch_key": "1111",
     "variant_outcomes": [],
     "rule_outcomes": [
      {
@@ -233,6 +258,7 @@
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
     "certificate": "COMPLETE",
+    "switch_key": "1111",
     "variant_outcomes": [
      {
       "selection": {
@@ -287,6 +313,7 @@
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Samskara Kaustubha (Anantadeva)::single::root",
     "certificate": "COMPLETE",
+    "switch_key": "1111",
     "variant_outcomes": [],
     "rule_outcomes": [
      {
@@ -318,10 +345,12 @@
     "reason": "PROFILE_HAS_NO_GATING_CONDITION",
     "rejected_candidates": [],
     "profile_id": "chhathi_shashthi_puja::Vishnu Purana::single::root",
-    "certificate": "NO_RESOLVING_EVIDENCE"
+    "certificate": "NO_RESOLVING_EVIDENCE",
+    "switch_key": "1111"
    }
   ],
   "voting_profile_ids": [
+   "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
    "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
    "chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root",
    "chhathi_shashthi_puja::Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)::single::root",
@@ -339,6 +368,7 @@
   "rejected_candidates": [],
   "profile_id": "travel::Muhurta Ganapati::1885_naval_kishore_scan::root",
   "certificate": "PARTIAL",
+  "switch_key": "1111",
   "variant_outcomes": [],
   "rule_outcomes": [
    {
@@ -423,6 +453,7 @@
   "rejected_candidates": [],
   "profile_id": "vivah::Muhurta Martanda (Narayana)::single::commentary",
   "certificate": "PARTIAL",
+  "switch_key": "1111",
   "variant_outcomes": [],
   "rule_outcomes": [
    {

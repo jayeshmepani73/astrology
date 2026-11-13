@@ -1,0 +1,62 @@
+import json
+from pathlib import Path
+P=Path('/workspace/research/muhurta_activity_rules/architecture')
+S='https://json-schema.org/draft/2020-12/schema'
+str_=lambda:{'type':'string','minLength':1}
+D={}
+D['field']={'type':'string','pattern':'^[a-z_]+(\\.[a-z_]+)*$'}
+D['scalar']={'oneOf':[{'type':'string'},{'type':'boolean'},{'type':'integer','minimum':-9007199254740991,'maximum':9007199254740991}]}
+D['predicate']={'oneOf':[
+ {'type':'object','required':['op','field','values'],'additionalProperties':False,'properties':{'op':{'const':'MEMBER'},'field':{'$ref':'#/$defs/field'},'values':{'type':'array','minItems':1,'items':{'$ref':'#/$defs/scalar'}}}},
+ {'type':'object','required':['op','field','value'],'additionalProperties':False,'properties':{'op':{'const':'CONTAINS'},'field':{'$ref':'#/$defs/field'},'value':{'type':'string'}}},
+ {'type':'object','required':['op','field','threshold'],'additionalProperties':False,'properties':{'op':{'enum':['GE','GT']},'field':{'$ref':'#/$defs/field'},'threshold':{'type':'integer','minimum':-9007199254740991,'maximum':9007199254740991}}},
+ {'type':'object','required':['op','left','right'],'additionalProperties':False,'properties':{'op':{'const':'EQ_FIELDS'},'left':{'$ref':'#/$defs/field'},'right':{'$ref':'#/$defs/field'}}},
+ {'type':'object','required':['op','args'],'additionalProperties':False,'properties':{'op':{'enum':['ALL','ANY']},'args':{'type':'array','minItems':1,'items':{'$ref':'#/$defs/predicate'}}}},
+ {'type':'object','required':['op','arg'],'additionalProperties':False,'properties':{'op':{'const':'NOT'},'arg':{'$ref':'#/$defs/predicate'}}},
+ {'type':'object','required':['op','term','reason'],'additionalProperties':False,'properties':{'op':{'const':'NOT_STATED'},'term':{'type':'string'},'reason':{'type':'string'}}},
+ {'type':'object','required':['op','field','rel','value'],'additionalProperties':False,'properties':{'op':{'const':'CMP'},'field':{'$ref':'#/$defs/field'},'rel':{'enum':['LT','EQ','GT']},'value':{'$ref':'#/$defs/exact'}}},
+ {'type':'object','required':['op','flag','if_on','if_off'],'additionalProperties':False,'properties':{'op':{'const':'SWITCH'},'flag':{'enum':['include_adjacent_verse_tags','include_cross_source_definitions','include_cross_source_readings','include_synonym_gloss_decodings']},'if_on':{'$ref':'#/$defs/predicate'},'if_off':{'$ref':'#/$defs/predicate'}}}]}
+D['exact']={'type':'object','required':['numerator','denominator'],'additionalProperties':False,'properties':{'numerator':{'type':'string','pattern':'^-?[0-9]+$'},'denominator':{'type':'string','pattern':'^[1-9][0-9]*$'}}}
+D['model']={'type':'object','required':['effect','predicate','applicability','grade','limitations','endpoints','formalization','model_origin'],'properties':{
+ 'effect':{'enum':['FORBID','REQUIRE','ALLOW','RECOMMEND','QUALIFIED','CANCEL_GUARD']},'predicate':{'$ref':'#/$defs/predicate'},'applicability':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/predicate'}]},
+ 'grade':{'type':['string','null']},'limitations':{'type':'array','items':{'type':'string'}},'endpoints':str_(),'formalization':str_(),'model_origin':str_(),
+ 'alternatives':{'type':'object','additionalProperties':{'$ref':'#/$defs/predicate'}},'alternative_group':{'type':'string'},
+ 'day_count':{'type':'object','required':['event','origin_convention'],'properties':{'origin_convention':{'const':'NOT_STATED'}}}}}
+ROLES=['PROVENANCE_ONLY','NON_RESOLVING_EVIDENCE','SUBTYPE_UNBOUND_EVIDENCE','MODERN_FACTOR_OUT_OF_SCOPE','GATING_CONDITION','NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D','NOT_DECIDING:UNTAGGED_PAIR_SUPPORT']
+D['record']={'type':'object','required':['id','activity_id','raw','ledger','active','profile_id','role','execution_state','model','variant_group_ids','profile_certificate','support_class','factor_normalized'],
+ 'properties':{'id':str_(),'activity_id':str_(),'raw':{'type':'object','required':['id','factor','interpretation','citation']},
+ 'ledger':{'enum':['ACTIVE','PROVENANCE_SOURCE_BUNDLE','PROVENANCE_ARCHITECT_EXCLUDED','PROVENANCE_SOURCE_BUNDLE_AND_ARCHITECT_EXCLUDED']},'active':{'type':'boolean'},
+ 'role':{'anyOf':[{'enum':ROLES},{'type':'string','pattern':'^NON_GATING:[A-Z0-9_]+$'}]},
+ 'execution_state':{'enum':[None,'EXECUTABLE','PARTIAL','NON_EXECUTABLE','NOT_FORMALIZED']},'model':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/model'}]},
+ 'variant_group_ids':{'type':'array','items':{'type':'string'}},'hora_term_semantics':{'enum':[None,'CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA','D2_VARGA_DIVISION_NOT_PLANETARY_HORA','AMBIGUOUS_NOT_IMPLEMENTED']}},
+ 'allOf':[{'if':{'properties':{'execution_state':{'const':'EXECUTABLE'}}},'then':{'properties':{'model':{'$ref':'#/$defs/model'}}}},
+          {'if':{'properties':{'execution_state':{'enum':['NON_EXECUTABLE','NOT_FORMALIZED','PARTIAL']}}},'then':{'properties':{'blocker_code':str_()},'required':['blocker_code']}}]}
+D['normalized_corpus']={'type':'object','required':['kind','version','records','counts'],'properties':{'kind':{'const':'normalized_corpus'},'version':{'const':'4.0.0'},'records':{'type':'array','minItems':1,'items':{'$ref':'#/$defs/record'}}}}
+D['profile']={'type':'object','required':['id','activity_id','work_key','edition_family','layer','gating_record_ids','certificate','blockers','variant_group_ids'],'properties':{'certificate':{'$ref':'#/$defs/certificate'},'certificate_by_switch':{'type':'object','minProperties':16,'maxProperties':16,'propertyNames':{'pattern':'^[01]{4}$'},'additionalProperties':{'$ref':'#/$defs/certificate'}},'layer':{'enum':['root','commentary']}}}
+D['certificate']={'enum':['COMPLETE','PARTIAL','UNRESOLVED','NO_GATING_CONDITION','NO_RESOLVING_EVIDENCE','NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED','NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF']}
+D['profiles']={'type':'object','required':['kind','profiles'],'properties':{'profiles':{'type':'array','items':{'$ref':'#/$defs/profile'}}}}
+D['edge']={'type':'object','required':['id','raw','source_relation','target_profiles','runtime','executable'],'properties':{'source_relation':{'enum':['SAME_SOURCE','CROSS_SOURCE_NOT_APPLIED','CROSS_EDITION_OR_LAYER_NOT_APPLIED']},
+ 'runtime':{'oneOf':[{'type':'null'},{'type':'object','required':['mode','targets'],'properties':{'mode':{'enum':['CANCEL','RESTRICT','NON_CANCELLATION_ASSERTION','ENCODED_IN_APPLICABILITY','ATTRIBUTED_ALTERNATIVE_VARIANT','NO_TARGET_REMEDY','NO_TARGET_CUSTOM_DEFERENCE','CROSS_ACTIVITY_SCOPE_CONFIRMATION']},'guard':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/predicate'}]}}}]}},
+ 'if':{'properties':{'source_relation':{'not':{'const':'SAME_SOURCE'}}}},'then':{'properties':{'executable':{'const':False},'runtime':{'type':'null'}}}}
+D['precedence']={'type':'object','required':['kind','edges'],'properties':{'edges':{'type':'array','items':{'$ref':'#/$defs/edge'}}}}
+D['variant_group']={'type':'object','required':['id','origin','status','default','options','scope'],'properties':{'default':{'const':'ALL_UNRESOLVED'},'options':{'type':'array','minItems':2,'items':{'type':'object','required':['id','label','member_record_ids'],'properties':{'member_record_ids':{'type':'array','items':{'type':'string'}}}}}}}
+D['variants']={'type':'object','required':['kind','groups'],'properties':{'groups':{'type':'array','items':{'$ref':'#/$defs/variant_group'}}}}
+FL=['apply_in_source_edges','apply_newentry_navamsha_exception','apply_short_travel_panchaka_exception','apply_dikshula_remedy_cancellations','enable_profile_local_permissions','include_modern_and_documentary_profiles',
+    'include_adjacent_verse_tags','include_cross_source_definitions','include_cross_source_readings','include_synonym_gloss_decodings']
+D['config']={'type':'object','required':['kind','version','mode','evaluation_mode','optional_flags','disabled_rule_ids','tradition_selection','profile_selection'],'properties':{
+ 'mode':{'const':'EXTRACT'},'evaluation_mode':{'enum':['WITH_CANCELLATIONS','WITHOUT_CANCELLATIONS']},
+ 'optional_flags':{'type':'object','required':FL,'additionalProperties':False,'properties':{f:{'type':'boolean'} for f in FL}},
+ 'disabled_rule_ids':{'type':'array','uniqueItems':True,'items':{'type':'string'}},'tradition_selection':{'type':'object','additionalProperties':{'type':'string'}},'profile_selection':{'type':'object','additionalProperties':{'type':'string'}}}}
+D['input_fields']={'type':'object','required':['kind','fields'],'properties':{'fields':{'type':'object','additionalProperties':{'type':'object','required':['type'],'properties':{'type':{'enum':['boolean','integer','string','string_set','exact']},'minimum':{'type':'integer'},'maximum':{'type':'integer'},'exclusive_maximum':{'type':'integer'}}}}}}
+D['evaluation_spec']={'type':'object','required':['kind','verdicts','activities','status','pass','spec_version','independent_primary_verification','changelog','conformance_fixtures','porting_checklist','switches','input_fields','definitions'],'properties':{'status':{'const':'FINAL'},'pass':{'const':'7D'},'independent_primary_verification':{'const':0},'changelog':{'type':'array','minItems':1},'porting_checklist':{'type':'array','minItems':1,'items':str_()},'activities':{'type':'array','minItems':59,'maxItems':59,'items':{'type':'object','required':['activity_id','priority','required_inputs_executable','factor_status','profiles','complete_profile_ids']}}}}
+D['result']={'type':'object','required':['status','valid','computed_value','reason','rejected_candidates'],'properties':{'status':{'enum':['ALLOWED','FORBIDDEN','QUALIFIED','VARIANT','NOT_STATED','CANCELLED','UNKNOWN','INVALID_INPUT','SELECTED','NONE','STATED','NOT_STATED_IN_TEXTS','modern_factor_out_of_scope','TEXT_TIED_RETAINED','NOT_ACTIVE','RECORD_STATUS','RESOLVED']},'valid':{'type':'boolean'},'reason':str_(),'rejected_candidates':{'type':'array'}}}
+SRC={'type':'object','required':['witness_id','work','same_text_works','author_group','tradition','citation','file','line_start','line_end','quote_span','quote_sha256','file_sha256','classical'],
+ 'properties':{'classical':{'const':True},'quote_sha256':{'type':'string','pattern':'^[0-9a-f]{64}$'},'file_sha256':{'type':'string','pattern':'^[0-9a-f]{64}$'},'quote_span':{'type':'string','minLength':1},'line_start':{'type':['integer','null']},'line_end':{'type':['integer','null']}}}
+D['definition']={'type':'object','required':['id','term','kind','field','members','predicate','not_stated_members','status','judgment_calls','source','scope_rule','conflicts_with','unlocks'],
+ 'properties':{'kind':{'enum':['tithi','nak','sign']},'decoding_kinds':{'type':'array','items':{'enum':['plain_name','table_word','synonym_gloss','undecodable','reading_unconfirmed','not_stated_member','gloss_only_member']}},'status':{'enum':['USABLE','READING_UNCERTAIN','OCR_LACUNA_NAMES_ONLY_IN_MODERN_GLOSS']},'members':{'oneOf':[{'type':'null'},{'type':'array','items':{'type':['integer','string']}}]},
+  'predicate':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/predicate'}]},'source':SRC,'conflicts_with':{'type':'array','items':{'type':'string'}},
+  'unlocks':{'type':'array','items':{'type':'object','required':['record_id','scope'],'properties':{'scope':{'enum':['same_text','same_tradition','cross_source']}}}}}}
+D['definitions']={'type':'object','required':['kind','version','policy','token_map','excluded_tokens','witnesses','definitions','terms_not_stated_in_records'],'properties':{'kind':{'const':'definitions_registry'},'definitions':{'type':'array','minItems':1,'items':{'$ref':'#/$defs/definition'}}}}
+out={'$schema':S,'$id':'urn:jayesh:muhurta-activity-extract:4.0.0','title':'Muhurta activity rules — pass-4 architecture on frozen pass-7 corpus','description':'Validate an artifact with {"$ref":"#/$defs/<artifact>"}. Exact arithmetic: integers within +/-9007199254740991; no floats anywhere.','$defs':D}
+(P/'schema.json').write_text(json.dumps(out,indent=1)+'\n')
+print('ok')

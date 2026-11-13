@@ -2223,6 +2223,7 @@
    ],
    "scope": "CROSS_SOURCE",
    "sources": [
+    "Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
     "Baudhayaniya Brahmakarmasamuccaya::single::root",
     "Muhurta Ganapati::1910_claimed_typed::root",
     "Samskara Ganapati (Ramakrishna Pandit)::single::root",
@@ -3753,7 +3754,7 @@
   {
    "id": "P7-C09",
    "origin": "conflicts_pass7.json",
-   "title_verbatim": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary restricts JP to praudha on parent death",
+   "title_verbatim": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary: JP applies to a grown girl (praudha), even on the death of the parents (पित्रोर्मरणेपि)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -3916,7 +3917,7 @@
    ],
    "scope": "CROSS_SOURCE",
    "sources": [
-    "Jyotirnibandha::single::root",
+    "Jyotirnibandha quoting Narada (work not specified in quotation)::single::root",
     "Muhurta Chintamani::single::root",
     "Muhurta Martanda (Narayana)::single::commentary",
     "Muhurtha (B.V.Raman)::single::root",
@@ -3924,6 +3925,108 @@
     "Narada Samhita (Jyotisha)::single::root",
     "Shighrabodha (with Hindi commentary)::single::root",
     "Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root"
+   ]
+  },
+  {
+   "id": "P7D-C01",
+   "origin": "conflicts_pass7d.json",
+   "title_verbatim": "Simanta and Guru/Shukra combustion: Raman ignores combustion; Piyushadhara limits the no-fault rule",
+   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "options": [
+    {
+     "id": "SIMANTONNAYANA-008",
+     "label": "Raman, Muhurtha, 1948 first-edition witness, VII p.58",
+     "member_record_ids": [
+      "SIMANTONNAYANA-008"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "SIMANTONNAYANA-012",
+     "label": "MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288",
+     "member_record_ids": [
+      "SIMANTONNAYANA-012"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "CROSS_SOURCE",
+   "sources": [
+    "Muhurta Chintamani::single::root",
+    "Muhurtha (B.V.Raman)::single::root"
+   ]
+  },
+  {
+   "id": "P7D-C02",
+   "origin": "conflicts_pass7d.json",
+   "title_verbatim": "Annaprashana and the year: VVS \"संवत्सरे वा\" (gloss \"वर्ष पर्यन्त\") vs Narada-in-Nirnayasindhu \"संवत्सरे वा संपूर्णे\" and Shankha \"संवत्सरेऽन्नप्राशनम्\"",
+   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "options": [
+    {
+     "id": "ANNAPRASHANA-017",
+     "label": "VrddhaVasisthaSamhita27.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed27/PDF41",
+     "member_record_ids": [
+      "ANNAPRASHANA-017"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "ANNAPRASHANA-007-P3C01",
+     "label": "Nirnayasindhu III purvardha, Annaprashana",
+     "member_record_ids": [
+      "ANNAPRASHANA-007-P3C01"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "ANNAPRASHANA-007-P3C03",
+     "label": "Nirnayasindhu III purvardha, Annaprashana",
+     "member_record_ids": [
+      "ANNAPRASHANA-007-P3C03"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "CROSS_SOURCE",
+   "sources": [
+    "Nirnayasindhu::single::root",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root"
+   ]
+  },
+  {
+   "id": "P7D-C03",
+   "origin": "conflicts_pass7d.json",
+   "title_verbatim": "Jatakarma during another impurity: Dharmasindhu Marathi translation says birth impurity (\"सपिंडाचें सोयर\"); the 1907 Sanskrit says \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
+   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "READING_VARIANT",
+   "record_alternatives": "JATAKARMA-004-P3C03",
+   "options": [
+    {
+     "id": "READING_MARATHI_TRANSLATION",
+     "label": "Dharmasindhu Marathi translation: birth impurity (\"सपिंडाचें सोयर\")",
+     "member_record_ids": [
+      "JATAKARMA-004-P3C03"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "READING_SANSKRIT_1907",
+     "label": "Dharmasindhu 1907 Sanskrit: \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
+     "member_record_ids": [
+      "JATAKARMA-004-P3C03"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "IN_SOURCE",
+   "sources": [
+    "Dharmasindhu::single::root"
    ]
   },
   {
@@ -4018,6 +4121,108 @@
      "label": "definition reading parva=VVS",
      "member_record_ids": [
       "GARBHADHANA-002-P3C02"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Muhurta Chintamani::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-GRAIN_STORAGE-002-P3C03",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRAIN_STORAGE-002-P3C03",
+   "title_verbatim": "Fixed lagna.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "GRAIN_STORAGE-002-P3C03",
+   "definition_terms": [
+    "sthira_sign"
+   ],
+   "options": [
+    {
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
+     "member_record_ids": [
+      "GRAIN_STORAGE-002-P3C03"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "sthira_sign=VM",
+     "label": "definition reading sthira_sign=VM",
+     "member_record_ids": [
+      "GRAIN_STORAGE-002-P3C03"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Nirnayasindhu::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-GRIHA_PRAVESH_NEW-077",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRIHA_PRAVESH_NEW-077",
+   "title_verbatim": "Fixed lagna.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "GRIHA_PRAVESH_NEW-077",
+   "definition_terms": [
+    "sthira_sign"
+   ],
+   "options": [
+    {
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
+     "member_record_ids": [
+      "GRIHA_PRAVESH_NEW-077"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "sthira_sign=VM",
+     "label": "definition reading sthira_sign=VM",
+     "member_record_ids": [
+      "GRIHA_PRAVESH_NEW-077"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Shighrabodha (with Hindi commentary)::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-HARVEST-001-P3C02",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by HARVEST-001-P3C02",
+   "title_verbatim": "Fixed lagna for harvesting.",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "HARVEST-001-P3C02",
+   "definition_terms": [
+    "sthira_sign"
+   ],
+   "options": [
+    {
+     "id": "sthira_sign=SPLIT",
+     "label": "definition reading sthira_sign=SPLIT",
+     "member_record_ids": [
+      "HARVEST-001-P3C02"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "sthira_sign=VM",
+     "label": "definition reading sthira_sign=VM",
+     "member_record_ids": [
+      "HARVEST-001-P3C02"
      ],
      "dropped_inactive_ids": []
     }
@@ -4151,6 +4356,40 @@
    "scope": "DEFINITION_VARIANT",
    "sources": [
     "Narada Purana (Purvabhaga 1.56, jyotisha)::single::root"
+   ]
+  },
+  {
+   "id": "P4C-DEFVAR-SIMANTONNAYANA-086",
+   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-086",
+   "title_verbatim": "Lagna other than movable (cara).",
+   "status": "UNRESOLVED",
+   "default": "ALL_UNRESOLVED",
+   "kind": "DEFINITION_VARIANT",
+   "record_alternatives": "SIMANTONNAYANA-086",
+   "definition_terms": [
+    "chara_sign"
+   ],
+   "options": [
+    {
+     "id": "chara_sign=SPLIT",
+     "label": "definition reading chara_sign=SPLIT",
+     "member_record_ids": [
+      "SIMANTONNAYANA-086"
+     ],
+     "dropped_inactive_ids": []
+    },
+    {
+     "id": "chara_sign=VM",
+     "label": "definition reading chara_sign=VM",
+     "member_record_ids": [
+      "SIMANTONNAYANA-086"
+     ],
+     "dropped_inactive_ids": []
+    }
+   ],
+   "scope": "DEFINITION_VARIANT",
+   "sources": [
+    "Shighrabodha (with Hindi commentary)::single::root"
    ]
   },
   {

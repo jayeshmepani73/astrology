@@ -54,3 +54,38 @@ J_STATUS = {'J-1':'KEPT (relayed by J)','J-2':'KEPT (relayed by J)','J-3':'KEPT 
 JUDGMENT_CALLS['J-15'] = ('NEW (PASS4C/PASS7C step, for J): after PASS7C tagged CHHATHI_SHASHTHI_PUJA-006 (first yama of night) and -010 (pradosha, Samskararatnamala quoted in BKS) direct_activity, both REQUIREs of the BKS profile apply'
     ' conjunctively (the declared time must lie in both named segments). PASS7B answers.2b says no quote joins them; reading them as alternatives would need a stated "or". Before PASS7C first-yama-only was ALLOWED; now FORBIDDEN (REQUIREMENT_UNMET).')
 J_STATUS['J-15']='OPEN for J'
+
+# ---- PASS7D: J's answers (relayed by J, 2026-11-13 17:49 IST) ----
+JUDGMENT_CALLS['J-11'] += ' PASS7D: CONFIRMED by J (relayed by J): rikta etc. use the cyclic repeat NP 1.56.136 states.'
+JUDGMENT_CALLS['J-12'] = ('ANSWERED by J (relayed by J, PASS7D): deity names are decoded ONLY via a cited corpus deity-to-nakshatra table (T-MC-2.1, T-BS-97.4-5, T-VVS-14.1 and its gloss, T-NS-74-gloss, T-VMO-246;'
+    ' quotes re-read from the frozen files and sha256-pinned, build_scripts/decodings.py). The PASS7D-confirmed MC decodings cite their table rows. Synonym/gloss/ordinal decodings carry decoding_kind=synonym_gloss'
+    ' (J named आग्नेय, अहि, अन्त्य) and decide only while include_synonym_gloss_decodings=true (default true). PASS7D OCR readings (31 confirmed + Vidyamadhaviya 1.17 corrected) are clean and cite the PASS7D page transcription.'
+    ' NS साधारण भरणी is Hindi-gloss only → not_stated member (does not decide). NP chara/ugra stay READING_UNCERTAIN (non-deciding). OCR tokens PASS7D did not confirm stay non-deciding.')
+JUDGMENT_CALLS['J-13'] = 'CONFIRMED by J (relayed by J, PASS7D): Abhijit stays a member of MC kshipra with span NOT_STATED (NOT_STATED member; MC kshipra predicates PARTIAL).'
+JUDGMENT_CALLS['J-14'] = ('CONFIRMED by J (relayed by J, PASS7D): the Narada Samhita 6.33-34 label alignment (chara/mridu/ugra) stays, tagged decoding_basis=cross_source_reading with citations to the NP 1.56.177-179 structure'
+    ' and the clean parallel copy (W-NS-6.33-34-parallel), behind include_cross_source_readings (default true).')
+JUDGMENT_CALLS['J-15'] = ('ANSWERED by J (relayed by J, PASS7D): AND CHHATHI_SHASHTHI_PUJA-006 and -010 only if they come from the same text (one profile); different sources stay in separate profiles and are never combined.'
+    ' Verified: -006 is the Brahmakarmasamuccaya procedure itself; -010 is a mediated quotation of the Samskararatnamala (witness_relationship=mediated_quotation, attributed_authority=Samskararatnamala)'
+    ' → different source → separate profiles (no conjunction). Applied to every mediated_quotation record (profile "<host> quoting <authority>").')
+J_STATUS.update({'J-11': 'CONFIRMED (relayed by J, PASS7D)', 'J-12': 'ANSWERED (relayed by J, PASS7D)', 'J-13': 'CONFIRMED (relayed by J, PASS7D)', 'J-14': 'CONFIRMED (relayed by J, PASS7D)', 'J-15': 'ANSWERED (relayed by J, PASS7D): separate profiles'})
+JUDGMENT_CALLS['J-16'] = ('NEW (PASS7D, for J): decoding_kind=synonym_gloss is applied to every token decoded only through a gloss/synonym/ordinal, not only the three J named (also NS सूर्य/द्विदैवत्य/अम्बुप/अहि/अन्त्य,'
+    ' VVS सर्प/सुरसचिव/अन्त्य, NP dvidaivatya/antya/ahi). Tokens no cited table decodes (VVS पुरन्दर, कोणप, शिव, अम्बुजयोनि, सौम्य, श्वसनसख; NP sūrayā, indu) are NOT_STATED members; OCR-damaged VVS forms'
+    ' PASS7D did not confirm (पूवत्रितयं, मित्रक्षम्, श्रुतिभात्तितयं, पञ्चमस्द्भं) are NOT_STATED members. Per J-12, every other VVS 6.x star-list token comes from the djvu OCR and PASS7D confirmed only सुरसचिव (v.32), so they are non-deciding (NOT_STATED, reason OCR_READING_NOT_CONFIRMED_BY_PASS7D) whatever their decoding; the VVS star definitions unlock no record.')
+JUDGMENT_CALLS['J-17'] = ('NEW (PASS7D, for J): cross-source class resolution uses the classical definitions whose every token is decoded without a switch (no undecoded/unconfirmed/gloss-only token, no J-14 alignment) when at least one exists;'
+    ' definitions with undecoded tokens are silent on those members and are not counted as conflicting. If none is fully decoded, all usable definitions are used (conflicts → variants).')
+JUDGMENT_CALLS['J-18'] = ('NEW (PASS7D, for J): the Vidyamadhaviya commentary split of dual signs ("तस्य पूर्वमर्धं स्थिरमन्यच्चरम्") is encoded with the half-sign boundary at 15° of the sign (exact 15/1), assuming the'
+    ' standard 30° sign, which the quote does not state; the point 15° itself is NOT_STATED (no endpoint convention in the text). Applied to lagna.sign via lagna.degree_in_sign; for other sign fields the dual-sign part is NOT_STATED.')
+JUDGMENT_CALLS['J-19'] = ('NEW (PASS7D, for J): GRIHA_PRAVESH_AFTER_TRAVEL-002 (moved to travel by PASS7D) and TRAVEL-019 state the same MC 11.80-81 exception in the same profile (P7D-N02). It is kept (ID and evidence) as'
+    ' NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02 and counted once, through TRAVEL-019 (the record already modelled as the P4-EDGE-021/022 guard). No precedence between them is asserted.')
+JUDGMENT_CALLS['J-20'] = ('NEW (PASS7D, for J): SURGERY_MEDICAL-001-P3C05 (KP p.162) and SURGERY_MEDICAL-005 (Raman p.167) now state that 4th/9th/14th are PRESCRIBED; encoded ALLOW tithi.ordinal ∈ {4,9,14} (J-1: prescribed → ALLOW, not REQUIRE).'
+    ' Previously SURGERY_MEDICAL-001-P3C05 resolved "Rikta" through cross-source definitions; the numbers are now in the record.')
+for k in ('J-16', 'J-17', 'J-18', 'J-19', 'J-20'): J_STATUS[k] = 'OPEN for J (PASS7D)'
+DAY_ORIGIN_NOT_STATED = {'event': 'birth', 'origin_convention': 'NOT_STATED', 'basis': 'MC 5.15 "दन्तार्कभूपधृतिदिङ्मितवासरे" counts days but states no origin (whether the birth day is day 0 or day 1); caller declares birth.relative_day under its own convention (SPEC 0.3)'}
+M('CRADLING-001-P3C01', 'ALLOW', m('birth.relative_day', [32, 12, 16, 18, 10]), None,
+  'PASS7D: MC 5.15 "दन्तार्कभूपधृतिदिङ्मितवासरे … दोलाधिरूढिः": cradle-mounting on day 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति) or 10 (दिक्), counted from birth (event). Bare list of day alternatives → ALLOW (J-1). Day-count origin NOT_STATED (caller-declared ordinal).',
+  ['J-1'], notes=['day_count: event=birth, origin_convention=NOT_STATED (text gives none)'], supersedes_state='NOT_FORMALIZED')
+H['CRADLING-001-P3C01']['day_count'] = DAY_ORIGIN_NOT_STATED
+for rid, txt in [('SURGERY_MEDICAL-001-P3C05', 'KP p.162: operations … should commence on Chathurthi, Navami or Chathurdhasi (4th/9th/14th). PRESCRIBED, not avoided.'),
+                 ('SURGERY_MEDICAL-005', 'Raman p.167: surgery to be commenced on the 4th, 9th or 14th lunar day. PRESCRIBED, not avoided.')]:
+    M(rid, 'ALLOW', m('tithi.ordinal', [4, 9, 14]), None, 'PASS7D: ' + txt + ' Prescribed values → ALLOW (J-1, J-20). tithi.ordinal is the paksha ordinal 1..15 (both pakshas; the text names no paksha).', ['J-1', 'J-20'],
+      supersedes_state='EXECUTABLE (ALLOW via cross-source rikta)' if rid.endswith('P3C05') else 'NOT_FORMALIZED')

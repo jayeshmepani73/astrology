@@ -76,6 +76,13 @@
     "dual"
    ]
   },
+  "lagna.degree_in_sign": {
+   "type": "exact",
+   "minimum": 0,
+   "exclusive_maximum": 30,
+   "unit": "degree of arc within the lagna sign (exact rational, 0 <= d < 30)",
+   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it; boundary 15 = NOT_STATED (J-18). 30-degree sign assumed."
+  },
   "lagna.sign": {
    "type": "string",
    "enum": [

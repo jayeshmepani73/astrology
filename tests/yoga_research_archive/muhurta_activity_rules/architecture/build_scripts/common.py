@@ -22,8 +22,15 @@ def layer(r):
 def edition_family(r,wk):
     if wk=='Muhurta Ganapati':return '1885_naval_kishore_scan' if '1885' in r['edition'] else '1910_claimed_typed'
     return 'single'
+def is_mediated(r):return r.get('witness_relationship')=='mediated_quotation' and bool(r.get('attributed_authority'))
+def source_key(r):
+    """PASS7D J-15 (relayed by J): a mediated quotation is a different source from its host text -> its own profile,
+    '<host work> quoting <attributed authority>'; never combined with the host's own rules."""
+    wk=work_key(r['source_work'])
+    if is_mediated(r):wk=wk+' quoting '+re.sub(r'[\s]*[0-9][0-9.–\-]*$','',r['attributed_authority']).strip()
+    return wk
 def profile_id(r):
-    wk=work_key(r['source_work']);return f"{ACT_OF[r['id']]}::{wk}::{edition_family(r,wk)}::{layer(r)}"
+    wk=source_key(r);return f"{ACT_OF[r['id']]}::{wk}::{edition_family(r,work_key(r['source_work']))}::{layer(r)}"
 def support_class(r):
     s=r.get('source_activity_pair_support')
     if s is None:return 'LEGACY_ACTIVITY_FILED_UNTAGGED'

@@ -10,7 +10,10 @@ from fractions import Fraction
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
-FROZEN = HERE / 'frozen_pass7'
+FROZEN = HERE / 'frozen_pass7'      # pass-7 tree: sources and files PASS7D did not re-issue
+FROZEN7D = HERE / 'frozen_pass7d'   # PASS7D: rules.json, precedence_pass7, conflicts_pass7/7d, page transcriptions
+DEFAULT_KEY = '1111'
+SWITCH_FLAGS = ['include_adjacent_verse_tags', 'include_cross_source_definitions', 'include_cross_source_readings', 'include_synonym_gloss_decodings']
 SAFE_INT = 9007199254740991          # named bound, criterion 4
 MAX_VARIANT_COMBINATIONS = 4096      # named guard against combinatorial explosion
 ALL_UNRESOLVED = 'ALL_UNRESOLVED'
@@ -58,7 +61,7 @@ def validate_facts(facts):
         elif t == 'integer':
             bad = not is_int or abs(v) > SAFE_INT or ('minimum' in spec and v < spec['minimum']) or ('maximum' in spec and v > spec['maximum'])
         elif t == 'exact':
-            q = to_exact(v); bad = q is None or ('minimum' in spec and q < spec['minimum'])
+            q = to_exact(v); bad = q is None or ('minimum' in spec and q < spec['minimum']) or ('exclusive_maximum' in spec and q >= spec['exclusive_maximum'])
         elif t == 'string':
             bad = not isinstance(v, str) or not v or ('enum' in spec and v not in spec['enum'])
         elif t == 'string_set':
@@ -113,21 +116,49 @@ def ev(n, f):
         v = ev(n['arg'], f); return None if v is None else not v
     if op == 'NOT_STATED':  # PASS4B: conjunct whose term the text does not define (e.g. P7-EDGE-001 masam antarat); always UNKNOWN, never guessed
         return None
+    if op == 'CMP':  # PASS7D: exact rational comparison (Fraction), e.g. lagna.degree_in_sign < 15
+        v = f.get(n['field'])
+        if v is None: return None
+        a, b = to_exact(v), to_exact(n['value'])
+        is_lt, is_eq = a < b, a == b
+        return {'LT': is_lt, 'EQ': is_eq, 'GT': not is_lt and not is_eq}[n['rel']]
+    if op == 'SWITCH':
+        raise ValueError('SWITCH node must be specialised with the active flags before evaluation')
     raise ValueError('non-whitelisted op ' + op)
+
+def specialize(n, flags):
+    """PASS7D: replace every SWITCH node by its if_on / if_off branch under the active evidence switches."""
+    if n is None: return None
+    if n['op'] == 'SWITCH': return specialize(n['if_on'] if flags[n['flag']] else n['if_off'], flags)
+    out = dict(n)
+    if 'args' in n: out['args'] = [specialize(a, flags) for a in n['args']]
+    if 'arg' in n: out['arg'] = specialize(n['arg'], flags)
+    return out
+def switch_key(flags): return ''.join('1' if flags[f] else '0' for f in SWITCH_FLAGS)
+def rec_role_state(rid, flags):
+    r = REC[rid]
+    if r.get('by_switch'): return tuple(r['by_switch'][switch_key(flags)])
+    return r['role'], r['execution_state']
+def gating_ids(prof, flags):
+    g = prof.get('gating_record_ids_by_switch')
+    return g[switch_key(flags)] if g else prof['gating_record_ids']
+def certificate(prof, flags): return prof['certificate_by_switch'][switch_key(flags)]
 
 def fields_in(n, acc=None):
     acc = set() if acc is None else acc
     if n is None: return acc
     for k in ('field', 'left', 'right'):
         if k in n: acc.add(n[k])
+    for k in ('if_on', 'if_off'):  # SWITCH: both branches
+        if k in n: fields_in(n[k], acc)
     for a in n.get('args', []): fields_in(a, acc)
     if 'arg' in n: fields_in(n['arg'], acc)
     return acc
 
 # ------------------------------------------------------------------ rule evaluation (criterion 3: named booleans)
-def evaluate_rule(rid, facts, alternative=None):
-    rec = REC[rid]; m = rec['model']
-    pred = m['alternatives'][alternative] if alternative else m['predicate']
+def evaluate_rule(rid, facts, alternative=None, flags=None):
+    rec = REC[rid]; m = rec['model']; flags = CONFIG['optional_flags'] if flags is None else flags
+    pred = specialize(m['alternatives'][alternative] if alternative else m['predicate'], flags)
     app_value = True if m['applicability'] is None else ev(m['applicability'], facts)
     pred_value = ev(pred, facts)
     is_not_applicable = app_value is False
@@ -152,18 +183,18 @@ def variant_dimensions(prof, cfg):
     """Returns (dims, selection_disabled). dim = (group_id, kind, {option: in-profile members}, options to evaluate).
     IN_SOURCE groups expand inside the profile; CROSS_SOURCE groups never resolve inside a profile and only act
     when the caller selects an option (then the other options' members are disabled)."""
-    gating = set(prof['gating_record_ids']); dims = []; sel_disabled = set()
+    flags = cfg['optional_flags']; gating = set(gating_ids(prof, flags)); dims = []; sel_disabled = set()
     for gid in prof['variant_group_ids']:
         g = GROUPS[gid]; sel = cfg['tradition_selection'].get(gid, ALL_UNRESOLVED)
         is_in_source = g['scope'] == 'IN_SOURCE'
         if g.get('conditional_scope'):  # PASS4C J-7 revert: reading of how far a record's condition extends over another group's options
             cs = g['conditional_scope']
-            if cs['record'] in gating and REC[cs['record']]['execution_state'] == 'EXECUTABLE':
+            if cs['record'] in gating and rec_role_state(cs['record'], flags)[1] == 'EXECUTABLE':
                 opts = [o['id'] for o in g['options']]
                 dims.append((gid, 'COND', cs, opts if sel == ALL_UNRESOLVED else [sel]))
             continue
         if g.get('record_alternatives'):
-            if g['record_alternatives'] in gating and REC[g['record_alternatives']]['execution_state'] == 'EXECUTABLE':
+            if g['record_alternatives'] in gating and rec_role_state(g['record_alternatives'], flags)[1] == 'EXECUTABLE' and REC[g['record_alternatives']]['model'].get('alternatives'):
                 opts = [o['id'] for o in g['options']]
                 dims.append((gid, 'ALT', {o: {g['record_alternatives']} for o in opts}, opts if sel == ALL_UNRESOLVED else [sel]))
             continue
@@ -189,12 +220,12 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
     perms_on = flags['enable_profile_local_permissions']
     skip = set(cfg['disabled_rule_ids']) | disabled
     outs = {}
-    for rid in prof['gating_record_ids']:
+    for rid in gating_ids(prof, flags):
         rec = REC[rid]
-        if rec['execution_state'] != 'EXECUTABLE': continue
+        if rec_role_state(rid, flags)[1] != 'EXECUTABLE': continue
         if rid in skip: outs[rid] = {'record_id': rid, 'outcome': 'DISABLED', 'effect': rec['model']['effect']}; continue
         if rec['model']['effect'] in ('ALLOW', 'RECOMMEND') and not perms_on: outs[rid] = {'record_id': rid, 'outcome': 'SKIPPED_BY_FLAG', 'effect': rec['model']['effect']}; continue
-        outs[rid] = evaluate_rule(rid, facts, alts.get(rid))
+        outs[rid] = evaluate_rule(rid, facts, alts.get(rid), flags)
     applied_edges = []
     for e in EDGES:
         rt = e['runtime']
@@ -206,7 +237,7 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
             cancel_true = guard_state == 'GUARD_TRUE'; cancel_unknown = guard_state == 'GUARD_UNKNOWN'
         else:  # RESTRICT: targets cancelled only if guard TRUE and exception record matched
             if rt.get('guard_source_record') in skip: continue  # caller selected an option that disables the record whose conditions form this guard
-            gv = ev(rt['guard'], facts)
+            gv = ev(specialize(rt['guard'], flags), facts)
             if rt.get('exception_record'):
                 x = outs.get(rt['exception_record'])
                 exc_ok = x is not None and x['outcome'] == 'ALLOW_MATCHED'
@@ -241,13 +272,16 @@ def evaluate_combination(prof, facts, cfg, disabled, alts, edge_option):
 def evaluate_profile(pid, facts, cfg):
     prof = PROFILES[pid]
     is_modern_profile = any(REC[r]['raw'].get('text_type') in MODERN_TEXT_TYPES for r in prof['record_ids'])
-    base = {'profile_id': pid, 'certificate': prof['certificate']}
+    flags = cfg['optional_flags']; cert = certificate(prof, flags)
+    base = {'profile_id': pid, 'certificate': cert, 'switch_key': switch_key(flags)}
     if is_modern_profile and not cfg['optional_flags']['include_modern_and_documentary_profiles']:
         return result('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG', **base)
-    if prof['certificate'] in ('NO_GATING_CONDITION', 'NO_RESOLVING_EVIDENCE'):
+    if cert in ('NO_GATING_CONDITION', 'NO_RESOLVING_EVIDENCE'):
         return result('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION', **base)
-    if prof['certificate'] == 'NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED':  # J decision 4 / PASS7B: unresolved pair support never decides
+    if cert == 'NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED':  # J decision 4 / PASS7D: unresolved pair support never decides
         return result('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED', **base)
+    if cert == 'NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF':  # PASS7D: include_adjacent_verse_tags=false and only adjacent-verse evidence remained
+        return result('NOT_STATED', 'PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF', **base)
     dims, sel_disabled = variant_dimensions(prof, cfg)
     n = 1
     for d in dims: n *= len(d[3])
@@ -269,8 +303,8 @@ def evaluate_profile(pid, facts, cfg):
     first = combos[0][1]
     detail = dict(base, variant_outcomes=[{'selection': l, 'status': c['status'], 'reason': c['reason'], 'rejected': c['rejected'], 'applied_edges': c['applied_edges']} for l, c in combos] if len(combos) > 1 else [],
                   rule_outcomes=first['rule_outcomes'] if len(combos) == 1 else None,
-                  unevaluated_gating_record_ids=[r for r in prof['gating_record_ids'] if REC[r]['execution_state'] != 'EXECUTABLE'], disabled_by_selection=sorted(sel_disabled))
-    certified = prof['certificate'] == 'COMPLETE'
+                  unevaluated_gating_record_ids=[r for r in gating_ids(prof, flags) if rec_role_state(r, flags)[1] != 'EXECUTABLE'], disabled_by_selection=sorted(sel_disabled))
+    certified = cert == 'COMPLETE'
     all_forbidden = statuses == ['FORBIDDEN']
     if not certified:
         if all_forbidden: return result('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE', rejected=first['rejected'], **detail)
@@ -289,7 +323,7 @@ def evaluate_activity(activity, facts, cfg=None):
     pids = select_profiles(activity, cfg)
     prs = [evaluate_profile(p, facts, cfg) for p in pids]
     voters = [r for r in prs if (r['certificate'] == 'COMPLETE' and r['reason'] not in ('PROFILE_EXCLUDED_BY_FLAG',)) or r['reason'] == 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE']
-    has_gating_text = any(PROFILES[p]['gating_record_ids'] for p in pids)
+    has_gating_text = any(gating_ids(PROFILES[p], cfg['optional_flags']) for p in pids)
     S = sorted({r['status'] for r in voters} - {'NOT_STATED'})
     rejected = [dict(x, profile_id=r['profile_id']) for r in voters for x in r['rejected_candidates']]
     common = {'profiles': prs, 'voting_profile_ids': [r['profile_id'] for r in voters], 'activity_id': activity}
@@ -364,13 +398,13 @@ def structural_checks():
     check('every_model_field_registered', not unreg, unreg)
     ops = set()
     def walk(n):
-        if n: ops.add(n['op']); [walk(a) for a in n.get('args', [])]; walk(n.get('arg'))
+        if n: ops.add(n['op']); [walk(a) for a in n.get('args', [])]; walk(n.get('arg')); walk(n.get('if_on')); walk(n.get('if_off'))
     for r in REC.values():
         if r['model']: walk(r['model']['predicate']); walk(r['model']['applicability'])
-    check('ast_ops_whitelisted', ops <= {'MEMBER', 'CONTAINS', 'GE', 'GT', 'EQ_FIELDS', 'ALL', 'ANY', 'NOT', 'NOT_STATED'}, sorted(ops))
+    check('ast_ops_whitelisted', ops <= {'MEMBER', 'CONTAINS', 'GE', 'GT', 'EQ_FIELDS', 'ALL', 'ANY', 'NOT', 'NOT_STATED', 'CMP', 'SWITCH'}, sorted(ops))
 
 def count_checks():
-    raw = json.loads((FROZEN / 'rules.json').read_text())
+    raw = json.loads((FROZEN7D / 'rules.json').read_text())
     recs = [r for a in raw.values() for r in a['rules']]
     excl = [r['id'] for r in recs if r.get('rule_architect_exclusion') is True]
     bundles = [r['id'] for r in recs if r['record_type'] == 'source_bundle']
@@ -394,10 +428,14 @@ def count_checks():
     check('dni_flags_exact', dni == ['SAGAI_VAGDANA-041', 'SIMANTONNAYANA-092'] and all(REC[i]['execution_state'] == 'NON_EXECUTABLE' and REC[i]['blocker_code'] == 'DO_NOT_IMPLEMENT' for i in dni), dni)
     check('SIMANTONNAYANA_151_executable', REC['SIMANTONNAYANA-151']['execution_state'] == 'EXECUTABLE')
     # conflicts verbatim
-    for f in ['conflicts_pass6.json', 'conflicts_pass7.json']:
-        for c in json.loads((FROZEN / f).read_text())['conflicts']:
+    for root, f in [(FROZEN, 'conflicts_pass6.json'), (FROZEN7D, 'conflicts_pass7.json'), (FROZEN7D, 'conflicts_pass7d.json')]:
+        for c in json.loads((root / f).read_text())['conflicts']:
             g = GROUPS.get(c['id'])
-            check('variant_verbatim:' + c['id'], g is not None and g['title_verbatim'] == c['title'] and g.get('note_verbatim') == c['note'] and [o['id'] for o in g['options'] if not o['id'].startswith('EDGE:')] == c['record_ids'])
+            if g is not None and g.get('record_alternatives'):  # P7D-C03: one record, two readings -> option ids are reading labels, members = the record
+                ok = g['title_verbatim'] == c['title'] and g.get('note_verbatim') == c['note'] and [g['record_alternatives']] == c['record_ids'] and all(o['member_record_ids'] == c['record_ids'] for o in g['options'])
+            else:
+                ok = g is not None and g['title_verbatim'] == c['title'] and g.get('note_verbatim') == c['note'] and [o['id'] for o in g['options'] if not o['id'].startswith('EDGE:')] == c['record_ids']
+            check('variant_verbatim:' + c['id'], ok)
     # modern factor gating
     bad = [i for i, r in REC.items() if r['active'] and r['modern_factor'] and not r['text_tied_retained'] and r['hora_term_semantics'] is None and r['role'] != 'MODERN_FACTOR_OUT_OF_SCOPE']
     check('modern_factor_without_retain_is_out_of_scope', not bad, bad)
@@ -449,6 +487,10 @@ def synth(n, want):
         return [{n['field']: t}] if want else ([{n['field']: t - 1}] if t - 1 >= lo else [])
     if op == 'GT': return [{n['field']: n['threshold'] + 1}] if want else [{n['field']: n['threshold']}]
     if op == 'EQ_FIELDS': return [{n['left']: 6, n['right']: 6}] if want else [{n['left']: 6, n['right']: 7}]
+    if op == 'CMP':  # exact rational: value, value-1/1000, value+1/1000 (all re-verified by ev)
+        v = to_exact(n['value']); cands = [v - Fraction(1, 1000), v, v + Fraction(1, 1000)]
+        return [{n['field']: {'numerator': str(c.numerator), 'denominator': str(c.denominator)}} for c in cands]
+    if op == 'SWITCH': raise ValueError('specialise before synthesis')
     if op == 'NOT': return synth(n['arg'], not want)
     if (op == 'ALL') == want:
         acc = [{}]
@@ -506,46 +548,62 @@ def exhaustive_fail_search(pred, app, cap=200000):
         if (app is None or ev(app, f) is True) and ev(pred, f) is False: return ('FOUND', f)
     return ('NONE_EXISTS', size)
 
+def gen_for_spec(rid, tag, flags, m, alts, stats, bnodes):
+    for alt, pred in alts.items():
+        for want in (True, False):
+            f = first_valid(pred, m['applicability'], want)
+            if f is None and not want:
+                res, info = exhaustive_fail_search(pred, m['applicability'])
+                UNSYNTH.append({'record_id': rid, 'switches': tag or DEFAULT_KEY, 'alternative': alt, 'search': res, 'domain_size': info if res != 'FOUND' else None, 'predicate': pred})
+                if res == 'FOUND': f = info; stats['fail_synthesized_by_exhaustive_search'] += 1
+                else:
+                    fx('rule:%s%s:%s:no_failing_fixture_exists' % (rid, tag, alt), 'unsynthesizable_fail_documented', {'status': res}, 'NONE_EXISTS'); stats['unsynthesizable_fail_documented'] += 1; continue
+            if f is None: stats['unsynthesizable_' + ('pass' if want else 'fail')] += 1; continue
+            fx('rule:%s%s:%s:%s' % (rid, tag, alt, want), 'generated_rule_' + ('pass' if want else 'fail'), evaluate_rule(rid, f, alt, flags), EXPECT[(m['effect'], want)]); stats['generated'] += 1
+        fapp = first_valid(pred, m['applicability'], True)
+        if fapp is not None:
+            pf = fields_in(pred) - fields_in(m['applicability'])
+            miss = {k: v for k, v in fapp.items() if k not in pf}
+            if pf and ev(pred, miss) is None:
+                fx('rule:%s%s:%s:missing' % (rid, tag, alt), 'generated_rule_missing', evaluate_rule(rid, miss, alt, flags), 'GUARD_UNKNOWN' if m['effect'] == 'CANCEL_GUARD' else 'MISSING_FACT'); stats['generated'] += 1
+        if m['applicability'] is not None:
+            na = first_valid(m['applicability'], None, False)
+            if na is not None:
+                fx('rule:%s%s:%s:not_applicable' % (rid, tag, alt), 'generated_rule_not_applicable', evaluate_rule(rid, na, alt, flags), 'NOT_APPLICABLE'); stats['generated'] += 1
+    ex = lambda q: {'numerator': str(q.numerator), 'denominator': str(q.denominator)}
+    for b in bnodes(m['predicate']):
+        if b['op'] == 'CMP':  # PASS7D exact-rational boundary (Vidyamadhaviya dual-sign half): at, just below, just above
+            v = to_exact(b['value'])
+            for nm, q, truth in (('at_value', v, b['rel'] == 'EQ'), ('just_below', v - Fraction(1, 1000), b['rel'] == 'LT'), ('just_above', v + Fraction(1, 1000), b['rel'] == 'GT')):
+                fx('endpoint:%s%s:CMP_%s_%s' % (rid, tag, b['rel'], nm), 'endpoint_barely_' + ('pass' if truth else 'fail'), {'status': ev(b, {b['field']: ex(q)})}, truth)
+            stats['endpoint_nodes'] += 1; continue
+        t = b['threshold']
+        if b['op'] == 'GE':
+            fx('endpoint:%s%s:GE_at_threshold_closed' % (rid, tag), 'endpoint_barely_pass', {'status': ev(b, {b['field']: t})}, True)
+            fx('endpoint:%s%s:GE_below' % (rid, tag), 'endpoint_barely_fail', {'status': ev(b, {b['field']: t - 1})}, False)
+        else:
+            fx('endpoint:%s%s:GT_at_threshold_open' % (rid, tag), 'endpoint_barely_fail', {'status': ev(b, {b['field']: t})}, False)
+            fx('endpoint:%s%s:GT_rational_just_above' % (rid, tag), 'endpoint_barely_pass', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 + 1), 'denominator': '1000'}})}, True)
+            fx('endpoint:%s%s:GT_rational_just_below' % (rid, tag), 'endpoint_barely_fail', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 - 1), 'denominator': '1000'}})}, False)
+        stats['endpoint_nodes'] += 1
+
 UNSYNTH = []
 def generated_rule_fixtures():
     stats = collections.Counter()
     def bnodes(n):
         if not n: return []
-        return ([n] if n['op'] in ('GE', 'GT') else []) + [x for a in n.get('args', []) for x in bnodes(a)] + bnodes(n.get('arg'))
+        return ([n] if n['op'] in ('GE', 'GT', 'CMP') else []) + [x for a in n.get('args', []) for x in bnodes(a)] + bnodes(n.get('arg'))
     for rid, r in sorted(REC.items()):
-        if r['execution_state'] != 'EXECUTABLE': continue
-        m = r['model']; alts = m.get('alternatives') or {None: m['predicate']}
-        for alt, pred in alts.items():
-            for want in (True, False):
-                f = first_valid(pred, m['applicability'], want)
-                if f is None and not want:
-                    res, info = exhaustive_fail_search(pred, m['applicability'])
-                    UNSYNTH.append({'record_id': rid, 'alternative': alt, 'search': res, 'domain_size': info if res != 'FOUND' else None, 'predicate': pred})
-                    if res == 'FOUND': f = info; stats['fail_synthesized_by_exhaustive_search'] += 1
-                    else:
-                        fx('rule:%s:%s:no_failing_fixture_exists' % (rid, alt), 'unsynthesizable_fail_documented', {'status': res}, 'NONE_EXISTS'); stats['unsynthesizable_fail_documented'] += 1; continue
-                if f is None: stats['unsynthesizable_' + ('pass' if want else 'fail')] += 1; continue
-                fx('rule:%s:%s:%s' % (rid, alt, want), 'generated_rule_' + ('pass' if want else 'fail'), evaluate_rule(rid, f, alt), EXPECT[(m['effect'], want)]); stats['generated'] += 1
-            fapp = first_valid(pred, m['applicability'], True)
-            if fapp is not None:
-                pf = fields_in(pred) - fields_in(m['applicability'])
-                miss = {k: v for k, v in fapp.items() if k not in pf}
-                if pf and ev(pred, miss) is None:
-                    fx('rule:%s:%s:missing' % (rid, alt), 'generated_rule_missing', evaluate_rule(rid, miss, alt), 'GUARD_UNKNOWN' if m['effect'] == 'CANCEL_GUARD' else 'MISSING_FACT'); stats['generated'] += 1
-            if m['applicability'] is not None:
-                na = first_valid(m['applicability'], None, False)
-                if na is not None:
-                    fx('rule:%s:%s:not_applicable' % (rid, alt), 'generated_rule_not_applicable', evaluate_rule(rid, na, alt), 'NOT_APPLICABLE'); stats['generated'] += 1
-        for b in bnodes(m['predicate']):
-            t = b['threshold']
-            if b['op'] == 'GE':
-                fx('endpoint:%s:GE_at_threshold_closed' % rid, 'endpoint_barely_pass', {'status': ev(b, {b['field']: t})}, True)
-                fx('endpoint:%s:GE_below' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: t - 1})}, False)
-            else:
-                fx('endpoint:%s:GT_at_threshold_open' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: t})}, False)
-                fx('endpoint:%s:GT_rational_just_above' % rid, 'endpoint_barely_pass', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 + 1), 'denominator': '1000'}})}, True)
-                fx('endpoint:%s:GT_rational_just_below' % rid, 'endpoint_barely_fail', {'status': ev(b, {b['field']: {'numerator': str(t * 1000 - 1), 'denominator': '1000'}})}, False)
-            stats['endpoint_nodes'] += 1
+        seen = set()
+        for key in sorted((r.get('by_switch') or {DEFAULT_KEY: None}), reverse=True):  # '1111' (default) first
+            flags = dict(CONFIG['optional_flags'], **{f: c == '1' for f, c in zip(SWITCH_FLAGS, key)})
+            if rec_role_state(rid, flags)[1] != 'EXECUTABLE': continue
+            m0 = r['model']; m = dict(m0, predicate=specialize(m0['predicate'], flags), applicability=specialize(m0['applicability'], flags))
+            alts = {k: specialize(v, flags) for k, v in m0['alternatives'].items()} if m0.get('alternatives') else {None: m['predicate']}
+            sig = json.dumps([alts, m['applicability']], sort_keys=True)
+            if sig in seen: continue
+            seen.add(sig); tag = '' if key == DEFAULT_KEY else '@switches=' + key; stats['switch_specialisations'] += 1
+            gen_for_spec(rid, tag, flags, m, alts, stats, bnodes)
     return dict(stats)
 
 def cfg_with(**kw):
@@ -600,11 +658,17 @@ def hand_fixtures():
     fb = {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night']}
     fx('BKS window group dropped (PASS7B answers.2b)', 'pass7b', {'status': 'P7A-ALT-CHHATHI-BKS-WINDOW' in GROUPS}, False)
     fx('CHHATHI-006/-010 retained, unranked, no shared group', 'pass7b', {'status': ('P7A-ALT-CHHATHI-BKS-WINDOW' in REC['CHHATHI_SHASHTHI_PUJA-006']['variant_group_ids'] + REC['CHHATHI_SHASHTHI_PUJA-010']['variant_group_ids'], REC['CHHATHI_SHASHTHI_PUJA-006']['active'], REC['CHHATHI_SHASHTHI_PUJA-010']['active'])}, (False, True, True))
-    fx('CHHATHI-006/-010 tagged direct_activity by PASS7C -> both deciding', 'pass7c', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['role'], REC['CHHATHI_SHASHTHI_PUJA-010']['role'], REC['CHHATHI_SHASHTHI_PUJA-006']['pair_support_origin'])}, ('GATING_CONDITION', 'GATING_CONDITION', 'PAIR_SUPPORT_TAG_FILE'))
-    # PASS7C delta: before PASS7C first-yama-only was ALLOWED (CHHATHI-010 not deciding). Both REQUIREs now apply conjunctively (J-15).
-    fx('chhathi BKS first yama only -> FORBIDDEN (CHHATHI-010 pradosha REQUIRE unmet after PASS7C)', 'pass7c', E(bks, fb, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
-    fx('chhathi BKS first yama AND pradosha declared -> ALLOWED', 'pass7c', E(bks, dict(fb, **{'time.named_segments': ['first_yama_of_night', 'pradosha']}), CONFIG), 'ALLOWED')
-    fx('chhathi BKS pradosha only -> FORBIDDEN (first yama REQUIRE unmet)', 'pass7c', E(bks, dict(fb, **{'time.named_segments': ['pradosha']}), CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('CHHATHI-006/-010 direct_activity (frozen 7D value, mirrored in tag file) -> both deciding', 'pass7c', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['role'], REC['CHHATHI_SHASHTHI_PUJA-010']['role'], REC['CHHATHI_SHASHTHI_PUJA-006']['pair_support_origin'])}, ('GATING_CONDITION', 'GATING_CONDITION', 'FROZEN_PASS7D_CORPUS_MIRRORED_IN_TAG_FILE'))
+    # PASS7D / J-15 (relayed by J): AND -006 and -010 only if the same text. Verified: -006 is BKS's own procedure; -010 is BKS *quoting
+    # Samskararatnamala* (source_witness_relationship mediated_quotation) -> different sources -> separate profiles, never combined.
+    bkq = P('chhathi_shashthi_puja', 'Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala')
+    fx('J-15 verified: CHHATHI-006 and -010 are different sources (own text vs mediated quotation)', 'pass7d:j15', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006'].get('source_witness_relationship'), REC['CHHATHI_SHASHTHI_PUJA-010'].get('source_witness_relationship'), REC['CHHATHI_SHASHTHI_PUJA-010'].get('attributed_authority'))}, (None, 'mediated_quotation', 'Samskararatnamala'))
+    fx('J-15: -006 and -010 in separate profiles', 'pass7d:j15', {'status': (REC['CHHATHI_SHASHTHI_PUJA-006']['profile_id'] == bks, REC['CHHATHI_SHASHTHI_PUJA-010']['profile_id'] == bkq, 'CHHATHI_SHASHTHI_PUJA-010' in PROFILES[bks]['gating_record_ids'])}, (True, True, False))
+    fx('J-15: chhathi BKS first yama only -> ALLOWED (pradosha REQUIRE of the quotation not combined)', 'pass7d:j15', E(bks, fb, CONFIG), 'ALLOWED')
+    fx('J-15: chhathi BKS pradosha only -> FORBIDDEN (own first-yama REQUIRE unmet)', 'pass7d:j15', E(bks, dict(fb, **{'time.named_segments': ['pradosha']}), CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('J-15: chhathi BKS-quoting-Samskararatnamala first yama only -> FORBIDDEN (pradosha REQUIRE unmet)', 'pass7d:j15', E(bkq, fb, CONFIG), 'FORBIDDEN', 'REQUIREMENT_UNMET')
+    fx('J-15: chhathi BKS-quoting-Samskararatnamala pradosha -> ALLOWED', 'pass7d:j15', E(bkq, dict(fb, **{'time.named_segments': ['pradosha']}), CONFIG), 'ALLOWED')
+    fx('J-15: activity view lists both profiles separately (no AND across them)', 'pass7d:j15', {'status': sorted(x for x in A('chhathi_shashthi_puja', fb)['voting_profile_ids'] if x in (bks, bkq))}, sorted([bks, bkq]))
     fx('chhathi factor nakshatra NOT_STATED_IN_TEXTS', 'not_stated', factor_status('chhathi_shashthi_puja', 'nakshatra'), 'NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS')
     fx('chhathi factor choghadiya out of scope', 'out_of_scope', factor_status('chhathi_shashthi_puja', 'choghadiya'), 'modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED')
     # ---------- SAGAI ----------
@@ -629,10 +693,13 @@ def hand_fixtures():
     vs = P('simantonnayana', 'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)')
     fs = {'scope.stage': 'simanta', 'pregnancy.is_first': True, 'ritual.pumsavana_previously_performed': True, 'pregnancy.month_ordinal': 6, 'nakshatra.is_natal': False}
     fx('simanta VS after PASS7C tags (was NOT_STATED pair-support unresolved) -> ALLOWED', 'pass7c', E(vs, fs, CONFIG), 'ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED')
-    fx('jatakarma Dharmasindhu: all gating still PASS7C-unresolved -> NOT_STATED', 'pass7c', E(P('jatakarma', 'Dharmasindhu'), {}, CONFIG), 'NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED')
+    fx('jatakarma Dharmasindhu: PASS7D tags JATAKARMA-004-P3C01..03 direct_activity -> deciding but NOT_FORMALIZED -> UNKNOWN (was NOT_STATED pair-unresolved)', 'pass7d_tag_changes', E(P('jatakarma', 'Dharmasindhu'), {}, CONFIG), 'UNKNOWN', 'PROFILE_NOT_CERTIFIED')
+    fx('contracts Brhat Samhita: only PASS7D-unresolved evidence -> NOT_STATED', 'pass7d', E(P('contracts', 'Brhat Samhita (Varahamihira)'), {}, CONFIG), 'NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED')
     fx('simanta month 0 invalid', 'zero', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 0})), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('simanta month 11 invalid', 'endpoint', A('simantonnayana', dict(fs, **{'pregnancy.month_ordinal': 11})), 'INVALID_INPUT', 'INVALID_FACTS')
-    jn = P('simantonnayana', 'Jyotirnibandha')
+    jn = P('simantonnayana', 'Jyotirnibandha quoting Narada (work not specified in quotation)')  # PASS7D/J-15: mediated quotations are their own profiles
+    jk = P('simantonnayana', 'Jyotirnibandha quoting Kaladipika')
+    fx('simanta JN-quoting-Kaladipika Krishna paksha forbidden (separate profile, never combined with the Narada quotation)', 'pass7d:j15', E(jk, {'scope.stage': 'simanta', 'paksha': 'Krishna'}, CONFIG), 'FORBIDDEN')
     fx('simanta JN Tuesday forbidden', 'priority:simanta', E(jn, {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 4, 'vara': 'Tuesday', 'paksha': 'Shukla'}, CONFIG), 'FORBIDDEN', 'FORBID_MATCHED')
     fx('simanta JN Thursday shukla m8', 'priority:simanta', E(jn, {'scope.stage': 'simanta', 'pregnancy.month_ordinal': 8, 'vara': 'Thursday', 'paksha': 'Shukla'}, CONFIG), 'ALLOWED')
     fx('simanta DNI SIMANTONNAYANA-092 status', 'dni', record_status('SIMANTONNAYANA-092'), 'RECORD_STATUS', 'GATING_CONDITION/NON_EXECUTABLE/DO_NOT_IMPLEMENT')
@@ -731,9 +798,9 @@ def hand_fixtures():
     fx('travel MG1885 king village-to-village: P4-EDGE-025 cancels TRAVEL-020', 'precedence_within_source', {'status': outcome_of(E(mgt, fk, CONFIG), 'TRAVEL-020')}, 'CANCELLED')
     fx('travel MG1885 guard false: TRAVEL-020 stands', 'precedence_within_source', {'status': outcome_of(E(mgt, dict(fk, **{'scope.actor': 'other'}), CONFIG), 'TRAVEL-020')}, 'FORBID_MATCHED')
     fx('travel MG1885 guard missing: TRAVEL-020 unknown', 'missing', {'status': outcome_of(E(mgt, {k: v for k, v in fk.items() if k != 'travel.is_same_day_village_to_village'}, CONFIG), 'TRAVEL-020')}, 'MISSING_FACT')
-    saved = PROFILES[mgt]['certificate']; PROFILES[mgt]['certificate'] = 'COMPLETE'
+    saved = PROFILES[mgt]['certificate_by_switch']; PROFILES[mgt]['certificate_by_switch'] = {k: 'COMPLETE' for k in saved}
     try: syn = E(mgt, fk, CONFIG)
-    finally: PROFILES[mgt]['certificate'] = saved
+    finally: PROFILES[mgt]['certificate_by_switch'] = saved
     fx('SYNTHETIC certified copy of MG1885 travel: only rule cancelled -> CANCELLED', 'synthetic_terminal', syn, 'CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE')
     fx('travel Raman remainder 9 invalid', 'endpoint', A('travel', dict(fr, **{'panchaka.remainder': 9})), 'INVALID_INPUT', 'INVALID_FACTS')
     fx('travel Raman exemption never crosses into MG', 'precedence_within_source', E(mg, dict(ft, **{'travel.kind': 'ordinary_short_journey', 'tara_bala.favourable': True}), CONFIG), 'FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE')
@@ -766,11 +833,11 @@ def hand_fixtures():
     fx('activity vivah sources disagree', 'terminal', A('vivah', fv), 'VARIANT', 'ACTIVITY_PROFILES_DISAGREE')
     fx('activity modern excluded -> no voter', 'flag', A('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi'}, cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Drik')})), 'UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE')
     # synthetic terminal: no real certified profile has a QUALIFIED rule after PASS7B tagging; certify a copy of the Apastamba vivah profile in-memory only
-    ap = P('vivah', 'Apastamba Grhyasutra'); saved = PROFILES[ap]['certificate']; PROFILES[ap]['certificate'] = 'COMPLETE'
+    ap = P('vivah', 'Apastamba Grhyasutra'); saved = PROFILES[ap]['certificate_by_switch']; PROFILES[ap]['certificate_by_switch'] = {k: 'COMPLETE' for k in saved}
     try:
         q = E(ap, {'scope.stage': 'kanyapradana', 'nakshatra.name': 'Swati'}, CONFIG)
     finally:
-        PROFILES[ap]['certificate'] = saved
+        PROFILES[ap]['certificate_by_switch'] = saved
     fx('SYNTHETIC certified copy of Apastamba vivah: VIVAH-101 qualified', 'synthetic_terminal', q, 'QUALIFIED', 'QUALIFIED_MATCHED')
     fx('compare empty candidates', 'empty_set', compare_candidates('vivah', []), 'NONE', 'NO_CANDIDATES')
     sel = cfg_with(profile={'chhathi_shashthi_puja': P('chhathi_shashthi_puja', 'Gujarati Vishwakosh, Samskara')}, flags=MODON)
@@ -788,7 +855,7 @@ def hand_fixtures():
 TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONFIG'), ('INVALID_INPUT', 'UNKNOWN_ACTIVITY'), ('INVALID_INPUT', 'UNKNOWN_RECORD'), ('INVALID_INPUT', 'UNKNOWN_SUBTYPE'),
     ('NOT_STATED', 'NO_APPLICABLE_RULE'), ('FORBIDDEN', 'FORBID_MATCHED'), ('FORBIDDEN', 'REQUIREMENT_UNMET'), ('UNKNOWN', 'MISSING_FACT'), ('QUALIFIED', 'QUALIFIED_MATCHED'),
     ('ALLOWED', 'ALLOW_OR_REQUIREMENT_SATISFIED'), ('CANCELLED', 'PROHIBITION_CANCELLED_IN_SOURCE'), ('NOT_STATED', 'ALL_APPLICABLE_RULES_SILENT'), ('VARIANT', 'VARIANT_OUTCOMES_DIFFER'),
-    ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'), ('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED'),
+    ('UNKNOWN', 'PROFILE_NOT_CERTIFIED'), ('FORBIDDEN', 'FORBIDDEN_BY_EXECUTABLE_RULE_IN_UNCERTIFIED_PROFILE'), ('NOT_STATED', 'PROFILE_HAS_NO_GATING_CONDITION'), ('NOT_STATED', 'PROFILE_EXCLUDED_BY_FLAG'), ('NOT_STATED', 'PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED'), ('NOT_STATED', 'PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF'),
     ('UNKNOWN', 'ACTIVITY_NO_CERTIFIED_PROFILE'), ('NOT_STATED', 'ACTIVITY_VOTING_PROFILES_SILENT'), ('UNKNOWN', 'ACTIVITY_MISSING_FACT_IN_VOTING_PROFILE'), ('VARIANT', 'ACTIVITY_PROFILES_DISAGREE'),
     ('FORBIDDEN', 'ACTIVITY_VOTING_PROFILES_AGREE'), ('NONE', 'NO_CANDIDATES'), ('NONE', 'NO_ELIGIBLE_CANDIDATE'), ('SELECTED', 'BEST_ELIGIBLE_CANDIDATE'),
     ('STATED', 'FACTOR_STATED_IN_SOURCE'), ('NOT_STATED_IN_TEXTS', 'FACTOR_SILENT_IN_TEXTS'), ('modern_factor_out_of_scope', 'MODERN_FACTOR_NOT_TEXT_TIED'), ('TEXT_TIED_RETAINED', 'MODERN_FACTOR_TEXT_TIED_RETAIN'),
@@ -799,27 +866,43 @@ TERMINALS = [('INVALID_INPUT', 'INVALID_FACTS'), ('INVALID_INPUT', 'INVALID_CONF
 def pass4b_checks():
     sys.path.insert(0, str(HERE / 'build_scripts'))
     import pair_tags as PT
-    raw_all = {r['id']: r for a in json.loads((FROZEN / 'rules.json').read_text()).values() for r in a['rules']}
+    raw_all = {r['id']: r for a in json.loads((FROZEN7D / 'rules.json').read_text()).values() for r in a['rules']}
     d = PT.load_tags(HERE / 'pair_support_tags.json')
     check('pair_tags_valid', PT.validate_tags(d, raw_all) == [], PT.validate_tags(d, raw_all)[:5])
-    untag_active = {i for i, r in raw_all.items() if r.get('source_activity_pair_support') is None and r['record_type'] != 'source_bundle' and r.get('rule_architect_exclusion') is not True}
+    raw7 = {r['id']: r for a in json.loads((FROZEN / 'rules.json').read_text()).values() for r in a['rules']}
+    # records that carried no pair-support value in frozen_pass7 and are active: the set PASS7B/7C/7D tagged
+    untag_active = sorted(i for i, r in raw7.items() if r.get('source_activity_pair_support') is None and r['record_type'] != 'source_bundle' and r.get('rule_architect_exclusion') is not True)
     tg, un = set(d['tags']), set(d.get('unresolved', {}))
-    check('pair_tags_116_plus_562_pass7c_plus_21_unresolved_eq_699', (len(tg), sum(t['tagged_by'].startswith('PASS7C') for t in d['tags'].values()), len(un), len(tg | un), tg | un == untag_active, not (tg & un)) == (678, 562, 21, 699, True, True), {'tags': len(tg), 'unresolved': len(un), 'untagged_active_frozen': len(untag_active)})
+    check('pair_tags_681_plus_18_unresolved_eq_699_untagged_in_frozen_pass7', (len(tg), len(un), len(tg | un), tg | un == set(untag_active), not (tg & un)) == (681, 18, 699, True, True), {'tags': len(tg), 'unresolved': len(un), 'untagged_active_frozen_pass7': len(untag_active)})
     F7C = HERE / 'frozen_pass7c'; m7c = json.loads((F7C / 'FROZEN_PASS7C_MANIFEST.json').read_text())
     bad7c = [k for k, v in m7c['files'].items() if not (F7C / k).exists() or sha(F7C / k) != v['sha256']]
     check('frozen_pass7c_unchanged', not bad7c, bad7c)
-    check('pair_tags_provenance_matches_frozen_pass7c', d['provenance'].get('pass7c', {}).get('frozen_manifest_sha256') == sha(F7C / 'FROZEN_PASS7C_MANIFEST.json'))
-    def _r7(p):
-        Rj = json.loads(p.read_text()); return {r['id']: r for a in Rj.values() if isinstance(a, dict) and 'rules' in a for r in a['rules']}
-    r7c = _r7(F7C / 'rules.json')
-    check('pass7c_tags_equal_frozen_pass7c_values', all(t['value'] == r7c[i]['source_activity_pair_support'] for i, t in d['tags'].items()) and all(r7c[i]['source_activity_pair_support'] == 'unresolved' for i in un))
+    m7d = json.loads((FROZEN7D / 'FROZEN_PASS7D_MANIFEST.json').read_text())
+    bad7d = [k for k, v in m7d['files'].items() if not (FROZEN7D / k).exists() or sha(FROZEN7D / k) != v['sha256']]
+    check('frozen_pass7d_unchanged_vs_FROZEN_PASS7D_MANIFEST', not bad7d, {'files': len(m7d['files']), 'drifted': bad7d})
+    check('pair_tags_provenance_matches_frozen_pass7d', d['provenance'].get('pass7d', {}).get('frozen_manifest_sha256') == sha(FROZEN7D / 'FROZEN_PASS7D_MANIFEST.json') and d['provenance']['pass7d']['rules_sha256'] == sha(FROZEN7D / 'rules.json'))
+    check('pass7d_tags_equal_frozen_pass7d_values', all(t['value'] == raw_all[i]['source_activity_pair_support'] for i, t in d['tags'].items()) and all(raw_all[i]['source_activity_pair_support'] == 'unresolved' for i in un))
+    # PASS7D: the 6 tag changes (PASS7D_REPORT 'Pair-tag changes: 6')
+    SIX = {'GRIHA_PRAVESH_AFTER_TRAVEL-002': ('related_rite_context_not_activity_named', 'direct_activity'), 'GRIHA_PRAVESH_NEW-002-P3C01': ('general_entry_rule_entry_type_not_specified', 'direct_activity'),
+           'GRIHA_PRAVESH_NEW-002-P3C02': ('general_entry_rule_entry_type_not_specified', 'direct_activity'), 'JATAKARMA-004-P3C01': ('unresolved', 'direct_activity'),
+           'JATAKARMA-004-P3C02': ('unresolved', 'direct_activity'), 'JATAKARMA-004-P3C03': ('unresolved', 'direct_activity')}
+    got6 = {i: (t['previous_value'], t['value']) for i, t in d['tags'].items() if t.get('changed_in') == 'PASS7D'}
+    fx('pass7d: exactly the 6 tag changes, previous -> new values', 'pass7d_tag_changes', {'status': got6 == SIX}, True)
+    for i, (old, new) in SIX.items():
+        fx('pass7d tag change %s: %s -> %s; pair_support_effective = new' % (i, old, new), 'pass7d_tag_changes', {'status': REC[i]['pair_support_effective']}, new)
+    fx('pass7d tag change: JATAKARMA-004-P3C01..03 now deciding gating (not pair-unresolved)', 'pass7d_tag_changes', {'status': [REC['JATAKARMA-004-P3C0%d' % k]['role'] for k in (1, 2, 3)]}, ['GATING_CONDITION'] * 3)
+    fx('pass7d tag change: GRIHA_PRAVESH_NEW-002-P3C01/02 gating', 'pass7d_tag_changes', {'status': [REC['GRIHA_PRAVESH_NEW-002-P3C0%d' % k]['role'] for k in (1, 2)]}, ['GATING_CONDITION'] * 2)
+    # PASS7D: the 18 unresolved records (7D value 'unresolved') stay non-deciding
+    un7d = sorted(i for i, r in raw_all.items() if r.get('source_activity_pair_support') == 'unresolved')
+    check('pass7d_unresolved_count_18_all_active', len(un7d) == 18 and all(REC[i]['active'] for i in un7d), un7d)
+    check('pass7d_unresolved_never_deciding', all(REC[i]['role'] in ('NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D', 'NON_GATING:RITUAL_INSTRUCTION') and all(v[0] != 'GATING_CONDITION' for v in (REC[i].get('by_switch') or {}).values()) for i in un7d))
     left = [i for i, r in REC.items() if r['pair_support_origin'] == 'UNTAGGED' and r['active']]
     check('no_active_record_left_untagged_without_status', not left, left[:10])
-    check('pass7b_unresolved_never_deciding', all(not r['role'] == 'GATING_CONDITION' for r in REC.values() if r['pair_support_origin'] == 'PASS7B_UNRESOLVED'))
-    check('pass7b_tag_values_applied', all(REC[i]['pair_support_effective'] == t['value'] for i, t in d['tags'].items()))
+    check('pass7d_tag_values_applied', all(REC[i]['pair_support_effective'] == t['value'] for i, t in d['tags'].items()))
+    untag_active = [i for i in untag_active if i in tg]  # used below for loader negative tests (ids that need a tag entry)
     # loader negative tests (in-memory)
     bad_cases = {'UNKNOWN_RECORD': {'NOPE-1': {'value': 'direct_activity', 'evidence': 'x'}},
-                 'ALREADY_TAGGED_IN_FROZEN_CORPUS': {next(i for i, r in raw_all.items() if r.get('source_activity_pair_support')): {'value': 'direct_activity', 'evidence': 'x'}},
+                 'TAG_DIFFERS_FROM_FROZEN_PASS7D': {next(i for i in untag_active if raw_all[i]['source_activity_pair_support'] != 'direct_activity'): {'value': 'direct_activity', 'evidence': 'x'}},
                  'VALUE_NOT_IN_VOCABULARY': {next(iter(untag_active)): {'value': 'made_up', 'evidence': 'x'}},
                  'EVIDENCE_MISSING': {next(iter(untag_active)): {'value': 'direct_activity', 'evidence': ' '}},
                  'MALFORMED_TAG': {next(iter(untag_active)): {'value': 'direct_activity', 'evidence': 'x', 'extra': 1}}}
@@ -828,7 +911,9 @@ def pass4b_checks():
         fx('pair tag loader rejects %s' % code, 'malformed', {'status': code in [e[0] for e in errs]}, True)
     some = next(iter(untag_active))
     fx('pair tag loader rejects tagged-and-unresolved', 'malformed', {'status': 'TAGGED_AND_UNRESOLVED' in [e[0] for e in PT.validate_tags({'kind': 'pair_support_tags', 'tags': {some: {'value': 'direct_activity', 'evidence': 'x'}}, 'unresolved': {some: {'reason': 'r'}}}, raw_all)]}, True)
-    fx('pair tag loader empty tag set valid', 'empty_set', {'status': PT.validate_tags({'kind': 'pair_support_tags', 'tags': {}, 'unresolved': {}}, raw_all)}, [])
+    UN7D = {i: {'reason': 'r'} for i, r in raw_all.items() if r.get('source_activity_pair_support') == 'unresolved'}
+    fx('pair tag loader empty tag set (with the 7D unresolved list) valid', 'empty_set', {'status': PT.validate_tags({'kind': 'pair_support_tags', 'tags': {}, 'unresolved': UN7D}, raw_all)}, [])
+    fx('pair tag loader: unresolved list must equal the 7D unresolved set (empty list rejected)', 'empty_set', {'status': [e[0] for e in PT.validate_tags({'kind': 'pair_support_tags', 'tags': {}, 'unresolved': {}}, raw_all)]}, ['UNRESOLVED_LIST_DIFFERS_FROM_FROZEN_PASS7D'])
     import tempfile
     with tempfile.NamedTemporaryFile('w', suffix='.json', delete=False) as tf: tf.write('{"kind": "wrong"}')
     try: PT.load_tags(tf.name); mal = 'ACCEPTED'
@@ -856,11 +941,155 @@ def pass4b_checks():
     check('every_new_executable_predicate_has_generated_fixtures', not miss, miss)
     check('unsynthesizable_fail_resolved', all(u['search'] in ('FOUND', 'NONE_EXISTS') for u in UNSYNTH), UNSYNTH)
 
+
+# ------------------------------------------------------------------ PASS7D: switches, decodings, split, J-14/J-15, overlap, tags, CRADLING, P7D variants
+def all_keys(): return [''.join(b) for b in itertools.product('10', repeat=len(SWITCH_FLAGS))]
+def flags_of(key, **extra): return dict(CONFIG['optional_flags'], **{f: c == '1' for f, c in zip(SWITCH_FLAGS, key)}, **extra)
+def has_ns(n):
+    if n is None: return False
+    if n['op'] == 'NOT_STATED': return True
+    return any(has_ns(a) for a in n.get('args', [])) or has_ns(n.get('arg'))
+def pass7d_checks():
+    D = {d['id']: d for d in DEFJ['definitions']}; J12 = json.loads((FROZEN7D / 'j12_verification_pass7d.json').read_text())
+    A_ = evaluate_activity; PRECEDENCE = load('precedence.json')
+    def DPk(i, key): return specialize(D[i]['predicate'], flags_of(key))
+    NAK = lambda v: {'nakshatra.name': v}
+    # ---- (1) deity-to-nakshatra tables: re-read every table span from its frozen file, pin by hash, and match PASS7D's quote
+    errs = {}
+    for tid, t in DEFJ['deity_tables'].items():
+        p = HERE / t['file']
+        if sha(p) != t['file_sha256']: errs[tid] = 'FILE_HASH'; continue
+        q = '\n'.join(p.read_text(encoding='utf-8').split('\n')[t['line_start'] - 1:t['line_end']])
+        if q != t['quote_span'] or hashlib.sha256(q.encode()).hexdigest() != t['quote_sha256']: errs[tid] = 'QUOTE_SPAN'
+    check('pass7d_deity_tables_re_read_and_hash_pinned', not errs and len(DEFJ['deity_tables']) == 6, errs)
+    norm = lambda x: re.sub(r'[\s:।॥|\-–—0-9०-९()\[\]“”"\'.,;]', '', re.sub(r'\d+\.\d+[a-z]+/', '', x))  # GRETIL verse labels (e.g. 97.04ab/) are not text
+    p7q = {t['id']: t['quote'] for t in J12['deity_tables']}
+    qm = {tid: norm(p7q[tid]) in norm(DEFJ['deity_tables'][tid]['quote_span']) for tid in p7q}
+    check('pass7d_deity_table_quotes_are_contiguous_in_frozen_span (5 PASS7D tables)', all(qm.values()) and len(qm) == 5, qm)
+    toks = [(d['id'], t) for d in D.values() for t in (d.get('tokens') or [])]
+    bad = [(i, t['token']) for i, t in toks if t['decoding_kind'] in ('plain_name', 'table_word', 'synonym_gloss') and (not t['rows'] or not t['tables'] or any(x not in DEFJ['deity_tables'] for x in t['tables']))]
+    fx('pass7d: every decoded token cites table rows and pinned table ids', 'pass7d_deity_tables', {'status': bad}, [])
+    bad = [(i, t['token']) for i, t in toks if t['decoding_kind'] == 'table_word' and not any(x in ('T-MC-2.1', 'T-BS-97.4-5', 'T-VVS-14.1') for x in t['tables'])]
+    fx('pass7d: table_word decodings cite a root (not gloss-only) table', 'pass7d_deity_tables', {'status': bad}, [])
+    bad = [(i, t['token']) for i, t in toks if t['decoding_kind'] == 'synonym_gloss' and t['deciding'] != 'SWITCH:include_synonym_gloss_decodings' and t['reading'] in ('clean_text', 'confirmed_pass7d')]
+    fx('pass7d: every readable synonym_gloss token is behind include_synonym_gloss_decodings', 'pass7d_synonym_gloss', {'status': bad}, [])
+    tam = dict(next(iter(DEFJ['deity_tables'].values()))); tam['quote_span'] += 'X'
+    fx('pass7d: tampered deity-table quote is detected', 'malformed', {'status': '\n'.join((HERE / tam['file']).read_text(encoding='utf-8').split('\n')[tam['line_start'] - 1:tam['line_end']]) == tam['quote_span']}, False)
+    j12names = {'आग्नेय': 'DEF-STAR-MISHRA-MC', 'अहि': 'DEF-STAR-TIKSHNA-NS', 'अन्त्य': 'DEF-STAR-MRIDU-MC'}
+    fx('J-12: the 3 named synonym/gloss decodings (आग्नेय, अहि, अन्त्य) are synonym_gloss', 'pass7d_synonym_gloss', {'status': [next(t['decoding_kind'] for i, t in toks if i == did and t['token'].startswith(k)) for k, did in j12names.items()]}, ['synonym_gloss'] * 3)
+    # ---- (2) synonym-gloss switch
+    for key, want in (('1111', True), ('1110', None)):
+        fx('gloss switch %s: MC mridu Revati (अन्त्य) -> %s' % (key, want), 'pass7d_synonym_gloss', {'status': ev(DPk('DEF-STAR-MRIDU-MC', key), NAK('Revati'))}, want)
+        fx('gloss switch %s: MC mridu Mrigashira (plain name) -> True' % key, 'pass7d_synonym_gloss', {'status': ev(DPk('DEF-STAR-MRIDU-MC', key), NAK('Mrigashira'))}, True)
+        fx('gloss switch %s: MC mridu Ashvini (non-member) -> %s' % (key, False if want else None), 'pass7d_synonym_gloss', {'status': ev(DPk('DEF-STAR-MRIDU-MC', key), NAK('Ashvini'))}, False if want else None)
+    fx('gloss switch: GRIHA_PRAVESH_NEW-002-P3C01 EXECUTABLE on, PARTIAL off', 'pass7d_synonym_gloss', {'status': (REC['GRIHA_PRAVESH_NEW-002-P3C01']['by_switch']['1111'][1], REC['GRIHA_PRAVESH_NEW-002-P3C01']['by_switch']['1110'][1])}, ('EXECUTABLE', 'PARTIAL'))
+    # ---- (3) OCR confirmed / unconfirmed gating
+    ok_read = ('clean_text', 'confirmed_pass7d')
+    leak = [(i, t['token']) for i, t in toks if t['reading'] not in ok_read and t['deciding'] != 'NO:OCR_READING_NOT_CONFIRMED_BY_PASS7D' and t['decoding_kind'] not in ('undecodable', 'reading_unconfirmed')]
+    fx('OCR gating: no unconfirmed OCR token decides', 'pass7d_ocr', {'status': leak}, [])
+    defs7d = {x for o in J12['ocr_damaged_readings'] for x in o['definition'].split(', ')}
+    stray = sorted({i for i, t in toks if t['reading'] == 'confirmed_pass7d'} - defs7d)
+    fx('OCR gating: every confirmed_pass7d token belongs to a definition PASS7D checked', 'pass7d_ocr', {'status': stray}, [])
+    st = collections.Counter(o['status'].split(' ')[0] for o in J12['ocr_damaged_readings'])
+    fx('OCR gating: PASS7D checked 32 OCR items (31 confirmed, 1 corrected: VM 1.17)', 'pass7d_ocr', {'status': (len(J12['ocr_damaged_readings']), st['confirmed'], st['corrected'])}, (32, 31, 1))
+    for key in ('1111', '0000'):
+        fx('OCR gating %s: VVS ugra Magha (पैतृभ, OCR not confirmed) -> UNKNOWN' % key, 'pass7d_ocr', {'status': ev(DPk('DEF-STAR-UGRA-VVS', key), NAK('Magha'))}, None)
+        fx('OCR gating %s: VVS kshipra Hasta (confirmed v.32) -> True' % key, 'pass7d_ocr', {'status': ev(DPk('DEF-STAR-KSHIPRA-VVS', key), NAK('Hasta'))}, True)
+        fx('OCR gating %s: NS tikshna Mula (confirmed) -> True' % key, 'pass7d_ocr', {'status': ev(DPk('DEF-STAR-TIKSHNA-NS', key), NAK('Mula'))}, True)
+    fx('OCR gating: NP chara/ugra stay READING_UNCERTAIN (no predicate)', 'pass7d_ocr', {'status': (D['DEF-STAR-CHARA-NP']['status'], D['DEF-STAR-UGRA-NP']['predicate'])}, ('READING_UNCERTAIN', None))
+    # ---- (4) Bharani (NS sadharana: Hindi gloss only) never decides
+    fx('Bharani: NS mishra Bharani UNKNOWN under all 16 switch combinations', 'pass7d_bharani', {'status': sorted({str(ev(DPk('DEF-STAR-MISHRA-NS', k), NAK('Bharani'))) for k in all_keys()})}, ['None'])
+    fx('Bharani: NS mishra Krittika TRUE under all 16 switch combinations', 'pass7d_bharani', {'status': sorted({str(ev(DPk('DEF-STAR-MISHRA-NS', k), NAK('Krittika'))) for k in all_keys()})}, ['True'])
+    fx('Bharani: not a sure member of NS mishra', 'pass7d_bharani', {'status': 'Bharani' in D['DEF-STAR-MISHRA-NS']['members']}, False)
+    # ---- (5) Vidyamadhaviya dual-sign split and its exact 15/1 boundary
+    sp = D['DEF-SIGN-STHIRA_SIGN-VM-SPLIT']; cp = D['DEF-SIGN-CHARA_SIGN-VM-SPLIT']
+    fx('split: same-source commentary quote pinned (W-VM-1.17-comm-p7d)', 'pass7d_split', {'status': (sp['source']['witness_id'], sp['split']['quote'] in sp['source']['quote_span'], sp['layer'], sp['split']['boundary'], sp['split']['boundary_point'])}, ('W-VM-1.17-comm-p7d', True, 'commentary', {'numerator': '15', 'denominator': '1'}, 'NOT_STATED'))
+    X = lambda n, d=1: {'numerator': str(n), 'denominator': str(d)}
+    for sign, deg, want_s, want_c in [('Taurus', None, True, False), ('Aries', None, False, True), ('Gemini', X(14), True, False), ('Gemini', X(29, 2), True, False), ('Gemini', X(14999, 1000), True, False),
+                                      ('Gemini', X(15), None, None), ('Gemini', X(30, 2), None, None), ('Gemini', X(15001, 1000), False, True), ('Pisces', X(0), True, False), ('Pisces', X(29999, 1000), False, True), ('Virgo', None, None, None)]:
+        f = {'lagna.sign': sign}
+        if deg is not None: f['lagna.degree_in_sign'] = deg
+        fx('split sthira %s %s -> %s' % (sign, deg, want_s), 'endpoint_barely_pass' if want_s else ('endpoint_barely_fail' if want_s is False else 'missing'), {'status': ev(sp['predicate'], f)}, want_s)
+        fx('split chara %s %s -> %s' % (sign, deg, want_c), 'endpoint_barely_pass' if want_c else ('endpoint_barely_fail' if want_c is False else 'missing'), {'status': ev(cp['predicate'], f)}, want_c)
+    for bad_v, cat in [(30, 'endpoint'), (X(30), 'endpoint'), (-1, 'negative'), (X(-1, 2), 'negative'), (X(15, 0), 'zero'), (15.0, 'malformed'), ('15', 'malformed')]:
+        fx('split: lagna.degree_in_sign %r invalid' % (bad_v,), cat, {'status': bool(validate_facts({'lagna.degree_in_sign': bad_v}))}, True)
+    fx('split: lagna.degree_in_sign 0 valid (closed lower end)', 'zero', {'status': validate_facts({'lagna.degree_in_sign': 0})}, [])
+    fx('split: GRIHA_PRAVESH_NEW-077 (sthira via VM split) PARTIAL', 'pass7d_split', {'status': REC['GRIHA_PRAVESH_NEW-077']['execution_state']}, 'PARTIAL')
+    fx('split: root VM sthira and split definition recorded as conflicting', 'pass7d_split', {'status': D['DEF-SIGN-STHIRA_SIGN-VM']['conflicts_with']}, ['DEF-SIGN-STHIRA_SIGN-VM-SPLIT'])
+    # ---- (6) J-14: NS label alignment behind include_cross_source_readings
+    fx('J-14: NS chara basis cites NP structure and the parallel copy', 'pass7d_j14', {'status': (D['DEF-STAR-CHARA-NS']['decoding_basis']['kind'], len(D['DEF-STAR-CHARA-NS']['decoding_basis']['citations']))}, ('cross_source_reading', 2))
+    for i in ('DEF-STAR-CHARA-NS', 'DEF-STAR-MRIDU-NS', 'DEF-STAR-UGRA-NS'):
+        mem = D[i]['members'][0]
+        fx('J-14 on: %s %s TRUE' % (i, mem), 'pass7d_j14', {'status': ev(DPk(i, '1111'), NAK(mem))}, True)
+        fx('J-14 off: %s %s UNKNOWN' % (i, mem), 'pass7d_j14', {'status': ev(DPk(i, '1101'), NAK(mem))}, None)
+    fx('J-14: NAMKARANA-022 EXECUTABLE on, PARTIAL off', 'pass7d_j14', {'status': (REC['NAMKARANA-022']['by_switch']['1111'][1], REC['NAMKARANA-022']['by_switch']['1101'][1])}, ('EXECUTABLE', 'PARTIAL'))
+    fx('J-14 off: namkarana NS profile not COMPLETE', 'pass7d_j14', {'status': PROFILES[REC['NAMKARANA-022']['profile_id']]['certificate_by_switch']['1101'] != 'COMPLETE'}, True)
+    # ---- (7) adjacent-verse switch
+    adj = sorted(i for i, r in REC.items() if r.get('pair_support_evidence_tier') == 'ADJACENT_VERSE_BLOCK_TOPIC')
+    dec = [i for i in adj if REC[i]['role'] == 'GATING_CONDITION']
+    fx('adjacent-verse: 18 tagged ADJACENT_VERSE_BLOCK_TOPIC, 14 deciding by default', 'pass7d_adjacent', {'status': (len(adj), len(dec))}, (18, 14))
+    fx('adjacent-verse off: all 14 become NOT_DECIDING', 'pass7d_adjacent', {'status': sorted({REC[i]['by_switch']['0111'][0] for i in dec})}, ['NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF'])
+    fx('adjacent-verse off: the 4 contextual (non-gating) tags unchanged', 'pass7d_adjacent', {'status': sorted({REC[i]['role'] for i in adj if i not in dec})}, ['NON_RESOLVING_EVIDENCE'])
+    off = cfg_with(flags={'include_adjacent_verse_tags': False}); pk = REC['KARNAVEDHA-004-C01']['profile_id']
+    fx('adjacent-verse off: karnavedha MC gating list drops the 4 KARNAVEDHA-004 records', 'pass7d_adjacent', {'status': sorted(set(PROFILES[pk]['gating_record_ids']) - set(gating_ids(PROFILES[pk], off['optional_flags'])))}, ['KARNAVEDHA-004-C0%d' % k for k in (1, 2, 3, 4)])
+    syn = json.loads(json.dumps(PROFILES[pk])); syn['certificate_by_switch']['0111'] = 'NO_DECIDING_EVIDENCE_ADJACENT_VERSE_TAGS_OFF'; saved = PROFILES[pk]; PROFILES[pk] = syn
+    try: r_ = evaluate_profile(pk, {}, off)
+    finally: PROFILES[pk] = saved
+    fx('SYNTHETIC: profile whose only evidence is adjacent-verse tags, switch off -> NOT_STATED', 'synthetic_terminal', r_, 'NOT_STATED', 'PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF')
+    # ---- independent per-switch recomputation of record states and certificates
+    badr = []
+    for rid, r in REC.items():
+        for key in all_keys():
+            fl = flags_of(key); role, state = r['role'], r['execution_state']
+            if role == 'GATING_CONDITION' and r.get('pair_support_evidence_tier') == 'ADJACENT_VERSE_BLOCK_TOPIC' and not fl['include_adjacent_verse_tags']: role = 'NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF'
+            m = r['model']
+            if m and state in ('EXECUTABLE', 'PARTIAL') and (r['formalization_trace'] or {}).get('origin') == 'PASS4B_TEXT_FORMALIZER' and r['raw']['status'] != 'W':
+                ps = list(m['alternatives'].values()) if m.get('alternatives') else [m['predicate']]
+                state = 'PARTIAL' if any(has_ns(specialize(x, fl)) for x in ps) else 'EXECUTABLE'
+            if (role, state) != rec_role_state(rid, fl): badr.append((rid, key))
+    check('pass7d_per_switch_record_states_recomputed', not badr, badr[:10])
+    badc = []
+    for pid, p in PROFILES.items():
+        edge_bad = [e['id'] for e in EDGES if pid in e['target_profiles'] and e['source_relation'] == 'SAME_SOURCE' and not e['executable'] and not (e['runtime'] and e['runtime']['mode'] == 'CROSS_ACTIVITY_SCOPE_CONFIRMATION')]
+        for key in all_keys():
+            fl = flags_of(key); g = [i for i in p['record_ids'] if rec_role_state(i, fl)[0] == 'GATING_CONDITION']
+            want = bool(g) and all(rec_role_state(i, fl)[1] == 'EXECUTABLE' for i in g) and not edge_bad
+            if want != (p['certificate_by_switch'][key] == 'COMPLETE') or g != gating_ids(p, fl): badc.append((pid, key))
+    check('pass7d_per_switch_certificates_recomputed', not badc, badc[:10])
+    # ---- (8) J-15 recorded in hand fixtures (chhathi BKS / BKS quoting Samskararatnamala; JN quoting Narada / Kaladipika)
+    med = sorted({REC[i]['profile_id'] for i in REC if REC[i].get('source_witness_relationship') == 'mediated_quotation' and REC[i]['active']})
+    fx('J-15: every active mediated quotation sits in its own "<host> quoting <authority>" profile', 'pass7d:j15', {'status': all(' quoting ' in p for p in med)}, True)
+    # ---- (9) overlap P7D-N02
+    ov = PRECEDENCE.get('overlaps') or []
+    fx('overlap P7D-N02 recorded once, no precedence edge between the two', 'pass7d_overlap', {'status': ([o['id'] for o in ov], any({'GRIHA_PRAVESH_AFTER_TRAVEL-002', 'TRAVEL-019'} <= set(json.dumps(e['raw']).split('"')) for e in EDGES))}, (['P7D-N02'], False))
+    fx('overlap: GP_AFTER_TRAVEL-002 non-gating, TRAVEL-019 gating, same profile', 'pass7d_overlap', {'status': (REC['GRIHA_PRAVESH_AFTER_TRAVEL-002']['role'], REC['TRAVEL-019']['role'], REC['GRIHA_PRAVESH_AFTER_TRAVEL-002']['profile_id'] == REC['TRAVEL-019']['profile_id'])}, ('NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02', 'GATING_CONDITION', True))
+    tp = REC['TRAVEL-019']['profile_id']; ro = evaluate_combination(PROFILES[tp], {}, CONFIG, set(), {}, None)['rule_outcomes']
+    fx('overlap: profile evaluation counts the exception once (TRAVEL-019 evaluated, GP_AFTER_TRAVEL-002 not)', 'pass7d_overlap', {'status': sorted(o['record_id'] for o in ro if o['record_id'] in ('TRAVEL-019', 'GRIHA_PRAVESH_AFTER_TRAVEL-002'))}, ['TRAVEL-019'])
+    # ---- (10) CRADLING-001-P3C01 day count from birth
+    cm = REC['CRADLING-001-P3C01']['model']
+    fx('CRADLING: day count from birth, origin NOT_STATED', 'pass7d_cradling', {'status': (cm['day_count']['event'], cm['day_count']['origin_convention'])}, ('birth', 'NOT_STATED'))
+    for d_, want in [(10, 'ALLOW_MATCHED'), (12, 'ALLOW_MATCHED'), (32, 'ALLOW_MATCHED'), (11, 'ALLOW_NOT_MATCHED'), (9, 'ALLOW_NOT_MATCHED'), (33, 'ALLOW_NOT_MATCHED'), (31, 'ALLOW_NOT_MATCHED')]:
+        fx('CRADLING day %d -> %s' % (d_, want), 'endpoint_barely_pass' if want == 'ALLOW_MATCHED' else 'endpoint_barely_fail', evaluate_rule('CRADLING-001-P3C01', {'birth.relative_day': d_}), want)
+    fx('CRADLING day missing -> MISSING_FACT', 'missing', evaluate_rule('CRADLING-001-P3C01', {}), 'MISSING_FACT')
+    fx('CRADLING day 0 invalid', 'zero', A_('cradling', {'birth.relative_day': 0}), 'INVALID_INPUT', 'INVALID_FACTS')
+    fx('CRADLING day -10 invalid', 'negative', A_('cradling', {'birth.relative_day': -10}), 'INVALID_INPUT', 'INVALID_FACTS')
+    # ---- (11) P7D variants kept verbatim and selectable
+    c7d = json.loads((FROZEN7D / 'conflicts_pass7d.json').read_text())['conflicts']
+    fx('P7D-C01..C03 present as UNRESOLVED variant groups', 'pass7d_variants', {'status': [(c['id'], GROUPS[c['id']]['status'], GROUPS[c['id']]['default']) for c in c7d]}, [(c['id'], 'UNRESOLVED', 'ALL_UNRESOLVED') for c in c7d])
+    for c in c7d:
+        for o in GROUPS[c['id']]['options']:
+            fx('P7D variant %s option %s selectable' % (c['id'], o['id']), 'variant_selection', {'status': validate_config(cfg_with(select={c['id']: o['id']}))}, [])
+        fx('P7D variant %s unknown option rejected' % c['id'], 'malformed', {'status': validate_config(cfg_with(select={c['id']: 'NO_SUCH_OPTION'}))}, ['CONFIG_TRADITION_SELECTION:' + c['id']])
+    jd = P('jatakarma', 'Dharmasindhu')
+    fx('P7D-C03 inert: JATAKARMA-004-P3C03 NOT_FORMALIZED, selection does not change the result', 'pass7d_variants', {'status': len({evaluate_profile(jd, {}, cfg_with(select={'P7D-C03': o}))['reason'] for o in ['ALL_UNRESOLVED', 'READING_MARATHI_TRANSLATION', 'READING_SANSKRIT_1907']})}, 1)
+    # ---- complete counts by switch scenario (reported)
+    return {k: sum(1 for p in PROFILES.values() if p['certificate_by_switch'][k] == 'COMPLETE') for k in all_keys()}
+
 # ------------------------------------------------------------------ PASS4C: definitions registry, J-7 revert, J-8 scope
 DEFJ = load('definitions.json')
 def verify_witness(w):
     """Re-read the verbatim quote span from the frozen file; returns error string or None."""
-    p = HERE / 'frozen_pass7' / 'sources' / w['file']
+    p = HERE / (w.get('tree') or 'frozen_pass7') / 'sources' / w['file']
     if not p.exists(): return 'FILE_MISSING'
     if sha(p) != w['file_sha256']: return 'FILE_HASH_MISMATCH'
     if w.get('line_start'):
@@ -901,8 +1130,8 @@ def pass4c_checks():
     # every definition-unlocked predicate: member TRUE / non-member FALSE / missing UNKNOWN / malformed INVALID
     unlocked = sorted(i for i in REC if (REC[i]['formalization_trace'] or {}).get('formalizer_pass') == 'PASS4C')
     for rid in unlocked:
-        r = REC[rid]; m = r['model']
-        alts = m.get('alternatives') or {None: m['predicate']}
+        r = REC[rid]; DF = CONFIG['optional_flags']; m = dict(r['model'], applicability=specialize(r['model']['applicability'], DF))
+        alts = {k: specialize(v, DF) for k, v in (m.get('alternatives') or {None: m['predicate']}).items()}
         for alt, pred in alts.items():
             for x in r['formalization_trace']['definitions']:
                 if x['status'] != 'RESOLVED': continue
@@ -929,13 +1158,16 @@ def pass4c_checks():
     fx('tithi class: ordinal -4 invalid', 'negative', {'status': bool(validate_facts({'tithi.ordinal': -4}))}, True)
     fx('tithi class: ordinal 16 invalid', 'malformed', {'status': bool(validate_facts({'tithi.ordinal': 16}))}, True)
     fx('tithi class: ordinal "4" string invalid', 'malformed', {'status': bool(validate_facts({'tithi.ordinal': '4'}))}, True)
-    fx('star class: empty members never produced', 'empty_set', {'status': all(d['members'] is None or len(d['members']) > 0 for d in D.values())}, True)
+    fx('star class: empty sure-member set only when undecoded/gloss tokens remain (never an empty TRUE set by itself)', 'empty_set', {'status': all(d['members'] is None or len(d['members']) > 0 or any(t['decoding_kind'] != 'plain_name' and t['decoding_kind'] != 'table_word' for t in (d.get('tokens') or [])) for d in D.values())}, True)
     # kshipra / Abhijit, NS lacuna, NP illegible readings
-    ks = D['DEF-STAR-KSHIPRA-MC']['predicate']
+    DP = lambda i, **kw: specialize(D[i]['predicate'], dict(CONFIG['optional_flags'], **kw))
+    ks = DP('DEF-STAR-KSHIPRA-MC')
     fx('MC kshipra: Hasta TRUE', 'pass4c_definition_predicate', {'status': ev(ks, {'nakshatra.name': 'Hasta'})}, True)
     fx('MC kshipra: Uttarashadha UNKNOWN (Abhijit span NOT_STATED)', 'pass4c_definition_predicate', {'status': ev(ks, {'nakshatra.name': 'UttaraAshadha'})}, None)
-    fx('NP/NS/VVS/VMO kshipra: Uttarashadha FALSE', 'pass4c_definition_predicate', {'status': ev(D['DEF-STAR-KSHIPRA-NS']['predicate'], {'nakshatra.name': 'UttaraAshadha'})}, False)
-    fx('kshipra conflict recorded (MC vs NP/NS/VMO/VVS)', 'pass4c_definition_conflict', {'status': D['DEF-STAR-KSHIPRA-MC']['conflicts_with']}, ['DEF-STAR-KSHIPRA-NP', 'DEF-STAR-KSHIPRA-NS', 'DEF-STAR-KSHIPRA-VMO', 'DEF-STAR-KSHIPRA-VVS'])
+    fx('NP/NS/VVS/VMO kshipra: Uttarashadha FALSE', 'pass4c_definition_predicate', {'status': ev(DP('DEF-STAR-KSHIPRA-NS'), {'nakshatra.name': 'UttaraAshadha'})}, False)
+    # PASS7D: Abhijit is a NOT_STATED-span member (J-13), so MC kshipra no longer member-conflicts; the decodings differ
+    fx('kshipra: MC has no member-level conflict after J-13 (Abhijit span NOT_STATED)', 'pass7d_definition_conflict', {'status': D['DEF-STAR-KSHIPRA-MC']['conflicts_with']}, [])
+    fx('kshipra: MC decoding differs from NP/NS/VMO/VVS', 'pass7d_definition_conflict', {'status': D['DEF-STAR-KSHIPRA-MC']['decoding_differs_from']}, ['DEF-STAR-KSHIPRA-NP', 'DEF-STAR-KSHIPRA-NS', 'DEF-STAR-KSHIPRA-VMO', 'DEF-STAR-KSHIPRA-VVS'])
     fx('parva conflict recorded (VVS/VP/MP)', 'pass4c_definition_conflict', {'status': sorted(D['DEF-PARVA-VVS']['conflicts_with'])}, ['DEF-PARVA-MP', 'DEF-PARVA-VP'])
     fx('NS rikta: same-text lacuna -> MUNDAN_CHUDAKARANA-032 PARTIAL DEFINITION_NOT_STATED', 'pass4c_not_stated', {'status': (REC['MUNDAN_CHUDAKARANA-032']['execution_state'], REC['MUNDAN_CHUDAKARANA-032']['blocker_code'])}, ('PARTIAL', 'DEFINITION_NOT_STATED'))
     fx('NP chara/ugra readings uncertain -> status not USABLE', 'pass4c_not_stated', {'status': (D['DEF-STAR-CHARA-NP']['status'], D['DEF-STAR-UGRA-NP']['status'])}, ('READING_UNCERTAIN', 'READING_UNCERTAIN'))
@@ -957,7 +1189,7 @@ def pass4c_checks():
 
 def main():
     structural_checks(); info = count_checks()
-    gen = generated_rule_fixtures(); hand_fixtures(); pass4b_checks(); pass4c_checks()
+    gen = generated_rule_fixtures(); hand_fixtures(); pass4b_checks(); pass4c_checks(); SWITCH_COMPLETE = pass7d_checks()
     seen = {tuple(f['got']) for f in FIXTURES if isinstance(f['got'][0], str)}
     missing_terminals = [t for t in TERMINALS if t not in seen]
     check('every_terminal_path_reached', not missing_terminals, missing_terminals)
@@ -984,7 +1216,7 @@ def main():
               'terminal_paths': [list(t) for t in TERMINALS], 'counts': CORPUS['counts'],
               'certificates': dict(collections.Counter(p['certificate'] for p in PROFILES.values())),
               'edges': {'total': len(EDGES), 'executable': len(edges_exec), 'cancellation_edges_executable': cancel_edges}, 'variant_groups': len(GROUPS), 'max_variant_combinations': maxc,
-              'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'checks': CHECKS, 'fixtures': FIXTURES}
+              'verified_from_frozen_files': info, 'unsynthesizable_fail_analysis': UNSYNTH, 'independent_primary_verification_in_this_run': 0, 'complete_profiles_by_switch_key': SWITCH_COMPLETE, 'switch_key_order': SWITCH_FLAGS, 'checks': CHECKS, 'fixtures': FIXTURES}
     (HERE / 'validation_report.json').write_text(json.dumps(report, ensure_ascii=False, indent=1, default=list) + '\n')
     ex = {'chhathi_activity_day6': evaluate_activity('chhathi_shashthi_puja', {'scope.stage': 'neonatal_shashthi', 'birth.relative_day': 6, 'custom.selected_relative_day': 6, 'scope.performer': 'father', 'time.named_segments': ['first_yama_of_night', 'pradosha', 'purvaratra', 'first_watch_of_night']}),
           'travel_mg_disha_shool_with_remedy': evaluate_profile(P('travel', 'Muhurta Ganapati', '1885_naval_kishore_scan'), {'scope.stage': 'departure', 'travel.direction': 'east', 'vara': 'Monday', 'travel.is_necessary': True, 'remedy.weekday_food_taken': True, 'nakshatra.name': 'Hasta', 'scope.actor': 'other', 'travel.is_same_day_village_to_village': False}, CONFIG),

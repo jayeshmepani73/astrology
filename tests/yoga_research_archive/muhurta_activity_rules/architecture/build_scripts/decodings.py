@@ -93,19 +93,19 @@ TOK = {
  'DEF-STAR-MRIDU-VMO': [T('मृगचित्रारेवत्यनुराधाः', 'plain_name', [5, 14, 28, 17], ('T-VMO-246',), reading=P7)],
  'DEF-STAR-CHARA-VMO': [T('श्रवणस्वातीशततारकाधनिष्ठापुनर्वसवश्चराणि', 'plain_name', [23, 15, 25, 24, 7], ('T-VMO-246',), reading=P7)],
  # ---- Vriddha-Vasishtha Samhita vv.29-35 (djvu OCR). PASS7D confirmed v.32 (p.211); other OCR-damaged forms were not confirmed.
- 'DEF-STAR-DHRUVA-VVS': [T('अम्बुजयोनि', 'undecodable', None, (), form='म्बुजयोन्यु', reading='ocr_legible', note='"lotus-born" (Brahma); root tables धातृ | kamalaja | धातृ, gloss ब्रह्मा: no table has this word'),
-                         T('उत्तरात्रितयम्', 'plain_name', [12, 21, 27], ROOT3, reading='ocr_legible')],
- 'DEF-STAR-TIKSHNA-VVS': [T('पुरन्दर', 'undecodable', None, (), reading='ocr_legible', note='Indra epithet; not a word of any cited table (row 18: इन्द्र | śakra | सुरप | इन्द्र)'),
-                          T('कोणप', 'undecodable', None, (), reading='ocr_legible', note='VVS table has कोणेश्वर (row 19), a different word'),
-                          T('शिव', 'undecodable', None, (), reading='ocr_legible', note='row 6 has रुद्र | śūlabhṛt | रुद्र'), T('सर्प', 'synonym_gloss', [9], ('T-VVS-14.1-gloss',), reading='ocr_legible', note='VVS gloss row 9 "सर्प"')],
+ 'DEF-STAR-DHRUVA-VVS': [T('अम्बुजयोनि', 'undecodable', None, (), form='म्बुजयोन्यु', reading='ocr_not_confirmed_by_pass7d', note='"lotus-born" (Brahma); root tables धातृ | kamalaja | धातृ, gloss ब्रह्मा: no table has this word'),
+                         T('उत्तरात्रितयम्', 'plain_name', [12, 21, 27], ROOT3, reading='ocr_not_confirmed_by_pass7d')],
+ 'DEF-STAR-TIKSHNA-VVS': [T('पुरन्दर', 'undecodable', None, (), reading='ocr_not_confirmed_by_pass7d', note='Indra epithet; not a word of any cited table (row 18: इन्द्र | śakra | सुरप | इन्द्र)'),
+                          T('कोणप', 'undecodable', None, (), reading='ocr_not_confirmed_by_pass7d', note='VVS table has कोणेश्वर (row 19), a different word'),
+                          T('शिव', 'undecodable', None, (), reading='ocr_not_confirmed_by_pass7d', note='row 6 has रुद्र | śūlabhṛt | रुद्र'), T('सर्प', 'synonym_gloss', [9], ('T-VVS-14.1-gloss',), reading='ocr_not_confirmed_by_pass7d', note='VVS gloss row 9 "सर्प"')],
  'DEF-STAR-UGRA-VVS': [T('पूर्वत्रितयं', 'reading_unconfirmed', None, (), form='पूवत्रितयं', reading='ocr_damaged_unconfirmed'),
-                       T('पैतृभ', 'table_word', [10], ROOT3, reading='ocr_legible', note='derivative of पितृ (row 10 पितरः | pitaraḥ | पितरः)'), T('याम्यम्', 'table_word', [2], ('T-BS-97.4-5',), form='याम्यम', reading='ocr_legible')],
+                       T('पैतृभ', 'table_word', [10], ROOT3, reading='ocr_not_confirmed_by_pass7d', note='derivative of पितृ (row 10 पितरः | pitaraḥ | पितरः)'), T('याम्यम्', 'table_word', [2], ('T-BS-97.4-5',), form='याम्यम', reading='ocr_not_confirmed_by_pass7d')],
  'DEF-STAR-KSHIPRA-VVS': [T('सुरसचिव', 'synonym_gloss', [8], ('T-VVS-14.1-gloss',), form='सुरसचिवाश्विनिहस्तताराः', reading=P7, note='OCR सुरसयिव; PASS7D p.211 reading; "minister of the gods" = Brihaspati, VVS table अङ्गिरा glossed "अंगिरा (बृहस्पति)"'),
                           T('अश्विनि', 'plain_name', [1], ROOT3, form='सुरसचिवाश्विनिहस्तताराः', reading=P7), T('हस्त', 'plain_name', [13], ROOT3, form='सुरसचिवाश्विनिहस्तताराः', reading=P7)],
- 'DEF-STAR-MRIDU-VVS': [T('अन्त्य', 'synonym_gloss', [28], ('T-VMO-246', 'T-NS-74-gloss'), form='मन्त्य', reading='ocr_legible'), T('त्वाष्ट्र', 'table_word', [14], ROOT3, form='त्वाष्टाख्य', reading='ocr_legible', note='derivative of त्वष्टृ (row 14)'),
-                        T('सौम्य', 'undecodable', None, (), reading='ocr_legible', note='"of Soma"; row 5 has शशभृत् | śaśi | निशिप | चन्द्रमा'), T('मित्रर्क्ष', 'reading_unconfirmed', None, (), form='मित्रक्षम्', reading='ocr_damaged_unconfirmed')],
- 'DEF-STAR-MISHRA-VVS': [T('श्वसनसखं', 'undecodable', None, (), reading='ocr_legible', note='"friend of the wind" (Agni kenning); not a word of any cited table'), T('इन्द्राग्निभं', 'table_word', [16], ('T-VVS-14.1',), reading='ocr_legible')],
- 'DEF-STAR-CHARA-VVS': [T('अदिति', 'table_word', [7], ROOT3, form='अदितिश्रुति', reading='ocr_legible'), T('श्रुतिभात्रितयं', 'reading_unconfirmed', None, (), form='श्रुतिभात्तितयं', reading='ocr_damaged_unconfirmed'),
+ 'DEF-STAR-MRIDU-VVS': [T('अन्त्य', 'synonym_gloss', [28], ('T-VMO-246', 'T-NS-74-gloss'), form='मन्त्य', reading='ocr_not_confirmed_by_pass7d'), T('त्वाष्ट्र', 'table_word', [14], ROOT3, form='त्वाष्टाख्य', reading='ocr_not_confirmed_by_pass7d', note='derivative of त्वष्टृ (row 14)'),
+                        T('सौम्य', 'undecodable', None, (), reading='ocr_not_confirmed_by_pass7d', note='"of Soma"; row 5 has शशभृत् | śaśi | निशिप | चन्द्रमा'), T('मित्रर्क्ष', 'reading_unconfirmed', None, (), form='मित्रक्षम्', reading='ocr_damaged_unconfirmed')],
+ 'DEF-STAR-MISHRA-VVS': [T('श्वसनसखं', 'undecodable', None, (), reading='ocr_not_confirmed_by_pass7d', note='"friend of the wind" (Agni kenning); not a word of any cited table'), T('इन्द्राग्निभं', 'table_word', [16], ('T-VVS-14.1',), reading='ocr_not_confirmed_by_pass7d')],
+ 'DEF-STAR-CHARA-VVS': [T('अदिति', 'table_word', [7], ROOT3, form='अदितिश्रुति', reading='ocr_not_confirmed_by_pass7d'), T('श्रुतिभात्रितयं', 'reading_unconfirmed', None, (), form='श्रुतिभात्तितयं', reading='ocr_damaged_unconfirmed'),
                         T('पञ्चम मरुद्भं', 'reading_unconfirmed', None, (), form='पञ्चमस्द्भं', reading='ocr_damaged_unconfirmed', note='also not a table word (समीर | pavana | समीर | वायु)')],
  # ---- Narada Purana 1.56.177-179 (GRETIL typed e-text; not OCR)
  'DEF-STAR-DHRUVA-NP': [T('rohiṇī', 'plain_name', [4], ROOT3, form='rohiṇy'), T('uttarākhyaṃ', 'plain_name', [12, 21, 27], ROOT3)],
@@ -116,6 +116,7 @@ TOK = {
 }
 J_SYNONYM_3 = {('DEF-STAR-MISHRA-MC', 'आग्नेयभे'), ('DEF-STAR-TIKSHNA-MC', 'अहिभं'), ('DEF-STAR-MRIDU-MC', 'अन्त्य')}   # named by J
 DECIDING = ('plain_name', 'table_word')
+READING_OK = ('clean_text', 'confirmed_pass7d')  # J-12 (relayed by J): typed/clean text, or an OCR reading PASS7D confirmed on the page
 def summary():
     import collections
     c = collections.Counter(t['decoding_kind'] for v in TOK.values() for t in v)

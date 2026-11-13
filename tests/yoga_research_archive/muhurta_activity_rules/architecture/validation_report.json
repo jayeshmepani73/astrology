@@ -2,39 +2,53 @@
  "kind": "validation_report",
  "version": "4.0.0",
  "ok": true,
- "checks_total": 96,
+ "checks_total": 105,
  "checks_failed": 0,
  "failed_checks": [],
- "fixtures_total": 1446,
+ "fixtures_total": 1529,
  "fixtures_failed": 0,
  "fixture_categories": {
   "candidate": 3,
   "dni": 5,
-  "empty_set": 4,
-  "endpoint": 6,
-  "endpoint_barely_fail": 5,
-  "endpoint_barely_pass": 5,
+  "empty_set": 5,
+  "endpoint": 8,
+  "endpoint_barely_fail": 17,
+  "endpoint_barely_pass": 16,
   "exclusion": 3,
   "flag": 5,
-  "generated_rule_fail": 291,
-  "generated_rule_missing": 293,
-  "generated_rule_not_applicable": 174,
-  "generated_rule_pass": 294,
+  "generated_rule_fail": 289,
+  "generated_rule_missing": 291,
+  "generated_rule_not_applicable": 173,
+  "generated_rule_pass": 292,
   "hora": 4,
-  "malformed": 27,
-  "missing": 52,
-  "negative": 3,
+  "malformed": 33,
+  "missing": 54,
+  "negative": 6,
   "not_stated": 1,
   "out_of_scope": 5,
   "pass4c_cross_source": 4,
-  "pass4c_definition_conflict": 2,
-  "pass4c_definition_predicate": 144,
+  "pass4c_definition_conflict": 1,
+  "pass4c_definition_predicate": 123,
   "pass4c_definition_variant": 6,
   "pass4c_j7": 7,
   "pass4c_j8": 7,
   "pass4c_not_stated": 3,
   "pass7b": 16,
-  "pass7c": 10,
+  "pass7c": 6,
+  "pass7d": 1,
+  "pass7d:j15": 9,
+  "pass7d_adjacent": 4,
+  "pass7d_bharani": 3,
+  "pass7d_cradling": 1,
+  "pass7d_definition_conflict": 2,
+  "pass7d_deity_tables": 2,
+  "pass7d_j14": 9,
+  "pass7d_ocr": 10,
+  "pass7d_overlap": 3,
+  "pass7d_split": 3,
+  "pass7d_synonym_gloss": 9,
+  "pass7d_tag_changes": 10,
+  "pass7d_variants": 2,
   "precedence_within_source": 10,
   "priority:griha": 4,
   "priority:sagai": 4,
@@ -44,16 +58,17 @@
   "retain": 3,
   "subtype": 5,
   "support": 1,
-  "synthetic_terminal": 2,
+  "synthetic_terminal": 3,
   "terminal": 8,
   "unsynthesizable_fail_documented": 3,
   "variant": 4,
-  "variant_selection": 8,
-  "zero": 5
+  "variant_selection": 15,
+  "zero": 8
  },
  "generated_fixture_stats": {
-  "generated": 1052,
-  "fail_synthesized_by_exhaustive_search": 2,
+  "switch_specialisations": 283,
+  "generated": 1045,
+  "fail_synthesized_by_exhaustive_search": 4,
   "endpoint_nodes": 1,
   "unsynthesizable_fail_documented": 3
  },
@@ -133,6 +148,10 @@
   [
    "NOT_STATED",
    "PROFILE_EVIDENCE_PAIR_SUPPORT_UNRESOLVED"
+  ],
+  [
+   "NOT_STATED",
+   "PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF"
   ],
   [
    "UNKNOWN",
@@ -227,37 +246,38 @@
    "SIMANTONNAYANA-092"
   ],
   "role_counts_active": {
-   "GATING_CONDITION": 1363,
+   "GATING_CONDITION": 1368,
    "NON_GATING:RITUAL_INSTRUCTION": 131,
-   "NON_RESOLVING_EVIDENCE": 215,
+   "NON_RESOLVING_EVIDENCE": 212,
    "NON_GATING:REMEDY_NOT_PERMISSION": 2,
    "NON_GATING:DEFINITION": 9,
    "NON_GATING:SCOPE_NOTE": 6,
-   "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7B": 19,
+   "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D": 16,
    "SUBTYPE_UNBOUND_EVIDENCE": 3,
    "NON_GATING:NOTE_NEGATIVE_FINDING": 1,
    "NON_GATING:CALENDAR_RECORDING_NOT_SELECTION": 1,
+   "NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02": 1,
    "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET": 3
   },
   "execution_state_counts_gating": {
    "NON_EXECUTABLE": 116,
-   "EXECUTABLE": 283,
-   "PARTIAL": 28,
-   "NOT_FORMALIZED": 936
+   "EXECUTABLE": 281,
+   "PARTIAL": 33,
+   "NOT_FORMALIZED": 938
   },
   "support_class_counts_active": {
-   "DIRECT_ACTIVITY": 1517,
-   "NON_RESOLVING": 215,
-   "PASS7B_UNRESOLVED_NOT_STATED": 21
+   "DIRECT_ACTIVITY": 1523,
+   "NON_RESOLVING": 212,
+   "PASS7D_UNRESOLVED_NOT_STATED": 18
   }
  },
  "certificates": {
-  "UNRESOLVED": 210,
-  "PARTIAL": 95,
+  "UNRESOLVED": 209,
+  "PARTIAL": 98,
   "NO_GATING_CONDITION": 36,
   "NO_RESOLVING_EVIDENCE": 53,
-  "COMPLETE": 39,
-  "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED": 6
+  "COMPLETE": 40,
+  "NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED": 5
  },
  "edges": {
   "total": 52,
@@ -271,7 +291,7 @@
    "EX-RAMAN-SHORT-TRAVEL-PANCHAKA"
   ]
  },
- "variant_groups": 85,
+ "variant_groups": 92,
  "max_variant_combinations": 4,
  "verified_from_frozen_files": {
   "excluded": [
@@ -343,7 +363,93 @@
  },
  "unsynthesizable_fail_analysis": [
   {
+   "record_id": "ANNAPRASHANA-031",
+   "switches": "1111",
+   "alternative": null,
+   "search": "FOUND",
+   "domain_size": null,
+   "predicate": {
+    "op": "ANY",
+    "args": [
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Dhanishtha",
+         "Punarvasu",
+         "Swati",
+         "Shravana"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Shatabhisha"
+        ]
+       }
+      ]
+     },
+     {
+      "op": "MEMBER",
+      "field": "nakshatra.name",
+      "values": [
+       "Rohini",
+       "UttaraPhalguni",
+       "UttaraAshadha",
+       "UttaraBhadrapada"
+      ]
+     },
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Chitra",
+         "Anuradha",
+         "Mrigashira"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Revati"
+        ]
+       }
+      ]
+     },
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Ashvini",
+         "Pushya"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Hasta"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+   "switches": "1111",
    "alternative": null,
    "search": "FOUND",
    "domain_size": null,
@@ -395,6 +501,7 @@
   },
   {
    "record_id": "GRIHA_PRAVESH_OLD-003",
+   "switches": "1111",
    "alternative": null,
    "search": "NONE_EXISTS",
    "domain_size": 37,
@@ -408,6 +515,7 @@
   },
   {
    "record_id": "MUNDAN_CHUDAKARANA-003",
+   "switches": "1111",
    "alternative": "parva=VP",
    "search": "FOUND",
    "domain_size": null,
@@ -465,7 +573,93 @@
    }
   },
   {
+   "record_id": "NAMKARANA-022",
+   "switches": "1111",
+   "alternative": null,
+   "search": "FOUND",
+   "domain_size": null,
+   "predicate": {
+    "op": "ANY",
+    "args": [
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Dhanishtha",
+         "Punarvasu",
+         "Swati",
+         "Shravana"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Shatabhisha"
+        ]
+       }
+      ]
+     },
+     {
+      "op": "MEMBER",
+      "field": "nakshatra.name",
+      "values": [
+       "Rohini",
+       "UttaraPhalguni",
+       "UttaraAshadha",
+       "UttaraBhadrapada"
+      ]
+     },
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Chitra",
+         "Anuradha",
+         "Mrigashira"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Revati"
+        ]
+       }
+      ]
+     },
+     {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Ashvini",
+         "Pushya"
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Hasta"
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
    "record_id": "VIVAH-099",
+   "switches": "1111",
    "alternative": null,
    "search": "NONE_EXISTS",
    "domain_size": 999,
@@ -505,6 +699,7 @@
   },
   {
    "record_id": "VIVAH-103",
+   "switches": "1111",
    "alternative": null,
    "search": "NONE_EXISTS",
    "domain_size": 444,
@@ -529,6 +724,30 @@
   }
  ],
  "independent_primary_verification_in_this_run": 0,
+ "complete_profiles_by_switch_key": {
+  "1111": 40,
+  "1110": 40,
+  "1101": 40,
+  "1100": 40,
+  "1011": 40,
+  "1010": 40,
+  "1001": 40,
+  "1000": 40,
+  "0111": 40,
+  "0110": 40,
+  "0101": 40,
+  "0100": 40,
+  "0011": 40,
+  "0010": 40,
+  "0001": 40,
+  "0000": 40
+ },
+ "switch_key_order": [
+  "include_adjacent_verse_tags",
+  "include_cross_source_definitions",
+  "include_cross_source_readings",
+  "include_synonym_gloss_decodings"
+ ],
  "checks": [
   {
    "name": "schema:normalized_corpus",
@@ -600,7 +819,8 @@
     "GE",
     "GT",
     "MEMBER",
-    "NOT_STATED"
+    "NOT_STATED",
+    "SWITCH"
    ]
   },
   {
@@ -824,6 +1044,21 @@
    "detail": null
   },
   {
+   "name": "variant_verbatim:P7D-C01",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "variant_verbatim:P7D-C02",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "variant_verbatim:P7D-C03",
+   "ok": true,
+   "detail": null
+  },
+  {
    "name": "modern_factor_without_retain_is_out_of_scope",
    "ok": true,
    "detail": []
@@ -862,12 +1097,12 @@
    "detail": []
   },
   {
-   "name": "pair_tags_116_plus_562_pass7c_plus_21_unresolved_eq_699",
+   "name": "pair_tags_681_plus_18_unresolved_eq_699_untagged_in_frozen_pass7",
    "ok": true,
    "detail": {
-    "tags": 678,
-    "unresolved": 21,
-    "untagged_active_frozen": 699
+    "tags": 681,
+    "unresolved": 18,
+    "untagged_active_frozen_pass7": 699
    }
   },
   {
@@ -876,12 +1111,49 @@
    "detail": []
   },
   {
-   "name": "pair_tags_provenance_matches_frozen_pass7c",
+   "name": "frozen_pass7d_unchanged_vs_FROZEN_PASS7D_MANIFEST",
+   "ok": true,
+   "detail": {
+    "files": 109,
+    "drifted": []
+   }
+  },
+  {
+   "name": "pair_tags_provenance_matches_frozen_pass7d",
    "ok": true,
    "detail": null
   },
   {
-   "name": "pass7c_tags_equal_frozen_pass7c_values",
+   "name": "pass7d_tags_equal_frozen_pass7d_values",
+   "ok": true,
+   "detail": null
+  },
+  {
+   "name": "pass7d_unresolved_count_18_all_active",
+   "ok": true,
+   "detail": [
+    "CHHATHI_SHASHTHI_PUJA-012",
+    "CONTRACTS-001",
+    "CONTRACTS-008",
+    "CONTRACTS-009",
+    "CONTRACTS-010",
+    "CONTRACTS-011",
+    "CONTRACTS-017",
+    "CONTRACTS-018",
+    "CONTRACTS-019",
+    "CONTRACTS-021",
+    "GOLD_JEWELLERY_PURCHASE-002",
+    "SIMANTONNAYANA-005-P3C01",
+    "SIMANTONNAYANA-005-P3C02",
+    "TRAVEL-010",
+    "VEHICLE_PURCHASE-002-P3C01",
+    "VEHICLE_PURCHASE-002-P3C02",
+    "VEHICLE_PURCHASE-003-P3C02",
+    "VEHICLE_PURCHASE-003-P3C03"
+   ]
+  },
+  {
+   "name": "pass7d_unresolved_never_deciding",
    "ok": true,
    "detail": null
   },
@@ -891,12 +1163,7 @@
    "detail": []
   },
   {
-   "name": "pass7b_unresolved_never_deciding",
-   "ok": true,
-   "detail": null
-  },
-  {
-   "name": "pass7b_tag_values_applied",
+   "name": "pass7d_tag_values_applied",
    "ok": true,
    "detail": null
   },
@@ -927,7 +1194,7 @@
   {
    "name": "every_pass4b_model_traced_T1",
    "ok": true,
-   "detail": 127
+   "detail": 130
   },
   {
    "name": "every_new_executable_predicate_has_generated_fixtures",
@@ -939,7 +1206,93 @@
    "ok": true,
    "detail": [
     {
+     "record_id": "ANNAPRASHANA-031",
+     "switches": "1111",
+     "alternative": null,
+     "search": "FOUND",
+     "domain_size": null,
+     "predicate": {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Dhanishtha",
+           "Punarvasu",
+           "Swati",
+           "Shravana"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Shatabhisha"
+          ]
+         }
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Rohini",
+         "UttaraPhalguni",
+         "UttaraAshadha",
+         "UttaraBhadrapada"
+        ]
+       },
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Chitra",
+           "Anuradha",
+           "Mrigashira"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Revati"
+          ]
+         }
+        ]
+       },
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Ashvini",
+           "Pushya"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Hasta"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "record_id": "CHHATHI_SHASHTHI_PUJA-040",
+     "switches": "1111",
      "alternative": null,
      "search": "FOUND",
      "domain_size": null,
@@ -991,6 +1344,7 @@
     },
     {
      "record_id": "GRIHA_PRAVESH_OLD-003",
+     "switches": "1111",
      "alternative": null,
      "search": "NONE_EXISTS",
      "domain_size": 37,
@@ -1004,6 +1358,7 @@
     },
     {
      "record_id": "MUNDAN_CHUDAKARANA-003",
+     "switches": "1111",
      "alternative": "parva=VP",
      "search": "FOUND",
      "domain_size": null,
@@ -1061,7 +1416,93 @@
      }
     },
     {
+     "record_id": "NAMKARANA-022",
+     "switches": "1111",
+     "alternative": null,
+     "search": "FOUND",
+     "domain_size": null,
+     "predicate": {
+      "op": "ANY",
+      "args": [
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Dhanishtha",
+           "Punarvasu",
+           "Swati",
+           "Shravana"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Shatabhisha"
+          ]
+         }
+        ]
+       },
+       {
+        "op": "MEMBER",
+        "field": "nakshatra.name",
+        "values": [
+         "Rohini",
+         "UttaraPhalguni",
+         "UttaraAshadha",
+         "UttaraBhadrapada"
+        ]
+       },
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Chitra",
+           "Anuradha",
+           "Mrigashira"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Revati"
+          ]
+         }
+        ]
+       },
+       {
+        "op": "ANY",
+        "args": [
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Ashvini",
+           "Pushya"
+          ]
+         },
+         {
+          "op": "MEMBER",
+          "field": "nakshatra.name",
+          "values": [
+           "Hasta"
+          ]
+         }
+        ]
+       }
+      ]
+     }
+    },
+    {
      "record_id": "VIVAH-099",
+     "switches": "1111",
      "alternative": null,
      "search": "NONE_EXISTS",
      "domain_size": 999,
@@ -1101,6 +1542,7 @@
     },
     {
      "record_id": "VIVAH-103",
+     "switches": "1111",
      "alternative": null,
      "search": "NONE_EXISTS",
      "domain_size": 444,
@@ -1129,7 +1571,7 @@
    "name": "pass4c_every_definition_quote_re_read_from_frozen_file",
    "ok": true,
    "detail": {
-    "witnesses": 21,
+    "witnesses": 26,
     "errors": {}
    }
   },
@@ -1144,8 +1586,8 @@
    "detail": {
     "errors": [],
     "uses_by_scope": {
-     "same_text": 59,
-     "cross_source": 19,
+     "same_text": 61,
+     "cross_source": 17,
      "same_tradition": 1
     }
    }
@@ -1156,6 +1598,32 @@
    "detail": {
     "unlocked_by_definitions": 44
    }
+  },
+  {
+   "name": "pass7d_deity_tables_re_read_and_hash_pinned",
+   "ok": true,
+   "detail": {}
+  },
+  {
+   "name": "pass7d_deity_table_quotes_are_contiguous_in_frozen_span (5 PASS7D tables)",
+   "ok": true,
+   "detail": {
+    "T-MC-2.1": true,
+    "T-BS-97.4-5": true,
+    "T-VVS-14.1": true,
+    "T-VMO-246": true,
+    "T-NS-74-gloss": true
+   }
+  },
+  {
+   "name": "pass7d_per_switch_record_states_recomputed",
+   "ok": true,
+   "detail": []
+  },
+  {
+   "name": "pass7d_per_switch_certificates_recomputed",
+   "ok": true,
+   "detail": []
   },
   {
    "name": "every_terminal_path_reached",
@@ -1182,42 +1650,42 @@
   {
    "name": "fixture_category_present:malformed",
    "ok": true,
-   "detail": 27
+   "detail": 33
   },
   {
    "name": "fixture_category_present:zero",
    "ok": true,
-   "detail": 5
+   "detail": 8
   },
   {
    "name": "fixture_category_present:negative",
    "ok": true,
-   "detail": 3
+   "detail": 6
   },
   {
    "name": "fixture_category_present:endpoint",
    "ok": true,
-   "detail": 6
+   "detail": 8
   },
   {
    "name": "fixture_category_present:endpoint_barely_pass",
    "ok": true,
-   "detail": 5
+   "detail": 16
   },
   {
    "name": "fixture_category_present:endpoint_barely_fail",
    "ok": true,
-   "detail": 5
+   "detail": 17
   },
   {
    "name": "fixture_category_present:empty_set",
    "ok": true,
-   "detail": 4
+   "detail": 5
   },
   {
    "name": "fixture_category_present:missing",
    "ok": true,
-   "detail": 52
+   "detail": 54
   },
   {
    "name": "fixture_category_present:variant",
@@ -1227,7 +1695,7 @@
   {
    "name": "fixture_category_present:variant_selection",
    "ok": true,
-   "detail": 8
+   "detail": 15
   },
   {
    "name": "fixture_category_present:precedence_within_source",
@@ -3091,6 +3559,45 @@
    ]
   },
   {
+   "name": "rule:CRADLING-001-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:CRADLING-001-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:CRADLING-001-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
    "name": "rule:DIKSHA-003-P3C02:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3637,45 +4144,6 @@
    ]
   },
   {
-   "name": "rule:GRAIN_STORAGE-002-P3C03:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRAIN_STORAGE-002-P3C03:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRAIN_STORAGE-002-P3C03:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
    "name": "rule:GRIHA_PRAVESH_AFTER_TRAVEL-003:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -3859,6 +4327,58 @@
   },
   {
    "name": "rule:GRIHA_PRAVESH_NEW-001-P3C02:None:not_applicable",
+   "category": "generated_rule_not_applicable",
+   "ok": true,
+   "expected": [
+    "NOT_APPLICABLE",
+    null
+   ],
+   "got": [
+    "NOT_APPLICABLE",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-002-P3C01:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-002-P3C01:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-002-P3C01:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:GRIHA_PRAVESH_NEW-002-P3C01:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -4846,45 +5366,6 @@
    ]
   },
   {
-   "name": "rule:GRIHA_PRAVESH_NEW-077:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-077:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:GRIHA_PRAVESH_NEW-077:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
    "name": "rule:GRIHA_PRAVESH_NEW-094:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -5284,45 +5765,6 @@
    ],
    "got": [
     "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:HARVEST-001-P3C02:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:HARVEST-001-P3C02:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_NOT_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:HARVEST-001-P3C02:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
     null
    ]
   },
@@ -8941,58 +9383,6 @@
    ]
   },
   {
-   "name": "rule:SIMANTONNAYANA-041:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-041:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ],
-   "got": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-041:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-041:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
    "name": "rule:SIMANTONNAYANA-046:None:True",
    "category": "generated_rule_pass",
    "ok": true,
@@ -9657,58 +10047,6 @@
   },
   {
    "name": "rule:SIMANTONNAYANA-084:None:not_applicable",
-   "category": "generated_rule_not_applicable",
-   "ok": true,
-   "expected": [
-    "NOT_APPLICABLE",
-    null
-   ],
-   "got": [
-    "NOT_APPLICABLE",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-086:None:True",
-   "category": "generated_rule_pass",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-086:None:False",
-   "category": "generated_rule_fail",
-   "ok": true,
-   "expected": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ],
-   "got": [
-    "FORBID_NOT_TRIGGERED",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-086:None:missing",
-   "category": "generated_rule_missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "rule:SIMANTONNAYANA-086:None:not_applicable",
    "category": "generated_rule_not_applicable",
    "ok": true,
    "expected": [
@@ -11672,6 +12010,45 @@
   },
   {
    "name": "rule:SURGERY_MEDICAL-001-P3C06:None:missing",
+   "category": "generated_rule_missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-005:None:True",
+   "category": "generated_rule_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-005:None:False",
+   "category": "generated_rule_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "rule:SURGERY_MEDICAL-005:None:missing",
    "category": "generated_rule_missing",
    "ok": true,
    "expected": [
@@ -15409,14 +15786,14 @@
    ]
   },
   {
-   "name": "CHHATHI-006/-010 tagged direct_activity by PASS7C -> both deciding",
+   "name": "CHHATHI-006/-010 direct_activity (frozen 7D value, mirrored in tag file) -> both deciding",
    "category": "pass7c",
    "ok": true,
    "expected": [
     [
      "GATING_CONDITION",
      "GATING_CONDITION",
-     "PAIR_SUPPORT_TAG_FILE"
+     "FROZEN_PASS7D_CORPUS_MIRRORED_IN_TAG_FILE"
     ],
     null
    ],
@@ -15424,27 +15801,56 @@
     [
      "GATING_CONDITION",
      "GATING_CONDITION",
-     "PAIR_SUPPORT_TAG_FILE"
+     "FROZEN_PASS7D_CORPUS_MIRRORED_IN_TAG_FILE"
     ],
     null
    ]
   },
   {
-   "name": "chhathi BKS first yama only -> FORBIDDEN (CHHATHI-010 pradosha REQUIRE unmet after PASS7C)",
-   "category": "pass7c",
+   "name": "J-15 verified: CHHATHI-006 and -010 are different sources (own text vs mediated quotation)",
+   "category": "pass7d:j15",
    "ok": true,
    "expected": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    [
+     null,
+     "mediated_quotation",
+     "Samskararatnamala"
+    ],
+    null
    ],
    "got": [
-    "FORBIDDEN",
-    "REQUIREMENT_UNMET"
+    [
+     null,
+     "mediated_quotation",
+     "Samskararatnamala"
+    ],
+    null
    ]
   },
   {
-   "name": "chhathi BKS first yama AND pradosha declared -> ALLOWED",
-   "category": "pass7c",
+   "name": "J-15: -006 and -010 in separate profiles",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    [
+     true,
+     true,
+     false
+    ],
+    null
+   ],
+   "got": [
+    [
+     true,
+     true,
+     false
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-15: chhathi BKS first yama only -> ALLOWED (pradosha REQUIRE of the quotation not combined)",
+   "category": "pass7d:j15",
    "ok": true,
    "expected": [
     "ALLOWED",
@@ -15456,8 +15862,8 @@
    ]
   },
   {
-   "name": "chhathi BKS pradosha only -> FORBIDDEN (first yama REQUIRE unmet)",
-   "category": "pass7c",
+   "name": "J-15: chhathi BKS pradosha only -> FORBIDDEN (own first-yama REQUIRE unmet)",
+   "category": "pass7d:j15",
    "ok": true,
    "expected": [
     "FORBIDDEN",
@@ -15466,6 +15872,51 @@
    "got": [
     "FORBIDDEN",
     "REQUIREMENT_UNMET"
+   ]
+  },
+  {
+   "name": "J-15: chhathi BKS-quoting-Samskararatnamala first yama only -> FORBIDDEN (pradosha REQUIRE unmet)",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    "FORBIDDEN",
+    "REQUIREMENT_UNMET"
+   ],
+   "got": [
+    "FORBIDDEN",
+    "REQUIREMENT_UNMET"
+   ]
+  },
+  {
+   "name": "J-15: chhathi BKS-quoting-Samskararatnamala pradosha -> ALLOWED",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    "ALLOWED",
+    null
+   ],
+   "got": [
+    "ALLOWED",
+    "ALLOW_OR_REQUIREMENT_SATISFIED"
+   ]
+  },
+  {
+   "name": "J-15: activity view lists both profiles separately (no AND across them)",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    [
+     "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
+     "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
+     "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root"
+    ],
+    null
    ]
   },
   {
@@ -15664,8 +16115,21 @@
    ]
   },
   {
-   "name": "jatakarma Dharmasindhu: all gating still PASS7C-unresolved -> NOT_STATED",
-   "category": "pass7c",
+   "name": "jatakarma Dharmasindhu: PASS7D tags JATAKARMA-004-P3C01..03 direct_activity -> deciding but NOT_FORMALIZED -> UNKNOWN (was NOT_STATED pair-unresolved)",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ],
+   "got": [
+    "UNKNOWN",
+    "PROFILE_NOT_CERTIFIED"
+   ]
+  },
+  {
+   "name": "contracts Brhat Samhita: only PASS7D-unresolved evidence -> NOT_STATED",
+   "category": "pass7d",
    "ok": true,
    "expected": [
     "NOT_STATED",
@@ -15700,6 +16164,19 @@
    "got": [
     "INVALID_INPUT",
     "INVALID_FACTS"
+   ]
+  },
+  {
+   "name": "simanta JN-quoting-Kaladipika Krishna paksha forbidden (separate profile, never combined with the Narada quotation)",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    "FORBIDDEN",
+    null
+   ],
+   "got": [
+    "FORBIDDEN",
+    "REQUIREMENT_UNMET"
    ]
   },
   {
@@ -17270,6 +17747,137 @@
    ]
   },
   {
+   "name": "pass7d: exactly the 6 tag changes, previous -> new values",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change GRIHA_PRAVESH_AFTER_TRAVEL-002: related_rite_context_not_activity_named -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change GRIHA_PRAVESH_NEW-002-P3C01: general_entry_rule_entry_type_not_specified -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change GRIHA_PRAVESH_NEW-002-P3C02: general_entry_rule_entry_type_not_specified -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change JATAKARMA-004-P3C01: unresolved -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change JATAKARMA-004-P3C02: unresolved -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change JATAKARMA-004-P3C03: unresolved -> direct_activity; pair_support_effective = new",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    "direct_activity",
+    null
+   ],
+   "got": [
+    "direct_activity",
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change: JATAKARMA-004-P3C01..03 now deciding gating (not pair-unresolved)",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    [
+     "GATING_CONDITION",
+     "GATING_CONDITION",
+     "GATING_CONDITION"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "GATING_CONDITION",
+     "GATING_CONDITION",
+     "GATING_CONDITION"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "pass7d tag change: GRIHA_PRAVESH_NEW-002-P3C01/02 gating",
+   "category": "pass7d_tag_changes",
+   "ok": true,
+   "expected": [
+    [
+     "GATING_CONDITION",
+     "GATING_CONDITION"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "GATING_CONDITION",
+     "GATING_CONDITION"
+    ],
+    null
+   ]
+  },
+  {
    "name": "pair tag loader rejects UNKNOWN_RECORD",
    "category": "malformed",
    "ok": true,
@@ -17283,7 +17891,7 @@
    ]
   },
   {
-   "name": "pair tag loader rejects ALREADY_TAGGED_IN_FROZEN_CORPUS",
+   "name": "pair tag loader rejects TAG_DIFFERS_FROM_FROZEN_PASS7D",
    "category": "malformed",
    "ok": true,
    "expected": [
@@ -17348,7 +17956,7 @@
    ]
   },
   {
-   "name": "pair tag loader empty tag set valid",
+   "name": "pair tag loader empty tag set (with the 7D unresolved list) valid",
    "category": "empty_set",
    "ok": true,
    "expected": [
@@ -17357,6 +17965,23 @@
    ],
    "got": [
     [],
+    null
+   ]
+  },
+  {
+   "name": "pair tag loader: unresolved list must equal the 7D unresolved set (empty list rejected)",
+   "category": "empty_set",
+   "ok": true,
+   "expected": [
+    [
+     "UNRESOLVED_LIST_DIFFERS_FROM_FROZEN_PASS7D"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "UNRESOLVED_LIST_DIFFERS_FROM_FROZEN_PASS7D"
+    ],
     null
    ]
   },
@@ -17525,7 +18150,7 @@
    ]
   },
   {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-CHARA-NS member Swati -> matched",
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-CHARA-NS member Dhanishtha -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17551,33 +18176,7 @@
    ]
   },
   {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-CHARA-NS member Shatabhisha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-DHRUVA-NS member UttaraPhalguni -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-DHRUVA-NS member UttaraAshadha -> matched",
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-CHARA-NS member Shravana -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17603,7 +18202,7 @@
    ]
   },
   {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-MRIDU-NS member Mrigashira -> matched",
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-DHRUVA-NS member UttaraPhalguni -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17616,7 +18215,20 @@
    ]
   },
   {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-MRIDU-NS member Revati -> matched",
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-DHRUVA-NS member UttaraBhadrapada -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-MRIDU-NS member Chitra -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17642,7 +18254,7 @@
    ]
   },
   {
-   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-KSHIPRA-NS member Hasta -> matched",
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-MRIDU-NS member Mrigashira -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17656,6 +18268,19 @@
   },
   {
    "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-KSHIPRA-NS member Ashvini -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked ANNAPRASHANA-031 DEF-STAR-KSHIPRA-NS member Pushya -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17954,7 +18579,7 @@
    ]
   },
   {
-   "name": "def-unlocked GRAIN_STORAGE-002-P3C03 DEF-SIGN-STHIRA_SIGN-VM member Taurus -> matched",
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-MRIDU-MC member Mrigashira -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17967,7 +18592,7 @@
    ]
   },
   {
-   "name": "def-unlocked GRAIN_STORAGE-002-P3C03 DEF-SIGN-STHIRA_SIGN-VM member Leo -> matched",
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-MRIDU-MC member Chitra -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17980,7 +18605,7 @@
    ]
   },
   {
-   "name": "def-unlocked GRAIN_STORAGE-002-P3C03 DEF-SIGN-STHIRA_SIGN-VM member Aquarius -> matched",
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-MRIDU-MC member Anuradha -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -17993,7 +18618,46 @@
    ]
   },
   {
-   "name": "def-unlocked GRAIN_STORAGE-002-P3C03 None predicate fields missing -> MISSING_FACT",
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-DHRUVA-MC member UttaraPhalguni -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-DHRUVA-MC member UttaraAshadha -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 DEF-STAR-DHRUVA-MC member Rohini -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked GRIHA_PRAVESH_NEW-002-P3C01 None predicate fields missing -> MISSING_FACT",
    "category": "missing",
    "ok": true,
    "expected": [
@@ -18098,110 +18762,6 @@
   },
   {
    "name": "def-unlocked GRIHA_PRAVESH_NEW-074 None predicate fields missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked GRIHA_PRAVESH_NEW-077 DEF-SIGN-STHIRA_SIGN-VM member Taurus -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked GRIHA_PRAVESH_NEW-077 DEF-SIGN-STHIRA_SIGN-VM member Leo -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked GRIHA_PRAVESH_NEW-077 DEF-SIGN-STHIRA_SIGN-VM member Aquarius -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked GRIHA_PRAVESH_NEW-077 None predicate fields missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked HARVEST-001-P3C02 DEF-SIGN-STHIRA_SIGN-VM member Taurus -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked HARVEST-001-P3C02 DEF-SIGN-STHIRA_SIGN-VM member Leo -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked HARVEST-001-P3C02 DEF-SIGN-STHIRA_SIGN-VM member Aquarius -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked HARVEST-001-P3C02 None predicate fields missing -> MISSING_FACT",
    "category": "missing",
    "ok": true,
    "expected": [
@@ -18422,7 +18982,7 @@
    ]
   },
   {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-CHARA-NS member Swati -> matched",
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-CHARA-NS member Dhanishtha -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18448,33 +19008,7 @@
    ]
   },
   {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-CHARA-NS member Shatabhisha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-DHRUVA-NS member UttaraPhalguni -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-DHRUVA-NS member UttaraAshadha -> matched",
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-CHARA-NS member Shravana -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18500,7 +19034,7 @@
    ]
   },
   {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-MRIDU-NS member Mrigashira -> matched",
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-DHRUVA-NS member UttaraPhalguni -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18513,7 +19047,20 @@
    ]
   },
   {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-MRIDU-NS member Revati -> matched",
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-DHRUVA-NS member UttaraBhadrapada -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-MRIDU-NS member Chitra -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18539,7 +19086,7 @@
    ]
   },
   {
-   "name": "def-unlocked NAMKARANA-022 DEF-STAR-KSHIPRA-NS member Hasta -> matched",
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-MRIDU-NS member Mrigashira -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18553,6 +19100,19 @@
   },
   {
    "name": "def-unlocked NAMKARANA-022 DEF-STAR-KSHIPRA-NS member Ashvini -> matched",
+   "category": "pass4c_definition_predicate",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "def-unlocked NAMKARANA-022 DEF-STAR-KSHIPRA-NS member Pushya -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
    "expected": [
@@ -18903,136 +19463,6 @@
    ]
   },
   {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-TIKSHNA-NS member Mula -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-TIKSHNA-NS member Jyeshtha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-TIKSHNA-NS member Ashlesha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-MISHRA-NS member Vishakha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-MISHRA-NS member Krittika -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-MISHRA-NS member Krittika -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-UGRA-NS member PurvaPhalguni -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-UGRA-NS member PurvaAshadha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 DEF-STAR-UGRA-NS member Magha -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-041 None predicate fields missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
    "name": "def-unlocked SIMANTONNAYANA-072 DEF-TITHI-RIKTA-NP member 4 -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
@@ -19177,97 +19607,6 @@
   },
   {
    "name": "def-unlocked SIMANTONNAYANA-072 parva=VVS predicate fields missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Aries -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Cancer -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Capricorn -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Aries -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Cancer -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 DEF-SIGN-CHARA_SIGN-VM member Capricorn -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "FORBID_MATCHED",
-    null
-   ],
-   "got": [
-    "FORBID_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SIMANTONNAYANA-086 None predicate fields missing -> MISSING_FACT",
    "category": "missing",
    "ok": true,
    "expected": [
@@ -19644,58 +19983,6 @@
    ]
   },
   {
-   "name": "def-unlocked SURGERY_MEDICAL-001-P3C05 DEF-TITHI-RIKTA-BS member 4 -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SURGERY_MEDICAL-001-P3C05 DEF-TITHI-RIKTA-BS member 9 -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SURGERY_MEDICAL-001-P3C05 DEF-TITHI-RIKTA-BS member 14 -> matched",
-   "category": "pass4c_definition_predicate",
-   "ok": true,
-   "expected": [
-    "ALLOW_MATCHED",
-    null
-   ],
-   "got": [
-    "ALLOW_MATCHED",
-    null
-   ]
-  },
-  {
-   "name": "def-unlocked SURGERY_MEDICAL-001-P3C05 None predicate fields missing -> MISSING_FACT",
-   "category": "missing",
-   "ok": true,
-   "expected": [
-    "MISSING_FACT",
-    null
-   ],
-   "got": [
-    "MISSING_FACT",
-    null
-   ]
-  },
-  {
    "name": "def-unlocked UPAVESHANA-001-P3C04 DEF-TITHI-RIKTA-MC member 4 -> matched",
    "category": "pass4c_definition_predicate",
    "ok": true,
@@ -20008,7 +20295,7 @@
    ]
   },
   {
-   "name": "star class: empty members never produced",
+   "name": "star class: empty sure-member set only when undecoded/gloss tokens remain (never an empty TRUE set by itself)",
    "category": "empty_set",
    "ok": true,
    "expected": [
@@ -20060,8 +20347,21 @@
    ]
   },
   {
-   "name": "kshipra conflict recorded (MC vs NP/NS/VMO/VVS)",
-   "category": "pass4c_definition_conflict",
+   "name": "kshipra: MC has no member-level conflict after J-13 (Abhijit span NOT_STATED)",
+   "category": "pass7d_definition_conflict",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "kshipra: MC decoding differs from NP/NS/VMO/VVS",
+   "category": "pass7d_definition_conflict",
    "ok": true,
    "expected": [
     [
@@ -20268,6 +20568,1459 @@
    "got": [
     "INVALID_INPUT",
     "INVALID_CONFIG"
+   ]
+  },
+  {
+   "name": "pass7d: every decoded token cites table rows and pinned table ids",
+   "category": "pass7d_deity_tables",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "pass7d: table_word decodings cite a root (not gloss-only) table",
+   "category": "pass7d_deity_tables",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "pass7d: every readable synonym_gloss token is behind include_synonym_gloss_decodings",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "pass7d: tampered deity-table quote is detected",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "J-12: the 3 named synonym/gloss decodings (आग्नेय, अहि, अन्त्य) are synonym_gloss",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    [
+     "synonym_gloss",
+     "synonym_gloss",
+     "synonym_gloss"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "synonym_gloss",
+     "synonym_gloss",
+     "synonym_gloss"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1111: MC mridu Revati (अन्त्य) -> True",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1111: MC mridu Mrigashira (plain name) -> True",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1111: MC mridu Ashvini (non-member) -> False",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1110: MC mridu Revati (अन्त्य) -> None",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1110: MC mridu Mrigashira (plain name) -> True",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch 1110: MC mridu Ashvini (non-member) -> None",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "gloss switch: GRIHA_PRAVESH_NEW-002-P3C01 EXECUTABLE on, PARTIAL off",
+   "category": "pass7d_synonym_gloss",
+   "ok": true,
+   "expected": [
+    [
+     "EXECUTABLE",
+     "PARTIAL"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "EXECUTABLE",
+     "PARTIAL"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "OCR gating: no unconfirmed OCR token decides",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "OCR gating: every confirmed_pass7d token belongs to a definition PASS7D checked",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "OCR gating: PASS7D checked 32 OCR items (31 confirmed, 1 corrected: VM 1.17)",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    [
+     32,
+     31,
+     1
+    ],
+    null
+   ],
+   "got": [
+    [
+     32,
+     31,
+     1
+    ],
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 1111: VVS ugra Magha (पैतृभ, OCR not confirmed) -> UNKNOWN",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 1111: VVS kshipra Hasta (confirmed v.32) -> True",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 1111: NS tikshna Mula (confirmed) -> True",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 0000: VVS ugra Magha (पैतृभ, OCR not confirmed) -> UNKNOWN",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 0000: VVS kshipra Hasta (confirmed v.32) -> True",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating 0000: NS tikshna Mula (confirmed) -> True",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "OCR gating: NP chara/ugra stay READING_UNCERTAIN (no predicate)",
+   "category": "pass7d_ocr",
+   "ok": true,
+   "expected": [
+    [
+     "READING_UNCERTAIN",
+     null
+    ],
+    null
+   ],
+   "got": [
+    [
+     "READING_UNCERTAIN",
+     null
+    ],
+    null
+   ]
+  },
+  {
+   "name": "Bharani: NS mishra Bharani UNKNOWN under all 16 switch combinations",
+   "category": "pass7d_bharani",
+   "ok": true,
+   "expected": [
+    [
+     "None"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "None"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "Bharani: NS mishra Krittika TRUE under all 16 switch combinations",
+   "category": "pass7d_bharani",
+   "ok": true,
+   "expected": [
+    [
+     "True"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "True"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "Bharani: not a sure member of NS mishra",
+   "category": "pass7d_bharani",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split: same-source commentary quote pinned (W-VM-1.17-comm-p7d)",
+   "category": "pass7d_split",
+   "ok": true,
+   "expected": [
+    [
+     "W-VM-1.17-comm-p7d",
+     true,
+     "commentary",
+     {
+      "numerator": "15",
+      "denominator": "1"
+     },
+     "NOT_STATED"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "W-VM-1.17-comm-p7d",
+     true,
+     "commentary",
+     {
+      "numerator": "15",
+      "denominator": "1"
+     },
+     "NOT_STATED"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "split sthira Taurus None -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split chara Taurus None -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Aries None -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split chara Aries None -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '14', 'denominator': '1'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '14', 'denominator': '1'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '29', 'denominator': '2'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '29', 'denominator': '2'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '14999', 'denominator': '1000'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '14999', 'denominator': '1000'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '15', 'denominator': '1'} -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '15', 'denominator': '1'} -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '30', 'denominator': '2'} -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '30', 'denominator': '2'} -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Gemini {'numerator': '15001', 'denominator': '1000'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split chara Gemini {'numerator': '15001', 'denominator': '1000'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Pisces {'numerator': '0', 'denominator': '1'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split chara Pisces {'numerator': '0', 'denominator': '1'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Pisces {'numerator': '29999', 'denominator': '1000'} -> False",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    false,
+    null
+   ],
+   "got": [
+    false,
+    null
+   ]
+  },
+  {
+   "name": "split chara Pisces {'numerator': '29999', 'denominator': '1000'} -> True",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split sthira Virgo None -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split chara Virgo None -> None",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign 30 invalid",
+   "category": "endpoint",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign {'numerator': '30', 'denominator': '1'} invalid",
+   "category": "endpoint",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign -1 invalid",
+   "category": "negative",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign {'numerator': '-1', 'denominator': '2'} invalid",
+   "category": "negative",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign {'numerator': '15', 'denominator': '0'} invalid",
+   "category": "zero",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign 15.0 invalid",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign '15' invalid",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "split: lagna.degree_in_sign 0 valid (closed lower end)",
+   "category": "zero",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "split: GRIHA_PRAVESH_NEW-077 (sthira via VM split) PARTIAL",
+   "category": "pass7d_split",
+   "ok": true,
+   "expected": [
+    "PARTIAL",
+    null
+   ],
+   "got": [
+    "PARTIAL",
+    null
+   ]
+  },
+  {
+   "name": "split: root VM sthira and split definition recorded as conflicting",
+   "category": "pass7d_split",
+   "ok": true,
+   "expected": [
+    [
+     "DEF-SIGN-STHIRA_SIGN-VM-SPLIT"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "DEF-SIGN-STHIRA_SIGN-VM-SPLIT"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-14: NS chara basis cites NP structure and the parallel copy",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    [
+     "cross_source_reading",
+     2
+    ],
+    null
+   ],
+   "got": [
+    [
+     "cross_source_reading",
+     2
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-14 on: DEF-STAR-CHARA-NS Dhanishtha TRUE",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "J-14 off: DEF-STAR-CHARA-NS Dhanishtha UNKNOWN",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-14 on: DEF-STAR-MRIDU-NS Chitra TRUE",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "J-14 off: DEF-STAR-MRIDU-NS Chitra UNKNOWN",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-14 on: DEF-STAR-UGRA-NS PurvaPhalguni TRUE",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "J-14 off: DEF-STAR-UGRA-NS PurvaPhalguni UNKNOWN",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    null,
+    null
+   ],
+   "got": [
+    null,
+    null
+   ]
+  },
+  {
+   "name": "J-14: NAMKARANA-022 EXECUTABLE on, PARTIAL off",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    [
+     "EXECUTABLE",
+     "PARTIAL"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "EXECUTABLE",
+     "PARTIAL"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "J-14 off: namkarana NS profile not COMPLETE",
+   "category": "pass7d_j14",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "adjacent-verse: 18 tagged ADJACENT_VERSE_BLOCK_TOPIC, 14 deciding by default",
+   "category": "pass7d_adjacent",
+   "ok": true,
+   "expected": [
+    [
+     18,
+     14
+    ],
+    null
+   ],
+   "got": [
+    [
+     18,
+     14
+    ],
+    null
+   ]
+  },
+  {
+   "name": "adjacent-verse off: all 14 become NOT_DECIDING",
+   "category": "pass7d_adjacent",
+   "ok": true,
+   "expected": [
+    [
+     "NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "adjacent-verse off: the 4 contextual (non-gating) tags unchanged",
+   "category": "pass7d_adjacent",
+   "ok": true,
+   "expected": [
+    [
+     "NON_RESOLVING_EVIDENCE"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "NON_RESOLVING_EVIDENCE"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "adjacent-verse off: karnavedha MC gating list drops the 4 KARNAVEDHA-004 records",
+   "category": "pass7d_adjacent",
+   "ok": true,
+   "expected": [
+    [
+     "KARNAVEDHA-004-C01",
+     "KARNAVEDHA-004-C02",
+     "KARNAVEDHA-004-C03",
+     "KARNAVEDHA-004-C04"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "KARNAVEDHA-004-C01",
+     "KARNAVEDHA-004-C02",
+     "KARNAVEDHA-004-C03",
+     "KARNAVEDHA-004-C04"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "SYNTHETIC: profile whose only evidence is adjacent-verse tags, switch off -> NOT_STATED",
+   "category": "synthetic_terminal",
+   "ok": true,
+   "expected": [
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF"
+   ],
+   "got": [
+    "NOT_STATED",
+    "PROFILE_EVIDENCE_ADJACENT_VERSE_SWITCHED_OFF"
+   ]
+  },
+  {
+   "name": "J-15: every active mediated quotation sits in its own \"<host> quoting <authority>\" profile",
+   "category": "pass7d:j15",
+   "ok": true,
+   "expected": [
+    true,
+    null
+   ],
+   "got": [
+    true,
+    null
+   ]
+  },
+  {
+   "name": "overlap P7D-N02 recorded once, no precedence edge between the two",
+   "category": "pass7d_overlap",
+   "ok": true,
+   "expected": [
+    [
+     [
+      "P7D-N02"
+     ],
+     false
+    ],
+    null
+   ],
+   "got": [
+    [
+     [
+      "P7D-N02"
+     ],
+     false
+    ],
+    null
+   ]
+  },
+  {
+   "name": "overlap: GP_AFTER_TRAVEL-002 non-gating, TRAVEL-019 gating, same profile",
+   "category": "pass7d_overlap",
+   "ok": true,
+   "expected": [
+    [
+     "NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02",
+     "GATING_CONDITION",
+     true
+    ],
+    null
+   ],
+   "got": [
+    [
+     "NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02",
+     "GATING_CONDITION",
+     true
+    ],
+    null
+   ]
+  },
+  {
+   "name": "overlap: profile evaluation counts the exception once (TRAVEL-019 evaluated, GP_AFTER_TRAVEL-002 not)",
+   "category": "pass7d_overlap",
+   "ok": true,
+   "expected": [
+    [
+     "TRAVEL-019"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "TRAVEL-019"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "CRADLING: day count from birth, origin NOT_STATED",
+   "category": "pass7d_cradling",
+   "ok": true,
+   "expected": [
+    [
+     "birth",
+     "NOT_STATED"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "birth",
+     "NOT_STATED"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 10 -> ALLOW_MATCHED",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 12 -> ALLOW_MATCHED",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 32 -> ALLOW_MATCHED",
+   "category": "endpoint_barely_pass",
+   "ok": true,
+   "expected": [
+    "ALLOW_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 11 -> ALLOW_NOT_MATCHED",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 9 -> ALLOW_NOT_MATCHED",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 33 -> ALLOW_NOT_MATCHED",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 31 -> ALLOW_NOT_MATCHED",
+   "category": "endpoint_barely_fail",
+   "ok": true,
+   "expected": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ],
+   "got": [
+    "ALLOW_NOT_MATCHED",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day missing -> MISSING_FACT",
+   "category": "missing",
+   "ok": true,
+   "expected": [
+    "MISSING_FACT",
+    null
+   ],
+   "got": [
+    "MISSING_FACT",
+    null
+   ]
+  },
+  {
+   "name": "CRADLING day 0 invalid",
+   "category": "zero",
+   "ok": true,
+   "expected": [
+    "INVALID_INPUT",
+    "INVALID_FACTS"
+   ],
+   "got": [
+    "INVALID_INPUT",
+    "INVALID_FACTS"
+   ]
+  },
+  {
+   "name": "CRADLING day -10 invalid",
+   "category": "negative",
+   "ok": true,
+   "expected": [
+    "INVALID_INPUT",
+    "INVALID_FACTS"
+   ],
+   "got": [
+    "INVALID_INPUT",
+    "INVALID_FACTS"
+   ]
+  },
+  {
+   "name": "P7D-C01..C03 present as UNRESOLVED variant groups",
+   "category": "pass7d_variants",
+   "ok": true,
+   "expected": [
+    [
+     [
+      "P7D-C01",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ],
+     [
+      "P7D-C02",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ],
+     [
+      "P7D-C03",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ]
+    ],
+    null
+   ],
+   "got": [
+    [
+     [
+      "P7D-C01",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ],
+     [
+      "P7D-C02",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ],
+     [
+      "P7D-C03",
+      "UNRESOLVED",
+      "ALL_UNRESOLVED"
+     ]
+    ],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C01 option SIMANTONNAYANA-008 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C01 option SIMANTONNAYANA-012 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C01 unknown option rejected",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C01"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C01"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C02 option ANNAPRASHANA-017 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C02 option ANNAPRASHANA-007-P3C01 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C02 option ANNAPRASHANA-007-P3C03 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C02 unknown option rejected",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C02"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C02"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C03 option READING_MARATHI_TRANSLATION selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C03 option READING_SANSKRIT_1907 selectable",
+   "category": "variant_selection",
+   "ok": true,
+   "expected": [
+    [],
+    null
+   ],
+   "got": [
+    [],
+    null
+   ]
+  },
+  {
+   "name": "P7D variant P7D-C03 unknown option rejected",
+   "category": "malformed",
+   "ok": true,
+   "expected": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C03"
+    ],
+    null
+   ],
+   "got": [
+    [
+     "CONFIG_TRADITION_SELECTION:P7D-C03"
+    ],
+    null
+   ]
+  },
+  {
+   "name": "P7D-C03 inert: JATAKARMA-004-P3C03 NOT_FORMALIZED, selection does not change the result",
+   "category": "pass7d_variants",
+   "ok": true,
+   "expected": [
+    1,
+    null
+   ],
+   "got": [
+    1,
+    null
    ]
   }
  ]

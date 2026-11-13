@@ -9,6 +9,11 @@ import json, hashlib
 from pathlib import Path
 FROZEN = Path(__file__).resolve().parent.parent / 'frozen_pass7'
 SRC = FROZEN / 'sources'
+FROZEN7D = Path(__file__).resolve().parent.parent / 'frozen_pass7d'
+import decodings as DEC
+SW_GLOSS = 'include_synonym_gloss_decodings'; SW_XREAD = 'include_cross_source_readings'; SW_XSRC = 'include_cross_source_definitions'
+DUAL_SIGN_HALF = {'numerator': '15', 'denominator': '1'}   # J-18: half (अर्ध) of a 30-degree sign; 30-degree sign length not stated in the quote
+DEGREE_FIELD = {'lagna.sign': 'lagna.degree_in_sign'}
 MC_FAMILY = ['Muhurta Chintamani', 'Muhurta Chintamani with Piyushadhara and Pitambara', 'Muhurta Chintamani with Pramitakshara commentary']
 VARAHA = ['Brhat Samhita (Varahamihira)', 'Brhadyatra (Varahamihira)', 'Vivahapatala (Varahamihira)', 'Yogayatra (Varahamihira)', 'Tikanikayatra (Varahamihira)']
 JN = 'jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H__nganatha Shastri Vaidya Anand Ashram 85 (Astrology)_djvu.txt'
@@ -35,9 +40,19 @@ W = {
  'W-VP-3.11.118': dict(work='Vishnu Purana', same_text_works=['Vishnu Purana'], author_group='Vishnu Purana', tradition='purana', file='pass5/gretil_txt/sa_viSNupurANa.txt', anchor='caturdaśyaṣṭamī caiva tathā mācātha pūrṇimā', n=2, citation='Vishnu Purana 3.11.118 (GRETIL)'),
  'W-MP-parva': dict(work='Muhurta Prakasha (Chaturthi Lal, with Bhashatika)', same_text_works=['Muhurta Prakasha (Chaturthi Lal, with Bhashatika)'], author_group='Muhurta Prakasha', tradition='jyotisha_muhurta', file='pass5/muhurta_prakasha_djvu.txt', anchor='रिक्ता ४।९।१४ षष्ठी', n=2, citation='Muhurta Prakasha (archive.org scan) chudakarana v.44 — Sanskrit verse line with printed numerals'),
 }
+TR7D = 'pass7d/transcriptions_pass7d.txt'
+# PASS7D page transcriptions (frozen_pass7d/sources): the readings PASS7D confirmed on the page images
+W.update({
+ 'W-NS-6.33-34-p7d': dict(tree='frozen_pass7d', work='Narada Samhita (Jyotisha)', same_text_works=['Narada Samhita (Jyotisha)'], author_group='Narada Samhita', tradition='jyotisha_samhita', file=TR7D, anchor='स्थिरं रोहिण्युत्तराभं क्षिप्रं सूर्याश्विपुष्यभम् ॥', n=7, citation='Narada Samhita 1906 (Khemraj) printed p.74 (pdf 84) vv.33-34 with Hindi gloss — PASS7D page transcription (page image sources/pass7d/narada1906_pdf84_p74.png)'),
+ 'W-VMO-246-p7d': dict(tree='frozen_pass7d', work='Viramitrodaya, Samskara Prakasha (Mitra Mishra)', same_text_works=['Viramitrodaya, Samskara Prakasha (Mitra Mishra)'], author_group='Mitra Mishra', tradition='dharma_nibandha', file=TR7D, anchor='रोहिण्युत्तरात्रयं स्थिरम्।', n=4, citation='Viramitrodaya vol.2 printed p.246 (leaf 126), Mitra Mishra prose gloss — PASS7D page transcription (sources/pass7d/vmo2_leaf0126_p246.jpg)'),
+ 'W-VVS-211-p7d': dict(tree='frozen_pass7d', work='Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)', same_text_works=['Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)'], author_group='Vriddha-Vasishtha', tradition='jyotisha_samhita', file=TR7D, anchor='सुरसचिवाश्विनिहस्तताराः', n=1, citation='Vriddha-Vasishtha Samhita (Raina) vol.1 v.32, printed p.211 (pdf 239) — PASS7D page transcription'),
+ 'W-VM-1.17-p7d': dict(tree='frozen_pass7d', work='Vidyamadhaviya (Vidyamadhava)', same_text_works=['Vidyamadhaviya (Vidyamadhava)'], author_group='Vidyamadhava', tradition='jyotisha_muhurta', file=TR7D, anchor='धनुःप्रथमकर्कटौ', n=4, citation='Vidyamadhaviya 1.17 root, DLI 2015.325850 leaf 58 = printed 28 — PASS7D page transcription (reading "चरस्थिरचरोभयाख्याः" confirmed on the page)'),
+ 'W-VM-1.17-comm-p7d': dict(tree='frozen_pass7d', work='Vidyamadhaviya (Vidyamadhava)', same_text_works=['Vidyamadhaviya (Vidyamadhava)'], author_group='Vidyamadhava', tradition='jyotisha_muhurta', file=TR7D, anchor='मेषादयस्सर्वे नरयोषित्संज्ञाः', n=6, citation='Vidyamadhaviya 1.17, Vishnusharma Muhurtadipika commentary, leaf 59 = printed 29 — PASS7D page transcription'),
+})
 def _lines(p): return p.read_text(encoding='utf-8').split('\n')
+def _src(w): return (FROZEN7D if w.get('tree') == 'frozen_pass7d' else FROZEN) / 'sources'
 def read_witness(wid):
-    w = W[wid]; p = SRC / w['file']; L = _lines(p)
+    w = W[wid]; p = _src(w) / w['file']; L = _lines(p)
     hits = [i for i, l in enumerate(L) if w['anchor'] in l]
     if len(hits) != 1: raise ValueError('ANCHOR_NOT_UNIQUE:%s:%d' % (wid, len(hits)))
     i = hits[0]; q = '\n'.join(L[i:i + w['n']])
@@ -47,9 +62,31 @@ T15 = list(range(1, 16))
 def cyc(k): return [t for t in T15 if t % 5 == k % 5]
 TITHI_CLASSES = {'nanda': 1, 'bhadra': 2, 'jaya': 3, 'rikta': 4, 'purna': 5}
 D = []
-def add(id_, term, kind, wid, members=None, names_in_quote=(), decoding=(), status='USABLE', pred=None, not_stated_members=(), calls=(), note=None):
+def add(id_, term, kind, wid, members=None, names_in_quote=(), decoding=(), status='USABLE', pred=None, not_stated_members=(), calls=(), note=None, **extra):
     D.append(dict(id=id_, term=term, kind=kind, witness=wid, members=members, predicate=pred, not_stated_members=list(not_stated_members), names_in_quote=list(names_in_quote),
-                  member_decoding=list(decoding), status=status, judgment_calls=list(calls), note=note))
+                  member_decoding=list(decoding), status=status, judgment_calls=list(calls), note=note, tokens=None, reading_witness=None, decoding_basis=None, layer=extra.pop('layer', 'root'), decoding_complete=True, **extra))
+def add_tok(id_, term, wid, names, status='USABLE', calls=('J-12',), note=None, reading_witness=None, decoding_basis=None, extra_decoding=()):
+    """Star-class definition built from its PASS7D-cited token decodings (decodings.TOK)."""
+    def _dec(t):
+        if t['reading'] not in DEC.READING_OK: return 'NO:OCR_READING_NOT_CONFIRMED_BY_PASS7D'
+        if t['decoding_kind'] in DEC.DECIDING: return 'YES'
+        if t['decoding_kind'] == 'synonym_gloss': return 'SWITCH:include_synonym_gloss_decodings'
+        return 'NO:' + t['decoding_kind'].upper()
+    toks = [dict(t, deciding=_dec(t)) for t in DEC.TOK[id_]]
+    sure = [];  gloss = []; ns_generic = []; ns_specific = []
+    for t in toks:
+        k = t['decoding_kind']
+        if t['reading'] not in DEC.READING_OK: ns_generic.append(t)   # J-12 (relayed by J): an OCR token PASS7D did not confirm never decides
+        elif k in DEC.DECIDING: sure += [x for x in t['members'] if x not in sure]
+        elif k == 'synonym_gloss': gloss.append(t)
+        elif k == 'gloss_only_member': ns_specific.append(t)
+        else: ns_generic.append(t)
+    dec = ['%s -> %s [%s%s]' % (t['token'], '+'.join(t['members']) or 'NOT_STATED', t['decoding_kind'], (' rows %s, tables %s' % (t['rows'], ','.join(t['tables']))) if t['rows'] else (' tables ' + ','.join(t['tables']) if t['tables'] else '')) for t in toks]
+    add(id_, term, 'nak', wid, members=sure, names_in_quote=names, decoding=dec + list(extra_decoding), status=status, calls=list(calls), note=note,
+        not_stated_members=['Abhijit'] if any(t['decoding_kind'] == 'not_stated_member' for t in toks) else [])
+    d = D[-1]; d['tokens'] = toks; d['reading_witness'] = reading_witness; d['decoding_basis'] = decoding_basis
+    d['gloss_tokens'] = gloss; d['undecoded_tokens'] = [t for t in ns_generic if t['decoding_kind'] != 'not_stated_member']; d['gloss_only_members'] = ns_specific
+    d['decoding_complete'] = not gloss and not d['undecoded_tokens'] and not ns_specific and decoding_basis is None and not d['not_stated_members']
 TITHI_WITS = [('MC', 'W-MC-1.4', 'listed in sequence; no explicit krama word in 1.4 (J-11)'), ('VVS', 'W-VVS-tithi', '"sarvās tithayaḥ kramāt" — all tithis, in order'),
               ('NP', 'W-NP-1.56.136', '"trirāvṛttyā kramāj jñeyā" — in order, three repetitions (explicit cycle)'), ('VM', 'W-VM-tithi', '"saṃjñāḥ kramaśas tithīnām" — names of the tithis in order (vijayā for jayā)'),
               ('JN', 'W-JN-Shripati', 'Shripati quoted: "sarvās tithayaḥ kramāt" (OCR सवोस्तिथयः कमत्सयुः)'), ('BS', 'W-BS-98.2', 'names listed (vijayā); no explicit krama word (J-11)'),
@@ -66,55 +103,49 @@ for term in TITHI_CLASSES:
         note='Sanskrit "तिथीनामपराः संज्ञाः ... यथाक्रमात्" and "पर्यायत्वेन विज्ञेया" are legible but the five names are legible only in the Hindi bhashatika (modern gloss: never a definer).')
 # Martanda commentary: rikta = 4, 9, 14 stated in words (json page witness handled separately below)
 # ---- star classes
-MCN = {'dhruva': (['UttaraPhalguni', 'UttaraAshadha', 'UttaraBhadrapada', 'Rohini'], ['उत्तरात्रय -> three Uttaras', 'रोहिण्यो -> Rohini'], ['dhruva', 'sthira', 'fixed']),
-       'chara': (['Swati', 'Punarvasu', 'Shravana', 'Dhanishtha', 'Shatabhisha'], ['स्वाती -> Swati', 'आदित्ये -> Punarvasu (Aditi)', 'श्रुतेस्त्रीणि -> Shravana and the next two (Dhanishtha, Shatabhisha)'], ['chara', 'chala', 'cara', 'movable']),
-       'ugra': (['PurvaPhalguni', 'PurvaAshadha', 'PurvaBhadrapada', 'Bharani', 'Magha'], ['पूर्वात्रयं -> three Purvas', 'याम्य -> Bharani (Yama)', 'मघे -> Magha'], ['ugra', 'krura']),
-       'mishra': (['Vishakha', 'Krittika'], ['विशाखा -> Vishakha', 'आग्नेयभे -> Krittika (Agni)'], ['mishra', 'sadharana']),
-       'kshipra': (['Hasta', 'Ashvini', 'Pushya'], ['हस्त -> Hasta', 'अश्वि -> Ashvini', 'पुष्य -> Pushya', 'अभिजितः -> Abhijit (28th star; span not defined in MC; not a nakshatra.name value) -> NOT_STATED member'], ['kshipra', 'laghu']),
-       'mridu': (['Mrigashira', 'Revati', 'Chitra', 'Anuradha'], ['मृग -> Mrigashira', 'अन्त्य -> Revati (last)', 'चित्रा -> Chitra', 'मित्रर्क्षं -> Anuradha (Mitra)'], ['mridu']),
-       'tikshna': (['Mula', 'Jyeshtha', 'Ardra', 'Ashlesha'], ['मूल -> Mula', 'इन्द्र -> Jyeshtha (Indra)', 'आर्द्रा -> Ardra', 'अहिभं -> Ashlesha (Ahi)'], ['tikshna', 'daruna'])}
-for term, (mem, dec, names) in MCN.items():
-    add('DEF-STAR-%s-MC' % term.upper(), term, 'nak', 'W-MC-2.2-8', members=mem, names_in_quote=names, decoding=dec, not_stated_members=['Abhijit'] if term == 'kshipra' else [], calls=['J-12'] + (['J-13'] if term == 'kshipra' else []),
-        note='MC states the alias pair in the same pada (ध्रुवं स्थिरम्, चरं चलम्, उग्रं क्रूरं, मिश्रं साधारणं, क्षिप्रं लघु, मृदु मैत्रं, तीक्ष्णं दारुण). "maitra" is NOT used as an alias token because "Maitra" also names Anuradha.')
-VV = {'dhruva': (MCN['dhruva'][0], ['भचतुष्टयम् अम्बुजयोनि -> Rohini (Brahma)', 'उत्तरात्रितयम् -> three Uttaras'], ['sthira', 'fixed']),
-      'tikshna': (MCN['tikshna'][0], ['पुरन्दर -> Jyeshtha', 'कोणप -> Mula (Nirriti)', 'शिव -> Ardra (Rudra)', 'सर्प -> Ashlesha'], ['daruna']),
-      'ugra': (MCN['ugra'][0], ['पूर्वत्रितयं -> three Purvas', 'पैतृभ -> Magha (Pitris)', 'याम्यम् -> Bharani'], ['ugra']),
-      'kshipra': (MCN['kshipra'][0], ['सुरसचिव (OCR सुरसयिव) -> Pushya (Brihaspati)', 'अश्विनि -> Ashvini', 'हस्त -> Hasta', 'Abhijit appears only in the Hindi gloss (modern; not used)'], ['kshipra']),
-      'mridu': (MCN['mridu'][0], ['अन्त्य -> Revati', 'त्वाष्ट्र -> Chitra (Tvashtri)', 'सौम्य -> Mrigashira (Soma)', 'मित्रर्क्ष -> Anuradha'], ['mridu']),
-      'mishra': (MCN['mishra'][0], ['श्वसनसखं -> Krittika (Agni, friend of the wind)', 'इन्द्राग्निभं -> Vishakha'], ['mishra']),
-      'chara': (MCN['chara'][0], ['अदिति -> Punarvasu', 'श्रुतिभात्रितयं -> Shravana, Dhanishtha, Shatabhisha', 'पञ्चम मरुद्भं -> Swati (Vayu)'], ['chara'])}
-for term, (mem, dec, names) in VV.items():
-    add('DEF-STAR-%s-VVS' % term.upper(), term, 'nak', 'W-VVS-stars', members=mem, names_in_quote=names, decoding=dec, calls=['J-12'])
-NPN = {'dhruva': (MCN['dhruva'][0], ['rohiṇī -> Rohini', 'uttarākhyaṃ -> the stars named Uttara (three)'], ['sthira', 'fixed'], 'USABLE'),
-       'kshipra': (MCN['kshipra'][0], ['sūra(ya) -> Hasta (Savitri/Surya)', 'aśvi -> Ashvini', 'puṣya -> Pushya'], ['kshipra'], 'USABLE'),
-       'mishra': (MCN['mishra'][0], ['dvidaivatyaṃ -> Vishakha', 'vahnibhaṃ -> Krittika'], ['sadharana'], 'USABLE'),
-       'mridu': (MCN['mridu'][0], ['indu -> Mrigashira', 'mitra -> Anuradha', 'citrā -> Chitra', 'antya -> Revati'], ['mridu'], 'USABLE'),
-       'tikshna': (MCN['tikshna'][0], ['mūla -> Mula', 'ārdrā -> Ardra', 'ahi -> Ashlesha', 'indra -> Jyeshtha'], ['tikshna'], 'USABLE'),
-       'chara': (None, ['"vasvadityaṃvupuṣyāṇi" — e-text reading corrupt (puṣya would duplicate kṣipra; ambupa/svāti not legible)'], ['chara'], 'READING_UNCERTAIN'),
-       'ugra': (None, ['"pūrvāmaghātrikam" vs Narada Samhita "पूर्वामघान्तकम्" — Bharani (antaka) present or absent cannot be read'], ['ugra'], 'READING_UNCERTAIN')}
-for term, (mem, dec, names, stt) in NPN.items():
-    add('DEF-STAR-%s-NP' % term.upper(), term, 'nak', 'W-NP-1.56.177-179', members=mem, names_in_quote=names, decoding=dec, status=stt, calls=['J-12'])
-NSN = {'dhruva': (MCN['dhruva'][0], ['रोहिणी -> Rohini', 'उत्तराभं -> Uttara stars (three)'], ['sthira', 'fixed'], []),
-       'kshipra': (MCN['kshipra'][0], ['सूर्य -> Hasta', 'अश्वि -> Ashvini', 'पुष्य -> Pushya'], ['kshipra'], []),
-       'mishra': (MCN['mishra'][0], ['द्विदैवत्यं -> Vishakha', 'वह्निभं -> Krittika'], ['sadharana'], []),
-       'chara': (MCN['chara'][0], ['वसु -> Dhanishtha', 'आदित्य -> Punarvasu', 'अम्बुप -> Shatabhisha (Varuna; legible in the parallel witness)', 'स्वाति -> Swati', 'विष्णुभं -> Shravana'], ['chara'], ['J-14']),
-       'mridu': (MCN['mridu'][0], ['चित्रा', 'अन्त्य -> Revati', 'मित्र -> Anuradha', 'शशिभ -> Mrigashira'], ['mridu'], ['J-14']),
-       'ugra': (MCN['ugra'][0], ['पूर्वा -> three Purvas', 'मघा -> Magha', 'अन्तक -> Bharani (Yama)'], ['ugra'], ['J-14']),
-       'tikshna': (MCN['tikshna'][0], ['मूल', 'इन्द्र -> Jyeshtha', 'अहि -> Ashlesha', 'आर्द्रा'], ['tikshna'], [])}
-for term, (mem, dec, names, cl) in NSN.items():
-    add('DEF-STAR-%s-NS' % term.upper(), term, 'nak', 'W-NS-6.33-34', members=mem, names_in_quote=names, decoding=dec + ['second witness: W-NS-6.33-34-parallel'], calls=['J-12'] + cl)
-VMO = {'dhruva': ['रोदिण्युत्तरात्रयं -> Rohini + three Uttaras'], 'tikshna': ['आर्द्रा मूल ज्येष्ठा (आ)श्लेषा -> दारुणानि'], 'kshipra': ['अश्विनी हस्त पुष्य -> क्षिप्राणि'], 'mishra': ['कृत्तिका विशाखे -> साधारणे'],
-       'ugra': ['पूर्वात्रय मघा भरण्यः -> उग्राणि'], 'mridu': ['मृग चित्रा रेवती अनुराधाः -> मृदूनि'], 'chara': ['श्रवण स्वाती शततारका धनिष्ठा पुनर्वसवः -> चराणि']}
-VMON = {'dhruva': ['sthira', 'fixed'], 'tikshna': ['daruna'], 'kshipra': ['kshipra'], 'mishra': ['sadharana'], 'ugra': ['ugra'], 'mridu': ['mridu'], 'chara': ['chara']}
-for term, dec in VMO.items():
-    add('DEF-STAR-%s-VMO' % term.upper(), term, 'nak', 'W-VMO-stars', members=MCN[term][0], names_in_quote=VMON[term], decoding=dec + ['OCR-garbled prose read token by token'], calls=['J-12'])
+MC_NOTE = 'MC states the alias pair in the same pada (ध्रुवं स्थिरम्, चरं चलम्, उग्रं क्रूरं, मिश्रं साधारणं, क्षिप्रं लघु, मृदु मैत्रं, तीक्ष्णं दारुण). "maitra" is NOT used as an alias token because "Maitra" also names Anuradha. PASS7D: the 22 token decodings are confirmed against MC 2.1, BS 97.4-5 and VVS 14.1 (j12_verification_pass7d.json); each cites its table rows.'
+MCNAMES = {'dhruva': ['dhruva', 'sthira', 'fixed'], 'chara': ['chara', 'chala', 'cara', 'movable'], 'ugra': ['ugra', 'krura'], 'mishra': ['mishra', 'sadharana'], 'kshipra': ['kshipra', 'laghu'], 'mridu': ['mridu'], 'tikshna': ['tikshna', 'daruna']}
+for term, names in MCNAMES.items():
+    add_tok('DEF-STAR-%s-MC' % term.upper(), term, 'W-MC-2.2-8', names, calls=['J-12'] + (['J-13'] if term == 'kshipra' else []), note=MC_NOTE)
+VVNAMES = {'dhruva': ['sthira', 'fixed'], 'tikshna': ['daruna'], 'ugra': ['ugra'], 'kshipra': ['kshipra'], 'mridu': ['mridu'], 'mishra': ['mishra'], 'chara': ['chara']}
+for term, names in VVNAMES.items():
+    add_tok('DEF-STAR-%s-VVS' % term.upper(), term, 'W-VVS-stars', names, calls=['J-12', 'J-16'], reading_witness='W-VVS-211-p7d' if term == 'kshipra' else None,
+            note='djvu OCR witness; Abhijit appears only in the Hindi gloss of v.32 (modern; not used). PASS7D confirmed v.32 on the page (सुरसचिव) only; every other token of this OCR witness was not confirmed by PASS7D and is non-deciding (J-12, relayed by J), whatever its decoding.')
+NPNAMES = {'dhruva': (['sthira', 'fixed'], 'USABLE'), 'kshipra': (['kshipra'], 'USABLE'), 'mishra': (['sadharana'], 'USABLE'), 'mridu': (['mridu'], 'USABLE'), 'tikshna': (['tikshna'], 'USABLE')}
+for term, (names, stt) in NPNAMES.items():
+    add_tok('DEF-STAR-%s-NP' % term.upper(), term, 'W-NP-1.56.177-179', names, status=stt, calls=['J-12', 'J-16'])
+add('DEF-STAR-CHARA-NP', 'chara', 'nak', 'W-NP-1.56.177-179', members=None, names_in_quote=['chara'], status='READING_UNCERTAIN', calls=['J-12'],
+    decoding=['"vasvadityaṃvupuṣyāṇi" — e-text reading corrupt (puṣya would duplicate kṣipra; ambupa/svāti not legible). J-12 (relayed by J, PASS7D): stays READING_UNCERTAIN, non-deciding.'])
+add('DEF-STAR-UGRA-NP', 'ugra', 'nak', 'W-NP-1.56.177-179', members=None, names_in_quote=['ugra'], status='READING_UNCERTAIN', calls=['J-12'],
+    decoding=['"pūrvāmaghātrikam" vs Narada Samhita "पूर्वामघान्तकम्" — Bharani (antaka) present or absent cannot be read. J-12 (relayed by J, PASS7D): stays READING_UNCERTAIN, non-deciding.'])
+NSNAMES = {'dhruva': (['sthira', 'fixed'], []), 'kshipra': (['kshipra'], []), 'mishra': (['sadharana'], []), 'chara': (['chara'], ['J-14']), 'mridu': (['mridu'], ['J-14']), 'ugra': (['ugra'], ['J-14']), 'tikshna': (['tikshna'], [])}
+J14_BASIS = {'kind': 'cross_source_reading', 'switch': SW_XREAD, 'citations': ['W-NP-1.56.177-179 (Narada Purana 1.56.177-179: label after each list structure)', 'W-NS-6.33-34-parallel (clean parallel copy, ना.सं. ६, ३३-३४, Raina VVS vol.1 p.211)'],
+             'statement': 'J-14 (relayed by J, PASS7D): the NS 6.33-34 class labels (chara/mridu/ugra) are aligned to their star lists using the NP structure and the clean parallel copy; deciding only while include_cross_source_readings=true.'}
+for term, (names, cl) in NSNAMES.items():
+    add_tok('DEF-STAR-%s-NS' % term.upper(), term, 'W-NS-6.33-34', names, calls=['J-12'] + cl, reading_witness='W-NS-6.33-34-p7d', decoding_basis=J14_BASIS if 'J-14' in cl else None,
+            extra_decoding=['PASS7D page reading (W-NS-6.33-34-p7d) confirms every token (23 OCR items); second witness: W-NS-6.33-34-parallel'],
+            note=('PASS7D: अम्बुप is legible on the 1906 page itself ("…दित्यंबुप…", anusvara for म्) and in the VVS parallel ("वस्वादित्यम्वुपस्वाति…").' if term == 'chara' else None))
+for term, names in [('dhruva', ['sthira', 'fixed']), ('tikshna', ['daruna']), ('kshipra', ['kshipra']), ('mishra', ['sadharana']), ('ugra', ['ugra']), ('mridu', ['mridu']), ('chara', ['chara'])]:
+    add_tok('DEF-STAR-%s-VMO' % term.upper(), term, 'W-VMO-stars', names, calls=['J-12'], reading_witness='W-VMO-246-p7d',
+            extra_decoding=['OCR-garbled prose; PASS7D confirmed the group reading on the page (W-VMO-246-p7d)'])
 # ---- sign classes (Vidyamadhaviya 1.17; members by "kramāt" from Aries, commentary states the 3- and 2-cycles)
 SG = ['Aries', 'Taurus', 'Gemini', 'Cancer', 'Leo', 'Virgo', 'Libra', 'Scorpio', 'Sagittarius', 'Capricorn', 'Aquarius', 'Pisces']
 for term, mem, names in [('chara_sign', SG[0::3], ['movable', 'moveable', 'chara', 'cara']), ('sthira_sign', SG[1::3], ['fixed', 'sthira']), ('ubhaya_sign', SG[2::3], ['dual', 'common', 'ubhaya', 'dvisvabhava']),
                          ('male_sign', SG[0::2], ['male', 'odd']), ('female_sign', SG[1::2], ['female', 'even'])]:
     add('DEF-SIGN-%s-VM' % term.upper(), term, 'sign', 'W-VM-1.17', members=mem, names_in_quote=names,
         decoding=['root: "अथ अजाद् (from Aries) ... नृयोषिद्-अभिधाः चर-स्थिर-उभय-आख्याः क्रमात्"', 'commentary W-VM-1.17-comm: male/female by a 2-cycle (विषमाः पुंसंज्ञाः), chara/sthira/ubhaya by a 3-cycle from Aries (चतुरावृत्त्या)'], calls=['J-12'],
-        note='Root OCR reads चरस्थिरचरोभया (extra चर); the commentary on the same page states the 3-cycle explicitly.')
+        note='PASS7D (page image leaf 58 = printed 28): the root prints "चरस्थिरचरोभयाख्याः" — the second चर is in the print (metrically required), not an OCR error; the Muhurtadipika on p.29 explains it ("अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय") and states the 3-cycle explicitly ("मेषाद्यास्त्रयस्त्रयः क्रमात् चतुरावृत्त्या चरस्थिरोभयाख्या भवन्ति"). Reading confirmed by PASS7D (corrected J12 note).')
+    D[-1]['reading_witness'] = 'W-VM-1.17-p7d'
+# ---- PASS7D: Muhurtadipika split of the dual signs (same printed work, commentary layer): first half fixed, the rest movable
+SPLIT_QUOTE = 'तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् ।'
+for term, base, half in [('sthira_sign', SG[1::3], 'FIRST'), ('chara_sign', SG[0::3], 'SECOND')]:
+    add('DEF-SIGN-%s-VM-SPLIT' % term.upper(), term, 'sign', 'W-VM-1.17-comm-p7d', members=base, names_in_quote=(['fixed', 'sthira'] if term == 'sthira_sign' else ['movable', 'moveable', 'chara', 'cara']),
+        decoding=['Muhurtadipika on VM 1.17: "अत्र चरग्रहणं चरस्थिरौ द्वावेव प्रकृती इति प्रदर्शनाय। तथाहि—उभयस्तूभयात्मकः । तस्य पूर्वमर्धं स्थिरमन्यच्चरम् । तथा च–स्थिरवत्प्रथमेऽर्धे स्यात् न परे चरराशिवत् सर्वम् ॥"',
+                  'members: the %s signs %s (3-cycle, same commentary) plus the %s half of each dual sign (Gemini, Virgo, Sagittarius, Pisces)' % ('fixed' if half == 'FIRST' else 'movable', base, 'first' if half == 'FIRST' else 'second'),
+                  'boundary: half of the sign = degree_in_sign 15 (exact 15/1, J-18); the point 15 itself is NOT_STATED (the text gives no endpoint convention)'],
+        calls=['J-12', 'J-18'], layer='commentary', split=dict(dual_signs=SG[2::3], half=half, boundary=DUAL_SIGN_HALF, boundary_point='NOT_STATED', quote=SPLIT_QUOTE),
+        note='PASS7D item: same-source definition (Vidyamadhaviya printed edition, Muhurtadipika layer) kept as a selectable DEFINITION_VARIANT against the root 3-cycle; ubhaya_sign is unchanged (the dual sign stays "उभयात्मक").')
+    D[-1]['reading_witness'] = 'W-VM-1.17-comm-p7d'
 # ---- parva (conflicting classical definitions -> selectable variants)
 def m(f, v): return {'op': 'MEMBER', 'field': f, 'values': v}
 SANK = m('day.is_surya_sankranti', [True])
@@ -147,12 +178,38 @@ FIELD = {'tithi': 'tithi.ordinal', 'nak': 'nakshatra.name', 'sign': 'lagna.sign'
 USABLE = 'USABLE'
 WORK_OF = {d['id']: (W.get(d['witness']) or JSON_W[d['witness']]) for d in D}
 DEF_LAYER = {'DEF-TITHI-RIKTA-MM': 'commentary'}
+def NS_(term, reason): return {'op': 'NOT_STATED', 'term': term, 'reason': reason}
+def SWITCH(flag, on, off): return {'op': 'SWITCH', 'flag': flag, 'if_on': on, 'if_off': off}
+def _split_frag(d, field):
+    sp = d['split']; base = {'op': 'MEMBER', 'field': field, 'values': list(d['members'])}; dual = {'op': 'MEMBER', 'field': field, 'values': list(sp['dual_signs'])}
+    deg = DEGREE_FIELD.get(field)
+    if deg is None:
+        return {'op': 'ANY', 'args': [base, {'op': 'ALL', 'args': [dual, NS_('dual-sign half', 'DUAL_SIGN_HALF_NOT_EVALUABLE:%s: the split needs the degree within the sign; no degree input is defined for %s' % (d['id'], field))]}]}
+    rel = 'LT' if sp['half'] == 'FIRST' else 'GT'
+    return {'op': 'ANY', 'args': [base,
+        {'op': 'ALL', 'args': [dual, {'op': 'CMP', 'field': deg, 'rel': rel, 'value': dict(sp['boundary'])}]},
+        {'op': 'ALL', 'args': [dual, {'op': 'CMP', 'field': deg, 'rel': 'EQ', 'value': dict(sp['boundary'])}, NS_('dual-sign half boundary', 'BOUNDARY_POINT_NOT_STATED:%s: whether degree 15 of a dual sign belongs to the first or the second half is not stated' % d['id'])]}]}
 def frag(d, field):
     if d['predicate']: return d['predicate']
-    base = {'op': 'MEMBER', 'field': field, 'values': list(d['members'])}
-    if d['not_stated_members']:
-        return {'op': 'ANY', 'args': [base] + [{'op': 'NOT_STATED', 'term': x, 'reason': 'DEFINITION_MEMBER_SPAN_NOT_STATED:%s lists %s; its span is not defined and it is not a nakshatra.name value' % (d['id'], x)} for x in d['not_stated_members']]}
-    return base
+    if d.get('split'): return _split_frag(d, field)
+    args = [{'op': 'MEMBER', 'field': field, 'values': list(d['members'])}] if d['members'] else []
+    for t in d.get('gloss_tokens') or []:
+        args.append(SWITCH(SW_GLOSS, {'op': 'MEMBER', 'field': field, 'values': list(t['members'])},
+                           NS_(t['token'], 'SYNONYM_GLOSS_DECODING_SWITCHED_OFF:%s: token %s decodes only via %s' % (d['id'], t['token'], ','.join(t['tables'])))))
+    for t in d.get('undecoded_tokens') or []:
+        if t['reading'] not in DEC.READING_OK and t['decoding_kind'] not in ('undecodable', 'reading_unconfirmed'):
+            args.append(NS_(t['token'], 'OCR_READING_NOT_CONFIRMED_BY_PASS7D:%s: token %s (%s -> %s) comes from an OCR witness PASS7D did not confirm (J-12)' % (d['id'], t['token'], t['decoding_kind'], '+'.join(t['members']))))
+        else:
+            args.append(NS_(t['token'], 'DEFINITION_TOKEN_NOT_DECODED:%s: token %s is %s (%s)' % (d['id'], t['token'], t['decoding_kind'], t['note'] or t['reading'])))
+    for x in d['not_stated_members']:
+        args.append(NS_(x, 'DEFINITION_MEMBER_SPAN_NOT_STATED:%s lists %s; its span is not defined and it is not a nakshatra.name value' % (d['id'], x)))
+    for t in d.get('gloss_only_members') or []:
+        for v in t['members']:
+            args.append({'op': 'ALL', 'args': [{'op': 'MEMBER', 'field': field, 'values': [v]}, NS_(v, 'GLOSS_ONLY_MEMBER_NOT_STATED:%s: %s is named only in the Hindi gloss, not in the Sanskrit (J-12)' % (d['id'], v))]})
+    out = args[0] if len(args) == 1 else {'op': 'ANY', 'args': args}
+    if d.get('decoding_basis') and d['decoding_basis']['kind'] == 'cross_source_reading':
+        out = SWITCH(SW_XREAD, out, NS_(d['term'], 'CROSS_SOURCE_READING_SWITCHED_OFF:%s: label alignment rests on another witness (J-14)' % d['id']))
+    return out
 def sig(d, field): return json.dumps(frag(d, field), sort_keys=True)
 def resolve(token, kind, work, layer, author_group=None, modern=False, field=None):
     """Return a resolution dict for one class token in one record. Never invents members."""
@@ -179,9 +236,14 @@ def resolve(token, kind, work, layer, author_group=None, modern=False, field=Non
             r['predicate'] = None
             r['variants'] = {'%s=%s' % (term, '+'.join(sorted(x['id'].split('-')[-1] for x in g))): frag(g[0], field) for g in groups.values()}
             r['conflict'] = True
+        if sc == 'cross_source':   # every cross-source resolution (incl. alias-based) sits behind include_cross_source_definitions
+            off = lambda: NS_(term, 'CROSS_SOURCE_DEFINITION_SWITCHED_OFF: no same-text definition used; cross-source definitions disabled by include_cross_source_definitions=false')
+            if r.get('predicate') is not None: r['predicate'] = SWITCH(SW_XSRC, r['predicate'], off())
+            if r.get('variants'): r['variants'] = {k: SWITCH(SW_XSRC, v, off()) for k, v in r['variants'].items()}
+            r['switch'] = SW_XSRC
         return r
     if same_ok:
-        lay = [d for d in same_ok if DEF_LAYER.get(d['id'], 'root') == layer or DEF_LAYER.get(d['id'], 'root') == 'root']
+        lay = [d for d in same_ok if DEF_LAYER.get(d['id'], d.get('layer', 'root')) == layer or DEF_LAYER.get(d['id'], d.get('layer', 'root')) == 'root']
         if lay: return pack(lay, 'same_text', 'definition stated in the record\'s own work')
         return pack(same_ok, 'same_tradition', 'definition stated in the commentary layer of the same printed work')
     if same:
@@ -190,7 +252,9 @@ def resolve(token, kind, work, layer, author_group=None, modern=False, field=Non
         trad = [d for d in cands if d['status'] == USABLE and WORK_OF[d['id']]['author_group'] == author_group]
         if trad: return pack(trad, 'same_tradition', 'definition stated in another work of the same author (%s)' % author_group)
     cross = [d for d in cands if d['status'] == USABLE]
-    if cross: return pack(cross, 'cross_source', 'no same-text or same-author definition; cited classical definitions from other works')
+    if cross:
+        full = [d for d in cross if d['decoding_complete']]   # J-17: fully decoded witnesses first; undecoded ones are silent on those members
+        return pack(full or cross, 'cross_source', 'no same-text or same-author definition; cited classical definitions from other works' + ('' if not full or len(full) == len(cross) else '; J-17: only fully decoded definitions used (%s not fully decoded)' % ','.join(d['id'] for d in cross if not d['decoding_complete'])))
     return dict(out, status='NOT_STATED', reason='NO_CLASSICAL_DEFINITION_IN_CORPUS', scope=None, definition_ids=[])
 def author_group_of(work):
     for w in list(W.values()) + list(JSON_W.values()):

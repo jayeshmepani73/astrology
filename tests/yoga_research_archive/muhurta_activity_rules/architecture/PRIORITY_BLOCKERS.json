@@ -245,6 +245,7 @@
     "UNDEFINED_EVALUATIVE_TERM": 4,
     "TEXT_READING_UNCERTAIN": 1,
     "PASS3_PARTIAL": 1,
+    "DEFINITION_MEMBER_NOT_STATED": 2,
     "IN_SOURCE_CROSS_REFERENCE": 1,
     "DO_NOT_IMPLEMENT": 1
    },
@@ -785,6 +786,14 @@
        "factor": "vara"
       },
       {
+       "record_id": "SIMANTONNAYANA-041",
+       "execution_state": "PARTIAL",
+       "code": "DEFINITION_MEMBER_NOT_STATED",
+       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
+       "citation": "Narada Samhita (Jyotisha) 18.2",
+       "factor": "nakshatra"
+      },
+      {
        "record_id": "SIMANTONNAYANA-042",
        "execution_state": "NOT_FORMALIZED",
        "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
@@ -838,6 +847,14 @@
        "detail": "rikta not defined in source",
        "citation": "Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)",
        "factor": "tithi"
+      },
+      {
+       "record_id": "SIMANTONNAYANA-086",
+       "execution_state": "PARTIAL",
+       "code": "DEFINITION_MEMBER_NOT_STATED",
+       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
+       "citation": "Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)",
+       "factor": "lagna"
       }
      ],
      "non_executable_edges": []
@@ -1040,8 +1057,9 @@
     "CROSS_REFERENCE_UNRESOLVED": 4,
     "TEXT_READING_UNCERTAIN": 1,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 3,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 32,
+    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 33,
     "PASS3_PARTIAL": 2,
+    "DEFINITION_MEMBER_NOT_STATED": 1,
     "UNDEFINED_EVALUATIVE_TERM": 1,
     "UNDEFINED_RANGE": 1,
     "PARTIAL_VARIANT_UNSPLIT": 1
@@ -1157,6 +1175,14 @@
      "profile_id": "griha_pravesh_new::Muhurta Chintamani::single::root",
      "certificate": "PARTIAL",
      "blockers": [
+      {
+       "record_id": "GRIHA_PRAVESH_NEW-002-P3C02",
+       "execution_state": "NOT_FORMALIZED",
+       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "detail": "markers: none",
+       "citation": "MC 13.1",
+       "factor": "lagna"
+      },
       {
        "record_id": "GRIHA_PRAVESH_NEW-033",
        "execution_state": "NOT_FORMALIZED",
@@ -1444,6 +1470,14 @@
        "detail": "markers: none",
        "citation": "Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)",
        "factor": "masa"
+      },
+      {
+       "record_id": "GRIHA_PRAVESH_NEW-077",
+       "execution_state": "PARTIAL",
+       "code": "DEFINITION_MEMBER_NOT_STATED",
+       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
+       "citation": "Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)",
+       "factor": "lagna"
       },
       {
        "record_id": "GRIHA_PRAVESH_NEW-078",

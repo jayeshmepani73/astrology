@@ -5,9 +5,9 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | activity | gating | executable | partial | unresolved (non-exec + not formalized) | profiles | complete | partial | unresolved | no-gating/no-resolving |
 |---|---|---|---|---|---|---|---|---|---|
 | sagai_vagdana | 35 | 13 | 2 | 20 | 14 | 6 | 5 | 1 | 2 |
-| simantonnayana | 142 | 70 | 1 | 71 | 35 | 13 | 15 | 6 | 1 |
-| chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 13 | 6 | 1 | 0 | 6 |
-| griha_pravesh_new | 73 | 25 | 4 | 44 | 29 | 1 | 9 | 7 | 12 |
+| simantonnayana | 142 | 68 | 3 | 71 | 36 | 14 | 15 | 6 | 1 |
+| chhathi_shashthi_puja | 20 | 19 | 0 | 1 | 14 | 7 | 1 | 0 | 6 |
+| griha_pravesh_new | 75 | 25 | 5 | 45 | 29 | 1 | 9 | 7 | 12 |
 | griha_pravesh_after_travel | 40 | 2 | 0 | 38 | 27 | 1 | 1 | 10 | 15 |
 | griha_pravesh_old | 29 | 6 | 0 | 23 | 14 | 0 | 3 | 5 | 6 |
 | vivah | 173 | 41 | 2 | 130 | 31 | 5 | 13 | 5 | 8 |
@@ -26,16 +26,16 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | cattle_trade | 7 | 0 | 0 | 7 | 5 | 0 | 0 | 5 | 0 |
 | coin_minting | 6 | 0 | 1 | 5 | 2 | 0 | 0 | 2 | 0 |
 | contracts | 11 | 3 | 0 | 8 | 9 | 0 | 1 | 3 | 2 |
-| cradling | 5 | 0 | 0 | 5 | 2 | 0 | 0 | 2 | 0 |
+| cradling | 5 | 1 | 0 | 4 | 2 | 0 | 1 | 1 | 0 |
 | debt_repayment | 7 | 0 | 0 | 7 | 4 | 0 | 0 | 4 | 0 |
 | diksha | 14 | 1 | 0 | 13 | 2 | 0 | 1 | 1 | 0 |
 | dviragamana | 12 | 2 | 1 | 9 | 3 | 0 | 2 | 1 | 0 |
 | garbhadhana | 36 | 6 | 0 | 30 | 5 | 0 | 2 | 3 | 0 |
 | gold_jewellery_purchase | 2 | 0 | 0 | 2 | 2 | 0 | 0 | 1 | 0 |
-| grain_storage | 8 | 4 | 0 | 4 | 3 | 1 | 1 | 1 | 0 |
-| harvest | 7 | 3 | 0 | 4 | 3 | 0 | 1 | 1 | 1 |
+| grain_storage | 8 | 3 | 1 | 4 | 3 | 0 | 2 | 1 | 0 |
+| harvest | 7 | 2 | 1 | 4 | 3 | 0 | 1 | 1 | 1 |
 | idol_pratishtha | 49 | 6 | 0 | 43 | 9 | 0 | 4 | 5 | 0 |
-| jatakarma | 9 | 0 | 0 | 9 | 10 | 0 | 0 | 5 | 4 |
+| jatakarma | 12 | 0 | 0 | 12 | 10 | 0 | 0 | 6 | 4 |
 | jewellery_manufacture | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1 | 0 |
 | jewellery_wearing | 3 | 0 | 0 | 3 | 3 | 0 | 0 | 3 | 0 |
 | karnavedha | 21 | 3 | 1 | 17 | 4 | 0 | 2 | 2 | 0 |
@@ -57,7 +57,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | shaving | 3 | 0 | 0 | 3 | 3 | 0 | 0 | 3 | 0 |
 | sowing | 7 | 0 | 0 | 7 | 6 | 0 | 0 | 4 | 2 |
 | starting_medicine | 13 | 5 | 1 | 7 | 6 | 1 | 2 | 2 | 1 |
-| surgery_medical | 20 | 3 | 0 | 17 | 3 | 0 | 1 | 2 | 0 |
+| surgery_medical | 20 | 4 | 0 | 16 | 3 | 0 | 2 | 1 | 0 |
 | tree_planting | 4 | 0 | 1 | 3 | 4 | 0 | 0 | 4 | 0 |
 | upakarma | 33 | 0 | 0 | 33 | 2 | 0 | 0 | 2 | 0 |
 | upanayana | 53 | 1 | 0 | 52 | 10 | 0 | 1 | 7 | 2 |
@@ -68,7 +68,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | vidyarambha | 13 | 2 | 1 | 10 | 6 | 0 | 2 | 3 | 1 |
 | well_digging | 14 | 3 | 0 | 11 | 5 | 0 | 1 | 4 | 0 |
 | yajna_havan | 11 | 0 | 0 | 11 | 7 | 0 | 0 | 4 | 3 |
-| **total** | 1363 | 283 | 28 | 1052 | 439 | 39 | 95 | 210 | 89 |
+| **total** | 1368 | 281 | 33 | 1054 | 441 | 40 | 98 | 209 | 89 |
 
 ## sagai_vagdana
 
@@ -106,7 +106,8 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | simantonnayana::Baudhayana Grhyasutra::single::root | COMPLETE | 1 | 1 | P5-C01 | — |
 | simantonnayana::Garuda Purana::single::root | COMPLETE | 1 | 1 | — | — |
 | simantonnayana::Gobhila Grhyasutra::single::root | COMPLETE | 3 | 3 | P5-C01, P6-C08, P6-C09 | — |
-| simantonnayana::Jyotirnibandha::single::root | COMPLETE | 5 | 5 | P7-C10 | — |
+| simantonnayana::Jyotirnibandha quoting Kaladipika::single::root | COMPLETE | 1 | 1 | — | — |
+| simantonnayana::Jyotirnibandha quoting Narada (work not specified in quotation)::single::root | COMPLETE | 4 | 4 | P7-C10 | — |
 | simantonnayana::Kausitaki Grhyasutra::single::root | COMPLETE | 1 | 1 | P5-C01 | — |
 | simantonnayana::Kauthuma Grhyasutra::single::root | COMPLETE | 3 | 3 | P6-C08, P6-C09 | — |
 | simantonnayana::Khadira Grhyasutra::single::root | COMPLETE | 1 | 1 | P5-C01 | — |
@@ -126,14 +127,14 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | simantonnayana::Hiranyakesi Grhyasutra::single::root | UNRESOLVED | 1 | 0 | P5-C01 | — |
 | simantonnayana::Jaiminiya Grhyasutra::single::root | UNRESOLVED | 2 | 0 | P5-C01 | — |
 | simantonnayana::Kathaka Grhyasutra (Laugaksi)::single::root | PARTIAL | 2 | 1 | P5-C01 | — |
-| simantonnayana::Muhurta Chintamani::single::root | PARTIAL | 10 | 6 | P7-C06, P7-C10, SIMANTA_MONTHS, SIMANTA_WEEKDAYS | — |
+| simantonnayana::Muhurta Chintamani::single::root | PARTIAL | 10 | 6 | P7-C06, P7-C10, P7D-C01, SIMANTA_MONTHS, SIMANTA_WEEKDAYS | — |
 | simantonnayana::Muhurta Ganapati::1910_claimed_typed::root | PARTIAL | 2 | 1 | — | — |
 | simantonnayana::Muhurta Martanda (Narayana)::single::commentary | NO_RESOLVING_EVIDENCE | 0 | 0 | — | — |
 | simantonnayana::Muhurta Martanda (Narayana)::single::root | PARTIAL | 6 | 2 | P4C-DEFVAR-SIMANTONNAYANA-124, P7-C06, P7-C07 | — |
-| simantonnayana::Muhurtha (B.V.Raman)::single::root | PARTIAL | 8 | 2 | P2-C07, P7-C06, P7-C10, SIMANTA_MONTHS, SIMANTA_WEEKDAYS | P4-EDGE-004 |
+| simantonnayana::Muhurtha (B.V.Raman)::single::root | PARTIAL | 8 | 2 | P2-C07, P7-C06, P7-C10, P7D-C01, SIMANTA_MONTHS, SIMANTA_WEEKDAYS | P4-EDGE-004 |
 | simantonnayana::Narada Purana (Purvabhaga 1.56, jyotisha)::single::root | PARTIAL | 8 | 2 | P4C-DEFVAR-SIMANTONNAYANA-072, P5-C01, P7-C06, P7-C10 | — |
-| simantonnayana::Narada Samhita (Jyotisha)::single::root | PARTIAL | 13 | 4 | P3-C02, P7-C10 | — |
-| simantonnayana::Shighrabodha (with Hindi commentary)::single::root | PARTIAL | 5 | 3 | P5-C01, P7-C06, P7-C10 | — |
+| simantonnayana::Narada Samhita (Jyotisha)::single::root | PARTIAL | 13 | 3 | P3-C02, P7-C10 | — |
+| simantonnayana::Shighrabodha (with Hindi commentary)::single::root | PARTIAL | 5 | 2 | P4C-DEFVAR-SIMANTONNAYANA-086, P5-C01, P7-C06, P7-C10 | — |
 | simantonnayana::Vaikhanasa Grhyasutra::single::root | UNRESOLVED | 2 | 0 | P5-C01 | — |
 | simantonnayana::Vidyamadhaviya (Vidyamadhava)::single::commentary | PARTIAL | 7 | 4 | P7-C06, P7-C07 | — |
 | simantonnayana::Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root | PARTIAL | 14 | 4 | P6-C08, P6-C09, P7-C06, P7-C10 | P6-EDGE-005 |
@@ -148,7 +149,8 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 
 | profile | certificate | gating | executable | variant groups | edges |
 |---|---|---|---|---|---|
-| chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root | COMPLETE | 4 | 4 | P2-C01, P5-C09, P6-C01 | — |
+| chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root | COMPLETE | 1 | 1 | P6-C01 | — |
+| chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root | COMPLETE | 3 | 3 | P2-C01, P5-C09, P6-C01 | — |
 | chhathi_shashthi_puja::Drik::single::root | COMPLETE | 1 | 1 | — | — |
 | chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root | COMPLETE | 1 | 1 | P5-C09 | — |
 | chhathi_shashthi_puja::Muhurta Ganapati::1910_claimed_typed::root | COMPLETE | 3 | 3 | P5-C09, P6-C01 | — |
@@ -184,7 +186,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | griha_pravesh_new::Kausitaki Grhyasutra::single::root | NO_GATING_CONDITION | 0 | 0 | — | — |
 | griha_pravesh_new::Manava Grhyasutra::single::root | NO_RESOLVING_EVIDENCE | 0 | 0 | — | — |
 | griha_pravesh_new::Muhurta Chintamani with Pramitakshara commentary::single::commentary | PARTIAL | 3 | 1 | P7-C04 | P7-EDGE-002 |
-| griha_pravesh_new::Muhurta Chintamani::single::root | PARTIAL | 3 | 2 | P7-C04 | P4-EDGE-005 |
+| griha_pravesh_new::Muhurta Chintamani::single::root | PARTIAL | 5 | 3 | NEW_ENTRY_LAGNA, NEW_ENTRY_STARS, P7-C02, P7-C04 | P4-EDGE-005 |
 | griha_pravesh_new::Muhurta Ganapati::1885_naval_kishore_scan::root | PARTIAL | 6 | 1 | P4-C04, P7-C02 | P4-EDGE-006 |
 | griha_pravesh_new::Muhurta Ganapati::1910_claimed_typed::root | PARTIAL | 14 | 8 | P4-C04, P7-C02, P7-C04 | P4-EDGE-008 |
 | griha_pravesh_new::Muhurta Martanda (Narayana)::single::commentary | NO_GATING_CONDITION | 0 | 0 | — | — |
@@ -195,7 +197,7 @@ Counts are gating records (text-stated conditions) and source profiles. Certific
 | griha_pravesh_new::Narada Samhita (Jyotisha)::single::root | NO_RESOLVING_EVIDENCE | 0 | 0 | — | — |
 | griha_pravesh_new::Nirnayasindhu::single::root | NO_RESOLVING_EVIDENCE | 0 | 0 | — | — |
 | griha_pravesh_new::Paraskara Grhyasutra (with Parisista)::single::root | NO_GATING_CONDITION | 0 | 0 | — | — |
-| griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root | PARTIAL | 6 | 4 | P5-C06, P7-C02, P7-C04 | — |
+| griha_pravesh_new::Shighrabodha (with Hindi commentary)::single::root | PARTIAL | 6 | 3 | P4C-DEFVAR-GRIHA_PRAVESH_NEW-077, P5-C06, P7-C02, P7-C04 | — |
 | griha_pravesh_new::Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root | UNRESOLVED | 2 | 0 | P7-C04 | P6-EDGE-006 |
 | griha_pravesh_new::Vidyamadhaviya (Vidyamadhava)::single::commentary | UNRESOLVED | 1 | 0 | — | — |
 | griha_pravesh_new::Vidyamadhaviya (Vidyamadhava)::single::root | PARTIAL | 6 | 1 | P7-C02, P7-C04 | — |

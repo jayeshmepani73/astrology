@@ -18,6 +18,8 @@ def rp(n):
     if o=='EQ_FIELDS':return '%s = %s'%(n['left'],n['right'])
     if o=='NOT':return 'NOT(%s)'%rp(n['arg'])
     if o=='NOT_STATED':return 'NOT_STATED[%s: %s]'%(n['term'],n['reason'])
+    if o=='CMP':return '%s %s %s/%s (exact)'%(n['field'],{'LT':'<','EQ':'=','GT':'>'}[n['rel']],n['value']['numerator'],n['value']['denominator'])
+    if o=='SWITCH':return 'SWITCH[%s: ON→ %s | OFF→ %s]'%(n['flag'],rp(n['if_on']),rp(n['if_off']))
     return '(%s)'%((' AND ' if o=='ALL' else ' OR ').join(rp(a) for a in n['args']))
 cert=collections.Counter(p['certificate'] for p in PROF)
 complete=[p['id'] for p in PROF if p['certificate']=='COMPLETE']
@@ -55,11 +57,11 @@ DISC=[
 L=[]
 L+=['# Muhurta activity architecture — pass-4 architecture on frozen PASS7 EXTRACT corpus (schema 4.0.0)','',
 '## 0. Subject / mode / shape / format / assumptions','',
-'- Subject: rule architecture for 59 muhurta activities from the frozen pass-7 corpus `frozen_pass7/rules.json`.',
+'- Subject: rule architecture for 59 muhurta activities from the frozen PASS7D corpus `frozen_pass7d/rules.json` (sources from `frozen_pass7/` and `frozen_pass7d/sources/`).',
 '- Mode: EXTRACT. Lossless: every raw record is copied verbatim into `normalized_corpus.json` (`raw`), with tiers T0–T4 and a ledger.',
 '- Frozen input: `frozen_pass7/FROZEN_MANIFEST.json` sha256 `%s`, frozen_at %s IST, reported revision %s (not independently verified). %d frozen files; drift check passes in validate.py.'%(MSHA,MAN['frozen_at_ist'],MAN['reported_revision'],len(MAN['files'])),
 '- Verification: all source claims are the corpus\'s own (source_status_claim). Independent primary-source verification done in this run: **0**.',
-'- Arithmetic: integers within ±9007199254740991; exact quantities as {"numerator","denominator"} decimal strings; floats rejected; no eval — closed predicate AST (MEMBER, CONTAINS, EQ_FIELDS, GE, GT, ALL, ANY, NOT), three-state logic.',
+'- Arithmetic: integers within ±9007199254740991; exact quantities as {"numerator","denominator"} decimal strings; floats rejected; no eval — closed predicate AST (MEMBER, CONTAINS, EQ_FIELDS, GE, GT, CMP, ALL, ANY, NOT, NOT_STATED, SWITCH), three-state logic. SWITCH nodes are specialised from config.optional_flags before evaluation.',
 '- Shape: record → profile (activity × work × edition family × layer) → activity. Precedence only within the stating source.','',
 '### 0.1 Owner decisions (relayed by J, 2026-11-12) and file verification','','| # | Decision (relayed by J) | Implementation / file verification |','|---|---|---|']
 L+=['| %s | %s | %s |'%x for x in J]
@@ -90,6 +92,37 @@ if _DEF:
         L+=['','**PASS7C (separate step)**: PASS7C_REPORT.md appeared at 11:18 IST; frozen with its rules.json, precedence_pass7.json, validation.json, changes.json, CHANGELOG.md, sources/pass7c/* and pass7c_work/* in `frozen_pass7c/` (manifest sha256 `%s`). `build_scripts/apply_pass7c.py` transcribed %d tags into pair_support_tags.json; %d records stay unresolved (not deciding). Only direct_activity decides. Pre-step outputs kept in `pass4c_before_pass7c/`. PASS7C\'s P7-EDGE-001 fix (winners VIVAH-188 + VIVAH-187; guard = grown girl + VIVAH-187 conditions; मरणेपि "even", no "only") matches the J-8 runtime guard already in place; no runtime change. PASS7C\'s record-level notes (GRIHA_PRAVESH_NEW-002-P3C01/02 GE→direct, निन्द्यं quote, CRADLING-001-P3C01, ANNAPRASHANA-017, SIMANTONNAYANA-012, surgery polarity) are research-side and not applied; SURGERY_MEDICAL-001-P3C05 is already modelled ALLOW (J-1), consistent with PASS7C note 7.'%(_p['frozen_manifest_sha256'],_p['moved_to_tags'],_p['still_unresolved'])]
     L+=['','**Reference points (b)**: same text\'s general chapter only. Result: 0 conditions unlocked — tara/chandra bala name no person/count origin; Guru/Shukra asta spans are not stated (NP day counts in VIVAH-119 are READING_UNCERTAIN); "exclude birth star" does not say whose; VIVAH-137 states a lagna reference but needs a house-counting convention and a new input field → listed as a candidate for J, not unlocked.',
     '','**Hedged rules (c)**: unchanged (QUALIFIER_OR_HEDGE stays NOT_FORMALIZED).']
+import stats7d as ST
+_S7=ST.stats(A);_B7=ST.stats(ST.BASE);_M7=json.loads((A/'frozen_pass7d'/'FROZEN_PASS7D_MANIFEST.json').read_text());_M7SHA=hashlib.sha256((A/'frozen_pass7d'/'FROZEN_PASS7D_MANIFEST.json').read_bytes()).hexdigest()
+DISC7D=[
+ 'OCR count: the brief says 21 OCR-damaged readings; PASS7D checked 32 items (NS 23, VMO 7, VM 1.17 1, VVS 1): 31 confirmed, 1 corrected (VM 1.17: the reading is confirmed, the J12 note calling the second चर an OCR error was wrong). PASS7D notes 20 arrowed NS tokens + सुरसचिव = 21 may be the brief\'s count.',
+ 'The 22 PASS7D-confirmed clean-text decodings are all Muhurta Chintamani tokens; only some of them are deity/ordinal/synonym tokens (the rest are plain names).',
+ 'Of the 18 adjacent-verse tags (tier ADJACENT_VERSE_BLOCK_TOPIC), 4 (IDOL_PRATISHTHA-002-P3C01..04) carry contextual_activity and never decide; only 14 are deciding gating records, all NOT_FORMALIZED, so the switch changes no certificate.',
+ 'J-15: CHHATHI_SHASHTHI_PUJA-010 is a mediated quotation (Brahmakarmasamuccaya quoting the Samskararatnamala), -006 is the Brahmakarmasamuccaya procedure itself: different sources, so they are separate profiles and never combined. The same rule split the old simantonnayana::Jyotirnibandha profile (JN quoting Narada / quoting Kaladipika) and moved CONTRACTS-020 (VVS quoting Kasyapasamhita).',
+ 'The VVS 14.1 root names 27 lords (no Brahma for Abhijit); its Hindi gloss and MC 2.1 / BS 97.4-5 name 28 (PASS7D text_differences).',
+ 'The MC 2.1 typed e-text has the corrupt form "अहिर्बुÞय" (row 26); PASS7D quotes it as is; the row is decoded through BS/VVS.',
+ 'The Vidyamadhaviya commentary says the dual sign\'s first "half" is sthira and the rest chara; 15° assumes a 30° sign (J-18). Its boundary point is NOT_STATED.',
+ 'P7D-N02: GRIHA_PRAVESH_AFTER_TRAVEL-002 cites MC 11.80–82 while TRAVEL-019 cites 11.80–81; both state the same exception (J-19).',
+ 'PASS7D_REPORT says the tag file still carried the old values for the 6 changed records; pair_support_tags.json is now rebuilt from frozen_pass7d/rules.json (build_scripts/update_tags_pass7d.py) and must equal it.',
+ 'VIVAH-187/188 PASS7D wording is consistent with the existing P7-EDGE-001 model; no change.',
+ 'SURGERY_MEDICAL-001-P3C05 and -005 now carry the prescribed tithi numbers (J-20); the models changed from class resolution to explicit ordinals.',
+ 'SIMANTONNAYANA-012 has attributed_authority without witness_relationship=mediated_quotation, so it was not split into its own profile; ANNAPRASHANA-017 and SIMANTONNAYANA-012 stay NOT_FORMALIZED (P7D-C01/C02 options only).',
+ 'J-12 applied to VVS: the VVS star lists come from the djvu OCR and PASS7D confirmed only सुरसचिव (v.32); every other VVS token is non-deciding (the VVS star definitions unlock no record, so no record changed).']
+L+=['','### 0.2e PASS7D (J\'s answers relayed by J, 2026-11-13 17:49 IST; single clean rebuild)','',
+'- Frozen input: `frozen_pass7d/FROZEN_PASS7D_MANIFEST.json` sha256 `%s` (%d files, frozen %s IST). rules.json, precedence_pass7.json, conflicts_pass7.json, conflicts_pass7d.json, the factor matrix and the PASS7D page transcriptions are read from frozen_pass7d; all other sources from frozen_pass7. Backup of the 4C+7C outputs: `../architecture_pass4c_backup_20261113/`.'%(_M7SHA,len(_M7['files']),_M7['frozen_at_ist']),
+'- Independent primary verification = 0. PASS7D\'s confirmations are source-claimed by the research pass (page images it read); this run re-read its transcriptions and quotes from the frozen copies only.','',
+'| # | J\'s answer (relayed by J) | Implementation |','|---|---|---|',
+'| J-11 | yes: cyclic repeat per NP 1.56.136 | tithi classes repeat every 5 ordinals (1..15) for every witness |',
+'| J-12 | deity names decoded only via a cited corpus deity-to-nakshatra table; synonym/gloss decodings behind a switch; PASS7D OCR readings are clean; unconfirmed OCR never decides; NS भरणी (Hindi gloss only) never decides; NP chara/ugra READING_UNCERTAIN | `build_scripts/decodings.py`: 6 tables (T-MC-2.1, T-BS-97.4-5, T-VVS-14.1, T-VVS-14.1-gloss, T-NS-74-gloss, T-VMO-246) re-read and sha-pinned, each PASS7D quote checked as a contiguous span; every token carries decoding_kind, rows, tables, reading and `deciding`; switch include_synonym_gloss_decodings (default ON); VM and अम्बुप notes corrected (definitions.json, J12_DECODINGS_FOR_REVIEW.md) |',
+'| J-13 | yes: Abhijit stays an MC kshipra member, span NOT_STATED | NOT_STATED member; MC kshipra predicates PARTIAL |',
+'| J-14 | NS alignment stays: cross_source_reading with citations to the NP structure and the parallel copy, behind a switch | decoding_basis on DEF-STAR-CHARA/MRIDU/UGRA-NS; switch include_cross_source_readings (default ON) |',
+'| J-15 | AND CHHATHI-006/-010 only if the same text; otherwise separate profiles, never combined | verified different (mediated quotation) → separate profiles; rule applied to every mediated quotation |',
+'| adjacent-verse tags | keep deciding with tier ADJACENT_VERSE_BLOCK_TOPIC; switch include_adjacent_verse_tags default ON | 18 tagged; 14 deciding; OFF → NOT_DECIDING:ADJACENT_VERSE_TAG_SWITCHED_OFF |',
+'| modern switch | stays default OFF | include_modern_and_documentary_profiles=false |','',
+'PASS7D items: 6 pair-tag changes applied (GRIHA_PRAVESH_AFTER_TRAVEL-002, GRIHA_PRAVESH_NEW-002-P3C01/02 → direct_activity; JATAKARMA-004-P3C01..03 unresolved → direct_activity); 18 records with PASS7D value `unresolved` stay non-deciding (verified: 18, all active); P7D-N02 overlap counted once (J-19); Vidyamadhaviya dual-sign split from the same-source commentary (W-VM-1.17-comm-p7d) with the boundary 15/1 exact and the boundary point NOT_STATED (J-18); P7D-C01..C03 kept verbatim as selectable variants (P7D-C03 is a reading variant of one NOT_FORMALIZED record, inert); CRADLING-001-P3C01 counts days from birth with origin NOT_STATED.','',
+'COMPLETE profiles by scenario (total; voting under that scenario\'s modern setting): '+'; '.join('%s: %d; %d'%(k,a,b) for k,(a,b) in ST.scen(_S7).items())+'.','',
+'#### PASS7D discrepancies (files followed)','']+['%d. %s'%(i+1,d) for i,d in enumerate(DISC7D)]+['',
+'#### New judgment calls for J (PASS7D)','']+['- **%s**: %s'%(k,M4B.JUDGMENT_CALLS[k]) for k in ('J-16','J-17','J-18','J-19','J-20')]
 L+=['','### 0.3 Assumptions (all marked NOT_STATED_IN_TEXTS where a convention is needed)','',
 '- Named time segments (pradosha, first yama, purvaratra, forenoon, …) are caller-declared memberships; boundaries are not computed.',
 '- Day/month ordinals (birth.relative_day, pregnancy.month_ordinal) are caller-declared integers; counting convention (sunrise/elapsed, month system) is not stated by the texts.',
@@ -261,10 +294,10 @@ EV=[('PASS','validate.py evaluate_* single pass; check deterministic_forward_pas
 ('PASS','evaluate_rule/evaluate_combination name is_not_applicable, is_app_unknown, has_forbid, has_missing, has_qualified, has_positive, has_cancelled, cancel_true, cancel_unknown.'),
 ('PASS','SAFE_INT, MAX_VARIANT_COMBINATIONS, ALL_UNRESOLVED, ALL_PROFILES; thresholds live in model AST with field names; input ranges in input_fields.json.'),
 ('PASS','SPEC §1 P1–P9 with N-over-N+1 justification; comments in evaluate_combination follow the same order.'),
-('PASS (with flags)','Every executable model has endpoints; GE closed, GT open; mixed boundary flagged for CHHATHI_SHASHTHI_PUJA-049; unstated endpoints marked NOT_STATED_IN_TEXTS rather than defaulted.'),
+('PASS (with flags)','Every executable model has endpoints; GE closed, GT open; mixed boundary flagged for CHHATHI_SHASHTHI_PUJA-049; PASS7D CMP on exact rationals: dual-sign split decides below 15/1 (first half) and above it (second half), the point 15/1 itself is NOT_STATED (flagged, never defaulted); unstated endpoints marked NOT_STATED_IN_TEXTS rather than defaulted.'),
 ('PASS','select_profiles / variant_dimensions (selection), evaluate_rule / evaluate_combination / evaluate_profile / evaluate_activity (evaluation), compare_candidates (comparison).'),
 ('PASS','Fallbacks: NOT_STATED/ALL_APPLICABLE_RULES_SILENT, NONE/NO_CANDIDATES, NONE/NO_ELIGIBLE_CANDIDATE, computed_value null by default.'),
-('PASS','6 optional flags in config.json; 3 retired flags documented.'),
+('PASS','10 optional flags in config.json (6 rule flags + 4 PASS7D evidence switches, each with per-switch certificates); 3 retired flags documented.'),
 ('PASS','Profiles split by work, edition family (Muhurta Ganapati 1885 vs 1910), layer (root/commentary); stages by scope.stage; variant groups IN_SOURCE vs CROSS_SOURCE; tiers T0–T4 recorded per record.'),
 ('PASS','Each terminal RETURNs immediately (INVALID_* first, then profile/activity order).'),
 ('PASS','result() always yields status, valid, computed_value, reason, rejected_candidates; FORBIDDEN carries rejected record ids + citations; candidate comparison lists rejected candidates.'),
@@ -276,29 +309,58 @@ CA={'kind':'criteria_audit','version':'4.0.0','criteria':[{'n':i+1,'criterion':c
 (A/'CRITERIA_AUDIT.json').write_text(json.dumps(CA,ensure_ascii=False,indent=1)+'\n')
 L=['# CRITERIA_AUDIT (exact 15 criteria)','','| # | criterion (verbatim) | status | evidence |','|---|---|---|---|']+['| %d | %s | %s | %s |'%(x['n'],x['criterion'],x['status'],x['evidence']) for x in CA['criteria']]
 (A/'CRITERIA_AUDIT.md').write_text('\n'.join(L)+'\n')
-# ---------------- EVALUATION_SPEC.md ----------------
-L=['# EVALUATION_SPEC — all 59 activities (priorities first)','','Machine-readable twin: evaluation_spec.json. Verdicts: %s. Check priorities: %s.'%(', '.join(SPEC['verdicts']),'; '.join('%s %s'%kv for kv in SPEC['check_priorities'].items())),'',
-'Uncertified profiles: '+SPEC['uncertified_profile_rule'],'','Portability: '+SPEC['portability'],'',
-'Dart notes: use `int` for safe integers (or BigInt) and a small Rational class for numerator/denominator; represent three-state as `bool?`; iterate maps in the file order given (lists), never hash order.','']
+# ---------------- EVALUATION_SPEC.md (FINAL, pass 7D) ----------------
+SW=SPEC['switches']
+L=['# EVALUATION_SPEC — FINAL for pass 7D (spec %s)'%SPEC['spec_version'],'',
+'**Status: FINAL (pass 7D). Independent primary verification = 0.** '+SPEC['verification_note'],'',
+'Porting targets: Python (`astrology`) and Dart (`nirnay`). Machine-readable twin: `evaluation_spec.json` (authoritative; this file is generated from it).','',
+'## Changelog','']
+for c in SPEC['changelog']:
+    L+=['### %s — %s (%s, %s)'%(c['version'],c['pass'],c['status'],c['date_ist'])]+['- '+x for x in c['changes']]+['']
+L+=['## Conformance fixtures','','- Runner: `%s` (`%s`)'%(SPEC['conformance_fixtures']['runner'],SPEC['conformance_fixtures']['command']),'- Fixtures: %s — %d fixtures, %d checks in this build, all passing: %s'%(SPEC['conformance_fixtures']['report'],VR['fixtures_total'],VR['checks_total'],VR['ok']),'- Worked examples: %s'%SPEC['conformance_fixtures']['examples'],'',
+'## Porting checklist','']+['%d. %s'%(k+1,x) for k,x in enumerate(SPEC['porting_checklist'])]+['',
+'## Verdicts, priorities, aggregation','','Verdicts: %s.'%', '.join(SPEC['verdicts']),'','Check priorities (lower number runs first; a terminal RETURNs): '+'; '.join('P%s %s'%kv for kv in SPEC['check_priorities'].items())+'.','',
+'Aggregation order: '+' > '.join(SPEC['aggregation_order'])+'.','','Uncertified profiles: '+SPEC['uncertified_profile_rule'],'','Portability: '+SPEC['portability'],'',
+'## Evidence switches','','Switch key = the flags in this order, 1 = on: '+', '.join('`%s`'%f for f in SW['switch_key_order'])+'. Defaults: '+', '.join('%s=%s'%(k,str(v).lower()) for k,v in SW['defaults'].items())+'. Other flags: '+', '.join('%s=%s'%(k,str(v).lower()) for k,v in SW['other_flags'].items())+'.','']
+L+=['- `%s`: %s'%(k,v) for k,v in SW['meaning'].items()]+['']
+L+=['## Input fields (types and units)','','| field | type | unit | domain |','|---|---|---|---|']
+for f,sp in sorted(SPEC['input_fields'].items()):
+    dom=('enum: '+', '.join(map(str,sp['enum']))) if 'enum' in sp else ' '.join(x for x in [('min %s'%sp['minimum']) if 'minimum' in sp else '',('max %s'%sp['maximum']) if 'maximum' in sp else '',('< %s'%sp['exclusive_maximum']) if 'exclusive_maximum' in sp else '','open domain' if sp.get('open_domain') else ''] if x) or '—'
+    L.append('| %s | %s | %s | %s |'%(f,sp['type'],sp.get('unit') or {'integer':'count / ordinal','exact':'exact rational','boolean':'—','string':'name','string_set':'set of named segments'}.get(sp['type'],'—'),dom))
+L+=['','## Definitions used by checks','','| id | term | field | status | layer | switches | citation | quote sha256 |','|---|---|---|---|---|---|---|---|']
+for d in SPEC['definitions']:
+    L.append('| %s | %s | %s | %s | %s | %s | %s | `%s` |'%(d['id'],d['term'],d['field'],d['status'],d['layer'],', '.join(d['switches']) or '—',d['citation'],d['quote_sha256'][:16]))
+L+=['','## Activities (priorities first)','']
 for a in SPEC['activities']:
     L+=['## %s%s'%(a['activity_id'],' (PRIORITY)' if a['priority'] else ''),'']
     if a.get('griha_pravesh_subtype'):L.append('- Griha pravesh subtype: %s'%a['griha_pravesh_subtype'])
-    L+=['- Inputs used by executable checks: %s'%(', '.join(a['required_inputs_executable']) or 'none'),'- Complete profiles: %s'%(', '.join(a['complete_profile_ids']) or 'none')]
+    L+=['- Inputs used by executable checks: %s'%(', '.join(a['required_inputs_executable']) or 'none'),'- Complete profiles (default switches): %s'%(', '.join(a['complete_profile_ids']) or 'none')]
+    diff={k:v for k,v in a['complete_profile_ids_by_switch'].items() if v!=a['complete_profile_ids']}
+    if diff:L.append('- Complete profiles differ under switch keys: '+'; '.join('%s: %s'%(k,', '.join(v) or 'none') for k,v in sorted(diff.items(),reverse=True)))
     by=collections.defaultdict(list)
-    for f,s in sorted(a['factor_status'].items()):by[s].append(f)
+    for f,s_ in sorted(a['factor_status'].items()):by[s_].append(f)
     L+=['- Factor status: '+' | '.join('%s: %s'%(k,', '.join(v)) for k,v in sorted(by.items())),'']
     for p in a['profiles']:
         L.append('### %s — %s'%(p['profile_id'],p['certificate']))
+        L.append('Verdict when evaluated: %s.'%p['profile_verdict'])
+        cs=sorted(set(p['certificate_by_switch'].values()))
+        if cs!=[p['certificate']]:L.append('Certificate by switch key: '+', '.join('%s=%s'%(k,v) for k,v in sorted(p['certificate_by_switch'].items(),reverse=True) if v!=p['certificate'])+' (others %s).'%p['certificate'])
+        if p['mediated_quotation']:L.append('Mediated quotation: a separate profile, never combined with the host text (J-15).')
         if p['stages']:L.append('Stages: %s'%', '.join(p['stages']))
-        if p['variant_group_ids']:L.append('Variant groups: %s'%', '.join('%s (%s)'%(g,GD[g]['scope']) for g in p['variant_group_ids']))
-        if p['in_source_edges']:L.append('Edges: %s'%', '.join(p['in_source_edges']))
-        if p['modern_or_documentary']:L.append('Modern/documentary profile (flag include_modern_and_documentary_profiles).')
+        if p['inputs']:L.append('Inputs: '+'; '.join('%s (%s%s)'%(i['field'],i['type'],', '+i['unit'] if i.get('unit') else '') for i in p['inputs']))
+        for g in p['variant_groups']:L.append('Variant group %s (%s, %s, default %s): %s — options: %s'%(g['id'],g['scope'],g['status'],g['default'],g['title_verbatim'],'; '.join('%s=%s'%(o['id'],','.join(o['member_record_ids'])) for o in g['options'])))
+        for e in p['exceptions_and_cancellations']:L.append('Exception/cancellation %s: mode %s, executable %s (%s), guard %s, targets %s; relation "%s"; limits "%s"'%(e['id'],e['mode'],e['executable'],e['source_relation'],e['guard_record'] or (rp(e['guard_predicate']) if e['guard_predicate'] else '—'),', '.join(e['targets'] or []) or '—',e['relation_verbatim'],e['limitations_verbatim']))
+        if p['modern_or_documentary']:L.append('Modern/documentary profile (flag include_modern_and_documentary_profiles, default false).')
         L.append('')
         for c in p['ordered_checks']:
-            if c['executable'] or c['state']=='PARTIAL':
-                L.append('- P%s %s %s%s: IF %s THEN %s — applies when %s — endpoints: %s — cite: %s%s'%(c['priority'],c['record_id'],c['state'],(' grade='+c['grade']) if c.get('grade') else '',rp(c['predicate']),c['effect'],rp(c['applicability']),c['endpoints'],c['citation'],(' — alternatives: '+'; '.join('%s: %s'%(k,rp(v)) for k,v in c['alternatives'].items())) if c.get('alternatives') else ''))
+            if c.get('effect'):
+                L.append('- P%s %s [%s]%s%s: IF %s THEN %s — applies when %s — endpoints: %s — verdict: TRUE→%s; FALSE→%s; UNKNOWN→%s — cite: %s%s%s%s%s'%(c['priority'],c['record_id'],c['state'],(' grade='+c['grade']) if c.get('grade') else '',(' switches='+','.join(c['switch_sensitive_flags'])) if c['switch_sensitive_flags'] else '',rp(c['predicate']),c['effect'],rp(c['applicability']),c['endpoints'],c['verdict']['TRUE'],c['verdict']['FALSE'],c['verdict']['UNKNOWN'],c['citation'],
+                  (' — alternatives: '+'; '.join('%s: %s'%(k,rp(v)) for k,v in c['alternatives'].items())) if c.get('alternatives') else '',
+                  (' — definitions: '+'; '.join('%s→%s [%s] (%s)'%(d['token'],'/'.join(d['definition_ids']) or 'none',d['scope'] or d['status'],'; '.join(d['citations'][:3])) for d in c['definitions_used'])) if c.get('definitions_used') else '',
+                  (' — day count: event %s, origin %s'%(c['day_count']['event'],c['day_count']['origin_convention'])) if c.get('day_count') else '',
+                  '' if c['gating_by_default'] else ' — not gating under default switches'))
             else:
-                L.append('- BLOCKED %s %s/%s factor=%s — cite: %s'%(c['record_id'],c['state'],c['blocker_code'],c['factor'],c['citation']))
+                L.append('- BLOCKED %s %s/%s factor=%s%s — %s — cite: %s'%(c['record_id'],c['state'],c['blocker_code'],c['factor'],(' switches='+','.join(c['switch_sensitive_flags'])) if c['switch_sensitive_flags'] else '',c['verdict'],c['citation']))
         if p['non_gating_record_ids']:L.append('- Non-gating (kept, not evaluated): %s'%', '.join(p['non_gating_record_ids']))
         if p['non_resolving_record_ids']:L.append('- Non-resolving evidence (never resolves): %s'%', '.join(p['non_resolving_record_ids']))
         L.append('')
