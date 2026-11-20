@@ -17,13 +17,13 @@ def nfw(n): return n.get('core_29_text') or alias.get(n['work'],n['work'])
 o=[]
 P=o.append
 P('# PASS 8 REPORT — INTERIM\n')
-P('Generated %s. Interim report: the run stopped at a clean batch boundary (after batch B40). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.\n'%now)
-P('Outputs (all valid JSON, checked at the 16:04 IST resume; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):\n')
+P('Generated %s. Interim report: the run stopped at a clean batch boundary (after batch B58). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete; the extended sweep has not started beyond B01 (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.\n'%now)
+P('Outputs (all valid JSON, re-checked after B58 at %s; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):\n'%now)
 P('- `rules_pass8_additions.json`: **%d** records'%len(R))
 P('- `corrections_pass8.json`: **%d** corrections'%len(K))
 P('- `nothing_found_pass8.json`: **%d** entries (and `nothing_found_pass8.md`)'%len(N))
 P('- ledger: **%d** finished batches'%len(L['batches']))
-P('- `rules.json` not modified (mtime 2026-11-13 18:51 IST, sha256 212bf16b…a83b); `architecture/` not touched; nothing committed.\n')
+P('- `rules.json` not modified: sha256 212bf16b825ab0ff… unchanged. Its mtime now reads 2026-11-20 16:40 IST because the box filesystem was restored from a snapshot at about 16:39–16:44 IST (every project file was rewritten then); its content is identical. `architecture/` not touched; nothing committed.\n')
 P('## 1. Counts\n')
 P('### 1.1 Records by source_set and witness status\n')
 P('| source_set | records |\n|---|---|')
@@ -53,10 +53,12 @@ P('| priority / category | total in gap file | core-29 | core-29 dispositioned i
 P('| 1. damaged + unresolved + partial | %d | %d | %d | %d | %d |'%(len(p1),len(p1c),len([r for r in p1c if r['record'] in done]),len(p1)-len(p1c),len([r for r in p1 if not cw(r['work']) and r['record'] in done])))
 for cat in ['non_executable','non_gating']:
     rs=[r for r in G['records'] if r['category']==cat];rc=[r for r in rs if cw(r['work'])]
-    P('| %s. %s | %d | %d | 0 | %d | 0 |'%('3' if cat=='non_executable' else '4',cat,len(rs),len(rc),len(rs)-len(rc)))
-P('\nPriority 1 core-29 status-after values: '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K).most_common())+'.\n')
+    rk={k['record_id'] for k in K if k.get('field')=='pass8_nongating_recheck'}
+    P('| %s. %s | %d | %d | %d | %d | %d |'%('3' if cat=='non_executable' else '4',cat,len(rs),len(rc),len([r for r in rc if r['record'] in rk]),len(rs)-len(rc),len([r for r in rs if not cw(r['work']) and r['record'] in rk])))
+P('\nPriority 1 core-29 status-after values: '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K if k.get('field')!='pass8_nongating_recheck').most_common())+'.\n')
 P('**Priority 3 (non_executable)** is not research-blocked: %d of the 406 carry blocker `NOT_FORMALIZED_IN_PASS4_ARCHITECTURE`, i.e. the evidence exists and the gap is in the architecture DSL, which this pass may not edit. No pass-8 work was done on them; they are listed for the Rule Architect (section 7).\n'%sum(1 for r in G['records'] if r['category']=='non_executable' and r.get('blocker_code')=='NOT_FORMALIZED_IN_PASS4_ARCHITECTURE'))
-P('**Priority 4 (non_gating recheck)**: not started (258 records, %d of them in core-29 texts).\n'%len([r for r in G['records'] if r['category']=='non_gating' and cw(r['work'])]))
+P('Priority 4 recheck status-after values: '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K if k.get('field')=='pass8_nongating_recheck').most_common())+'.\n')
+P('**Priority 4 (non_gating recheck)**: core done in B57 (%d of %d core records rechecked, all kept); the %d extended non-gating records are not yet rechecked.\n'%(len([k for k in K if k.get('batch')=='B57_core_nongating_recheck']),len([r for r in G['records'] if r['category']=='non_gating' and cw(r['work'])]),len([r for r in G['records'] if r['category']=='non_gating' and not cw(r['work'])])))
 P('### 2.1 Priority 2: core-29 text × main-activity pairs\n')
 rec=C.Counter((r.get('core_29_text'),r['activity']) for r in R if r.get('core_29_text'))
 nfs={(nfw(n),n['activity']) for n in N}

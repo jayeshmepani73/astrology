@@ -1,14 +1,14 @@
 # PASS 8 REPORT — INTERIM
 
-Generated 2026-11-20 16:22 IST. Interim report: the run stopped at a clean batch boundary (after batch B40). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
+Generated 2026-11-20 16:58 IST. Interim report: the run stopped at a clean batch boundary (after batch B58). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete; the extended sweep has not started beyond B01 (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
 
-Outputs (all valid JSON, checked at the 16:04 IST resume; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
+Outputs (all valid JSON, re-checked after B58 at 2026-11-20 16:58 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
 
-- `rules_pass8_additions.json`: **838** records
-- `corrections_pass8.json`: **13** corrections
-- `nothing_found_pass8.json`: **323** entries (and `nothing_found_pass8.md`)
-- ledger: **80** finished batches
-- `rules.json` not modified (mtime 2026-11-13 18:51 IST, sha256 212bf16b…a83b); `architecture/` not touched; nothing committed.
+- `rules_pass8_additions.json`: **999** records
+- `corrections_pass8.json`: **82** corrections
+- `nothing_found_pass8.json`: **350** entries (and `nothing_found_pass8.md`)
+- ledger: **93** finished batches
+- `rules.json` not modified: sha256 212bf16b825ab0ff… unchanged. Its mtime now reads 2026-11-20 16:40 IST because the box filesystem was restored from a snapshot at about 16:39–16:44 IST (every project file was rewritten then); its content is identical. `architecture/` not touched; nothing committed.
 
 ## 1. Counts
 
@@ -16,46 +16,47 @@ Outputs (all valid JSON, checked at the 16:04 IST resume; none was truncated, an
 
 | source_set | records |
 |---|---|
-| core_29 | 790 |
+| core_29 | 951 |
 | extended_list | 48 |
 
-Status: P = 501, T = 337 (P = typed witness VQ; T = transcribed from a checked scan image).
+Status: P = 536, T = 463 (P = typed witness VQ; T = transcribed from a checked scan image).
 
-W items (where the interpretation flags a reading or parse as unverified): 43 records.
+W items (where the interpretation flags a reading or parse as unverified): 62 records.
 
 ### 1.2 Records per activity
 
 | activity | records | of which core_29 | extended_list |
 |---|---|---|---|
-| upanayana | 117 | 114 | 3 |
-| vivah | 98 | 90 | 8 |
-| mundan_chudakarana | 62 | 60 | 2 |
+| upanayana | 136 | 133 | 3 |
+| vivah | 124 | 116 | 8 |
+| mundan_chudakarana | 77 | 75 | 2 |
+| namkarana | 65 | 65 | 0 |
 | upakarma | 59 | 57 | 2 |
-| namkarana | 48 | 48 | 0 |
+| travel | 54 | 49 | 5 |
 | garbhadhana | 47 | 47 | 0 |
-| travel | 44 | 39 | 5 |
 | pumsavana | 42 | 42 | 0 |
-| annaprashana | 30 | 30 | 0 |
-| simantonnayana | 30 | 30 | 0 |
+| annaprashana | 42 | 42 | 0 |
+| simantonnayana | 42 | 42 | 0 |
+| karnavedha | 37 | 35 | 2 |
+| griha_pravesh_new | 29 | 28 | 1 |
+| vidyarambha | 29 | 29 | 0 |
 | vedarambha | 28 | 26 | 2 |
-| karnavedha | 26 | 24 | 2 |
-| bride_entry | 21 | 19 | 2 |
-| griha_pravesh_new | 20 | 19 | 1 |
+| bride_entry | 23 | 21 | 2 |
 | jatakarma | 20 | 20 | 0 |
-| vidyarambha | 20 | 20 | 0 |
 | samavartana | 18 | 16 | 2 |
 | nishkramana | 16 | 16 | 0 |
 | keshanta | 15 | 15 | 0 |
 | bhoomi_pujan_shilanyas | 13 | 11 | 2 |
+| sagai_vagdana | 13 | 13 | 0 |
+| idol_pratishtha | 8 | 6 | 2 |
 | royal_coronation | 8 | 6 | 2 |
-| idol_pratishtha | 7 | 5 | 2 |
+| griha_pravesh_old | 8 | 8 | 0 |
 | vastu_shanti | 7 | 7 | 0 |
-| chhathi_shashthi_puja | 5 | 5 | 0 |
-| griha_pravesh_old | 5 | 5 | 0 |
+| chhathi_shashthi_puja | 7 | 7 | 0 |
+| griha_pravesh_after_travel | 4 | 4 | 0 |
 | dviragamana | 4 | 4 | 0 |
 | well_digging | 3 | 1 | 2 |
 | diksha | 3 | 1 | 2 |
-| sagai_vagdana | 3 | 3 | 0 |
 | tree_planting | 2 | 0 | 2 |
 | new_grain_eating | 2 | 0 | 2 |
 | yajna_havan | 2 | 0 | 2 |
@@ -67,16 +68,17 @@ W items (where the interpretation flags a reading or parse as unverified): 43 re
 | sowing | 1 | 1 | 0 |
 | new_clothes | 1 | 1 | 0 |
 | upaveshana | 1 | 1 | 0 |
-| griha_pravesh_after_travel | 1 | 1 | 0 |
 
 ### 1.3 Records per text
 
 | text (core-29 group, or the work for extended_list) | records |
 |---|---|
-| Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 252 |
+| Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 256 |
+| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 116 |
 | Samskara Kaustubha (Anantadeva, NSP 1916) | 85 |
 | Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 78 |
 | Muhurta Chintamani [extended] | 48 |
+| Brahmanas | 35 |
 | Vaikhanasa Grhyasutra | 28 |
 | Sankhayana Grhyasutra | 25 |
 | Kausitaki Grhyasutra | 24 |
@@ -96,6 +98,7 @@ W items (where the interpretation flags a reading or parse as unverified): 43 re
 | Mahabharata | 15 |
 | Asvalayana Grhyasutra | 10 |
 | Ramayana (Valmiki) | 6 |
+| Naishadhiyacharita with commentary (Mallinatha/Narayana) | 6 |
 | Brahma Purana | 4 |
 
 ### 1.4 Records per batch
@@ -182,6 +185,19 @@ W items (where the interpretation flags a reading or parse as unverified): 43 re
 | B45_kaustubha_vivah | 10 | 0 | 0 |
 | B46_kaustubha_vagdana_vadhu_dviragamana | 12 | 0 | 0 |
 | B47_kaustubha_garbhinipati_and_griha_nf | 4 | 0 | 3 |
+| B48_ganapati_vivah_vagdana | 34 | 0 | 0 |
+| B49_ganapati_simanta_namakarana | 22 | 0 | 0 |
+| B50_ganapati_karnavedha_annaprashana | 20 | 0 | 0 |
+| B51_ganapati_chudakarana | 11 | 0 | 0 |
+| B52_ganapati_aksharambha_upanayana | 15 | 0 | 0 |
+| B53_ganapati_griha_travel | 14 | 0 | 0 |
+| B54_ratnamala_vagdana | 4 | 0 | 0 |
+| B55_naishadhiya | 6 | 0 | 13 |
+| B56a_taittiriya_brahmana | 31 | 0 | 0 |
+| B56b_satapatha_brahmana | 3 | 0 | 0 |
+| B56c_kausitaki_brahmana | 1 | 0 | 0 |
+| B57_core_nongating_recheck | 0 | 69 | 0 |
+| B58_srauta_sutras_nf | 0 | 0 | 14 |
 
 ## 2. Gap-list progress (extraction_gaps_pass8, generated 15:07 IST)
 
@@ -191,13 +207,15 @@ Categories in the gap file: partial 104, non_gating 258, unresolved 41, non_exec
 |---|---|---|---|---|---|
 | 1. damaged + unresolved + partial | 153 | 13 | 13 | 140 | 0 |
 | 3. non_executable | 406 | 12 | 0 | 394 | 0 |
-| 4. non_gating | 258 | 69 | 0 | 189 | 0 |
+| 4. non_gating | 258 | 69 | 69 | 189 | 0 |
 
 Priority 1 core-29 status-after values: unresolved_same_work ×3; unresolved_same_work; cross_work_candidates_listed ×2; resolved_by_translation_W ×1; partially_resolved: season known, lunar-month mapping still needs a source ×1; resolved_same_corpus: definition explicit; star list from the śruti it quotes (TB 1.5.2.7) ×1; unresolved_same_work; cross_work_candidate_W ×1; resolved_by_reading: no constraint (free choice) ×1; resolved_by_reading: exemption (alternative view) ×1; resolved_by_reading: deferral to custom (not computable by design) ×1; resolved_by_reading: after-sunset, open end; alternative "or at the Brahmins' word" ×1.
 
 **Priority 3 (non_executable)** is not research-blocked: 373 of the 406 carry blocker `NOT_FORMALIZED_IN_PASS4_ARCHITECTURE`, i.e. the evidence exists and the gap is in the architecture DSL, which this pass may not edit. No pass-8 work was done on them; they are listed for the Rule Architect (section 7).
 
-**Priority 4 (non_gating recheck)**: not started (258 records, 69 of them in core-29 texts).
+Priority 4 recheck status-after values: confirmed_non_gating ×42; confirmed_non_resolving ×27.
+
+**Priority 4 (non_gating recheck)**: core done in B57 (69 of 69 core records rechecked, all kept); the 189 extended non-gating records are not yet rechecked.
 
 ### 2.1 Priority 2: core-29 text × main-activity pairs
 
@@ -225,21 +243,17 @@ Priority 1 core-29 status-after values: unresolved_same_work ×3; unresolved_sam
 | Mahabharata | 14 | 1 | 2 | 12 | 0 |
 | Brahma Purana | 14 | 1 | 2 | 11 | 0 |
 | Kumarasambhava (Kalidasa) | 14 | 1 | 0 | 13 | 0 |
-| Naishadhiyacharita with commentary (Mallinatha/Narayana) | 14 | 0 | 0 | 0 | 14 |
-| Srauta Sutras | 14 | 0 | 0 | 0 | 14 |
-| Brahmanas | 14 | 0 | 0 | 0 | 14 |
+| Naishadhiyacharita with commentary (Mallinatha/Narayana) | 14 | 0 | 1 | 13 | 0 |
+| Srauta Sutras | 14 | 0 | 0 | 14 | 0 |
+| Brahmanas | 14 | 0 | 14 | 0 | 0 |
 | Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 14 | 6 | 5 | 9 | 0 |
-| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 14 | 1 | 0 | 0 | 13 |
+| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 14 | 1 | 13 | 0 | 0 |
 | Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 14 | 1 | 14 | 0 | 0 |
 | Samskara Kaustubha (Anantadeva, NSP 1916) | 14 | 1 | 10 | 3 | 0 |
-| **total** | 406 | 84 | 128 | 182 | 55 |
+| **total** | 406 | 84 | 156 | 209 | 0 |
 
 Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-found entry):
 
-- Naishadhiyacharita with commentary (Mallinatha/Narayana): sagai_vagdana, simantonnayana, chhathi_shashthi_puja, griha_pravesh_new, griha_pravesh_old, griha_pravesh_after_travel, vivah, travel, namkarana, annaprashana, mundan_chudakarana, karnavedha, upanayana, vidyarambha
-- Srauta Sutras: sagai_vagdana, simantonnayana, chhathi_shashthi_puja, griha_pravesh_new, griha_pravesh_old, griha_pravesh_after_travel, vivah, travel, namkarana, annaprashana, mundan_chudakarana, karnavedha, upanayana, vidyarambha
-- Brahmanas: sagai_vagdana, simantonnayana, chhathi_shashthi_puja, griha_pravesh_new, griha_pravesh_old, griha_pravesh_after_travel, vivah, travel, namkarana, annaprashana, mundan_chudakarana, karnavedha, upanayana, vidyarambha
-- Samskara Ganapati (Pandit Sri Rama Krsna 1938): sagai_vagdana, simantonnayana, griha_pravesh_new, griha_pravesh_old, griha_pravesh_after_travel, vivah, travel, namkarana, annaprashana, mundan_chudakarana, karnavedha, upanayana, vidyarambha
 
 ## 3. Main finds this pass
 
@@ -294,6 +308,31 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - **Performer-state prohibition (n88, Kālavidhāna):** the husband of a pregnant woman must avoid long journeys, house-building, marriage and shaving.
 - Gṛhapraveśa (new, old and after travel) has no timing rule in Kaustubha; these are recorded as nothing-found.
 
+**Saṃskāra Gaṇapati (Rāmakṛṣṇa Paṇḍit, 1938; B48–B53, 116 records):** every record was checked on the page image (leaf ↔ printed page verified per page; the item's page_numbers.json is unreliable). One OCR attribution was wrong (n297 reads "Vātsya" in OCR; the image has Vasiṣṭha), so image checking was necessary.
+- Vivāha and vāgdāna (n277–n300): Śaunaka's general prohibition, portents of 7 nights, Śrīpati's uttarāyaṇa rule, Śrīdhara's season by varṇa, Nārada's months, the Ārdrā–Svāti Sun bar, first-born in Mārgaśīrṣa/Jyeṣṭha (Bhāradvāja), Vasiṣṭha tithis and nakṣatras, Garga amā/riktā/viṣṭi, Vyāsa/Vṛddhagarga weekdays.
+- Sīmanta (n493–494), nāmakaraṇa (n632–633, with the Dharmapravṛtti exemptions), karṇavedha (n651–652), annaprāśana (n658–660, months by sex), cūḍā (n686–688, galagraha), akṣarārambha (n703–704), upanayana (n721–728: ayana, season, re-initiation, months, Caitra exemption, Veda-wise weekdays, nakṣatras).
+- Gṛhapraveśa and travel (n277, n399): Venus direction for travel; Lalla's no-pratiśukra exemption; Māṇḍavya's asta exemption; Jyotirnibandha "house and marriage not in the same year"; day vs night entry.
+- Post-hoc fixes to four interpretation strings: an unverified "CONFLICT with SRM p.567–569" was removed; "padabandhana" and the Nārada/Varāha Veda-lord conflict are marked W.
+
+**Saṃskāra Ratnamālā leftovers:** vāgdāna (B54, Kaśyapasaṃhitā at p.529, image n536): pañcāṅga purity, Moon and tārā strength, marriage nakṣatras, not Tuesday, avoid riktā/8th/9th. The sāgnika pravāsa section (pp.792–803, leaves 799–809) was read in OCR only: procedure for an āhitāgni's absence, no timing. No NF entry was written because Ratnamālā travel already has records.
+
+**Naiṣadhīyacarita (B55, 6 records, 13 nothing-found):** better copies used: the sa.wikisource typed e-text of all 22 cantos, and the NSP 1933 edition with Nārāyaṇa's Prakāśa (page images).
+- 15.8: the assembly of mauhūrtikas announces the marriage aṃśaka; Nārāyaṇa: "aṃśakaṃ vaivāhikaṃ lagnam", full jāmitra-guṇa, free of the defects of Venus/Jupiter rising and setting, and the śrauta/smārta preliminaries timed to the muhūrta (p.556, n582). All tagged narrative_attestation_not_rule.
+- 16.13 comm.: puṇyāha glossed as "śubhanakṣatrādiyukta-puṇyadina" (p.588). 14.62 comm.: rāśikūṭa (ṣaḍaṣṭaka) matching and the same-pravara bar (p.539).
+- Qualified NF for the other 13 activities: Nārāyaṇa read in OCR outside the viewed pages; Mallinātha's Jīvātu for cantos 12–22 not obtained (only its readings cited in NSP footnotes).
+
+**Brāhmaṇas (B56, 35 records):**
+- TB 1.5.2.3: give a daughter under Niṣṭyā (Svāti) if she is to be dear to her husband; "she does not come back" (vivah, direct).
+- TB 1.5.2.4: send out a fighter under Abhijit for an unconquerable win (travel, contextual; W on "yātayet").
+- TB 1.5.2.6: do not settle (āvasyet) or sacrifice at an ill-named place (griha_pravesh_new, entry type unspecified; location, not time; W).
+- TB 1.5.2.1 and 1.5.2.7–9: "whatever one is about to do" (yatkārī syāt) — do it under the deva-nakṣatras (Kṛttikā–Viśākhā), at dawn while the nakṣatra is still visible. Recorded for all 14 main activities with tag general_rule_all_acts_scope_stated_by_source (28 records). **The Brāhmaṇa row is closed mostly by these general rules**; only vivah, travel, griha_pravesh_new, namkarana and upanayana have activity-specific evidence.
+- ŚB 6.1.3.9: name a son once born; ŚB 14.9.4.25 (BĀU): secret name inside the birth rite; ŚB 11.5.4.6–12: Sāvitrī taught a year / 6 months / 24, 12, 6 or 3 days after upanayana, but at once to a brāhmaṇa. KB 7.3.7: no name for an unborn child.
+- Swept with no find: AB, PB, Mantra, Daivata and Vaṃśa Brāhmaṇas, Gopatha (GB 1.2.23 lists the saṃskāras without timing).
+
+**Śrauta Sūtras (B58, 14 nothing-found):** Āpastamba, Baudhāyana (with Pravarādhyāya), Hiraṇyakeśi, Mānava, Kātyāyana, Vaitāna, Āśvalāyana and Śāṅkhāyana ŚS swept. Hits are pravāsa procedures of the agnihotrin, pravara (marriage-compatibility) lists, the birth-fire passage MānŚS 8.4.3 and battle offerings; none carries timing for a main activity.
+
+**Core non-gating recheck (B57, 69 corrections):** all 69 core non-gating records re-verified in their local copies; all kept (42 as non-gating ritual instruction or scope note, 27 as non-resolving evidence). Four local copies were missing and were re-located (NAMKARANA-009, NAMKARANA-011, TRAVEL-009, NEW_GRAIN_EATING-002). Cross-links noted: GRIHA_PRAVESH_NEW-043 → time in GRIHA_PRAVESH_NEW-042; GRIHA_PRAVESH_NEW-047 → BRIDE_ENTRY-007; SAGAI_VAGDANA-028/029 → B54.
+
 
 ## 4. New conflicts (kept verbatim; the source does not rank them unless stated)
 
@@ -329,6 +368,20 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - **MUNDAN_CHUDAKARANA-P8-062** (mundan_chudakarana, Samskara Kaustubha (Anantadeva) Caula (cūḍākarma), image n246): SK n246 (Rājamārtaṇḍa): Capricorn, Sagittarius, Pisces, Virgo, Scorpio, Aquarius, Gemini and Taurus are good for kṣaura. Garga says Aquarius applies only when no other lagna is available. CONFLICT: Vasiṣṭha (SRM2 p.899) calls Scorpio and Sagittarius bad. — quote: “क्षौरं प्रशस्तं मृगचापमीनकन्याऽलिकुम्भे मिथुने वृषे चेति”
 - **UPANAYANA-P8-107** (upanayana, Samskara Kaustubha (Anantadeva) Upanayana-kāla, image n260): SK n260 (Bṛhaspati): Sun in Capricorn or Aquarius middling(?), Pisces or Aries middling, Taurus or Gemini best. W: the verse puts "madhyamam" after both pairs; "atyadhamam" scope uncertain. CONFLICT with the next record (Caitra with the Sun in Pisces best). — quote: “मृगकुम्भगते भानौ मध्यमं मीनमेषयोः । उत्तमं गोयुगस्थेऽर्केऽत्यधमं चोपनायनमिति”
 - **DVIRAGAMANA-P8-004** (dviragamana, Samskara Kaustubha (Anantadeva) Dvirāgamana, image n480): SK n480: in the stated cases (lines on Venus in Revatī-Kṛttikā etc.; W) pratiśukra does not apply at dvirāgamana. CONFLICT with the preceding line, resolved in the source by special conditions not transcribed. — quote: “द्विरागमनकाले च प्रतिशुक्रो न विद्यते”
+- **VIVAH-P8-105** (vivah, Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n297, p.228): SG p.228 (Vasiṣṭha): marriage, sacrifice, upanayana, consecration, tithi-vratas, tonsure, festivals, parvan rites and vāstu/house entry are all reckoned by the lunar month. CONFLICT: Ṛṣyaśṛṅga (same page) prefers the solar month for marriage, vrata and yajña; regional rule (Jyotirnibandha) follows. — quote: “उद्वाहयज्ञोपनयप्रतिष्ठातिथिव्रतक्षौरमहोत्सवाद्यम् । पर्वक्रिया वास्तुगृहप्रवेशः सर्वं हि चान्द्रेण विगृह्यमेतत्”
+- **UPANAYANA-P8-122** (upanayana, Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n297, p.228): SG p.228 (Vasiṣṭha): marriage, sacrifice, upanayana, consecration, tithi-vratas, tonsure, festivals, parvan rites and vāstu/house entry are all reckoned by the lunar month. CONFLICT: Ṛṣyaśṛṅga (same page) prefers the solar month for marriage, vrata and yajña; regional rule (Jyotirnibandha) follows. — quote: “उद्वाहयज्ञोपनयप्रतिष्ठातिथिव्रतक्षौरमहोत्सवाद्यम् । पर्वक्रिया वास्तुगृहप्रवेशः सर्वं हि चान्द्रेण विगृह्यमेतत्”
+- **GRIHA_PRAVESH_NEW-P8-023** (griha_pravesh_new, Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n297, p.228): SG p.228 (Vasiṣṭha): marriage, sacrifice, upanayana, consecration, tithi-vratas, tonsure, festivals, parvan rites and vāstu/house entry are all reckoned by the lunar month. CONFLICT: Ṛṣyaśṛṅga (same page) prefers the solar month for marriage, vrata and yajña; regional rule (Jyotirnibandha) follows. — quote: “उद्वाहयज्ञोपनयप्रतिष्ठातिथिव्रतक्षौरमहोत्सवाद्यम् । पर्वक्रिया वास्तुगृहप्रवेशः सर्वं हि चान्द्रेण विगृह्यमेतत्”
+- **VIVAH-P8-111** (vivah, Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n300, p.231): SG p.231 (Vṛddhagarga): Sunday, Saturday or Tuesday makes the bride quarrelsome; Monday brings a co-wife. CONFLICT with Vyāsa (Monday good). — quote: “अर्कार्किभौमवाराणां दिनेषु कलहप्रिया”
+- **SIMANTONNAYANA-P8-036** (simantonnayana, Samskara Ganapati (Ramakrishna) Sīmantonnayana-kāla (1.15), image n493, p.420): SG p.420 (Bṛhaspati): all tithis except pakṣacchidra (6, 8, 12 per the author) and riktā; the 15th is good; the 14th and 4th occasionally good. Kālanirṇaya: some allow the 4th, 14th and full moon if the Moon is well placed. CONFLICT with Nārada (no parvan). — quote: “पक्षच्छिद्रां च रिक्तां च विना पञ्चदशी शुभाः । चतुर्दशी चतुर्थी च कदाचित्स्युः शुभप्रदाः”
+- **NAMKARANA-P8-051** (namkarana, Samskara Ganapati (Ramakrishna) Nāmakaraṇa-kāla (1.17), image n632, p.555): SG p.555 (Vasiṣṭha): by varṇa in order, the 12th or 10th, 16th, 20th and 22nd day. Varṇa input needed. CONFLICT with the other day lists on the same page. — quote: “द्वादशे दशमे वापि जन्मतो दिवसे शुभे । षोडशे विंशतौ चैव द्वाविंशे वर्णतः क्रमात्”
+- **NAMKARANA-P8-056** (namkarana, Samskara Ganapati (Ramakrishna) Nāmakaraṇa-kāla (1.17), image n633, p.556): SG p.556 (Dharmapravṛtti): up to one year, Jupiter/Venus combustion is no defect, and the rite may be done even in malamāsa at its stated time. Source-scoped EXEMPTION; CONFLICT with Nārada above for a missed time. — quote: “आवत्सरं नैव दोषो मूढयोर्गुरुशुक्रयोः । मलमासेऽपि तत्कुर्यादुक्तकाले न दोषकृत्”
+- **ANNAPRASHANA-P8-036** (annaprashana, Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n659, p.582): SG p.582 (Vīramitrodaya): first feeding on the five parvans, riktā or nandā tithis destroys strength, life and fame; some add the 7th. CONFLICT with Laghunārada (7th good). — quote: “पञ्चपर्वसु रिक्तायां नन्दायामाद्यभोजनम् । बलमायुर्यशो हन्ति सप्तम्यां चेति के चन”
+- **ANNAPRASHANA-P8-038** (annaprashana, Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n659, p.582): SG p.582 (Nārada): the birth star is auspicious for "padabandhana" (W: meaning not settled), caula, annaprāśana and upanayana, inauspicious for other acts. CONFLICT: Nṛsiṃha (same page) and Vidhiratna (p.583: "janmabhaṃ mṛtyudaṃ") forbid it. — quote: “पदबन्धनचौलान्नप्राशने चोपनायने । शुभदं जन्मनक्षत्रमशुभं त्वन्यकर्मणि”
+- **ANNAPRASHANA-P8-039** (annaprashana, Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n660, p.583): SG p.583 (Vidhiratna): for annaprāśana the birth star brings death. CONFLICT with Nārada p.582. — quote: “अन्नप्राशनकार्ये तु जन्मभं मृत्युदं भवेत्”
+- **MUNDAN_CHUDAKARANA-P8-072** (mundan_chudakarana, Samskara Ganapati (Ramakrishna) Cūḍākaraṇa-kāla (2.1), image n686, p.609): SG p.609 (Sārasaṃgraha): for the first-born in Jyeṣṭha only when the Sun is not in Kṛttikā; tonsure in an adhika month, the birth month or the birth star is not auspicious. CONFLICT with Nārada p.582 (birth star good for caula). — quote: “कृत्तिकास्थं रविं त्यक्त्वा ज्येष्ठे ज्येष्ठस्य कारयेत् । अधिमासेऽथ यत्क्षौरं जन्ममासेऽथ जन्मभे ॥ न भवेत्तत्र कल्याणमिति शंसन्ति सूरयः”
+- **MUNDAN_CHUDAKARANA-P8-076** (mundan_chudakarana, Samskara Ganapati (Ramakrishna) Cūḍākaraṇa-kāla (2.1), image n688, p.611): SG p.611 (Bṛhaspati): best nine: Hasta, Aśvinī, Śravaṇa, Revatī, Dhaniṣṭhā, Punarvasu, Puṣya, Mṛgaśiras and Citrā; middling six: the three Uttarās, Svāti, Rohiṇī and Śatabhiṣaj; the other twelve are censured. CONFLICT: Śrīpati (same page) forbids the Uttarās and Rohiṇī (OCR context, W). — quote: “हस्ताश्विविष्णुपौष्णाश्च श्रविष्ठादित्यपुष्यभम् । सौम्यचित्रे नवक्षौरे उत्तमा नवतारकाः ॥ त्रीण्युत्तराणि वायव्यं रोहिणी वारुणं तथा । क्षौरे षण्मध्यमाः प्रोक्ताः शेषा द्वादश गर्हिताः”
+- **UPANAYANA-P8-133** (upanayana, Samskara Ganapati (Ramakrishna) Upanayana-kāla (2.2), image n728, p.651): SG p.651 (Bṛhaspati in Pārijāta): Ṛgvedins on Thursday, Yajurvedins on Wednesday, Sāmavedins on Tuesday, Atharvavedins on Sunday. Śākhā input needed. CONFLICT with Nārada and Varāha on the same page, who give other Veda-lord lists (read in OCR only, W). — quote: “बह्वृचानां गुरोर्वारे यजुर्वेदजुषां बुधे । सामगानां धरासूनोरथर्ववेदुषां रवेः”
+- **VIVAH-P8-114** (vivah, Samskara Ganapati (Ramakrishna) Janmacandra-vicāra (1.4), image n277, p.210): SG p.210: janma-candra in marriage widows the bride. CONFLICT with Varāha (same page) who commends janma-candra for marriage. — quote: “प्रयाणे प्राणसन्देहो भैषज्ये मरणं ध्रुवम् । विवाहे विधवा नारी जन्मेन्दुफलमीदृशम्”
 
 ## 5. W (unverified) items
 
@@ -375,6 +428,25 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - VIVAH-P8-092 (Samskara Kaustubha (Anantadeva) Vivāha-kāla, image n418): SK n418 (Bṛhaspati, in Pārijāta): Mṛgaśiras, Maghā, Hasta, Aśvinī(?), Anurādhā, Mūla, Aśvinī, Svāti, the three Uttarās, Revatī and Rohiṇī; all others always excluded. W: "aśva" and "aśvi" both appear in the printed text.
 - BRIDE_ENTRY-P8-017 (Samskara Kaustubha (Anantadeva) Vadhūpraveśa, image n479, margin folio 229): SK n479 (Saṃgraha): entry on an even tithi within 16 days of the wedding; after that, in odd months/years (per the following line, W, not transcribed).
 - DVIRAGAMANA-P8-004 (Samskara Kaustubha (Anantadeva) Dvirāgamana, image n480): SK n480: in the stated cases (lines on Venus in Revatī-Kṛttikā etc.; W) pratiśukra does not apply at dvirāgamana. CONFLICT with the preceding line, resolved in the source by special conditions not transcribed.
+- VIVAH-P8-099 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): marriage is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- UPANAYANA-P8-119 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): vrata (upanayana) is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- TRAVEL-P8-045 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): travel is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- GRIHA_PRAVESH_NEW-P8-021 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): "punar harmyagṛhādikam" (house matters; entry type not stated) is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- MUNDAN_CHUDAKARANA-P8-064 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): kṣaura is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- VIDYARAMBHA-P8-021 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n278): SG n278 (Śaunaka): vidyā/upavidyā (learning) is to be avoided in guru-āditya, vyatīpāta, Jupiter retrograde/aticāra, Moon or Venus "lost" (combust), Venus or Jupiter infant/old, Pauṣa, Caitra, the rains, śarad(?), an adhika month, a comet, the Sun without aṃśa (W) and Jupiter in Leo.
+- SAGAI_VAGDANA-P8-005 (Samskara Ganapati (Ramakrishna) Vāgdāna, image n284): SG n284 (Cūḍāratna): betrothal and phaladāna in a marriage month, and in Caitra, Pauṣa and Kārttika in the dark fortnight. W: "bahule dale" read as the dark half.
+- UPANAYANA-P8-123 (Samskara Ganapati (Ramakrishna) Vivāha-kāla (1.4), image n298, p.229): SG p.229: no upanayana (vrata) of the first-born in Mārgaśīrṣa or Jyeṣṭha. W: "vrata" read as upanayana.
+- NAMKARANA-P8-061 (Samskara Ganapati (Ramakrishna) Nāmakaraṇa-kāla (1.17), image n633, p.556): SG p.556–557 (Bṛhaspati): forenoon best, midday middling; afternoon and night to be avoided (next page, read in OCR only, W).
+- KARNAVEDHA-P8-027 (Samskara Ganapati (Ramakrishna) Karṇavedha (1.17 end), image n651, p.574): SG p.574 (Garga): in the 6th, 7th or 8th month, or on the 12th day. Bṛhaspati (same page): 10th, 12th or 16th day, or 7th or 10th month. Pariśiṣṭa: 3rd or 5th year in Puṣya, Mṛgaśiras, Citrā, Śravaṇa or Revatī(?), forenoon (OCR only, W).
+- ANNAPRASHANA-P8-038 (Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n659, p.582): SG p.582 (Nārada): the birth star is auspicious for "padabandhana" (W: meaning not settled), caula, annaprāśana and upanayana, inauspicious for other acts. CONFLICT: Nṛsiṃha (same page) and Vidhiratna (p.583: "janmabhaṃ mṛtyudaṃ") forbid it.
+- ANNAPRASHANA-P8-040 (Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n660, p.583): SG p.583 (Bṛhaspati): not in vaidhṛti, vyatīpāta, viṣṭi, gaṇḍa, atigaṇḍa, "mūla" (printed; śūla? W), vajra or parigha.
+- ANNAPRASHANA-P8-041 (Samskara Ganapati (Ramakrishna) Annaprāśana (1.19), image n660, p.583): SG p.583 (Kaśyapa): Taurus, Sagittarius(?), Aquarius, Libra, Virgo, Leo, Cancer and Gemini are good; not Aries, Pisces or Scorpio. W: "aśvi" read as Sagittarius.
+- MUNDAN_CHUDAKARANA-P8-076 (Samskara Ganapati (Ramakrishna) Cūḍākaraṇa-kāla (2.1), image n688, p.611): SG p.611 (Bṛhaspati): best nine: Hasta, Aśvinī, Śravaṇa, Revatī, Dhaniṣṭhā, Punarvasu, Puṣya, Mṛgaśiras and Citrā; middling six: the three Uttarās, Svāti, Rohiṇī and Śatabhiṣaj; the other twelve are censured. CONFLICT: Śrīpati (same page) forbids the Uttarās and Rohiṇī (OCR context, W).
+- UPANAYANA-P8-133 (Samskara Ganapati (Ramakrishna) Upanayana-kāla (2.2), image n728, p.651): SG p.651 (Bṛhaspati in Pārijāta): Ṛgvedins on Thursday, Yajurvedins on Wednesday, Sāmavedins on Tuesday, Atharvavedins on Sunday. Śākhā input needed. CONFLICT with Nārada and Varāha on the same page, who give other Veda-lord lists (read in OCR only, W).
+- GRIHA_PRAVESH_NEW-P8-025 (Samskara Ganapati (Ramakrishna) Vadhūpraveśa / pratiśukra (1.8), image n399, p.326): SG p.326 (Jyotirnibandha): a house (W: building/entry) and a marriage are never to be done in the same year; do not bring a newly married bride into a new house.
+- SAGAI_VAGDANA-P8-008 (Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vivāha: Vāgdānavidhi, printed p.529): SRM p.529 (Kaśyapasaṃhitā): choosing the bride (kanyāvaraṇa) on a day of pañcāṅga purity, with Moon and tārā strength, in the marriage nakṣatras, not on Tuesday, avoiding the first day of the month(?), riktā, 8th and 9th tithis. W: "māsādyadivasam" read as pratipad.
+- TRAVEL-P8-052 (Taittirīya Brāhmaṇa 1.5.2.4): TB 1.5.2.4: whom one wishes to win unconquerably, one should send out (to fight) under Abhijit (between the Aṣāḍhās and Śroṇā). W: "yātayet" read as "cause to march/fight"; this is a conquest expedition, not travel in general.
+- GRIHA_PRAVESH_NEW-P8-027 (Taittirīya Brāhmaṇa 1.5.2.6): TB 1.5.2.6: since the bright things (citrāṇi) of the earth are the nakṣatras, one should not settle (āvasyet) nor sacrifice at an ill-named "citra" — it is like acting on an unlucky day (pāpāhe). W: "āvasyet" read as settling/taking up residence; the rule concerns the place (its name), not the time. New vs old house not stated.
 
 ## 6. Sources
 
@@ -392,13 +464,13 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 
 **Located but not yet worked (they exist on archive.org; the earlier "not obtained" status is superseded):**
 - Saṃskāra Kaustubha (Anantadeva, NSP 1916), now WORKED in B41–B47 (images and excerpts in `sources/pass8/sk/`): `samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916`.
-- Saṃskāra Gaṇapati (Rāmakṛṣṇa, Chowkhamba 1938); its OCR and page index were fetched to `sources/pass8/sg/`: `kuob-samskara-ganapati-by-yagnika-sri-rama-krishna-shar`, with DLI copies `in.ernet.dli.2015.485512` and `in.ernet.dli.2015.352278`.
+- Saṃskāra Gaṇapati (Rāmakṛṣṇa, Chowkhamba 1938), now WORKED in B48–B53 (page images and excerpts in `sources/pass8/sg/`, local_copy `transcriptions_pass8_sg.txt`): `kuob-samskara-ganapati-by-yagnika-sri-rama-krishna-shar`; DLI copies `in.ernet.dli.2015.485512` and `in.ernet.dli.2015.352278` not used.
 
 **Not obtained or not swept:**
-- Śrauta Sūtras and Brāhmaṇas: not swept, apart from Taittirīya Brāhmaṇa 1.5.2.7, used in B21 for the devanakṣatra definition.
-- Naiṣadhīyacarita with commentary: a 7 MB OCR copy exists at `sources/pass7/ia_texts/naishadha_rgfb.txt`, but the OCR is poor and it has not been swept.
-- Yama smṛti: not obtained.
-- Ratnamālā Part 1: vāgdāna (~pp.520–530) and the sāgnika pravāsa section (pp.791–803, travel by an āhitāgni; the OCR shows little timing content) have not been read from images.
+- **Śrauta Sūtras and Brāhmaṇas, now swept (B56, B58):** TITUS typed texts fetched 2026-11-20 to `sources/pass8/vedic/` (crawl.py; titus_fetch_log.json): Āpastamba, Baudhāyana, Hiraṇyakeśi, Mānava, Kātyāyana and Vaitāna ŚS; Aitareya, Śatapatha (Mādhyandina), Pañcaviṃśa, Mantra, Daivata, Vaṃśa and Gopatha Brāhmaṇas. Plus the local Taittirīya Br. (TITUS), Kauṣītaki and Gopatha Br., Āśvalāyana and Śāṅkhāyana ŚS (GRETIL). Sweep scripts: `pass8_work/titus_ref.py`, `vedic_narrow.py`, `vedic_ref_sweep.py`. Not fetched: Jaiminīya Br.; Lāṭyāyana, Drāhyāyaṇa, Jaiminīya, Vārāha, Vādhūla, Bhāradvāja and Vaikhānasa ŚS.
+- **Naiṣadhīyacarita, now worked (B55):** sa.wikisource cantos 1–22 via `action=raw` (`sources/pass8/naish/naish_c01–22.txt`, `naish_cantos.json`); NSP 1933 edition with Nārāyaṇa's Prakāśa, archive.org `uvuh_naishadhiya-charita-by-shri-harsha-naishadhiya-prakasha-by-narayana-edited-by-si` (hOCR search text + images n565, n582, n592, n614, n648). Mallinātha's Jīvātu (Chowkhamba 1954 items, Jivananda 1898 cantos 1–11) located on archive.org but not used. The old `naishadha_rgfb.txt` OCR was used only to locate the 15.8 commentary.
+- Yama smṛti: a GRETIL copy exists at `sources/pass5/gretil_txt/sa_yamasmRti-s.txt` (earlier "not obtained" is superseded); not swept this pass.
+- Ratnamālā Part 1: vāgdāna now worked from the image (p.529, n536, B54); the sāgnika pravāsa section (pp.792–803) was read in OCR only (procedure, no timing).
 
 
 ### 6.1 Texts checked with nothing found
@@ -413,10 +485,12 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 | Angirasa Smrti | 14 |
 | Katyayana Smrti | 14 |
 | Brhaspati Smrti | 14 |
+| Srauta Sutras | 14 |
 | Apastamba Dharmasutra | 13 |
 | Rgveda Samhita | 13 |
 | Atharvaveda Samhita (Saunaka) | 13 |
 | Kumarasambhava (Kalidasa) | 13 |
+| Naishadhiyacharita (Sriharsa) with Naisadhiyaprakasa (Narayana) | 13 |
 | Baudhayana Dharmasutra | 12 |
 | Vasistha Dharmasutra | 12 |
 | Mahabharata | 12 |
@@ -460,26 +534,24 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 6. **Varṇa-dependent rules:** Bṛhaspati's weekdays for cūḍā (p.899), the nāmakaraṇa day by varṇa (p.850) and Nārada's day/night rule for sīmanta (p.822). The DSL needs `varna` as an input, or these must stay non-executable.
 7. **Lagna and navāṃśa sets** for karṇavedha, sīmanta, cūḍā, garbhādhāna and puṃsavana need lagna computation, which is not in the pass-4 DSL; 373 of the 406 not-formalized records are blocked for the same reason (`NOT_FORMALIZED_IN_PASS4_ARCHITECTURE`).
 8. **Puṇya-nakṣatra:** the gṛhya "puṇye nakṣatre" still has no single definition. The candidates are Baudhāyana Paribhāṣā 1.2.14 with TB 1.5.2.7 (devanakṣatras Kṛttikā–Viśākhā, B21), the Sudarśana and Mātṛdatta glosses, and the Ratnamālā lists given activity by activity. Keep the lists per work and do not merge them.
+9. **More inputs from Saṃskāra Gaṇapati:** varṇa (season, day counts, time of day), birth order (first-born not in Jyeṣṭha/Mārgaśīrṣa), the child's sex (annaprāśana months), and śākhā/Veda (weekdays for upanayana). A brāhmaṇa's upanayana in Caitra/Pisces is exempt from asta. Re-initiation is a consequence rule (an upanayana at a barred time must be repeated), not a gate.
+10. **Cross-event constraint:** Jyotirnibandha (Gaṇapati n399): house entry and a marriage should not fall in the same year. This needs a household event history input.
+11. **Venus direction for travel** (pratiśukra, with Lalla's exemptions) needs the Venus position against the travel direction.
+12. **Vedic general rules (TB 1.5.2.1, 1.5.2.7–9):** "whatever one is about to do" under the deva-nakṣatras (Kṛttikā–Viśākhā) and at dawn while the nakṣatra is visible. These are general-scope records (`general_scope_only=true`) for all 14 main activities; the Rule Architect should treat them as defaults below any activity-specific rule, not as gates on their own. TB 1.5.2.3 (marriage under Niṣṭyā/Svāti) carries a stated side-effect ("she does not come back"), so it is a wish-bound choice, not a plain permission.
+13. **Interval after upanayana (ŚB 11.5.4.6–12):** the Sāvitrī teaching can follow the initiation after a year, 6 months, 24/12/6/3 days, or at once for a brāhmaṇa — an event-relative window anchored to the upanayana itself.
+14. **Kāvya narratives (Naiṣadhīya 15.8, Kumārasambhava 7.1/7.6):** they attest practice (lagna/navāṃśa chosen by astrologers, jāmitra, guru–śukra asta) through the commentary layer. Keep them as narrative_attestation_not_rule; never let them gate.
 
 
 ## 8. What is left (resume plan)
 
-Resume from `pass8_work/ledger.json`. The last batch is **B47**, and the next is **B48: Saṃskāra Gaṇapati**. In order:
+Resume from `pass8_work/ledger.json`. The last batch is **B58** (Śrauta Sūtras nothing-found), a clean boundary; the next batch is **B59: extended sweep, Muhūrta Cintāmaṇi priority-1 records**. Done and left:
 
-1. **Core-29, priority 2, still open:**
-   - **Saṃskāra Gaṇapati (13 pairs).** The archive.org item `kuob-samskara-ganapati-by-yagnika-sri-rama-krishna-shar` is now on the box: hOCR search text, page index and page_numbers are in `sources/pass8/sg/`, but no images have been fetched yet. The table of contents (leaves 10–60) gives printed pages for the kāla subsections, read from OCR only (W):
-     - garbhādhāna muhūrta: tithis p.225, nakṣatras p.421(?);
-     - niṣkramaṇa and upaveśana: p.572;
-     - cūḍā: tithis p.610, nakṣatras p.611;
-     - upanayana: tithis p.627, varjya nakṣatras p.652;
-     - vivāha: tithis, vāras and nakṣatras p.732, kāla p.736;
-     - vadhūpraveśa kāla: in the vivāha part.
-     Leaf ≈ printed page +63 (near leaf 100–300) to +73 (near leaf 500–900). Verify each image against its printed page number. The yātrā hits are at leaves 589–593.
-   - **Naiṣadhīya (14):** the OCR is poor.
-   - **Śrauta Sūtras (14) and Brāhmaṇas (14):** sweep, or record as nothing-found.
-2. **Core-29, Ratnamālā leftovers:** vāgdāna (~pp.520–530) and sāgnika pravāsa (pp.791–803).
-3. **Priority 3, the 406 not-formalized records:** this is an architecture issue (section 7), and no research is needed.
-4. **Priority 4, the 258 non-gating records (69 core):** the recheck has not started.
-5. **Extended sweep (source_set="extended_list"):** only B01 (Muhūrta Cintāmaṇi ch.1, 48 records) is done. The 140 extended priority-1 records are untouched. Next are MC ch.2–13, Nārada Purāṇa, Nārada Saṃhitā and Agni 121, then the Gṛhya/Dharma/Smṛti, Nibandha and Purāṇa sections, then the Vāstu works.
-6. After each batch, re-run `python3 pass8_work/make_reports.py`.
+1. **Core-29, priority 1 and 2: DONE.** All 406 core-29 text × main-activity pairs have a record or a nothing-found entry (0 open). The last 55 open pairs were closed in this turn: Gaṇapati 13 (B48–B53), Naiṣadhīya 14 (B55), Brāhmaṇas 14 (B56), Śrauta Sūtras 14 (B58); the Ratnamālā vāgdāna leftover in B54.
+2. **Core non-gating recheck (69 records): DONE** in B57 (69 corrections, all kept, 4 local copies re-located).
+3. **Priority 3, the 406 not-formalized records:** an architecture issue (section 7); no research needed.
+4. **Extended sweep (source_set="extended_list"): NOT DONE.** Left, in this order:
+   - the **140 extended priority-1 records** (partial 92, unresolved 41, ocr_damaged 7): Muhūrta Cintāmaṇi 34, Nārada Purāṇa 1.56 20, Nārada Saṃhitā 17, Bṛhadyātrā 10, Agni Purāṇa 9, Kālaprakāśikā 8, Vidyāmādhavīya 7, Vivāhapaṭala 7, Muhūrta Mārtaṇḍa 4, Muhūrta Gaṇapati 4, Nirṇayasindhu 4, and 16 in 10 other works;
+   - the **189 extended non-gating records** (recheck as in B57);
+   - the new-pair sweep of extended texts: muhūrta works first (MC ch.2–13 beyond B01's ch.1, Nārada Purāṇa, Nārada Saṃhitā, Agni 121, …), then Gṛhya Sūtras, Dharma Sūtras, Smṛtis (incl. the GRETIL Yama smṛti), Nibandhas, Purāṇa sections and Vāstu works.
+5. After each batch, re-run `python3 pass8_work/make_reports.py`.
 

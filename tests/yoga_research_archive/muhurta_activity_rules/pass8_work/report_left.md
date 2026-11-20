@@ -1,18 +1,10 @@
-Resume from `pass8_work/ledger.json`. The last batch is **B47**, and the next is **B48: Saṃskāra Gaṇapati**. In order:
+Resume from `pass8_work/ledger.json`. The last batch is **B58** (Śrauta Sūtras nothing-found), a clean boundary; the next batch is **B59: extended sweep, Muhūrta Cintāmaṇi priority-1 records**. Done and left:
 
-1. **Core-29, priority 2, still open:**
-   - **Saṃskāra Gaṇapati (13 pairs).** The archive.org item `kuob-samskara-ganapati-by-yagnika-sri-rama-krishna-shar` is now on the box: hOCR search text, page index and page_numbers are in `sources/pass8/sg/`, but no images have been fetched yet. The table of contents (leaves 10–60) gives printed pages for the kāla subsections, read from OCR only (W):
-     - garbhādhāna muhūrta: tithis p.225, nakṣatras p.421(?);
-     - niṣkramaṇa and upaveśana: p.572;
-     - cūḍā: tithis p.610, nakṣatras p.611;
-     - upanayana: tithis p.627, varjya nakṣatras p.652;
-     - vivāha: tithis, vāras and nakṣatras p.732, kāla p.736;
-     - vadhūpraveśa kāla: in the vivāha part.
-     Leaf ≈ printed page +63 (near leaf 100–300) to +73 (near leaf 500–900). Verify each image against its printed page number. The yātrā hits are at leaves 589–593.
-   - **Naiṣadhīya (14):** the OCR is poor.
-   - **Śrauta Sūtras (14) and Brāhmaṇas (14):** sweep, or record as nothing-found.
-2. **Core-29, Ratnamālā leftovers:** vāgdāna (~pp.520–530) and sāgnika pravāsa (pp.791–803).
-3. **Priority 3, the 406 not-formalized records:** this is an architecture issue (section 7), and no research is needed.
-4. **Priority 4, the 258 non-gating records (69 core):** the recheck has not started.
-5. **Extended sweep (source_set="extended_list"):** only B01 (Muhūrta Cintāmaṇi ch.1, 48 records) is done. The 140 extended priority-1 records are untouched. Next are MC ch.2–13, Nārada Purāṇa, Nārada Saṃhitā and Agni 121, then the Gṛhya/Dharma/Smṛti, Nibandha and Purāṇa sections, then the Vāstu works.
-6. After each batch, re-run `python3 pass8_work/make_reports.py`.
+1. **Core-29, priority 1 and 2: DONE.** All 406 core-29 text × main-activity pairs have a record or a nothing-found entry (0 open). The last 55 open pairs were closed in this turn: Gaṇapati 13 (B48–B53), Naiṣadhīya 14 (B55), Brāhmaṇas 14 (B56), Śrauta Sūtras 14 (B58); the Ratnamālā vāgdāna leftover in B54.
+2. **Core non-gating recheck (69 records): DONE** in B57 (69 corrections, all kept, 4 local copies re-located).
+3. **Priority 3, the 406 not-formalized records:** an architecture issue (section 7); no research needed.
+4. **Extended sweep (source_set="extended_list"): NOT DONE.** Left, in this order:
+   - the **140 extended priority-1 records** (partial 92, unresolved 41, ocr_damaged 7): Muhūrta Cintāmaṇi 34, Nārada Purāṇa 1.56 20, Nārada Saṃhitā 17, Bṛhadyātrā 10, Agni Purāṇa 9, Kālaprakāśikā 8, Vidyāmādhavīya 7, Vivāhapaṭala 7, Muhūrta Mārtaṇḍa 4, Muhūrta Gaṇapati 4, Nirṇayasindhu 4, and 16 in 10 other works;
+   - the **189 extended non-gating records** (recheck as in B57);
+   - the new-pair sweep of extended texts: muhūrta works first (MC ch.2–13 beyond B01's ch.1, Nārada Purāṇa, Nārada Saṃhitā, Agni 121, …), then Gṛhya Sūtras, Dharma Sūtras, Smṛtis (incl. the GRETIL Yama smṛti), Nibandhas, Purāṇa sections and Vāstu works.
+5. After each batch, re-run `python3 pass8_work/make_reports.py`.

@@ -1,0 +1,21 @@
+import add8
+from sg import r,m,D,C,G
+V='vidyarambha';VS='Akṣarārambha';U='upanayana';US='Upanayana-kāla (2.2)'
+recs=[
+ r(V,'age','अक्षरस्वीकृतिः प्रोक्ता प्राप्ते पञ्चमहायने । उत्तरायणगे सूर्ये कुम्भमासं विवर्जयेत्',703,'626','Nṛsiṃha',D,VS,'SG p.626 (Nṛsiṃha): beginning letters when the child reaches the 5th year, in uttarāyaṇa, avoiding the Sun in Aquarius.','require'),
+ r(V,'ayana','अक्षरस्वीकृतिः प्रोक्ता प्राप्ते पञ्चमहायने । उत्तरायणगे सूर्ये कुम्भमासं विवर्जयेत्',703,'626','Nṛsiṃha',D,VS,'SG p.626: uttarāyaṇa, not the Kumbha month.','require'),
+ r(V,'nakshatra','हस्तादित्यमरुन्मित्ररौद्रपौष्णाश्विचित्रभम् । श्रवणं च प्रशस्तं स्यादक्षरग्रहणे शिशोः',703,'626','(cited verse)',D,VS,'SG p.626: Hasta, Punarvasu, Svāti, Anurādhā, Ārdrā, Revatī, Aśvinī, Citrā and Śravaṇa.','prefer'),
+ r(V,'paksha','पूर्वपक्षः शुभः प्रोक्तः कृष्णे चान्त्यत्रिकं विना',704,'627','Muhūrtasaṃgraha',D,VS,'SG p.627 (Muhūrtasaṃgraha): bright fortnight good; in the dark fortnight not the last three days.','prefer'),
+ r(V,'tithi','षष्ठीं प्रतिपदं चैव वर्जयित्वा तथाष्टमीम् । रिक्तां पञ्चदशीं चैव सौरिभौमदिनं तथा',704,'627','Mārkaṇḍeya',D,VS,'SG p.627 (Mārkaṇḍeya): avoid the 6th, 1st, 8th, riktā and 15th tithis and Saturday and Tuesday.','avoid'),
+ r(V,'vara','वारे दिनेशभृगुपुत्रबृहस्पतीनां विद्वानसौ भवति योऽतिविमूढबुद्धिः',704,'627','Mārkaṇḍeya',D,VS,'SG p.627 (Mārkaṇḍeya): Sunday, Friday and Thursday make even a dull child learned; Monday and Wednesday give obstacles; Tuesday and Saturday ruin.','prefer'),
+ r(U,'ayana','उत्तरायणगे सूर्ये कर्त्तव्यं ह्युपनायनम्',721,'644','Nṛsiṃha',D,US,'SG p.644 (Nṛsiṃha): upanayana when the Sun is in uttarāyaṇa.','require'),
+ r(U,'ayana','विप्रस्य क्षत्रियस्यापि मौञ्जी स्यादुत्तरायणे । दक्षिणे तु विशां कुर्यान्नानध्याये न सङ्क्रमे',721,'644','Bṛhaspati and Vasiṣṭha',D,US,'SG p.644: uttarāyaṇa for brāhmaṇa and kṣatriya, dakṣiṇāyana for vaiśyas; never on an anadhyāya day or at a saṅkrānti. Varṇa input needed.','require'),
+ r(U,'season','विप्रं वसन्ते क्षितिपं निदाघे वैश्यं घनान्ते व्रतिनं विदध्यात्',721,'644','Garga',D,US,'SG p.644 (Garga): brāhmaṇa in spring, kṣatriya in summer, vaiśya at the end of the rains (śarad), consistent with śruti "vasante brāhmaṇam…".','require'),
+ r(U,'other_doshas','विनर्तुना वसन्तेन कृष्णपक्षे गलग्रहे । अनध्याये चोपनीतः पुनः संस्कारमर्हति',721,'644','Bṛhaspati',D,US,'SG p.644 (Bṛhaspati): a brāhmaṇa initiated outside spring, in the dark fortnight, on a galagraha or an anadhyāya day must be re-initiated.','avoid'),
+ r(U,'masa','माघादिमासषट्के तु मेखलाबन्धनं मतम्',721,'644','Vṛddhagārgya',D,US,'SG p.644–645 (Vṛddhagārgya): upanayana in the six months from Māgha; Maitrāyaṇīya Gṛhya: for all varṇas. For a brāhmaṇa Caitra is best (overrides other defects, author).','require'),
+ r(U,'exemption','गुरौ भृगौ नष्टगते च चैत्रे कार्यं न माङ्गल्यमनर्थकारि । मीनस्थितेऽर्के खलु चैत्रमासे शुभप्रदो ब्राह्मणमौञ्जिबन्धः',722,'645','Bṛhaspati',D,US,'SG p.645 (Bṛhaspati): even with Jupiter or Venus combust (when other auspicious acts are harmful), a brāhmaṇa\'s upanayana in Caitra with the Sun in Pisces is auspicious. Also when Jupiter\'s strength is lacking. Source-scoped EXEMPTION from guru-śukra asta.','exempt'),
+ r(U,'exemption','जीवभार्गवयोरस्ते सिंहस्थे देवतागुरौ । मेखलाबन्धनं शस्तं चैत्रे मीनगते रवौ',722,'645','Vīramitrodaya',D,US,'SG p.645 (Vīramitrodaya): even with Jupiter/Venus set or Jupiter in Leo, upanayana is commended in Caitra with the Sun in Pisces. EXEMPTION.','exempt'),
+ r(U,'vara','बह्वृचानां गुरोर्वारे यजुर्वेदजुषां बुधे । सामगानां धरासूनोरथर्ववेदुषां रवेः',728,'651','Bṛhaspati (Pārijāta)',D,US,'SG p.651 (Bṛhaspati in Pārijāta): Ṛgvedins on Thursday, Yajurvedins on Wednesday, Sāmavedins on Tuesday, Atharvavedins on Sunday. Śākhā input needed. CONFLICT with Nārada on the same page (Jupiter, Venus, Mars, Mercury as lords of the four Vedas) and with Varāha (Jupiter, Venus, Mars, Sun).','prefer'),
+ r(U,'nakshatra','त्रिषूत्तरेषु रोहिण्यां हस्ते मैत्रे च वासवे । त्वाष्ट्रे सौम्यपुनर्वस्वोः प्रशस्तं ह्युपनायनम्',728,'651','Bṛhaspati',D,US,'SG p.651 (Bṛhaspati): the three Uttarās, Rohiṇī, Hasta, Anurādhā, Dhaniṣṭhā, Citrā, Mṛgaśiras and Punarvasu. Nārada adds Hasta–Citrā–Svāti, Revatī, Puṣya, Śravaṇa triad, Aśvinī.','require'),
+]
+add8.add('B52_ganapati_aksharambha_upanayana',m,recs)
