@@ -1,0 +1,1956 @@
+[
+{
+"id": "SAGAI_VAGDANA-004",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "वस्त्रालङ्कारादिसमेतैः फलपुष्पैः"
+},
+{
+"id": "SAGAI_VAGDANA-005",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "धरणिदेवोऽथवा कन्यकासोदरः"
+},
+{
+"id": "SAGAI_VAGDANA-019",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "kārayetkanyakāgehe varaḥ praṇavapūrvakam"
+},
+{
+"id": "SAGAI_VAGDANA-020",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "bhūṣaṇaiḥ puṣpatāṃbūlaphalairgandhākṣatādibhiḥ"
+},
+{
+"id": "VIVAH-009",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "apavada",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"तिथ",
+"लग्न"
+],
+"q": "नास्यामृक्षं न तिथिकरणं नैव लग्नस्य चिन्ता"
+},
+{
+"id": "VIVAH-022",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+},
+{
+"id": "VIVAH-085",
+"work": "Vivahapatala (Varahamihira)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/sa_varAhamihira-vivAhapaTala.txt",
+"ok": true,
+"hits": [],
+"q": "puṣye divase 'thavā kṣaṇe vaivāhyeṣu ca bheṣu kārayet"
+},
+{
+"id": "VIVAH-109",
+"work": "Baudhayana Grhyasesasutra",
+"role": "NON_GATING:REMEDY_NOT_PERMISSION",
+"factor": "eclipses",
+"lc": "sources/pass5/titus/baudhayana_gs.txt",
+"ok": true,
+"hits": [],
+"q": "grahoparāge grahotpāte vā"
+},
+{
+"id": "VIVAH-110",
+"work": "Baudhayana Grhyasesasutra",
+"role": "NON_GATING:REMEDY_NOT_PERMISSION",
+"factor": "apavada",
+"lc": "sources/pass5/titus/baudhayana_gs.txt",
+"ok": true,
+"hits": [
+"pakṣ"
+],
+"q": "vivāhaṃ kurvantyaparapakṣe 'śubhe dine vā"
+},
+{
+"id": "VIVAH-146",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "putrodvāhātparaṃ putrīvivāho na ṛtutraye"
+},
+{
+"id": "VIVAH-147",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "vivāhaścaikajanyānāṃ ṣaṇmāsābhyantare yadi"
+},
+{
+"id": "VIVAH-148",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "devīndrāṇi namastubhyāṃ"
+},
+{
+"id": "VIVAH-172",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"ok": true,
+"hits": [],
+"q": "vaivāhike bhe kartavyā tathaiva ca caturthikā"
+},
+{
+"id": "VIVAH-173",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"ok": true,
+"hits": [],
+"q": "vaivāhike 'hni(1) kurvīta kumbhakāramṛdā śucīṃ"
+},
+{
+"id": "VIVAH-180",
+"work": "Valmiki Ramayana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass5/gretil_txt/sa_rAmAyaNa.txt",
+"ok": true,
+"hits": [],
+"q": "phalgunyām uttare rājaṃs tasmin vaivāhikaṃ kuru"
+},
+{
+"id": "VIVAH-181",
+"work": "Valmiki Ramayana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass5/gretil_txt/sa_rAmAyaNa.txt",
+"ok": true,
+"hits": [],
+"q": "vaivāhikaṃ praśaṃsanti bhago yatra prajāpatiḥ"
+},
+{
+"id": "VIVAH-185",
+"work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+"role": "NON_GATING:DEFINITION",
+"factor": "chandra_bala",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "विवाहे सर्वमांगल्ये यात्रादौ ग्रहगोचरे । जन्मराशेः प्रधानत्वं"
+},
+{
+"id": "VIVAH-188",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:SCOPE_NOTE",
+"factor": "scope",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्"
+},
+{
+"id": "SIMANTONNAYANA-022",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+},
+{
+"id": "SIMANTONNAYANA-090",
+"work": "Kauthuma Grhyasutra",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_kauthumagRhyasUtra.txt",
+"ok": true,
+"hits": [],
+"q": "tato brāhmaṇabhojanaṃ tato brāhmaṇabhojanam"
+},
+{
+"id": "SIMANTONNAYANA-096",
+"work": "Paraskara Grhyasutra (with Parisista)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass5/titus/paraskara_gs.txt",
+"ok": true,
+"hits": [],
+"q": "prajāpaterhutvā"
+},
+{
+"id": "SIMANTONNAYANA-097",
+"work": "Paraskara Grhyasutra (with Parisista)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": "sources/pass5/titus/paraskara_gs.txt",
+"ok": true,
+"hits": [],
+"q": "paścādagnerbʰadrapīṭʰa upaviṣṭāyā"
+},
+{
+"id": "SIMANTONNAYANA-112",
+"work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "कुर्यान्नान्दीमुखादिकम्"
+},
+{
+"id": "GARBHADHANA-006",
+"work": "BrhadaranyakaUpanisad",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass2/brhadaranyaka.txt",
+"ok": true,
+"hits": [
+"rātr"
+],
+"q": "trirātrānta āplutya"
+},
+{
+"id": "JATAKARMA-006",
+"work": "Manusmrti",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass2/manu.txt",
+"ok": true,
+"hits": [],
+"q": "prāṅ nābhivardhanāt"
+},
+{
+"id": "JATAKARMA-007",
+"work": "BrhadaranyakaUpanisad",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass2/brhadaranyaka.txt",
+"ok": true,
+"hits": [],
+"q": "jāte 'gnim"
+},
+{
+"id": "JATAKARMA-008",
+"work": "BrhadaranyakaUpanisad",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass2/brhadaranyaka.txt",
+"ok": true,
+"hits": [],
+"q": "dakṣiṇaṃ karṇam abhinidhāya vāg vāg iti triḥ"
+},
+{
+"id": "JATAKARMA-013",
+"work": "Vishnu Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "श्राद्धं चाभ्युदयात्मकम्"
+},
+{
+"id": "JATAKARMA-015",
+"work": "Narada Samhita (Jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "पितृपूजनपूर्वकम्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-002",
+"work": "Brahmavaivartapurana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "event_relative_day",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "चैकविंशतिवासरे"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-003",
+"work": "Brahmavaivartapurana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tithi",
+"lc": null,
+"ok": false,
+"hits": [
+"मास"
+],
+"q": "प्रतिमासेषु शुक्लषष्ठ्यां"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-008",
+"work": "Brahmavaivartapurana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_location",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "सूतिकागारे"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-009",
+"work": "Brahmavaivartapurana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass2/brahmavaivarta_2_43.txt",
+"ok": true,
+"hits": [],
+"q": "शालग्रामे घटे वाऽथ वटमूले"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-011",
+"work": "Brahmavaivartapurana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass2/brahmavaivarta_2_43.txt",
+"ok": true,
+"hits": [],
+"q": "देवसेनाभिधा च सा"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-016",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "गीतैर्जागरणादिभिः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-019",
+"work": "Baudhayaniya Brahmakarmasamuccaya",
+"role": "NON_GATING:SCOPE_NOTE",
+"factor": "scope",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-023",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "तदङ्गतया निर्विघ्नार्थं गणपतिपूजनं कलशस्थापनं च करिष्ये"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-024",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [
+"वार"
+],
+"q": "गृहद्वारमागत्य गणपतिं पूजयेत्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-025",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [
+"वार"
+],
+"q": "ततो द्वारदक्षिणप्रदेशे क्षेत्रपालं पूजयेत्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-026",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [
+"वार"
+],
+"q": "ततो वामद्वारप्रदेशे दुर्गां पूजयेत्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-027",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [
+"वार"
+],
+"q": "ततो द्वारे नन्दिन्यादिसप्तमातृपूजनम्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-028",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "ततो गृहमध्ये प्रविश्य षष्ठीं देवीं पूजयेत्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-029",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "नवसूतिकागृहं भूषितं कार्यम्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-030",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:SCOPE_NOTE",
+"factor": "regional",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "एतेषां पूजनादि कश्चिद्देशाचारः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-031",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "षष्ठीदेव्याः जीवन्तिकायाश्च"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-033",
+"work": "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [
+"रात्र"
+],
+"q": "अस्यां रात्रौ कृतषष्ठीपूजनसाङ्गतासिद्ध्यर्थं"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-035",
+"work": "Vishnu Purana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "event_relative_day",
+"lc": "sources/pass5/gretil_txt/sa_viSNupurANa.txt",
+"ok": true,
+"hits": [],
+"q": "ṣaṣṭhehni jātamātraṃ tu pradyumnaṃ sūtikāgṛhāt"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-036",
+"work": "Markandeya Purana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_location",
+"lc": "sources/pass5/gretil_txt/sa_mArkaNDeyapurANa1-93.txt",
+"ok": true,
+"hits": [],
+"q": "tasmāt saṃrakṣaṇaṃ kāryaṃ yatnataḥ sūtikāgṛhe"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-037",
+"work": "Markandeya Purana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_mArkaNDeyapurANa1-93.txt",
+"ok": true,
+"hits": [],
+"q": "agnyambuśūnye ca tathā vidhūpe sūtikāgṛhe"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-038",
+"work": "Samskara Ganapati (Ramakrishna Pandit)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "सूतिकावासनिलया जन्मदा नाम देवताः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-042",
+"work": "Samskara Ganapati (Ramakrishna Pandit)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "अर्चयेदष्टदिक्पालान्"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-043",
+"work": "Samskara Ganapati (Ramakrishna Pandit)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "कृत्वा जागरणं दीपैः सूक्तैश्च शान्तिपाठकैः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-045",
+"work": "Samskara Ganapati (Ramakrishna Pandit)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "पुरुषाः शस्त्रहस्ताश्च नृत्यगीतैश्च योषितः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-048",
+"work": "Samskara Ganapati (Ramakrishna Pandit)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "सायाह्ने पूज्य विघ्नेशमपूपैश्च पृथग्विधैः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-051",
+"work": "Samskara Kaustubha (Anantadeva)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "स्कंदस्वराकादीनांजन्मदानांजीवंतिकायाश्चपूजनंकरिष्ये"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-052",
+"work": "Samskara Kaustubha (Anantadeva)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [
+"मास"
+],
+"q": "ततःकुड्यादिलिखितप्रतिमासुतंदुलपुंजेषुवाजन्मदाः"
+},
+{
+"id": "CHHATHI_SHASHTHI_PUJA-053",
+"work": "Samskara Kaustubha (Anantadeva)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "कुमारस्यपित्रादिराचमनादिदेशकालसंकीर्तनांते"
+},
+{
+"id": "NAMKARANA-015",
+"work": "BrhadaranyakaUpanisad",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "tad asyaitad guhyam eva nāma bhavati"
+},
+{
+"id": "ANNAPRASHANA-019",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं"
+},
+{
+"id": "ANNAPRASHANA-008-P3C01",
+"work": "Nirnayasindhu",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं"
+},
+{
+"id": "ANNAPRASHANA-008-P3C02",
+"work": "Nirnayasindhu",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं"
+},
+{
+"id": "MUNDAN_CHUDAKARANA-020",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं"
+},
+{
+"id": "VIDYARAMBHA-001-P3C03",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"तिथ",
+"वार"
+],
+"q": "गणेशविष्णुवाग्रमाः प्रपूज्य पञ्चमाब्दके तिथौ शिवार्कदिग्द्विषट्शरत्रिके रवावुदक् लघुश्रवोऽनिलान्त्यभादितीशतक्षमित्रभे चरोनसत्तनौ शिशोर्लिपिग्रहः सतां दिने ३७"
+},
+{
+"id": "UPANAYANA-024",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं"
+},
+{
+"id": "SAMAVARTANA-006",
+"work": "Narada Samhita (Jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "GRIHA_PRAVESH_NEW-003-P3C01",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-003-P3C02",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-004-P3C01",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tithi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"तिथ"
+],
+"q": "पूर्णे तिथौ प्राग्वदने गृहे शुभो"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-004-P3C02",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tithi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "नन्दादिके याम्यजलोत्तरानने"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-004-P3C03",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tithi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "नन्दादिके याम्यजलोत्तरानने"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-004-P3C04",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tithi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "नन्दादिके याम्यजलोत्तरानने"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-013",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "कृत्वा प्राग्वास्तुपूजनम्"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-027",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "अनाच्छन्नं नवं गृहम्"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-028",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "कपाटरहितं"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-029",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "वास्तुपूजनवर्जितम्"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-030",
+"work": "Narada Samhita (Jyotisha)",
+"role": "SUBTYPE_UNBOUND_EVIDENCE",
+"factor": "nakshatra",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "GRIHA_PRAVESH_NEW-031",
+"work": "Narada Samhita (Jyotisha)",
+"role": "SUBTYPE_UNBOUND_EVIDENCE",
+"factor": "nakshatra",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "GRIHA_PRAVESH_NEW-032",
+"work": "Narada Samhita (Jyotisha)",
+"role": "SUBTYPE_UNBOUND_EVIDENCE",
+"factor": "nakshatra",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "GRIHA_PRAVESH_NEW-046",
+"work": "Paraskara Grhyasutra (with Parisista)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/titus/paraskara_gs.txt",
+"ok": true,
+"hits": [],
+"q": "niṣṭhitāṃ prapadyate"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-060",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "kṛtvārkaṃ vāmato vidvānbhṛṅgāraṃ cāgrato viśet"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-061",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "akṛtvā vāstupūjāṃ yaḥ praviśennavamandiram"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-062",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "akapāṭamanācchannamadattabalibhojanam"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-068",
+"work": "Agni Purana",
+"role": "NON_GATING:NOTE_NEGATIVE_FINDING",
+"factor": "panchaka",
+"lc": "sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"ok": true,
+"hits": [],
+"q": "saṅgrahe tṛṇakāṣṭhānāṃ kṛte śravaṇapañcake"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-072",
+"work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "देशे ग्रामे गृहे युद्धे सेवायां व्यवहारके । नामराशेः प्रधानत्वं"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-079",
+"work": "Shighrabodha (with Hindi commentary)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "शुभे चन्द्रे"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-081",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "दद्याद्दीपं पूर्वदिने वास्तुपूजां ततश्चरेत"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-083",
+"work": "Kausika-paddhati (Kesava) on Kausika Sutra",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt",
+"ok": true,
+"hits": [
+"ayan"
+],
+"q": "ityṛcodakumbhasahitāṃ patnīmabhimantrya bāhyato gṛhaṃ praveśayanti"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-084",
+"work": "Kausika-paddhati (Kesava) on Kausika Sutra",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt",
+"ok": true,
+"hits": [],
+"q": "śrāddhaṃ ca kecit paścāt kurvanti kecit pūrvaṃ kurvanti"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-090",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "अपूर्वोनामनूतनगृहेप्रथमःप्रवेश"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-092",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-097",
+"work": "Vidyamadhaviya (Vidyamadhava)",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "नवगृहस्य प्रवेशे स्थिराख्या मृद्वाख्याश्चाष्टौ ताराश्शस्ताः"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-100",
+"work": "Vidyamadhaviya (Vidyamadhava)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "time_of_day",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [
+"दिवा",
+"रात्र"
+],
+"q": "रात्रौ चन्द्रबले कुर्याद्दिवा सूर्यबले सति"
+},
+{
+"id": "GRIHA_PRAVESH_NEW-101",
+"work": "Vidyamadhaviya (Vidyamadhava)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "yoga",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [
+"तिथ",
+"वार"
+],
+"q": "वरा अमृतसिद्धाख्याः तिथिवारर्क्षयोगाश्च प्रवेशे अतिशुभाः"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-007",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "सपूर्वस्तु प्रवासांते"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-012",
+"work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "देशे ग्रामे गृहे युद्धे सेवायां व्यवहारके । नामराशेः प्रधानत्वं"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-023",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "yoga",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "शुभकर्मणि ये वर्ज्यास्ते वर्ज्यास्मिन प्रवेशने"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-024",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "त्रिकोणकेन्द्रगैः सौम्यैः स्थिरे व्द्यंगे खलग्रहैः"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-025",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "जन्मभादृशमं कर्मसांघातर्क्ष तु षोडशम"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-026",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "अष्टमस्थे निशानाथे यदि योगशतैरपि"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-027",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_direction",
+"lc": "sources/pass5/vishvakarma_sanskrit_41_60.txt",
+"ok": true,
+"hits": [],
+"q": "पूर्वादिशादि मुखं गेहाद्विशेद्वामो भवेद्यत"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-029",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "other_doshas",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "कुलीरकन्यकाकुंभे दिनेशे न विशेद्गृहम"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-031",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "sequence",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "वास्त्वर्चनं भूतबलिं च कारयेत्"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-032",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"लग्न"
+],
+"q": "त्रिकोणकेन्द्रायधनत्रिगैः शुभैर्लग्ने त्रिषष्ठायगतैश्च पापकैः"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-036",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-037",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "अग्रेऽम्बुपूर्णं कलशं द्विजांश्च कृत्वा विशेद्वेश्म भकूटशुद्धम्"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-038",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_direction",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "वामो रविमृत्युसुतार्थलाभतोऽ"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-040",
+"work": "Brhat Samhita (Varahamihira)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass5/gretil_txt/sa_varAhamihira-bRhatsaMhitA.txt",
+"ok": true,
+"hits": [],
+"q": "śuddhair dvādaśa^kendra^naidhanagṛhaiḥ pāpais triṣaṣṭhāyagair"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-042",
+"work": "Kausika-paddhati (Kesava) on Kausika Sutra",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt",
+"ok": true,
+"hits": [],
+"q": "atha kravyādopahatagṛhe kṣetre vānyatra goṣṭhe vā yatra kvacit tatra śāntirucyate"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-047",
+"work": "Jyotirnibandha",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "द्वन्द्वाह्वयं चाग्निभयादिजातं"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-054",
+"work": "Jyotirnibandha",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "guru_shukra_asta",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "शुभः प्रवेशो देवेज्यशुक्रयोर्दृश्यमानयोः"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-056",
+"work": "Jyotirnibandha",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_direction",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [
+"वार"
+],
+"q": "यद्दिङ्मुखं गृहद्वारं तद्द्वारर्क्षे गृहं विशेत्"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-057",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_GATING:SCOPE_NOTE",
+"factor": "apavada",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "नवप्रवेशेऽप्यथ कालशुद्धिर्न द्वंद्वसौपूर्वकयोः कदाचित्"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-064",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "द्व्यात्मकोनाम अग्न्यादिनानष्टगृहे पुनर्यःक्रियते"
+},
+{
+"id": "GRIHA_PRAVESH_OLD-066",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-004",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "सपूर्वस्तु प्रवासांते"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-008",
+"work": "Paraskara Grhyasutra (with Parisista)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/titus/paraskara_gs.txt",
+"ok": true,
+"hits": [],
+"q": "proṣyetya gṛhānupatiṣṭhate pūrvavat"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-019",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "yoga",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "शुभकर्मणि ये वर्ज्यास्ते वर्ज्यास्मिन प्रवेशने"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-020",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "त्रिकोणकेन्द्रगैः सौम्यैः स्थिरे व्द्यंगे खलग्रहैः"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-021",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "जन्मभादृशमं कर्मसांघातर्क्ष तु षोडशम"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-022",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+"ok": true,
+"hits": [],
+"q": "अष्टमस्थे निशानाथे यदि योगशतैरपि"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-023",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_direction",
+"lc": "sources/pass5/vishvakarma_sanskrit_41_60.txt",
+"ok": true,
+"hits": [],
+"q": "पूर्वादिशादि मुखं गेहाद्विशेद्वामो भवेद्यत"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-024",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "other_doshas",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "कुलीरकन्यकाकुंभे दिनेशे न विशेद्गृहम"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-028",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "यात्रानिवृत्तौ मनुजाधिपानां वास्तवर्चनं भूतबलिं च पूर्वे"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-030",
+"work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/vishvakarma_sanskrit_1_20.txt",
+"ok": true,
+"hits": [],
+"q": "ये भूतानीतिमन्त्रेण चतूर्दिक्षु बलिं हरेत"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-035",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "sequence",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "वास्त्वर्चनं भूतबलिं च कारयेत्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-036",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"लग्न"
+],
+"q": "त्रिकोणकेन्द्रायधनत्रिगैः शुभैर्लग्ने त्रिषष्ठायगतैश्च पापकैः"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-039",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "शुद्धाम्बुरन्ध्रे विजनुर्भमृत्यौ"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-040",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "अग्रेऽम्बुपूर्णं कलशं द्विजांश्च कृत्वा विशेद्वेश्म भकूटशुद्धम्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-041",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "विशेद्वेश्म भकूटशुद्धम्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-042",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "ritual_direction",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "वामो रविमृत्युसुतार्थलाभतोऽ"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-043",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"लग्न"
+],
+"q": "एवं सुलग्ने स्वगृहं प्रविश्य"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-067",
+"work": "Jyotirnibandha",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "guru_shukra_asta",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "शुभः प्रवेशो देवेज्यशुक्रयोर्दृश्यमानयोः"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-071",
+"work": "Jyotirnibandha",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "सर्वग्रहैर्विमुक्तं प्रवेशभं शस्यते प्रयत्नेन"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-072",
+"work": "Manusmrti",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_manusmRti.txt",
+"ok": true,
+"hits": [],
+"q": "viproṣya tūpasaṃgrāhyā jñātisaṃbandhiyoṣitaḥ"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-073",
+"work": "Manusmrti",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_manusmRti.txt",
+"ok": true,
+"hits": [],
+"q": "viproṣya pādagrahaṇam anvahaṃ cābhivādanam"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-074",
+"work": "Gautama Dharmasutra",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_gautama-dharmasUtra.txt",
+"ok": true,
+"hits": [],
+"q": "abhigamya tu viproṣya"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-077",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [
+"लग्न"
+],
+"q": "प्रवेशपंचांगदिने सुलग्ने वास्त्वर्चनं पूर्ववदत्र कार्य्यम्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-084",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "chandra_bala",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "पंचांगसंशुद्धदिने निशीशताराबले"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-086",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/scan_checks/transcriptions_pass6.txt",
+"ok": true,
+"hits": [],
+"q": "केंद्रत्रिकोणत्रिधनायसंस्थैः शुभैस्त्रिषष्ठायगतैः खलैश्च"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-090",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:DEFINITION",
+"factor": "scope",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "सपूर्वोनामयात्रावसानेयःक्रियते"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-092",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "सूर्यर्क्षादिभपंचकं मनुमितादष्ट प्रवेशे न सत्"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-093",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "apavada",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "तावदंधोभवेच्छुक्रःप्रवेशेनिर्गमेशुभः"
+},
+{
+"id": "BHOOMI_PUJAN_SHILANYAS-014",
+"work": "Narada Samhita (Jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "BHOOMI_PUJAN_SHILANYAS-016",
+"work": "Narada Samhita (Jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "VASTU_SHANTI-006",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "बलिदानपुरःसरम्"
+},
+{
+"id": "VASTU_SHANTI-007",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "वास्तुहोमं तु कारयेत्"
+},
+{
+"id": "PROPERTY_PURCHASE-001-P3C02",
+"work": "Kalaprakasika",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [
+"day"
+],
+"q": "The lord of the day, in question, should occupy the rising sign at the moment of the transaction."
+},
+{
+"id": "CONTRACTS-012",
+"work": "Yajnavalkya Smrti",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "lekhyaṃ tu sākṣimat kāryaṃ"
+},
+{
+"id": "CONTRACTS-013",
+"work": "Yajnavalkya Smrti",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "dhanikapūrvakam"
+},
+{
+"id": "CONTRACTS-014",
+"work": "Yajnavalkya Smrti",
+"role": "NON_GATING:CALENDAR_RECORDING_NOT_SELECTION",
+"factor": "calendar_recording",
+"lc": null,
+"ok": false,
+"hits": [
+"māsa"
+],
+"q": "samāmāsatadardhāhar-"
+},
+{
+"id": "CONTRACTS-015",
+"work": "Yajnavalkya Smrti",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "ṛṇī nāma svahastena niveśayet"
+},
+{
+"id": "CONTRACTS-016",
+"work": "Yajnavalkya Smrti",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "sākṣiṇaś ca svahastena"
+},
+{
+"id": "CONTRACTS-021",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": ""
+},
+{
+"id": "TRAVEL-011",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+},
+{
+"id": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:SAME_SOURCE_OVERLAP_P7D_N02",
+"factor": "apavada",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "यद्येकस्मिन् दिवसे महीपतेर्निर्गमप्रवेशौ स्तः"
+},
+{
+"id": "TRAVEL-053",
+"work": "Brhadyatra (Varahamihira)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/sa_varAhamihira-yogayAtrA-edpingree.txt",
+"ok": true,
+"hits": [],
+"q": "visarjayed dakṣiṇapādam ādau"
+},
+{
+"id": "TRAVEL-073",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "asamāpte na kurvīta yātrāṃ"
+},
+{
+"id": "TRAVEL-074",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "prāgādikramaśo bhuktvā yāti rājā jayatyarīn"
+},
+{
+"id": "TRAVEL-075",
+"work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "deity",
+"lc": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+"ok": true,
+"hits": [],
+"q": "hutvā pūjayeta digīśvaram"
+},
+{
+"id": "TRAVEL-089",
+"work": "Valmiki Ramayana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "time_of_day",
+"lc": "sources/pass5/gretil_txt/sa_rAmAyaNa.txt",
+"ok": true,
+"hits": [
+"divā",
+"muhūrt"
+],
+"q": "yukto muhūrto vijayaḥ prāpto madhyaṃ divākaraḥ"
+},
+{
+"id": "TRAVEL-090",
+"work": "Valmiki Ramayana",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "nakshatra",
+"lc": "sources/pass5/gretil_txt/sa_rAmAyaNa.txt",
+"ok": true,
+"hits": [],
+"q": "uttarā phalgunī hy adya śvas tu hastena yokṣyate"
+},
+{
+"id": "TRAVEL-091",
+"work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+"role": "NON_GATING:DEFINITION",
+"factor": "chandra_bala",
+"lc": "sources/pass5/scan_checks/transcriptions_pass5.txt",
+"ok": true,
+"hits": [],
+"q": "विवाहे सर्वमांगल्ये यात्रादौ ग्रहगोचरे । जन्मराशेः प्रधानत्वं"
+},
+{
+"id": "TRAVEL-095",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET",
+"factor": "apavada",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "हितकरं यानं सितज्ञोन्मुखम्"
+},
+{
+"id": "TRAVEL-096",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET",
+"factor": "apavada",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "चंद्रे पूषभमेषगे सति सितोऽन्धःस्यात्तदा संमुखं यानं सत्"
+},
+{
+"id": "TRAVEL-097",
+"work": "Muhurta Martanda (Narayana)",
+"role": "NON_GATING:CANCELLATION_WITHOUT_IN_PROFILE_TARGET",
+"factor": "apavada",
+"lc": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+"ok": true,
+"hits": [],
+"q": "परपूर्वयोःसितविपर्यासात्सदाऽऽवश्यके"
+},
+{
+"id": "SOWING-004-P3C03",
+"work": "Nirnayasindhu",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna",
+"lc": "sources/z130730234637_body.txt",
+"ok": true,
+"hits": [
+"लग्न",
+"वार"
+],
+"q": "जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे"
+},
+{
+"id": "HARVEST-003-P3C03",
+"work": "Nirnayasindhu",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna",
+"lc": "sources/z130730234637_body.txt",
+"ok": true,
+"hits": [
+"लग्न",
+"वार"
+],
+"q": "जीवार्केंदुसितेंदुनंदनदिनेलग्नेचसौम्योदयेसस्यानांवपनेतथैवलवनेशस्तास्तथारोपणे"
+},
+{
+"id": "WELL_DIGGING-004",
+"work": "Nirnayasindhu",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "apavada",
+"lc": "sources/z130727004009_body.txt",
+"ok": true,
+"hits": [],
+"q": "नकालनियमस्तत्रसलिलंतत्रकारणम्‍"
+},
+{
+"id": "IDOL_PRATISHTHA-002-P3C03",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२"
+},
+{
+"id": "IDOL_PRATISHTHA-002-P3C04",
+"work": "Muhurta Chintamani",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "lagna_shuddhi",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [],
+"q": "रिक्तारवर्ज्ये दिवसेऽतिशस्ता शशाङ्कपापैस्त्रिभवाङ्गसंस्थैः व्यन्त्याष्टगैः सत्खचरैर्मृगेन्द्रे सूर्यो घटे को युवतौ च विष्णुः ६२"
+},
+{
+"id": "IDOL_PRATISHTHA-019",
+"work": "Matsya Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "उत्तरेवापि पूर्वे वा"
+},
+{
+"id": "IDOL_PRATISHTHA-020",
+"work": "Matsya Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [
+"रात्र"
+],
+"q": "त्रिरात्रमेकरात्रं वा"
+},
+{
+"id": "IDOL_PRATISHTHA-029",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "स्थापयेदष्ट वै घटा"
+},
+{
+"id": "IDOL_PRATISHTHA-030",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "नेत्रे चोन्मीलयेच्छ्रियाः"
+},
+{
+"id": "IDOL_PRATISHTHA-031",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "द्रव्यसङ्ग्रहणं पूर्वं"
+},
+{
+"id": "IDOL_PRATISHTHA-032",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "पश्चान्मण्डपनिर्माणं"
+},
+{
+"id": "IDOL_PRATISHTHA-034",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "उत्तराभिमुखो गुरुः"
+},
+{
+"id": "IDOL_PRATISHTHA-035",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "अष्टोत्तरं शतम्"
+},
+{
+"id": "IDOL_PRATISHTHA-037",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_direction",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "बिम्बं प्राङ्मुखं"
+},
+{
+"id": "IDOL_PRATISHTHA-038",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "प्रथमं दक्षिणं नेत्रं"
+},
+{
+"id": "YAJNA_HAVAN-009",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "कुण्डेष्वब्जानि होमयेत्"
+},
+{
+"id": "YAJNA_HAVAN-010",
+"work": "Agni Purana",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "सहस्रं शतमेव वा"
+},
+{
+"id": "YAJNA_HAVAN-011",
+"work": "Kamika Agama, Purva",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "ritual_location",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "उत्तरदिग्भागे शान्तिहोमं"
+},
+{
+"id": "UPAVESHANA-001-P3C02",
+"work": "Muhurta Chintamani",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": "sources/pass6/typed/mc_raw.txt",
+"ok": true,
+"hits": [
+"तिथ",
+"मास"
+],
+"q": "पृथ्वीं वराहमभिपूज्य कुजे विशुद्धे ऽरिक्ते तिथौ व्रजति पञ्चममासि बालम् बद्धा शुभेऽह्नि काटसूत्रमथ ध्रुवेन्दु ज्येष्ठर्क्षमैत्रलघुभैरुपवेशयेत्कौ २१"
+},
+{
+"id": "UPAVESHANA-004",
+"work": "Muhurta Ganapati",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [
+"वार"
+],
+"q": "वाराहं धरणीं"
+},
+{
+"id": "ROYAL_CORONATION-003",
+"work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+"role": "NON_RESOLVING_EVIDENCE",
+"factor": "tara_bala",
+"lc": "sources/pass7c/transcriptions_pass7c.txt",
+"ok": true,
+"hits": [],
+"q": "शुभं"
+},
+{
+"id": "UPAKARMA-023",
+"work": "Kalaprakasika",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "procedure",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "sacred thread"
+},
+{
+"id": "UPAKARMA-024",
+"work": "Kalaprakasika",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "before commencing Upakarma"
+},
+{
+"id": "UPAKARMA-032",
+"work": "Kalaprakasika",
+"role": "NON_GATING:RITUAL_INSTRUCTION",
+"factor": "sequence",
+"lc": null,
+"ok": false,
+"hits": [],
+"q": "prior to Upakarma"
+}
+]

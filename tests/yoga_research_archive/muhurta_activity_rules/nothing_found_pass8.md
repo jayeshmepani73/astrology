@@ -1,6 +1,6 @@
 # Nothing found — pass 8
 
-Generated 2026-11-20 16:58 IST. 350 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
+Generated 2026-11-20 17:26 IST. 350 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
 
 ## Agnivesya Grhyasutra (8)
 

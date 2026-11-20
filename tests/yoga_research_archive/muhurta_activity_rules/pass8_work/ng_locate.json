@@ -1,0 +1,122 @@
+{
+"SAGAI_VAGDANA-004": [
+"sources/pass4/reading_log.json",
+"sources/pass6/typed/mc_raw.txt"
+],
+"SAGAI_VAGDANA-005": [
+"sources/pass4/reading_log.json",
+"sources/pass6/typed/mc_raw.txt",
+"sources/pass2/piyushadhara_djvu.txt",
+"sources/pass2/piyushadhara_pages_ocr.json"
+],
+"JATAKARMA-013": [],
+"JATAKARMA-015": [
+"sources/pass7/ia_texts/vm485552_pages.json",
+"sources/pass7/ia_texts/in.ernet.dli.2015.485552__djvu.txt"
+],
+"CHHATHI_SHASHTHI_PUJA-002": [
+"sources/pass2/devibhagavata9_46.txt",
+"sources/pass2/brahmavaivarta_2_43.txt"
+],
+"CHHATHI_SHASHTHI_PUJA-003": [
+"sources/pass2/devibhagavata9_46.txt",
+"sources/pass2/brahmavaivarta_2_43.txt"
+],
+"CHHATHI_SHASHTHI_PUJA-008": [
+"sources/pass8/sg/sg_search.txt",
+"sources/pass8/rm/p2_djvu.txt",
+"sources/pass8/rm/p2_search.txt",
+"sources/pass2/devibhagavata9_46.txt"
+],
+"CHHATHI_SHASHTHI_PUJA-016": [],
+"CHHATHI_SHASHTHI_PUJA-019": null,
+"NAMKARANA-015": [
+"sources/pass2/brhadaranyaka.txt"
+],
+"ANNAPRASHANA-008-P3C01": [
+"sources/z130710001733_body.txt",
+"sources/z130710001733.txt"
+],
+"ANNAPRASHANA-008-P3C02": [
+"sources/z130710001733_body.txt",
+"sources/z130710001733.txt"
+],
+"SAMAVARTANA-006": null,
+"GRIHA_PRAVESH_NEW-013": [],
+"GRIHA_PRAVESH_NEW-027": [],
+"GRIHA_PRAVESH_NEW-028": [],
+"GRIHA_PRAVESH_NEW-029": [],
+"GRIHA_PRAVESH_NEW-030": null,
+"GRIHA_PRAVESH_NEW-031": null,
+"GRIHA_PRAVESH_NEW-032": null,
+"GRIHA_PRAVESH_OLD-007": [
+"sources/pass4/reading_log.json"
+],
+"GRIHA_PRAVESH_AFTER_TRAVEL-004": [
+"sources/pass4/reading_log.json"
+],
+"BHOOMI_PUJAN_SHILANYAS-014": null,
+"BHOOMI_PUJAN_SHILANYAS-016": null,
+"VASTU_SHANTI-006": [],
+"VASTU_SHANTI-007": [],
+"CONTRACTS-012": [
+"sources/pass5/typed_units.json",
+"sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"sources/pass5/gretil_txt/sa_yAjJavalkyasmRti.txt",
+"sources/pass2/yajnavalkya.txt"
+],
+"CONTRACTS-013": [
+"sources/pass5/typed_units.json",
+"sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"sources/pass5/gretil_txt/sa_yAjJavalkyasmRti.txt",
+"sources/pass2/yajnavalkya.txt"
+],
+"CONTRACTS-014": [
+"sources/pass2/yajnavalkya.txt"
+],
+"CONTRACTS-015": [
+"sources/pass5/typed_units.json",
+"sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"sources/pass5/gretil_txt/sa_yAjJavalkyasmRti.txt",
+"sources/pass2/yajnavalkya.txt"
+],
+"CONTRACTS-016": [
+"sources/pass5/typed_units.json",
+"sources/pass5/gretil_txt/sa_agnipurANa.txt",
+"sources/pass5/gretil_txt/sa_yAjJavalkyasmRti.txt",
+"sources/pass2/yajnavalkya.txt"
+],
+"CONTRACTS-021": null,
+"IDOL_PRATISHTHA-019": [],
+"IDOL_PRATISHTHA-020": [
+"sources/pass8/rm/alt1_search.txt",
+"sources/pass8/rm/p1_search.txt",
+"sources/pass5/samskara_ratnamala_pages_ocr.json",
+"sources/pass5/samskara_ratnamala_djvu.txt"
+],
+"IDOL_PRATISHTHA-029": [],
+"IDOL_PRATISHTHA-030": [],
+"IDOL_PRATISHTHA-031": [],
+"IDOL_PRATISHTHA-032": [],
+"IDOL_PRATISHTHA-034": [],
+"IDOL_PRATISHTHA-035": [],
+"IDOL_PRATISHTHA-037": [],
+"IDOL_PRATISHTHA-038": [],
+"YAJNA_HAVAN-009": [],
+"YAJNA_HAVAN-010": [],
+"YAJNA_HAVAN-011": [],
+"UPAVESHANA-004": [],
+"UPAKARMA-023": [
+"sources/kalaprakashika_pdf_text.txt",
+"sources/kalaprakashika_ocr.txt",
+"sources/pass7/ia_texts/HistoryOfDharmasastraancientAndMediaevalReligiousAndCivilLawV.2.1__Kane_A-History-of-Dharmasastra-v2-1_1941_djvu.txt",
+"sources/pass7/ia_texts/sen_a-dictionary-of-the-vedic-rituals-chitrabhanu-sen.txt"
+],
+"UPAKARMA-024": [
+"sources/kalaprakashika_ocr.txt"
+],
+"UPAKARMA-032": [
+"sources/kalaprakashika_pdf_text.txt",
+"sources/kalaprakashika_ocr.txt"
+]
+}
