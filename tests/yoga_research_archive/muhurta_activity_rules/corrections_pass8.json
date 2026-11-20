@@ -1,0 +1,32 @@
+{
+  "revision": "pass8",
+  "corrections": [
+    {
+      "record_id": "SIMANTONNAYANA-092",
+      "field": "pass8_reading",
+      "old_value": null,
+      "new_value": "ṣaṣṭhe 'ṣṭame vā māsi (sixth or eighth month); the GRETIL e-text has lost the first word",
+      "evidence_quote": "should take place in the sixth or eighth month",
+      "evidence_local_copy": "sources/pass8/sbe07_vishnu_ch27_jolly_transl.txt",
+      "evidence_source": "J. Jolly tr., The Institutes of Vishnu, SBE 7 (1880), XXVII.3 (Jolly also edited the Sanskrit text, 1881); text copy via tititudorancea.org (SBE 7 reprint) fetched 2026-11-20; parallel YajñS 1.11 'ṣaṣṭhe 'ṣṭame vā sīmanto'",
+      "gap_category": "ocr_damaged",
+      "status_after": "resolved_by_translation_W",
+      "note": "The Sanskrit word ṣaṣṭhe is supplied from the translation and the Yajnavalkya parallel, not from a Sanskrit print image; a variant \"paṣṭhe\" is reported by falsafa.ai (not checked). Mark W until a Sanskrit print is seen.",
+      "batch": "B02d_visnu"
+    },
+    {
+      "record_id": "VIVAH-104",
+      "field": "pass8_definition_evidence",
+      "old_value": null,
+      "new_value": "Same-work season–month names (BGS 2.10.3, 2.10.7): grīṣma begins with \"śukraśca śuciśca\", śiśira with \"tapaśca tapasyaśca\"; so \"śuci\" = second month of grīṣma, \"tapas, tapasya\" = the two śiśira months. The text does not equate these with Caitra-type lunar names (2.10.8 only calls the adhimāsa offerings \"caitrika\").",
+      "evidence_quote": "atʰa śiśirādau tapaśca tapasyaśca iti hutvā",
+      "evidence_local_copy": "sources/pass5/titus/baudhayana_gs.txt",
+      "evidence_source": "Baudhayana Grhyasutra 2.10.7 (TITUS), with 2.10.3 \"atʰa grīṣmādau śukraśca śuciśca\"",
+      "gap_category": "partial",
+      "definition_scope": "same_work",
+      "status_after": "partially_resolved: season known, lunar-month mapping still needs a source",
+      "batch": "B11a_baudhayana_gs"
+    }
+  ],
+  "updated": "2026-11-20 15:30 IST"
+}

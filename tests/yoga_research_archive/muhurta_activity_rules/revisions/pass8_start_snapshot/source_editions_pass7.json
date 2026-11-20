@@ -1,0 +1,212 @@
+{
+  "revision": "pass7",
+  "witnesses": [
+    {
+      "source_work": "Muhurta Martanda (Narayana)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise",
+      "edition": "archive.org muhurta-martanda_202112 (with Martandavallabha and Hindi Martandapriya; imprint not recorded); leaf n = printed page + 17",
+      "url": "https://archive.org/details/muhurta-martanda_202112",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 19
+      },
+      "record_ids": [
+        "SIMANTONNAYANA-123",
+        "SIMANTONNAYANA-124",
+        "SIMANTONNAYANA-125",
+        "SIMANTONNAYANA-126",
+        "SIMANTONNAYANA-127",
+        "SIMANTONNAYANA-128",
+        "SIMANTONNAYANA-129",
+        "GRIHA_PRAVESH_NEW-089",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-089",
+        "GRIHA_PRAVESH_OLD-063",
+        "GRIHA_PRAVESH_NEW-091",
+        "GRIHA_PRAVESH_OLD-065",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-091",
+        "GRIHA_PRAVESH_NEW-092",
+        "GRIHA_PRAVESH_OLD-066",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-092",
+        "TRAVEL-095",
+        "TRAVEL-096",
+        "TRAVEL-097"
+      ]
+    },
+    {
+      "source_work": "Muhurta Martanda (Narayana)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise_commentary",
+      "edition": "archive.org muhurta-martanda_202112, Martandavallabha Sanskrit commentary layer; leaf n = printed page + 17",
+      "url": "https://archive.org/details/muhurta-martanda_202112",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 10
+      },
+      "record_ids": [
+        "GRIHA_PRAVESH_NEW-090",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-090",
+        "GRIHA_PRAVESH_OLD-064",
+        "VIVAH-186",
+        "SAGAI_VAGDANA-047",
+        "VIVAH-187",
+        "SAGAI_VAGDANA-048",
+        "VIVAH-188",
+        "VIVAH-189",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-093"
+      ]
+    },
+    {
+      "source_work": "Muhurta Chintamani with Pramitakshara commentary",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise_commentary",
+      "edition": "Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2, rows 7-9",
+      "url": "https://archive.org/details/in.ernet.dli.2015.344819",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 7
+      },
+      "record_ids": [
+        "GRIHA_PRAVESH_NEW-093",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-094",
+        "GRIHA_PRAVESH_OLD-067",
+        "GRIHA_PRAVESH_OLD-068",
+        "GRIHA_PRAVESH_NEW-094",
+        "GRIHA_PRAVESH_OLD-069",
+        "GRIHA_PRAVESH_OLD-070"
+      ]
+    },
+    {
+      "source_work": "Vidyamadhaviya (Vidyamadhava)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise",
+      "edition": "DLI scan 2015.485552, vol. II (ch.6-10), IA date 1925, with Muhurtadipika; series/editor not read from title page",
+      "url": "https://archive.org/details/in.ernet.dli.2015.485552",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 8
+      },
+      "record_ids": [
+        "SIMANTONNAYANA-130",
+        "SIMANTONNAYANA-131",
+        "GRIHA_PRAVESH_NEW-095",
+        "GRIHA_PRAVESH_NEW-096",
+        "GRIHA_PRAVESH_NEW-102",
+        "GRIHA_PRAVESH_NEW-103",
+        "GRIHA_PRAVESH_NEW-104",
+        "GRIHA_PRAVESH_NEW-105"
+      ]
+    },
+    {
+      "source_work": "Vidyamadhaviya (Vidyamadhava)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise_commentary",
+      "edition": "DLI scan 2015.485552, vol. II, Muhurtadipika commentary layer",
+      "url": "https://archive.org/details/in.ernet.dli.2015.485552",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 18
+      },
+      "record_ids": [
+        "SIMANTONNAYANA-132",
+        "SIMANTONNAYANA-133",
+        "SIMANTONNAYANA-134",
+        "SIMANTONNAYANA-135",
+        "SIMANTONNAYANA-136",
+        "SIMANTONNAYANA-137",
+        "SIMANTONNAYANA-138",
+        "SAGAI_VAGDANA-049",
+        "SAGAI_VAGDANA-050",
+        "SAGAI_VAGDANA-051",
+        "SAGAI_VAGDANA-052",
+        "SAGAI_VAGDANA-053",
+        "SAGAI_VAGDANA-054",
+        "GRIHA_PRAVESH_NEW-097",
+        "GRIHA_PRAVESH_NEW-098",
+        "GRIHA_PRAVESH_NEW-099",
+        "GRIHA_PRAVESH_NEW-100",
+        "GRIHA_PRAVESH_NEW-101"
+      ]
+    },
+    {
+      "source_work": "Vidyamadhaviya (Vidyamadhava)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise_commentary",
+      "edition": "DLI scan 2015.485553, vol. III, Muhurtadipika commentary layer",
+      "url": "https://archive.org/details/in.ernet.dli.2015.485553",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 7
+      },
+      "record_ids": [
+        "TRAVEL-098",
+        "TRAVEL-099",
+        "TRAVEL-100",
+        "TRAVEL-102",
+        "TRAVEL-103",
+        "GRIHA_PRAVESH_AFTER_TRAVEL-095",
+        "GRIHA_PRAVESH_NEW-106"
+      ]
+    },
+    {
+      "source_work": "Vidyamadhaviya (Vidyamadhava)",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise",
+      "edition": "DLI scan 2015.485553, vol. III (ch.11-15), IA date 1926, with Muhurtadipika; series/editor not read from title page",
+      "url": "https://archive.org/details/in.ernet.dli.2015.485553",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 1
+      },
+      "record_ids": [
+        "TRAVEL-101"
+      ]
+    },
+    {
+      "source_work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion",
+      "source_class": "nibandha",
+      "text_type": "dharma_nibandha",
+      "edition": "DLI scan 2015.405504 \"Chaturvarga Chintamani Vol-iii-part-ii\" (IA date 1895); leaves n768-769, header p.715; low-resolution scan",
+      "url": "https://archive.org/details/in.ernet.dli.2015.405504",
+      "local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt",
+      "status_counts": {
+        "T": 16
+      },
+      "record_ids": [
+        "SIMANTONNAYANA-139",
+        "SIMANTONNAYANA-140",
+        "SIMANTONNAYANA-141",
+        "SIMANTONNAYANA-142",
+        "SIMANTONNAYANA-143",
+        "SIMANTONNAYANA-144",
+        "SIMANTONNAYANA-145",
+        "SIMANTONNAYANA-146",
+        "SIMANTONNAYANA-147",
+        "SIMANTONNAYANA-148",
+        "SIMANTONNAYANA-149",
+        "SIMANTONNAYANA-150",
+        "SIMANTONNAYANA-151",
+        "SIMANTONNAYANA-152",
+        "SIMANTONNAYANA-153",
+        "SIMANTONNAYANA-154"
+      ]
+    },
+    {
+      "source_work": "Sankhayana Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhyasutra",
+      "edition": "GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+      "local_copy": "sources/pass5/sa_zAGkhAyanagRhyasUtra.txt",
+      "status_counts": {
+        "P": 3
+      },
+      "record_ids": [
+        "SAGAI_VAGDANA-055",
+        "SAGAI_VAGDANA-056",
+        "SAGAI_VAGDANA-057"
+      ]
+    }
+  ],
+  "note": "Unknown imprint details marked U. Typed e-texts are not print-collated; T = page image visually checked."
+}

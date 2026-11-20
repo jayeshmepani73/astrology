@@ -1,0 +1,382 @@
+{
+  "started": "2026-11-20 15:09 IST",
+  "batches": {
+    "B01_mc_ch1": {
+      "source_work": "Muhurta Chintamani",
+      "source_class": "jyotisha",
+      "text_type": "electional_treatise",
+      "edition": "Sanskrit Wikisource typed witness (raw wikitext fetched 2026-11-12); print edition/imprint U; verse numbers as in the e-text",
+      "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+      "witness": "mc_wikisource",
+      "status": "done",
+      "finished": "2026-11-20 15:10 IST",
+      "records_added": 48,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B02a_manu": {
+      "source_work": "Manusmrti",
+      "source_class": "smriti",
+      "text_type": "dharmashastra",
+      "edition": "GRETIL e-text, data entry M. Yano and Y. Ikari (Kulluka/Medhatithi eds.); not print-collated",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm",
+      "witness": "manusmrti_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:18 IST",
+      "records_added": 21,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": [
+        [
+          "nishkramana",
+          "caturthe māsi kartavyaṃ śiśor niṣkramaṇaṃ gṛhāt"
+        ]
+      ]
+    },
+    "B02b_yajnavalkya": {
+      "source_work": "Yajnavalkya Smrti",
+      "source_class": "smriti",
+      "text_type": "dharmashastra",
+      "edition": "GRETIL e-text, data entry M. Tokunaga from N.R. Acharya ed. (Mitaksara), Bombay 1949; GRETIL labels; not print-collated",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm",
+      "witness": "yajnavalkya_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:18 IST",
+      "records_added": 18,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B02c_gautama": {
+      "source_work": "Gautama Dharmasutra",
+      "source_class": "smriti",
+      "text_type": "dharmasutra",
+      "edition": "GRETIL e-text, data entry N. Watase from Gokhale ed., AnSS 61, Pune 1910",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-dharmasUtra.htm",
+      "witness": "gautama_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:18 IST",
+      "records_added": 7,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B02d_visnu": {
+      "source_work": "Visnu Smrti",
+      "source_class": "smriti",
+      "text_type": "dharmashastra",
+      "edition": "GRETIL e-text, data entry I. Shima from V. Krishnamacharya ed., Adyar 1964; GRETIL labels; not print-collated",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNusmRti.htm",
+      "witness": "visnusmrti_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:18 IST",
+      "records_added": 15,
+      "corrections": 1,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B03_asvalayana": {
+      "source_work": "Asvalayana Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+      "witness": "asvgs_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:21 IST",
+      "records_added": 10,
+      "corrections": 0,
+      "nothing_found": 6,
+      "duplicate_quote_warnings": []
+    },
+    "B04_sankhayana": {
+      "source_work": "Sankhayana Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhyasutra",
+      "edition": "GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+      "witness": "gretil_sgs",
+      "status": "done",
+      "finished": "2026-11-20 15:22 IST",
+      "records_added": 24,
+      "corrections": 0,
+      "nothing_found": 7,
+      "duplicate_quote_warnings": []
+    },
+    "B04b_sankhayana": {
+      "source_work": "Sankhayana Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhyasutra",
+      "edition": "GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
+      "witness": "gretil_sgs",
+      "status": "done",
+      "finished": "2026-11-20 15:22 IST",
+      "records_added": 1,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B05_kausitaki": {
+      "source_work": "Kausitaki Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, T.R. Chintamani ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/rv/kausgs/kausg.htm",
+      "witness": "kaugs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:23 IST",
+      "records_added": 24,
+      "corrections": 0,
+      "nothing_found": 5,
+      "duplicate_quote_warnings": []
+    },
+    "B06_gobhila": {
+      "source_work": "Gobhila Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+      "witness": "gobhgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:23 IST",
+      "records_added": 19,
+      "corrections": 0,
+      "nothing_found": 10,
+      "duplicate_quote_warnings": []
+    },
+    "B07_khadira": {
+      "source_work": "Khadira Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, Th. U. N. Singh ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm",
+      "witness": "khgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:24 IST",
+      "records_added": 17,
+      "corrections": 0,
+      "nothing_found": 10,
+      "duplicate_quote_warnings": []
+    },
+    "B07b_khadira": {
+      "source_work": "Khadira Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, Th. U. N. Singh ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm",
+      "witness": "khgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:24 IST",
+      "records_added": 3,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B08_jaiminiya": {
+      "source_work": "Jaiminiya Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_jaiminIyagRhyasUtra.htm",
+      "witness": "jaimgs_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:25 IST",
+      "records_added": 19,
+      "corrections": 0,
+      "nothing_found": 8,
+      "duplicate_quote_warnings": []
+    },
+    "B09_paraskara": {
+      "source_work": "Paraskara Grhyasutra (with Parisista)",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+      "witness": "pgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:25 IST",
+      "records_added": 20,
+      "corrections": 0,
+      "nothing_found": 6,
+      "duplicate_quote_warnings": []
+    },
+    "B10_apastamba": {
+      "source_work": "Apastamba Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm",
+      "witness": "apgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:26 IST",
+      "records_added": 18,
+      "corrections": 0,
+      "nothing_found": 8,
+      "duplicate_quote_warnings": []
+    },
+    "B11a_baudhayana_gs": {
+      "source_work": "Baudhayana Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation; pass8 section labels GS/GPS/GSS assigned from the TITUS colophons",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+      "witness": "baudhgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:27 IST",
+      "records_added": 18,
+      "corrections": 1,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B11b_baudhayana_gss": {
+      "source_work": "Baudhayana Grhyasesasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation; pass8 section labels GS/GPS/GSS assigned from the TITUS colophons",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/baudhgs/baudh.htm",
+      "witness": "baudhgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:27 IST",
+      "records_added": 3,
+      "corrections": 0,
+      "nothing_found": 3,
+      "duplicate_quote_warnings": []
+    },
+    "B12_bharadvaja": {
+      "source_work": "Bharadvaja Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+      "witness": "bhgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:28 IST",
+      "records_added": 16,
+      "corrections": 0,
+      "nothing_found": 6,
+      "duplicate_quote_warnings": []
+    },
+    "B12b_bharadvaja": {
+      "source_work": "Bharadvaja Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+      "witness": "bhgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:29 IST",
+      "records_added": 1,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    },
+    "B13_hiranyakesi": {
+      "source_work": "Hiranyakesi Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation",
+      "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm",
+      "witness": "hgs_titus",
+      "status": "done",
+      "finished": "2026-11-20 15:29 IST",
+      "records_added": 20,
+      "corrections": 0,
+      "nothing_found": 8,
+      "duplicate_quote_warnings": []
+    },
+    "B14_manava": {
+      "source_work": "Manava Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+      "witness": "mangs_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:30 IST",
+      "records_added": 20,
+      "corrections": 0,
+      "nothing_found": 5,
+      "duplicate_quote_warnings": [
+        [
+          "mundan_chudakarana",
+          "udagayane jyautsne puṇye nakṣatre 'nyatra navābhyā"
+        ],
+        [
+          "mundan_chudakarana",
+          "udagayane jyautsne puṇye nakṣatre 'nyatra navābhyā"
+        ],
+        [
+          "mundan_chudakarana",
+          "udagayane jyautsne puṇye nakṣatre 'nyatra navābhyā"
+        ]
+      ]
+    },
+    "B14b_manava": {
+      "source_work": "Manava Grhyasutra",
+      "source_class": "smriti",
+      "text_type": "grhya_sutra",
+      "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+      "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.htm",
+      "witness": "mangs_gretil",
+      "status": "done",
+      "finished": "2026-11-20 15:30 IST",
+      "records_added": 1,
+      "corrections": 0,
+      "nothing_found": 0,
+      "duplicate_quote_warnings": []
+    }
+  },
+  "pairs": {},
+  "gapfile_checks": [
+    {
+      "at": "2026-11-20 15:09 IST",
+      "exists": true,
+      "mtime": "2026-11-20 15:07 IST",
+      "note": "first check 15:05 absent; second check found (generated 15:07)"
+    },
+    {
+      "at": "2026-11-20 15:10 IST",
+      "exists": true,
+      "mtime": "2026-11-20 15:07 IST",
+      "note": "steering 15:10: priority = damaged/unresolved/partial first"
+    },
+    {
+      "at": "2026-11-20 15:14 IST",
+      "exists": true,
+      "mtime": "2026-11-20 15:07 IST",
+      "note": "steering 15:14: lists added; core_29 first then extended"
+    },
+    {
+      "at": "2026-11-20 15:23 IST",
+      "exists": true,
+      "mtime": "2026-11-20 15:07 IST",
+      "note": "periodic check during GS sweep"
+    }
+  ],
+  "retired_ids": [
+    "JATAKARMA-P8-001",
+    "NAMKARANA-P8-001",
+    "NISHKRAMANA-P8-001",
+    "ANNAPRASHANA-P8-001",
+    "MUNDAN_CHUDAKARANA-P8-003",
+    "UPANAYANA-P8-004"
+  ],
+  "notes": [
+    {
+      "at": "2026-11-20 15:19 IST",
+      "note": "B02a: removed 6 records duplicating existing Manu records (source_work spelled \"Manusmrti2.xx\" in rules.json): {\"JATAKARMA-P8-001\": \"JATAKARMA-006\", \"NAMKARANA-P8-001\": \"NAMKARANA-014\", \"NISHKRAMANA-P8-001\": \"NISHKRAMANA-005\", \"ANNAPRASHANA-P8-001\": \"ANNAPRASHANA-016\", \"MUNDAN_CHUDAKARANA-P8-003\": \"MUNDAN_CHUDAKARANA-019\", \"UPANAYANA-P8-004\": \"UPANAYANA-017/018/019\"}"
+    },
+    {
+      "at": "2026-11-20 15:22 IST",
+      "note": "B04: jatakarma nothing-found entry withdrawn (1.24.2 \"jātam kumāram\" is an event rule); record added in B04b"
+    },
+    {
+      "at": "2026-11-20 15:24 IST",
+      "note": "B07: upakarma nothing-found withdrawn (keyword missed \"upākuryuḥ\"; KW widened to upākur|upākṛ); records in B07b. Earlier NF upakarma entries re-checked in B07b note."
+    },
+    "B12 jatakarma NF withdrawn (keyword miss: birth rite BhGS 1.24.1 \"sā yadi pumāṃsaṃ janayati\"); record added in B12b",
+    "B14 garbhadhana NF withdrawn: ManGS 1.14.16 consummation follows the 1.14.14 continence; record added in B14b"
+  ]
+}
