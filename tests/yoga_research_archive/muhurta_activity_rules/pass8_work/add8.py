@@ -47,7 +47,9 @@ def add(batch,meta,recs=(),cors=(),nf=(),pairs=None):
         new.append(rec)
     for c in cors:
         if c['record_id'] not in EXIST:err.append('correction for unknown id '+c['record_id'])
-        if not found(c['evidence_quote'],c['evidence_local_copy']):err.append('correction evidence not found '+c['record_id'])
+        if c.get('evidence_quote') and not found(c['evidence_quote'],c['evidence_local_copy']):err.append('correction evidence not found '+c['record_id'])
+        if c.get('second_evidence_quote') and not found(c['second_evidence_quote'],c['second_evidence_local_copy']):err.append('second evidence not found '+c['record_id'])
+        if c.get('context_quote') and not found(c['context_quote'],c['evidence_local_copy']):err.append('context evidence not found '+c['record_id'])
         old=next((r for v in R.values() for r in v['rules'] if r['id']==c['record_id']),{})
         if c['field'] in old and old.get(c['field'])!=c['old_value']:err.append('old value mismatch %s %s'%(c['record_id'],c['field']))
     if err:print(json.dumps(err,ensure_ascii=False,indent=1));raise SystemExit('BATCH %s FAILED; nothing written'%batch)
