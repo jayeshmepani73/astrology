@@ -1,6 +1,6 @@
 {
   "note": "Working map only (pass 8, B71). rules.json is not changed. Classes: core = maps to a core-29 text; extended_primary = primary-source extended work; modern_secondary/editorial = not swept for new pairs.",
-  "generated": "2026-11-20 18:02 IST",
+  "generated": "2026-11-20 18:10 IST",
   "activities": 59,
   "raw_names": 168,
   "map": {
@@ -1224,64 +1224,13 @@
       }
     },
     "Kalaprakasika": {
-      "covered": 7,
-      "open": 52,
-      "open_activities": [
-        "annaprashana",
-        "bath_after_illness",
-        "bhoomi_pujan_shilanyas",
-        "boat_building",
-        "bride_entry",
-        "business_shop_opening",
-        "cattle_trade",
-        "chhathi_shashthi_puja",
-        "coin_minting",
-        "contracts",
-        "cradling",
-        "dviragamana",
-        "garbhadhana",
-        "gold_jewellery_purchase",
-        "grain_storage",
-        "griha_pravesh_after_travel",
-        "griha_pravesh_new",
-        "griha_pravesh_old",
-        "harvest",
-        "idol_pratishtha",
-        "jatakarma",
-        "jewellery_manufacture",
-        "jewellery_wearing",
-        "karnavedha",
-        "keshanta",
-        "legal_matters",
-        "loans",
-        "mundan_chudakarana",
-        "namkarana",
-        "new_clothes",
-        "new_grain_eating",
-        "new_job",
-        "nishkramana",
-        "ploughing",
-        "pumsavana",
-        "royal_coronation",
-        "sagai_vagdana",
-        "samavartana",
-        "shaving",
-        "simantonnayana",
-        "sowing",
-        "travel",
-        "tree_planting",
-        "upanayana",
-        "upaveshana",
-        "vastu_shanti",
-        "vedarambha",
-        "vehicle_purchase",
-        "vidyarambha",
-        "vivah",
-        "well_digging",
-        "yajna_havan"
-      ],
+      "covered": 59,
+      "open": 0,
+      "open_activities": [],
       "counts": {
-        "rules": 69
+        "rules": 69,
+        "add": 151,
+        "nf": 11
       }
     },
     "Kamika Agama, Purva": {
@@ -2132,7 +2081,7 @@
       }
     }
   },
-  "open_pairs_extended_primary": 1146,
+  "open_pairs_extended_primary": 1094,
   "core29_groups": {
     "Agnivesya Grhyasutra": {
       "covered": 23,

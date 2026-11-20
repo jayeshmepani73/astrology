@@ -1,6 +1,6 @@
 # Nothing found — pass 8
 
-Generated 2026-11-20 18:06 IST. 772 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
+Generated 2026-11-20 18:09 IST. 783 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
 
 ## Agni Purana (22)
 
@@ -421,6 +421,26 @@ Generated 2026-11-20 18:06 IST. 772 entries. Each entry: the text and edition se
 | nishkramana | whole local e-text, all sutras (32 units), keyword regex: niṣkram/ādityadarśan/sūryam udīkṣ; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text) | no timing rule stated for this activity |  | B08_jaiminiya |
 | travel | whole local e-text, all sutras (32 units), keyword regex: pravās/proṣya/yātr/prasthā; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text) | no timing rule stated for this activity |  | B08_jaiminiya |
 | griha_pravesh_after_travel | whole local e-text, all sutras (32 units), keyword regex: pravāsād/proṣyetya/viproṣya/pravāsāt; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text) | no timing rule stated for this activity | JaimGS 1.? "pravāsādetya putrāṇāṃ mūrdhānam upajighrati" (return greeting of sons) has no timing condition. | B38c_jaiminiya_house |
+
+## Kalaprakasika (11)
+
+- source_set: extended_list
+- edition: Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)
+- local copy: `sources/kalaprakashika_pdf_text.txt`
+
+| activity | searched | result | note | batch |
+|---|---|---|---|---|
+| boat_building | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\bboats?\b/\bships?\b/steamer/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read | no timing rule for this activity in Kalaprakasika | the one hit on travel says boat or steamer journeys follow the travel rules; nothing on building boats. | B85_kalaprakasika_travel_rest |
+| bride_entry | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\bbride\b.{0,40}(enter/house)/husband's house/father-in-law/ (pass8_work/b85_kalaprakasika_travel_rest.py); 1 hits, all read | no timing rule for this activity in Kalaprakasika | the hits are marriage-time predictions for the bride; no time for her entry into the husband's house. | B85_kalaprakasika_travel_rest |
+| chhathi_shashthi_puja | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\b(6th/sixth/7th/seventh) day\b/shasti puja/shashti puja/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read | no timing rule for this activity in Kalaprakasika | KP III describes a protective rite against Yama on the 7th day after birth (evening worship); it is not called ṣaṣṭhī-pūjā and is not on the 6th day; not recorded (W). The other hits are day counts in ṛtu and naming rules. | B85_kalaprakasika_travel_rest |
+| coin_minting | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\bcoins?\b/\bmint/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read | no timing rule for this activity in Kalaprakasika | the hits are "coincide/coinciding"; nothing on coins. | B85_kalaprakasika_travel_rest |
+| contracts | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /contract/agreement/treaty/alliance/partnership/ (pass8_work/b85_kalaprakasika_travel_rest.py); 17 hits, all read | no timing rule for this activity in Kalaprakasika | the hits are marriage "agreement" (poruttham) and "contract disease"; no contracts. | B85_kalaprakasika_travel_rest |
+| dviragamana | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /second (visit/coming/time)/dwiragam/dviragam/punar ?agam/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read | no timing rule for this activity in Kalaprakasika | no keyword hit for a second coming of the bride. | B85_kalaprakasika_travel_rest |
+| gold_jewellery_purchase | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /(buy/purchas)\w*.{0,40}gold/gold.{0,40}(buy/purchas)/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read | no timing rule for this activity in Kalaprakasika | KP XXI covers storing gold and lending or giving it (recorded under loans); nothing on buying gold. | B85_kalaprakasika_travel_rest |
+| keshanta | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /godhan/kesant/keshant/beard/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read | no timing rule for this activity in Kalaprakasika | no keyword hit. | B85_kalaprakasika_travel_rest |
+| sagai_vagdana | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /betroth/engagement/vagdan/nischay/nichay/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read | no timing rule for this activity in Kalaprakasika | the hits are "engaged" in horoscope readings; ch. XIII covers match suitability (recorded under vivah), not a betrothal time. | B85_kalaprakasika_travel_rest |
+| vastu_shanti | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /vasthu/vastu/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read | no timing rule for this activity in Kalaprakasika | KP XXV gives the orientation of the Vāstu-puruṣa by month (where to build), not a time for a vāstu-śānti. | B85_kalaprakasika_travel_rest |
+| yajna_havan | Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /sacrific/\bhom(am/a)\b/\byag/yajn/agnihot/ (pass8_work/b85_kalaprakasika_travel_rest.py); 18 hits, all read | no timing rule for this activity in Kalaprakasika | the hits are about sacrifice in general or homa as part of other rites (naming, coronation); no time for a homa in its own right. | B85_kalaprakasika_travel_rest |
 
 ## Kathaka Grhyasutra (Laugaksi) (7)
 

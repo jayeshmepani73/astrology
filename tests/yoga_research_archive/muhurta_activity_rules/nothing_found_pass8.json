@@ -8728,7 +8728,128 @@
       "result": "no timing rule for this activity in Brhat Samhita",
       "note": "the hits that hold a time term are omens, planetary results or descriptions; none sets a time for this activity.",
       "batch": "B80_brhatsamhita"
+    },
+    {
+      "activity": "boat_building",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\\bboats?\\b|\\bships?\\b|steamer/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the one hit on travel says boat or steamer journeys follow the travel rules; nothing on building boats.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "bride_entry",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\\bbride\\b.{0,40}(enter|house)|husband's house|father-in-law/ (pass8_work/b85_kalaprakasika_travel_rest.py); 1 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the hits are marriage-time predictions for the bride; no time for her entry into the husband's house.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\\b(6th|sixth|7th|seventh) day\\b|shasti puja|shashti puja/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "KP III describes a protective rite against Yama on the 7th day after birth (evening worship); it is not called ṣaṣṭhī-pūjā and is not on the 6th day; not recorded (W). The other hits are day counts in ṛtu and naming rules.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "coin_minting",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /\\bcoins?\\b|\\bmint/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the hits are \"coincide/coinciding\"; nothing on coins.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "contracts",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /contract|agreement|treaty|alliance|partnership/ (pass8_work/b85_kalaprakasika_travel_rest.py); 17 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the hits are marriage \"agreement\" (poruttham) and \"contract disease\"; no contracts.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "dviragamana",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /second (visit|coming|time)|dwiragam|dviragam|punar ?agam/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "no keyword hit for a second coming of the bride.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "gold_jewellery_purchase",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /(buy|purchas)\\w*.{0,40}gold|gold.{0,40}(buy|purchas)/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "KP XXI covers storing gold and lending or giving it (recorded under loans); nothing on buying gold.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "keshanta",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /godhan|kesant|keshant|beard/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "no keyword hit.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "sagai_vagdana",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /betroth|engagement|vagdan|nischay|nichay/ (pass8_work/b85_kalaprakasika_travel_rest.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the hits are \"engaged\" in horoscope readings; ch. XIII covers match suitability (recorded under vivah), not a betrothal time.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "vastu_shanti",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /vasthu|vastu/ (pass8_work/b85_kalaprakasika_travel_rest.py); 3 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "KP XXV gives the orientation of the Vāstu-puruṣa by month (where to build), not a time for a vāstu-śānti.",
+      "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "yajna_havan",
+      "work": "Kalaprakasika",
+      "source_set": "extended_list",
+      "edition": "Kalaprakasika, tr. N. P. Subramonia Iyer (1917), archive.org scan; local pdftotext layer (OCR errors kept verbatim)",
+      "local_copy": "sources/kalaprakashika_pdf_text.txt",
+      "searched": "Kalaprakasika (English tr.), full text (9623 lines), case-insensitive English regex /sacrific|\\bhom(am|a)\\b|\\byag|yajn|agnihot/ (pass8_work/b85_kalaprakasika_travel_rest.py); 18 hits, all read",
+      "result": "no timing rule for this activity in Kalaprakasika",
+      "note": "the hits are about sacrifice in general or homa as part of other rites (naming, coronation); no time for a homa in its own right.",
+      "batch": "B85_kalaprakasika_travel_rest"
     }
   ],
-  "updated": "2026-11-20 18:06 IST"
+  "updated": "2026-11-20 18:09 IST"
 }

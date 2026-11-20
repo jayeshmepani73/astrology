@@ -1,13 +1,13 @@
 # PASS 8 REPORT — INTERIM
 
-Generated 2026-11-20 18:06 IST. Interim report: the run stopped at a clean batch boundary (after batch B78). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) and the Kauthuma Gṛhyasūtra (B78); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
+Generated 2026-11-20 18:09 IST. Interim report: the run stopped at a clean batch boundary (after batch B85). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) and the Kālaprakāśikā (B81–B85); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
 
-Outputs (all valid JSON, re-checked after B69 at 2026-11-20 18:06 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
+Outputs (all valid JSON, re-checked after B69 at 2026-11-20 18:09 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
 
-- `rules_pass8_additions.json`: **1318** records
+- `rules_pass8_additions.json`: **1373** records
 - `corrections_pass8.json`: **411** corrections
-- `nothing_found_pass8.json`: **772** entries (and `nothing_found_pass8.md`)
-- ledger: **118** finished batches
+- `nothing_found_pass8.json`: **783** entries (and `nothing_found_pass8.md`)
+- ledger: **120** finished batches
 - `rules.json` not modified: sha256 212bf16b825ab0ff… unchanged. Its mtime now reads 2026-11-20 16:40 IST because the box filesystem was restored from a snapshot at about 16:39–16:44 IST (every project file was rewritten then); its content is identical. `architecture/` not touched; nothing committed.
 
 ## 1. Counts
@@ -17,11 +17,11 @@ Outputs (all valid JSON, re-checked after B69 at 2026-11-20 18:06 IST; every pas
 | source_set | records |
 |---|---|
 | core_29 | 951 |
-| extended_list | 367 |
+| extended_list | 422 |
 
-Status: P = 833, T = 485 (P = typed witness VQ; T = transcribed from a checked scan image).
+Status: P = 888, T = 485 (P = typed witness VQ; T = transcribed from a checked scan image).
 
-W items (where the interpretation flags a reading or parse as unverified): 106 records.
+W items (where the interpretation flags a reading or parse as unverified): 109 records.
 
 ### 1.2 Records per activity
 
@@ -30,53 +30,53 @@ W items (where the interpretation flags a reading or parse as unverified): 106 r
 | upanayana | 159 | 133 | 26 |
 | vivah | 138 | 116 | 22 |
 | mundan_chudakarana | 96 | 75 | 21 |
-| namkarana | 80 | 65 | 15 |
+| namkarana | 86 | 65 | 21 |
+| travel | 70 | 49 | 21 |
 | upakarma | 64 | 57 | 7 |
 | garbhadhana | 62 | 47 | 15 |
-| travel | 61 | 49 | 12 |
 | pumsavana | 56 | 42 | 14 |
 | annaprashana | 56 | 42 | 14 |
 | simantonnayana | 48 | 42 | 6 |
 | karnavedha | 46 | 35 | 11 |
+| griha_pravesh_new | 37 | 28 | 9 |
 | vidyarambha | 37 | 29 | 8 |
 | vedarambha | 32 | 26 | 6 |
-| griha_pravesh_new | 30 | 28 | 2 |
 | samavartana | 28 | 16 | 12 |
+| jatakarma | 26 | 20 | 6 |
 | bride_entry | 25 | 21 | 4 |
-| jatakarma | 24 | 20 | 4 |
+| bhoomi_pujan_shilanyas | 22 | 11 | 11 |
 | nishkramana | 20 | 16 | 4 |
+| idol_pratishtha | 18 | 6 | 12 |
 | sagai_vagdana | 17 | 13 | 4 |
+| royal_coronation | 16 | 6 | 10 |
 | keshanta | 16 | 15 | 1 |
-| bhoomi_pujan_shilanyas | 15 | 11 | 4 |
-| idol_pratishtha | 12 | 6 | 6 |
-| bath_after_illness | 12 | 0 | 12 |
-| royal_coronation | 11 | 6 | 5 |
+| bath_after_illness | 16 | 0 | 16 |
 | shaving | 10 | 1 | 9 |
+| griha_pravesh_old | 10 | 8 | 2 |
 | ploughing | 10 | 0 | 10 |
 | jewellery_wearing | 9 | 0 | 9 |
 | vastu_shanti | 9 | 7 | 2 |
-| griha_pravesh_old | 8 | 8 | 0 |
+| vehicle_purchase | 9 | 0 | 9 |
+| well_digging | 8 | 1 | 7 |
 | sowing | 8 | 1 | 7 |
 | new_clothes | 8 | 1 | 7 |
-| vehicle_purchase | 8 | 0 | 8 |
+| cattle_trade | 8 | 0 | 8 |
 | business_shop_opening | 8 | 0 | 8 |
-| well_digging | 7 | 1 | 6 |
 | tree_planting | 7 | 0 | 7 |
 | new_grain_eating | 7 | 0 | 7 |
 | chhathi_shashthi_puja | 7 | 7 | 0 |
 | starting_medicine | 7 | 2 | 5 |
+| griha_pravesh_after_travel | 7 | 4 | 3 |
 | grain_storage | 7 | 0 | 7 |
-| cattle_trade | 6 | 0 | 6 |
 | harvest | 6 | 0 | 6 |
 | diksha | 5 | 1 | 4 |
 | yajna_havan | 5 | 0 | 5 |
-| griha_pravesh_after_travel | 5 | 4 | 1 |
 | dviragamana | 4 | 4 | 0 |
+| upaveshana | 3 | 1 | 2 |
 | cradling | 3 | 2 | 1 |
 | new_job | 3 | 0 | 3 |
 | jewellery_manufacture | 3 | 0 | 3 |
 | loans | 3 | 0 | 3 |
-| upaveshana | 2 | 1 | 1 |
 | debt_repayment | 2 | 0 | 2 |
 | property_purchase | 2 | 0 | 2 |
 | surgery_medical | 1 | 1 | 0 |
@@ -89,8 +89,8 @@ W items (where the interpretation flags a reading or parse as unverified): 106 r
 | text (core-29 group, or the work for extended_list) | records |
 |---|---|
 | Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 256 |
+| Kalaprakasika [extended] | 151 |
 | Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 116 |
-| Kalaprakasika [extended] | 96 |
 | Samskara Kaustubha (Anantadeva, NSP 1916) | 85 |
 | Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 78 |
 | Muhurta Chintamani [extended] | 64 |
@@ -248,6 +248,8 @@ W items (where the interpretation flags a reading or parse as unverified): 106 r
 | B81_kalaprakasika_samskaras | 34 | 0 | 0 |
 | B82_kalaprakasika_vivah_garbha | 22 | 0 | 0 |
 | B83_kalaprakasika_agri_goods | 40 | 0 | 0 |
+| B84_kalaprakasika_house_king_deity | 30 | 0 | 0 |
+| B85_kalaprakasika_travel_rest | 25 | 0 | 11 |
 
 ## 2. Gap-list progress (extraction_gaps_pass8, generated 15:07 IST)
 
@@ -429,6 +431,18 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - **Kauthuma GS (B78):** times for garbhādhāna, puṃsavana, jātakarma, naming, candropasthāna, annaprāśana, the 3rd-year vapana and upanayana in the 8th year. The e-text is corrupt, so several readings are marked W.
 - **Kauśika-paddhati (B79):** Keśava gives naming on the 11th or 12th day, after 100 nights, or in a puṇya star; niṣkramaṇa in the 4th month; annaprāśana in the 6th (Paiṭhīnasi), with the child seated on the ground first; cūḍākaraṇa in the 2nd year; upanayana in the 5th or 8th year from conception and in spring; upākarma on the Śrāvaṇa or Proṣṭhapada full moon in Abhijit; jātakarma before the child takes the breast; pārvaṇa homa on the full and new moon; ploughing the day after kṛṣikarma; healing rites at dawn. The godāna and abhicāra-dīkṣā records are marked W.
 - **Bṛhatsaṃhitā (B80):** the nakṣatra-class lists in 97.6–11 cover abhiṣeka, trade, medicine, vehicles, clothes, ornaments and movable work; 97.15 covers saṃskāra, dīkṣā and mekhalā; 97.16 covers house building and entry by lagna. The karaṇa lists in 99.3–5 cover houses, agriculture, trade, medicine and cattle. Marriage is in 99.7–8 and the godhūli hour in 102.13; image installation in 59.20–21; starting a well in 53.123; tree planting in 54.6 and 54.31; ṛtu nights in 77.23–26.
+- **Kālaprakāśikā (B81–B85, English translation by Subramonia Iyer, 1917; quotes are verbatim from the OCR text layer, with errors left as they are):**
+  - Child rites: jātakarma, naming, cradling, niṣkramaṇa, rice feeding, ear-boring.
+  - Cūḍā and shaving; alphabet; upanayana; Veda study (including pradoṣa); samāvartana bath.
+  - Marriage: the ten porutthams; ayana, stars, tithis, signs and weekdays; Jupiter and Venus rising and setting.
+  - Niṣeka, puṃsavana and sīmanta.
+  - Agriculture: ploughing (stars counted from the Sun), sowing (stars counted from Venus), harvest, gathering and drawing grain.
+  - Wealth and goods: treasure, loans of gold, cattle, horses and elephants, contested land; new-grain meal, new clothes, ornaments, making jewels.
+  - Building: foundation and gṛhapraveśa (the text does not separate new and old houses).
+  - Kingship and worship: coronation, riding, installing a deity.
+  - Travel: Sun signs, stars with ghaṭikā exceptions, śūla by star, tithi and weekday, pañcaka; home-coming on the 8th day; bath after illness.
+  - The KP bath-after-illness stars and weekdays agree with the NS 6.45 avoid list (no new conflict).
+  - The remaining 11 activities are closed with NF entries backed by English-regex sweeps of the full text.
 
 
 ## 4. New conflicts (kept verbatim; the source does not rank them unless stated)
@@ -592,6 +606,9 @@ Register `conflicts_pass8.json` (1, all as stated):
 - NEW_JOB-P8-003 (Kalaprakasika ch. XXI, printed p110 / PDF p140 (text line 5341)): KP XXI: hire servants on a Thursday with Jupiter in the lagna. This is from the employer's side, so it fits new_job only by Interp. (W).
 - LEGAL_MATTERS-P8-001 (Kalaprakasika ch. XXI, printed p111 / PDF p141 (text line 5375)): KP XXI: to win contested land, take a handful of its earth when Cancer rises in the 4th quarter of Bharaṇī, Ārdrā, Viśākhā or Hasta. A disputed claim, not a lawsuit as such (Interp., W).
 - VEHICLE_PURCHASE-P8-008 (Kalaprakasika ch. XXIV, printed p117 / PDF p147 (text line 5632)): KP XXIV: to use a new vehicle (like a new cloth or jewel), Venus should be in a kendra or trine in her own, exaltation or friendly sign; 119 also sends a car (and umbrella, throne, etc.) to the new-clothes rules. "Using", not buying (Interp., W).
+- VEHICLE_PURCHASE-P8-009 (Kalaprakasika ch. XXVII, printed p134 / PDF p164 (text line 6234)): KP XXVII: first riding of a horse or other conveyance in Aśvinī, Rohiṇī, Mṛgaśiras, Punarvasu, Maghā, Uttaraphalgunī, Hasta, Citrā, Svāti, Anurādhā, Uttarāṣāḍhā, Śravaṇa, Uttarabhādrapadā and Revatī; tithis except 1, 6, 11 and the full moon; not Sunday or Tuesday. Riding, not buying (Interp., W).
+- WELL_DIGGING-P8-008 (Kalaprakasika ch. XXV, printed p122 / PDF p152 (text line 5784)): KP XXV: Anurādhā, Mūla and Revatī to build a water trough or any water receptacle; a well is not named (Interp., W).
+- BATH_AFTER_ILLNESS-P8-014 (Kalaprakasika ch. XXXI, printed p163 / PDF p193 (text line 7381)): KP XXXI: avoid Chandrāṣṭama, the birth star and the 3rd, 5th, 7th, 10th, 11th(?), 14th, 16th and 22nd from it (OCR unclear, W).
 
 ## 6. Sources
 
@@ -633,6 +650,7 @@ Register `conflicts_pass8.json` (1, all as stated):
 - Each of these was swept over its full text with `pass8_work/kw59.py`.
 - Kauśika-paddhati (Keśava): `sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt`.
 - Bṛhatsaṃhitā (GRETIL, Tripathi ed. with Kern variants): `sources/pass5/gretil_txt/sa_varAhamihira-bRhatsaMhitA.txt`.
+- Kālaprakāśikā: `sources/kalaprakashika_pdf_text.txt` (pdftotext layer of `sources/kalaprakashika.pdf`; the printed page is the bare number at the top of each page, and PDF page = printed + 30, checked against PDF p60). The `pass8_work/kpq.py` helper locates each quote, asserts that it occurs only once, and gives its page, chapter and line.
 
 
 ### 6.1 Texts checked with nothing found
@@ -669,6 +687,7 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 | Valmiki Ramayana | 12 |
 | Brahma Purana | 11 |
 | Atharvaveda Parisistas (Naksatrakalpa, Paris. 1) | 11 |
+| Kalaprakasika | 11 |
 | Gobhila Grhyasutra | 10 |
 | Khadira Grhyasutra | 10 |
 | Jaiminiya Grhyasutra | 9 |
@@ -725,7 +744,7 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 
 ## 8. What is left (resume plan)
 
-Resume from `pass8_work/ledger.json`. The last batch is **B80_brhatsamhita**, a clean boundary; the next batch is **B81_kalaprakasika**. Done and left:
+Resume from `pass8_work/ledger.json`. The last batch is **B85_kalaprakasika_travel_rest**, a clean boundary; the next batch is **B86_muhurtamartanda**. Done and left:
 
 1. **Core-29, priority 1 and 2: DONE.** All 406 core-29 text × main-activity pairs have a record or a nothing-found entry (0 open).
 2. **Core non-gating recheck (69 records): DONE** in B57.
@@ -733,9 +752,9 @@ Resume from `pass8_work/ledger.json`. The last batch is **B80_brhatsamhita**, a 
 4. **Extended sweep (source_set="extended_list"):**
    - the **140 extended priority-1 records: DONE** (B59–B65); the **189 extended non-gating records: DONE** (B66);
    - **work-name normalization: DONE (B71)** in `pass8_work/work_name_map.json` (built by `pass8_work/worknorm.py`; rules.json unchanged): 168 raw names → 29 core-29 groups, 33 extended primary works, 11 modern/secondary and 2 editorial names (not swept);
-   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Tikanikayatra (Varahamihira); Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
-   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **1146** in 22 works; core-29 texts × all 59 activities **1129**; total **2275**.
-     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Shighrabodha (with Hindi commentary) 57; Vishnu Purana 56; Kamika Agama, Purva 56; Brhadaranyaka Upanisad 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Vidyamadhaviya (Vidyamadhava) 54; Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 54; Jyotirnibandha (Shivaraja) 54; Dharmasindhu 54; Kalaprakasika 52; Muhurta Martanda (Narayana) 50; Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 47; Garuda Purana 47; Nirnayasindhu (Kamalakara) 36; Muhurta Ganapati 12.
+   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Kalaprakasika; Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Tikanikayatra (Varahamihira); Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
+   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **1094** in 21 works; core-29 texts × all 59 activities **1129**; total **2223**.
+     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Shighrabodha (with Hindi commentary) 57; Vishnu Purana 56; Kamika Agama, Purva 56; Brhadaranyaka Upanisad 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Vidyamadhaviya (Vidyamadhava) 54; Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 54; Jyotirnibandha (Shivaraja) 54; Dharmasindhu 54; Muhurta Martanda (Narayana) 50; Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 47; Garuda Purana 47; Nirnayasindhu (Kamalakara) 36; Muhurta Ganapati 12.
      - per core-29 group: Agnivesya Grhyasutra 36; Apastamba Grhyasutra 35; Asvalayana Grhyasutra 36; Atharvaveda Samhita 40; Baudhayana Grhyasutra + Grhyasesasutra 39; Bharadvaja Grhyasutra 38; Brahma Purana 43; Brahmanas 45; Gobhila Grhyasutra 36; Hiranyakesi Grhyasutra 37; Jaiminiya Grhyasutra 37; Kathaka 37; Kausitaki Grhyasutra 36; Khadira Grhyasutra 39; Kumarasambhava 45; Mahabharata 42; Manava Grhyasutra 36; Naishadhiyacharita with commentary 45; Paraskara Grhyasutra 35; Ramayana 44; Rgveda Samhita 45; Samskara Ganapati 43; Samskara Kaustubha 39; Samskara Ratnamala 31; Sankhayana Grhyasutra 36; Smritis / Dharmasutras 35; Srauta Sutras 45; Vaikhanasa Grhyasutra 38; Varaha Grhyasutra 36.
    - **Left, in this order:** Kauśika-paddhati (B79), the other muhūrta works (Bṛhatsaṃhitā, Kālaprakāśikā, Muhūrta Mārtaṇḍa, Muhūrta Gaṇapati, Vidyāmādhavīya, Muhūrta Prakāśa, Jyotirnibandha, Śīghrabodha, Vasiṣṭha Saṃhitā), then the Gṛhya Sūtras, Dharma Sūtras, Smṛtis (incl. GRETIL Yama smṛti `sources/pass5/gretil_txt/sa_yamasmRti-s.txt`), Nibandhas (Nirṇayasindhu, Dharmasindhu, Caturvarga-cintāmaṇi, Vīramitrodaya, Brahmakarmasamuccaya), Purāṇa sections (Garuḍa, Viṣṇu, Matsya, Mārkaṇḍeya, Brahmavaivarta, Devībhāgavata) and Vāstu works (Viśvakarma Prakāśa, Kāmika Āgama).
    - Method for whole-text sweeps (B74 on): `pass8_work/kw59.py` keyword regexes per activity, `pass8_work/xsweep.py` to list hits, `pass8_work/nfb.py` to build NF entries; for very noisy texts only the hits that also hold a time term (kw59.TIME) are read, and the NF `searched` field says so.
