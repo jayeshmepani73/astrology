@@ -3693,7 +3693,76 @@
       "result": "no timing rule for this activity",
       "note": "",
       "batch": "B25b_nf_av_parisista"
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "work": "Baudhayana Grhyasutra",
+      "source_set": "core_29",
+      "edition": "TITUS typed e-text, L. Srinivasachar and R.S. Sastri ed. (Grhyasutra proper, Prasnas 1-4); TITUS numbering; no print-page collation",
+      "local_copy": "sources/pass5/titus/baudhayana_gs.txt",
+      "searched": "whole local e-text, all sutras (2537 units), keyword regex: pravāsād|proṣyetya|viproṣya|pravāsāt|pravāsādetyāgataṃ; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text)",
+      "result": "no timing rule stated for this activity",
+      "note": "GS 3.? \"pravāsādetyāgataṃ vā putram etair evābhimantrayate\" (the return-from-journey greeting of a son) exists, but no time, day, star or other timing condition is attached to the return or to re-entry.",
+      "batch": "B38a_baudhayana_house_travel"
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "work": "Jaiminiya Grhyasutra",
+      "source_set": "core_29",
+      "edition": "GRETIL typed e-text, no source stated in e-text (cf. Caland ed.); labels JaimGS_n.n follow the passage, so a sutra belongs to the khanda whose label FOLLOWS it; GRETIL labels (labels follow the sutra in the e-text)",
+      "local_copy": "sources/pass5/sa_jaiminIyagRhyasUtra.txt",
+      "searched": "whole local e-text, all sutras (32 units), keyword regex: pravāsād|proṣyetya|viproṣya|pravāsāt; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text)",
+      "result": "no timing rule stated for this activity",
+      "note": "JaimGS 1.? \"pravāsādetya putrāṇāṃ mūrdhānam upajighrati\" (return greeting of sons) has no timing condition.",
+      "batch": "B38c_jaiminiya_house"
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "work": "Manava Grhyasutra",
+      "source_set": "core_29",
+      "edition": "GRETIL typed e-text, Sansknet input from R.H. Sastri ed.; GRETIL labels (labels follow the sutra in the e-text)",
+      "local_copy": "sources/pass5/sa_mAnavagRhyasUtra-maitrAyaNIyamAnavagRhyasUtra.txt",
+      "searched": "whole local e-text, all sutras (539 units), keyword regex: pravāsād|proṣyetya|viproṣya|pravāsāt; every keyword hit and the next 3 units containing timing words were printed and read (not a full read of the text)",
+      "result": "no timing rule stated for this activity",
+      "note": "ManGS 1.18.6 \"iti pravāsādetya putrasya mūrddhani japet\" has no timing condition.",
+      "batch": "B38d_manava_nf"
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "work": "Samskara Kaustubha (Anantadeva)",
+      "source_set": "core_29",
+      "edition": "Nirnaya Sagar Press 1916, ed. Wasudeva Lakshmana Shastri Paniskar; archive.org page images (pothi format); cited by image number and printed margin folio where visible",
+      "local_copy": "sources/pass8/sk/sk_search.txt",
+      "searched": "whole archive.org OCR search text (all leaves via hOCR page index), Devanagari regex: गृहप्रवे|ग्रहप्रवे|गहप्रवे|वास्तु|नवगृह|जीर्णगृह|प्रवासाद|प्रवासागत|प्रोष्यागत|प्रोषित; every hit read in OCR context; page images viewed for n88, n479 and n480 only; the n142, n473 and n484 hits were read in OCR only (W); the table of contents (leaf 21) was also read",
+      "result": "no timing rule stated for this activity",
+      "note": "The work is a saṃskāra nibandha. Its \"gṛhapraveśanīya homa\" (n473) is the bride's post-wedding entry rite (recorded as bride_entry in B46), not a new-house entry. vāstukaraṇa appears only in the prohibition for the husband of a pregnant woman (n88, B47). OCR quality is moderate; W: a hit may have been missed.",
+      "batch": "B47_kaustubha_garbhinipati_and_griha_nf",
+      "core_29_text": "Samskara Kaustubha (Anantadeva, NSP 1916)"
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "work": "Samskara Kaustubha (Anantadeva)",
+      "source_set": "core_29",
+      "edition": "Nirnaya Sagar Press 1916, ed. Wasudeva Lakshmana Shastri Paniskar; archive.org page images (pothi format); cited by image number and printed margin folio where visible",
+      "local_copy": "sources/pass8/sk/sk_search.txt",
+      "searched": "whole archive.org OCR search text (all leaves via hOCR page index), Devanagari regex: गृहप्रवे|ग्रहप्रवे|गहप्रवे|वास्तु|नवगृह|जीर्णगृह|प्रवासाद|प्रवासागत|प्रोष्यागत|प्रोषित; every hit read in OCR context; page images viewed for n88, n479 and n480 only; the n142, n473 and n484 hits were read in OCR only (W); the table of contents (leaf 21) was also read",
+      "result": "no timing rule stated for this activity",
+      "note": "No jīrṇa-gṛha or old-house re-entry timing found; the only \"जीर्ण\" hits concern old vessels in the vadhūpraveśa preparations (n479).",
+      "batch": "B47_kaustubha_garbhinipati_and_griha_nf",
+      "core_29_text": "Samskara Kaustubha (Anantadeva, NSP 1916)"
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "work": "Samskara Kaustubha (Anantadeva)",
+      "source_set": "core_29",
+      "edition": "Nirnaya Sagar Press 1916, ed. Wasudeva Lakshmana Shastri Paniskar; archive.org page images (pothi format); cited by image number and printed margin folio where visible",
+      "local_copy": "sources/pass8/sk/sk_search.txt",
+      "searched": "whole archive.org OCR search text (all leaves via hOCR page index), Devanagari regex: गृहप्रवे|ग्रहप्रवे|गहप्रवे|वास्तु|नवगृह|जीर्णगृह|प्रवासाद|प्रवासागत|प्रोष्यागत|प्रोषित; every hit read in OCR context; page images viewed for n88, n479 and n480 only; the n142, n473 and n484 hits were read in OCR only (W); the table of contents (leaf 21) was also read",
+      "result": "no timing rule stated for this activity",
+      "note": "\"Pravāsād āgata\" passages (n142: the father returning from travel greets his son; n484: the Agni-holder's pravāsa rules) carry no timing for re-entering the house.",
+      "batch": "B47_kaustubha_garbhinipati_and_griha_nf",
+      "core_29_text": "Samskara Kaustubha (Anantadeva, NSP 1916)"
     }
   ],
-  "updated": "2026-11-20 15:58 IST"
+  "updated": "2026-11-20 16:27 IST"
 }

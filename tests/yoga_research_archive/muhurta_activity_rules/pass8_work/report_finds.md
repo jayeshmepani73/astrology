@@ -1,0 +1,50 @@
+- **Saṃskāra Ratnamālā (core-29) is now covered for every main activity.** Records come from page images, transcribed (TRANSCRIBED / status T), and each cites its printed page and scan image.
+  - **Part 1 (ASS 39, 1899):**
+    - upanayana pp.170–179
+    - vedādhyayana pp.308–310
+    - samāvartana pp.370–371
+    - vivāha-kāla pp.456–475
+    - pratikūla pp.480–482
+    - vadhūpraveśa pp.567–569
+    - garbhādhāna pp.680–681 and 694
+    - gṛhakaraṇa, vāstuśamana and gṛhapraveśa pp.804–809
+  - **Part 2** (found this pass on archive.org): puṃsavana p.811, sīmanta pp.821–822, jātakarma p.833, ṣaṣṭhī-pūjana p.846, nāmakaraṇa pp.849–851, first garment and karṇavedha pp.872–874, niṣkramaṇa p.886, upaveśana and annaprāśana pp.891–893, cūḍākarma pp.898–900, akṣarasvīkāra pp.904–905.
+- **Previously no-record pairs that now have records:**
+  - simantonnayana, chhathi_shashthi_puja (Bālatantra: 6th or 5th day, pradoṣa, night vigil), griha_pravesh_new, griha_pravesh_old and griha_pravesh_after_travel (SRM p.809: the entry rite serves both a new house and return from another village), and karnavedha, all in the Ratnamālā.
+  - Baudhāyana GS 3.5.5 (vāstoṣpatīya before first occupying a new house) and 3.5.2 (vāstoṣpatīya before departing after a stay of ten or more).
+  - Hiraṇyakeśi GS 1.8.27.9–10 (Anurādhā vāstuśamana, then the first fire inside the house at night).
+- **Gṛhapraveśa timing (SRM p.807, from the second archive.org scan because the main scan lacks pp.806–807):**
+  - Months: Nārada (Māgha, Phālguna, Vaiśākha, Jyeṣṭha good; Mārgaśīrṣa, Kārttika middling).
+  - Nakṣatras: Ratnakośa.
+  - Cāturmāsya ban: Jyotirgrantha.
+  - Sun-nakṣatra exclusion: Mārtaṇḍa.
+  - Day vs night: Vasiṣṭha.
+  - Uttarāyaṇa for a permanent house, any time for a thatched one.
+- **Day/night by type of entry (SRM p.567, Smṛtisāgara / Jyotirnibandha):**
+  - bride entry at night;
+  - new house by day;
+  - repaired old house by night or day.
+- **Explicit exemptions from the general gates:**
+  - garbhādhāna: "nātra guruśukrāstamalamāsādiniṣedhaḥ" (p.694);
+  - nāmakaraṇa at its prescribed time ignores malamāsa and combustion, and within the 12 days ignores tithi and nakṣatra quality (p.850);
+  - Bṛhaspati (p.851): any act whose time is fixed by month or day count is not barred by Jupiter or Venus combustion;
+  - Māṇḍavya (p.569): combustion is no bar for daily travel, an old house, rites up to annaprāśana, or bride entry;
+  - Lalla (p.568): no pratiśukra for return into one's own house or town, at marriage, or for a new bride;
+  - adhika-māsa permitted for sīmanta, puṃsavana and jātakarma (p.833).
+- **Precedence statements:**
+  - SRM p.179: "mukhyo vidhiḥ svaśāstrokta itaraḥ syāt tu saṃkaṭe";
+  - SRM p.474: the Rājamārtaṇḍa sāpekṣa/nirapekṣa method;
+  - SRM p.850: the primary time window overrides the quality checks.
+- **Keyword-miss correction:** the Baudhāyana travel nothing-found entry (B11b) was withdrawn because the regex missed "prayāsyan" (GS 3.5.2). The travel keyword set was widened (prayāsy|prayāṇ|pravatsy|yāsyan) and re-run over every travel nothing-found text, and no other timing hit was found. This is logged in the ledger notes and the backup is `pass8_work/nf_bak_before_B38.json`.
+- **Data fix:** the 101 Part 2 records had inherited the Part 1 URL. They were repointed to the Part 2 item (backup `pass8_work/rules_pass8_additions.bak_before_p2url.json`).
+
+**Saṃskāra Kaustubha (B41–B47, 85 records, 3 nothing-found):**
+- Kāla sections were transcribed from the page images for puṃsavana, sīmanta, nāmakaraṇa, cradling, annaprāśana, karṇavedha, cūḍā, akṣarasvīkāra, upanayana (with Veda-wise nakṣatra lists), vivāha, vāgdāna, vadhūpraveśa and dvirāgamana.
+- **Kṣaya-pakṣa (n419, Jyotirnibandha):** no upanayana, marriage, house-starting or travel in a fortnight of 13 days. Caṇḍeśvara gives the same rule for marriage. A kṣaya-pakṣa detector is needed.
+- **Vadhūpraveśa (n479–480):**
+  - even days 6/8/10 after the wedding (Nārada), or an even tithi within 16 days;
+  - inside that window, nakṣatra, tithi, yoga and weekday need not be checked (an exemption window);
+  - Māṇḍavya: guru-śukra combustion is no bar.
+- **Dvirāgamana (n480):** Māgha, Phālguna or Vaiśākha, bright fortnight (Ṛkṣoccaya). Pratiśukra applies only to dvirāgamana. A conflicting "no pratiśukra at dvirāgamana" line is recorded with W.
+- **Performer-state prohibition (n88, Kālavidhāna):** the husband of a pregnant woman must avoid long journeys, house-building, marriage and shaving.
+- Gṛhapraveśa (new, old and after travel) has no timing rule in Kaustubha; these are recorded as nothing-found.

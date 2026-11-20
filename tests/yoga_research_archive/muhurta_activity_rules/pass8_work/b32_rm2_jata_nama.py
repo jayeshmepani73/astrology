@@ -1,5 +1,6 @@
 import add8
 from rm2 import r,m,D,C
+from b26_rm_upan import G
 J='Jātakarma';N='Nāmakaraṇa'
 X=[
 r('jatakarma','nakshatra','मृदुध्रुवक्षिप्रचरेषु भेषु चारिक्तपर्वाख्यदिनेषु कार्यम् । शुभग्रहाणां दिनवर्गलग्ने तज्जातकर्म त्वथ नामकर्म',833,'Vasiṣṭha',D,J,'SRM2 p.833 (Vasiṣṭha, for jātakarma done after the impurity ends): in mṛdu, dhruva, kṣipra or cara nakṣatras, not on riktā or parvan days, on a benefic\'s weekday, varga and lagna. The same rule covers nāmakarma. Śrīdhara\'s classification of the nakṣatras is given on the same page.','prefer',context_quote='एतच्च जन्मदिवसेऽमासंक्रान्त्यादिसत्त्वे न कार्यम्'),
