@@ -1,0 +1,15 @@
+"""B77: Brhadyatra (Varahamihira, ed. Pingree; GRETIL file yogayAtrA-edpingree), travel text: full-text sweep (keyword + time term) for its 56 open activities."""
+import add8,nfb
+W='Brhadyatra (Varahamihira)';LC='sources/pass5/sa_varAhamihira-yogayAtrA-edpingree.txt'
+META=dict(source_work=W,source_class='muhurta_text',text_type='electional_treatise (royal journey)',edition='GRETIL e-text (input M. Sugita 1998) of D. Pingree ed., Brhadyatra, Government of Tamil Nadu 1972 (GRETIL file name yogayAtrA-edpingree); labels BY_chapter.verse follow the verse',url='https://gretil.sub.uni-goettingen.de/',witness='typed e-text',source_set='extended_list')
+R=[dict(activity='business_shop_opening',factor='karana',quote='garam api kaiś cic chastaṃ vaṇijaṃ ca vaṇikkriyāsv eva',quote_kind='VQ',local_copy=LC,source_activity_pair_support='contextual_activity',basis='"vaṇik-kriyā" (trading acts) named',citation='Brhadyatra 6.1',cv='BY_6.1',polarity='prescribe',interp='BY 6.1 (= TY 3.1): karaṇas other than gara, vaṇij and viṣṭi are good for the march; some praise gara too, and vaṇij only for trading acts. Trade, not shop opening as such (Interp.).',context_quote='garavaṇijaviṣṭiparivarjitāni karaṇāni yātur iṣṭāni'),
+ dict(activity='yajna_havan',factor='event_relative_day',quote='tryaham atha vijayasnānaṃ gṛhayajñaṃ saptame divase',quote_kind='VQ',local_copy=LC,source_activity_pair_support='contextual_activity',basis='pre-march rite programme',citation='Brhadyatra 15.1',cv='BY_15.1',polarity='prescribe',interp='BY 15.1: in the seven days before the march: guhyaka worship for three days, then the victory bath for three days, and the "gṛhayajña" on the seventh day (W: gṛha- or graha-yajña; tied to the march only).',context_quote='yātrārvāk saptāhād guhyakasāhāyakaṃ tryahaṃ pūrvam')]
+NOTES={'new_job':'BY 4.7 "bhṛtyarthaṃ pavanāśvisūryagurubheṣu": a march undertaken to gain servants/followers, in Svātī, Aśvinī, Hasta and Puṣya; a purpose of travel (travel is already covered), not taking up service.',
+ 'royal_coronation':'BY 17.9 jayābhiṣeka is the victory consecration of the king before the march (pre-march rite), not a coronation; other hit is a planetary result ("abhiṣeka" as an outcome).',
+ 'griha_pravesh_old':'"praveśe" in a list of acts for a horā/lagna judgement (with battle and lost-path search); no old-house rule.',
+ 'medicine_preparation':'"sarvauṣadhi" water is for the king\'s bath before the march.','starting_medicine':'"sarvauṣadhi" water is for the king\'s bath before the march.',
+ 'boat_building':'no boat-building rule; the line "gauyānam iṣṭaṃ jalarāśilagne" (a journey by a conveyance in a watery lagna; possibly nauyāna, W) is travel.'}
+DEF='the hits that hold a time term are journey rules, horā/lagna results, omens or word noise (e.g. "phala", "vṛddhi", "yāna"); none gives a time for this activity.'
+acts=[a for a in nfb.open_acts(W) if a not in('business_shop_opening','yajna_havan')]
+NF=nfb.build(W,META['edition'],LC,acts,NOTES,DEF,'Brhadyatra',time=True)
+add8.add('B77_brhadyatra',META,R,nf=NF)

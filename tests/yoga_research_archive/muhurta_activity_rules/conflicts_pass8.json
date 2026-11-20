@@ -1,0 +1,111 @@
+{
+  "revision": "pass8",
+  "conflicts": [
+    {
+      "id": "P8-C01",
+      "status": "UNRESOLVED",
+      "title": "Bath after illness: Agni Purana 121.14-15 prescribes stars and weekdays that the Narada texts and MC 2.40 exclude",
+      "record_ids": [
+        "BATH_AFTER_ILLNESS-P8-011",
+        "BATH_AFTER_ILLNESS-P8-012",
+        "BATH_AFTER_ILLNESS-P8-009",
+        "BATH_AFTER_ILLNESS-P8-010",
+        "BATH_AFTER_ILLNESS-P8-007",
+        "BATH_AFTER_ILLNESS-P8-008",
+        "BATH_AFTER_ILLNESS-P8-001",
+        "BATH_AFTER_ILLNESS-P8-004"
+      ],
+      "readings": {
+        "BATH_AFTER_ILLNESS-P8-011": {
+          "citation": "Agni Purana 121.14cd",
+          "factor": "nakshatra",
+          "source_work": "Agni Purana",
+          "local_copy": "sources/pass5/gretil_txt/sa_agnipurANa.txt",
+          "verbatim": [
+            "pūrvātrayaṃ(1) maghā yāmyaṃ pāvanaṃ(2) śravaṇatrayaṃ",
+            "bhaumādityaśanervāre snātavyaṃ rogamuktitaḥ"
+          ],
+          "interpretation": "AP 121.14cd-15ab: bathing after recovery in the three Pūrvas, Maghā, Bharaṇī, Svātī(?) (\"pāvana\", W) and the Śravaṇa triad. This differs from NS 6.45 and NP 1.56.189 (avoid lists)."
+        },
+        "BATH_AFTER_ILLNESS-P8-012": {
+          "citation": "Agni Purana 121.15ab",
+          "factor": "vara",
+          "source_work": "Agni Purana",
+          "local_copy": "sources/pass5/gretil_txt/sa_agnipurANa.txt",
+          "verbatim": [
+            "bhaumādityaśanervāre snātavyaṃ rogamuktitaḥ"
+          ],
+          "interpretation": "AP 121.15ab: on Tuesday, Sunday or Saturday."
+        },
+        "BATH_AFTER_ILLNESS-P8-009": {
+          "citation": "Narada Samhita 6.45 (Khemraj 1906, PDF p.87)",
+          "factor": "nakshatra",
+          "source_work": "Narada Samhita (Jyotisha)",
+          "local_copy": "sources/pass8/ns/transcriptions_pass8_ns.txt",
+          "verbatim": [
+            "स्थिरेष्वदितिसर्पान्त्यपितृमारुतभेषु च",
+            "न कुर्याद्रोगमुक्तश्च स्नानं वारेंदुशुक्रयोः"
+          ],
+          "interpretation": "NS 6.45: one freed from illness does not bathe in the fixed (sthira) stars, Punarvasu, Āśleṣā, Revatī, Maghā or Svātī (Hindi gloss)."
+        },
+        "BATH_AFTER_ILLNESS-P8-010": {
+          "citation": "Narada Samhita 6.45 (Khemraj 1906, PDF p.87)",
+          "factor": "vara",
+          "source_work": "Narada Samhita (Jyotisha)",
+          "local_copy": "sources/pass8/ns/transcriptions_pass8_ns.txt",
+          "verbatim": [
+            "न कुर्याद्रोगमुक्तश्च स्नानं वारेंदुशुक्रयोः"
+          ],
+          "interpretation": "NS 6.45: nor on Monday or Friday."
+        },
+        "BATH_AFTER_ILLNESS-P8-007": {
+          "citation": "Narada Purana 1.56.189",
+          "factor": "nakshatra",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "local_copy": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+          "verbatim": [
+            "sthireṣvaditisārpāntyapitṛmārutabheṣu ca",
+            "na kuryādrogamuktasya snānamāhīṃ duśukrayoḥ"
+          ],
+          "interpretation": "NP 1.56.189: no bath for one freed from illness in the sthira stars, Punarvasu, Āśleṣā, Revatī, Maghā or Svātī; agrees with MC 2.40."
+        },
+        "BATH_AFTER_ILLNESS-P8-008": {
+          "citation": "Narada Purana 1.56.189",
+          "factor": "vara",
+          "source_work": "Narada Purana (Purvabhaga 1.56, jyotisha)",
+          "local_copy": "sources/pass5/gretil_txt/sa_nAradapurANa.txt",
+          "verbatim": [
+            "na kuryādrogamuktasya snānamāhīṃ duśukrayoḥ"
+          ],
+          "interpretation": "NP 1.56.189: nor on Monday or Friday (Interp. of the corrupt \"āhīṃduśukrayoḥ\" = \"ahni indu-śukrayoḥ\")."
+        },
+        "BATH_AFTER_ILLNESS-P8-001": {
+          "citation": "MC 2.40",
+          "factor": "nakshatra",
+          "source_work": "Muhurta Chintamani",
+          "local_copy": "sources/pass6/typed/mc_raw.txt",
+          "verbatim": [
+            "व्यन्त्यादितिध्रुवमघाऽनिलसार्पधिष्ण्ये",
+            "स्नानं रुजा विरहितस्य जनस्य शस्तं"
+          ],
+          "interpretation": "MC 2.40 with the Pīyūṣadhārā: the \"vi-\" governs the whole compound, so Revatī (antya), Punarvasu, the dhruva stars, Maghā, Svātī and Āśleṣā (nine stars) are excluded; the bath is good in the other 18."
+        },
+        "BATH_AFTER_ILLNESS-P8-004": {
+          "citation": "MC 2.40",
+          "factor": "vara",
+          "source_work": "Muhurta Chintamani",
+          "local_copy": "sources/pass6/typed/mc_raw.txt",
+          "verbatim": [
+            "रिक्ते तिथौ चरतनौ विकवीन्दुवारे",
+            "स्नानं रुजा विरहितस्य जनस्य शस्तं"
+          ],
+          "interpretation": "MC 2.40: on a weekday other than Friday (kavi) and Monday (indu) (the Pīyūṣadhārā: \"कविः शुक्रः, इन्दुश्चन्द्रः, आभ्यां रहितेषु वारेषु\"). Kaśyapa, quoted there, also forbids those two weekdays."
+        }
+      },
+      "exposed_by": "B72 (AP 121) against B67, B68, B70",
+      "note": "AP 121.14cd-15ab prescribes the bath after recovery (snātavyaṃ rogamuktitaḥ) in the three Pūrvas, Maghā, Bharaṇī (yāmya), pāvana (Svātī? W) and the Śravaṇa triad, on Tuesday, Sunday or Saturday. NS 6.45 and NP 1.56.189 forbid it in the sthira stars, Punarvasu, Āśleṣā, Revatī, Maghā and Svātī and on Monday/Friday; MC 2.40 excludes the same nine stars and the Venus/Moon days (with the Pīyūṣadhārā). Overlap: Maghā (and Svātī if pāvana = Svātī) is prescribed by AP and forbidden by NS/NP/MC; the AP weekdays do not clash with the NS/NP forbidden days. Unresolved; no ranking imposed."
+    }
+  ],
+  "notes": "Pass-8 conflicts. Readings kept verbatim from the cited records; no winner, union or intersection imposed.",
+  "updated": "2026-11-20 17:47 IST"
+}

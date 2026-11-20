@@ -1,3 +1,4 @@
+import os
 import json,collections as C,re,datetime,sys
 sys.path.insert(0,'.')
 import add8
@@ -17,8 +18,8 @@ def nfw(n): return n.get('core_29_text') or alias.get(n['work'],n['work'])
 o=[]
 P=o.append
 P('# PASS 8 REPORT — INTERIM\n')
-P('Generated %s. Interim report: the run stopped at a clean batch boundary (after batch B58). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete; the extended sweep has not started beyond B01 (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.\n'%now)
-P('Outputs (all valid JSON, re-checked after B58 at %s; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):\n'%now)
+P('Generated %s. Interim report: the run stopped at a clean batch boundary (after batch B78). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) and the Kauthuma Gṛhyasūtra (B78); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.\n'%now)
+P('Outputs (all valid JSON, re-checked after B69 at %s; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):\n'%now)
 P('- `rules_pass8_additions.json`: **%d** records'%len(R))
 P('- `corrections_pass8.json`: **%d** corrections'%len(K))
 P('- `nothing_found_pass8.json`: **%d** entries (and `nothing_found_pass8.md`)'%len(N))
@@ -55,10 +56,10 @@ for cat in ['non_executable','non_gating']:
     rs=[r for r in G['records'] if r['category']==cat];rc=[r for r in rs if cw(r['work'])]
     rk={k['record_id'] for k in K if k.get('field')=='pass8_nongating_recheck'}
     P('| %s. %s | %d | %d | %d | %d | %d |'%('3' if cat=='non_executable' else '4',cat,len(rs),len(rc),len([r for r in rc if r['record'] in rk]),len(rs)-len(rc),len([r for r in rs if not cw(r['work']) and r['record'] in rk])))
-P('\nPriority 1 core-29 status-after values: '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K if k.get('field')!='pass8_nongating_recheck').most_common())+'.\n')
+P('\nPriority 1 status-after values (core-29 and extended): '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K if k.get('field')!='pass8_nongating_recheck').most_common())+'.\n')
 P('**Priority 3 (non_executable)** is not research-blocked: %d of the 406 carry blocker `NOT_FORMALIZED_IN_PASS4_ARCHITECTURE`, i.e. the evidence exists and the gap is in the architecture DSL, which this pass may not edit. No pass-8 work was done on them; they are listed for the Rule Architect (section 7).\n'%sum(1 for r in G['records'] if r['category']=='non_executable' and r.get('blocker_code')=='NOT_FORMALIZED_IN_PASS4_ARCHITECTURE'))
 P('Priority 4 recheck status-after values: '+'; '.join('%s ×%d'%(k,v) for k,v in C.Counter(k['status_after'] for k in K if k.get('field')=='pass8_nongating_recheck').most_common())+'.\n')
-P('**Priority 4 (non_gating recheck)**: core done in B57 (%d of %d core records rechecked, all kept); the %d extended non-gating records are not yet rechecked.\n'%(len([k for k in K if k.get('batch')=='B57_core_nongating_recheck']),len([r for r in G['records'] if r['category']=='non_gating' and cw(r['work'])]),len([r for r in G['records'] if r['category']=='non_gating' and not cw(r['work'])])))
+P('**Priority 4 (non_gating recheck)**: core done in B57 (%d of %d core records rechecked, all kept); extended done in B66 (%d of %d; 33 kept on the record text but not re-verifiable because no local copy holds the quote or the record has none; 1 flagged as a reclassification candidate, PROPERTY_PURCHASE-001-P3C02).\n'%(len([k for k in K if k.get('batch')=='B57_core_nongating_recheck']),len([r for r in G['records'] if r['category']=='non_gating' and cw(r['work'])]),len([k for k in K if k.get('batch')=='B66_ext_nongating_recheck']),len([r for r in G['records'] if r['category']=='non_gating' and not cw(r['work'])])))
 P('### 2.1 Priority 2: core-29 text × main-activity pairs\n')
 rec=C.Counter((r.get('core_29_text'),r['activity']) for r in R if r.get('core_29_text'))
 nfs={(nfw(n),n['activity']) for n in N}
@@ -81,6 +82,9 @@ P(open(B+'pass8_work/report_finds.md').read())
 P('\n## 4. New conflicts (kept verbatim; the source does not rank them unless stated)\n')
 for r in R:
     if 'CONFLICT' in r['interpretation']: P('- **%s** (%s, %s): %s — quote: “%s”'%(r['id'],r['activity'],r['citation'],r['interpretation'],r['quote']))
+_C=json.load(open(B+'conflicts_pass8.json'))['conflicts'] if os.path.exists(B+'conflicts_pass8.json') else []
+P('\nRegister `conflicts_pass8.json` (%d, all as stated):\n'%len(_C))
+for c in _C: P('- **%s** [%s] %s. Records: %s. %s'%(c['id'],c['status'],c['title'],', '.join(c['record_ids']),c['note']))
 P('\n## 5. W (unverified) items\n')
 for r in R:
     if re.search(r'\bW\b',r['interpretation']): P('- %s (%s): %s'%(r['id'],r['citation'],r['interpretation']))

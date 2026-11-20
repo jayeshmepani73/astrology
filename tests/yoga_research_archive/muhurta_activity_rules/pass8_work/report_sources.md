@@ -19,3 +19,20 @@
 - **Naiṣadhīyacarita, now worked (B55):** sa.wikisource cantos 1–22 via `action=raw` (`sources/pass8/naish/naish_c01–22.txt`, `naish_cantos.json`); NSP 1933 edition with Nārāyaṇa's Prakāśa, archive.org `uvuh_naishadhiya-charita-by-shri-harsha-naishadhiya-prakasha-by-narayana-edited-by-si` (hOCR search text + images n565, n582, n592, n614, n648). Mallinātha's Jīvātu (Chowkhamba 1954 items, Jivananda 1898 cantos 1–11) located on archive.org but not used. The old `naishadha_rgfb.txt` OCR was used only to locate the 15.8 commentary.
 - Yama smṛti: a GRETIL copy exists at `sources/pass5/gretil_txt/sa_yamasmRti-s.txt` (earlier "not obtained" is superseded); not swept this pass.
 - Ratnamālā Part 1: vāgdāna now worked from the image (p.529, n536, B54); the sāgnika pravāsa section (pp.792–803) was read in OCR only (procedure, no timing).
+- Pass-8 additions this turn (all under `sources/pass8/`): Muhūrta Mārtaṇḍa with Mārtaṇḍa-vallabha, IA djvu text `mm/mm_djvu.txt` (archive.org `crzy-muhurta-martanda-with-martanda-vallabha-commentary`, fetched 2026-11-20 17:19 IST); Muhūrta Gaṇapati 1885 IA djvu text `mg/mg_djvu.txt` (unusable OCR); Joshi-edition Pīyūṣadhārā page images PDF 149, 160, 293 transcribed into `mc/transcriptions_pass8_mc.txt`.
+
+### B70–B72
+- NS Khemraj 1906: PDF pages 87 and 241 were also range-fetched (sources/pass3/Narada_source_pdfpage{87,241}.pdf). Images read: PDF 66, 67, 81, 85, 87, 154, 195, 241.
+- Agni Purāṇa: GRETIL `sources/pass5/gretil_txt/sa_agnipurANa.txt`, ch.121 (ap_121.009–053).
+- Working map: `pass8_work/work_name_map.json` (worknorm.py), not part of rules.json.
+
+### B73–B78
+- Agni Purāṇa, GRETIL `sa_agnipurANa.txt`, whole text searched (B73).
+- Vivāhapaṭala: `sources/pass5/sa_varAhamihira-vivAhapaTala.txt`.
+- Ṭikanikayātrā: `sources/pass5/gretil_txt/sa_varAhamihira-tikanikayAtra.txt`.
+- Yogayātrā (ed. Jha): `sources/pass5/gretil_txt/sa_varAhamihira-yogayAtrA-edjha.txt`.
+- Bṛhadyātrā (ed. Pingree): `sources/pass5/sa_varAhamihira-yogayAtrA-edpingree.txt`.
+- Kauthuma GS: `sources/pass5/gretil_txt/sa_kauthumagRhyasUtra.txt`.
+- Each of these was swept over its full text with `pass8_work/kw59.py`.
+- Kauśika-paddhati (Keśava): `sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt`.
+- Bṛhatsaṃhitā (GRETIL, Tripathi ed. with Kern variants): `sources/pass5/gretil_txt/sa_varAhamihira-bRhatsaMhitA.txt`.

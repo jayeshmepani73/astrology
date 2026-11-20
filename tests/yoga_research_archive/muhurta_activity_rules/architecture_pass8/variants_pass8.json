@@ -1,0 +1,1498 @@
+{
+ "groups": [
+  {
+   "activity_ids": [
+    "annaprashana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-ANNA-JANMA-NAK",
+   "notes": [
+    "SG p.582",
+    "SG p.583",
+    "SRM2 p.893 Jyotirarnava (Narada permit limited to kshatriyas, per text)"
+   ],
+   "options": [
+    {
+     "id": "FORBID",
+     "implicit": false,
+     "member_clause_ids": [
+      "ANNAPRASHANA-P8-028"
+     ],
+     "member_record_ids": [
+      "ANNAPRASHANA-P8-028"
+     ]
+    },
+    {
+     "id": "NARADA_PERMIT",
+     "implicit": false,
+     "member_clause_ids": [
+      "ANNAPRASHANA-P8-038"
+     ],
+     "member_record_ids": [
+      "ANNAPRASHANA-P8-038"
+     ]
+    },
+    {
+     "id": "VIDHIRATNA_FORBID",
+     "implicit": false,
+     "member_clause_ids": [
+      "ANNAPRASHANA-P8-039"
+     ],
+     "member_record_ids": [
+      "ANNAPRASHANA-P8-039"
+     ]
+    }
+   ],
+   "profiles": [
+    "annaprashana::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root",
+    "annaprashana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "CROSS_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-ASVGS-VIVAH-SARVAKALA",
+   "notes": [
+    "correction: AsvGS 1.4.2 alternative view 'sarvakalam eke vivaham'"
+   ],
+   "options": [
+    {
+     "id": "EKE_ANY_TIME",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-019"
+     ],
+     "member_record_ids": [
+      "VIVAH-019"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "vivah::Asvalayana Grhyasutra::single::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-CAULA-MOTHER-PREGNANT",
+   "notes": [
+    "(W: 'after 5th month' ordinal basis)"
+   ],
+   "options": [
+    {
+     "id": "JYOTIRNARADA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-053a"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-053"
+     ]
+    },
+    {
+     "id": "VASISHTHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-053b"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-053"
+     ]
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-JAIMGS-CAULA-YEAR",
+   "notes": [
+    "JaimGS 1.11: third year, or third from conception per some"
+   ],
+   "options": [
+    {
+     "id": "BOTH_STATED",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-013"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-013"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Jaiminiya Grhyasutra::jaimgs_gretil::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "bride_entry"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-MANGS-VADHU-ENTRY",
+   "notes": [
+    "'or at the Brahmins' word' (not computable)",
+    "correction: astamite = after sunset, no end bound stated (night flag = sunset to next sunrise)"
+   ],
+   "options": [
+    {
+     "id": "AFTER_SUNSET",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-011a"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-011"
+     ]
+    },
+    {
+     "id": "BRAHMANA_VACANA",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-011b"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-011"
+     ]
+    }
+   ],
+   "profiles": [
+    "bride_entry::Manava Grhyasutra::single::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "jewellery_wearing"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-MC-ORNAMENT-EXTRA",
+   "notes": [
+    "vishvaghasra paksha (gurvaditya undefined)"
+   ],
+   "options": [
+    {
+     "id": "OTHERS",
+     "implicit": false,
+     "member_clause_ids": [
+      "JEWELLERY_WEARING-P8-002c"
+     ],
+     "member_record_ids": [
+      "JEWELLERY_WEARING-P8-002"
+     ]
+    },
+    {
+     "id": "SOME",
+     "implicit": false,
+     "member_clause_ids": [
+      "JEWELLERY_WEARING-P8-002b"
+     ],
+     "member_record_ids": [
+      "JEWELLERY_WEARING-P8-002"
+     ]
+    }
+   ],
+   "profiles": [
+    "jewellery_wearing::Muhurta Chintamani::mc_wikisource::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana",
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-PRATIKULA",
+   "notes": [
+    "SRM p.481",
+    "SRM p.481 applied to tonsure"
+   ],
+   "options": [
+    {
+     "id": "JYOTISHAPRAKASHA_ONE_MONTH",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-088a"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-088"
+     ]
+    },
+    {
+     "id": "MEDHATITHI_ONE_YEAR",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-038",
+      "VIVAH-P8-086"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-038",
+      "VIVAH-P8-086"
+     ]
+    },
+    {
+     "id": "SMRTIRATNAVALI_BY_RELATION",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-087"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-087"
+     ]
+    },
+    {
+     "id": "SMRTYANTARA_THREE_SEASONS",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-088b"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-088"
+     ]
+    },
+    {
+     "id": "VASISHTHA_NONE",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-088c"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-088"
+     ]
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root",
+    "vivah::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "CROSS_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "upanayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SB-SAVITRI-INTERVAL",
+   "notes": [],
+   "options": [
+    {
+     "id": "AT_ONCE_BRAHMANA",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137a"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "ONE_YEAR",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137g"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "SIX_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137c"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "SIX_MONTHS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137f"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "THREE_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137b"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "TWELVE_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137d"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    },
+    {
+     "id": "TWENTYFOUR_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-137e"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-137"
+     ]
+    }
+   ],
+   "profiles": [
+    "upanayana::Satapatha Brahmana (Madhyandina)::satapatha_br_titus::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "annaprashana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SG-ANNA-SAPTAMI",
+   "notes": [
+    "conflict Laghunarada"
+   ],
+   "options": [
+    {
+     "id": "SOME_ADD_7",
+     "implicit": false,
+     "member_clause_ids": [
+      "ANNAPRASHANA-P8-036b"
+     ],
+     "member_record_ids": [
+      "ANNAPRASHANA-P8-036"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "annaprashana::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "karnavedha",
+    "mundan_chudakarana",
+    "upanayana",
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SG-GALAGRAHA",
+   "notes": [],
+   "options": [
+    {
+     "id": "RATNASANGRAHA_DARK_ONLY",
+     "implicit": false,
+     "member_clause_ids": [
+      "KARNAVEDHA-P8-035b",
+      "MUNDAN_CHUDAKARANA-P8-075b",
+      "UPANAYANA-P8-125b",
+      "VIVAH-P8-113b"
+     ],
+     "member_record_ids": [
+      "KARNAVEDHA-P8-035",
+      "MUNDAN_CHUDAKARANA-P8-075",
+      "UPANAYANA-P8-125",
+      "VIVAH-P8-113"
+     ]
+    },
+    {
+     "id": "VIRAMITRODAYA_BOTH_PAKSHAS",
+     "implicit": false,
+     "member_clause_ids": [
+      "KARNAVEDHA-P8-035a",
+      "MUNDAN_CHUDAKARANA-P8-075a",
+      "UPANAYANA-P8-125a",
+      "VIVAH-P8-113a"
+     ],
+     "member_record_ids": [
+      "KARNAVEDHA-P8-035",
+      "MUNDAN_CHUDAKARANA-P8-075",
+      "UPANAYANA-P8-125",
+      "VIVAH-P8-113"
+     ]
+    }
+   ],
+   "profiles": [
+    "karnavedha::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root",
+    "mundan_chudakarana::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root",
+    "upanayana::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root",
+    "vivah::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root"
+   ],
+   "scope": "CROSS_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SG-JANMACANDRA-VIVAH",
+   "notes": [
+    "conflict Varaha commends"
+   ],
+   "options": [
+    {
+     "id": "RATNASANGRAHA_FORBID",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-114"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-114"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "namkarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SG-NAMA-ASTA",
+   "notes": [
+    "conflict Narada for missed time"
+   ],
+   "options": [
+    {
+     "id": "DHARMAPRAVRTTI",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-056"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-056"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "namkarana::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SG-VIVAH-MONDAY",
+   "notes": [
+    "conflict with Vyasa on Monday"
+   ],
+   "options": [
+    {
+     "id": "VRDDHAGARGA",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-111"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-111"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Ganapati (Ramakrishna Pandit)::samskara_ganapati_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vedarambha"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SGS-VRATADESHANA-FIRST-LAST",
+   "notes": [
+    "some also the first and last"
+   ],
+   "options": [
+    {
+     "id": "SOME",
+     "implicit": false,
+     "member_clause_ids": [
+      "VEDARAMBHA-P8-012b"
+     ],
+     "member_record_ids": [
+      "VEDARAMBHA-P8-012"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "vedarambha::Sankhayana Grhyasutra::gretil_sgs::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "simantonnayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SIMANTA-4-14",
+   "notes": [
+    "some praise 4,14 (bright), purnima"
+   ],
+   "options": [
+    {
+     "id": "KALANIRNAYA_ALLOW",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-016"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-016"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "simantonnayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "simantonnayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SIMANTA-LAGNA",
+   "notes": [
+    "SRM2 p.822",
+    "SRM2 p.822 (mrga glossed Simha)"
+   ],
+   "options": [
+    {
+     "id": "BRHASPATI",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-020"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-020"
+     ]
+    },
+    {
+     "id": "KALAVIDHANA",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-019"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-019"
+     ]
+    }
+   ],
+   "profiles": [
+    "simantonnayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "simantonnayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SIMANTA-MONTH-SYSTEM",
+   "notes": [
+    "SRM2 p.821 savana month",
+    "SRM2 p.821 solar month"
+   ],
+   "options": [
+    {
+     "id": "SAVANA_VASISHTHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-010"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-010"
+     ]
+    },
+    {
+     "id": "SOLAR_BRHASPATI",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-011"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-011"
+     ]
+    }
+   ],
+   "profiles": [
+    "simantonnayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "simantonnayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SIMANTA-PAKSHACCHIDRA",
+   "notes": [
+    "14,4,8,9,6,12 -> first 5,8,14,25,9,10 ghatikas (bhuta-ashta-manu-tattva-anka-dasha)",
+    "at least 10 nadikas"
+   ],
+   "options": [
+    {
+     "id": "KASHYAPA",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-015"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-015"
+     ]
+    },
+    {
+     "id": "VASISHTHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "SIMANTONNAYANA-P8-014"
+     ],
+     "member_record_ids": [
+      "SIMANTONNAYANA-P8-014"
+     ]
+    }
+   ],
+   "profiles": [
+    "simantonnayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-CAULA-AQUARIUS",
+   "notes": [
+    "'kumbhah kulavinashaya'",
+    "SRM2 p.899"
+   ],
+   "options": [
+    {
+     "id": "ONLY_IF_NO_OTHER_LAGNA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-051c"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-051"
+     ]
+    },
+    {
+     "id": "VASISHTHA_COMMENDS",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-051a"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-051"
+     ]
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-CAULA-MALEFIC-DAYS",
+   "notes": [
+    "SRM2 p.899"
+   ],
+   "options": [
+    {
+     "id": "BRHASPATI_BY_VARNA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-048"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-048"
+     ]
+    },
+    {
+     "id": "VYASA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-047"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-047"
+     ]
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "mundan_chudakarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-CAULA-YEAR",
+   "notes": [
+    "Gopinatha: other shakha"
+   ],
+   "options": [
+    {
+     "id": "YAMA_OTHER_SHAKHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "MUNDAN_CHUDAKARANA-P8-040"
+     ],
+     "member_record_ids": [
+      "MUNDAN_CHUDAKARANA-P8-040"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "mundan_chudakarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "upanayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-GALAGRAHA-6",
+   "notes": [
+    "Garga adds the 6th"
+   ],
+   "options": [
+    {
+     "id": "GARGA_ADDS_6",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-087b"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-087"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "upanayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "karnavedha"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-KARNA-MONTHS",
+   "notes": [],
+   "options": [
+    {
+     "id": "GARGA",
+     "implicit": false,
+     "member_clause_ids": [
+      "KARNAVEDHA-P8-011b"
+     ],
+     "member_record_ids": [
+      "KARNAVEDHA-P8-011"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "karnavedha::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-MAKARA-GURU",
+   "notes": [],
+   "options": [
+    {
+     "id": "FIFTH_NAVAMSHA_DEVIPURANA",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-075b"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-075"
+     ]
+    },
+    {
+     "id": "WHOLE",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-075a"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-075"
+     ]
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "namkarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-NAMA-DEFAULT",
+   "notes": [
+    "SRM2 p.849 default 12th"
+   ],
+   "options": [
+    {
+     "id": "ELEVENTH_SOME_READINGS",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-031b"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-031"
+     ]
+    },
+    {
+     "id": "TWELFTH",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-031a"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-031"
+     ]
+    }
+   ],
+   "profiles": [
+    "namkarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "namkarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-NAMA-VARNA",
+   "notes": [
+    "SRM2 p.850 Brhaspati",
+    "variant reading (record: '16/19/22' for the three non-brahmana varnas)"
+   ],
+   "options": [
+    {
+     "id": "16_19_22",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-032b"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-032"
+     ]
+    },
+    {
+     "id": "16_20_22",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-032a"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-032"
+     ]
+    }
+   ],
+   "profiles": [
+    "namkarana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "nishkramana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-NISHKRAMANA",
+   "notes": [
+    "SRM2 p.886"
+   ],
+   "options": [
+    {
+     "id": "VARAHA_12TH_DAY",
+     "implicit": false,
+     "member_clause_ids": [
+      "NISHKRAMANA-P8-013"
+     ],
+     "member_record_ids": [
+      "NISHKRAMANA-P8-013"
+     ]
+    },
+    {
+     "id": "YAMA_4TH_SAVANA_MONTH",
+     "implicit": false,
+     "member_clause_ids": [
+      "NISHKRAMANA-P8-014"
+     ],
+     "member_record_ids": [
+      "NISHKRAMANA-P8-014"
+     ]
+    }
+   ],
+   "profiles": [
+    "nishkramana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "pumsavana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-PUMSAVANA-MONTH",
+   "notes": [
+    "conflict YajnS before quickening",
+    "quickening in 4th month (Sharirika, quoted in SRM)"
+   ],
+   "options": [
+    {
+     "id": "BRHASPATI",
+     "implicit": false,
+     "member_clause_ids": [
+      "PUMSAVANA-P8-028"
+     ],
+     "member_record_ids": [
+      "PUMSAVANA-P8-028"
+     ]
+    },
+    {
+     "id": "YAJNAVALKYA_BEFORE_QUICKENING",
+     "implicit": false,
+     "member_clause_ids": [
+      "PUMSAVANA-P8-029"
+     ],
+     "member_record_ids": [
+      "PUMSAVANA-P8-029"
+     ]
+    }
+   ],
+   "profiles": [
+    "pumsavana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "upanayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-SOPAPADA",
+   "notes": [],
+   "options": [
+    {
+     "id": "SMRTIDARPANA_YAJUR_EXEMPT",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-089b"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-089"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "upanayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "upanayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-UPANAYANA-ECLIPSE",
+   "notes": [],
+   "options": [
+    {
+     "id": "TEN_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-099a"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-099"
+     ]
+    },
+    {
+     "id": "THIRTEEN_DAYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-099b"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-099"
+     ]
+    }
+   ],
+   "profiles": [
+    "upanayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "upanayana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-UPANAYANA-PUNARVASU",
+   "notes": [
+    "Gopinatha rejects (option GOPINATHA_REJECTS switches it off)"
+   ],
+   "options": [
+    {
+     "id": "RAJAMARTANDA_FORBID",
+     "implicit": false,
+     "member_clause_ids": [
+      "UPANAYANA-P8-095"
+     ],
+     "member_record_ids": [
+      "UPANAYANA-P8-095"
+     ]
+    },
+    {
+     "id": "NOT_ADOPTED",
+     "implicit": true,
+     "meaning": "the single stated option's clauses are off (the view it reports is not followed)",
+     "member_clause_ids": [],
+     "member_record_ids": []
+    }
+   ],
+   "profiles": [
+    "upanayana::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "bride_entry"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-VADHU-DAY",
+   "notes": [
+    "SRM p.567"
+   ],
+   "options": [
+    {
+     "id": "MUHURTASAMGRAHA_DAY_IF_NIGHT_IMPOSSIBLE",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-006b"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-006"
+     ]
+    },
+    {
+     "id": "SMRTISAGARA_NIGHT_ONLY",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-004a"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-004"
+     ]
+    }
+   ],
+   "profiles": [
+    "bride_entry::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "bride_entry"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-VADHU-NAK",
+   "notes": [],
+   "options": [
+    {
+     "id": "MUHURTASAMGRAHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-005a"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-005"
+     ]
+    },
+    {
+     "id": "RATNAMALA",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-005b"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-005"
+     ]
+    }
+   ],
+   "profiles": [
+    "bride_entry::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "bride_entry"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-VADHU-NINTH",
+   "notes": [
+    "SRM p.568 Jyotishprakasha"
+   ],
+   "options": [
+    {
+     "id": "ALL_JOURNEYS",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-012a"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-012"
+     ]
+    },
+    {
+     "id": "KALAPRADIPA_OVER_GAVYUTI",
+     "implicit": false,
+     "member_clause_ids": [
+      "BRIDE_ENTRY-P8-012b"
+     ],
+     "member_record_ids": [
+      "BRIDE_ENTRY-P8-012"
+     ]
+    }
+   ],
+   "profiles": [
+    "bride_entry::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-VIVAH-DASHAMI",
+   "notes": [],
+   "options": [
+    {
+     "id": "LALLA_KRISHNA",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-065a"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-065"
+     ]
+    },
+    {
+     "id": "OTHERS_BOTH",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-065b"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-065"
+     ]
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-SRM-VIVAH-SARVAKALA",
+   "notes": [
+    "'sarvakalam eke vivaham'",
+    "Jyotirnibandha: any time; Gopinatha reports restrictions"
+   ],
+   "options": [
+    {
+     "id": "RESTRICTED_GOPINATHA",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-061a"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-061"
+     ]
+    },
+    {
+     "id": "UNRESTRICTED_GAUTAMA",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-061b"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-061"
+     ]
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Ratnamala (Bhatta Gopinatha Dikshita)::samskara_ratnamala_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "vivah"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-TRISHU-UTTARADI",
+   "notes": [],
+   "options": [
+    {
+     "id": "HARIHARA_TRIADS",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-091c"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-091"
+     ]
+    },
+    {
+     "id": "THREE_UTTARAS",
+     "implicit": false,
+     "member_clause_ids": [
+      "VIVAH-P8-091b"
+     ],
+     "member_record_ids": [
+      "VIVAH-P8-091"
+     ]
+    }
+   ],
+   "profiles": [
+    "vivah::Samskara Kaustubha (Anantadeva)::samskara_kaustubha_scan::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "namkarana"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-VAIKH-NAMA-LIMIT",
+   "notes": [
+    "VaikhGS 1.3.19 'up to the fortieth or fiftieth'"
+   ],
+   "options": [
+    {
+     "id": "FIFTY",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-024a"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-024"
+     ]
+    },
+    {
+     "id": "FORTY",
+     "implicit": false,
+     "member_clause_ids": [
+      "NAMKARANA-P8-024b"
+     ],
+     "member_record_ids": [
+      "NAMKARANA-P8-024"
+     ]
+    }
+   ],
+   "profiles": [
+    "namkarana::Vaikhanasa Grhyasutra::vaigs_titus::root"
+   ],
+   "scope": "IN_SOURCE"
+  },
+  {
+   "activity_ids": [
+    "travel"
+   ],
+   "default": "ALL_UNRESOLVED",
+   "id": "P8V-VGRS-TRAVEL-AFTER-MARRIAGE",
+   "notes": [
+    "VGrS 15.28 (year length not stated: caller-declared)"
+   ],
+   "options": [
+    {
+     "id": "ONE_NIGHT",
+     "implicit": false,
+     "member_clause_ids": [
+      "TRAVEL-P8-009d"
+     ],
+     "member_record_ids": [
+      "TRAVEL-P8-009"
+     ]
+    },
+    {
+     "id": "THREE_NIGHTS",
+     "implicit": false,
+     "member_clause_ids": [
+      "TRAVEL-P8-009c"
+     ],
+     "member_record_ids": [
+      "TRAVEL-P8-009"
+     ]
+    },
+    {
+     "id": "TWELVE_NIGHTS",
+     "implicit": false,
+     "member_clause_ids": [
+      "TRAVEL-P8-009b"
+     ],
+     "member_record_ids": [
+      "TRAVEL-P8-009"
+     ]
+    },
+    {
+     "id": "YEAR",
+     "implicit": false,
+     "member_clause_ids": [
+      "TRAVEL-P8-009a"
+     ],
+     "member_record_ids": [
+      "TRAVEL-P8-009"
+     ]
+    }
+   ],
+   "profiles": [
+    "travel::Varaha Grhyasutra::vgs_gretil::root"
+   ],
+   "scope": "IN_SOURCE"
+  }
+ ],
+ "kind": "variants_pass8",
+ "policy": "Conflicts kept verbatim. Caller may select an option per group; unselected groups are evaluated over every option (ALL_UNRESOLVED) and differing outcomes return VARIANT. No option is a default.",
+ "version": "8-CORE-1.0.0"
+}
