@@ -42,7 +42,7 @@ with no tie-break. Extended clauses take part when the switch is ON (the default
 
 ## 5. Windows
 `scan_pass8_final.py` (`--core29` turns the extended list OFF) adds cut points at every `dfrac`/`dpart`/`nfrac` boundary.
-Its output is `example_windows_pass8_final.json` (default ON) and `example_windows_pass8_final_core29.json`: Bhuj, 2 days from 2026-11-21, times in IST.
+Its output is `example_windows_pass8_final.json` (default ON) and `example_windows_pass8_final_core29.json`: Bhuj, 2 days from 2026-11-21, times in IST. The examples cover 7 priority activities. Vivah is left out because each segment enumerates 10240 variant combinations, about 3 s per distinct segment, and a 2-day scan ran for more than 20 min. Run `--acts vivah` to scan it. Its per-instant verdict is covered by the validator.
 
 ## 6. Conformance
 Run `validate_pass8_final.py` with `/workspace/.venv-muhurta-schema/bin/python`. It runs:

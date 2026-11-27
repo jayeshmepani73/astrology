@@ -10,6 +10,7 @@
  "start": "2026-11-21",
  "days": 2,
  "caller_facts": {},
+ "include_extended_list_texts": true,
  "note": "No personal facts supplied: personal factors appear as conditions; unselected variant groups are enumerated (status 'variant' when they disagree). Times are Asia/Kolkata (IST).",
  "activities": {
   "sagai_vagdana": [
@@ -2300,38 +2301,6 @@
     ],
     "combinations": 1,
     "start": "2026-11-22T02:27:52.110047+05:30",
-    "end": "2026-11-23T00:00:00.000013+05:30"
-   }
-  ],
-  "vivah": [
-   {
-    "start_jd": "2461365.2708333335",
-    "end_jd": "2461367.2708333335",
-    "rite": "marriage",
-    "status": "variant_unenumerated",
-    "grade": null,
-    "has_conditions": false,
-    "conditions": [],
-    "variant_statuses": null,
-    "deciding_dimensions": null,
-    "fail_factors": null,
-    "combinations": 10240,
-    "start": "2026-11-21T00:00:00.000013+05:30",
-    "end": "2026-11-23T00:00:00.000013+05:30"
-   },
-   {
-    "start_jd": "2461365.2708333335",
-    "end_jd": "2461367.2708333335",
-    "rite": "groom_goes_to_bride",
-    "status": "variant_unenumerated",
-    "grade": null,
-    "has_conditions": false,
-    "conditions": [],
-    "variant_statuses": null,
-    "deciding_dimensions": null,
-    "fail_factors": null,
-    "combinations": 10240,
-    "start": "2026-11-21T00:00:00.000013+05:30",
     "end": "2026-11-23T00:00:00.000013+05:30"
    }
   ],
