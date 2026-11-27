@@ -5063,7 +5063,63 @@
       "gap_category": "non_gating",
       "status_after": "confirmed_non_gating",
       "batch": "B66_ext_nongating_recheck"
+    },
+    {
+      "record_id": "UPANAYANA-032",
+      "field": "pass8_page_reread",
+      "old_value": null,
+      "new_value": "The page image confirms the typed reading. In the \"vrate niṣiddhāni\" verse, the dark fortnight is prohibited for vratabandha (v.107 in this edition = typed 14.106). On p.85, v.97 (= typed 14.96) gives the dark fortnight only as the view of others (\"kecit tu kṛṣṇapakṣe'pi\", first part of the fortnight; the next word is uncertain). v.99 lists tithis \"śuklapakṣe tathā kṛṣṇe\". So the tension is between the text's own rule and a cited minority view, plus a tithi list. It is recorded as it stands, not resolved. This edition's verse numbers here run one ahead of the typed witness.",
+      "evidence_quote": "कृष्णपक्षे शनौ रात्रौ प्रदोषे वागलग्रहे",
+      "evidence_local_copy": "sources/pass8/mg/transcriptions_mg_pass8.txt",
+      "evidence_source": "Muhurta Ganapati 1885 p.86 (leaf n85) v.107 = typed ed. 14.106; p.85 (n84) v.97, v.99",
+      "gap_category": "unresolved",
+      "status_after": "confirmed_on_page_image: tension stays (stated minority view)",
+      "quote_kind": "TRANSCRIBED",
+      "context_quote": "केचित्तु कृष्णपक्षेऽपि",
+      "batch": "B88_mg_pages"
+    },
+    {
+      "record_id": "GRIHA_PRAVESH_NEW-034",
+      "field": "pass8_page_reread",
+      "old_value": null,
+      "new_value": "The page image confirms the typed reading. New-house entry and the like are not done in dakṣiṇāyana, while Jupiter or Venus is set, or in their bālya or vārdhaka. The gap note \"orb not stated in corpus\" is not correct for this work. MG v.75-77 on the same page give the bālya and vārdhaka periods in days, not degrees. For Venus: 10 days of bālya after rising in the west, 5 days of vārdhaka; in the east, 3 days of bālya and a fortnight of vārdhaka. For Jupiter: a fortnight each. Others give 10 or 7 days, or 3 days for an urgent rite. The asta orb in degrees is still not stated. See the new B88 record.",
+      "evidence_quote": "नवगेहप्रवेशादीन् न कुर्याद्दक्षिणायने ॥ गुरुभार्गवयोरस्ते बाल्ये वार्धकयोरपि",
+      "evidence_local_copy": "sources/pass8/mg/transcriptions_mg_pass8.txt",
+      "evidence_source": "Muhurta Ganapati 1885 p.83 (leaf n82) v.73-77 = typed ed. 14.73-77",
+      "gap_category": "partial",
+      "status_after": "corrected_gap_note: day-periods stated in MG 14.75-77; degree orb still not stated",
+      "quote_kind": "TRANSCRIBED",
+      "context_quote": "दशाहं पश्चिमे बाल्यं पञ्चाहं वार्धकं भृगोः",
+      "batch": "B88_mg_pages"
+    },
+    {
+      "record_id": "GRIHA_PRAVESH_NEW-038",
+      "field": "pass8_page_reread",
+      "old_value": null,
+      "new_value": "The page image confirms the ending \"vijanurbhāṣṭame'ṅgake\". The next verse (v.13) asks for a good bhakūṭa between the house and the owner's birth (\"śubhe bhakūṭake gehe vidhāyā'gre hi janmanaḥ\"). The verse itself does not say whether \"janur-bha\" means the natal rāśi or the natal nakṣatra; the lagna is \"aṅgaka\". The referent stays unverified. The word after \"pāpaiḥ\" is uncertain on the image.",
+      "evidence_quote": "विजनुर्भाष्टमेऽङ्गके",
+      "evidence_local_copy": "sources/pass8/mg/transcriptions_mg_pass8.txt",
+      "evidence_source": "Muhurta Ganapati 1885 p.168 (leaf n167) grhapravesa v.12 = typed ed. 22.12",
+      "gap_category": "unresolved",
+      "status_after": "confirmed_on_page_image: referent still unresolved",
+      "quote_kind": "TRANSCRIBED",
+      "context_quote": "शुभे भकूटके गेहे विधायाऽग्रे हि जन्मनः",
+      "batch": "B88_mg_pages"
+    },
+    {
+      "record_id": "BOAT_BUILDING-004",
+      "field": "pass8_page_reread",
+      "old_value": null,
+      "new_value": "The page image confirms \"nāvo ghaṭṭanaṃ tāraṇaṃ śubham\". The verse leaves out Āśleṣā and the other listed stars, and asks for Sunday, Thursday or Friday. The word before \"tithau\" probably reads \"sal-lagne sat-tithau\" (in a good lagna, on a good tithi; uncertain on the image). So the lagna class is not stated, as the gap note says. The verse number is one lower than in the typed witness.",
+      "evidence_quote": "नावो घट्टनं तारणं शुभम्",
+      "evidence_local_copy": "sources/pass8/mg/transcriptions_mg_pass8.txt",
+      "evidence_source": "Muhurta Ganapati 1885 p.52 (leaf n51) v.109 = typed ed. 11.110",
+      "gap_category": "partial",
+      "status_after": "confirmed_on_page_image: good-lagna class not stated",
+      "quote_kind": "TRANSCRIBED",
+      "context_quote": "आश्लेषां च विहायान्यनक्षत्रेऽर्के गुरौ भृगौ",
+      "batch": "B88_mg_pages"
     }
   ],
-  "updated": "2026-11-27 12:04 IST"
+  "updated": "2026-11-27 12:27 IST"
 }

@@ -1,0 +1,30 @@
+"""B91: Muhurta Prakasha (Chaturthi Lal), nana-muhurta prakarana and related sections; records from the IA djvu OCR (all W)."""
+import add8
+B='B91_mp_nana';W='Muhurta Prakasha (Chaturthi Lal, with Bhashatika)';LC='sources/pass8/mp/mp_djvu.txt'
+META=dict(source_work=W,source_class='muhurta_text',text_type='muhurta treatise with Hindi bhāṣāṭīkā',edition='archive.org scan "Muhurta Prakasha or Chaturthi Lal Prakash" (imprint/date not read from title page); IA djvu OCR text',url='https://archive.org/details/muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal',witness='djvu OCR; quotes are verbatim OCR strings',source_set='extended_list')
+T=open(LC).read().split('\n')
+def L(q):
+    h=[i+1 for i,l in enumerate(T) if q in l];assert len(h)==1,(q,h);return h[0]
+def r(a,f,q,cv,pol,interp,tag='direct_activity',basis='activity named in the section heading or verse',**k):
+    d=dict(activity=a,factor=f,quote=q,quote_kind='VQ',local_copy=LC,source_activity_pair_support=tag,basis=basis,citation='Muhurta Prakasha %s (djvu OCR line %d)'%(cv,L(q)),cv=cv,polarity=pol,interp=interp+' OCR-level reading, not checked against the page image (W).');d.update(k);return d
+N='nānā-muhūrta-prakaraṇa '
+R=[
+ r('new_clothes','vara','हित्वाऽकाकिंवुधान्‌ रिक्तां',N+'v.8','prohibit','MP v.8 (washing new clothes for the first time): in Punarvasu-2, Aśvinī, Dhaniṣṭhā and the five from Hasta, leaving out Sunday, Saturday and Wednesday and the riktā tithis.',tag='contextual_activity',basis='first washing of new clothes',context_quote='अथ नवीनवञ्चक्षाखनम्‌'),
+ r('shaving','nakshatra','रेवतीद्धितयं ञरेष्ठा शरमंशीषं ख शृते',N+'v.22','prescribe','MP v.22 (nitya-kṣaura): shave in Punarvasu-2, Śravaṇa-3, Hasta-3, Revatī-2, Jyeṣṭhā and Mṛgaśiras.',context_quote='अथ नित्यक्षौरघुहूत्तः'),
+ r('shaving','vara','कत्तिका वारा भानुभोमशनेशराः',N+'v.23','prohibit','MP v.23: for shaving, avoid Bharaṇī, Maghā, Citrā, Rohiṇī, the Uttarās and Kṛttikā, and Sunday, Tuesday and Saturday.'),
+ r('royal_coronation','nakshatra','रेवतीद्दितये पुष्ये रोहिण्यां सृममेत्रयोः',N+'v.38','prescribe','MP v.38 (rājyābhiṣecana): in Revatī-2, Puṣya, Rohiṇī, Mṛgaśiras, Anurādhā, Śravaṇa, the Uttarās and Hasta.',context_quote='अथ राज्यामिषेचनम्‌'),
+ r('royal_coronation','guru_shukra_asta','नास्तगे नच वृद्धे ।राज्याभिपेकः',N+'v.39','prescribe','MP v.39: in uttarāyaṇa, with Jupiter strong, not set and not old (vṛddha).',context_quote='सोम्यायने'),
+ r('vehicle_purchase','nakshatra','सौम्यविठ्मे रथकर्मरुत्‌',N+'v.50-51','prescribe','MP v.50-51 (ratha-kṛtya, chariot work): in Puṣya, Jyeṣṭhā (?), Anurādhā, Revatī-2, Śravaṇa-3, Hasta, Citrā, Rohiṇī and Mṛgaśiras, on a benefic day, in a benefic lagna. Chariot work is taken as a vehicle (Interp., W).',tag='contextual_activity',basis='ratha-karma',context_quote='अथ रथछ्रत्यस्‌'),
+ r('cattle_trade','nakshatra','पुनवेुद्रयं द्य पशूनां कथुविकषे',N+'v.53','prescribe','MP v.53 (buying and selling cows and animals): in the listed stars, Revatī, Hasta and Punarvasu-2.',context_quote='अथ गुवां कयविक्रयरुहृततः'),
+ r('cattle_trade','tithi','रिवारो बजनीयः पशनां च ॒विनिमेमे',N+'v.54','prohibit','MP v.54 (paśu-nirgama, animals leaving): avoid the new moon, the 8th, the full moon and the 14th, and Sunday. v.55: Citrā, the Uttarās, Rohiṇī and Śravaṇa are also bad for animals.',tag='contextual_activity',basis='paśu-nirgama (animals leaving or sold out)',context_quote='अथ पडुनिगेमधहुत्तैः'),
+ r('business_shop_opening','nakshatra','हश्ताचित्राश्रिमे कुयद्वाणिज्यं दिवसे शुभे',N+'v.61','prescribe','MP v.61 (vipaṇi-vāṇijya, the shop): in Anurādhā, the Uttarās, Puṣya, Revatī, Rohiṇī, Mṛgaśiras, Hasta, Citrā and Aśvinī, on a good day; v.62 leaves out a Kumbha lagna. The Hindi gloss reads "dukān kholne kā".',context_quote='अथ विपणिवाणिच्यघ्ुहूुतेः'),
+ r('grain_storage','nakshatra','गुरौ शक्ते र्ीदोः सत्कोष्ठादौ धान्यरक्षणम्‌',N+'v.66','prescribe','MP v.66 (koṣṭha, putting grain in the granary): in Punarvasu, Mṛgaśiras, Revatī, Anurādhā, Śravaṇa-3, Hasta, Aśvinī, Puṣya, Rohiṇī and the Uttarās, on Thursday, Friday or Monday.',context_quote='अथ कोष्ठादौ घान्यस्थितिः'),
+ r('ploughing','nakshatra','अथ हलप्रवाहः । अनुराधाचतुष्छे तु',N+'v.67','prescribe','MP v.67 (hala-pravāha, the first ploughing): in Anurādhā-4, Śravaṇa and others, Revatī and the Uttarās, on a good day.'),
+ r('ploughing','vara','हारःकायो हेयः शनिः कुजः',N+'v.68','prohibit','MP v.68: for ploughing, Saturday and Tuesday are avoided, and the 6th, the riktā tithis, the 12th, the 2nd and the 15th.'),
+ r('diksha','nakshatra','भंवदीक्षा शुमे चाहनि अहणेऽप्वागमोित',N+'v.77','prescribe','MP v.77 (dīkṣā): mantra-dīkṣā in Rohiṇī, the Uttarās and the stars for muñjī-bandhana, on a good day, and also in an eclipse, as the Āgamas say.',context_quote='अथ सदीक्षा'),
+ r('new_job','other_doshas','सेवाचनक्रे रप प्रौढो पृष्टे पपत च तारकाः',N+'v.110-112 (sevā-cakra)','prescribe','MP v.110-112 (sevā-cakra): the stars counted from the master\'s star to the servant\'s are placed on a figure, and the results of service are read from where they fall (OCR, W).',tag='contextual_activity',basis='sevā (service)',context_quote='अथ सेवाचक्रम्‌'),
+ r('medicine_preparation','nakshatra','अथौषधघकरण्‌ तत्सेवने च । हस्तत्येऽनुराधाय','nānā-muhūrta (auṣadha-karaṇa)','prescribe','MP (auṣadha-karaṇa and sevana): make medicine and begin taking it in Hasta-3, Anurādhā and the other listed stars. The Hindi gloss lists Hasta, Citrā, Svāti, Anurādhā, Mūla, Puṣya and Śravaṇa.'),
+ r('starting_medicine','nakshatra','( ओषध ठेनेका सु०) ह. चि. स्वा. अनु. मू. पुष्य. श्र.','nānā-muhūrta (auṣadha-sevana), Hindi gloss','prescribe','MP Hindi gloss ("oṣadh lene kā muhūrt"): take medicine in Hasta, Citrā, Svāti, Anurādhā, Mūla, Puṣya, Śravaṇa and the others listed.',context_quote='अथौषधघकरण्‌ तत्सेवने च'),
+ r('well_digging','other_doshas','अथ कूपवापिचक्रम्‌ । कूषवाप्योस्तु चक्र वे','kūpa-vāpī-cakra','prescribe','MP (kūpa-vāpī-cakra): a star-wheel for digging wells and step-wells, read from the Sun\'s star; a muhūrta table for beginning wells and tanks follows.'),
+]
+add8.add(B,META,R)
