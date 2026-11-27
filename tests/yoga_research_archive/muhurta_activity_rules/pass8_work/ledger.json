@@ -1747,6 +1747,36 @@
    "corrections": 0,
    "nothing_found": 11,
    "duplicate_quote_warnings": []
+  },
+  "B86_mm_samskara": {
+   "source_work": "Muhurta Martanda (Narayana)",
+   "source_class": "muhurta_text",
+   "text_type": "muhurta treatise with Sanskrit commentary (Martandavallabha)",
+   "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+   "url": "https://archive.org/details/crzy-muhurta-martanda-with-martanda-vallabha-commentary",
+   "witness": "djvu OCR (poor); quotes are verbatim OCR strings",
+   "source_set": "extended_list",
+   "status": "done",
+   "finished": "2026-11-27 12:02 IST",
+   "records_added": 25,
+   "corrections": 0,
+   "nothing_found": 0,
+   "duplicate_quote_warnings": []
+  },
+  "B87_mm_rest": {
+   "source_work": "Muhurta Martanda (Narayana)",
+   "source_class": "muhurta_text",
+   "text_type": "muhurta treatise with Sanskrit commentary (Martandavallabha)",
+   "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+   "url": "https://archive.org/details/crzy-muhurta-martanda-with-martanda-vallabha-commentary",
+   "witness": "djvu OCR (poor); quotes are verbatim OCR strings",
+   "source_set": "extended_list",
+   "status": "done",
+   "finished": "2026-11-27 12:04 IST",
+   "records_added": 33,
+   "corrections": 0,
+   "nothing_found": 9,
+   "duplicate_quote_warnings": []
   }
  },
  "pairs": {},
@@ -1822,5 +1852,5 @@
   "2026-11-20 16:46–16:56 IST B55 Naiṣadhīya (6 records, 13 qualified NF), B56a–c Brāhmaṇas (TB 31 incl. 28 general-scope, ŚB 3, KB 1), B57 core non-gating recheck (69 corrections), B58 Śrauta Sūtras (14 NF). Core-29: 0 open pairs.",
   "2026-11-20 interim stop after B58 (clean boundary). Next: B59 extended sweep, Muhūrta Cintāmaṇi priority-1 records (34), then the rest of the 140 extended priority-1, the 189 extended non-gating, and the new-pair sweep (muhūrta works, Gṛhya, Dharma, Smṛti, Nibandha, Purāṇa, Vāstu)."
  ],
- "next_batch": "B86_muhurtamartanda"
+ "next_batch": "B88_mg_pages"
 }

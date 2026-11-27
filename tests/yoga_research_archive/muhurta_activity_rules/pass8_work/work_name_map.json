@@ -1,6 +1,6 @@
 {
   "note": "Working map only (pass 8, B71). rules.json is not changed. Classes: core = maps to a core-29 text; extended_primary = primary-source extended work; modern_secondary/editorial = not swept for new pairs.",
-  "generated": "2026-11-20 18:10 IST",
+  "generated": "2026-11-27 12:05 IST",
   "activities": 59,
   "raw_names": 168,
   "map": {
@@ -1484,62 +1484,13 @@
       }
     },
     "Muhurta Martanda (Narayana)": {
-      "covered": 9,
-      "open": 50,
-      "open_activities": [
-        "annaprashana",
-        "bath_after_illness",
-        "bhoomi_pujan_shilanyas",
-        "boat_building",
-        "bride_entry",
-        "business_shop_opening",
-        "cattle_trade",
-        "chhathi_shashthi_puja",
-        "coin_minting",
-        "contracts",
-        "cradling",
-        "diksha",
-        "dviragamana",
-        "garbhadhana",
-        "gold_jewellery_purchase",
-        "grain_storage",
-        "harvest",
-        "idol_pratishtha",
-        "jatakarma",
-        "jewellery_manufacture",
-        "jewellery_wearing",
-        "karnavedha",
-        "keshanta",
-        "legal_matters",
-        "medicine_preparation",
-        "mundan_chudakarana",
-        "namkarana",
-        "new_clothes",
-        "new_grain_eating",
-        "new_job",
-        "nishkramana",
-        "ploughing",
-        "property_purchase",
-        "pumsavana",
-        "royal_coronation",
-        "samavartana",
-        "shaving",
-        "sowing",
-        "starting_medicine",
-        "surgery_medical",
-        "tree_planting",
-        "upakarma",
-        "upanayana",
-        "upaveshana",
-        "vastu_shanti",
-        "vedarambha",
-        "vehicle_purchase",
-        "vidyarambha",
-        "well_digging",
-        "yajna_havan"
-      ],
+      "covered": 59,
+      "open": 0,
+      "open_activities": [],
       "counts": {
-        "rules": 32
+        "rules": 32,
+        "add": 58,
+        "nf": 9
       }
     },
     "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)": {
@@ -2081,7 +2032,7 @@
       }
     }
   },
-  "open_pairs_extended_primary": 1094,
+  "open_pairs_extended_primary": 1044,
   "core29_groups": {
     "Agnivesya Grhyasutra": {
       "covered": 23,

@@ -8849,7 +8849,106 @@
       "result": "no timing rule for this activity in Kalaprakasika",
       "note": "the hits are about sacrifice in general or homa as part of other rites (naming, coronation); no time for a homa in its own right.",
       "batch": "B85_kalaprakasika_travel_rest"
+    },
+    {
+      "activity": "boat_building",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /नौका|नौकर्म|नावः|नौघट/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "no hit. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /षष्ठीपूज|षष्ठीदेव|षष्ठ्यां पूज/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "no hit. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "coin_minting",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /मुद्रा|टंक/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "no hit. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "contracts",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /संधि|सन्धि|मैत्री|प्रतिज्ञा/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 9 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "the hits are tithi, star and season junctions (sandhi), a verse heading (pratijñā) and planet-sign joins; no contracts. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "dviragamana",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /द्विरागम|द्विरा|पुनरागम/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "no hit; bride entry after marriage is recorded under bride_entry. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "gold_jewellery_purchase",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /सुवर्णक्रय|स्वर्णक्रय|हेमक्रय|क्रय/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 16 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "the kraya hits are animal trade, goods and an apavāda heading; no gold purchase. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "grain_storage",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /धान्य.{0,6}(संग्रह|स्थाप|निक्षे|कोष्ठ)|कोष्ठ/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 1 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "one hit, a house-result verse (koṣṭha = granary as a house part); no time for storing grain. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "jewellery_manufacture",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /भूषणघट|आभूषणघट|घटन|स्वर्णकार|सुवर्णकार/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "the ghaṭana hits are lagna and other uses; no time for making jewellery. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
+    },
+    {
+      "activity": "property_purchase",
+      "work": "Muhurta Martanda (Narayana)",
+      "source_set": "extended_list",
+      "edition": "Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text",
+      "local_copy": "sources/pass8/mm/mm_djvu.txt",
+      "searched": "Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /भूमिक्रय|गृहक्रय|क्षेत्रक्रय|भूक्रय|क्रय/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 16 hits, all read",
+      "result": "no timing rule for this activity in Muhurta Martanda (OCR)",
+      "note": "the kraya hits are animal trade and goods (recorded elsewhere); nothing on buying land or a house. The search is OCR-based, so a miss is W.",
+      "batch": "B87_mm_rest"
     }
   ],
-  "updated": "2026-11-20 18:09 IST"
+  "updated": "2026-11-27 12:04 IST"
 }

@@ -1,6 +1,6 @@
 # Nothing found — pass 8
 
-Generated 2026-11-20 18:09 IST. 783 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
+Generated 2026-11-27 12:04 IST. 792 entries. Each entry: the text and edition searched, the local copy, how it was searched, and the result. "Nothing found" means no timing rule for that activity in that witness by the stated method; it is not a claim about other editions or commentaries.
 
 ## Agni Purana (22)
 
@@ -695,6 +695,24 @@ Generated 2026-11-20 18:09 IST. 783 entries. Each entry: the text and edition se
 | chhathi_shashthi_puja | MC Wikisource e-text (mc_raw, all chapters) swept with lib8.mc_verses() regexes: षष्ठी/षष्ठ्याः; Piyushadhara OCR (sources/pass2/piyushadhara_pages_ocr.json, all pages) swept for षष्ठीपूजन; hits read | no timing rule for the sixth-day worship | 5.16 is the sūtikā's water-worship at the end of the month, not the sixth-day rite; ṣaṣṭhī hits are tithi exclusions. | B67_newpair_mc |
 | legal_matters | MC Wikisource e-text (mc_raw, all chapters) swept with lib8.mc_verses() regexes: विवाद/सभा/राजदर्शन/न्याय; Piyushadhara OCR (sources/pass2/piyushadhara_pages_ocr.json, all pages) swept for विवाद/व्यवहार; hits read | no timing rule for lawsuits or legal disputes | 2.13 nṛpadarśana (seeing the king) is not a legal matter; "vyavahāra" hits in the commentary mean usage, not litigation (read). | B67_newpair_mc |
 | surgery_medical | MC Wikisource e-text (mc_raw, all chapters) swept with lib8.mc_verses() regexes: शस्त्र/छेद/शल्य; Piyushadhara OCR (sources/pass2/piyushadhara_pages_ocr.json, all pages) swept for शस्त्रकर्म/शल्य; hits read | no timing rule for surgery | 2.4 gives the ugra stars for killing, fire, deceit, poison and weapons, not surgery; 2.15 sūcīkarma is sewing (Pīyūṣadhārā: "सूच्याः सम्बन्धिघटनसीवनादि", PDF 138 OCR). | B67_newpair_mc |
+
+## Muhurta Martanda (Narayana) (9)
+
+- source_set: extended_list
+- edition: Muhurta Martanda with Martandavallabha, Gangavishnu Shrikrishnadass (Bombay); archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary, djvu OCR text
+- local copy: `sources/pass8/mm/mm_djvu.txt`
+
+| activity | searched | result | note | batch |
+|---|---|---|---|---|
+| boat_building | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /नौका/नौकर्म/नावः/नौघट/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | no hit. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| chhathi_shashthi_puja | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /षष्ठीपूज/षष्ठीदेव/षष्ठ्यां पूज/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | no hit. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| coin_minting | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /मुद्रा/टंक/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | no hit. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| contracts | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /संधि/सन्धि/मैत्री/प्रतिज्ञा/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 9 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | the hits are tithi, star and season junctions (sandhi), a verse heading (pratijñā) and planet-sign joins; no contracts. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| dviragamana | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /द्विरागम/द्विरा/पुनरागम/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | no hit; bride entry after marriage is recorded under bride_entry. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| gold_jewellery_purchase | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /सुवर्णक्रय/स्वर्णक्रय/हेमक्रय/क्रय/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 16 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | the kraya hits are animal trade, goods and an apavāda heading; no gold purchase. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| grain_storage | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /धान्य.{0,6}(संग्रह/स्थाप/निक्षे/कोष्ठ)/कोष्ठ/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 1 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | one hit, a house-result verse (koṣṭha = granary as a house part); no time for storing grain. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| jewellery_manufacture | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /भूषणघट/आभूषणघट/घटन/स्वर्णकार/सुवर्णकार/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 0 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | the ghaṭana hits are lagna and other uses; no time for making jewellery. The search is OCR-based, so a miss is W. | B87_mm_rest |
+| property_purchase | Muhurta Martanda djvu OCR, full text (6622 lines), Devanagari regex /भूमिक्रय/गृहक्रय/क्षेत्रक्रय/भूक्रय/क्रय/ (pass8_work/b87_mm_rest.py; stems as in pass8_work/dkw.py); 16 hits, all read | no timing rule for this activity in Muhurta Martanda (OCR) | the kraya hits are animal trade and goods (recorded elsewhere); nothing on buying land or a house. The search is OCR-based, so a miss is W. | B87_mm_rest |
 
 ## Naishadhiyacharita (Sriharsa) with Naisadhiyaprakasa (Narayana) (13)
 

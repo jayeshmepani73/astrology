@@ -37,3 +37,4 @@
 - Kauśika-paddhati (Keśava): `sources/pass5/gretil_txt/sa_kezava-kauzikapaddhati.txt`.
 - Bṛhatsaṃhitā (GRETIL, Tripathi ed. with Kern variants): `sources/pass5/gretil_txt/sa_varAhamihira-bRhatsaMhitA.txt`.
 - Kālaprakāśikā: `sources/kalaprakashika_pdf_text.txt` (pdftotext layer of `sources/kalaprakashika.pdf`; the printed page is the bare number at the top of each page, and PDF page = printed + 30, checked against PDF p60). The `pass8_work/kpq.py` helper locates each quote, asserts that it occurs only once, and gives its page, chapter and line.
+- Muhūrta Mārtaṇḍa: `sources/pass8/mm/mm_djvu.txt`. This is the djvu OCR of archive.org crzy-muhurta-martanda-with-martanda-vallabha-commentary and is poor. Quotes are verbatim OCR strings, all W. The Devanagari stems are in `pass8_work/dkw.py`, because `lib8.translit` does not read Devanagari.
