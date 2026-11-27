@@ -1,0 +1,8106 @@
+{
+ "activities": {
+  "annaprashana": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "direct_activity": 10
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 9
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Devibhagavata Purana"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Apastamba Grhyasutra",
+    "Asvalayana Grhyasutra",
+    "Garuda Purana",
+    "Kathaka Grhyasutra (Laugaksi)",
+    "Manusmrti",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu",
+    "Sankhayana Grhyasutra",
+    "Vaikhanasa Grhyasutra",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+   ]
+  },
+  "bath_after_illness": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Nirnayasindhu"
+   ]
+  },
+  "bhoomi_pujan_shilanyas": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra + Grhyasesasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 4
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 6
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 4,
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 5
+     },
+     "work": "Matsya Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agni Purana",
+    "Bharadvaja Grhyasutra",
+    "Hiranyakesi Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "boat_building": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Nirnayasindhu"
+   ]
+  },
+  "bride_entry": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 11,
+     "records_by_pair_support": {
+      "direct_activity": 11
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kathaka Grhyasutra (Laugaksi)",
+    "Manava Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Varaha Grhyasutra"
+   ]
+  },
+  "business_shop_opening": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhadyatra (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Tikanikayatra (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "cattle_trade": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 2,
+      "direct_activity": 3
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Jyotirnibandha",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "chhathi_shashthi_puja": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 2
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Baudhayaniya Brahmakarmasamuccaya",
+    "Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala",
+    "Brahmavaivartapurana",
+    "Devibhagavatapurana",
+    "Muhurta Ganapati",
+    "Samskara Ganapati (Ramakrishna Pandit)",
+    "Samskara Ganapati (Sasutra Samskara Ganapati, Paraskara-based prayoga)",
+    "Samskara Kaustubha (Anantadeva)"
+   ]
+  },
+  "coin_minting": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Nirnayasindhu"
+   ]
+  },
+  "contracts": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) quoting Kasyapasamhita"
+   ]
+  },
+  "cradling": {
+   "core": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "debt_repayment": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Martanda miscellaneous v14 commentary"
+   ]
+  },
+  "diksha": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 4
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Muhurta Ganapati"
+   ]
+  },
+  "dviragamana": {
+   "core": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "garbhadhana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Apastamba Dharmasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Brahma Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Gautama Dharmasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 4
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 4
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 11,
+     "records_by_pair_support": {
+      "direct_activity": 11
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 4,
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 3,
+      "direct_activity": 1
+     },
+     "work": "Brahmavaivarta Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Devibhagavata Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Markandeya Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 4
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 4
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Vishnu Purana"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "gold_jewellery_purchase": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": []
+  },
+  "grain_storage": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Nirnayasindhu"
+   ]
+  },
+  "griha_pravesh_after_travel": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Brhat Samhita (Varahamihira)",
+    "Jyotirnibandha",
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Pramitakshara commentary",
+    "Muhurta Ganapati",
+    "Muhurta Martanda (Narayana)",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+    "Vidyamadhaviya (Vidyamadhava)",
+    "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+    "Yogayatra (Varahamihira)"
+   ]
+  },
+  "griha_pravesh_new": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "general_entry_rule_entry_type_not_specified": 5
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 15,
+     "records_by_pair_support": {
+      "contextual_activity": 3,
+      "direct_activity": 11,
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "general_entry_rule_entry_type_not_specified": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_entry_rule_entry_type_not_specified": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Ganapati"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agni Purana",
+    "Bharadvaja Grhyasutra",
+    "Jyotirnibandha",
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Pramitakshara commentary",
+    "Muhurta Ganapati",
+    "Muhurta Martanda (Narayana)",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Nirnayasindhu",
+    "Shighrabodha (with Hindi commentary)",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+    "Vidyamadhaviya (Vidyamadhava)",
+    "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+   ]
+  },
+  "griha_pravesh_old": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)",
+    "Brhat Samhita (Varahamihira)",
+    "Jyotirnibandha",
+    "Muhurta Chintamani",
+    "Muhurta Chintamani with Pramitakshara commentary",
+    "Muhurta Ganapati",
+    "Muhurta Martanda (Narayana)",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+    "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+   ]
+  },
+  "harvest": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Nirnayasindhu"
+   ]
+  },
+  "idol_pratishtha": {
+   "core": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Baudhayana Grhyasutra + Grhyasesasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Brahma Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Paraskara Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "direct_activity": 10
+     },
+     "work": "Matsya Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agni Purana",
+    "Matsya Purana",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "jatakarma": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Devibhagavata Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Garuda Purana",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "jewellery_manufacture": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani"
+   ]
+  },
+  "jewellery_wearing": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "karnavedha": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 9,
+     "records_by_pair_support": {
+      "direct_activity": 9
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 14,
+     "records_by_pair_support": {
+      "direct_activity": 14
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Brhat Samhita (Varahamihira)",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "keshanta": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra + Grhyasesasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Asvalayana Grhyasutra"
+   ]
+  },
+  "legal_matters": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Katyayana Smrti"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "loans": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Muhurta Martanda (Narayana)",
+    "Muhurta Martanda miscellaneous v14 commentary"
+   ]
+  },
+  "medicine_preparation": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "mundan_chudakarana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 13,
+     "records_by_pair_support": {
+      "direct_activity": 13
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 8,
+     "records_by_pair_support": {
+      "direct_activity": 8
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 19,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 18
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 8,
+     "records_by_pair_support": {
+      "direct_activity": 8
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Devibhagavata Purana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Apastamba Grhyasutra",
+    "Asvalayana Grhyasutra",
+    "Dharmasindhu",
+    "Manava Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Vaikhanasa Grhyasutra",
+    "Varaha Grhyasutra"
+   ]
+  },
+  "namkarana": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausitaki Brahmana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 12,
+     "records_by_pair_support": {
+      "direct_activity": 11,
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 14,
+     "records_by_pair_support": {
+      "direct_activity": 13,
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Satapatha Brahmana (Madhyandina)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 4,
+      "direct_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Apastamba Grhyasutra",
+    "Dharmasindhu",
+    "Garuda Purana",
+    "Jaiminiya Grhyasutra",
+    "Manusmrti",
+    "Narada Samhita (Jyotisha)",
+    "Vishnu Purana"
+   ]
+  },
+  "new_clothes": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "new_grain_eating": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Ramayana (Valmiki)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "new_job": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "nishkramana": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Garuda Purana",
+    "Manusmrti",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Nirnayasindhu"
+   ]
+  },
+  "ploughing": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Asvalayana Grhyasutra",
+    "Kausitaki Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Paraskara Grhyasutra (with Parisista)"
+   ]
+  },
+  "property_purchase": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Muhurta Ganapati"
+   ]
+  },
+  "pumsavana": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "direct_activity": 10
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 9,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 8
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "cross_reference_interp": 3,
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Apastamba Grhyasutra",
+    "Asvalayana Grhyasutra",
+    "Bharadvaja Grhyasutra",
+    "Dharmasindhu",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu",
+    "Sankhayana Grhyasutra",
+    "Vaikhanasa Grhyasutra",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+   ]
+  },
+  "royal_coronation": {
+   "core": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 2,
+      "related_rite_context_not_activity_named": 2
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 2
+     },
+     "work": "Valmiki Ramayana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 2,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "sagai_vagdana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Baudhayana Grhyasutra",
+    "Kathaka Grhyasutra (Laugaksi)",
+    "Manava Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)",
+    "Nirnayasindhu",
+    "Samskara Ratnamala (Bhatta Gopinatha Dikshita)",
+    "Varaha Grhyasutra",
+    "Vidyamadhaviya (Vidyamadhava)"
+   ]
+  },
+  "samavartana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Dharmasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Hiranyakesi Grhyasutra",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "shaving": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Baudhayana Dharmasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra + Grhyasesasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Brahmavaivarta Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Yogayatra (Varahamihira)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "simantonnayana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "direct_activity": 10
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 16,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 15
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agnivesya Grhyasutra",
+    "Apastamba Grhyasutra",
+    "Asvalayana Grhyasutra",
+    "Baudhayana Grhyasutra",
+    "Bharadvaja Grhyasutra",
+    "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion",
+    "Dharmasindhu",
+    "Garuda Purana",
+    "Gobhila Grhyasutra",
+    "Hiranyakesi Grhyasutra",
+    "Jaiminiya Grhyasutra",
+    "Jyotirnibandha quoting Kaladipika",
+    "Jyotirnibandha quoting Narada (work not specified in quotation)",
+    "Kathaka Grhyasutra (Laugaksi)",
+    "Kausitaki Grhyasutra",
+    "Kauthuma Grhyasutra",
+    "Khadira Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Muhurta Martanda (Narayana)",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Narada Samhita (Jyotisha)",
+    "Paraskara Grhyasutra (with Parisista)",
+    "Sankhayana Grhyasutra",
+    "Shighrabodha (with Hindi commentary)",
+    "Vaikhanasa Grhyasutra",
+    "Vidyamadhaviya (Vidyamadhava)",
+    "Viramitrodaya, Samskara Prakasha (Mitra Mishra)",
+    "Yajnavalkya Smrti"
+   ]
+  },
+  "sowing": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1,
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Brhat Samhita (Varahamihira)",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "starting_medicine": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "surgery_medical": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Muhurta Ganapati"
+   ]
+  },
+  "travel": {
+   "core": [
+    {
+     "records": 9,
+     "records_by_pair_support": {
+      "contextual_activity": 3,
+      "direct_activity": 6
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brahma Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 8,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "narrative_attestation_not_rule": 7
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "contextual_activity": 4,
+      "direct_activity": 4,
+      "general_rule_auspicious_acts_scope_stated_by_source": 2
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 4
+     },
+     "work": "Valmiki Ramayana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 9,
+     "records_by_pair_support": {
+      "direct_activity": 9
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Markandeya Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Matsya Purana"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Yogayatra (Varahamihira)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agni Purana",
+    "Brhadyatra (Varahamihira)",
+    "Garuda Purana",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Narada Samhita (Jyotisha)",
+    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+    "Vidyamadhaviya (Vidyamadhava)",
+    "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+   ]
+  },
+  "tree_planting": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Paraskara Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "cross_reference_interp": 1
+     },
+     "work": "Matsya Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Nirnayasindhu"
+   ]
+  },
+  "upakarma": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 2
+     },
+     "work": "Apastamba Dharmasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Dharmasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gautama Dharmasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 2
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vaikhanasa Dharmasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Vasistha Dharmasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Kalaprakasika",
+    "Paraskara Grhyasutra (with Parisista)"
+   ]
+  },
+  "upanayana": {
+   "core": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Apastamba Dharmasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 2,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Dharmasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Gautama Dharmasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 2,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 16,
+     "records_by_pair_support": {
+      "direct_activity": 16
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 15,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 14
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 35,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 31,
+      "general_rule_auspicious_acts_scope_stated_by_source": 3
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Satapatha Brahmana (Madhyandina)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vasistha Dharmasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Kauthuma Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 10,
+     "records_by_pair_support": {
+      "direct_activity": 10
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Asvalayana Grhyasutra",
+    "BaudhayanaDharmasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)"
+   ]
+  },
+  "upaveshana": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "vastu_shanti": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vishvakarma Prakasha (ch.10 Grihapravesha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Jaiminiya Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati"
+   ]
+  },
+  "vedarambha": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Baudhayana Dharmasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "contextual_activity": 6
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vaikhanasa Dharmasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Visnu Smrti"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Yajnavalkya Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Nirnayasindhu (Kamalakara)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": []
+  },
+  "vehicle_purchase": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Ganapati"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Bharadvaja Grhyasutra"
+   ]
+  },
+  "vidyarambha": {
+   "core": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Baudhayana Grhyasesasutra"
+    },
+    {
+     "records": 7,
+     "records_by_pair_support": {
+      "direct_activity": 7
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 13,
+     "records_by_pair_support": {
+      "direct_activity": 13
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "direct_activity": 5
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "vivah": {
+   "core": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Apastamba Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Asvalayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 2
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Baudhayana Dharmasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayana Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Bharadvaja Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brahma Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gautama Dharmasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Hiranyakesi Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Jaiminiya Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kathaka Grhyasutra (Laugaksi)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausitaki Grhyasutra"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 3
+     },
+     "work": "Khadira Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 2
+     },
+     "work": "Mahabharata"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manava Grhyasutra"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 6
+     },
+     "work": "Naishadhiyacharita (Sriharsa) with Naisadhiyaprakasa (Narayana)"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Paraskara Grhyasutra (with Parisista)"
+    },
+    {
+     "records": 17,
+     "records_by_pair_support": {
+      "direct_activity": 17
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 9,
+     "records_by_pair_support": {
+      "contextual_activity": 2,
+      "direct_activity": 7
+     },
+     "work": "Samskara Kaustubha (Anantadeva)"
+    },
+    {
+     "records": 42,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 35,
+      "general_rule_auspicious_acts_scope_stated_by_source": 6
+     },
+     "work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Varaha Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vasistha Dharmasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Visnu Smrti"
+    }
+   ],
+   "extended": [
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 6,
+     "records_by_pair_support": {
+      "direct_activity": 6
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "narrative_attestation_not_rule": 1
+     },
+     "work": "Devibhagavata Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 8,
+     "records_by_pair_support": {
+      "direct_activity": 8
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 8,
+     "records_by_pair_support": {
+      "contextual_activity": 2,
+      "direct_activity": 6
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 3
+     },
+     "work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Agni Purana",
+    "Apastamba Grhyasutra",
+    "Asvalayana Grhyasutra",
+    "Baudhayana Grhyasutra",
+    "Bharadvaja Grhyasutra",
+    "Garuda Purana",
+    "Gobhila Grhyasutra",
+    "Kathaka Grhyasutra (Laugaksi)",
+    "Kausitaki Grhyasutra",
+    "Manava Grhyasutra",
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Purana (Purvabhaga 1.56, jyotisha)",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu",
+    "Paraskara Grhyasutra (with Parisista)",
+    "Sankhayana Grhyasutra",
+    "Varaha Grhyasutra",
+    "Vivahapatala (Varahamihira)"
+   ]
+  },
+  "well_digging": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "related_rite_context_not_activity_named": 1
+     },
+     "work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Paraskara Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    }
+   ],
+   "extended": [
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Agni Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Brhat Samhita (Varahamihira)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "contextual_activity": 3
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kalaprakasika"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "general_rule_auspicious_acts_scope_stated_by_source": 1
+     },
+     "work": "Kamika Agama, Purva"
+    },
+    {
+     "records": 5,
+     "records_by_pair_support": {
+      "contextual_activity": 1,
+      "cross_reference_interp": 4
+     },
+     "work": "Matsya Purana"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Narada Purana (Purvabhaga 1.56, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Shighrabodha (with Hindi commentary)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vidyamadhaviya (Vidyamadhava)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Muhurta Chintamani",
+    "Muhurta Ganapati",
+    "Narada Samhita (Jyotisha)",
+    "Nirnayasindhu"
+   ]
+  },
+  "yajna_havan": {
+   "core": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Agnivesya Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Baudhayana Grhyasutra + Grhyasesasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Gobhila Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Kathaka (Laugaksi) Grhyasutra"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Manusmrti"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Samskara Ganapati (Ramakrishna Pandit)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Sankhayana Grhyasutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Srauta Sutras"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Taittiriya Brahmana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vaikhanasa Grhyasutra"
+    }
+   ],
+   "extended": [
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Baudhayaniya Brahmakarmasamuccaya"
+    },
+    {
+     "records": 4,
+     "records_by_pair_support": {
+      "direct_activity": 4
+     },
+     "work": "Brhadaranyaka Upanisad"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Brhadyatra (Varahamihira)"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "direct_activity": 2
+     },
+     "work": "Chaturvarga Chintamani (Hemadri), Kalanirnaya portion"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 3
+     },
+     "work": "Dharmasindhu"
+    },
+    {
+     "records": 3,
+     "records_by_pair_support": {
+      "direct_activity": 1,
+      "general_rule_all_acts_scope_stated_by_source": 2
+     },
+     "work": "Garuda Purana"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Jyotirnibandha (Shivaraja)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Kausika-paddhati (Kesava) on Kausika Sutra"
+    },
+    {
+     "records": 2,
+     "records_by_pair_support": {
+      "contextual_activity": 2
+     },
+     "work": "Muhurta Chintamani"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Muhurta Martanda (Narayana)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "direct_activity": 1
+     },
+     "work": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Narada Samhita (Jyotisha)"
+    },
+    {
+     "records": 1,
+     "records_by_pair_support": {
+      "contextual_activity": 1
+     },
+     "work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)"
+    }
+   ],
+   "uc_1_0_0_works": [
+    "Asvalayana Grhyasutra",
+    "Muhurta Chintamani"
+   ]
+  }
+ },
+ "default_include_extended_list_texts": true,
+ "kind": "ui_text_lists",
+ "switch": "include_extended_list_texts (default TRUE in 8-FINAL, J-62 relayed by J; set false for core-29 only) controls whether 'extended' texts are listed and evaluated",
+ "version": "8-FINAL-1.0.0"
+}

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Pass-8 reference evaluator (8-CORE-1.0.0).
+"""Pass-8 FINAL reference evaluator (8-FINAL-1.0.0; 8-CORE-1.0.0 semantics kept, new nodes added).
 
 Two layers over the built artifacts of this directory:
 
@@ -20,12 +20,12 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 def _load(n): return json.loads((HERE / n).read_text(encoding="utf-8"))
-UNI = _load("unified_pass8.json"); CORPUS = _load("corpus_pass8.json"); PROFILES = {p["id"]: p for p in _load("profiles_pass8.json")["profiles"]}
-GROUPS = {g["id"]: g for g in _load("variants_pass8.json")["groups"]}
+UNI = _load("unified_pass8_final.json"); CORPUS = _load("corpus_pass8_final.json"); PROFILES = {p["id"]: p for p in _load("profiles_pass8_final.json")["profiles"]}
+GROUPS = {g["id"]: g for g in _load("variants_pass8_final.json")["groups"]}
 REC = {r["id"]: r for r in CORPUS["records"]}
 CLAUSE = {c["clause_id"]: c for c in CORPUS["clauses"]}
 SWITCH_FLAGS = ["include_adjacent_verse_tags", "include_cross_source_definitions", "include_cross_source_readings", "include_synonym_gloss_decodings"]
-MAX_COMBINATIONS = 4096
+MAX_COMBINATIONS = 16384   # 8-FINAL J-63: raised from 4096 so vivah (10240 ON / 5120 OFF) stays fully enumerated
 NAK = ["Ashvini","Bharani","Krittika","Rohini","Mrigashira","Ardra","Punarvasu","Pushya","Ashlesha","Magha","PurvaPhalguni",
        "UttaraPhalguni","Hasta","Chitra","Swati","Vishakha","Anuradha","Jyeshtha","Mula","PurvaAshadha","UttaraAshadha","Shravana",
        "Dhanishtha","Shatabhisha","PurvaBhadrapada","UttaraBhadrapada","Revati"]
@@ -40,9 +40,11 @@ SKY_FIELDS = frozenset({"nak", "nq", "panchaka", "tord", "tnum", "paksha", "kara
                         "vara", "lagna", "nav", "sunn", "moon", "jupnav", "jupnavidx", "jupq"})
 TAG_NAMES = frozenset({"guru_shukra_asta", "guru_vakra", "jupiter_leo", "janma", "pratikula", "pratishukra", "asaucha", "galagraha",
                        "sopapada", "guru_shuddhi"})
+SIGNS = ["Aries","Taurus","Gemini","Cancer","Leo","Virgo","Libra","Scorpio","Sagittarius","Capricorn","Aquarius","Pisces"]
 EVENT_OF_UC = {"bday": "birth", "bel": "birth", "tdep": "departure", "tret": "return"}
 
-DEFAULT_CFG = {"switches": {f: True for f in SWITCH_FLAGS}, "include_extended_list_texts": False, "include_pass8": True,
+# 8-FINAL (J-62, relayed by J): extended-list texts ON by default; pass include_extended_list_texts=False for core-29 only
+DEFAULT_CFG = {"switches": {f: True for f in SWITCH_FLAGS}, "include_extended_list_texts": True, "include_pass8": True,
                "include_modern_and_documentary_profiles": False, "variant_selection": {}}
 def cfg_with(**kw):
     c = json.loads(json.dumps(DEFAULT_CFG))
@@ -151,6 +153,7 @@ def ev(ast, facts, env):
         if facts["yoga"] != ast[1]: return False
         return F(facts["s"]) < F(facts["yoga_start"]) + Fraction(ast[2], 60)
     if t == "yfrac":
+        if facts.get("yoga") is None: return None
         if facts["yoga"] != ast[1]: return False
         ys, ye = F(facts["yoga_start"]), F(facts["yoga_end"])
         return F(facts["s"]) < ys + (ye - ys) * Fraction(ast[2], ast[3])
@@ -161,6 +164,33 @@ def ev(ast, facts, env):
         if facts.get("sunn") is None or facts.get("nak") is None: return None
         off = (NAK.index(facts["nak"]) - NAK.index(facts["sunn"])) % 27
         return ast[1] <= off <= ast[2]
+    if t == "dfrac":
+        if facts.get("day_start") is None or facts.get("day_end") is None: return None
+        r, e = F(facts["day_start"]), F(facts["day_end"]); x = F(facts["s"])
+        return r <= x < r + (e - r) * Fraction(ast[1], ast[2])
+    if t == "dpart":
+        a_, b_ = ("day_start", "day_end") if ast[1] == "day" else ("day_end", "next_day_start")
+        if facts.get(a_) is None or facts.get(b_) is None: return None
+        r, e = F(facts[a_]), F(facts[b_]); x = F(facts["s"])
+        if not (r <= x < e): return False
+        return r + (e - r) * Fraction(ast[2], ast[4]) <= x < r + (e - r) * Fraction(ast[3], ast[4])
+    if t == "nfrac":
+        if facts.get("nak") is None: return None
+        if facts["nak"] != ast[1]: return False
+        if facts.get("nak_start") is None or facts.get("nak_end") is None: return None
+        ns, ne = F(facts["nak_start"]), F(facts["nak_end"]); x = F(facts["s"])
+        return ns + (ne - ns) * Fraction(ast[2], 60) <= x < ns + (ne - ns) * Fraction(ast[3], 60)
+    if t == "moonhouse":
+        if facts.get("moon") is None or facts.get("lagna") is None: return None
+        return (SIGNS.index(facts["moon"]) - SIGNS.index(facts["lagna"])) % 12 + 1 in ast[1]
+    if t == "joff":
+        if ast[1] == "rashi":
+            b, m = env.ctx.get("janma.moon_sign"), facts.get("moon")
+            if b is None or m is None: return None
+            return (SIGNS.index(m) - SIGNS.index(b)) % 12 + 1 in ast[2]
+        b, m = env.ctx.get("janma.nakshatra"), facts.get("nak")
+        if b is None or m is None: return None
+        return ((NAK.index(m) - NAK.index(b)) % 27) % 9 + 1 in ast[2]
     if t == "prescribed": return env.prescribed
     if t == "switch": return ev(ast[2] if env.switches[ast[1]] else ast[3], facts, env)
     if t == "true": return True

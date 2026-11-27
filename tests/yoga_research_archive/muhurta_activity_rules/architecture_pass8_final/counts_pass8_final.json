@@ -1,0 +1,219 @@
+{
+ "clauses_by_effect": {
+  "A": 1405,
+  "D": 76,
+  "E": 72,
+  "F": 840,
+  "N": 200,
+  "R": 9,
+  "W": 5,
+  "X": 425
+ },
+ "complete_profiles": {
+  "extended_off": {
+   "0000": 175,
+   "0001": 175,
+   "0010": 175,
+   "0011": 175,
+   "0100": 185,
+   "0101": 185,
+   "0110": 185,
+   "0111": 185,
+   "1000": 175,
+   "1001": 175,
+   "1010": 175,
+   "1011": 175,
+   "1100": 185,
+   "1101": 185,
+   "1110": 185,
+   "1111": 185
+  },
+  "extended_on": {
+   "0000": 333,
+   "0001": 337,
+   "0010": 333,
+   "0011": 337,
+   "0100": 367,
+   "0101": 372,
+   "0110": 367,
+   "0111": 372,
+   "1000": 333,
+   "1001": 337,
+   "1010": 333,
+   "1011": 337,
+   "1100": 367,
+   "1101": 372,
+   "1110": 367,
+   "1111": 372
+  }
+ },
+ "core_8": {
+  "clauses_by_effect": {
+   "A": 511,
+   "D": 31,
+   "E": 38,
+   "F": 325,
+   "N": 145,
+   "R": 6,
+   "W": 4,
+   "X": 116
+  },
+  "corrections": {
+   "applied": 82,
+   "rejected": 0,
+   "total": 82
+  },
+  "extended_off": {
+   "by_role": {
+    "GATING_CONDITION": 654,
+    "GENERAL_DEFAULT_SUPPORT": 31,
+    "NON_GATING": 139,
+    "NON_RESOLVING_EVIDENCE": 127
+   },
+   "decides_in_spec": 654,
+   "default_support_only": 31,
+   "formalized_executable": 659,
+   "formalized_partial": 43,
+   "non_gating": 139,
+   "not_formalized": 79,
+   "records": 951
+  },
+  "extended_on": {
+   "by_role": {
+    "GATING_CONDITION": 690,
+    "GENERAL_DEFAULT_SUPPORT": 31,
+    "NON_GATING": 139,
+    "NON_RESOLVING_EVIDENCE": 139
+   },
+   "decides_in_spec": 690,
+   "default_support_only": 31,
+   "formalized_executable": 704,
+   "formalized_partial": 44,
+   "non_gating": 139,
+   "not_formalized": 81,
+   "records": 999
+  },
+  "profiles": 348,
+  "variant_groups": 39,
+  "version": "8-CORE-1.0.0"
+ },
+ "corrections": {
+  "applied": 415,
+  "rejected": 0,
+  "total": 415
+ },
+ "default_mode": "extended_on",
+ "delta_vs_1_0_2": {
+  "extended_off": {
+   "executable_added": 724,
+   "gating_added": 719,
+   "records_added": 1137
+  },
+  "extended_on": {
+   "executable_added": 1631,
+   "gating_added": 1587,
+   "records_added": 2375
+  },
+  "overlay_gating_clauses": 66,
+  "overlay_records": 52
+ },
+ "delta_vs_8_core": {
+  "clauses_by_effect": {
+   "A": 894,
+   "D": 45,
+   "E": 34,
+   "F": 515,
+   "N": 55,
+   "R": 3,
+   "W": 1,
+   "X": 309
+  },
+  "extended_off": {
+   "by_role": {
+    "GATING_CONDITION": 65,
+    "GENERAL_DEFAULT_SUPPORT": 45,
+    "NON_GATING": 8,
+    "NON_RESOLVING_EVIDENCE": 68
+   },
+   "decides_in_spec": 65,
+   "default_support_only": 45,
+   "formalized_executable": 65,
+   "formalized_partial": 14,
+   "non_gating": 8,
+   "not_formalized": 54,
+   "records": 186
+  },
+  "extended_on": {
+   "by_role": {
+    "GATING_CONDITION": 897,
+    "GENERAL_DEFAULT_SUPPORT": 45,
+    "NON_GATING": 33,
+    "NON_RESOLVING_EVIDENCE": 401
+   },
+   "decides_in_spec": 897,
+   "default_support_only": 45,
+   "formalized_executable": 927,
+   "formalized_partial": 230,
+   "non_gating": 33,
+   "not_formalized": 141,
+   "records": 1376
+  },
+  "profiles": 692,
+  "variant_groups": 14
+ },
+ "extended_off": {
+  "by_role": {
+   "GATING_CONDITION": 719,
+   "GENERAL_DEFAULT_SUPPORT": 76,
+   "NON_GATING": 147,
+   "NON_RESOLVING_EVIDENCE": 195
+  },
+  "decides_in_spec": 719,
+  "default_support_only": 76,
+  "formalized_executable": 724,
+  "formalized_partial": 57,
+  "non_gating": 147,
+  "not_formalized": 133,
+  "records": 1137
+ },
+ "extended_on": {
+  "by_role": {
+   "GATING_CONDITION": 1587,
+   "GENERAL_DEFAULT_SUPPORT": 76,
+   "NON_GATING": 172,
+   "NON_RESOLVING_EVIDENCE": 540
+  },
+  "decides_in_spec": 1587,
+  "default_support_only": 76,
+  "formalized_executable": 1631,
+  "formalized_partial": 274,
+  "non_gating": 172,
+  "not_formalized": 222,
+  "records": 2375
+ },
+ "kind": "counts_pass8",
+ "new_vs_8_core_records": {
+  "core_29": 186,
+  "extended": 1190
+ },
+ "profiles": 1040,
+ "records_by_source_set": {
+  "core_29": 1137,
+  "extended_list": 1238
+ },
+ "v1_0_2": {
+  "by_execution_state": {
+   "EXECUTABLE": 282,
+   "NON_EXECUTABLE": 117,
+   "NOT_FORMALIZED": 951,
+   "None": 502,
+   "PARTIAL": 34
+  },
+  "gating": 1368,
+  "gating_executable": 280,
+  "records": 1886,
+  "version": "7D-FINAL-1.0.2"
+ },
+ "variant_groups": 53,
+ "version": "8-FINAL-1.0.0"
+}
