@@ -104,8 +104,106 @@
       },
       "exposed_by": "B72 (AP 121) against B67, B68, B70",
       "note": "AP 121.14cd-15ab prescribes the bath after recovery (snātavyaṃ rogamuktitaḥ) in the three Pūrvas, Maghā, Bharaṇī (yāmya), pāvana (Svātī? W) and the Śravaṇa triad, on Tuesday, Sunday or Saturday. NS 6.45 and NP 1.56.189 forbid it in the sthira stars, Punarvasu, Āśleṣā, Revatī, Maghā and Svātī and on Monday/Friday; MC 2.40 excludes the same nine stars and the Venus/Moon days (with the Pīyūṣadhārā). Overlap: Maghā (and Svātī if pāvana = Svātī) is prescribed by AP and forbidden by NS/NP/MC; the AP weekdays do not clash with the NS/NP forbidden days. Unresolved; no ranking imposed."
+    },
+    {
+      "id": "P8-C02",
+      "status": "UNRESOLVED",
+      "title": "Karnavedha weekdays: Vasishtha Samhita 14.41 allows every weekday except Saturday; Jyotirnibandha quoting Brhaspati excludes Saturday, Tuesday and Sunday",
+      "record_ids": [
+        "KARNAVEDHA-P8-050",
+        "KARNAVEDHA-P8-056"
+      ],
+      "readings": {
+        "KARNAVEDHA-P8-050": {
+          "citation": "Vasishtha Samhita 14.41 (djvu OCR line 2047)",
+          "factor": "vara",
+          "source_work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+          "local_copy": "sources/pass8/vs/vs_djvu.txt",
+          "verbatim": [
+            "दशल समेत्रेऽपि च कणेवेधः शुभप्रदी व्यकेजवासरेषु ॥ ४१ ॥"
+          ],
+          "interpretation": "VS 14.41: ear-piercing is auspicious on weekdays other than Saturday (\"vyarkaja\" read from OCR \"व्यकेज\", W). On this reading Sunday and Tuesday are allowed."
+        },
+        "KARNAVEDHA-P8-056": {
+          "citation": "Jyotirnibandha karṇavedha v.11, quoting Bṛhaspati (djvu OCR line 7229)",
+          "factor": "vara",
+          "source_work": "Jyotirnibandha (Shivaraja)",
+          "local_copy": "sources/pass8/jn/jn_djvu.txt",
+          "verbatim": [
+            "न्दूनां पूज्या वारांशकोदयाः ॥ ११ ॥",
+            "मन्दारार्काशवाराः स्युवज्यौः कणेस्य वेपने"
+          ],
+          "interpretation": "JN quoting Bṛhaspati: Saturday, Tuesday and Sunday are avoided for ear-piercing. JN v.12 goes on to report a further view (OCR garbled, not used)."
+        }
+      },
+      "note": "Recorded verbatim, not resolved. Both readings are OCR-level (W); the VS reading depends on \"vyarkaja\". No precedence is inferred."
+    },
+    {
+      "id": "P8-C03",
+      "status": "UNRESOLVED",
+      "title": "Shaving on parva days: Baudhāyana Dharmasūtra prescribes cutting hair, beard and nails on the parva days; Muhūrta Cintāmaṇi, Vidyāmādhavīya and Śīghrabodha exclude parva / full-moon / new-moon days for shaving",
+      "record_ids": [
+        "SHAVING-P8-030",
+        "SHAVING-P8-031",
+        "SHAVING-001",
+        "SHAVING-P8-014",
+        "SHAVING-P8-027"
+      ],
+      "readings": {
+        "SHAVING-P8-030": {
+          "citation": "BaudhDhS 1.3.5.7",
+          "factor": "tithi",
+          "source_work": "Baudhayana Dharmasutra",
+          "local_copy": "sources/pass5/gretil_txt/sa_baudhAyanadharmasUtra.txt",
+          "verbatim": [
+            "parvasu ca keśa.śmaśru.loma.nakha.vāpanam"
+          ],
+          "interpretation": "BaudhDhS 1.3.5.7 (snātaka rules): on the parva days, hair, beard, body hair and nails are cut."
+        },
+        "SHAVING-P8-031": {
+          "citation": "BaudhDhS 3.1.25",
+          "factor": "tithi",
+          "source_work": "Baudhayana Dharmasutra",
+          "local_copy": "sources/pass5/gretil_txt/sa_baudhAyanadharmasUtra.txt",
+          "verbatim": [
+            "parvaṇi.parvaṇi keśa.śmaśru.loma.nakha.vāpanaṃ"
+          ],
+          "interpretation": "BaudhDhS 3.1.25 (householder modes of life): shaving of hair, beard, body hair and nails on every parva day, with the rules of purification."
+        },
+        "SHAVING-001": {
+          "citation": "MC 5.34–36",
+          "factor": "tithi",
+          "source_work": "Muhurta Chintamani",
+          "local_copy": "sources/pass6/typed/mc_raw.txt",
+          "verbatim": [
+            "दन्तक्षौरनखक्रियाऽत्र विहिता चौलोदिते वारभे पातंग्याररवीन्विहाय नवमं घस्रं च सन्ध्यां तथा रिक्तां पर्व निशां निरासनरणग्रामप्रयाणोद्यत स्नाताभ्यक्तकृताशनैर्नहि पुनः कार्या हितप्रेप्सुभिः ३४"
+          ],
+          "interpretation": "Chaula weekdays/stars cross-reference; avoid vyatipata,11,12,9th day,sandhya,rikta,parva,night; context restrictions after bathing/oiling/eating and departure."
+        },
+        "SHAVING-P8-014": {
+          "citation": "Vidyamadhaviya vol.I tithi-karma list (quoted) (djvu OCR line 11340)",
+          "factor": "tithi",
+          "source_work": "Vidyamadhaviya (Vidyamadhava)",
+          "local_copy": "sources/pass7/ia_texts/in.ernet.dli.2015.325850__djvu.txt",
+          "verbatim": [
+            "सक्षौरं पीणीमास्यां च विनाऽन्यदखिकं हितम्‌"
+          ],
+          "interpretation": "VM (quoted): on the full moon, everything is good except oil, women, meat, travel, the tooth-stick, upanayana and shaving. OCR-level reading, not checked against the page image (W)."
+        },
+        "SHAVING-P8-027": {
+          "citation": "Shighrabodha 2.210 (djvu OCR line 4303)",
+          "factor": "time_of_day",
+          "source_work": "Shighrabodha (with Hindi commentary)",
+          "local_copy": "sources/pass8/sb/sb_djvu.txt",
+          "verbatim": [
+            "रिक्ता षषछयष्टमी ज्ञेया क्षौरे चन्द्रक्षया निशा"
+          ],
+          "interpretation": "SB 2.210: riktā tithis, ṣaṣṭhī, aṣṭamī, amāvāsyā (candra-kṣaya) and the night are avoided for shaving. OCR-level reading, not checked against the page image (W)."
+        }
+      },
+      "note": "Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W)."
     }
   ],
   "notes": "Pass-8 conflicts. Readings kept verbatim from the cited records; no winner, union or intersection imposed.",
-  "updated": "2026-11-20 17:47 IST"
+  "updated": "2026-11-27 13:05 IST"
 }

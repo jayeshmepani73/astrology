@@ -30,6 +30,7 @@ RULES=[
  (r'^Editorial|^Unidentified','EDITORIAL','editorial'),
 ]
 CORE_NAMES={v:k for k,vs in CORE.items() for v in vs}
+CORE_NAMES.update({k:k for k in CORE})  # canonical group names (used by B101/B102 group-level entries) are core too
 def canon(w):
     if w in CORE_NAMES:return CORE_NAMES[w],'core'
     for rx,c,cl in RULES:

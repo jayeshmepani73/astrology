@@ -1,13 +1,13 @@
 # PASS 8 REPORT — INTERIM
 
-Generated 2026-11-27 12:27 IST. Interim report: the run stopped at a clean batch boundary (after batch B85). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) and the Kālaprakāśikā (B81–B85); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
+Generated 2026-11-27 13:05 IST. Interim report: the run stopped at a clean batch boundary (after batch B102). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) the Kālaprakāśikā (B81–B85), Muhūrta Mārtaṇḍa (B86–B87), Muhūrta Gaṇapati (B88 page re-read, B94 sweep), Vidyāmādhavīya (B89–B90), Muhūrta Prakāśa (B91–B93), Vasiṣṭha Saṃhitā (B95–B96) Jyotirnibandha (B97–B99), Śīghrabodha (B100), the core-29 Smṛtis / Dharmasūtras group (B101, 13 GRETIL texts) and the 16 core-29 Gṛhya Sūtras (B102_core_grhya_00–15); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01, P8-C02, P8-C03); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
 
-Outputs (all valid JSON, re-checked after B69 at 2026-11-27 12:27 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
+Outputs (all valid JSON, re-checked after B69 at 2026-11-27 13:05 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
 
-- `rules_pass8_additions.json`: **1546** records
+- `rules_pass8_additions.json`: **1762** records
 - `corrections_pass8.json`: **415** corrections
-- `nothing_found_pass8.json`: **823** entries (and `nothing_found_pass8.md`)
-- ledger: **129** finished batches
+- `nothing_found_pass8.json`: **1480** entries (and `nothing_found_pass8.md`)
+- ledger: **154** finished batches
 - `rules.json` not modified: sha256 212bf16b825ab0ff… unchanged. Its mtime now reads 2026-11-20 16:40 IST because the box filesystem was restored from a snapshot at about 16:39–16:44 IST (every project file was rewritten then); its content is identical. `architecture/` not touched; nothing committed.
 
 ## 1. Counts
@@ -16,74 +16,74 @@ Outputs (all valid JSON, re-checked after B69 at 2026-11-27 12:27 IST; every pas
 
 | source_set | records |
 |---|---|
-| core_29 | 951 |
-| extended_list | 595 |
+| core_29 | 988 |
+| extended_list | 774 |
 
-Status: P = 1060, T = 486 (P = typed witness VQ; T = transcribed from a checked scan image).
+Status: P = 1266, T = 496 (P = typed witness VQ; T = transcribed from a checked scan image).
 
-W items (where the interpretation flags a reading or parse as unverified): 281 records.
+W items (where the interpretation flags a reading or parse as unverified): 480 records.
 
 ### 1.2 Records per activity
 
 | activity | records | of which core_29 | extended_list |
 |---|---|---|---|
-| upanayana | 163 | 133 | 30 |
-| vivah | 140 | 116 | 24 |
-| mundan_chudakarana | 102 | 75 | 27 |
-| namkarana | 91 | 65 | 26 |
-| travel | 70 | 49 | 21 |
-| upakarma | 67 | 57 | 10 |
-| garbhadhana | 66 | 47 | 19 |
-| pumsavana | 61 | 42 | 19 |
-| annaprashana | 60 | 42 | 18 |
+| upanayana | 166 | 133 | 33 |
+| vivah | 147 | 116 | 31 |
+| mundan_chudakarana | 108 | 75 | 33 |
+| namkarana | 100 | 65 | 35 |
+| garbhadhana | 75 | 48 | 27 |
+| travel | 74 | 49 | 25 |
+| upakarma | 69 | 57 | 12 |
+| pumsavana | 66 | 42 | 24 |
+| annaprashana | 63 | 42 | 21 |
+| karnavedha | 58 | 35 | 23 |
 | simantonnayana | 50 | 42 | 8 |
-| karnavedha | 49 | 35 | 14 |
-| vidyarambha | 42 | 29 | 13 |
+| vidyarambha | 48 | 29 | 19 |
 | griha_pravesh_new | 38 | 28 | 10 |
-| vedarambha | 35 | 26 | 9 |
-| samavartana | 32 | 16 | 16 |
-| jatakarma | 32 | 20 | 12 |
-| bhoomi_pujan_shilanyas | 28 | 11 | 17 |
-| bride_entry | 27 | 21 | 6 |
-| idol_pratishtha | 25 | 6 | 19 |
-| nishkramana | 24 | 16 | 8 |
-| royal_coronation | 20 | 6 | 14 |
-| shaving | 20 | 1 | 19 |
-| bath_after_illness | 19 | 0 | 19 |
-| keshanta | 18 | 15 | 3 |
-| sagai_vagdana | 17 | 13 | 4 |
-| ploughing | 15 | 0 | 15 |
-| jewellery_wearing | 14 | 0 | 14 |
-| new_clothes | 13 | 1 | 12 |
-| cattle_trade | 13 | 0 | 13 |
-| vastu_shanti | 12 | 7 | 5 |
-| sowing | 12 | 1 | 11 |
-| vehicle_purchase | 12 | 0 | 12 |
-| well_digging | 11 | 1 | 10 |
-| starting_medicine | 11 | 2 | 9 |
-| business_shop_opening | 11 | 0 | 11 |
-| tree_planting | 10 | 0 | 10 |
-| diksha | 10 | 1 | 9 |
+| vedarambha | 36 | 26 | 10 |
+| bhoomi_pujan_shilanyas | 35 | 13 | 22 |
+| idol_pratishtha | 34 | 10 | 24 |
+| samavartana | 34 | 16 | 18 |
+| jatakarma | 34 | 20 | 14 |
+| shaving | 33 | 7 | 26 |
+| bride_entry | 31 | 21 | 10 |
+| nishkramana | 27 | 16 | 11 |
+| bath_after_illness | 25 | 0 | 25 |
+| royal_coronation | 23 | 6 | 17 |
+| ploughing | 22 | 0 | 22 |
+| keshanta | 21 | 17 | 4 |
+| sagai_vagdana | 21 | 13 | 8 |
+| well_digging | 18 | 3 | 15 |
+| jewellery_wearing | 18 | 0 | 18 |
+| yajna_havan | 17 | 8 | 9 |
+| new_clothes | 17 | 1 | 16 |
+| new_grain_eating | 16 | 4 | 12 |
+| diksha | 16 | 5 | 11 |
+| vastu_shanti | 15 | 8 | 7 |
+| starting_medicine | 15 | 2 | 13 |
+| cattle_trade | 15 | 0 | 15 |
+| business_shop_opening | 15 | 1 | 14 |
+| tree_planting | 14 | 1 | 13 |
+| sowing | 14 | 1 | 13 |
+| vehicle_purchase | 14 | 0 | 14 |
+| grain_storage | 12 | 0 | 12 |
 | griha_pravesh_old | 10 | 8 | 2 |
-| new_grain_eating | 9 | 0 | 9 |
-| grain_storage | 9 | 0 | 9 |
+| harvest | 10 | 0 | 10 |
+| dviragamana | 9 | 4 | 5 |
+| new_job | 9 | 0 | 9 |
 | griha_pravesh_after_travel | 8 | 4 | 4 |
-| harvest | 8 | 0 | 8 |
-| yajna_havan | 7 | 0 | 7 |
 | chhathi_shashthi_puja | 7 | 7 | 0 |
-| new_job | 6 | 0 | 6 |
-| upaveshana | 5 | 1 | 4 |
-| dviragamana | 5 | 4 | 1 |
-| jewellery_manufacture | 5 | 0 | 5 |
-| cradling | 4 | 2 | 2 |
-| debt_repayment | 4 | 0 | 4 |
-| medicine_preparation | 4 | 0 | 4 |
-| loans | 4 | 0 | 4 |
+| upaveshana | 7 | 1 | 6 |
+| jewellery_manufacture | 7 | 0 | 7 |
+| cradling | 6 | 2 | 4 |
+| debt_repayment | 6 | 0 | 6 |
+| medicine_preparation | 6 | 0 | 6 |
+| loans | 6 | 0 | 6 |
+| legal_matters | 6 | 1 | 5 |
 | surgery_medical | 3 | 1 | 2 |
-| legal_matters | 3 | 0 | 3 |
+| boat_building | 3 | 0 | 3 |
 | property_purchase | 2 | 0 | 2 |
-| boat_building | 1 | 0 | 1 |
-| contracts | 1 | 0 | 1 |
+| contracts | 2 | 0 | 2 |
 | gold_jewellery_purchase | 1 | 0 | 1 |
 
 ### 1.3 Records per text
@@ -93,37 +93,40 @@ W items (where the interpretation flags a reading or parse as unverified): 281 r
 | Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 256 |
 | Kalaprakasika [extended] | 151 |
 | Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 116 |
+| Jyotirnibandha (Shivaraja) [extended] | 86 |
+| Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 85 |
 | Samskara Kaustubha (Anantadeva, NSP 1916) | 85 |
-| Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 78 |
 | Muhurta Chintamani [extended] | 64 |
 | Narada Purana (Purvabhaga 1.56, jyotisha) [extended] | 62 |
 | Muhurta Martanda (Narayana) [extended] | 58 |
 | Agni Purana [extended] | 53 |
 | Vidyamadhaviya (Vidyamadhava) [extended] | 53 |
+| Shighrabodha (with Hindi commentary) [extended] | 53 |
+| Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) [extended] | 47 |
 | Muhurta Prakasha (Chaturthi Lal, with Bhashatika) [extended] | 44 |
 | Brahmanas | 35 |
+| Baudhayana Grhyasutra + Grhyasesasutra | 32 |
 | Brhat Samhita (Varahamihira) [extended] | 32 |
-| Vaikhanasa Grhyasutra | 28 |
-| Sankhayana Grhyasutra | 25 |
+| Vaikhanasa Grhyasutra | 30 |
+| Agnivesya Grhyasutra | 28 |
+| Sankhayana Grhyasutra | 26 |
+| Hiranyakesi Grhyasutra | 25 |
 | Kausitaki Grhyasutra | 24 |
-| Baudhayana Grhyasutra + Grhyasesasutra | 24 |
-| Hiranyakesi Grhyasutra | 24 |
-| Agnivesya Grhyasutra | 24 |
-| Manava Grhyasutra | 21 |
-| Khadira Grhyasutra | 20 |
-| Jaiminiya Grhyasutra | 20 |
-| Paraskara Grhyasutra | 20 |
-| Gobhila Grhyasutra | 19 |
+| Paraskara Grhyasutra | 24 |
+| Manava Grhyasutra | 23 |
+| Khadira Grhyasutra | 21 |
+| Jaiminiya Grhyasutra | 21 |
+| Bharadvaja Grhyasutra | 21 |
+| Gobhila Grhyasutra | 20 |
 | Varaha Grhyasutra | 19 |
+| Kathaka (Laugaksi) Grhyasutra | 19 |
 | Atharvaveda Samhita (Saunaka) | 19 |
 | Narada Samhita (Jyotisha) [extended] | 19 |
 | Apastamba Grhyasutra | 18 |
-| Kathaka (Laugaksi) Grhyasutra | 18 |
-| Bharadvaja Grhyasutra | 17 |
-| Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) [extended] | 17 |
 | Kausika-paddhati (Kesava) on Kausika Sutra [extended] | 16 |
 | Mahabharata | 15 |
 | Kauthuma Grhyasutra [extended] | 14 |
+| Muhurta Ganapati [extended] | 11 |
 | Asvalayana Grhyasutra | 10 |
 | Yogayatra (Varahamihira) [extended] | 8 |
 | Ramayana (Valmiki) | 6 |
@@ -131,7 +134,6 @@ W items (where the interpretation flags a reading or parse as unverified): 281 r
 | Brahma Purana | 4 |
 | Brhadyatra (Varahamihira) [extended] | 2 |
 | Tikanikayatra (Varahamihira) [extended] | 1 |
-| Muhurta Ganapati [extended] | 1 |
 
 ### 1.4 Records per batch
 
@@ -266,6 +268,31 @@ W items (where the interpretation flags a reading or parse as unverified): 281 r
 | B92_mp_samskara | 22 | 0 | 0 |
 | B93_mp_rest | 5 | 0 | 18 |
 | B95_vs_samskara | 17 | 0 | 0 |
+| B94_mg_sweep | 10 | 0 | 5 |
+| B96_vs_rest | 30 | 0 | 17 |
+| B97_jn_samskara | 39 | 0 | 0 |
+| B98_jn_nana | 24 | 0 | 0 |
+| B99_jn_rest | 23 | 0 | 9 |
+| B100_sb | 53 | 0 | 29 |
+| B101_core_smrti | 4 | 0 | 31 |
+| B101a_core_smrti_manu | 2 | 0 | 0 |
+| B101b_core_smrti_katyayana | 1 | 0 | 0 |
+| B102_core_grhya_00 | 4 | 0 | 33 |
+| B102_core_grhya_01 | 0 | 0 | 35 |
+| B102_core_grhya_02 | 0 | 0 | 36 |
+| B102_core_grhya_03 | 8 | 0 | 34 |
+| B102_core_grhya_04 | 4 | 0 | 37 |
+| B102_core_grhya_05 | 1 | 0 | 35 |
+| B102_core_grhya_06 | 1 | 0 | 36 |
+| B102_core_grhya_07 | 1 | 0 | 36 |
+| B102_core_grhya_08 | 1 | 0 | 36 |
+| B102_core_grhya_09 | 0 | 0 | 36 |
+| B102_core_grhya_10 | 1 | 0 | 38 |
+| B102_core_grhya_11 | 2 | 0 | 35 |
+| B102_core_grhya_12 | 4 | 0 | 32 |
+| B102_core_grhya_13 | 1 | 0 | 35 |
+| B102_core_grhya_14 | 2 | 0 | 36 |
+| B102_core_grhya_15 | 0 | 0 | 36 |
 
 ## 2. Gap-list progress (extraction_gaps_pass8, generated 15:07 IST)
 
@@ -478,6 +505,16 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
   - The saṃskāra section runs from niṣeka to upanayana.
   - The other sections cover ṛṇa (loans and debt), dvirāgamana, vadhū-praveśa, gṛhārambha, vāstu-pūjā, pratiṣṭhā months, tree planting, agni-vāsa and the bath after illness. The bath avoid list agrees with NS, so there is no new conflict.
   - 18 activities are closed with NF entries backed by Devanagari-regex sweeps.
+- **Muhūrta Gaṇapati sweep (B94)**: 10 TRANSCRIBED records from page images of leaves n10, n13, n42, n45, n61 and n94. They cover vedādhyayana on Wednesday, vāhana in Punarvasu, white and silk cloth, the kṣaura exception and prohibitions, the divya-parīkṣā weekday exclusions, the bath after illness and vāgdāna. Leaf n112 "vivāhe" is marriage yoga, not legal. 5 activities (coin_minting, gold_jewellery_purchase, jewellery_manufacture, namkarana, upakarma) are closed with NF entries over the 216-leaf tesseract OCR. For namkarana, the saṃskāra run n77–n81 was also read on the image. MG is now closed.
+- **Vasiṣṭha Saṃhitā (B95)**: 17 records from the IA djvu OCR (saṃskāra chapters 26–30, kṣaura, pratiṣṭhā, vastra), all W.
+- **Vasiṣṭha Saṃhitā rest (B96)**: 30 records from the djvu OCR, all W. They come from the ch.13 weekday and ch.14 nakṣatra activity lists, the saṃskāra-nakṣatra verses 14.41–45 (karṇavedha, sowing, vidyārambha, jalāśaya), the ch.23 lagna activities, ch.24 ādhāna (5 records), the vivāha-chapter vadhū-praveśa day count, the 39.96 vāstu-pūjā scope and the 42.69–70 pañca-doṣa result for navānna-bhojana. 17 activities are closed with NF entries. VS is now closed.
+- **Jyotirnibandha saṃskāra section (B97)**: 39 records from the Ānandāśrama djvu OCR (lines 6977–7860), all W. They cover ādhāna, puṃsavana (including the mala-māsa exemption), jātakarma, nāmakarma (7 records), khaṭvārohaṇa (cradling), karṇavedha (7), niṣkramaṇa, bhūmy-upaveśana, cūḍākaraṇa and its niṣedha, the kṣaura-niṣedha, akṣarārambha, upanayana age, upākaraṇa, keśānta and samāvartana. New conflict **P8-C02**: the karṇavedha weekdays in VS 14.41 against JN quoting Bṛhaspati. It is recorded unresolved. The rest of JN (15 open activities, including annaprāśana) is next (B98).
+- **Jyotirnibandha nānā-muhūrta section (B98)**: 24 records, all W. They cover alaṅkṛti and maṇi-dhāraṇa, bhūṣaṇa-nirmāṇa, navānna, the roga-mukti bath, auṣadha preparation and taking, vāpī-kūpa (stars and location), tree planting, kṛṣi, sowing, reaping, grain gathering and storing, kraya-vikraya, sandhi, sevā, dīkṣā and naukā.
+- **Jyotirnibandha rest (B99)**: 23 records, all W. They cover the nakṣatra-list clothes item, sura-pratiṣṭhā (ayana, the VS months, Śrīpati's stars), vadhū-praveśa and the later entry, kanyā-varaṇa, the vivāha months, tithis and gaṇḍa, agnyādhāna, the gṛhārambha months, vāstu-pūjā before entry, rājyābhiṣeka, Garga's yātrā stars, and dravyārpaṇa (Tuesday repayment, the weekday bar on loans, the Hasta/Sunday/saṅkrānti debt). 9 activities are closed with NF entries. JN is now closed.
+- **Śīghrabodha (B100)**: 53 records from the IA djvu OCR (Sanskrit mūla with Hindi Saralā ṭīkā), all W. They cover the opening of the vivāha chapter and the second prakaraṇa: dvirāgamana, puṃsavana, garbhādhāna, nāmakarma, niṣkramaṇa, new clothes, navānna, annaprāśana, cūḍā, vidyārambha, vratabandha, karṇavedha, vāstukarma, deva-pratiṣṭhā, hala-pravahaṇa, yātrā and diś-śūla, kraya-vikraya, vadhū-praveśa, rogi-snāna, kṣaura, rājyābhiṣeka, the tiryaṅ- and adhomukha star groups, bhaiṣajya-sevana, paśu-kraya-vikraya, the mantra-grahaṇa months and the vatsa rule for disputes. 29 activities are closed with NF entries. The SB rogi-snāna rule (avoid the Uttarās, Rohiṇī, Punarvasu, Svātī and Revatī; Sunday or Tuesday) is consistent with both sides of P8-C01, so no new conflict. SB is now closed.
+- **Smṛtis / Dharmasūtras group (B101, B101a, B101b)**: 7 VQ records from the GRETIL e-texts: Manu 8.400 (trade akāle, contextual), Manu 4.150 (śānti-homa on parvan days), Kātyāyana 152 (land dispute tried even akāle, an exemption), BaudhDhS 1.3.5.7, 3.1.25, 3.7.5 (shaving on parvan / new or full moon) and 1.5.10.20 (śūdras shave half-monthly or monthly). 31 group-level NF entries. Each `searched` field gives the 13 files, the '/'-split units, the narrowed regex (csweep.NARROW or kw59.KW), the strict calendrical filter csweep.STIME, and the hit counts.
+- **Gṛhya Sūtras (B102_core_grhya_00–15)**: 30 VQ records from the TITUS / GRETIL e-texts of 16 Gṛhya Sūtras. They cover the āgrayaṇa (MānGS: parvan, spring barley / autumn rice; ĀgnGS: Āśvayuja or Kārttika full moon), long-life and nakṣatra homas on the birth star (ĀgnGS, BaudhGŚS), half-monthly homas, the full-moon offering times (GobhGS), the ŚāṅkhGS 1.3.2 homa time, the Aṣṭakās (KāṭhGS), the piṇḍapitṛyajña on amāvāsyā (VaikhGS), Viṣṇu installation and re-installation (BaudhGŚS), the pariśiṣṭa consecration of wells, gardens and temples (PārGS), the gṛhaśānti / gṛhakarma in the waxing fortnight (BaudhGŚS, JaimGS), vāstusavana in a new house (VaikhGS), garbhādhāna in ṛtukāla (KhādGS), godāna in the 16th year (BaudhGS, HirGS), the avāntaradīkṣā (BhārGS) and shaving before vows. 566 NF entries. The sūtra numbers are not checked against a printed edition (W); citations give the local-copy line.
+- **Conflict P8-C03 (B101)**: Baudhāyana DhS 1.3.5.7 and 3.1.25 prescribe shaving on parva days; MC (SHAVING-001), Vidyāmādhavīya (SHAVING-P8-014) and Śīghrabodha 2.210 (SHAVING-P8-027) exclude parva, full-moon or new-moon days. Recorded verbatim and unresolved in `conflicts_pass8.json`.
 
 
 ## 4. New conflicts (kept verbatim; the source does not rank them unless stated)
@@ -529,9 +566,11 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - **UPANAYANA-P8-133** (upanayana, Samskara Ganapati (Ramakrishna) Upanayana-kāla (2.2), image n728, p.651): SG p.651 (Bṛhaspati in Pārijāta): Ṛgvedins on Thursday, Yajurvedins on Wednesday, Sāmavedins on Tuesday, Atharvavedins on Sunday. Śākhā input needed. CONFLICT with Nārada and Varāha on the same page, who give other Veda-lord lists (read in OCR only, W). — quote: “बह्वृचानां गुरोर्वारे यजुर्वेदजुषां बुधे । सामगानां धरासूनोरथर्ववेदुषां रवेः”
 - **VIVAH-P8-114** (vivah, Samskara Ganapati (Ramakrishna) Janmacandra-vicāra (1.4), image n277, p.210): SG p.210: janma-candra in marriage widows the bride. CONFLICT with Varāha (same page) who commends janma-candra for marriage. — quote: “प्रयाणे प्राणसन्देहो भैषज्ये मरणं ध्रुवम् । विवाहे विधवा नारी जन्मेन्दुफलमीदृशम्”
 
-Register `conflicts_pass8.json` (1, all as stated):
+Register `conflicts_pass8.json` (3, all as stated):
 
 - **P8-C01** [UNRESOLVED] Bath after illness: Agni Purana 121.14-15 prescribes stars and weekdays that the Narada texts and MC 2.40 exclude. Records: BATH_AFTER_ILLNESS-P8-011, BATH_AFTER_ILLNESS-P8-012, BATH_AFTER_ILLNESS-P8-009, BATH_AFTER_ILLNESS-P8-010, BATH_AFTER_ILLNESS-P8-007, BATH_AFTER_ILLNESS-P8-008, BATH_AFTER_ILLNESS-P8-001, BATH_AFTER_ILLNESS-P8-004. AP 121.14cd-15ab prescribes the bath after recovery (snātavyaṃ rogamuktitaḥ) in the three Pūrvas, Maghā, Bharaṇī (yāmya), pāvana (Svātī? W) and the Śravaṇa triad, on Tuesday, Sunday or Saturday. NS 6.45 and NP 1.56.189 forbid it in the sthira stars, Punarvasu, Āśleṣā, Revatī, Maghā and Svātī and on Monday/Friday; MC 2.40 excludes the same nine stars and the Venus/Moon days (with the Pīyūṣadhārā). Overlap: Maghā (and Svātī if pāvana = Svātī) is prescribed by AP and forbidden by NS/NP/MC; the AP weekdays do not clash with the NS/NP forbidden days. Unresolved; no ranking imposed.
+- **P8-C02** [UNRESOLVED] Karnavedha weekdays: Vasishtha Samhita 14.41 allows every weekday except Saturday; Jyotirnibandha quoting Brhaspati excludes Saturday, Tuesday and Sunday. Records: KARNAVEDHA-P8-050, KARNAVEDHA-P8-056. Recorded verbatim, not resolved. Both readings are OCR-level (W); the VS reading depends on "vyarkaja". No precedence is inferred.
+- **P8-C03** [UNRESOLVED] Shaving on parva days: Baudhāyana Dharmasūtra prescribes cutting hair, beard and nails on the parva days; Muhūrta Cintāmaṇi, Vidyāmādhavīya and Śīghrabodha exclude parva / full-moon / new-moon days for shaving. Records: SHAVING-P8-030, SHAVING-P8-031, SHAVING-001, SHAVING-P8-014, SHAVING-P8-027. Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W).
 
 ## 5. W (unverified) items
 
@@ -816,6 +855,205 @@ Register `conflicts_pass8.json` (1, all as stated):
 - IDOL_PRATISHTHA-P8-024 (Vasishtha Samhita 40.2-3 (djvu OCR line 6920)): VS 40.2-3: pratiṣṭhā in Phālguna and Māgha gives wealth, life and health. Caitra brings illness and fear; Jyeṣṭha and Vaiśākha bring sons and wealth; the four from Āṣāḍha bring loss of wife and children; the later months bring death or suffering (OCR, W). OCR-level reading, not checked against the page image (W).
 - IDOL_PRATISHTHA-P8-025 (Vasishtha Samhita 40.4 (djvu OCR line 6926)): VS 40.4: the whole bright fortnight is good, except its first day. OCR-level reading, not checked against the page image (W).
 - NEW_CLOTHES-P8-013 (Vasishtha Samhita 44.2 (djvu OCR line 8210)): VS 44.2: the results of wearing new clothes go star by star from Aśvinī; the weekday results follow. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-067 (Vasishtha Samhita 24.40 (djvu OCR line 3589)): VS 24.40 (ādhāna): not in the Revatī pair, Maghā, Bharaṇī, Āśleṣā, the Śravaṇa pair, the naidhana (7th) and janma stars, days spoiled by portents, or an inauspicious lagna. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-068 (Vasishtha Samhita 24.41 (djvu OCR line 3592)): VS 24.41: avoid an eclipse (upaplava), vaidhṛti, vyatīpāta, viṣṭi, the daytime and the first part of parigha. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-069 (Vasishtha Samhita 24.41 (djvu OCR line 3594)): VS 24.41: going to the wife is avoided at the twilights, on parva days and on the death-day of mother or father. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-070 (Vasishtha Samhita 24.42 (djvu OCR line 3595)): VS 24.42: one wanting a son approaches his wife on the even days (of the season), with the yogas to be described; one wanting a daughter on the odd days, avoiding the gaṇḍas of tithi, lagna and star. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-071 (Vasishtha Samhita 24.37 (djvu OCR line 3566)): VS 24.37: the menstruating woman is pure on the fifth day for offerings to gods and ancestors; on the sixth a bath with pots of water is prescribed. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-050 (Vasishtha Samhita 14.41 (djvu OCR line 2047)): VS 14.41: ear-piercing is auspicious in Puṣya, Dhaniṣṭhā, Punarvasu, Śravaṇa (?), Citrā, Hasta, Revatī, the three Uttarās, Mṛgaśiras and Anurādhā, on days other than Saturday ("vyarkaja"). Star list partly uncertain in OCR. OCR-level reading, not checked against the page image (W).
+- SOWING-P8-013 (Vasishtha Samhita 14.42 (djvu OCR line 2052)): VS 14.42: sowing (bījopti) gives the best fruit in Rohiṇī-Mṛga (dhātṛ pair), Mūla, Maghā, Puṣya, the three from Hasta, the three Uttarās, Anurādhā, Revatī, Dhaniṣṭhā and Aśvinī. Star names partly uncertain in OCR. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-043 (Vasishtha Samhita 14.43 (djvu OCR line 2054)): VS 14.43: the beginning of all learning is good in Svātī, Mūla, the five from Mṛgaśiras, Aśvinī, the three from Hasta and Śravaṇa, on benefic weekdays. OCR-level reading, not checked against the page image (W).
+- WELL_DIGGING-P8-012 (Vasishtha Samhita 14.45 (djvu OCR line 2060)): VS 14.45: all water-works (jalāśaya) are begun in Anurādhā, Mṛgaśiras, Revatī, the Uttarās, Rohiṇī and the other listed stars, in a Venus or Jupiter (?) navāṃśa, weekday or lagna. Part of the list is uncertain in OCR. OCR-level reading, not checked against the page image (W).
+- WELL_DIGGING-P8-013 (Vasishtha Samhita 14.20 (djvu OCR line 1974)): VS 14.20 (Mūla): farming, building, forest work, step-wells and wells, and sowing. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-016 (Vasishtha Samhita 14.24 (djvu OCR line 1983)): VS 14.24 (Dhaniṣṭhā): upanayana, caula, and also farming (kṛṣi), building, battle, clothes, forest and garden work, stone and ornaments. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-017 (Vasishtha Samhita 23.2 (djvu OCR line 3288)): VS 23.2: in a Taurus lagna, all starting of field work (kṣetrārambhaṇa), ornaments, crafts and the like. OCR-level reading, not checked against the page image (W).
+- CATTLE_TRADE-P8-014 (Vasishtha Samhita 14.26 (djvu OCR line 1987)): VS 14.26 (Pūrvabhādrapadā, "ajacaraṇa"): bold deeds, machines and crafts, earth and metal work, cutting, farming, and the sale of buffaloes, camels, goats and elephants. OCR-level reading, not checked against the page image (W).
+- BOAT_BUILDING-P8-002 (Vasishtha Samhita 14.25 (djvu OCR line 1984)): VS 14.25 (Śatabhiṣaj, "varuṇa"): starting battle, ornaments, elephants, horses, camels, weapons, boats (nāva) and the like; pearl, silver and vāstu work. OCR-level reading, not checked against the page image (W).
+- JEWELLERY_WEARING-P8-015 (Vasishtha Samhita 14.27 (djvu OCR line 1995)): VS 14.27 (Uttarabhādrapadā): ornaments, clothes, house entry and abhiṣeka. OCR-level reading, not checked against the page image (W).
+- JEWELLERY_WEARING-P8-016 (Vasishtha Samhita 13.6 (djvu OCR line 1854)): VS 13.6 (Friday): women, song, pearls, diamonds, silver, perfume, beds, ornaments (ābharaṇa) and clothes. OCR-level reading, not checked against the page image (W).
+- JEWELLERY_MANUFACTURE-P8-006 (Vasishtha Samhita 13.4 (djvu OCR line 1850)): VS 13.4 (Wednesday): metal work, coral, ornaments and the like, and calculation. OCR-level reading, not checked against the page image (W).
+- STARTING_MEDICINE-P8-012 (Vasishtha Samhita 14.17 (djvu OCR line 1965)): VS 14.17 (Viśākhā): medicine (bheṣaja), weapons, crafts and varied work, with taking up things of increase, ornaments and new clothes. OCR-level reading, not checked against the page image (W).
+- MEDICINE_PREPARATION-P8-005 (Vasishtha Samhita 14.14 (djvu OCR line 1944)): VS 14.14 (Hasta, "arka-nakṣatra"): medicine, vessels, learning, marriage, crafts, vows, clothes and ornaments, the installation of gods and the start of building. OCR-level reading, not checked against the page image (W).
+- NEW_JOB-P8-007 (Vasishtha Samhita 23.3 (djvu OCR line 3290)): VS 23.3: in a Gemini lagna, service of the king (kṣitipati-sevā) and the like. OCR-level reading, not checked against the page image (W).
+- NEW_JOB-P8-008 (Vasishtha Samhita 13.1 (djvu OCR line 1843)): VS 13.1 (Sunday): royal consecration, festivals, service (sevā), medicine, painting, metal work, ornaments, grain and the like. OCR-level reading, not checked against the page image (W).
+- BUSINESS_SHOP_OPENING-P8-012 (Vasishtha Samhita 13.4 (djvu OCR line 1849)): VS 13.4 (Wednesday): trade goods (paṇya), crafts, treaties, exercise, all writing and the like. OCR-level reading, not checked against the page image (W).
+- GRAIN_STORAGE-P8-010 (Vasishtha Samhita 14.5 (djvu OCR line 1922)): VS 14.5 (Rohiṇī): building houses for gods and men, marriage, gathering wealth and grain (dhana-dhānya-saṃgraha), upanayana, festivals and ornaments. OCR-level reading, not checked against the page image (W).
+- TREE_PLANTING-P8-011 (Vasishtha Samhita 13.6 (djvu OCR line 1855)): VS 13.6 (Friday): gardens, farming, water, creepers, trade, auspicious things and flowers. OCR-level reading, not checked against the page image (W).
+- VEHICLE_PURCHASE-P8-014 (Vasishtha Samhita 14.35 (djvu OCR line 2015)): VS 14.35: the movable (cara) group, Punarvasu, the three from Śravaṇa and Svātī, serves vehicle work, ornaments, movable tasks, gardens and mantra-siddhi. Purchase not stated. OCR-level reading, not checked against the page image (W).
+- SAGAI_VAGDANA-P8-020 (Vasishtha Samhita 23.2 (djvu OCR line 3287)): VS 23.2: in a Taurus lagna, all fixed and movable work, marriage, vāstu and the choosing of a bride (kanyakā-varaṇa). OCR-level reading, not checked against the page image (W).
+- BRIDE_ENTRY-P8-028 (Vasishtha Samhita 32 (vivāha) (djvu OCR line 4909)): VS vivāha chapter: the bride's entry is on the sixth, eighth or tenth day counted from the wedding. OCR-level reading, not checked against the page image (W).
+- NEW_GRAIN_EATING-P8-010 (Vasishtha Samhita 42.69-70 (djvu OCR line 7388)): VS 42.69-70 (pañca-doṣa from Caturmukha): when the five doṣas fall together, the results are widowhood in marriage, ruin of the family in pratiṣṭhā, failure in upanayana, miscarriage at sīmanta, death at navānna-bhojana and illness at caula. OCR-level reading, not checked against the page image (W).
+- VASTU_SHANTI-P8-013 (Vasishtha Samhita 39.96-97 (djvu OCR line 6812)): VS 39.96-97: vāstu-pūjā is to be done at the building of houses and at all three kinds of entry; the 81-square maṇḍala follows. OCR-level reading, not checked against the page image (W).
+- YAJNA_HAVAN-P8-008 (Vasishtha Samhita 13.5 (djvu OCR line 1851)): VS 13.5 (Thursday): sacrifice (yajña), auspicious and puṣṭi rites, learning, gold, clothes, gardens and ornaments. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-072 (Jyotirnibandha garbhādhāna v.1 (Nārada) (djvu OCR line 6980)): JN quoting Nārada: from the appearance of menses the first four days of the woman are excluded; after that she is pure for these rites. JN then quotes the VS 24.40-42 avoid list. OCR-level reading, not checked against the page image (W).
+- PUMSAVANA-P8-062 (Jyotirnibandha puṃsavana v.1 (Nārada) (djvu OCR line 6999)): JN quoting Nārada: puṃsavana when the pregnancy is manifest, in the third month or later (OCR partly garbled). OCR-level reading, not checked against the page image (W).
+- PUMSAVANA-P8-063 (Jyotirnibandha puṃsavana v.2 (Jātūkarṇya) (djvu OCR line 7000)): JN quoting Jātūkarṇya: puṃsavana in the second or third month. OCR-level reading, not checked against the page image (W).
+- PUMSAVANA-P8-064 (Jyotirnibandha puṃsavana v.2-3 comm. (djvu OCR line 7002)): JN comment and quotation: because the time is fixed by the month of pregnancy, puṃsavana is done even in a mala-māsa (and, per the quoted verse, the asta of Jupiter and Venus is no fault). OCR-level reading, not checked against the page image (W).
+- JATAKARMA-P8-034 (Jyotirnibandha jātakarma v.1 (djvu OCR line 7086)): JN jātakarma v.1: performed right at birth, or at the end of the sūtaka, with worship of the ancestors first. OCR-level reading, not checked against the page image (W).
+- JATAKARMA-P8-035 (Jyotirnibandha jātakarma v.3 (Vasiṣṭha) (djvu OCR line 7089)): JN quoting Vasiṣṭha (= VS 26.3): rites whose time has passed are done with the Sun in uttarāyaṇa. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-093 (Jyotirnibandha nāmakarma v.3 (Bṛhaspati) (djvu OCR line 7116)): JN quoting Bṛhaspati: the naming on the 12th (?), 16th, 20th or 22nd day from birth, by varṇa in order. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-094 (Jyotirnibandha nāmakarma v.7 (djvu OCR line 7122)): JN nāmakarma v.7: the forenoon is best, midday middling; the afternoon and the night are avoided. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-095 (Jyotirnibandha nāmakarma v.5-6 comm. (djvu OCR line 7119)): JN comment with Bṛhaspati: since the day is fixed, the asta (and retrogression) of Jupiter and Venus is no fault for the naming. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-096 (Jyotirnibandha nāmakarma v.9 (Nārada) (djvu OCR line 7124)): JN quoting Nārada: if the time is missed, the naming is done in uttarāyaṇa in movable, fixed, soft or light stars, on a benefic weekday with Moon and tārā strength. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-097 (Jyotirnibandha nāmakarma v.10 (Nṛsiṃha) (djvu OCR line 7125)): JN quoting Nṛsiṃha: avoid the evening, a bad yoga, Saturday and Tuesday, riktā and parva tithis and viṣṭi. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-098 (Jyotirnibandha nāmakarma v.12 (djvu OCR line 7128)): JN nāmakarma v.12: śakuni and the other fixed karaṇas and viṣṭi are avoided. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-099 (Jyotirnibandha nāmakarma v.13 (Bṛhaspati) (djvu OCR line 7129)): JN quoting Bṛhaspati: fixed signs are best for the naming, dual signs middling. OCR-level reading, not checked against the page image (W).
+- CRADLING-P8-005 (Jyotirnibandha khaṭvārohaṇa v.1 (Bṛhaspati) (djvu OCR line 7140)): JN quoting Bṛhaspati: putting the child in the cradle (khaṭvārohaṇa) on the 10th, 12th, 16th or 22nd day. OCR-level reading, not checked against the page image (W).
+- CRADLING-P8-006 (Jyotirnibandha khaṭvārohaṇa v.2 (djvu OCR line 7142)): JN khaṭvārohaṇa v.2: on an auspicious day with Moon and tārā strength, in soft, fixed or light stars; the mother or another woman lays the child down. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-051 (Jyotirnibandha karṇavedha v.1 (Garga) (djvu OCR line 7216)): JN quoting Garga: ear-piercing in the 6th, 7th, 8th or 12th month. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-052 (Jyotirnibandha karṇavedha v.2 (Bṛhaspati) (djvu OCR line 7217)): JN quoting Bṛhaspati: on the 10th, 12th or 16th day from birth, or in the 7th or 8th month. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-053 (Jyotirnibandha karṇavedha v.3 (Garga) (djvu OCR line 7219)): JN quoting Garga: in Kārttika, Pauṣa, Caitra or Phālguna, in the bright fortnight, on a good day. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-054 (Jyotirnibandha karṇavedha v.4 (Agastya) (djvu OCR line 7221)): JN quoting Agastya: no ear-piercing at the twilights, at night, during an eclipse, at tithi junctions or on parva days, or the ear may be cut. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-055 (Jyotirnibandha karṇavedha v.9 (Bṛhannārada) (djvu OCR line 7227)): JN quoting Bṛhannārada: lagnas Taurus, Gemini, Pisces, Cancer (?), Virgo and Libra; Aries and Sagittarius (?) middling; Leo, Scorpio and Aquarius avoided. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-056 (Jyotirnibandha karṇavedha v.11 (Bṛhaspati) (djvu OCR line 7229)): JN quoting Bṛhaspati: Saturday, Tuesday and Sunday are avoided; Jupiter, Venus, Mercury and Moon weekdays, navāṃśas and lagnas are honoured. OCR-level reading, not checked against the page image (W).
+- NISHKRAMANA-P8-026 (Jyotirnibandha niṣkramaṇa v.2 (Yama) (djvu OCR line 7280)): JN quoting Yama: showing the Sun in the 3rd month, the Moon in the 4th; the niṣkramaṇa in the 4th (sāvana) month. OCR-level reading, not checked against the page image (W).
+- UPAVESHANA-P8-006 (Jyotirnibandha bhūmy-upaveśana v.1 (djvu OCR line 7303)): JN bhūmy-upaveśana v.1: the child is seated on the ground in the fifth month. OCR-level reading, not checked against the page image (W).
+- UPAVESHANA-P8-007 (Jyotirnibandha bhūmy-upaveśana v.2 (djvu OCR line 7304)): JN bhūmy-upaveśana v.2: riktā tithis are avoided; Hasta, the three Uttarās, Mṛgaśiras, Puṣya and others are commended. OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-104 (Jyotirnibandha cūḍākaraṇa v.1 (Nārada) (djvu OCR line 7377)): JN quoting Nārada: caula in the 3rd or 5th year, or by family custom. OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-105 (Jyotirnibandha cūḍākaraṇa v.2 (djvu OCR line 7378)): JN cūḍākaraṇa v.2: in the five months from Māgha (?), leaving out the waning Moon and Caitra, cruel weekdays, night, parva days, the twilight and the birth star (OCR partly garbled). OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-106 (Jyotirnibandha cūla-niṣedha v.1-2 (djvu OCR line 7437)): JN cūla-niṣedha: no caula while the mother is pregnant (else the foetus is lost); also not in the 6th or 16th year or the year of marriage. OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-107 (Jyotirnibandha cūḍākaraṇa v.8 (Bṛhaspati) (djvu OCR line 7387)): JN quoting Bṛhaspati: among the malefic weekdays, Sunday is good for brāhmaṇas, Tuesday for kṣatriyas and Saturday for śūdras. OCR-level reading, not checked against the page image (W).
+- SHAVING-P8-023 (Jyotirnibandha kṣaura-niṣedha v.1 (djvu OCR line 7466)): JN kṣaura-niṣedha v.1: the husband of a pregnant wife should not bathe in the sea, cut nails and hair, and the like. OCR-level reading, not checked against the page image (W).
+- SHAVING-P8-024 (Jyotirnibandha kṣaura-niṣedha v.3-4 (djvu OCR line 7468)): JN kṣaura-niṣedha v.3-4: occasional (naimittika) shaving is done even where prohibited: at the Gaṅgā, at Bhāskara-kṣetra, on the death of parents, at ādhāna and soma rites. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-044 (Jyotirnibandha akṣarārambha v.1 (Śrīdhara) (djvu OCR line 7502)): JN quoting Śrīdhara: the child begins letters in the fifth year when the Sun has gone north, after worshipping Sarasvatī and Vināyaka. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-045 (Jyotirnibandha akṣarārambha v.4 (Nṛsiṃha) (djvu OCR line 7507)): JN quoting Nṛsiṃha: akṣara-svīkṛti in the fifth year in uttarāyaṇa, avoiding the Kumbha solar month. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-046 (Jyotirnibandha akṣarārambha v.5 (Viśvāmitra) (djvu OCR line 7508)): JN quoting Viśvāmitra: vidyārambha in the fifth year when Janārdana is not asleep (outside cāturmāsya). OCR-level reading, not checked against the page image (W).
+- UPANAYANA-P8-165 (Jyotirnibandha upanayana v.5 (Nārada) (djvu OCR line 7550)): JN quoting Nārada: brāhmaṇas in the 8th year from conception or birth; kṣatriyas in the 11th; vaiśyas (later). OCR-level reading, not checked against the page image (W).
+- UPAKARMA-P8-068 (Jyotirnibandha upākaraṇa v.1 (djvu OCR line 7767)): JN upākaraṇa v.1: upākarma on the Śrāvaṇa full moon with Śravaṇa, or on the fifth with Hasta in that month. OCR-level reading, not checked against the page image (W).
+- UPAKARMA-P8-069 (Jyotirnibandha upākaraṇa v.2 (djvu OCR line 7769)): JN upākaraṇa v.2: if the herbs have not appeared that month, it is done in Bhādrapada with Śravaṇa. OCR-level reading, not checked against the page image (W).
+- KESHANTA-P8-019 (Jyotirnibandha keśānta v.1 (djvu OCR line 7844)): JN keśānta v.1: keśānta in the sixteenth year, in the stars and other limbs given for caula; without Jupiter strength, at the time given for the vow. OCR-level reading, not checked against the page image (W).
+- SAMAVARTANA-P8-033 (Jyotirnibandha samāvartana v.3 (Nārada) (djvu OCR line 7846)): JN quoting Nārada: samāvartana in uttarāyaṇa with Venus and Jupiter visible. OCR-level reading, not checked against the page image (W).
+- SAMAVARTANA-P8-034 (Jyotirnibandha samāvartana v.5 (djvu OCR line 7849)): JN samāvartana v.5: avoid pratipad, parva, riktā and amāvāsyā tithis, the eighth and a kṣaya day. OCR-level reading, not checked against the page image (W).
+- JEWELLERY_WEARING-P8-017 (Jyotirnibandha maṇidhāraṇa v.1 (djvu OCR line 13026)): JN maṇidhāraṇa v.1: gems, pearls and the like are worn in the light, soft, fixed and movable stars, on Monday and Friday. OCR-level reading, not checked against the page image (W).
+- JEWELLERY_WEARING-P8-018 (Jyotirnibandha alaṅkṛti v.1 (Bādarāyaṇa) (djvu OCR line 12296)): JN alaṅkṛti v.1, quoting Bādarāyaṇa: ornaments are put on in Hasta, Anurādhā, Puṣya, Revatī (?), Dhaniṣṭhā, Viśākhā (?) and the Uttarās, in a fixed lagna, on Monday (?), Wednesday or Thursday (OCR garbled). OCR-level reading, not checked against the page image (W).
+- JEWELLERY_MANUFACTURE-P8-007 (Jyotirnibandha bhūṣaṇa-nirmāṇa v.1 (djvu OCR line 13021)): JN bhūṣaṇa-nirmāṇa v.1: ornaments are made in light, movable and soft stars (and one more class, OCR uncertain), on days other than riktā tithis and amāvāsyā. OCR-level reading, not checked against the page image (W).
+- NEW_GRAIN_EATING-P8-011 (Jyotirnibandha navānna-bhojana v.1 (djvu OCR line 12960)): JN navānna-bhojana v.1: eating the new grain gives what is wished in the listed stars (Puṣya, Aśvinī, Revatī, the five from Hasta, others; OCR garbled) on benefic weekdays. OCR-level reading, not checked against the page image (W).
+- BATH_AFTER_ILLNESS-P8-021 (Jyotirnibandha roga-mukti-snāna v.1 (djvu OCR line 12659)): JN roga-mukti-snāna v.1: Hasta (?), Puṣya, Jyeṣṭhā, Śravaṇa and Mṛgaśiras are good for the bath of one freed from illness. OCR-level reading, not checked against the page image (W).
+- BATH_AFTER_ILLNESS-P8-022 (Jyotirnibandha roga-mukti-snāna v.2 (djvu OCR line 12661)): JN roga-mukti-snāna v.2: on Monday and Friday, in the fixed stars, Āśleṣā (?), Revatī and the others listed, the bath after illness is never taken (OCR garbled; cf. NS 6.45). OCR-level reading, not checked against the page image (W).
+- BATH_AFTER_ILLNESS-P8-023 (Jyotirnibandha roga-mukti-snāna v.4 (djvu OCR line 12664)): JN roga-mukti-snāna v.4: pratipad, dvitīyā (?) … daśamī and trayodaśī, with good Moon and tārā, for the bath after illness. OCR-level reading, not checked against the page image (W).
+- STARTING_MEDICINE-P8-013 (Jyotirnibandha auṣadha-grahaṇa v.2 (djvu OCR line 12644)): JN auṣadha-grahaṇa v.2: taking medicine is good in Mūla, Anurādhā, Dhaniṣṭhā, Puṣya, Punarvasu, Revatī and others, on Thursday, Friday, Monday and Wednesday (?). OCR-level reading, not checked against the page image (W).
+- MEDICINE_PREPARATION-P8-006 (Jyotirnibandha auṣadha-niṣpādana v.1 (djvu OCR line 12638)): JN auṣadha-niṣpādana v.1: medicine is prepared on a weekday other than Saturday, in movable, light, soft or fixed stars, with Sun and benefics in kendras (OCR partly garbled). OCR-level reading, not checked against the page image (W).
+- WELL_DIGGING-P8-014 (Jyotirnibandha vāpī-kūpa-ārambha v.1 (djvu OCR line 12412)): JN vāpī-kūpa v.1: digging step-wells, wells and tanks is good in Citrā, Svātī, Punarvasu, Mṛgaśiras, Mūla, Aśvinī, Rohiṇī, Hasta, Puṣya, Dhaniṣṭhā, Śatabhiṣaj, the Uttarās (?) and Revatī, with Śravaṇa, the Moon in Capricorn, Taurus or Aquarius, on a good day. OCR-level reading, not checked against the page image (W).
+- WELL_DIGGING-P8-015 (Jyotirnibandha vāpī-kūpa v.5-7 (djvu OCR line 12419)): JN vāpī-kūpa v.5-7: a well in the east and the other directions gives prosperity, nourishment, loss of a son and so on in order; a well in the middle of the house site destroys wealth, so the middle is avoided. OCR-level reading, not checked against the page image (W).
+- TREE_PLANTING-P8-012 (Jyotirnibandha vṛkṣa-ropa v.1 (djvu OCR line 12426)): JN vṛkṣa-ropa v.1: planting trees is commended in Hasta, Puṣya, Aśvinī, the fixed stars, Viśākhā, the soft stars, Mūla and Śatabhiṣaj. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-018 (Jyotirnibandha kṛṣi v.1 (djvu OCR line 12432)): JN kṛṣi v.1: ploughing (pravartana of the plough) is commended in Maghā (?), Aśvinī, Puṣya, Hasta, Punarvasu, Rohiṇī, Revatī, the Uttarās, Mṛgaśiras, Viśākhā and others (OCR garbled). OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-019 (Jyotirnibandha kṛṣi v.3 (djvu OCR line 12436)): JN kṛṣi v.3: tṛtīyā, trayodaśī, saptamī, pañcamī and pratipad (?) are good for ploughing. OCR-level reading, not checked against the page image (W).
+- SOWING-P8-014 (Jyotirnibandha bījopti v.1 (djvu OCR line 12482)): JN bījopti v.1: sowing in Rohiṇī, Revatī, Hasta, Puṣya, Anurādhā (?), the Uttarās and the others listed. OCR-level reading, not checked against the page image (W).
+- HARVEST-P8-009 (Jyotirnibandha dhānya-chedana v.1 (djvu OCR line 12519)): JN dhānya-chedana v.1: reaping grain; all tithis except riktā are good. OCR-level reading, not checked against the page image (W).
+- HARVEST-P8-010 (Jyotirnibandha dhānya-chedana v.2 (djvu OCR line 12520)): JN dhānya-chedana v.2: reaping in Revatī, Hasta, Mūla, Śravaṇa, Pūrvaphalgunī, Rohiṇī (?), Maghā (?) and the soft stars. OCR-level reading, not checked against the page image (W).
+- GRAIN_STORAGE-P8-011 (Jyotirnibandha dhānya-saṃgraha v.1-2 (djvu OCR line 12526)): JN dhānya-saṃgraha v.1-2: gathering in the crop in Rohiṇī, the Uttarās, Puṣya, Bharaṇī, Jyeṣṭhā (?), Revatī, and the others listed, on Thursday, Friday or Monday (?), on non-riktā tithis. OCR-level reading, not checked against the page image (W).
+- GRAIN_STORAGE-P8-012 (Jyotirnibandha dhānya-sthāpana v.1 (djvu OCR line 12547)): JN dhānya-sthāpana v.1: storing grain in Bharaṇī, Punarvasu, Maghā, Jyeṣṭhā and the Uttarās, in a Pisces lagna. OCR-level reading, not checked against the page image (W).
+- BUSINESS_SHOP_OPENING-P8-013 (Jyotirnibandha paṇya-kraya-vikraya v.1 (djvu OCR line 12384)): JN paṇya-kraya-vikraya v.1: profit always comes from buying and selling in the listed stars (Mūla, Aśvinī, the Uttarās, Revatī, Śatabhiṣaj, Hasta, Anurādhā and others; OCR garbled). OCR-level reading, not checked against the page image (W).
+- CONTRACTS-P8-002 (Jyotirnibandha sandhi v.1 (djvu OCR line 12398)): JN sandhi v.1: a treaty or alliance (sandhi) is made in the taitila karaṇa, in Pūrvaphalgunī, Puṣya and the others listed (OCR garbled). OCR-level reading, not checked against the page image (W).
+- NEW_JOB-P8-009 (Jyotirnibandha sevā v.1 (djvu OCR line 12339)): JN sevā v.1: one should enter the service of a master in Rohiṇī, the Uttarās, Revatī, Dhaniṣṭhā and Śatabhiṣaj, at the rising of a good sign. OCR-level reading, not checked against the page image (W).
+- DIKSHA-P8-011 (Jyotirnibandha dīkṣā v.1 (djvu OCR line 12364)): JN dīkṣā v.1: dīkṣā in soft, fixed, movable or light stars, and on the tithis of one's chosen deity. OCR-level reading, not checked against the page image (W).
+- BOAT_BUILDING-P8-003 (Jyotirnibandha naukā v.1 (djvu OCR line 12758)): JN naukā v.1: building a boat (ghaṭana) in Pūrvaphalgunī, Śatabhiṣaj, Anurādhā, Aśvinī (?) and the others listed; launching it (cālana) in the stars that follow (OCR garbled). OCR-level reading, not checked against the page image (W).
+- NEW_CLOTHES-P8-016 (Jyotirnibandha nakṣatra-prakaraṇa v.23 (djvu OCR line 3757)): JN nakṣatra-prakaraṇa v.23 (star probably Dhaniṣṭhā, OCR "वस्मे" for vasubhe, W): clothes, upanayana, shaving, pratiṣṭhā, travel and medicine. OCR-level reading, not checked against the page image (W).
+- IDOL_PRATISHTHA-P8-026 (Jyotirnibandha sura-pratiṣṭhā v.1 (Nārada) (djvu OCR line 12089)): JN quoting Nārada: installing the gods (gīrvāṇa-sthāpana) in uttarāyaṇa, with Jupiter and Venus visible. OCR-level reading, not checked against the page image (W).
+- IDOL_PRATISHTHA-P8-027 (Jyotirnibandha sura-pratiṣṭhā v.3-4 (Vasiṣṭha) (djvu OCR line 12091)): JN quoting Vasiṣṭha (= VS 40.2-3): pratiṣṭhā in Phālguna and Māgha gives wealth and health; Caitra brings great fear; the four months from Āṣāḍha destroy wife and offspring. OCR-level reading, not checked against the page image (W).
+- IDOL_PRATISHTHA-P8-028 (Jyotirnibandha sura-pratiṣṭhā v.28 (Śrīpati) (djvu OCR line 12152)): JN quoting Śrīpati: Viṣṇu is installed in Rohiṇī, the Uttarās, Revatī, Śravaṇa, Hasta, Punarvasu, Anurādhā and others; v.28 continues with stars for other deities. OCR-level reading, not checked against the page image (W).
+- BRIDE_ENTRY-P8-029 (Jyotirnibandha vadhū-praveśa v.2 (djvu OCR line 9699)): JN vadhū-praveśa v.2: the bride enters within sixteen days of the wedding, on an odd day; after that, in an odd month or year. OCR-level reading, not checked against the page image (W).
+- BRIDE_ENTRY-P8-030 (Jyotirnibandha vadhū-praveśa v.3 (Bṛhannārada) (djvu OCR line 9700)): JN quoting Bṛhannārada: if the woman goes to the house in an even year or even month, she dies (OCR partly garbled). OCR-level reading, not checked against the page image (W).
+- DVIRAGAMANA-P8-006 (Jyotirnibandha vadhū-praveśa v.2 (djvu OCR line 9699)): JN vadhū-praveśa v.2: after the first sixteen days, the (second) entry of the bride is in an odd month or an odd year. OCR-level reading, not checked against the page image (W).
+- SAGAI_VAGDANA-P8-021 (Jyotirnibandha kanyā-varaṇa v.3 (djvu OCR line 8733)): JN kanyā-varaṇa v.3: the choosing of the bride is done when Jupiter is well placed (OCR garbled). OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-141 (Jyotirnibandha vivāha māsa-nirṇaya v.2 (Nārada) (djvu OCR line 8847)): JN quoting Nārada: Māgha, Phālguna, Vaiśākha and Jyeṣṭha are good for marriage; Kārttika and Mārgaśīrṣa middling; the rest are condemned. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-142 (Jyotirnibandha vivāha māsa-nirṇaya v.6 (djvu OCR line 8852)): JN māsa-nirṇaya v.6: in Jyeṣṭha the marriage of two eldest children is not done; with only one eldest, some allow it. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-143 (Jyotirnibandha vivāha tithi-śuddhi v.1 (Nārada) (djvu OCR line 8862)): JN quoting Nārada: avoid the last five days of the month, riktā tithis, the eighth, vyatīpāta and vaidhṛti. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-144 (Jyotirnibandha vivāha v.4 (Garga) (djvu OCR line 8867)): JN quoting Garga: marriage in the first pāda of Maghā or Mūla, or the last of Revatī, destroys life. OCR-level reading, not checked against the page image (W).
+- YAJNA_HAVAN-P8-009 (Jyotirnibandha agnyādhāna-prakaraṇa v.1 (djvu OCR line 9724)): JN agnyādhāna v.1: agnyādhāna is to be done at the time of marriage; some say at the time of the partition of inheritance (OCR garbled). OCR-level reading, not checked against the page image (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-029 (Jyotirnibandha vāstu-niveśa v.7 (Nārada) (djvu OCR line 10062)): JN quoting Nārada: the listed months, Śrāvaṇa (?), Phālguna, Kārttika and others, give sons, grandsons and wealth when house building is begun. OCR-level reading, not checked against the page image (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-030 (Jyotirnibandha vāstu-niveśa v.5 (Ratnamālā) (djvu OCR line 10058)): JN quoting Ratnamālā: building in Āṣāḍha, Caitra, Āśvina, Māgha (?), Jyeṣṭha and Bhādrapada is forbidden in the view of Yogeśvarācārya. OCR-level reading, not checked against the page image (W).
+- VASTU_SHANTI-P8-014 (Jyotirnibandha vāstu-pūjā v.1 (djvu OCR line 10287)): JN vāstu-pūjā v.1: whoever enters a new house without performing the vāstu-pūjā suffers many diseases and troubles, so the pūjā comes before entry. OCR-level reading, not checked against the page image (W).
+- ROYAL_CORONATION-P8-021 (Jyotirnibandha rājyābhiṣeka v.1-2 (djvu OCR line 10419)): JN rājyābhiṣeka v.2: consecration of a king in soft and fixed stars, excluding riktā tithis and cruel days, in a fixed lagna or one of increase. OCR-level reading, not checked against the page image (W).
+- ROYAL_CORONATION-P8-022 (Jyotirnibandha rājyābhiṣeka v.1 (Vasiṣṭha) (djvu OCR line 10418)): JN quoting Vasiṣṭha: consecration of rulers when the lords of conception, birth and the running daśā, and the Sun, Moon, Mercury, Jupiter and Venus are strong (OCR garbled). OCR-level reading, not checked against the page image (W).
+- TRAVEL-P8-071 (Jyotirnibandha yātrā v.22 (Garga) (djvu OCR line 10608)): JN quoting Garga: travel in all directions is good in Puṣya, Anurādhā, Hasta and Aśvinī; travel is beneficial in Hasta, Puṣya, Mṛgaśiras and Śravaṇa. OCR-level reading, not checked against the page image (W).
+- DEBT_REPAYMENT-P8-005 (Jyotirnibandha dravyārpaṇa v.5 (djvu OCR line 12571)): JN dravyārpaṇa v.5: repaying a debt (ṛṇaccheda) on Tuesday; saving on Wednesday. OCR-level reading, not checked against the page image (W).
+- DEBT_REPAYMENT-P8-006 (Jyotirnibandha dravyārpaṇa v.6 (djvu OCR line 12572)): JN dravyārpaṇa v.6: in the vṛddhi yoga, the debt is to be repaid (OCR partly garbled). OCR-level reading, not checked against the page image (W).
+- LOANS-P8-005 (Jyotirnibandha dravyārpaṇa v.5 (djvu OCR line 12570)): JN dravyārpaṇa v.5: a loan should not be taken on Tuesday and should not be given on Wednesday (OCR "कणं भामेन", read as ṛṇaṃ bhaume na, W). OCR-level reading, not checked against the page image (W).
+- LOANS-P8-006 (Jyotirnibandha dravyārpaṇa v.6 (djvu OCR line 12572)): JN dravyārpaṇa v.6: a debt taken in Hasta, on Sunday or at a saṅkrānti stays in the family. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-145 (Shighrabodha 1.2 (djvu OCR line 611)): SB 1.2: Rohiṇī, the Uttarās, Revatī, Mūla, Svātī, Mṛgaśiras, Maghā, Anurādhā and Hasta are auspicious for marriage. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-146 (Shighrabodha 1.3-4 (djvu OCR line 625)): SB 1.3-4: Māgha, Phālguna, Vaiśākha, Jyeṣṭha and Āṣāḍha (with its stated result) are the marriage months; others are excluded, though some allow Mārgaśīrṣa. OCR-level reading, not checked against the page image (W).
+- VIVAH-P8-147 (Shighrabodha 1.5 (djvu OCR line 638)): SB 1.5 (faults avoided in all good works, marriage included): amāvāsyā, riktā tithis, vāra-velā, the birth star, gaṇḍānta and cruel weekdays. OCR-level reading, not checked against the page image (W).
+- DVIRAGAMANA-P8-007 (Shighrabodha 2.2 (djvu OCR line 2351)): SB 2.2: dvirāgamana in an odd year, in Mārgaśīrṣa, Vaiśākha or Phālguna; lagna Virgo, Libra, Pisces, Sagittarius, Taurus or Capricorn (Hindi gloss). OCR-level reading, not checked against the page image (W).
+- DVIRAGAMANA-P8-008 (Shighrabodha 2.3 (djvu OCR line 2355)): SB 2.3: all weekdays except Tuesday and Saturday are taken for dvirāgamana. OCR-level reading, not checked against the page image (W).
+- DVIRAGAMANA-P8-009 (Shighrabodha 2.3 (djvu OCR line 2356)): SB 2.3: ṣaṣṭhī, the riktā tithis, dvādaśī and amāvāsyā are excluded. OCR-level reading, not checked against the page image (W).
+- PUMSAVANA-P8-065 (Shighrabodha 2.4 (djvu OCR line 2368)): SB 2.4: puṃsavana in Ārdrā, Punarvasu, Puṣya, the two Bhādrapadās, Mṛgaśiras, Revatī, Śravaṇa, Hasta and the Mūla group, on Tuesday, Sunday or Thursday, on any tithi except riktā. OCR-level reading, not checked against the page image (W).
+- PUMSAVANA-P8-066 (Shighrabodha 2.5 (djvu OCR line 2369)): SB 2.5: in the first three months of pregnancy (Hindi gloss: second or third), in a lagna other than a movable one. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-073 (Shighrabodha 2.6 (djvu OCR line 2394)): SB 2.6: garbhādhāna in Rohiṇī, Anurādhā, Dhaniṣṭhā, Svātī, Mṛgaśiras, Hasta, the Uttarās and Śatabhiṣaj, on good tithis. OCR-level reading, not checked against the page image (W).
+- GARBHADHANA-P8-074 (Shighrabodha 2.7 (djvu OCR line 2396)): SB 2.7: with benefics in kendra or trikoṇa, one who wants a son goes to his wife on the even nights; the Hindi gloss leaves out the first four nights after menses. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-100 (Shighrabodha 2.8 (djvu OCR line 2412)): SB 2.8: naming on the 11th or 12th day, in Punarvasu, Puṣya, the three from Hasta, Anurādhā, Jyeṣṭhā, Mṛgaśiras, Mūla, the Uttarās and Dhaniṣṭhā. OCR-level reading, not checked against the page image (W).
+- NAMKARANA-P8-101 (Shighrabodha 2.9 (djvu OCR line 2416)): SB 2.9: otherwise in a good star and yoga, on Wednesday, Monday, Sunday or Thursday, in a fixed lagna. OCR-level reading, not checked against the page image (W).
+- NISHKRAMANA-P8-027 (Shighrabodha 2.11 (djvu OCR line 2445)): SB 2.10-11: niṣkramaṇa in the third or fourth month, in the listed fifteen stars, in a Leo, Virgo, Libra or Aquarius lagna, on the travel tithis. OCR-level reading, not checked against the page image (W).
+- NISHKRAMANA-P8-028 (Shighrabodha 2.11 (djvu OCR line 2447)): SB 2.11: the child is never taken out on Saturday or Tuesday. OCR-level reading, not checked against the page image (W).
+- NEW_CLOTHES-P8-017 (Shighrabodha 2.14 (djvu OCR line 2477)): SB 2.14: a woman puts on new clothes on Friday, Wednesday or Thursday, in the five from Hasta, Aśvinī, Revatī and Dhaniṣṭhā; the gloss adds the rules for men. OCR-level reading, not checked against the page image (W).
+- NEW_GRAIN_EATING-P8-012 (Shighrabodha 2.19 (djvu OCR line 2508)): SB 2.19: navānna-bhojana in the stars and lagnas given for clothes, with Sunday and Monday and the stars Śravaṇa and Mṛgaśiras added. OCR-level reading, not checked against the page image (W).
+- ANNAPRASHANA-P8-062 (Shighrabodha 2.20 (djvu OCR line 2515)): SB 2.20: annaprāśana leaves out Ārdrā, the Pūrvās, Āśleṣā, Śatabhiṣaj and Bharaṇī, and the weekdays of Mars and Saturn. OCR-level reading, not checked against the page image (W).
+- ANNAPRASHANA-P8-063 (Shighrabodha 2.21 (djvu OCR line 2516)): SB 2.21: dvādaśī, saptamī, the riktā tithis, parva days and the nandā tithis are excluded; the lagnas Pisces, Taurus, Virgo and Gemini are taken. OCR-level reading, not checked against the page image (W).
+- ANNAPRASHANA-P8-064 (Shighrabodha 2.22 (djvu OCR line 2519)): SB 2.22: the sixth or eighth month for boys, the seventh or fifth for girls, in the bright fortnight, on a good yoga and with a good Moon. OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-108 (Shighrabodha 2.23 (djvu OCR line 2530)): SB 2.23: cūḍākarma in Punarvasu, Puṣya, Jyeṣṭhā, Mṛgaśiras, Śravaṇa, Dhaniṣṭhā, the three from Hasta and Revatī, in the bright fortnight and uttarāyaṇa. OCR-level reading, not checked against the page image (W).
+- MUNDAN_CHUDAKARANA-P8-109 (Shighrabodha 2.24 (djvu OCR line 2531)): SB 2.24: lagnas Taurus, Virgo, Sagittarius, Aquarius, Capricorn and Gemini, on benefic weekdays and in a good yoga. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-047 (Shighrabodha 2.25 (djvu OCR line 2549)): SB 2.25: vidyārambha in the three from Hasta, Punarvasu and Puṣya, the three from Śravaṇa, Mṛgaśiras, the five Pūrvā-group stars (?), Mūla and Revatī, on Wednesday, Sunday, Thursday and Friday. OCR-level reading, not checked against the page image (W).
+- VIDYARAMBHA-P8-048 (Shighrabodha 2.26 (djvu OCR line 2553)): SB 2.26: ṣaṣṭhī, anadhyāya days, riktā, amāvāsyā and pratipad are especially avoided for vidyārambha. OCR-level reading, not checked against the page image (W).
+- UPANAYANA-P8-166 (Shighrabodha 2.30 (djvu OCR line 2592)): SB 2.29-30: vratabandha on the 2nd, 3rd, 5th and 10th-12th tithis, on Sunday, Wednesday, Monday, Thursday or Friday, in the listed stars. OCR-level reading, not checked against the page image (W).
+- UPANAYANA-P8-167 (Shighrabodha 2.31 (djvu OCR line 2595)): SB 2.31: lagnas Taurus, Sagittarius, Leo, Virgo and Gemini, in a good yoga, for brāhmaṇas, kṣatriyas and vaiśyas. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-057 (Shighrabodha 2.33 (djvu OCR line 2618)): SB 2.33: karṇavedha in Śravaṇa and the two after it, Punarvasu and Puṣya, Anurādhā, the three from Hasta, the Uttarās, Pūrvaphalgunī, Rohiṇī and Mṛgaśiras, Mūla and Revatī, on benefic weekdays, in a dual lagna or Aquarius. OCR-level reading, not checked against the page image (W).
+- KARNAVEDHA-P8-058 (Shighrabodha 2.34 (djvu OCR line 2621)): SB 2.34: avoid Caitra and Pauṣa, Hari's sleep (cāturmāsya) and even years. OCR-level reading, not checked against the page image (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-031 (Shighrabodha 2.35 (djvu OCR line 2634)): SB 2.35 (vāstukarma, the start of house building): Pūrvāṣāḍhā (?), Punarvasu and Puṣya, Rohiṇī and Mṛgaśiras, the Uttarās, the three from Hasta, Mūla and Revatī. OCR-level reading, not checked against the page image (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-032 (Shighrabodha 2.37 (djvu OCR line 2644)): SB 2.37: Śrāvaṇa, Vaiśākha, Kārttika, Phālguna and also Mārgaśīrṣa are commended for vāstukarma. OCR-level reading, not checked against the page image (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-033 (Shighrabodha 2.36 (djvu OCR line 2640)): SB 2.36: lagnas Leo, Virgo, Aquarius, Taurus, Gemini and Capricorn for vāstukarma. OCR-level reading, not checked against the page image (W).
+- IDOL_PRATISHTHA-P8-029 (Shighrabodha 2.40 (djvu OCR line 2675)): SB 2.40: the deity image is installed in a fixed lagna in uttarāyaṇa. OCR-level reading, not checked against the page image (W).
+- IDOL_PRATISHTHA-P8-030 (Shighrabodha 2.39 (djvu OCR line 2672)): SB 2.39: pratipad and the weekdays of Saturn and Mars are avoided for pratiṣṭhā. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-020 (Shighrabodha 2.43 (djvu OCR line 2693)): SB 2.43 (hala-pravahaṇa): ploughing in the four from Anurādhā, Maghā, Punarvasu and Puṣya, Hasta, Svātī, Śravaṇa, Rohiṇī and Mṛgaśiras, Revatī and the Uttarās. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-021 (Shighrabodha 2.44 (djvu OCR line 2696)): SB 2.44: the plough is yoked in a Taurus lagna (?); Sunday (?), Saturday and Tuesday are avoided. OCR-level reading, not checked against the page image (W).
+- PLOUGHING-P8-022 (Shighrabodha 2.44 (djvu OCR line 2700)): SB 2.44: ṣaṣṭhī, riktā, dvādaśī and parva tithis are avoided for ploughing. OCR-level reading, not checked against the page image (W).
+- TRAVEL-P8-072 (Shighrabodha 2.46 (djvu OCR line 2731)): SB 2.46: travel is good in the three from Anurādhā, Hasta, Mṛgaśiras, Aśvinī, Punarvasu and Puṣya, and Revatī; Ārdrā, Bharaṇī and Kṛttikā are condemned. OCR-level reading, not checked against the page image (W).
+- TRAVEL-P8-073 (Shighrabodha 2.47 (djvu OCR line 2739)): SB 2.47: ṣaṣṭhī, riktā, dvādaśī, pūrṇimā and amāvāsyā are avoided for travel. OCR-level reading, not checked against the page image (W).
+- TRAVEL-P8-074 (Shighrabodha 2.49 (djvu OCR line 2754)): SB 2.49 (diś-śūla): the east is avoided on Saturday and Monday, the south on Thursday, the west on Sunday and Friday, and the north on Wednesday and Tuesday. OCR-level reading, not checked against the page image (W).
+- BUSINESS_SHOP_OPENING-P8-014 (Shighrabodha 2.75-76 (djvu OCR line 3064)): SB 2.75-76: buying and selling in Pūrvabhādrapadā, Puṣya, Anurādhā, Aśvinī, Śravaṇa, Hasta, Uttara, Mṛgaśiras, Svātī, Āśleṣā and Revatī, on Monday, Friday or Thursday, with a good omen. OCR-level reading, not checked against the page image (W).
+- BRIDE_ENTRY-P8-031 (Shighrabodha 2.80 (djvu OCR line 3109)): SB 2.80: the bride's entry in the three from Hasta, Rohiṇī and Mṛgaśiras, Maghā, Puṣya, Dhaniṣṭhā, Śravaṇa, the Uttarās, Mūla, Anurādhā, Aśvinī and Revatī, in fixed lagnas. OCR-level reading, not checked against the page image (W).
+- BATH_AFTER_ILLNESS-P8-024 (Shighrabodha 2.81 (djvu OCR line 3117)): SB 2.81: for the bath after illness, Āśleṣā (?), Svātī, Rohiṇī, Punarvasu, Revatī and the three Uttarās are excluded. OCR-level reading, not checked against the page image (W).
+- BATH_AFTER_ILLNESS-P8-025 (Shighrabodha 2.82 (djvu OCR line 3118)): SB 2.82: the sick person bathes on a riktā tithi, in a movable lagna, on Sunday or Tuesday, followed by feeding brāhmaṇas. OCR-level reading, not checked against the page image (W).
+- SHAVING-P8-025 (Shighrabodha 2.208 (djvu OCR line 4300)): SB 2.208 (kṣaura): Punarvasu and Puṣya, Śravaṇa and Dhaniṣṭhā, the three from Hasta, Revatī and Aśvinī, Jyeṣṭhā and Mṛgaśiras are taken for shaving. OCR-level reading, not checked against the page image (W).
+- SHAVING-P8-026 (Shighrabodha 2.209 (djvu OCR line 4302)): SB 2.209: Maghā, Anurādhā, Rohiṇī, the Uttarās and Kṛttikā take life, as do Sunday, Tuesday and Saturday; all are avoided for shaving. OCR-level reading, not checked against the page image (W).
+- SHAVING-P8-027 (Shighrabodha 2.210 (djvu OCR line 4303)): SB 2.210: riktā tithis, ṣaṣṭhī, aṣṭamī, amāvāsyā (candra-kṣaya) and the night are avoided for shaving. OCR-level reading, not checked against the page image (W).
+- ROYAL_CORONATION-P8-023 (Shighrabodha 2.211 (djvu OCR line 4318)): SB 2.211: a king's consecration is in Revatī and Aśvinī, Puṣya, Rohiṇī, Mṛgaśiras, Anurādhā, Śravaṇa, the Uttarās and Jyeṣṭhā (?). OCR-level reading, not checked against the page image (W).
+- TREE_PLANTING-P8-013 (Shighrabodha 2.212-213 (djvu OCR line 4331)): SB 2.212-213: in the tiryaṅmukha stars (with Punarvasu and the others listed), tree planting, trade, vehicles, machines, road building and travel succeed. OCR-level reading, not checked against the page image (W).
+- WELL_DIGGING-P8-016 (Shighrabodha 2.214-215 (djvu OCR line 4342)): SB 2.214-215: in the adhomukha stars (the three Pūrvās, Maghā, Āśleṣā, Viśākhā, Kṛttikā, Bharaṇī, Mūla), work in the ground and the digging of pits succeed. OCR-level reading, not checked against the page image (W).
+- STARTING_MEDICINE-P8-014 (Shighrabodha 2.218 (djvu OCR line 4373)): SB 2.218 (bhaiṣajya-sevana): taking medicine in Punarvasu and Puṣya, Revatī, Mṛgaśiras, Aśvinī, the three from Hasta, Mūla, the three from Śravaṇa and Anurādhā. OCR-level reading, not checked against the page image (W).
+- STARTING_MEDICINE-P8-015 (Shighrabodha 2.219 (djvu OCR line 4374)): SB 2.219: on Monday, Friday or Thursday, with a good omen; lagnas Sagittarius, Pisces, Taurus and Libra. OCR-level reading, not checked against the page image (W).
+- CATTLE_TRADE-P8-015 (Shighrabodha 2.223 (djvu OCR line 4398)): SB 2.223: buying and selling cattle in the Pūrvās (?), Anurādhā and Jyeṣṭhā, Mūla, Dhaniṣṭhā, Revatī, Hasta, Punarvasu and Puṣya. OCR-level reading, not checked against the page image (W).
+- DIKSHA-P8-012 (Shighrabodha mantra-grahaṇa v.71-73 (djvu OCR line 6028)): SB mantra-grahaṇa: taking a mantra (dīkṣā) brings much suffering in Caitra; gain of jewels in Vaiśākha; death in Jyeṣṭha; loss of kin in Āṣāḍha; good in Śrāvaṇa; loss of offspring in Bhādrapada; happiness in Āśvina; wealth in Kārttika; good in Mārgaśīrṣa; loss of knowledge in Pauṣa; growth of intellect in Māgha; happiness in Phālguna. OCR-level reading, not checked against the page image (W).
+- LEGAL_MATTERS-P8-005 (Shighrabodha 2.100 (djvu OCR line 3346)): SB 2.99-100 (vatsa-gati): in travel, a dispute (vivāda), a house door, meeting the king and war, the vatsa is not to be faced; the Hindi gloss names lawsuits (mukadamebājī) and royal audiences. OCR-level reading, not checked against the page image (W).
+- NEW_GRAIN_EATING-P8-013 (Agnivesya Grhyasutra (local copy line 3715)): ĀgnGS: the rice first-fruits offering on the full moon of Āśvayuja or of Kārttika, or under Śatabhiṣaj. Sūtra number from the e-text is not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-014 (Agnivesya Grhyasutra (local copy line 3715)): ĀgnGS: rice āgrayaṇa in Āśvayuja or Kārttika. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-011 (Agnivesya Grhyasutra (local copy line 6356)): ĀgnGS: the long-life homa is done on the birth nakṣatra, yearly, every six or four months, or monthly. Sūtra number from the e-text is not checked against a printed edition (W).
+- SHAVING-P8-032 (Agnivesya Grhyasutra (local copy line 5263)): ĀgnGS: on the new or full moon, after shaving hair, beard, body hair and nails, he takes up the vow. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-012 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 5466)): BaudhGŚS: the nakṣatra-homa is done yearly, six-monthly, four-monthly, seasonally or monthly on the child's birth nakṣatra. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-013 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 4645)): BaudhGS: the parva rite of the gods: homas every half-month. Sūtra number from the e-text is not checked against a printed edition (W).
+- SHAVING-P8-033 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 119)): BaudhGS: in the northern course, waxing fortnight, under an auspicious nakṣatra, he has hair and beard shaved before the rite. Sūtra number from the e-text is not checked against a printed edition (W).
+- IDOL_PRATISHTHA-P8-031 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 7286)): BaudhGŚS: installation of a Viṣṇu image on the twelfth or eleventh tithi, or under Śroṇā (Śravaṇa), or other auspicious nakṣatras. Sūtra number from the e-text is not checked against a printed edition (W).
+- IDOL_PRATISHTHA-P8-032 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 7286)): BaudhGŚS: Viṣṇu installation under Śroṇā or other auspicious nakṣatras. Sūtra number from the e-text is not checked against a printed edition (W).
+- IDOL_PRATISHTHA-P8-033 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 7800)): BaudhGŚS: re-installation under the nakṣatras named before, in the bright fortnight, northern course, from spring onward. Sūtra number from the e-text is not checked against a printed edition (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-034 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 6309)): BaudhGŚS gṛhaśānti (house pacification) in the waxing fortnight; recorded as contextual for bhūmi-pūjana. Sūtra number from the e-text is not checked against a printed edition (W).
+- KESHANTA-P8-020 (Baudhayana Grhyasutra + Grhyasesasutra (local copy line 2160)): BaudhGS: the godāna (keśānta, first shaving of the beard) in the sixteenth year. Sūtra number from the e-text is not checked against a printed edition (W).
+- DIKSHA-P8-013 (Bharadvaja Grhyasutra (local copy line 4229)): BhārGS: the intermediate consecration (avāntaradīkṣā, a Vedic-study vow) is taken on a parva day, in the northern course, in the waxing fortnight, under an auspicious nakṣatra, in the afternoon. Sūtra number from the e-text is not checked against a printed edition (W).
+- DIKSHA-P8-014 (Bharadvaja Grhyasutra (local copy line 4229)): BhārGS avāntaradīkṣā: same sūtra, ayana component. Sūtra number from the e-text is not checked against a printed edition (W).
+- DIKSHA-P8-015 (Bharadvaja Grhyasutra (local copy line 4229)): BhārGS avāntaradīkṣā: same sūtra, paksha component. Sūtra number from the e-text is not checked against a printed edition (W).
+- DIKSHA-P8-016 (Bharadvaja Grhyasutra (local copy line 4229)): BhārGS avāntaradīkṣā: same sūtra, time_of_day component. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-014 (Gobhila Grhyasutra (local copy line 508)): GobhGS: three times are allowed for the full-moon offering: at the junction (sandhyā), when the moon has risen after sunset, or when it is high. Sūtra number from the e-text is not checked against a printed edition (W).
+- KESHANTA-P8-021 (Hiranyakesi Grhyasutra (local copy line 1551)): HirGS: the godāna rite (keśānta), performed as laid down, in the sixteenth year. Sūtra number from the e-text is not checked against a printed edition (W).
+- BHOOMI_PUJAN_SHILANYAS-P8-035 (Jaiminiya Grhyasutra (local copy line 602)): JaimGS (e-text reads ūtāv- for ṛtāv-) house rite in the waxing fortnight; contextual for bhūmi-pūjana. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-015 (Kathaka (Laugaksi) Grhyasutra (local copy line 8150)): KāṭhGS: after the Āgrahāyaṇī full moon come three dark fortnights; on their eighth tithis the Aṣṭakā offerings are made. Sūtra number from the e-text is not checked against a printed edition (W).
+- GARBHADHANA-P8-075 (Khadira Grhyasutra (local copy line 465)): KhādGS: in the fertile period (ṛtukāla) he touches her with his right hand (garbhādhāna rite). Sūtra number from the e-text is not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-015 (Manava Grhyasutra (local copy line 894)): MānGS: the first-fruits rite (āgrayaṇa) is done on a parva day: barley in spring, rice in autumn. Sūtra number from the e-text is not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-016 (Manava Grhyasutra (local copy line 894)): MānGS: āgrayaṇa on a parva day (new or full moon). Sūtra number from the e-text is not checked against a printed edition (W).
+- WELL_DIGGING-P8-017 (Paraskara Grhyasutra (local copy line 4138)): PārGS pariśiṣṭa: consecration of step-wells, wells, tanks, gardens and temples in the northern course, waxing fortnight, on an auspicious day with good tithi, weekday, nakṣatra and karaṇa. Sūtra number from the e-text is not checked against a printed edition (W).
+- WELL_DIGGING-P8-018 (Paraskara Grhyasutra (local copy line 4138)): PārGS pariśiṣṭa: well consecration in the waxing fortnight. Sūtra number from the e-text is not checked against a printed edition (W).
+- TREE_PLANTING-P8-014 (Paraskara Grhyasutra (local copy line 4138)): PārGS pariśiṣṭa: consecration of gardens (ārāma) in the northern course, waxing fortnight, auspicious day. Sūtra number from the e-text is not checked against a printed edition (W).
+- IDOL_PRATISHTHA-P8-034 (Paraskara Grhyasutra (local copy line 4138)): PārGS pariśiṣṭa: consecration of temples (devatāyatana) in the northern course, waxing fortnight, auspicious day. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-016 (Sankhayana Grhyasutra (local copy line 71)): ŚāṅkhGS 1.3.2: in the morning, when the sun shines on the tops of the great trees, that is the time for the homa. Sūtra number from the e-text is not checked against a printed edition (W).
+- VASTU_SHANTI-P8-015 (Vaikhanasa Grhyasutra (local copy line 323)): VaikhGS: the house-site offering (vāstusavana) is made in a new dwelling, and also after the impurity of birth or death has been passed in it. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-017 (Vaikhanasa Grhyasutra (local copy line 408)): VaikhGS: the piṇḍa-pitṛyajña is offered on the new-moon day. Sūtra number from the e-text is not checked against a printed edition (W).
 
 ## 6. Sources
 
@@ -862,6 +1100,11 @@ Register `conflicts_pass8.json` (1, all as stated):
 - Muhūrta Gaṇapati page images: https://archive.org/download/MuhurtaGanapati1885NavalKishorePress/page/n<N>_w1000.jpg. Leaf nN = printed p.N+1. The images are cached in `sources/pass8/mg/pages/` and `sources/pass8/mg/leaves/`, and the tesseract san+hin OCR of every leaf is in `sources/pass8/mg/leaves/n*.txt` (made by `sources/pass8/mg/fetch_ocr.sh`).
 - Vidyāmādhavīya djvu OCR texts: `sources/pass7/ia_texts/in.ernet.dli.2015.325850__djvu.txt` (vol. I), `in.ernet.dli.2015.485552__djvu.txt` (vol. II) and `in.ernet.dli.2015.485553__djvu.txt` (vol. III).
 - Muhūrta Prakāśa: `sources/pass8/mp/mp_djvu.txt` (IA djvu OCR of muhurta-prakasha-or-chaturthi-lal-prakash-chaturthi-lal). The djvu texts for Śīghrabodha, Jyotirnibandha and Vasiṣṭha Saṃhitā are downloaded to `sources/pass8/sb/sb_djvu.txt`, `sources/pass8/jn/jn_djvu.txt` and `sources/pass8/vs/vs_djvu.txt` for the next batches.
+- Vasiṣṭha Saṃhitā: `sources/pass8/vs/vs_djvu.txt` (IA djvu OCR; good, laid out by chapter). Quotes are verbatim OCR strings, all W. MG B94 transcriptions are appended to `sources/pass8/mg/transcriptions_mg_pass8.txt`.
+- Jyotirnibandha (Śivarāja, Ānandāśrama ed.): `sources/pass8/jn/jn_djvu.txt` (IA djvu OCR; the archive.org item id was not recorded at download, W). The saṃskāra section is at OCR lines 6977–7860, and the vivāha-prakaraṇa starts at line 7952.
+- Śīghrabodha: `sources/pass8/sb/sb_djvu.txt` (IA djvu OCR, Chowkhamba ed. with Saralā ṭīkā; the archive.org item id was not recorded at download, W).
+- Smṛtis / Dharmasūtras (B101): 13 GRETIL e-texts under `sources/pass5/gretil_txt/` (Manu, Yājñavalkya, Nārada, Viṣṇu, Kātyāyana, Parāśara, Āṅgirasa, Yama; Āpastamba, Gautama, Baudhāyana, Vasiṣṭha, Vaikhānasa DhS). Quotes are verbatim (VQ).
+- Gṛhya Sūtras (B102): the local copies listed in `pass8_work/gmap.py` (TITUS under `sources/pass5/titus/`, GRETIL under `sources/pass5/`). Quotes are VQ; TITUS aspirate superscripts are normalised to h for matching.
 
 
 ### 6.1 Texts checked with nothing found
@@ -875,12 +1118,31 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 | Yogayatra (Varahamihira) | 56 |
 | Brhadyatra (Varahamihira) | 54 |
 | Kauthuma Grhyasutra | 50 |
+| Khadira Grhyasutra | 48 |
+| Gobhila Grhyasutra | 45 |
+| Jaiminiya Grhyasutra | 45 |
+| Hiranyakesi Grhyasutra | 44 |
+| Varaha Grhyasutra | 44 |
 | Kausika-paddhati (Kesava) on Kausika Sutra | 44 |
+| Apastamba Grhyasutra | 43 |
+| Bharadvaja Grhyasutra | 43 |
+| Asvalayana Grhyasutra | 42 |
+| Sankhayana Grhyasutra | 42 |
+| Vaikhanasa Grhyasutra | 42 |
+| Kausitaki Grhyasutra | 41 |
+| Manava Grhyasutra | 41 |
+| Agnivesya Grhyasutra | 41 |
+| Kathaka (Laugaksi) Grhyasutra | 36 |
 | Brhat Samhita (Varahamihira) | 35 |
+| Baudhayana Grhyasutra + Grhyasesasutra | 34 |
+| Paraskara Grhyasutra | 32 |
+| Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 31 |
+| Shighrabodha (with Hindi commentary) | 29 |
 | Narada Purana (Purvabhaga 1.56, jyotisha) | 24 |
 | Agni Purana | 22 |
 | Narada Samhita (Jyotisha) | 19 |
 | Muhurta Prakasha (Chaturthi Lal, with Bhashatika) | 18 |
+| Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) | 17 |
 | Vaikhanasa Dharmasutra | 14 |
 | Narada Smrti | 14 |
 | Parasara Smrti | 14 |
@@ -901,22 +1163,11 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 | Brahma Purana | 11 |
 | Atharvaveda Parisistas (Naksatrakalpa, Paris. 1) | 11 |
 | Kalaprakasika | 11 |
-| Gobhila Grhyasutra | 10 |
-| Khadira Grhyasutra | 10 |
-| Jaiminiya Grhyasutra | 9 |
 | Muhurta Martanda (Narayana) | 9 |
-| Apastamba Grhyasutra | 8 |
-| Hiranyakesi Grhyasutra | 8 |
-| Varaha Grhyasutra | 8 |
-| Agnivesya Grhyasutra | 8 |
-| Sankhayana Grhyasutra | 7 |
+| Jyotirnibandha (Shivaraja) | 9 |
 | Kathaka Grhyasutra (Laugaksi) | 7 |
-| Asvalayana Grhyasutra | 6 |
 | Paraskara Grhyasutra (with Parisista) | 6 |
-| Bharadvaja Grhyasutra | 6 |
-| Manava Grhyasutra | 6 |
-| Vaikhanasa Grhyasutra | 6 |
-| Kausitaki Grhyasutra | 5 |
+| Muhurta Ganapati | 5 |
 | Baudhayana Grhyasutra | 4 |
 | Samskara Kaustubha (Anantadeva) | 3 |
 | Muhurta Chintamani | 3 |
@@ -958,7 +1209,7 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 
 ## 8. What is left (resume plan)
 
-Resume from `pass8_work/ledger.json`. The last batch is **B93_mp_rest**, a clean boundary; the next batch is **B94_mg_sweep**. Done and left:
+Resume from `pass8_work/ledger.json`. The last batch is **B102_core_grhya_15**, a clean boundary; the next batch is **B103_core_brahmana**. Done and left:
 
 1. **Core-29, priority 1 and 2: DONE.** All 406 core-29 text × main-activity pairs have a record or a nothing-found entry (0 open).
 2. **Core non-gating recheck (69 records): DONE** in B57.
@@ -966,11 +1217,11 @@ Resume from `pass8_work/ledger.json`. The last batch is **B93_mp_rest**, a clean
 4. **Extended sweep (source_set="extended_list"):**
    - the **140 extended priority-1 records: DONE** (B59–B65); the **189 extended non-gating records: DONE** (B66);
    - **work-name normalization: DONE (B71)** in `pass8_work/work_name_map.json` (built by `pass8_work/worknorm.py`; rules.json unchanged): 168 raw names → 29 core-29 groups, 33 extended primary works, 11 modern/secondary and 2 editorial names (not swept);
-   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Kalaprakasika; Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Muhurta Martanda (Narayana); Muhurta Prakasha (Chaturthi Lal, with Bhashatika); Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Tikanikayatra (Varahamihira); Vidyamadhaviya (Vidyamadhava); Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
-   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **936** in 18 works; core-29 texts × all 59 activities **1129**; total **2065**.
-     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Shighrabodha (with Hindi commentary) 57; Vishnu Purana 56; Kamika Agama, Purva 56; Brhadaranyaka Upanisad 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Jyotirnibandha (Shivaraja) 54; Dharmasindhu 54; Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 47; Garuda Purana 47; Nirnayasindhu (Kamalakara) 36; Muhurta Ganapati 12.
-     - per core-29 group: Agnivesya Grhyasutra 36; Apastamba Grhyasutra 35; Asvalayana Grhyasutra 36; Atharvaveda Samhita 40; Baudhayana Grhyasutra + Grhyasesasutra 39; Bharadvaja Grhyasutra 38; Brahma Purana 43; Brahmanas 45; Gobhila Grhyasutra 36; Hiranyakesi Grhyasutra 37; Jaiminiya Grhyasutra 37; Kathaka 37; Kausitaki Grhyasutra 36; Khadira Grhyasutra 39; Kumarasambhava 45; Mahabharata 42; Manava Grhyasutra 36; Naishadhiyacharita with commentary 45; Paraskara Grhyasutra 35; Ramayana 44; Rgveda Samhita 45; Samskara Ganapati 43; Samskara Kaustubha 39; Samskara Ratnamala 31; Sankhayana Grhyasutra 36; Smritis / Dharmasutras 35; Srauta Sutras 45; Vaikhanasa Grhyasutra 38; Varaha Grhyasutra 36.
-   - **Left, in this order:** Kauśika-paddhati (B79), the other muhūrta works (Bṛhatsaṃhitā, Kālaprakāśikā, Muhūrta Mārtaṇḍa, Muhūrta Gaṇapati, Vidyāmādhavīya, Muhūrta Prakāśa, Jyotirnibandha, Śīghrabodha, Vasiṣṭha Saṃhitā), then the Gṛhya Sūtras, Dharma Sūtras, Smṛtis (incl. GRETIL Yama smṛti `sources/pass5/gretil_txt/sa_yamasmRti-s.txt`), Nibandhas (Nirṇayasindhu, Dharmasindhu, Caturvarga-cintāmaṇi, Vīramitrodaya, Brahmakarmasamuccaya), Purāṇa sections (Garuḍa, Viṣṇu, Matsya, Mārkaṇḍeya, Brahmavaivarta, Devībhāgavata) and Vāstu works (Viśvakarma Prakāśa, Kāmika Āgama).
+   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Jyotirnibandha (Shivaraja); Kalaprakasika; Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Muhurta Ganapati; Muhurta Martanda (Narayana); Muhurta Prakasha (Chaturthi Lal, with Bhashatika); Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Shighrabodha (with Hindi commentary); Tikanikayatra (Varahamihira); Vasishtha Samhita (Vriddha-Vasishtha, jyotisha); Vidyamadhaviya (Vidyamadhava); Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
+   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **766** in 14 works; core-29 texts × all 59 activities **507**; total **1273**.
+     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Vishnu Purana 56; Kamika Agama, Purva 56; Brhadaranyaka Upanisad 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Dharmasindhu 54; Garuda Purana 47; Nirnayasindhu (Kamalakara) 36.
+     - per core-29 group: Agnivesya Grhyasutra 0; Apastamba Grhyasutra 0; Asvalayana Grhyasutra 0; Atharvaveda Samhita 40; Baudhayana Grhyasutra + Grhyasesasutra 0; Bharadvaja Grhyasutra 0; Brahma Purana 43; Brahmanas 45; Gobhila Grhyasutra 0; Hiranyakesi Grhyasutra 0; Jaiminiya Grhyasutra 0; Kathaka 0; Kausitaki Grhyasutra 0; Khadira Grhyasutra 0; Kumarasambhava 45; Mahabharata 42; Manava Grhyasutra 0; Naishadhiyacharita with commentary 45; Paraskara Grhyasutra 0; Ramayana 44; Rgveda Samhita 45; Samskara Ganapati 43; Samskara Kaustubha 39; Samskara Ratnamala 31; Sankhayana Grhyasutra 0; Smritis / Dharmasutras 0; Srauta Sutras 45; Vaikhanasa Grhyasutra 0; Varaha Grhyasutra 0.
+   - **Left, in this order:** core-29 (the Smṛtis / Dharmasūtras group, B101, and the 16 Gṛhya Sūtras, B102, are done): the Brāhmaṇas group (B103_core_brahmana, next; sweep with `pass8_work/csweep.py`), then the Saṃhitās (Ṛgveda, Atharvaveda), Śrauta Sūtras, Epics (Mahābhārata, Rāmāyaṇa), Kāvyas (Kumārasambhava, Naiṣadhīya), the Saṃskāra Nibandhas (Saṃskāra Gaṇapati, Kaustubha, Ratnamālā) and the Brahma Purāṇa; then the extended Nibandhas (Nirṇayasindhu, Dharmasindhu, Caturvarga-cintāmaṇi, Vīramitrodaya, Brahmakarmasamuccaya), Purāṇa sections (Garuḍa, Viṣṇu, Matsya, Mārkaṇḍeya, Brahmavaivarta, Devībhāgavata), Bṛhadāraṇyaka, and Vāstu works (Viśvakarma Prakāśa, Kāmika Āgama).
    - Method for whole-text sweeps (B74 on): `pass8_work/kw59.py` keyword regexes per activity, `pass8_work/xsweep.py` to list hits, `pass8_work/nfb.py` to build NF entries; for very noisy texts only the hits that also hold a time term (kw59.TIME) are read, and the NF `searched` field says so.
    - **Muhūrta Gaṇapati page images: NOT YET TRIED** (archive.org MuhurtaGanapati1885NavalKishorePress, 328 MB PDF; range-fetch like `pass8_work/ns_fetch_pages.py`; re-read the 4 MG records).
 5. After each batch: `python3 pass8_work/make_reports.py`, then `python3 pass8_work/worknorm.py` and `python3 pass8_work/write_left.py`.
