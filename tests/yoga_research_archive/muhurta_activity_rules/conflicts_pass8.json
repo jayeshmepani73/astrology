@@ -246,8 +246,119 @@
         }
       },
       "note": "Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W). B105 added the Śrautasūtra readings (ĀpŚS, BaudhŚS, HirŚS, MānŚS), which also prescribe shaving on parva / new-moon days for the sacrificer."
+    },
+    {
+      "id": "P8-C04",
+      "status": "UNRESOLVED",
+      "title": "Upākarma while Venus (or Jupiter) is set: Muhūrta Cintāmaṇi 1.46–47 and Saṃskāra Gaṇapati list upākarma among acts avoided while Jupiter/Venus is set; Nirṇayasindhu says the (annual) upākarma is done even while Venus is set (only the very first one is not)",
+      "record_ids": [
+        "UPAKARMA-P8-001",
+        "UPAKARMA-P8-078",
+        "UPAKARMA-P8-081"
+      ],
+      "readings": {
+        "UPAKARMA-P8-001": {
+          "citation": "MC 1.46–47",
+          "factor": "guru_shukra_asta",
+          "source_work": "Muhurta Chintamani",
+          "local_copy": "sources/pass6/typed/mc_raw.txt",
+          "verbatim": [
+            "गोदानाग्रयणप्रपाप्रथमकोपाकर्म वेदव्रतं"
+          ],
+          "interpretation": "MC 1.46–47 lists this act among those to be given up (\"त्यजेत्\") while Jupiter or Venus (इज्य, सित) is combust, \"old\" or \"infant\" (\"वृद्धत्वास्तशिशुत्व इज्यसितयोः\")."
+        },
+        "UPAKARMA-P8-078": {
+          "citation": "SamskGan, OCR line 3053",
+          "factor": "guru_shukra_asta",
+          "source_work": "Samskara Ganapati (Ramakrishna Pandit)",
+          "local_copy": "sources/pass8/sg/sg_search.txt",
+          "verbatim": [
+            "वास्तुकभे महायज्ञमुपाकरणमेव च",
+            "वाळे वा क वृदे शुक्रे चास्तमिते गुरौ"
+          ],
+          "interpretation": "SG (section on the combustion/infancy/old age of Jupiter and Venus): upākaraṇa is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W."
+        },
+        "UPAKARMA-P8-081": {
+          "citation": "NirS (NSP 1901), OCR line 8014",
+          "factor": "guru_shukra_asta",
+          "source_work": "Nirnayasindhu (Kamalakara)",
+          "local_copy": "sources/pass8/nis/nis1901_djvu.txt",
+          "verbatim": [
+            "एतच्च शुक्रास्तादाबपि कार्यम्‌"
+          ],
+          "interpretation": "NirS: upākarma is done even while Venus is set (the very first one is not). OCR-level reading (archive.org OCR text; not checked against the page image): W."
+        }
+      },
+      "exposed_by": "B110_ext_nirnayasindhu",
+      "note": "Recorded verbatim; unresolved. NirS distinguishes the first upākarma (prathamārambha) from the annual one; MC and SG do not state that distinction in the quoted lists. Exposed by B110."
+    },
+    {
+      "id": "P8-C05",
+      "status": "UNRESOLVED",
+      "title": "Bride's entry (vadhū-praveśa) while Jupiter or Venus is set: Muhūrta Cintāmaṇi 1.46–47 lists vadhū-praveśana among acts given up while Jupiter/Venus is combust, old or infant; Saṃskāra Ratnamālā, Saṃskāra Kaustubha, Viśvakarma Prakāśa 10.28 say combustion is no fault for vadhū-praveśa, and Dharmasindhu says so within the 16 days after the wedding",
+      "record_ids": [
+        "BRIDE_ENTRY-P8-001",
+        "BRIDE_ENTRY-P8-014",
+        "BRIDE_ENTRY-P8-019",
+        "BRIDE_ENTRY-P8-042",
+        "BRIDE_ENTRY-P8-047"
+      ],
+      "readings": {
+        "BRIDE_ENTRY-P8-001": {
+          "citation": "MC 1.46–47",
+          "factor": "guru_shukra_asta",
+          "source_work": "Muhurta Chintamani",
+          "local_copy": "sources/pass6/typed/mc_raw.txt",
+          "verbatim": [
+            "ऽऽरम्भोत्सर्गवधूप्रवेशनमहादानानि सोमाष्टके"
+          ],
+          "interpretation": "MC 1.46–47 lists this act among those to be given up (\"त्यजेत्\") while Jupiter or Venus (इज्य, सित) is combust, \"old\" or \"infant\" (\"वृद्धत्वास्तशिशुत्व इज्यसितयोः\")."
+        },
+        "BRIDE_ENTRY-P8-014": {
+          "citation": "Samskara Ratnamala (Bhatta Gopinatha Dikshita) Vivāha: Vadhūpraveśa, printed p.569",
+          "factor": "guru_shukra_asta",
+          "source_work": "Samskara Ratnamala (Bhatta Gopinatha Dikshita)",
+          "local_copy": "sources/pass8/rm/transcriptions_pass8_rm.txt",
+          "verbatim": [
+            "नित्ययाने गृहे जीर्णे प्राशनान्तेषु सत्सु च । वधूप्रवेशमाङ्गल्ये न मौढ्यं भृगुजीवयोः"
+          ],
+          "interpretation": "SRM p.569 (Māṇḍavya): Venus or Jupiter combustion is no bar for daily travel, an old house, rites up to annaprāśana, or bride entry."
+        },
+        "BRIDE_ENTRY-P8-019": {
+          "citation": "Samskara Kaustubha (Anantadeva) Vadhūpraveśa, image n479, margin folio 229",
+          "factor": "guru_shukra_asta",
+          "source_work": "Samskara Kaustubha (Anantadeva)",
+          "local_copy": "sources/pass8/sk/transcriptions_pass8_sk.txt",
+          "verbatim": [
+            "वधूप्रवेशमांगल्ये न मौढ्यं गुरुशुक्रयोः"
+          ],
+          "interpretation": "SK n479 (Māṇḍavya): for the bride-entry rite, Jupiter/Venus combustion is not a defect. Source-scoped EXEMPTION."
+        },
+        "BRIDE_ENTRY-P8-042": {
+          "citation": "DhS (NSP, DLI OCR), OCR line 10073",
+          "factor": "guru_shukra_asta",
+          "source_work": "Dharmasindhu",
+          "local_copy": "sources/pass8/dhs/dhs_djvu.txt",
+          "verbatim": [
+            "छाधभावेपिशरुथक्रास्तादावपिनदोषः"
+          ],
+          "interpretation": "DhS: within the 16 days, even without nakṣatra, tithi and moon strength, and even with Jupiter/Venus set, there is no fault. OCR-level reading (archive.org OCR text; not checked against the page image): W."
+        },
+        "BRIDE_ENTRY-P8-047": {
+          "citation": "Vishvakarma Prakasha 10.28 (TransLiteral typed text)",
+          "factor": "guru_shukra_asta",
+          "source_work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+          "local_copy": "sources/pass5/vishvakarma_sanskrit_21_40.txt",
+          "verbatim": [
+            "वधूप्रवेशे मांगल्ये न मौढ्यं गुरुशुक्रयोः"
+          ],
+          "interpretation": "VKP: for the bride's entry the combustion of Jupiter and Venus is not a fault."
+        }
+      },
+      "exposed_by": "B112_ext_vishvakarma",
+      "note": "Recorded verbatim; unresolved. DhS limits the exemption to the first 16 days after the wedding; the other exempting texts state no such limit in the quoted lines; MC states no exemption in the quoted list. Exposed by B111/B112."
     }
   ],
   "notes": "Pass-8 conflicts. Readings kept verbatim from the cited records; no winner, union or intersection imposed.",
-  "updated": "2026-11-27 13:12 IST"
+  "updated": "2026-11-27 13:43 IST"
 }

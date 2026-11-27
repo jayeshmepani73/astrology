@@ -17,8 +17,8 @@ alias['Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)']='Atharvaveda Samhita (
 def nfw(n): return n.get('core_29_text') or alias.get(n['work'],n['work'])
 o=[]
 P=o.append
-P('# PASS 8 REPORT — INTERIM\n')
-P('Generated %s. Interim report: the run stopped at a clean batch boundary (after batch B109d_ext_brhadaranyaka). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) the Kālaprakāśikā (B81–B85), Muhūrta Mārtaṇḍa (B86–B87), Muhūrta Gaṇapati (B88 page re-read, B94 sweep), Vidyāmādhavīya (B89–B90), Muhūrta Prakāśa (B91–B93), Vasiṣṭha Saṃhitā (B95–B96) Jyotirnibandha (B97–B99), Śīghrabodha (B100), the core-29 Smṛtis / Dharmasūtras group (B101, 13 GRETIL texts) the 16 core-29 Gṛhya Sūtras (B102_core_grhya_00–15), and the remaining core-29 groups: Brāhmaṇas (B103), Ṛgveda and Atharvaveda (B104a–b), Śrauta Sūtras (B105–B105d), Kumārasambhava and Naiṣadhīya (B106a–b), Rāmāyaṇa, Mahābhārata and Brahma Purāṇa (B107a–d), Saṃskāra Gaṇapati, Kaustubha and Ratnamālā (B108a–c, OCR-level, W); then the extended Viṣṇu Purāṇa (B109a), Garuḍa Purāṇa (B109b–c) and Bṛhadāraṇyaka Upaniṣad (B109d); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01, P8-C02, P8-C03); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.\n'%now)
+P('# PASS 8 REPORT — FINAL\n')
+P('Generated %s. Final report: every batch in the ledger is done (last batch %s) and no open pair is left: all core-29 text × 59-activity pairs and all extended primary work × 59-activity pairs have a pass-8 record, an earlier record, or a nothing-found entry (exact counts in section 8). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep covered Muhūrta Cintāmaṇi (B67), Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77), the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80), the Kālaprakāśikā (B81–B85), Muhūrta Mārtaṇḍa (B86–B87), Muhūrta Gaṇapati (B88 page re-read, B94 sweep), Vidyāmādhavīya (B89–B90), Muhūrta Prakāśa (B91–B93), Vasiṣṭha Saṃhitā (B95–B96), Jyotirnibandha (B97–B99), Śīghrabodha (B100), the core-29 Smṛtis / Dharmasūtras group (B101, 13 GRETIL texts), the 16 core-29 Gṛhya Sūtras (B102_core_grhya_00–15), the remaining core-29 groups: Brāhmaṇas (B103), Ṛgveda and Atharvaveda (B104a–b), Śrauta Sūtras (B105–B105d), Kumārasambhava and Naiṣadhīya (B106a–b), Rāmāyaṇa, Mahābhārata and Brahma Purāṇa (B107a–d), Saṃskāra Gaṇapati, Kaustubha and Ratnamālā (B108a–c, OCR-level, W); then the extended Viṣṇu Purāṇa (B109a), Garuḍa Purāṇa (B109b–c), Bṛhadāraṇyaka Upaniṣad (B109d), Nirṇayasindhu (B110, full NSP 1901 OCR), Dharmasindhu (B111, DLI OCR), Viśvakarma Prakāśa ch.10 (B112, śl. 1–105), Vīramitrodaya Saṃskāra-prakāśa (B113, OCR), Caturvarga-cintāmaṇi Kālanirṇaya (B114, Bibliotheca Indica OCR), Baudhāyanīya Brahmakarmasamuccaya (B115, Gokarṇa ed. OCR), and the complete Sanskrit Wikisource texts of the Matsya (B116), Mārkaṇḍeya (B117), Brahmavaivarta (B118) and Devībhāgavata (B119) Purāṇas and the Kāmika Āgama Pūrvabhāga (B120). The pass-8 conflicts register `conflicts_pass8.json` holds %s (all unresolved, as stated); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). Every count below is computed from the output files as they stand.\n'%(now,list(L['batches'])[-1],', '.join(c['id'] for c in (json.load(open(B+'conflicts_pass8.json'))['conflicts'] if os.path.exists(B+'conflicts_pass8.json') else []))))
 P('Outputs (all valid JSON, re-checked after B69 at %s; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):\n'%now)
 P('- `rules_pass8_additions.json`: **%d** records'%len(R))
 P('- `corrections_pass8.json`: **%d** corrections'%len(K))
@@ -42,6 +42,29 @@ P('\n### 1.4 Records per batch\n')
 P('| batch | records | corrections | nothing-found |\n|---|---|---|---|')
 rb=C.Counter(r['pass8_batch'] for r in R);kb=C.Counter(k['batch'] for k in K);nb=C.Counter(n['batch'] for n in N)
 for b in L['batches']: P('| %s | %d | %d | %d |'%(b,rb[b],kb[b],nb[b]))
+P('\n### 1.5 Per-text count table (every text checked in pass 8, including those that yielded nothing)\n')
+P('Records = pass-8 records; corrections = pass-8 corrections to earlier records (counted by the work of the corrected record in rules.json); nothing-found = pass-8 nothing-found entries; conflicts = `conflicts_pass8.json` entries that cite a pass-8 record from the text. Core-29 texts are counted by core-29 group.\n')
+_WM=json.load(open(B+'pass8_work/work_name_map.json'))['map']
+def _canon(w): return alias.get(w,(_WM.get(w) or {}).get('canonical',w))
+_RJ=json.load(open(B+'rules.json'));_RW={}
+for _a,_v in _RJ.items():
+    _l=_v if isinstance(_v,list) else (_v.get('rules') or _v.get('records') or []) if isinstance(_v,dict) else []
+    for _x in _l:
+        if isinstance(_x,dict) and _x.get('id'):_RW[_x['id']]=_x.get('core_29_text') or _canon(_x.get('source_work') or _x.get('work') or '?')
+_RW.update({r['id']:(r.get('core_29_text') or _canon(r['source_work'])) for r in R})
+_TX=C.defaultdict(C.Counter);_CF=C.defaultdict(set)
+for r in R:_TX[r.get('core_29_text') or _canon(r['source_work'])]['rec']+=1
+for k in K:_TX[_RW.get(k['record_id'],'(record not in rules.json: %s)'%k['record_id'].split('-')[0])]['cor']+=1
+for n in N:_TX[nfw(n)]['nf']+=1
+for c in (json.load(open(B+'conflicts_pass8.json'))['conflicts'] if os.path.exists(B+'conflicts_pass8.json') else []):
+    for rid in c['record_ids']:
+        if rid in {r['id'] for r in R}:_CF[_RW[rid]].add(c['id'])
+P('| text | records | corrections | nothing-found | conflicts |\n|---|---|---|---|---|')
+_T=C.Counter()
+for t in sorted(_TX,key=lambda x:x.lower()):
+    v=_TX[t];_T.update(v);P('| %s | %d | %d | %d | %s |'%(t,v['rec'],v['cor'],v['nf'],', '.join(sorted(_CF[t])) or '0'))
+P('| **total** | %d | %d | %d | %d conflicts |'%(_T['rec'],_T['cor'],_T['nf'],len({x for v in _CF.values() for x in v})))
+P('\nTexts with 0 records are texts that were checked and yielded nothing (or only corrections); each has its nothing-found entries in `nothing_found_pass8.md`.\n')
 P('\n## 2. Gap-list progress (extraction_gaps_pass8, generated 15:07 IST)\n')
 s=G['summary']
 P('Categories in the gap file: '+', '.join('%s %d'%(k,v) for k,v in s['by_category'].items())+'; %d records with gaps.\n'%s['records_with_gaps'])
