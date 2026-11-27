@@ -1,13 +1,13 @@
 # PASS 8 REPORT — INTERIM
 
-Generated 2026-11-27 13:05 IST. Interim report: the run stopped at a clean batch boundary (after batch B102). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) the Kālaprakāśikā (B81–B85), Muhūrta Mārtaṇḍa (B86–B87), Muhūrta Gaṇapati (B88 page re-read, B94 sweep), Vidyāmādhavīya (B89–B90), Muhūrta Prakāśa (B91–B93), Vasiṣṭha Saṃhitā (B95–B96) Jyotirnibandha (B97–B99), Śīghrabodha (B100), the core-29 Smṛtis / Dharmasūtras group (B101, 13 GRETIL texts) and the 16 core-29 Gṛhya Sūtras (B102_core_grhya_00–15); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01, P8-C02, P8-C03); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
+Generated 2026-11-27 13:27 IST. Interim report: the run stopped at a clean batch boundary (after batch B109d_ext_brhadaranyaka). Core-29 work (priorities 1 and 2 and the core non-gating recheck) is complete. Extended sweep: all 140 extended priority-1 records are dispositioned (B59–B65), all 189 extended non-gating records are rechecked (B66), and the new-pair sweep has covered Muhūrta Cintāmaṇi (B67) and Nārada Purāṇa 1.56 (B68–B69), Nārada Saṃhitā (B70), the Agni Purāṇa (B72–B73), Vivāhapaṭala (B74), Ṭikanikayātrā (B75), Yogayātrā (B76), Bṛhadyātrā (B77) the Kauthuma Gṛhyasūtra (B78), the Kauśika-paddhati (B79), the Bṛhatsaṃhitā (B80) the Kālaprakāśikā (B81–B85), Muhūrta Mārtaṇḍa (B86–B87), Muhūrta Gaṇapati (B88 page re-read, B94 sweep), Vidyāmādhavīya (B89–B90), Muhūrta Prakāśa (B91–B93), Vasiṣṭha Saṃhitā (B95–B96) Jyotirnibandha (B97–B99), Śīghrabodha (B100), the core-29 Smṛtis / Dharmasūtras group (B101, 13 GRETIL texts) the 16 core-29 Gṛhya Sūtras (B102_core_grhya_00–15), and the remaining core-29 groups: Brāhmaṇas (B103), Ṛgveda and Atharvaveda (B104a–b), Śrauta Sūtras (B105–B105d), Kumārasambhava and Naiṣadhīya (B106a–b), Rāmāyaṇa, Mahābhārata and Brahma Purāṇa (B107a–d), Saṃskāra Gaṇapati, Kaustubha and Ratnamālā (B108a–c, OCR-level, W); then the extended Viṣṇu Purāṇa (B109a), Garuḍa Purāṇa (B109b–c) and Bṛhadāraṇyaka Upaniṣad (B109d); the pass-8 conflicts register `conflicts_pass8.json` was opened (P8-C01, P8-C02, P8-C03); work names were normalized in a working map (B71, `pass8_work/work_name_map.json`, rules.json untouched). The rest of the new-pair sweep is left (see section 8). Every count below is computed from the output files as they stand. The ledger `pass8_work/ledger.json` is ready to resume: finished batches are marked `done` and are skipped if re-run.
 
-Outputs (all valid JSON, re-checked after B69 at 2026-11-27 13:05 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
+Outputs (all valid JSON, re-checked after B69 at 2026-11-27 13:27 IST; every pass-8 quote and context_quote re-verified in its local_copy; none was truncated, and the batch counts in the ledger match the records, corrections and nothing-found entries in the files):
 
-- `rules_pass8_additions.json`: **1762** records
+- `rules_pass8_additions.json`: **2026** records
 - `corrections_pass8.json`: **415** corrections
-- `nothing_found_pass8.json`: **1480** entries (and `nothing_found_pass8.md`)
-- ledger: **154** finished batches
+- `nothing_found_pass8.json`: **2026** entries (and `nothing_found_pass8.md`)
+- ledger: **175** finished batches
 - `rules.json` not modified: sha256 212bf16b825ab0ff… unchanged. Its mtime now reads 2026-11-20 16:40 IST because the box filesystem was restored from a snapshot at about 16:39–16:44 IST (every project file was rewritten then); its content is identical. `architecture/` not touched; nothing committed.
 
 ## 1. Counts
@@ -16,86 +16,89 @@ Outputs (all valid JSON, re-checked after B69 at 2026-11-27 13:05 IST; every pas
 
 | source_set | records |
 |---|---|
-| core_29 | 988 |
-| extended_list | 774 |
+| core_29 | 1137 |
+| extended_list | 889 |
 
-Status: P = 1266, T = 496 (P = typed witness VQ; T = transcribed from a checked scan image).
+Status: P = 1530, T = 496 (P = typed witness VQ; T = transcribed from a checked scan image).
 
-W items (where the interpretation flags a reading or parse as unverified): 480 records.
+W items (where the interpretation flags a reading or parse as unverified): 531 records.
 
 ### 1.2 Records per activity
 
 | activity | records | of which core_29 | extended_list |
 |---|---|---|---|
-| upanayana | 166 | 133 | 33 |
+| upanayana | 169 | 133 | 36 |
 | vivah | 147 | 116 | 31 |
 | mundan_chudakarana | 108 | 75 | 33 |
 | namkarana | 100 | 65 | 35 |
-| garbhadhana | 75 | 48 | 27 |
+| garbhadhana | 87 | 53 | 34 |
+| upakarma | 78 | 64 | 14 |
 | travel | 74 | 49 | 25 |
-| upakarma | 69 | 57 | 12 |
-| pumsavana | 66 | 42 | 24 |
+| pumsavana | 73 | 49 | 24 |
 | annaprashana | 63 | 42 | 21 |
-| karnavedha | 58 | 35 | 23 |
+| karnavedha | 60 | 35 | 25 |
 | simantonnayana | 50 | 42 | 8 |
-| vidyarambha | 48 | 29 | 19 |
+| vidyarambha | 50 | 29 | 21 |
+| shaving | 46 | 18 | 28 |
+| samavartana | 45 | 25 | 20 |
+| vedarambha | 41 | 29 | 12 |
+| bhoomi_pujan_shilanyas | 40 | 16 | 24 |
+| idol_pratishtha | 39 | 12 | 27 |
 | griha_pravesh_new | 38 | 28 | 10 |
-| vedarambha | 36 | 26 | 10 |
-| bhoomi_pujan_shilanyas | 35 | 13 | 22 |
-| idol_pratishtha | 34 | 10 | 24 |
-| samavartana | 34 | 16 | 18 |
-| jatakarma | 34 | 20 | 14 |
-| shaving | 33 | 7 | 26 |
-| bride_entry | 31 | 21 | 10 |
-| nishkramana | 27 | 16 | 11 |
-| bath_after_illness | 25 | 0 | 25 |
-| royal_coronation | 23 | 6 | 17 |
-| ploughing | 22 | 0 | 22 |
-| keshanta | 21 | 17 | 4 |
+| jatakarma | 36 | 22 | 14 |
+| bride_entry | 35 | 23 | 12 |
+| nishkramana | 33 | 22 | 11 |
+| royal_coronation | 32 | 11 | 21 |
+| yajna_havan | 30 | 14 | 16 |
+| keshanta | 30 | 23 | 7 |
+| bath_after_illness | 29 | 2 | 27 |
+| ploughing | 26 | 2 | 24 |
+| new_grain_eating | 25 | 11 | 14 |
+| well_digging | 23 | 5 | 18 |
+| diksha | 23 | 10 | 13 |
+| jewellery_wearing | 22 | 2 | 20 |
+| new_clothes | 22 | 3 | 19 |
 | sagai_vagdana | 21 | 13 | 8 |
-| well_digging | 18 | 3 | 15 |
-| jewellery_wearing | 18 | 0 | 18 |
-| yajna_havan | 17 | 8 | 9 |
-| new_clothes | 17 | 1 | 16 |
-| new_grain_eating | 16 | 4 | 12 |
-| diksha | 16 | 5 | 11 |
-| vastu_shanti | 15 | 8 | 7 |
-| starting_medicine | 15 | 2 | 13 |
-| cattle_trade | 15 | 0 | 15 |
-| business_shop_opening | 15 | 1 | 14 |
-| tree_planting | 14 | 1 | 13 |
-| sowing | 14 | 1 | 13 |
-| vehicle_purchase | 14 | 0 | 14 |
-| grain_storage | 12 | 0 | 12 |
-| griha_pravesh_old | 10 | 8 | 2 |
-| harvest | 10 | 0 | 10 |
-| dviragamana | 9 | 4 | 5 |
-| new_job | 9 | 0 | 9 |
-| griha_pravesh_after_travel | 8 | 4 | 4 |
-| chhathi_shashthi_puja | 7 | 7 | 0 |
-| upaveshana | 7 | 1 | 6 |
-| jewellery_manufacture | 7 | 0 | 7 |
-| cradling | 6 | 2 | 4 |
-| debt_repayment | 6 | 0 | 6 |
-| medicine_preparation | 6 | 0 | 6 |
-| loans | 6 | 0 | 6 |
-| legal_matters | 6 | 1 | 5 |
-| surgery_medical | 3 | 1 | 2 |
-| boat_building | 3 | 0 | 3 |
-| property_purchase | 2 | 0 | 2 |
-| contracts | 2 | 0 | 2 |
-| gold_jewellery_purchase | 1 | 0 | 1 |
+| vastu_shanti | 20 | 11 | 9 |
+| starting_medicine | 19 | 4 | 15 |
+| sowing | 19 | 3 | 16 |
+| cattle_trade | 19 | 2 | 17 |
+| business_shop_opening | 19 | 3 | 16 |
+| tree_planting | 18 | 3 | 15 |
+| vehicle_purchase | 18 | 2 | 16 |
+| grain_storage | 16 | 2 | 14 |
+| dviragamana | 14 | 7 | 7 |
+| harvest | 14 | 2 | 12 |
+| cradling | 13 | 7 | 6 |
+| new_job | 13 | 2 | 11 |
+| griha_pravesh_old | 12 | 8 | 4 |
+| upaveshana | 11 | 3 | 8 |
+| jewellery_manufacture | 11 | 2 | 9 |
+| griha_pravesh_after_travel | 10 | 4 | 6 |
+| debt_repayment | 10 | 2 | 8 |
+| medicine_preparation | 10 | 2 | 8 |
+| loans | 10 | 2 | 8 |
+| legal_matters | 10 | 3 | 7 |
+| chhathi_shashthi_puja | 9 | 7 | 2 |
+| boat_building | 8 | 2 | 6 |
+| surgery_medical | 7 | 3 | 4 |
+| property_purchase | 6 | 2 | 4 |
+| contracts | 6 | 2 | 4 |
+| gold_jewellery_purchase | 5 | 2 | 3 |
+| coin_minting | 4 | 2 | 2 |
 
 ### 1.3 Records per text
 
 | text (core-29 group, or the work for extended_list) | records |
 |---|---|
-| Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 256 |
+| Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 262 |
 | Kalaprakasika [extended] | 151 |
-| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 116 |
+| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 143 |
+| Brahmanas | 126 |
+| Garuda Purana [extended] | 104 |
+| Samskara Kaustubha (Anantadeva, NSP 1916) | 90 |
 | Jyotirnibandha (Shivaraja) [extended] | 86 |
 | Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 85 |
-| Samskara Kaustubha (Anantadeva, NSP 1916) | 85 |
 | Muhurta Chintamani [extended] | 64 |
 | Narada Purana (Purvabhaga 1.56, jyotisha) [extended] | 62 |
 | Muhurta Martanda (Narayana) [extended] | 58 |
@@ -104,7 +107,6 @@ W items (where the interpretation flags a reading or parse as unverified): 480 r
 | Shighrabodha (with Hindi commentary) [extended] | 53 |
 | Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) [extended] | 47 |
 | Muhurta Prakasha (Chaturthi Lal, with Bhashatika) [extended] | 44 |
-| Brahmanas | 35 |
 | Baudhayana Grhyasutra + Grhyasesasutra | 32 |
 | Brhat Samhita (Varahamihira) [extended] | 32 |
 | Vaikhanasa Grhyasutra | 30 |
@@ -123,15 +125,18 @@ W items (where the interpretation flags a reading or parse as unverified): 480 r
 | Atharvaveda Samhita (Saunaka) | 19 |
 | Narada Samhita (Jyotisha) [extended] | 19 |
 | Apastamba Grhyasutra | 18 |
+| Mahabharata | 18 |
 | Kausika-paddhati (Kesava) on Kausika Sutra [extended] | 16 |
-| Mahabharata | 15 |
+| Srauta Sutras | 16 |
 | Kauthuma Grhyasutra [extended] | 14 |
 | Muhurta Ganapati [extended] | 11 |
 | Asvalayana Grhyasutra | 10 |
 | Yogayatra (Varahamihira) [extended] | 8 |
-| Ramayana (Valmiki) | 6 |
+| Ramayana (Valmiki) | 7 |
+| Vishnu Purana [extended] | 7 |
 | Naishadhiyacharita with commentary (Mallinatha/Narayana) | 6 |
 | Brahma Purana | 4 |
+| Brhadaranyaka Upanisad [extended] | 4 |
 | Brhadyatra (Varahamihira) [extended] | 2 |
 | Tikanikayatra (Varahamihira) [extended] | 1 |
 
@@ -293,6 +298,27 @@ W items (where the interpretation flags a reading or parse as unverified): 480 r
 | B102_core_grhya_13 | 1 | 0 | 35 |
 | B102_core_grhya_14 | 2 | 0 | 36 |
 | B102_core_grhya_15 | 0 | 0 | 36 |
+| B103_core_brahmana | 91 | 0 | 0 |
+| B104a_core_rgveda | 0 | 0 | 45 |
+| B104b_core_atharvaveda | 0 | 0 | 40 |
+| B105_core_srauta | 4 | 0 | 39 |
+| B105a_core_srauta | 6 | 0 | 0 |
+| B105b_core_srauta | 2 | 0 | 0 |
+| B105c_core_srauta | 3 | 0 | 0 |
+| B105d_core_srauta | 1 | 0 | 0 |
+| B106a_core_kumarasambhava | 0 | 0 | 45 |
+| B106b_core_naishadhiya | 0 | 0 | 45 |
+| B107a_core_ramayana | 1 | 0 | 43 |
+| B107b_core_mahabharata | 2 | 0 | 40 |
+| B107c_core_mahabharata | 1 | 0 | 0 |
+| B107d_core_brahmapurana | 0 | 0 | 43 |
+| B108a_core_sg | 27 | 0 | 31 |
+| B108b_core_sk | 5 | 0 | 38 |
+| B108c_core_rm | 6 | 0 | 27 |
+| B109a_ext_vishnu | 7 | 0 | 55 |
+| B109b_ext_garuda | 10 | 0 | 0 |
+| B109c_ext_garuda_general | 94 | 0 | 0 |
+| B109d_ext_brhadaranyaka | 4 | 0 | 55 |
 
 ## 2. Gap-list progress (extraction_gaps_pass8, generated 15:07 IST)
 
@@ -515,6 +541,15 @@ Open pairs (no record before pass 8, and neither a pass-8 record nor a nothing-f
 - **Smṛtis / Dharmasūtras group (B101, B101a, B101b)**: 7 VQ records from the GRETIL e-texts: Manu 8.400 (trade akāle, contextual), Manu 4.150 (śānti-homa on parvan days), Kātyāyana 152 (land dispute tried even akāle, an exemption), BaudhDhS 1.3.5.7, 3.1.25, 3.7.5 (shaving on parvan / new or full moon) and 1.5.10.20 (śūdras shave half-monthly or monthly). 31 group-level NF entries. Each `searched` field gives the 13 files, the '/'-split units, the narrowed regex (csweep.NARROW or kw59.KW), the strict calendrical filter csweep.STIME, and the hit counts.
 - **Gṛhya Sūtras (B102_core_grhya_00–15)**: 30 VQ records from the TITUS / GRETIL e-texts of 16 Gṛhya Sūtras. They cover the āgrayaṇa (MānGS: parvan, spring barley / autumn rice; ĀgnGS: Āśvayuja or Kārttika full moon), long-life and nakṣatra homas on the birth star (ĀgnGS, BaudhGŚS), half-monthly homas, the full-moon offering times (GobhGS), the ŚāṅkhGS 1.3.2 homa time, the Aṣṭakās (KāṭhGS), the piṇḍapitṛyajña on amāvāsyā (VaikhGS), Viṣṇu installation and re-installation (BaudhGŚS), the pariśiṣṭa consecration of wells, gardens and temples (PārGS), the gṛhaśānti / gṛhakarma in the waxing fortnight (BaudhGŚS, JaimGS), vāstusavana in a new house (VaikhGS), garbhādhāna in ṛtukāla (KhādGS), godāna in the 16th year (BaudhGS, HirGS), the avāntaradīkṣā (BhārGS) and shaving before vows. 566 NF entries. The sūtra numbers are not checked against a printed edition (W); citations give the local-copy line.
 - **Conflict P8-C03 (B101)**: Baudhāyana DhS 1.3.5.7 and 3.1.25 prescribe shaving on parva days; MC (SHAVING-001), Vidyāmādhavīya (SHAVING-P8-014) and Śīghrabodha 2.210 (SHAVING-P8-027) exclude parva, full-moon or new-moon days. Recorded verbatim and unresolved in `conflicts_pass8.json`.
+- **Brāhmaṇas (B103)**: 91 VQ records from TITUS Taittirīya Brāhmaṇa: TB 1.1.2.6 (agnyādhāna in Kṛttikā) and, for each of the 45 open activities, the two TB 1.5.2 general rules (do the act under the auspicious (deva) nakṣatras; do it at dawn), tagged `general_rule_all_acts_scope_stated_by_source`. The other Brāhmaṇas (Aitareya, Daivata, Gopatha, Mantra, Pañcaviṃśa, Śatapatha, Vaṃśa, Kauṣītaki) were swept.
+- **Ṛgveda, Atharvaveda (B104a–b)**: no timing rule for any open activity; 85 NF.
+- **Śrauta Sūtras (B105–B105d)**: 16 VQ records: agnyādhāna in Kṛttikā (BaudhŚS, HirŚS); āgrayaṇa times (ĀpŚS, BaudhŚS, HirŚS, ĀśvŚS 2.9.3); the rājasūya abhiṣecanīya dīkṣā on the Taiṣa full moon (HirŚS) and in the same fortnight (ĀśvŚS 9.3.7); shaving on parvan / new-moon days (ĀpŚS, BaudhŚS, HirŚS, MānŚS: SHAVING-P8-038 to 041, added to conflict P8-C03); garbhādhāna in the season (BaudhŚS, ĀśvŚS 2.16.25). 39 NF.
+- **Kumārasambhava, Naiṣadhīya (B106a–b)**: no timing rule; 90 NF (Naiṣadhīya: mūla only, commentaries not searched, W).
+- **Rāmāyaṇa, Mahābhārata, Brahma Purāṇa (B107a–d)**: Rām 3.15.6 (āgrayaṇa in Hemanta, narrative, contextual); MBh 14.71.4 (aśvamedha dīkṣā on the Caitra full moon); MBh 3.115.23 (puṃsavana caru after the season bath). 126 NF.
+- **Saṃskāra Gaṇapati, Kaustubha, Ratnamālā (B108a–c)**: 38 records, VQ against the archive.org OCR search texts (OCR-level readings, all W). SG: puṃsavana (PGS sūtra: 2nd/3rd month, male nakṣatra; male-nakṣatra lists), niṣkramaṇa (4th month, or at annaprāśana; bright fortnight), garbhādhāna at night, cradling (mṛdu/dhruva/kṣipra nakṣatras, candra- and tārā-bala), shaving (Vasiṣṭha's tithis; no pratipad, riktā, bhadrā, night), samāvartana at a jyotiṣa-approved time, keśānta in the 16th year, upākarma on the Śrāvaṇa or Āṣāḍha full moon (Baudhāyana), and the list of acts avoided while Jupiter/Venus is set, young or old. SK: the samāvartana muhūrta (11 nakṣatras, weekdays, no riktā/parvan/8th/pratipad, no Aries/Scorpio/Leo lagna, no Jupiter/Venus combustion). RM: godāna (keśānta) timed as caula, Caṇḍeśvara's month ban on shaving for an eldest child, no pratiśukra fault for a bride led by her husband (exempt), upākarma on the Śrāvaṇa full moon. 96 NF.
+- **Viṣṇu Purāṇa (B109a)**: 7 VQ records from ViP 3.11.114–124 (garbhādhāna: in the season, male nakṣatra, even nights; not on the 14th, 8th, new or full moon or a saṃkrānti, not by day or at twilight). 55 NF.
+- **Garuḍa Purāṇa (B109b–c)**: 10 direct VQ records (GarP 1.59 nakṣatra groups: digging wells in the downward-facing, clothes, sowing and launching boats in the sideways-facing, and royal consecration in the upward-facing nakṣatras; GarP 1.128.13–14 no abhiṣeka, pratiṣṭhā, yajña or mekhalā in the mala-māsa; GarP 1.94.22 keśānta in the 16th year) plus 94 G-tag records (GarP 1.59.42–43 avoid all acts in the bad-yoga ghaṭikās; GarP 1.59.38–39 amṛta-yogas accomplish all works) for the 47 open activities.
+- **Bṛhadāraṇyaka Upaniṣad (B109d)**: 4 VQ records, BĀU 6.3.1 (the mantha homa in uttarāyaṇa, in the waxing fortnight, under a male nakṣatra, after a 12-day upasad vow). 55 NF.
 
 
 ## 4. New conflicts (kept verbatim; the source does not rank them unless stated)
@@ -570,7 +605,7 @@ Register `conflicts_pass8.json` (3, all as stated):
 
 - **P8-C01** [UNRESOLVED] Bath after illness: Agni Purana 121.14-15 prescribes stars and weekdays that the Narada texts and MC 2.40 exclude. Records: BATH_AFTER_ILLNESS-P8-011, BATH_AFTER_ILLNESS-P8-012, BATH_AFTER_ILLNESS-P8-009, BATH_AFTER_ILLNESS-P8-010, BATH_AFTER_ILLNESS-P8-007, BATH_AFTER_ILLNESS-P8-008, BATH_AFTER_ILLNESS-P8-001, BATH_AFTER_ILLNESS-P8-004. AP 121.14cd-15ab prescribes the bath after recovery (snātavyaṃ rogamuktitaḥ) in the three Pūrvas, Maghā, Bharaṇī (yāmya), pāvana (Svātī? W) and the Śravaṇa triad, on Tuesday, Sunday or Saturday. NS 6.45 and NP 1.56.189 forbid it in the sthira stars, Punarvasu, Āśleṣā, Revatī, Maghā and Svātī and on Monday/Friday; MC 2.40 excludes the same nine stars and the Venus/Moon days (with the Pīyūṣadhārā). Overlap: Maghā (and Svātī if pāvana = Svātī) is prescribed by AP and forbidden by NS/NP/MC; the AP weekdays do not clash with the NS/NP forbidden days. Unresolved; no ranking imposed.
 - **P8-C02** [UNRESOLVED] Karnavedha weekdays: Vasishtha Samhita 14.41 allows every weekday except Saturday; Jyotirnibandha quoting Brhaspati excludes Saturday, Tuesday and Sunday. Records: KARNAVEDHA-P8-050, KARNAVEDHA-P8-056. Recorded verbatim, not resolved. Both readings are OCR-level (W); the VS reading depends on "vyarkaja". No precedence is inferred.
-- **P8-C03** [UNRESOLVED] Shaving on parva days: Baudhāyana Dharmasūtra prescribes cutting hair, beard and nails on the parva days; Muhūrta Cintāmaṇi, Vidyāmādhavīya and Śīghrabodha exclude parva / full-moon / new-moon days for shaving. Records: SHAVING-P8-030, SHAVING-P8-031, SHAVING-001, SHAVING-P8-014, SHAVING-P8-027. Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W).
+- **P8-C03** [UNRESOLVED] Shaving on parva days: Baudhāyana Dharmasūtra prescribes cutting hair, beard and nails on the parva days; Muhūrta Cintāmaṇi, Vidyāmādhavīya and Śīghrabodha exclude parva / full-moon / new-moon days for shaving. Records: SHAVING-P8-030, SHAVING-P8-031, SHAVING-001, SHAVING-P8-014, SHAVING-P8-027, SHAVING-P8-038, SHAVING-P8-039, SHAVING-P8-040, SHAVING-P8-041. Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W). B105 added the Śrautasūtra readings (ĀpŚS, BaudhŚS, HirŚS, MānŚS), which also prescribe shaving on parva / new-moon days for the sacrificer.
 
 ## 5. W (unverified) items
 
@@ -1054,6 +1089,57 @@ Register `conflicts_pass8.json` (3, all as stated):
 - YAJNA_HAVAN-P8-016 (Sankhayana Grhyasutra (local copy line 71)): ŚāṅkhGS 1.3.2: in the morning, when the sun shines on the tops of the great trees, that is the time for the homa. Sūtra number from the e-text is not checked against a printed edition (W).
 - VASTU_SHANTI-P8-015 (Vaikhanasa Grhyasutra (local copy line 323)): VaikhGS: the house-site offering (vāstusavana) is made in a new dwelling, and also after the impurity of birth or death has been passed in it. Sūtra number from the e-text is not checked against a printed edition (W).
 - YAJNA_HAVAN-P8-017 (Vaikhanasa Grhyasutra (local copy line 408)): VaikhGS: the piṇḍa-pitṛyajña is offered on the new-moon day. Sūtra number from the e-text is not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-021 (Baudhāyana Śrautasūtra (local copy line 3644)): BaudhŚS (agnyādheya): one should set up the sacred fires under Kṛttikā. Sūtra number not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-020 (Baudhāyana Śrautasūtra (local copy line 5756)): BaudhŚS: the āgrayaṇa of rice is done in autumn (and of śyāmāka in the rains, of barley in spring). Sūtra number not checked against a printed edition (W).
+- SHAVING-P8-038 (Baudhāyana Śrautasūtra (local copy line 84094)): BaudhŚS: optionally he has hair, beard, body hair and nails shaved on the parva days. Sūtra number not checked against a printed edition (W).
+- GARBHADHANA-P8-078 (Baudhāyana Śrautasūtra (local copy line 84062)): BaudhŚS: (during a vow) he may approach his wife in her season (ṛtu) if he has no son yet. Sūtra number not checked against a printed edition (W).
+- YAJNA_HAVAN-P8-022 (Hiraṇyakeśi Śrautasūtra (local copy line 5760)): HirŚS (agnyādheya): one who wishes to be foremost and to have Vedic lustre should set up the fires under Kṛttikā. Sūtra number not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-021 (Hiraṇyakeśi Śrautasūtra (local copy line 7978)): HirŚS: or he need not perform the āgrayaṇa-iṣṭi but offers with the new grain on the new- or full-moon day. Sūtra number not checked against a printed edition (W).
+- ROYAL_CORONATION-P8-026 (Hiraṇyakeśi Śrautasūtra (local copy line 28390)): HirŚS (rājasūya): the consecrations for the Abhiṣecanīya (the royal consecration rite) begin on the Taiṣī (Pauṣa) full moon. Sūtra number not checked against a printed edition (W).
+- ROYAL_CORONATION-P8-027 (Hiraṇyakeśi Śrautasūtra (local copy line 28390)): HirŚS (rājasūya): Abhiṣecanīya consecrations start in the month of Taiṣa (Pauṣa). Sūtra number not checked against a printed edition (W).
+- DIKSHA-P8-022 (Hiraṇyakeśi Śrautasūtra (local copy line 28390)): HirŚS (rājasūya): the soma consecrations (dīkṣā) begin on the Taiṣī full moon. Sūtra number not checked against a printed edition (W).
+- SHAVING-P8-039 (Hiraṇyakeśi Śrautasūtra (local copy line 11530)): HirŚS: on the parva day the sacrificer has his hair and beard shaved. Sūtra number not checked against a printed edition (W).
+- NEW_GRAIN_EATING-P8-022 (Āpastamba Śrautasūtra (local copy line 17350)): ĀpŚS (āgrayaṇa): in the rains one offers with śyāmāka millet, in autumn with rice, in spring with barley, and bamboo seed in its season. Sūtra number not checked against a printed edition (W).
+- SHAVING-P8-040 (Āpastamba Śrautasūtra (local copy line 8170)): ĀpŚS (darśapūrṇamāsa context): on the parva day he also has his hair and beard shaved. Sūtra number not checked against a printed edition (W).
+- SHAVING-P8-041 (Mānava Śrautasūtra (local copy line 27444)): MānŚS: on the new-moon day the sacrificer, after having hair and beard shaved, (bathes and puts on new linen garments). Sūtra number not checked against a printed edition (W).
+- SAMAVARTANA-P8-039 (SamskKaus, OCR line 2726): SK gloss: samāvartana in the eleven nakṣatras Puṣya, Punarvasu, Mṛga(śiras), Revatī, Hasta, Anurādhā, the three Uttarās, Rohiṇī and Śravaṇa. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-040 (SamskKaus, OCR line 2726): SK gloss: on Monday, Sunday, Thursday, (Wednesday) and Friday (OCR garbled). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-041 (SamskKaus, OCR line 2726): SK verse: avoiding the riktā tithis, parvan days, the 8th and the pratipad. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-042 (SamskKaus, OCR line 2726): SK verse: avoiding Aries, Scorpio and Leo as lagna. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-043 (SamskKaus, OCR line 2726): SK gloss: on a day free of the fault of Jupiter or Venus being set (OCR गुरुशुक्रास्तादिदोषशून्य). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- KESHANTA-P8-026 (SamskRatn, OCR line 2495): RM (godāna = keśānta): its time is settled as for caula; Śrīdhara: the planets, nakṣatra, weekday, aṃśa, varga and rising sign are examined as stated for caula. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- KESHANTA-P8-027 (SamskRatn, OCR line 2495): RM: the weekday for godāna (keśānta) is chosen as for caula. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SHAVING-P8-046 (SamskRatn, OCR line 3247): RM quoting Caṇḍeśvara: in Mārgaśīrṣa, Māgha and Pauṣa, shaving (kṣaura), marriage and the vow are carefully avoided for an eldest son or daughter ("क्षीरं" is OCR for क्षौरं). Scope: eldest child only. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- DVIRAGAMANA-P8-012 (SamskRatn, OCR line 3896): RM (bride's entry): for a woman led by her husband there is no pratiśukra fault (Venus in front). Read here for the bride's later journey with her husband (Interp). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- UPAKARMA-P8-075 (SamskRatn, OCR line 2119): RM: having done the first upākarma of the Veda on the Śrāvaṇa full moon. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- UPAKARMA-P8-076 (SamskRatn, OCR line 2119): RM: upākarma in Śrāvaṇa. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- PUMSAVANA-P8-070 (SamskGan, OCR line 4914): SG quoting the Pāraskara sūtra on puṃsavana: on the day the moon is joined with a male nakṣatra ("पुला" is OCR for पुंसा). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- PUMSAVANA-P8-071 (SamskGan, OCR line 4914): SG quoting the Pāraskara sūtra: puṃsavana in the second or third month (of pregnancy), before the foetus quickens. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- PUMSAVANA-P8-072 (SamskGan, OCR line 4937): SG (puṃsavana commentary): the male nakṣatras are Tiṣya (Puṣya), Hasta, Punarvasu, Abhijit, Proṣṭhapadā, Anurādhā and Aśvinī. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- PUMSAVANA-P8-073 (SamskGan, OCR line 4937): SG quoting Jyotirnibandha: Hasta, Mūla, Śravaṇa, Punarvasu, Mṛgaśiras and Puṣya are the good nakṣatras for male-named rites (puṃsavana). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- NISHKRAMANA-P8-031 (SamskGan, OCR line 6391): SG quoting Yama: perform the going-out (upaniṣkramaṇa) in the fourth month, counted in civil (sāvana) months. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- NISHKRAMANA-P8-032 (SamskGan, OCR line 6384): SG quoting Muhūrtasaṅgraha: or perform niṣkramaṇa at the time of annaprāśana (the sixth month, as SG explains). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- NISHKRAMANA-P8-033 (SamskGan, OCR line 6391): SG quoting Rājamārtaṇḍa: niṣkramaṇa in the third month, in the fortnight when the moon waxes (śukla). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- NISHKRAMANA-P8-034 (SamskGan, OCR line 6391): SG quoting Muhūrtasaṅgraha: the bright fortnight is good; the dark fortnight too, except its last three days. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- GARBHADHANA-P8-080 (SamskGan, OCR line 9440): SG garbhādhāna text: do it at night; (those born) if intercourse is by day are weak and short-lived, so it is avoided by day. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- CRADLING-P8-009 (SamskGan, OCR line 6366): SG quoting the Bhaviṣya Purāṇa: the mother or a woman of the family should put the child in the cradle in the mṛdu, dhruva or kṣipra nakṣatras (the gloss then lists them). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- CRADLING-P8-010 (SamskGan, OCR line 6366): SG quoting the Bhaviṣya Purāṇa: on a holy day with the strength of the moon and the star. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- CRADLING-P8-011 (SamskGan, OCR line 6366): SG quoting the Bhaviṣya Purāṇa: with tārā-bala (and candra-bala). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SHAVING-P8-042 (SamskGan, OCR line 6819): SG quoting Vasiṣṭha (in the caula section): shaving on the 2nd, 3rd, 5th, 7th, 11th, 10th and 13th tithis. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SHAVING-P8-043 (SamskGan, OCR line 6912): SG: in shaving avoid a śrāddha day, the pratipad and the riktā tithis (and bhadrā). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SHAVING-P8-044 (SamskGan, OCR line 6912): SG: in shaving avoid bhadrā (viṣṭi karaṇa). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SHAVING-P8-045 (SamskGan, OCR line 6912): SG: avoid shaving at night, at a (vyatī)pāta and on a vow day. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-044 (SamskGan, OCR line 7985): SG samāvartana prayoga: do the samāvartana in the teacher's house at an auspicious time stated by jyotiṣa. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- KESHANTA-P8-028 (SamskGan, OCR line 7861): SG quoting another smṛti: godāna (keśānta) is done like the caula, in the sixteenth year. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- UPAKARMA-P8-074 (SamskGan, OCR line 9190): SG quoting Baudhāyana: having done the upākarma on the Śrāvaṇa or Āṣāḍha full moon (SG: for Taittirīyas). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- UPAKARMA-P8-077 (SamskGan, OCR line 9190): SG quoting Baudhāyana: upākarma in Śrāvaṇa or Āṣāḍha. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- VEDARAMBHA-P8-039 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): vedārambha is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- BHOOMI_PUJAN_SHILANYAS-P8-038 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): the start of a house (gṛhārambha) is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- KESHANTA-P8-029 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): godāna (keśānta) is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- SAMAVARTANA-P8-045 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): the snātaka rite (samāvartana) is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- VASTU_SHANTI-P8-018 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): vāstu-karma is listed among the acts to be put off while Venus is young or old or Jupiter is set. Vāstu-karma is read as vāstu-śānti here (Interp). OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- YAJNA_HAVAN-P8-023 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): a great sacrifice (mahāyajña) is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
+- UPAKARMA-P8-078 (SamskGan, OCR line 3053): SG (section on the combustion/infancy/old age of Jupiter and Venus): upākaraṇa is listed among the acts to be put off while Venus is young or old or Jupiter is set. OCR-level reading (archive.org OCR search text; not checked against the page image): W.
 
 ## 6. Sources
 
@@ -1105,6 +1191,13 @@ Register `conflicts_pass8.json` (3, all as stated):
 - Śīghrabodha: `sources/pass8/sb/sb_djvu.txt` (IA djvu OCR, Chowkhamba ed. with Saralā ṭīkā; the archive.org item id was not recorded at download, W).
 - Smṛtis / Dharmasūtras (B101): 13 GRETIL e-texts under `sources/pass5/gretil_txt/` (Manu, Yājñavalkya, Nārada, Viṣṇu, Kātyāyana, Parāśara, Āṅgirasa, Yama; Āpastamba, Gautama, Baudhāyana, Vasiṣṭha, Vaikhānasa DhS). Quotes are verbatim (VQ).
 - Gṛhya Sūtras (B102): the local copies listed in `pass8_work/gmap.py` (TITUS under `sources/pass5/titus/`, GRETIL under `sources/pass5/`). Quotes are VQ; TITUS aspirate superscripts are normalised to h for matching.
+- Brāhmaṇas (B103): `sources/pass8/vedic/{aitareya,daivata,gopatha,mantra,pancavimsa,satapatha,vamsa}_br.txt`, `sources/pass5/titus/taittiriya_br.txt`, GRETIL Kauṣītaki Brāhmaṇa. Ṛgveda (B104a): GRETIL Aufrecht ed.; Atharvaveda (B104b): GRETIL avs___u.htm.
+- Śrauta Sūtras (B105): `sources/pass8/vedic/{apastamba,baudhayana,hiranyakesi,katyayana,manava,vaitana}_ss.txt`, GRETIL Āśvalāyana and Śāṅkhāyana ŚS. Sūtra numbers not checked against printed editions (W).
+- Kāvya (B106): GRETIL Kumārasambhava; Wikisource Naiṣadhīya cantos `sources/pass8/naish/naish_c01–22.txt` (mūla only).
+- Epics / Brahma Purāṇa (B107): GRETIL Rāmāyaṇa, Mahābhārata (18 parvan htm files), Brahma Purāṇa 1–246.
+- Saṃskāra nibandhas (B108): archive.org OCR search texts `sources/pass8/sg/sg_search.txt`, `sources/pass8/sk/sk_search.txt`, `sources/pass8/rm/p1_search.txt` and `p2_djvu.txt`; quotes are VQ against the OCR (OCR-level, W).
+- Viṣṇu and Garuḍa Purāṇa (B109a–c): GRETIL `sa_viSNupurANa.txt`, `sa_garuDapurANa.txt`. Bṛhadāraṇyaka (B109d): GRETIL Kāṇva mūla `sources/pass2/brhadaranyaka.txt`.
+- Sweep tool: `pass8_work/xg.py` (B103 on). From B105 rerun on, in .txt files it strips only short one-line <...> tags, because a full tag strip ate text in OCR files with stray angle brackets. B105 and B106b were rerun with this fix; the only new hits were mantra text in <...>.
 
 
 ### 6.1 Texts checked with nothing found
@@ -1113,31 +1206,44 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 
 | text | nothing-found pairs |
 |---|---|
+| Rgveda Samhita | 58 |
+| Kumarasambhava (Kalidasa) | 58 |
 | Vivahapatala (Varahamihira) | 58 |
 | Tikanikayatra (Varahamihira) | 57 |
 | Yogayatra (Varahamihira) | 56 |
+| Vishnu Purana | 55 |
+| Brhadaranyaka Upanisad | 55 |
+| Brahma Purana | 54 |
 | Brhadyatra (Varahamihira) | 54 |
+| Atharvaveda Samhita (Saunaka) | 53 |
+| Srauta Sutras | 53 |
+| Mahabharata | 52 |
 | Kauthuma Grhyasutra | 50 |
 | Khadira Grhyasutra | 48 |
 | Gobhila Grhyasutra | 45 |
 | Jaiminiya Grhyasutra | 45 |
+| Naishadhiyacharita with commentary (Mallinatha/Narayana) | 45 |
 | Hiranyakesi Grhyasutra | 44 |
 | Varaha Grhyasutra | 44 |
 | Kausika-paddhati (Kesava) on Kausika Sutra | 44 |
 | Apastamba Grhyasutra | 43 |
 | Bharadvaja Grhyasutra | 43 |
+| Ramayana (Valmiki) | 43 |
 | Asvalayana Grhyasutra | 42 |
 | Sankhayana Grhyasutra | 42 |
 | Vaikhanasa Grhyasutra | 42 |
 | Kausitaki Grhyasutra | 41 |
 | Manava Grhyasutra | 41 |
 | Agnivesya Grhyasutra | 41 |
+| Samskara Kaustubha (Anantadeva, NSP 1916) | 38 |
 | Kathaka (Laugaksi) Grhyasutra | 36 |
 | Brhat Samhita (Varahamihira) | 35 |
 | Baudhayana Grhyasutra + Grhyasesasutra | 34 |
 | Paraskara Grhyasutra | 32 |
 | Smritis / Dharmasutras (Manu, Yajnavalkya, Narada, Visnu, Katyayana, Parasara, Angirasa, Yama; Apastamba, Gautama, Baudhayana, Vasistha, Vaikhanasa DhS) | 31 |
+| Samskara Ganapati (Pandit Sri Rama Krsna 1938) | 31 |
 | Shighrabodha (with Hindi commentary) | 29 |
+| Samskara Ratnamala (Gopinatha Dikshita, ASS 39, 1899) | 27 |
 | Narada Purana (Purvabhaga 1.56, jyotisha) | 24 |
 | Agni Purana | 22 |
 | Narada Samhita (Jyotisha) | 19 |
@@ -1149,18 +1255,12 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 | Angirasa Smrti | 14 |
 | Katyayana Smrti | 14 |
 | Brhaspati Smrti | 14 |
-| Srauta Sutras | 14 |
 | Apastamba Dharmasutra | 13 |
-| Rgveda Samhita | 13 |
-| Atharvaveda Samhita (Saunaka) | 13 |
-| Kumarasambhava (Kalidasa) | 13 |
 | Naishadhiyacharita (Sriharsa) with Naisadhiyaprakasa (Narayana) | 13 |
 | Vidyamadhaviya (Vidyamadhava) | 13 |
 | Baudhayana Dharmasutra | 12 |
 | Vasistha Dharmasutra | 12 |
-| Mahabharata | 12 |
 | Valmiki Ramayana | 12 |
-| Brahma Purana | 11 |
 | Atharvaveda Parisistas (Naksatrakalpa, Paris. 1) | 11 |
 | Kalaprakasika | 11 |
 | Muhurta Martanda (Narayana) | 9 |
@@ -1209,7 +1309,7 @@ See `nothing_found_pass8.md` for every entry (what was searched, where and how).
 
 ## 8. What is left (resume plan)
 
-Resume from `pass8_work/ledger.json`. The last batch is **B102_core_grhya_15**, a clean boundary; the next batch is **B103_core_brahmana**. Done and left:
+Resume from `pass8_work/ledger.json`. The last batch is **B109d_ext_brhadaranyaka**, a clean boundary; the next batch is **B110_ext**. Done and left:
 
 1. **Core-29, priority 1 and 2: DONE.** All 406 core-29 text × main-activity pairs have a record or a nothing-found entry (0 open).
 2. **Core non-gating recheck (69 records): DONE** in B57.
@@ -1217,11 +1317,11 @@ Resume from `pass8_work/ledger.json`. The last batch is **B102_core_grhya_15**, 
 4. **Extended sweep (source_set="extended_list"):**
    - the **140 extended priority-1 records: DONE** (B59–B65); the **189 extended non-gating records: DONE** (B66);
    - **work-name normalization: DONE (B71)** in `pass8_work/work_name_map.json` (built by `pass8_work/worknorm.py`; rules.json unchanged): 168 raw names → 29 core-29 groups, 33 extended primary works, 11 modern/secondary and 2 editorial names (not swept);
-   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Jyotirnibandha (Shivaraja); Kalaprakasika; Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Muhurta Ganapati; Muhurta Martanda (Narayana); Muhurta Prakasha (Chaturthi Lal, with Bhashatika); Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Shighrabodha (with Hindi commentary); Tikanikayatra (Varahamihira); Vasishtha Samhita (Vriddha-Vasishtha, jyotisha); Vidyamadhaviya (Vidyamadhava); Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
-   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **766** in 14 works; core-29 texts × all 59 activities **507**; total **1273**.
-     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Vishnu Purana 56; Kamika Agama, Purva 56; Brhadaranyaka Upanisad 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Dharmasindhu 54; Garuda Purana 47; Nirnayasindhu (Kamalakara) 36.
-     - per core-29 group: Agnivesya Grhyasutra 0; Apastamba Grhyasutra 0; Asvalayana Grhyasutra 0; Atharvaveda Samhita 40; Baudhayana Grhyasutra + Grhyasesasutra 0; Bharadvaja Grhyasutra 0; Brahma Purana 43; Brahmanas 45; Gobhila Grhyasutra 0; Hiranyakesi Grhyasutra 0; Jaiminiya Grhyasutra 0; Kathaka 0; Kausitaki Grhyasutra 0; Khadira Grhyasutra 0; Kumarasambhava 45; Mahabharata 42; Manava Grhyasutra 0; Naishadhiyacharita with commentary 45; Paraskara Grhyasutra 0; Ramayana 44; Rgveda Samhita 45; Samskara Ganapati 43; Samskara Kaustubha 39; Samskara Ratnamala 31; Sankhayana Grhyasutra 0; Smritis / Dharmasutras 0; Srauta Sutras 45; Vaikhanasa Grhyasutra 0; Varaha Grhyasutra 0.
-   - **Left, in this order:** core-29 (the Smṛtis / Dharmasūtras group, B101, and the 16 Gṛhya Sūtras, B102, are done): the Brāhmaṇas group (B103_core_brahmana, next; sweep with `pass8_work/csweep.py`), then the Saṃhitās (Ṛgveda, Atharvaveda), Śrauta Sūtras, Epics (Mahābhārata, Rāmāyaṇa), Kāvyas (Kumārasambhava, Naiṣadhīya), the Saṃskāra Nibandhas (Saṃskāra Gaṇapati, Kaustubha, Ratnamālā) and the Brahma Purāṇa; then the extended Nibandhas (Nirṇayasindhu, Dharmasindhu, Caturvarga-cintāmaṇi, Vīramitrodaya, Brahmakarmasamuccaya), Purāṇa sections (Garuḍa, Viṣṇu, Matsya, Mārkaṇḍeya, Brahmavaivarta, Devībhāgavata), Bṛhadāraṇyaka, and Vāstu works (Viśvakarma Prakāśa, Kāmika Āgama).
+   - **new-pair sweep: PARTLY DONE.** Works at 0 open pairs: Agni Purana; Brhadaranyaka Upanisad; Brhadyatra (Varahamihira); Brhat Samhita (Varahamihira); Garuda Purana; Jyotirnibandha (Shivaraja); Kalaprakasika; Kausika-paddhati (Kesava) on Kausika Sutra; Kauthuma Grhyasutra; Muhurta Chintamani; Muhurta Ganapati; Muhurta Martanda (Narayana); Muhurta Prakasha (Chaturthi Lal, with Bhashatika); Narada Purana (Purvabhaga 1.56, jyotisha); Narada Samhita (Jyotisha); Shighrabodha (with Hindi commentary); Tikanikayatra (Varahamihira); Vasishtha Samhita (Vriddha-Vasishtha, jyotisha); Vidyamadhaviya (Vidyamadhava); Vishnu Purana; Vivahapatala (Varahamihira); Yogayatra (Varahamihira).
+   - **Exact open pairs now** (59 activities in rules.json; open = no record and no NF entry for the work): extended primary works **607** in 11 works; core-29 texts × all 59 activities **0**; total **607**.
+     - per extended work: Viramitrodaya, Samskara Prakasha (Mitra Mishra) 58; Matsya Purana 58; Markandeya Purana 58; Devibhagavata Purana 58; Chaturvarga Chintamani (Hemadri), Kalanirnaya portion 58; Brahmavaivarta Purana 58; Baudhayaniya Brahmakarmasamuccaya 58; Kamika Agama, Purva 56; Vishvakarma Prakasha (ch.10 Grihapravesha) 55; Dharmasindhu 54; Nirnayasindhu (Kamalakara) 36.
+     - per core-29 group: Agnivesya Grhyasutra 0; Apastamba Grhyasutra 0; Asvalayana Grhyasutra 0; Atharvaveda Samhita 0; Baudhayana Grhyasutra + Grhyasesasutra 0; Bharadvaja Grhyasutra 0; Brahma Purana 0; Brahmanas 0; Gobhila Grhyasutra 0; Hiranyakesi Grhyasutra 0; Jaiminiya Grhyasutra 0; Kathaka 0; Kausitaki Grhyasutra 0; Khadira Grhyasutra 0; Kumarasambhava 0; Mahabharata 0; Manava Grhyasutra 0; Naishadhiyacharita with commentary 0; Paraskara Grhyasutra 0; Ramayana 0; Rgveda Samhita 0; Samskara Ganapati 0; Samskara Kaustubha 0; Samskara Ratnamala 0; Sankhayana Grhyasutra 0; Smritis / Dharmasutras 0; Srauta Sutras 0; Vaikhanasa Grhyasutra 0; Varaha Grhyasutra 0.
+   - **Left, in this order:** core-29 is complete (B101–B108; all core-29 × 59-activity pairs closed). Extended works done in B109: Viṣṇu Purāṇa, Garuḍa Purāṇa, Bṛhadāraṇyaka Upaniṣad. Next (B110_ext): the extended Nibandhas (Nirṇayasindhu, Dharmasindhu, Caturvarga-cintāmaṇi, Vīramitrodaya, Brahmakarmasamuccaya), the Purāṇas with only partial local text (Matsya: GRETIL 1–176 only; Mārkaṇḍeya: GRETIL 1–93 only; Brahmavaivarta: 2.43 only; Devībhāgavata: 9.46 only — a full text must be fetched before any NF), and the Vāstu works (Viśvakarma Prakāśa, Kāmika Āgama: no local full text). Sweep with `pass8_work/xg.py` (generic; `nf_entries(..., ss='extended_list')`).
    - Method for whole-text sweeps (B74 on): `pass8_work/kw59.py` keyword regexes per activity, `pass8_work/xsweep.py` to list hits, `pass8_work/nfb.py` to build NF entries; for very noisy texts only the hits that also hold a time term (kw59.TIME) are read, and the NF `searched` field says so.
    - **Muhūrta Gaṇapati page images: NOT YET TRIED** (archive.org MuhurtaGanapati1885NavalKishorePress, 328 MB PDF; range-fetch like `pass8_work/ns_fetch_pages.py`; re-read the 4 MG records).
 5. After each batch: `python3 pass8_work/make_reports.py`, then `python3 pass8_work/worknorm.py` and `python3 pass8_work/write_left.py`.

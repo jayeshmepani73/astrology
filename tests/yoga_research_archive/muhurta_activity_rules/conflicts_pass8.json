@@ -147,7 +147,11 @@
         "SHAVING-P8-031",
         "SHAVING-001",
         "SHAVING-P8-014",
-        "SHAVING-P8-027"
+        "SHAVING-P8-027",
+        "SHAVING-P8-038",
+        "SHAVING-P8-039",
+        "SHAVING-P8-040",
+        "SHAVING-P8-041"
       ],
       "readings": {
         "SHAVING-P8-030": {
@@ -199,11 +203,51 @@
             "रिक्ता षषछयष्टमी ज्ञेया क्षौरे चन्द्रक्षया निशा"
           ],
           "interpretation": "SB 2.210: riktā tithis, ṣaṣṭhī, aṣṭamī, amāvāsyā (candra-kṣaya) and the night are avoided for shaving. OCR-level reading, not checked against the page image (W)."
+        },
+        "SHAVING-P8-038": {
+          "citation": "Baudhāyana Śrautasūtra (local copy line 84070)",
+          "factor": "tithi",
+          "source_work": "Srauta Sutras",
+          "local_copy": "sources/pass8/vedic/baudhayana_ss.txt",
+          "verbatim": [
+            "kāmaṃ parvasu keśaśmaśrulomanakʰāni vāpayīta"
+          ],
+          "interpretation": "BaudhŚS: optionally he has hair, beard, body hair and nails shaved on the parva days. Sūtra number not checked against a printed edition (W)."
+        },
+        "SHAVING-P8-039": {
+          "citation": "Hiraṇyakeśi Śrautasūtra (local copy line 11252)",
+          "factor": "tithi",
+          "source_work": "Srauta Sutras",
+          "local_copy": "sources/pass8/vedic/hiranyakesi_ss.txt",
+          "verbatim": [
+            "parvaṇi yajamānaḥ keśaśmaśrūṇi vāpayate /"
+          ],
+          "interpretation": "HirŚS: on the parva day the sacrificer has his hair and beard shaved. Sūtra number not checked against a printed edition (W)."
+        },
+        "SHAVING-P8-040": {
+          "citation": "Āpastamba Śrautasūtra (local copy line 8170)",
+          "factor": "tithi",
+          "source_work": "Srauta Sutras",
+          "local_copy": "sources/pass8/vedic/apastamba_ss.txt",
+          "verbatim": [
+            "parvaṇi ca keśaśmaśru vāpayate"
+          ],
+          "interpretation": "ĀpŚS (darśapūrṇamāsa context): on the parva day he also has his hair and beard shaved. Sūtra number not checked against a printed edition (W)."
+        },
+        "SHAVING-P8-041": {
+          "citation": "Mānava Śrautasūtra (local copy line 19314)",
+          "factor": "tithi",
+          "source_work": "Srauta Sutras",
+          "local_copy": "sources/pass8/vedic/manava_ss.txt",
+          "verbatim": [
+            "amāvāsyāyāṃ keśaśmaśrū yajamāno vāpayitvā"
+          ],
+          "interpretation": "MānŚS: on the new-moon day the sacrificer, after having hair and beard shaved, (bathes and puts on new linen garments). Sūtra number not checked against a printed edition (W)."
         }
       },
-      "note": "Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W)."
+      "note": "Recorded verbatim, not resolved. The BaudhDhS rules are snātaka / householder observances; the muhūrta texts give general kṣaura timing. The scope may differ, but no precedence is inferred. BaudhDhS readings are VQ (GRETIL); MC is from rules.json; VM and SB readings are as recorded in pass 8 (SB OCR-level, W). B105 added the Śrautasūtra readings (ĀpŚS, BaudhŚS, HirŚS, MānŚS), which also prescribe shaving on parva / new-moon days for the sacrificer."
     }
   ],
   "notes": "Pass-8 conflicts. Readings kept verbatim from the cited records; no winner, union or intersection imposed.",
-  "updated": "2026-11-27 13:05 IST"
+  "updated": "2026-11-27 13:12 IST"
 }

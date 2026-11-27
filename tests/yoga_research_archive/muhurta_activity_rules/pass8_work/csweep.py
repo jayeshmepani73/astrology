@@ -11,7 +11,7 @@ NARROW={
  'debt_repayment':r'ṛṇ\S* \S*(dad|dāp|śodh|mokṣ|apākar)|(dad|dāp|śodh)\S* \S*ṛṇ',
  'yajna_havan':r'yajñ|hom|havan',
  'property_purchase':r'(kṣetr|bhūmi|gṛh)\S* \S*(kray|krīṇ|krīt)|(kray|krīṇ|krīt)\S* \S*(kṣetr|bhūmi|gṛh)',
- 'ploughing':r'hala|lāṅgal|karṣaṇ|kṛṣiṃ|kṛṣau',
+ 'ploughing':r'(?<![pbk])hala[ṃmsy ]|halena|halair|halābhiyog|lāṅgal|karṣaṇ|kṛṣiṃ|kṛṣau|sītāyajñ',
  'business_shop_opening':r'āpaṇ|vipaṇ|paṇya|vāṇij|krayavikray',
  'harvest':r'lavan|lūn|śasyacched|dhānyacched',
  'gold_jewellery_purchase':r'(suvarṇ|hiraṇy|kanak|hema)\S* \S*(kray|krīṇ|krīt)',

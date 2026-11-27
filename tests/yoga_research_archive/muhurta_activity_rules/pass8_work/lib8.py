@@ -19,7 +19,10 @@ def translit(s):
 def found(q,lc):
     T=text(lc);q=norm(q)
     if q in T or q.replace(' ','') in T.replace(' ',''):return True
-    T2=translit(T).replace(' ','');return translit(q).replace(' ','') in T2
+    T2=translit(T).replace(' ','')
+    if translit(q).replace(' ','') in T2:return True
+    # fallback: verbatim match in the raw NFC file (text() strips GRETIL 'xxx/ ' prefixes, which also removes dotted one-token sutras, e.g. GRETIL AsvSS)
+    return unicodedata.normalize('NFC',q) in unicodedata.normalize('NFC',(P/lc).read_text(errors='ignore'))
 def load(f,default=None):
     p=P/f
     return json.loads(p.read_text()) if p.exists() else default

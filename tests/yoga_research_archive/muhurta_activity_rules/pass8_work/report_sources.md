@@ -46,3 +46,10 @@
 - Śīghrabodha: `sources/pass8/sb/sb_djvu.txt` (IA djvu OCR, Chowkhamba ed. with Saralā ṭīkā; the archive.org item id was not recorded at download, W).
 - Smṛtis / Dharmasūtras (B101): 13 GRETIL e-texts under `sources/pass5/gretil_txt/` (Manu, Yājñavalkya, Nārada, Viṣṇu, Kātyāyana, Parāśara, Āṅgirasa, Yama; Āpastamba, Gautama, Baudhāyana, Vasiṣṭha, Vaikhānasa DhS). Quotes are verbatim (VQ).
 - Gṛhya Sūtras (B102): the local copies listed in `pass8_work/gmap.py` (TITUS under `sources/pass5/titus/`, GRETIL under `sources/pass5/`). Quotes are VQ; TITUS aspirate superscripts are normalised to h for matching.
+- Brāhmaṇas (B103): `sources/pass8/vedic/{aitareya,daivata,gopatha,mantra,pancavimsa,satapatha,vamsa}_br.txt`, `sources/pass5/titus/taittiriya_br.txt`, GRETIL Kauṣītaki Brāhmaṇa. Ṛgveda (B104a): GRETIL Aufrecht ed.; Atharvaveda (B104b): GRETIL avs___u.htm.
+- Śrauta Sūtras (B105): `sources/pass8/vedic/{apastamba,baudhayana,hiranyakesi,katyayana,manava,vaitana}_ss.txt`, GRETIL Āśvalāyana and Śāṅkhāyana ŚS. Sūtra numbers not checked against printed editions (W).
+- Kāvya (B106): GRETIL Kumārasambhava; Wikisource Naiṣadhīya cantos `sources/pass8/naish/naish_c01–22.txt` (mūla only).
+- Epics / Brahma Purāṇa (B107): GRETIL Rāmāyaṇa, Mahābhārata (18 parvan htm files), Brahma Purāṇa 1–246.
+- Saṃskāra nibandhas (B108): archive.org OCR search texts `sources/pass8/sg/sg_search.txt`, `sources/pass8/sk/sk_search.txt`, `sources/pass8/rm/p1_search.txt` and `p2_djvu.txt`; quotes are VQ against the OCR (OCR-level, W).
+- Viṣṇu and Garuḍa Purāṇa (B109a–c): GRETIL `sa_viSNupurANa.txt`, `sa_garuDapurANa.txt`. Bṛhadāraṇyaka (B109d): GRETIL Kāṇva mūla `sources/pass2/brhadaranyaka.txt`.
+- Sweep tool: `pass8_work/xg.py` (B103 on). From B105 rerun on, in .txt files it strips only short one-line <...> tags, because a full tag strip ate text in OCR files with stray angle brackets. B105 and B106b were rerun with this fix; the only new hits were mantra text in <...>.
