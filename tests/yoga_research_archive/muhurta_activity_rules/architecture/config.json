@@ -9,11 +9,7 @@
   "apply_short_travel_panchaka_exception": true,
   "apply_dikshula_remedy_cancellations": true,
   "enable_profile_local_permissions": true,
-  "include_modern_and_documentary_profiles": false,
-  "include_adjacent_verse_tags": true,
-  "include_cross_source_definitions": true,
-  "include_cross_source_readings": true,
-  "include_synonym_gloss_decodings": true
+  "include_modern_and_documentary_profiles": false
  },
  "disabled_rule_ids": [],
  "tradition_selection": {
@@ -94,20 +90,12 @@
   "P7-C08": "ALL_UNRESOLVED",
   "P7-C09": "ALL_UNRESOLVED",
   "P7-C10": "ALL_UNRESOLVED",
-  "P7D-C01": "ALL_UNRESOLVED",
-  "P7D-C02": "ALL_UNRESOLVED",
-  "P7D-C03": "ALL_UNRESOLVED",
   "P7A-ALT-P5-EDGE-010": "ALL_UNRESOLVED",
   "P7A-ALT-CHHATHI-021": "ALL_UNRESOLVED",
   "P4C-DEFVAR-GARBHADHANA-002-P3C02": "ALL_UNRESOLVED",
-  "P4C-DEFVAR-GRAIN_STORAGE-002-P3C03": "ALL_UNRESOLVED",
-  "P4C-DEFVAR-GRIHA_PRAVESH_NEW-022": "ALL_UNRESOLVED",
-  "P4C-DEFVAR-GRIHA_PRAVESH_NEW-077": "ALL_UNRESOLVED",
-  "P4C-DEFVAR-HARVEST-001-P3C02": "ALL_UNRESOLVED",
   "P4C-DEFVAR-MUNDAN_CHUDAKARANA-003": "ALL_UNRESOLVED",
   "P4C-DEFVAR-MUNDAN_CHUDAKARANA-032": "ALL_UNRESOLVED",
   "P4C-DEFVAR-SIMANTONNAYANA-072": "ALL_UNRESOLVED",
-  "P4C-DEFVAR-SIMANTONNAYANA-086": "ALL_UNRESOLVED",
   "P4C-DEFVAR-SIMANTONNAYANA-124": "ALL_UNRESOLVED",
   "P4C-ALT-CHHATHI-022-SCOPE": "ALL_UNRESOLVED"
  },
@@ -174,7 +162,7 @@
  },
  "retired_flags": {
   "enable_modern_secondary_windows": "retired: modern windows are modern_factor_out_of_scope (owner decision relayed by J, 2026-11-12)",
-  "enable_inferred_durmuhurta_indices": "retired: durmuhurta computed only from text-tied records; none executable in pass7",
+  "enable_inferred_durmuhurta_indices": "retired: durmuhurta computed only from text-tied records; none executable in rev7",
   "use_engineering_half_open_endpoints": "retired: no default endpoints; endpoints NOT_STATED_IN_TEXTS are surfaced, never filled"
  }
 }

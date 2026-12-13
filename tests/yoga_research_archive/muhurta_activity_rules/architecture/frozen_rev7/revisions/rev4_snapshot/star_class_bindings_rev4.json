@@ -1,0 +1,55 @@
+{
+  "revision": "rev4",
+  "source_class": "jyotisha",
+  "text_type": "source_local_glossary",
+  "citation": "MC2.2–8 typed Sanskrit Wikisource",
+  "edition": "Sanskrit Wikisource typed witness; print edition/imprint U; source-local chapters/verses retained",
+  "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+  "quote_kind": "Interp.",
+  "groups": {
+    "dhruva": [
+      "Rohini",
+      "Uttara Phalguni",
+      "Uttara Ashadha",
+      "Uttara Bhadrapada"
+    ],
+    "chara": [
+      "Swati",
+      "Punarvasu",
+      "Shravana",
+      "Dhanishtha",
+      "Shatabhisha"
+    ],
+    "ugra": [
+      "Purva Phalguni",
+      "Purva Ashadha",
+      "Purva Bhadrapada",
+      "Bharani",
+      "Magha"
+    ],
+    "mishra": [
+      "Vishakha",
+      "Krittika"
+    ],
+    "kshipra": [
+      "Hasta",
+      "Ashvini",
+      "Pushya",
+      "Abhijit"
+    ],
+    "mridu": [
+      "Mrigashira",
+      "Revati",
+      "Chitra",
+      "Anuradha"
+    ],
+    "tikshna": [
+      "Mula",
+      "Jyeshtha",
+      "Ardra",
+      "Ashlesha"
+    ]
+  },
+  "scope": "MC only. Associated weekdays/planets not nakshatra members. Abhijit angular span remains undefined here. Cross-reference vedha/authority guards remain separate.",
+  "implementation_status": "Research glossary supplied; no architecture adapter edited/implemented."
+}

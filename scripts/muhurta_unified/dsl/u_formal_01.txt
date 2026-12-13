@@ -1,0 +1,174 @@
+# DSL: ID EFFECT EXPR  # note.  EFFECT: A=support list, F=prohibition, R=only/required, X=not formalized (reason)
+# sagai_vagdana
+SAGAI_VAGDANA-002 X no weekday list stated
+SAGAI_VAGDANA-001-P3C01 A n=UttaraAshadha,Swati,Shravana,@purva3,Anuradha,Dhanishtha,Krittika,@vivah_mc  # "or marriage-appropriate stars" resolved to MC 6 marriage list
+SAGAI_VAGDANA-011 X punya nakshatra: no classical definition (definitions.json excluded token)
+SAGAI_VAGDANA-013 X panchanga-shuddhi without list
+SAGAI_VAGDANA-014 X panchanga-shuddhi without list
+SAGAI_VAGDANA-015 X panchanga-shuddhi without list
+SAGAI_VAGDANA-018 X reading of udaya not settled
+SAGAI_VAGDANA-022 G GEN-VISHTI
+SAGAI_VAGDANA-023 G GEN-YOGA-NP
+SAGAI_VAGDANA-024 G GEN-YOGA-GARUDA
+SAGAI_VAGDANA-025 F ts=1|t=4,9,14|t=8  # masadya read as Shukla pratipada (Hindi tika, Muhurta Prakasha parallel)
+SAGAI_VAGDANA-028 X cross-reference, list not given
+SAGAI_VAGDANA-029 X cross-reference, list not given
+SAGAI_VAGDANA-030 A n=@vivah_mc  # cross-reference to marriage stars resolved to MC 6 list
+SAGAI_VAGDANA-035 A n=UttaraAshadha,@purva3,Shravana,Dhanishtha,Ashvini,Krittika,Anuradha,@vivah_mc
+SAGAI_VAGDANA-037 A m=@vivah_months  # cross-reference: month fit for marriage
+SAGAI_VAGDANA-038 X no clock time stated
+SAGAI_VAGDANA-042 F ts=1|t=4,9,14|t=8
+SAGAI_VAGDANA-049 X lagna class not stated
+SAGAI_VAGDANA-050 X panchanga-shuddhi without list
+SAGAI_VAGDANA-052 A n=@vivah_mc
+SAGAI_VAGDANA-054 A n=Dhanishtha,UttaraAshadha,Ardra,@purva3,UttaraBhadrapada,Anuradha,Ashvini,Swati
+# vivah
+VIVAH-015 X Abhijit span not stated
+VIVAH-016 A ay=U
+VIVAH-017 A p=S
+VIVAH-018 X no star list
+VIVAH-023 X modern arithmetic panchaka (modern profile)
+VIVAH-024 X modern arithmetic panchaka (modern profile)
+VIVAH-001-P3C01 A n=Mrigashira,Hasta,Mula,Anuradha,Magha,Rohini,Revati,@uttara3,Swati
+VIVAH-010-P3C01 X modern profile (Raman)
+VIVAH-027 X conditional on night marriage; month system discussion
+VIVAH-028 A m=*  # Vatsya: entire year
+VIVAH-031 A m=Magha,Phalguna,Vaishakha,Jyeshtha,Kartika,Margashirsha
+VIVAH-034 X Abhijit span not stated
+VIVAH-044 X godhuli endpoints not stated
+VIVAH-045 X modern profile (Raman)
+VIVAH-048 X month-system discriminator only
+VIVAH-049 F m=Chaitra  # Parashara (attributed)
+VIVAH-050 A m=Ashadha,Shravana,Bhadrapada,Ashvina  # some dvijas
+VIVAH-051 A p=S|tk=1,2,3,4,5  # first third of dark fortnight read as Krishna 1-5 by tithi count
+VIVAH-052 F t=4,9,14
+VIVAH-053 X sandhi width not stated
+VIVAH-054 X planet-day classes not enumerated; attributed variants
+VIVAH-055 A n=Mrigashira,Magha,Hasta,Anuradha,@uttara3,Swati,Mula,Revati,Rohini
+VIVAH-056 F n=Ardra,Punarvasu,Pushya,Ashlesha,Krittika,Bharani
+VIVAH-059a F k=Vishti
+VIVAH-059b A !k=Vishti
+VIVAH-066 X navamsha aspect rule not formalized (aspect not defined in corpus)
+VIVAH-070a F hari
+VIVAH-070b F ay=D
+VIVAH-070c F m=Chaitra
+VIVAH-070d F t=4,9,14
+VIVAH-070e F v=Sun,Mon,Tue,Sat
+VIVAH-072 F y=Vyatipata,Vaidhriti
+VIVAH-073 X reading uncertain
+VIVAH-075 X stars not named
+VIVAH-076 A l=Libra,Virgo,Gemini
+VIVAH-077 X reading obscure
+VIVAH-078 X regional/class custom
+VIVAH-084 X no list
+VIVAH-086 A n=Rohini,Mrigashira,Shravana,Dhanishtha,@uttara3
+VIVAH-091a A ay=U
+VIVAH-091b A p=S
+VIVAH-093a A ay=U
+VIVAH-093b A p=S
+VIVAH-095a A ay=U
+VIVAH-095b A p=S
+VIVAH-096 X no star list
+VIVAH-097a A ay=U  # Gobhila paribhasha for grhya rites
+VIVAH-097b A p=S
+VIVAH-097c A forenoon
+VIVAH-098 F r=Shishira
+VIVAH-102 F m=Magha,Chaitra
+VIVAH-104 X month equivalents not stated
+VIVAH-111 X optional star choice
+VIVAH-114 A m=Magha,Phalguna,Vaishakha,Jyeshtha,Kartika,Margashirsha
+VIVAH-115 F hari
+VIVAH-117 X Jupiter/Venus setting: orb not stated in corpus
+VIVAH-119 X infancy/old-age day counts depend on heliacal rising not defined
+VIVAH-121 X eldest-child condition
+VIVAH-122 X eclipse day-count anchors not defined
+VIVAH-125 F y=Vyatipata,Vaidhriti|yfrac=Parigha:1/2
+VIVAH-126 A n=Revati,@uttara3,Anuradha,Swati,Mrigashira,Hasta,Magha,Mula,Rohini
+VIVAH-127 F n=Pushya
+VIVAH-135 F nq=Ashlesha:4,Jyeshtha:4,Revati:4,Magha:1,Mula:1,Ashvini:1  # nakshatra-gandanta part only; tithi/lagna junction side not stated
+VIVAH-140 X eclipse star for three seasons: eclipse history not modelled
+VIVAH-145 X Abhijit/godhuli spans not stated
+VIVAH-149 G GEN-KARANA6
+VIVAH-150 G GEN-VISHTI
+VIVAH-151 G GEN-YOGA-NP
+VIVAH-153 X Jupiter/Venus setting: orb not stated in corpus
+VIVAH-157 F hari
+VIVAH-160 F ama  # candrakshaya: only amavasya is certain; waning limit not defined
+VIVAH-161 X sandhya span not stated
+VIVAH-163 X reading unresolved
+VIVAH-164 X viddha (pierced) star not defined
+VIVAH-165 F hari
+VIVAH-166 F m=Pausha,Chaitra|v=Tue|t=4,9,14|k=Vishti
+VIVAH-167 X Jupiter/Venus setting: orb not stated in corpus
+VIVAH-168 F y=Vyatipata  # star joined by Sun/Saturn/Mars part not formalized
+VIVAH-169 A n=Mrigashira,Magha,Swati,Hasta,Rohini,@uttara3,Mula,Anuradha,Revati
+VIVAH-170 X manusha sign class not enumerated
+VIVAH-174 A l=@dual
+VIVAH-175 F yghat=Vishkambha:3,Shula:5,Ganda:6,Atiganda:6,Vyaghata:9,Vajra:9|y=Parigha,Vyatipata,Vaidhriti
+VIVAH-177 G GEN-YOGA-GARUDA
+VIVAH-178 X narrative attestation, not a rule
+VIVAH-179 X narrative attestation, not a rule
+VIVAH-180 X narrative attestation, not a rule
+VIVAH-181 X narrative attestation, not a rule
+VIVAH-182 X narrative attestation, not a rule
+VIVAH-183 X narrative attestation, not a rule
+VIVAH-184 X narrative attestation, not a rule
+# simantonnayana
+SIMANTONNAYANA-008 X modern profile (Raman)
+SIMANTONNAYANA-009 X modern profile (Raman)
+SIMANTONNAYANA-012 X note: combustion no fault for month-prescribed rite
+SIMANTONNAYANA-015 A n=@male_star  # masculine star resolved by Dharmasindhu pumsavana list (cross-source)
+SIMANTONNAYANA-032 X modern encyclopedia; list not supplied
+SIMANTONNAYANA-039 X root/commentary readings conflict
+SIMANTONNAYANA-040 X root/commentary readings conflict
+SIMANTONNAYANA-041 F n=@tikshna,@mishra,@ugra
+SIMANTONNAYANA-011-P4C02 A tk=1,2,3,4,5,6,7,8,9,10  # some sources: Krishna through tenth
+SIMANTONNAYANA-011-P4C06 X pada scope requires collation
+SIMANTONNAYANA-048a A ts=5,6,7,8,9,10,11,12,13,14,15|tk=1,2,3,4,5
+SIMANTONNAYANA-048b F t=4,9,14|pur
+SIMANTONNAYANA-049 A n=Pushya,Shravana,Hasta,Punarvasu,Mrigashira,Mula,Anuradha,Ashvini  # Abhijit omitted: span not stated
+SIMANTONNAYANA-053 X modern profile (Raman)
+SIMANTONNAYANA-054 X modern profile (Raman)
+SIMANTONNAYANA-060 A p=S|parva
+SIMANTONNAYANA-062a R pm=4 @first
+SIMANTONNAYANA-062b A p=S
+SIMANTONNAYANA-063a R pm=4 @first
+SIMANTONNAYANA-063b A p=S
+SIMANTONNAYANA-064a R pm=4 @first
+SIMANTONNAYANA-064b A p=S
+SIMANTONNAYANA-065a R pm=4,6,8
+SIMANTONNAYANA-065b A p=S
+SIMANTONNAYANA-066 A n=Hasta,@uttara3
+SIMANTONNAYANA-067a R pm=8
+SIMANTONNAYANA-067b A p=S
+SIMANTONNAYANA-068 A forenoon
+SIMANTONNAYANA-069 R pm=4,6,8
+SIMANTONNAYANA-074 F n=@tikshna,@mishra
+SIMANTONNAYANA-075 A nav=@male_sign
+SIMANTONNAYANA-078 G GEN-VISHTI
+SIMANTONNAYANA-079 G GEN-KARANA6
+SIMANTONNAYANA-080 G GEN-YOGA-NP
+SIMANTONNAYANA-081 G GEN-YOGA-GARUDA
+SIMANTONNAYANA-083 A n=Ardra,Punarvasu,Pushya,PurvaBhadrapada,UttaraBhadrapada,Mrigashira,Revati,Shravana,Hasta,Mula,PurvaAshadha,UttaraAshadha  # Ardra-triad / Mula-triad read as the star and next two
+SIMANTONNAYANA-085 F t=4,9,14
+SIMANTONNAYANA-086 F l=@movable
+SIMANTONNAYANA-092 X month number missing in e-text
+SIMANTONNAYANA-104 X ritual instruction (silence until stars appear)
+SIMANTONNAYANA-108 R pm=3,4,5,6,7,8,9,10
+SIMANTONNAYANA-116a A p=S|tk=1,2,3,4,5,6,7,8,9,10,11,12
+SIMANTONNAYANA-116b F tk=13,14,15  # last three days of the dark fortnight
+SIMANTONNAYANA-117 F t=4,9,14|ama  # pakshachhidra not defined here
+SIMANTONNAYANA-118 X attributed alternative with undefined Moon condition
+SIMANTONNAYANA-121 A day  # Brahmins/Kshatriyas by day; varna not an input
+SIMANTONNAYANA-122a A v=Sun,Tue,Thu,Mon,Fri
+SIMANTONNAYANA-122b F v=Sat,Wed
+SIMANTONNAYANA-126 A n=@male_star
+SIMANTONNAYANA-127 X lagna class not stated
+SIMANTONNAYANA-128 X first fortnight not defined
+SIMANTONNAYANA-129 A v=Sun,Thu,Tue  # commentary extension
+SIMANTONNAYANA-132 A n=Rohini,Pushya,Hasta,Punarvasu,@uttara3,Shravana,Revati,Mrigashira
+SIMANTONNAYANA-136 F t=4,9,14|pur|k=Vishti  # Guru: twenty tithis excluding rikta, vishti, 15th (conflict P7-C06 kept: purnima prohibition is contested)
+SIMANTONNAYANA-137 F k=Vishti
+SIMANTONNAYANA-141 A n=@male_star
+SIMANTONNAYANA-145 A n=@male_star
+SIMANTONNAYANA-146 A l=@male_sign|nav=@male_sign

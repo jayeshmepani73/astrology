@@ -1,0 +1,84 @@
+{
+  "activities": 59,
+  "activity_records": 1228,
+  "rev3_baseline_records": 1173,
+  "existing_ids_retained": 1173,
+  "new_evidence_records": 45,
+  "new_split_children": 10,
+  "new_records": 55,
+  "changed_existing_records": 223,
+  "record_change_events_rev4": 278,
+  "source_bundle_parents_total": 126,
+  "precedence_exception_edges": 25,
+  "source_activity_cells": 87,
+  "scan_supported_source_activity_cells": 56,
+  "full_activity_certificates": 0,
+  "blocker_summary": {
+    "research_items": 599,
+    "implementation_items": 11,
+    "total_items": 610,
+    "by_activity_research_only": {
+      "sagai_vagdana": {
+        "not found": 42,
+        "partial": 7,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "simantonnayana": {
+        "partial": 62,
+        "not found": 32,
+        "unstated in the sources": 7,
+        "resolved": 2
+      },
+      "chhathi_shashthi_puja": {
+        "partial": 16,
+        "not found": 39,
+        "unstated in the sources": 9,
+        "resolved": 0
+      },
+      "griha_pravesh_new": {
+        "partial": 48,
+        "not found": 31,
+        "unstated in the sources": 19,
+        "resolved": 1
+      },
+      "griha_pravesh_old": {
+        "not found": 43,
+        "partial": 8,
+        "unstated in the sources": 2,
+        "resolved": 0
+      },
+      "griha_pravesh_after_travel": {
+        "not found": 44,
+        "partial": 6,
+        "resolved": 0,
+        "unstated in the sources": 0
+      },
+      "vivah": {
+        "partial": 45,
+        "not found": 30,
+        "unstated in the sources": 21,
+        "resolved": 2
+      },
+      "travel": {
+        "partial": 34,
+        "not found": 39,
+        "unstated in the sources": 8,
+        "resolved": 0
+      }
+    },
+    "research_status_counts": {
+      "not found": 300,
+      "partial": 226,
+      "unstated in the sources": 68,
+      "resolved": 5
+    },
+    "implementation_status_counts": {
+      "partial": 11
+    }
+  },
+  "validation_ok": true,
+  "validation_errors": [],
+  "architecture_blocker_files_unchanged": true,
+  "scope": "Research schema/link integrity; not a production classifier or proof of philological completeness."
+}

@@ -1,0 +1,109 @@
+# new_clothes
+NEW_CLOTHES-001a A n=Revati,@dhruva,Ashvini,Hasta,Pushya,Punarvasu  # compact panchaka/vasava expansion U (not imported)
+NEW_CLOTHES-001b F t=4,9,14|v=Sat,Mon,Tue
+NEW_CLOTHES-003 A n=Dhanishtha
+# jewellery_wearing
+JEWELLERY_WEARING-002 A n=Revati
+JEWELLERY_WEARING-003 A n=Hasta
+# jewellery_manufacture
+JEWELLERY_MANUFACTURE-001 A n=@chara,@kshipra,@dhruva  # tri-pushkara and gem/pearl subtypes not formalized
+# cattle_trade
+CATTLE_TRADE-001 A n=@kshipra,Revati,Krittika,Jyeshtha,Mrigashira,Punarvasu,Shatabhisha,Dhanishtha
+CATTLE_TRADE-002 F t=4,9,14
+CATTLE_TRADE-004 A n=PurvaBhadrapada @rite=sell
+CATTLE_TRADE-005 A n=Vishakha,Revati,Pushya,Dhanishtha,Shatabhisha,Ashvini,Hasta,Punarvasu,Jyeshtha
+CATTLE_TRADE-006 F n=Chitra,Shravana,Rohini,@uttara3 @rite=buy
+CATTLE_TRADE-007 F ama|t=8,14 @rite=buy
+# debt_repayment
+DEBT_REPAYMENT-001 X logical grouping requires punctuation collation
+DEBT_REPAYMENT-003 A v=Tue
+DEBT_REPAYMENT-002-P3C02 X Gulika conjunct (modern factor not text-tied here)
+DEBT_REPAYMENT-005 X Moon-in-lagna conjunct not formalized
+DEBT_REPAYMENT-006 X pradosha span not stated
+# shaving
+SHAVING-001a F y=Vyatipata|t=11,12|t=4,9,14|parva|night
+SHAVING-003 A n=Dhanishtha,Shatabhisha,Revati
+# medicine_preparation
+MEDICINE_PREPARATION-004 X modern profile (Raman)
+MEDICINE_PREPARATION-005 X modern profile (Raman)
+MEDICINE_PREPARATION-002-C01 X modern profile (Raman)
+MEDICINE_PREPARATION-002-C02 X modern profile (Raman)
+MEDICINE_PREPARATION-001-P3C01 A t=6,8,4,14,9
+MEDICINE_PREPARATION-001-P3C02 F t=2,12
+MEDICINE_PREPARATION-001-P3C03 A t=1,6,11
+MEDICINE_PREPARATION-001-P3C04a A l=@movable,@dual
+MEDICINE_PREPARATION-001-P3C04b F l=@fixed
+MEDICINE_PREPARATION-001-P3C06 A k=Shakuni,Chatushpada,Naga,Kimstughna
+MEDICINE_PREPARATION-001-P3C07 X nitya yoga class undefined
+MEDICINE_PREPARATION-001-P3C08 F k=Vishti
+MEDICINE_PREPARATION-007 A n=Krittika
+# bath_after_illness
+BATH_AFTER_ILLNESS-001-P3C01 F n=@dhruva,Ashlesha,Punarvasu,Swati,Magha,Revati
+BATH_AFTER_ILLNESS-001-P3C02 F v=Mon,Fri
+BATH_AFTER_ILLNESS-001-P3C03 X translation conflict
+# bride_entry
+BRIDE_ENTRY-001-P3C01 R cond:within 16 days of the wedding: even days or the 5th/7th/9th day
+BRIDE_ENTRY-001-P3C02 R cond:after that, up to the 5th year: odd year/month/day
+BRIDE_ENTRY-002-P3C01 A n=@dhruva,@kshipra,@mridu,Shravana,Dhanishtha,Mula,Magha,Swati
+BRIDE_ENTRY-002-P3C03 F v=Tue,Sun
+BRIDE_ENTRY-003 R cond:before the 16th day: even days or 5th/7th/9th
+BRIDE_ENTRY-005 F v=Tue,Sun
+BRIDE_ENTRY-006 X evening junction span not stated
+BRIDE_ENTRY-007 A n=Rohini,Mula
+BRIDE_ENTRY-008 A n=Revati,Rohini
+BRIDE_ENTRY-009 X evening junction span not stated
+BRIDE_ENTRY-010 A n=Rohini,Mula
+BRIDE_ENTRY-011 X sunset arrival (instant, not a span)
+BRIDE_ENTRY-012 R cond:6th, 8th, 10th or 7th day from the wedding day
+# dviragamana
+DVIRAGAMANA-001-P3C01 R cond:odd year from the wedding
+DVIRAGAMANA-001-P3C02 A sun=Aquarius,Scorpio,Aries
+DVIRAGAMANA-001-P3C04 X benefic weekday class not defined
+DVIRAGAMANA-001-P3C06 A n=@kshipra,@dhruva,@chara,Mrigashira,@mridu
+DVIRAGAMANA-003 R cond:odd year from the wedding
+DVIRAGAMANA-004 A sun=Aquarius,Aries,Scorpio
+# royal_coronation
+ROYAL_CORONATION-001-P3C02 X planet visibility: orb not stated in corpus
+ROYAL_CORONATION-001-P3C07 F night
+ROYAL_CORONATION-001-P3C08 F adhika
+ROYAL_CORONATION-002-P3C01 A n=Jyeshtha,Shravana,@kshipra,@mridu,@dhruva
+ROYAL_CORONATION-002-P3C02 X shirshodaya class not defined in corpus definitions
+ROYAL_CORONATION-005 A n=UttaraBhadrapada
+# vedarambha
+VEDARAMBHA-001 X Veda-specific cryptogram lists unresolved
+# upakarma
+UPAKARMA-001 X source index
+UPAKARMA-002 R m=Shravana&pur @rite=yajur  # full Moon following Ashadha new Moon (amanta Shravana purnima)
+UPAKARMA-003 A sun=Cancer @rite=yajur
+UPAKARMA-004 R n=Shravana @rite=rig
+UPAKARMA-005 R m=Shravana&ts=5 @rite=sama
+UPAKARMA-006 R n=Hasta @rite=sama
+UPAKARMA-007 X eclipse not modelled
+UPAKARMA-009 A pur&m=Shravana,Bhadrapada @rite=yajur
+UPAKARMA-010 F adhika
+UPAKARMA-011 X eclipse not modelled
+UPAKARMA-013 X Veda-lord combustion: orb not stated in corpus
+UPAKARMA-019 A pur&m=Shravana @rite=yajur
+UPAKARMA-020 F pur&m=Shravana&n=Mula,PurvaAshadha,UttaraAshadha @rite=yajur
+UPAKARMA-021 X day-span conjunction not formalized
+UPAKARMA-022 F n=PurvaAshadha,Revati
+UPAKARMA-027 A pur&n=UttaraAshadha,Shravana,Dhanishtha @rite=yajur
+UPAKARMA-028 A pur&n=Shatabhisha,PurvaBhadrapada,UttaraBhadrapada @rite=yajur
+UPAKARMA-029 X permission despite eclipse (eclipse not modelled)
+UPAKARMA-030 X combustion not computed
+UPAKARMA-031 X combustion not computed
+UPAKARMA-033 X eclipse not modelled
+UPAKARMA-035 X eclipse not modelled
+UPAKARMA-036a A n=Shravana&pur&m=Shravana
+UPAKARMA-036b A ts=5&n=Hasta&m=Shravana
+# boat_building
+BOAT_BUILDING-001-P3C01 X exclusion expression unparsed
+BOAT_BUILDING-001-P3C03 X good lagna class not stated
+BOAT_BUILDING-003 A n=Shatabhisha
+BOAT_BUILDING-004 X good lagna class not stated
+# coin_minting
+COIN_MINTING-002 F v=Sat,Mon
+COIN_MINTING-001-P3C01 A n=@dhruva,@mridu,@chara,@kshipra
+COIN_MINTING-001-P3C02 X cryptogram unresolved
+COIN_MINTING-001-P3C03 A t=3,8,13  # jaya; fulla not a defined class
+COIN_MINTING-001-P3C04 X Jupiter/Venus setting: orb not stated in corpus

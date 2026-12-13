@@ -2,7 +2,7 @@
 
 Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### STARTING_MEDICINE-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Laghu,mridu,chara,Mula; dual lagna; benefic weekdays and Sunday;12/7/8 clear; not birth star.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “भैषज्यं सल्लघुमृदुचरे मूलभे द्व्यङ्गलग्ने”
 
-- supersedes: STARTING_MEDICINE-001@pass2
+- supersedes: STARTING_MEDICINE-001@rev2
 
 - split_children: ['STARTING_MEDICINE-001-P3C01', 'STARTING_MEDICINE-001-P3C02', 'STARTING_MEDICINE-001-P3C03', 'STARTING_MEDICINE-001-P3C04', 'STARTING_MEDICINE-001-P3C05']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Candeshvara: Mula,Anuradha,Mrigashira,Pushya,Punarvasu,Revati,Ashvini,Shravana,Jyeshtha,Hasta,Chitra,Swati. Thu/Fri/Mon.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
-- supersedes: STARTING_MEDICINE-002@pass2
+- supersedes: STARTING_MEDICINE-002@rev2
 
 - split_children: ['STARTING_MEDICINE-002-P3C01', 'STARTING_MEDICINE-002-P3C02']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] General treatment: Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,three Uttaras,Hasta,Chitra,Swati,Anuradha,Shravana,Dhanishtha,Shatabhisha,Revati. Separate disease-specific prescriptions follow.
 
@@ -71,11 +71,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "TO TAKE TREATMENT" (Chapter XXXI)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: STARTING_MEDICINE-003@pass2
+- supersedes: STARTING_MEDICINE-003@rev2
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.160 (sources/kalaprakashika.pdf pdf 190, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.160 (sources/kalaprakashika.pdf pdf 190, page image)
 
 
 ### STARTING_MEDICINE-001-P3C01
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Laghu/mridu/chara/Mula.
 
@@ -100,7 +100,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -115,7 +115,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Dual lagna.
 
@@ -131,7 +131,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -146,7 +146,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefic weekdays and Sunday.
 
@@ -162,7 +162,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -177,7 +177,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Houses 12/7/8 clear.
 
@@ -193,7 +193,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -208,7 +208,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Not birth star.
 
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "भैषज्यं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: STARTING_MEDICINE-001
 
@@ -239,7 +239,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Candeshvara: Mula/Anuradha/Mrigashira/Pushya/Punarvasu/Revati/Ashvini/Shravana/Jyeshtha/Hasta/Chitra/Swati.
 
@@ -255,7 +255,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "भैषज्यभक्षणम्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: STARTING_MEDICINE-002
 
@@ -263,7 +263,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
 
 
 ### STARTING_MEDICINE-002-P3C02
@@ -272,7 +272,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Candeshvara: Thu/Fri/Mon.
 
@@ -288,7 +288,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "भैषज्यभक्षणम्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: STARTING_MEDICINE-002
 
@@ -296,7 +296,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Bheshaja, Candeshvara
 
 
 ### STARTING_MEDICINE-004
@@ -305,7 +305,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Vishakha supports taking medicine in this historical prescription; never delay care.
 
@@ -319,7 +319,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -332,7 +332,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude birth star in historical medicine preparation/taking section.
 
@@ -359,7 +359,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Dual sign prescribed.
 
@@ -386,7 +386,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Wed/Mon/Fri/Thu/Sun.
 
@@ -413,7 +413,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Houses7/8/12 clear.
 
@@ -440,7 +440,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Dhanishtha/Shatabhisha/Revati support bheshaja/aushadha work in these lists; taking vs preparing is not specified, so activity support is contextual only.
 
@@ -452,7 +452,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: contextual_activity_only
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf82.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### UPAVESHANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Fifth month; worship Earth/Varaha; Mars favourable,non-rikta. Dhruva,Mrigashira,Jyeshtha,Anuradha,laghu.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: UPAVESHANA-001@pass2
+- supersedes: UPAVESHANA-001@rev2
 
 - split_children: ['UPAVESHANA-001-P3C01', 'UPAVESHANA-001-P3C02', 'UPAVESHANA-001-P3C03', 'UPAVESHANA-001-P3C04', 'UPAVESHANA-001-P3C05']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fifth month.
 
@@ -48,7 +48,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPAVESHANA-001
 
@@ -56,7 +56,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C02
@@ -65,7 +65,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Worship Earth/Varaha before seating child.
 
@@ -81,7 +81,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPAVESHANA-001
 
@@ -89,7 +89,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C03
@@ -98,7 +98,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mars favourable.
 
@@ -114,7 +114,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPAVESHANA-001
 
@@ -122,7 +122,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C04
@@ -131,7 +131,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Non-rikta.
 
@@ -147,7 +147,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPAVESHANA-001
 
@@ -155,7 +155,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-001-P3C05
@@ -164,7 +164,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Dhruva/Mrigashira/Jyeshtha/Anuradha/laghu.
 
@@ -180,7 +180,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "उपवेशयेत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPAVESHANA-001
 
@@ -188,7 +188,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.21 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPAVESHANA-002
@@ -197,7 +197,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fifth month for ground-seating/waist-thread rite.
 
@@ -222,7 +222,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mars pure for seating rite.
 
@@ -247,7 +247,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Worship Varaha and Earth before seating child.
 

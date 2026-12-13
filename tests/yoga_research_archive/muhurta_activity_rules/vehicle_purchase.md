@@ -2,7 +2,7 @@
 
 Modern cars/bikes: use explicit modern compilation; classical animal mounting is an analogy only.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VEHICLE_PURCHASE-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Movable Punarvasu,Swati,Shravana,Dhanishtha,Shatabhisha best; sweet/small stars also first drive.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “Chara and Dwiswabhava Lagna are good for driving and buying a new vehicle.”
 
-- supersedes: VEHICLE_PURCHASE-001@pass2
+- supersedes: VEHICLE_PURCHASE-001@rev2
 
 - split_children: ['VEHICLE_PURCHASE-001-P3C01', 'VEHICLE_PURCHASE-001-P3C02']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Movable Aries/Cancer/Libra/Capricorn; dual Gemini/Virgo/Sagittarius/Pisces. Fortify auspicious lagna.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
 
-- supersedes: VEHICLE_PURCHASE-002@pass2
+- supersedes: VEHICLE_PURCHASE-002@rev2
 
 - split_children: ['VEHICLE_PURCHASE-002-P3C01', 'VEHICLE_PURCHASE-002-P3C02']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Avoid Rahu-kala overlap; reject windows shorter5min; windows starting after21:00 omitted by display policy, not a classical prohibition.
 
@@ -65,7 +65,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.drikpanchang.com/shubh-dates/vehicle-buying-auspicious-dates-with-muhurat.html?year=2026
 
-- supersedes: VEHICLE_PURCHASE-003@pass2
+- supersedes: VEHICLE_PURCHASE-003@rev2
 
 - split_children: ['VEHICLE_PURCHASE-003-P3C01', 'VEHICLE_PURCHASE-003-P3C02', 'VEHICLE_PURCHASE-003-P3C03']
 
@@ -76,7 +76,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Page explicitly rejects Pitru Paksha; no complete timeless date-rule inferred from generated calendar.
 
@@ -92,9 +92,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Drik 2026 vehicle calendar"); quote is a clause from that section (modern website)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: VEHICLE_PURCHASE-004@pass2
+- supersedes: VEHICLE_PURCHASE-004@rev2
 
 
 ### VEHICLE_PURCHASE-001-P3C01
@@ -103,7 +103,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Movable Punarvasu/Swati/Shravana/Dhanishtha/Shatabhisha best in Drik vehicle note.
 
@@ -119,7 +119,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "buying a new vehicle" (modern website)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: VEHICLE_PURCHASE-001
 
@@ -134,7 +134,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sweet/small stars are also specified for first drive; do not silently equate first use and purchase.
 
@@ -150,7 +150,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "buying a new vehicle" (modern website)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: VEHICLE_PURCHASE-001
 
@@ -165,7 +165,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Drik recommends movable or dual signs; one union whitelist.
 
@@ -177,9 +177,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
@@ -196,7 +196,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fortify auspicious lagna; precise fortification not invented.
 
@@ -208,9 +208,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
@@ -227,7 +227,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Drik rejects Rahu-kala overlap for vehicle windows.
 
@@ -250,7 +250,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Under-five-minute windows excluded by display policy, not classical ban.
 
@@ -262,9 +262,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
@@ -281,7 +281,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Windows starting after 21:00 omitted by display policy, not classical ban.
 
@@ -293,9 +293,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang vehicle-purchase notes have no local copy in sources/
 
@@ -312,7 +312,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Bharadvaja: mounting a (newly obtained) chariot — waxing fortnight, puṇya nakshatra. Chariot, not modern vehicle; transfer is Interp.
 

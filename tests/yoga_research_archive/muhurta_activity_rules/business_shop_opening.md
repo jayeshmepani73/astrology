@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BUSINESS_SHOP_OPENING-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mitra(Anuradha),dhruva,kshipra; avoid rikta,Tue,Aquarius lagna. Moon/Venus lagna; malefics not8/12; benefics2/11/10.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “विपणिर्मित्रध्रुवक्षिग्रभैः”
 
-- supersedes: BUSINESS_SHOP_OPENING-001@pass2
+- supersedes: BUSINESS_SHOP_OPENING-001@rev2
 
 - split_children: ['BUSINESS_SHOP_OPENING-001-P3C01', 'BUSINESS_SHOP_OPENING-001-P3C02', 'BUSINESS_SHOP_OPENING-001-P3C03', 'BUSINESS_SHOP_OPENING-001-P3C04', 'BUSINESS_SHOP_OPENING-001-P3C05', 'BUSINESS_SHOP_OPENING-001-P3C06', 'BUSINESS_SHOP_OPENING-001-P3C07']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Buying stock for business is separate: Thu,tenth tithi,Pushya; reject Tue; Mercury/second lord/second house strong; avoid Mercury-Mars affliction. Do not silently apply to opening.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: BUSINESS_SHOP_OPENING-002@pass1
+- supersedes: BUSINESS_SHOP_OPENING-002@rev1
 
 - split_children: ['BUSINESS_SHOP_OPENING-002-C01', 'BUSINESS_SHOP_OPENING-002-C02', 'BUSINESS_SHOP_OPENING-002-C03', 'BUSINESS_SHOP_OPENING-002-C04', 'BUSINESS_SHOP_OPENING-002-C05', 'BUSINESS_SHOP_OPENING-002-C06', 'BUSINESS_SHOP_OPENING-002-C07', 'BUSINESS_SHOP_OPENING-002-C08']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness prefersThursday.
 
@@ -71,15 +71,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names buying for business (trade stock)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C02
@@ -88,7 +88,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness prefers10.
 
@@ -104,15 +104,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names buying for business (trade stock)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C03
@@ -121,7 +121,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness prefersPushya.
 
@@ -137,15 +137,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names buying for business (trade stock)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C04
@@ -154,7 +154,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness rejectsTuesday.
 
@@ -170,15 +170,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names buying for business (trade stock)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C05
@@ -187,7 +187,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness strengthensMercury.
 
@@ -203,15 +203,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying for Business" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C06
@@ -220,7 +220,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness strengthenssecondlord.
 
@@ -236,15 +236,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying for Business" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C07
@@ -253,7 +253,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness strengthenssecondhouse.
 
@@ -269,15 +269,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying for Business" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-002-C08
@@ -286,7 +286,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman buyingstockforbusiness avoidsMercuryafflictedbyMars.
 
@@ -302,15 +302,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names buying for trade
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BUSINESS_SHOP_OPENING-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent BUSINESS_SHOP_OPENING-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.112 (sources/raman.pdf pdf 105, page image)
 
-- pass7c_note: the heading is buying stock for trade, not opening a shop
+- rev7c_note: the heading is buying stock for trade, not opening a shop
 
 
 ### BUSINESS_SHOP_OPENING-001-P3C01
@@ -319,7 +319,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Anuradha/dhruva/kshipra.
 
@@ -335,7 +335,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -350,7 +350,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid rikta.
 
@@ -366,7 +366,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -381,7 +381,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Tuesday.
 
@@ -397,7 +397,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -412,7 +412,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Aquarius rising.
 
@@ -428,7 +428,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -443,7 +443,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Moon/Venus in lagna.
 
@@ -459,7 +459,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -474,7 +474,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics not in 8/12.
 
@@ -490,7 +490,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -505,7 +505,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics in 2/11/10.
 
@@ -521,7 +521,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "विपणिः" (shop/market)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: BUSINESS_SHOP_OPENING-001
 
@@ -536,7 +536,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Commerce stage, not explicitly shop inauguration: Anuradha/Uttara/Pushya/Revati/Rohini/Mrigashira/Hasta/Chitra/Ashvini. Uttara expansion U in this short verse.
 

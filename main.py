@@ -118,6 +118,9 @@ from astrology.nadi import (
     check_directional_transit,
     check_navamsa_tulya_rasi_transit,
 )
+from astrology.panchanga.muhurta.activity_rules.unified.activity_report import (
+    build_muhurta_activities,
+)
 from astrology.panchanga.panchanga import get_panchanga
 from astrology.panchanga.parity_outputs import generate_panchanga_parity_outputs
 from astrology.planetary_status import build_chart_planetary_states, get_planet_status
@@ -2589,6 +2592,18 @@ def main():
 
     # 13. System Reports
     export_generic_data("Panchanga_Muhurta/Muhurta_Report", muhurta)
+    # Every activity: doable now or not, the next good windows and the reasons.
+    # The birth chart is read only for activities whose rules need it.
+    from config import PANCHANGA_CALENDAR_TYPE
+
+    export_generic_data(
+        "Panchanga_Muhurta/Muhurta_Activities",
+        build_muhurta_activities(
+            current_mundane,
+            BIRTH,
+            masa_system=PANCHANGA_CALENDAR_TYPE.lower(),
+        ),
+    )
     export_generic_data("Panchanga_Muhurta/Vastu_Ayadi_Report", vastu)
     export_generic_data("Dynamic_Anchors/Prashna_Horary_Report", prashna)
     export_generic_data("Dynamic_Anchors/Samhita_Mundane_Report", world_status)

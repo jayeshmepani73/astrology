@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### TREE_PLANTING-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Vishakha,Mula,mridu,dhruva,Shatabhisha,kshipra.
 
@@ -27,11 +27,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लतापादपा … रोपः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TREE_PLANTING-001@pass2
+- supersedes: TREE_PLANTING-001@rev2
 
-- pass7c_quote_locator: MC 2.13 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.13 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### TREE_PLANTING-002
@@ -40,7 +40,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Candeshvara: Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,three Uttaras,Ashvini,Shatabhisha. Differs from MC generic mridu/dhruva expansion.
 
@@ -56,11 +56,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "वृक्षादिरोपणम्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TREE_PLANTING-002@pass2
+- supersedes: TREE_PLANTING-002@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004628_body.txt), Vrksaropana, Candeshvara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004628_body.txt), Vrksaropana, Candeshvara
 
 
 ### TREE_PLANTING-003
@@ -69,7 +69,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mula supports forest/garden creation; broader than one particular tree species.
 
@@ -83,7 +83,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -94,7 +94,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Hasta/Chitra/Uttaras/Mula/Anuradha/Revati/Ashvini/Vishakha/Rohini/Pushya/Mrigashira for garden planting.
 

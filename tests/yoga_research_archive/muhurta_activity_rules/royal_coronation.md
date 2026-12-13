@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### ROYAL_CORONATION-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Uttarayana; Jupiter/Moon/Venus risen/strong;Mars/Sun/lagna,dasha,natal lords strong; noChaitra/rikta/Tue/night/adhika.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ROYAL_CORONATION-001@pass2
+- supersedes: ROYAL_CORONATION-001@rev2
 
 - split_children: ['ROYAL_CORONATION-001-P3C01', 'ROYAL_CORONATION-001-P3C02', 'ROYAL_CORONATION-001-P3C03', 'ROYAL_CORONATION-001-P3C04', 'ROYAL_CORONATION-001-P3C05', 'ROYAL_CORONATION-001-P3C06', 'ROYAL_CORONATION-001-P3C07', 'ROYAL_CORONATION-001-P3C08']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Jyeshtha,Shravana,kshipra,mridu,dhruva;shirsodaya or natal-upachaya rising;malefics3/6/11,benefics kendra/trikona/11/2/3.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ROYAL_CORONATION-002@pass2
+- supersedes: ROYAL_CORONATION-002@rev2
 
 - split_children: ['ROYAL_CORONATION-002-P3C01', 'ROYAL_CORONATION-002-P3C02', 'ROYAL_CORONATION-002-P3C03', 'ROYAL_CORONATION-002-P3C04']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
@@ -65,15 +65,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “शुभं”
 
-- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+- Context quote (rev7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/rev2/vasishtha2.pdf pdf 42, page image)
 
 
 ### ROYAL_CORONATION-004
@@ -82,7 +82,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
@@ -98,9 +98,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### ROYAL_CORONATION-001-P3C01
@@ -109,7 +109,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Uttarayana.
 
@@ -125,7 +125,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -133,7 +133,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C02
@@ -142,7 +142,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jupiter/Moon/Venus risen/strong.
 
@@ -158,7 +158,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -166,7 +166,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C03
@@ -175,7 +175,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mars/Sun/lagna, dasha and natal lords strong; strength-family predicate retains full subject set.
 
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -199,7 +199,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C04
@@ -208,7 +208,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] No Chaitra.
 
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -232,7 +232,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C05
@@ -241,7 +241,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] No rikta.
 
@@ -257,7 +257,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -265,7 +265,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C06
@@ -274,7 +274,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] No Tuesday.
 
@@ -290,7 +290,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -298,7 +298,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C07
@@ -307,7 +307,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] No night; time-of-day, not planetary hora.
 
@@ -323,7 +323,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -331,7 +331,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-001-P3C08
@@ -340,7 +340,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] No adhika month.
 
@@ -356,7 +356,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "राजाभिषेकः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-001
 
@@ -364,7 +364,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.1 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C01
@@ -373,7 +373,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jyeshtha/Shravana/kshipra/mridu/dhruva.
 
@@ -389,7 +389,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-002
 
@@ -397,7 +397,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C02
@@ -406,7 +406,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shirsodaya or natal-upachaya lagna (alternatives retained).
 
@@ -422,7 +422,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-002
 
@@ -430,7 +430,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C03
@@ -439,7 +439,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics 3/6/11.
 
@@ -455,7 +455,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-002
 
@@ -463,7 +463,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-002-P3C04
@@ -472,7 +472,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics kendra/trikona/11/2/3.
 
@@ -488,7 +488,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: MC section heading names the activity: "राजाभिषेकप्रकरणम् १०"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ROYAL_CORONATION-002
 
@@ -496,7 +496,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 10.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ROYAL_CORONATION-005
@@ -505,7 +505,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttara Bhadrapada supports abhisheka in the house/deity/royal-action list; coronation subtype interpretation is flagged.
 
@@ -519,7 +519,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: contextual_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf16.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -530,7 +530,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 

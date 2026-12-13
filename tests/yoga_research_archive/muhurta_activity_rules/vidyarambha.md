@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VIDYARAMBHA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Fifth year, Sun north; worship Ganesh,Vishnu,Sarasvati,Lakshmi.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: VIDYARAMBHA-001@pass2
+- supersedes: VIDYARAMBHA-001@rev2
 
 - split_children: ['VIDYARAMBHA-001-P3C01', 'VIDYARAMBHA-001-P3C02', 'VIDYARAMBHA-001-P3C03']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Laghu,Shravana,Swati,Revati,Punarvasu,Ardra,Chitra,Anuradha.
 
@@ -48,11 +48,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: VIDYARAMBHA-002@pass2
+- supersedes: VIDYARAMBHA-002@rev2
 
-- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-003
@@ -61,7 +61,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Auspicious non-movable lagna. Exact tithi cryptogram left U rather than guessed.
 
@@ -77,11 +77,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: VIDYARAMBHA-003@pass2
+- supersedes: VIDYARAMBHA-003@rev2
 
-- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-004
@@ -90,7 +90,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Nrsimha in Madanaratna: fifth year, uttarayana, exclude Kumbha month.
 
@@ -100,7 +100,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130726001917/view
 
-- supersedes: VIDYARAMBHA-004@pass2
+- supersedes: VIDYARAMBHA-004@rev2
 
 - split_children: ['VIDYARAMBHA-004-P3C01', 'VIDYARAMBHA-004-P3C02', 'VIDYARAMBHA-004-P3C03']
 
@@ -111,7 +111,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shridhara: exclude1,rikta,6,8; full Moon strength, fixed or dual sign, eighth clear. Avoid Tue/Sat weekday, sign and amsha. Dipika excludes rainy season and anadhyaya.
 
@@ -127,11 +127,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: VIDYARAMBHA-005@pass2
+- supersedes: VIDYARAMBHA-005@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Shridhara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Shridhara
 
 
 ### VIDYARAMBHA-006
@@ -140,7 +140,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
@@ -156,9 +156,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### VIDYARAMBHA-001-P3C01
@@ -167,7 +167,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fifth year for first learning.
 
@@ -183,7 +183,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-001
 
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-001-P3C02
@@ -200,7 +200,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sun north.
 
@@ -216,7 +216,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-001
 
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-001-P3C03
@@ -233,7 +233,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Worship Ganesh/Vishnu/Sarasvati/Lakshmi before the learning rite; prerequisite list, not separate elections.
 
@@ -249,7 +249,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "लिपिग्रहः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-001
 
@@ -257,7 +257,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### VIDYARAMBHA-004-P3C01
@@ -266,7 +266,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Nrsimha in Madanaratna: fifth year.
 
@@ -282,7 +282,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-004
 
@@ -290,7 +290,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-004-P3C02
@@ -299,7 +299,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Uttarayana.
 
@@ -315,7 +315,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-004
 
@@ -323,7 +323,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-004-P3C03
@@ -332,7 +332,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Exclude Kumbha solar month.
 
@@ -348,7 +348,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अक्षरस्वीकृतिं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VIDYARAMBHA-004
 
@@ -356,7 +356,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726001917_body.txt), Vidyarambha, Nrsimha via Madanaratna
 
 
 ### VIDYARAMBHA-007
@@ -365,7 +365,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Beginning letters in uttarayana.
 
@@ -390,7 +390,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Revati/Ashvini, Pushya, Punarvasu/Anuradha, Ardra, Shravana, Hasta, Svati, Chitra.
 
@@ -415,7 +415,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fifth year for starting letters.
 
@@ -440,7 +440,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Gujarati encyclopedia allows first learning from Devaprabodhini to Devashayani Ekadashi; endpoints not converted to Gregorian/month defaults.
 
@@ -463,7 +463,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shatabhisha permits vidyarambha in the star-work list.
 
@@ -475,7 +475,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf82.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

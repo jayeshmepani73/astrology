@@ -1,4 +1,4 @@
-# Terminal paths — pass3
+# Terminal paths — rev3
 
 All32 paths retained; terminal identity=(status, entity_id+terminal_path), with cited raw edition/authority and ordered child reasons. Generic paths serve many records without pretending different religious precedence.
 

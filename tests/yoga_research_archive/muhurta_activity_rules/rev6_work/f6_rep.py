@@ -1,0 +1,12 @@
+rep=['# Rev6 report',STAMP,'```json',json.dumps(counts,ensure_ascii=False,indent=2),'```','## Blocker deltas']+bt+['\nStill not found per activity: see blocker_resolution_rev6.md.','## the rule specification impacts',
+ '- '+str(len(U.NEW))+' new atomic records appended with new stable IDs (ACTIVITY-NNN continuing rev5 counters); no existing record changed; no splits.',
+ '- New support flags: general_entry_rule_entry_type_not_specified (house-entry verse that names no entry type, attached to old/return profiles), related_rite_context_not_activity_named (return-from-journey greeting rites), related_neonatal_period_not_day_named (lying-in room). All count as general-scope partial only.',
+ '- Three-way entry typology now source-stated (Rajamartanda, Jyotishprakasha via Jyotirnibandha; Vasishtha Samhita 38.3): apurva (new), sapurva (end of journey), dvandva (fire-fear etc.). MC 13.2 jirna (old/other-built house) is a separate category; mapping dvandva/jirna onto the griha_pravesh_old profile needs an explicit subtype guard.',
+ '- Vasishtha Samhita 38.2: kalashuddhi not required for sapurva/dvandva (P6 edge, source-local; components of kalashuddhi not enumerated). Vishvakarma 10.13 same-day departure/entry precedence. Both source_local_only.',
+ '- New `rev6_scope` contracts on new priority records; rev4/rev5 scope contracts unchanged.',
+ '- '+str(len(U.EDGES))+' P6 edges, all source_local_only; unresolved placeholders listed in the edge.',
+ '- '+str(len(cf))+' new unresolved conflicts (conflicts_rev6).',
+ '- Most royal return-entry evidence (MC 13.1, YY 16.12-13, Vishvakarma 10.11-13, Vrittashata, Ratnakosha) is royal-scope; ordinary-householder use is Interp.',
+ '- Modern almanac factors (choghadiya, rahu_kala, yamaganda, gulika, hora, holashtak, varjyam, dur_muhurta, dwi/tri-pushkara) remain unattested for the priority rites in every classical text read; do not infer.',
+ '- Status T records cite page images in sources/rev6/scan_checks; transcriptions in transcriptions_rev6.txt. W records must not be computed.',
+ '- Architecture files unchanged (checksum manifests validated); no commits.']

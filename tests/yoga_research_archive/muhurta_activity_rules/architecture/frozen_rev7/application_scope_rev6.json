@@ -1,0 +1,838 @@
+{
+  "revision": "rev6",
+  "profiles": [
+    {
+      "activity": "sagai_vagdana",
+      "source_profiles": [],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "simantonnayana",
+      "source_profiles": [
+        {
+          "id": "WITNESS-7acbb626d87a",
+          "source_work": "Kauthuma Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry J.S. Nair; no source given (cf. Suryakanta ed., Bibl. Indica 279, 1956); GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kauthumagRhyasUtra.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-087",
+            "SIMANTONNAYANA-088",
+            "SIMANTONNAYANA-089",
+            "SIMANTONNAYANA-090"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-94844e96197b",
+          "source_work": "Yajnavalkya Smrti",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry M. Tokunaga from N.R. Acharya ed. (Mitaksara), Bombay 1949; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_yAjJavalkyasmRti.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-091"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-66b58da4dc9b",
+          "source_work": "Visnu Smrti",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry I. Shima from V. Krishnamacharya ed., Adyar 1964; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNusmRti.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-092"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-def4e9557966",
+          "source_work": "Asvalayana Grhyasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL typed e-text, input M. Tokunaga 1995 from A.F. Stenzler 1864; GRETIL labels (labels follow the sutra in the e-text)",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-093",
+            "SIMANTONNAYANA-094",
+            "SIMANTONNAYANA-095"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-0382985bea19",
+          "source_work": "Paraskara Grhyasutra (with Parisista)",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, M.G. Bakre ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvw/pargs/pargs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-096",
+            "SIMANTONNAYANA-097"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-e07ecf7ef30f",
+          "source_work": "Gobhila Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-098",
+            "SIMANTONNAYANA-099",
+            "SIMANTONNAYANA-100",
+            "SIMANTONNAYANA-101"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-977dcad9dcd1",
+          "source_work": "Apastamba Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-102",
+            "SIMANTONNAYANA-103",
+            "SIMANTONNAYANA-104",
+            "SIMANTONNAYANA-105"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-140b1a274b1d",
+          "source_work": "Hiranyakesi Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm",
+          "record_ids": [
+            "SIMANTONNAYANA-106",
+            "SIMANTONNAYANA-107"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-49439fe6b296",
+          "source_work": "Viramitrodaya, Samskara Prakasha (Mitra Mishra)",
+          "source_class": "nibandha",
+          "edition": "IA item viramitrodaya (12 vols), file viramitrodaya_02 = Samskara Prakasha (Chowkhamba print; editor/year not read); printed pp.173-175",
+          "url": "https://archive.org/details/viramitrodaya",
+          "record_ids": [
+            "SIMANTONNAYANA-108",
+            "SIMANTONNAYANA-109",
+            "SIMANTONNAYANA-110",
+            "SIMANTONNAYANA-111",
+            "SIMANTONNAYANA-112",
+            "SIMANTONNAYANA-113",
+            "SIMANTONNAYANA-114",
+            "SIMANTONNAYANA-115",
+            "SIMANTONNAYANA-116",
+            "SIMANTONNAYANA-117",
+            "SIMANTONNAYANA-118",
+            "SIMANTONNAYANA-119",
+            "SIMANTONNAYANA-120",
+            "SIMANTONNAYANA-121",
+            "SIMANTONNAYANA-122"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P6-EDGE-003",
+        "P6-EDGE-005"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "chhathi_shashthi_puja",
+      "source_profiles": [
+        {
+          "id": "WITNESS-5402cc57fea8",
+          "source_work": "Brahma Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text, data entry P. Schreiner and R. Soehnen-Thieme; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_brahmapurANa-1-246.htm",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-034"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dbeb7e41c4e9",
+          "source_work": "Visnu Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text, Sansknet input; source field blank; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_viSNupurANa.htm",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-035"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dca60e6f64ed",
+          "source_work": "Markandeya Purana",
+          "source_class": "purana",
+          "edition": "GRETIL e-text, Sansknet input; source field blank; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_mArkaNDeyapurANa1-93.htm",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-036",
+            "CHHATHI_SHASHTHI_PUJA-037"
+          ],
+          "general_scope_record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-036",
+            "CHHATHI_SHASHTHI_PUJA-037"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-e1c5e420c2f3",
+          "source_work": "Samskara Ganapati (Ramakrishna Pandit)",
+          "source_class": "nibandha",
+          "edition": "Digital Library of India scan 2015.485512 (archive.org); pdf 506-507 = printed pp.448-449",
+          "url": "https://archive.org/details/in.ernet.dli.2015.485512",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-038",
+            "CHHATHI_SHASHTHI_PUJA-039",
+            "CHHATHI_SHASHTHI_PUJA-040",
+            "CHHATHI_SHASHTHI_PUJA-041",
+            "CHHATHI_SHASHTHI_PUJA-042",
+            "CHHATHI_SHASHTHI_PUJA-043",
+            "CHHATHI_SHASHTHI_PUJA-044",
+            "CHHATHI_SHASHTHI_PUJA-045",
+            "CHHATHI_SHASHTHI_PUJA-046",
+            "CHHATHI_SHASHTHI_PUJA-047",
+            "CHHATHI_SHASHTHI_PUJA-048"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-8a0be27993cb",
+          "source_work": "Samskara Kaustubha (Anantadeva)",
+          "source_class": "nibandha",
+          "edition": "Nirnayasagar Press 1916, ed. Wasudev Laxman Shastri Panshikar; pdf 144 = folio 61",
+          "url": "https://archive.org/details/samskarakaustubhaanatadevaed.wasudevalakshmanashastripaniskarnirnayasagarpress1916",
+          "record_ids": [
+            "CHHATHI_SHASHTHI_PUJA-049",
+            "CHHATHI_SHASHTHI_PUJA-050",
+            "CHHATHI_SHASHTHI_PUJA-051",
+            "CHHATHI_SHASHTHI_PUJA-052",
+            "CHHATHI_SHASHTHI_PUJA-053"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_new",
+      "source_profiles": [
+        {
+          "id": "WITNESS-070508fd9d9e",
+          "source_work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+          "source_class": "jyotisha",
+          "edition": "TransLiteral typed Sanskrit with Hindi translation (shloka 21-40); print edition/imprint U; verse numbers as in e-text",
+          "url": "https://www.transliteral.org/pages/z100409053001/view",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-080",
+            "GRIHA_PRAVESH_NEW-081",
+            "GRIHA_PRAVESH_NEW-082"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-117789d9a28d",
+          "source_work": "Kausika-paddhati (Kesava) on Kausika Sutra",
+          "source_class": "nibandha",
+          "edition": "GRETIL e-text, data entry K. Gokhale; source field blank; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kezava-kauzikapaddhati.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-083",
+            "GRIHA_PRAVESH_NEW-084"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-a018fe589794",
+          "source_work": "Muhurta Chintamani with Pramitakshara commentary",
+          "source_class": "jyotisha",
+          "edition": "Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2",
+          "url": "https://archive.org/details/in.ernet.dli.2015.344819",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-085"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dd196485de7d",
+          "source_work": "Jyotirnibandha (Shivaraja)",
+          "source_class": "nibandha",
+          "edition": "Anandashrama Sanskrit Series 85 (IA scan; editor/year not read from title page); printed pp.176-177",
+          "url": "https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-086"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-97d4b00b62d5",
+          "source_work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+          "source_class": "jyotisha",
+          "edition": "Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155",
+          "url": "https://archive.org/details/zvcn-vasishtha-samhita-vasishtha",
+          "record_ids": [
+            "GRIHA_PRAVESH_NEW-087",
+            "GRIHA_PRAVESH_NEW-088"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_old",
+      "source_profiles": [
+        {
+          "id": "WITNESS-070508fd9d9e",
+          "source_work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+          "source_class": "jyotisha",
+          "edition": "TransLiteral typed Sanskrit with Hindi translation (shloka 1-20); print edition/imprint U; verse numbers as in e-text",
+          "url": "https://www.transliteral.org/pages/z100409052847/view",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-013",
+            "GRIHA_PRAVESH_OLD-014",
+            "GRIHA_PRAVESH_OLD-015",
+            "GRIHA_PRAVESH_OLD-016",
+            "GRIHA_PRAVESH_OLD-017",
+            "GRIHA_PRAVESH_OLD-018",
+            "GRIHA_PRAVESH_OLD-019",
+            "GRIHA_PRAVESH_OLD-020",
+            "GRIHA_PRAVESH_OLD-021",
+            "GRIHA_PRAVESH_OLD-022",
+            "GRIHA_PRAVESH_OLD-023",
+            "GRIHA_PRAVESH_OLD-024",
+            "GRIHA_PRAVESH_OLD-025",
+            "GRIHA_PRAVESH_OLD-026",
+            "GRIHA_PRAVESH_OLD-027",
+            "GRIHA_PRAVESH_OLD-028",
+            "GRIHA_PRAVESH_OLD-029"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-020",
+            "GRIHA_PRAVESH_OLD-021",
+            "GRIHA_PRAVESH_OLD-022",
+            "GRIHA_PRAVESH_OLD-023",
+            "GRIHA_PRAVESH_OLD-024",
+            "GRIHA_PRAVESH_OLD-025",
+            "GRIHA_PRAVESH_OLD-026",
+            "GRIHA_PRAVESH_OLD-027",
+            "GRIHA_PRAVESH_OLD-028",
+            "GRIHA_PRAVESH_OLD-029"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-d92bc5144b0a",
+          "source_work": "Muhurta Chintamani",
+          "source_class": "jyotisha",
+          "edition": "Sanskrit Wikisource typed witness (raw wikitext fetched 2026-11-12); print edition/imprint U; source-local chapters/verses",
+          "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-030",
+            "GRIHA_PRAVESH_OLD-031",
+            "GRIHA_PRAVESH_OLD-032",
+            "GRIHA_PRAVESH_OLD-033",
+            "GRIHA_PRAVESH_OLD-034",
+            "GRIHA_PRAVESH_OLD-035",
+            "GRIHA_PRAVESH_OLD-036",
+            "GRIHA_PRAVESH_OLD-037",
+            "GRIHA_PRAVESH_OLD-038"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-031",
+            "GRIHA_PRAVESH_OLD-032",
+            "GRIHA_PRAVESH_OLD-033",
+            "GRIHA_PRAVESH_OLD-034",
+            "GRIHA_PRAVESH_OLD-035",
+            "GRIHA_PRAVESH_OLD-036",
+            "GRIHA_PRAVESH_OLD-037",
+            "GRIHA_PRAVESH_OLD-038"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-68cd06579f09",
+          "source_work": "Brhat Samhita (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text, data entry M. Yano and M. Sugita from A.V. Tripathi (Sarasvati Bhavan) with Kern readings; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-039",
+            "GRIHA_PRAVESH_OLD-040"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-039",
+            "GRIHA_PRAVESH_OLD-040"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-b37095e1eca0",
+          "source_work": "Atharvaveda Parisistas (Naksatrakalpa, Paris. 1)",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry Y. Ishii from Bolling and von Negelein 1909-1910; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_atharvavedapariziSTas.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-041"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-041"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-117789d9a28d",
+          "source_work": "Kausika-paddhati (Kesava) on Kausika Sutra",
+          "source_class": "nibandha",
+          "edition": "GRETIL e-text, data entry K. Gokhale; source field blank; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_kezava-kauzikapaddhati.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-042"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-042"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-a018fe589794",
+          "source_work": "Muhurta Chintamani with Pramitakshara commentary",
+          "source_class": "jyotisha",
+          "edition": "Digital Library of India scan 2015.344819 (lithograph; imprint not yet read); pdf 236, commentary on 13.2",
+          "url": "https://archive.org/details/in.ernet.dli.2015.344819",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-043",
+            "GRIHA_PRAVESH_OLD-044",
+            "GRIHA_PRAVESH_OLD-045",
+            "GRIHA_PRAVESH_OLD-046"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dd196485de7d",
+          "source_work": "Jyotirnibandha (Shivaraja)",
+          "source_class": "nibandha",
+          "edition": "Anandashrama Sanskrit Series 85 (IA scan; editor/year not read from title page); printed pp.176-177",
+          "url": "https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-047",
+            "GRIHA_PRAVESH_OLD-048",
+            "GRIHA_PRAVESH_OLD-049",
+            "GRIHA_PRAVESH_OLD-050",
+            "GRIHA_PRAVESH_OLD-051",
+            "GRIHA_PRAVESH_OLD-052",
+            "GRIHA_PRAVESH_OLD-053",
+            "GRIHA_PRAVESH_OLD-054",
+            "GRIHA_PRAVESH_OLD-055",
+            "GRIHA_PRAVESH_OLD-056"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-050",
+            "GRIHA_PRAVESH_OLD-051",
+            "GRIHA_PRAVESH_OLD-052",
+            "GRIHA_PRAVESH_OLD-053",
+            "GRIHA_PRAVESH_OLD-054",
+            "GRIHA_PRAVESH_OLD-055",
+            "GRIHA_PRAVESH_OLD-056"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-97d4b00b62d5",
+          "source_work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+          "source_class": "jyotisha",
+          "edition": "Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155",
+          "url": "https://archive.org/details/zvcn-vasishtha-samhita-vasishtha",
+          "record_ids": [
+            "GRIHA_PRAVESH_OLD-057",
+            "GRIHA_PRAVESH_OLD-058",
+            "GRIHA_PRAVESH_OLD-059",
+            "GRIHA_PRAVESH_OLD-060",
+            "GRIHA_PRAVESH_OLD-061",
+            "GRIHA_PRAVESH_OLD-062"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_OLD-058",
+            "GRIHA_PRAVESH_OLD-062"
+          ],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P6-EDGE-002",
+        "P6-EDGE-004"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "griha_pravesh_after_travel",
+      "source_profiles": [
+        {
+          "id": "WITNESS-070508fd9d9e",
+          "source_work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+          "source_class": "jyotisha",
+          "edition": "TransLiteral typed Sanskrit with Hindi translation (shloka 21-40); print edition/imprint U; verse numbers as in e-text",
+          "url": "https://www.transliteral.org/pages/z100409053001/view",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-013",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-014",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-015",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-016",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-017",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-018",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-019",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-020",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-021",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-022",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-023",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-024",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-025",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-026",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-027",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-028",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-029",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-030"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-016",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-017",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-018",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-019",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-020",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-021",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-022",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-023",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-024"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-d92bc5144b0a",
+          "source_work": "Muhurta Chintamani",
+          "source_class": "jyotisha",
+          "edition": "Sanskrit Wikisource typed witness (raw wikitext fetched 2026-11-12); print edition/imprint U; source-local chapters/verses",
+          "url": "https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-031",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-032",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-033",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-034",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-035",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-036",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-037",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-038",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-039",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-040",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-041",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-042",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-043"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-035",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-036",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-037",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-038",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-039",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-040",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-041",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-042",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-043"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-4bdda2743913",
+          "source_work": "Yogayatra (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text, data entry M. Sugita; GRETIL file \"edjha\" (ed. Jha per file name; source field blank); GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-yogayAtrA-edjha.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-044",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-045",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-046",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-047",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-048",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-049",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-050"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-68cd06579f09",
+          "source_work": "Brhat Samhita (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text, data entry M. Yano and M. Sugita from A.V. Tripathi (Sarasvati Bhavan) with Kern readings; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-bRhatsaMhitA.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-051",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-052"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-051"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-05f52676da39",
+          "source_work": "Tikanikayatra (Varahamihira)",
+          "source_class": "jyotisha",
+          "edition": "GRETIL e-text, data entry M. Sugita; source field blank; GRETIL labels; not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_varAhamihira-tikanikayAtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-053"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-c2197d39f9c0",
+          "source_work": "Bharadvaja Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, H.J.W. Salomons ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/bhargs/bharg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-054"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-054"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-e07ecf7ef30f",
+          "source_work": "Gobhila Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, F. Knauer ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/gobhgs/gobhg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-055"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-055"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-28ea5f1e5f41",
+          "source_work": "Khadira Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, Th. U. N. Singh ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/sv/khadgs/khadg.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-056"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-056"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-977dcad9dcd1",
+          "source_work": "Apastamba Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, U.C. Pandey ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/apgs/apgs.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-057"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-057"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-140b1a274b1d",
+          "source_work": "Hiranyakesi Grhyasutra",
+          "source_class": "smriti",
+          "edition": "TITUS typed e-text, J. Kirste ed.; TITUS numbering; no print-page collation",
+          "url": "https://titus.uni-frankfurt.de/texte/etcs/ind/aind/ved/yvs/hirgs/hirgs.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-058"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-058"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-dd196485de7d",
+          "source_work": "Jyotirnibandha (Shivaraja)",
+          "source_class": "nibandha",
+          "edition": "Anandashrama Sanskrit Series 85 (IA scan; editor/year not read from title page); printed pp.176-177",
+          "url": "https://archive.org/details/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-059",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-060",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-061",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-062",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-063",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-064",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-065",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-066",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-067",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-068",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-069",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-070",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-071"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-063",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-064",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-065",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-066",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-067",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-070",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-071"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-487f9e95d5ee",
+          "source_work": "Manusmrti",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry M. Yano and Y. Ikari (Kulluka/Medhatithi eds.); not print-collated",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-072",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-073"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-072",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-073"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-168c512505c6",
+          "source_work": "Gautama Dharmasutra",
+          "source_class": "smriti",
+          "edition": "GRETIL e-text, data entry N. Watase from Gokhale ed., AnSS 61, Pune 1910",
+          "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_gautama-dharmasUtra.htm",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-074"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-074"
+          ],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-97d4b00b62d5",
+          "source_work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+          "source_class": "jyotisha",
+          "edition": "Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155",
+          "url": "https://archive.org/details/zvcn-vasishtha-samhita-vasishtha",
+          "record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-075",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-076",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-077",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-078",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-079",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-080",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-081",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-082",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-083",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-084",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-085",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-086",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-087",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-088"
+          ],
+          "general_scope_record_ids": [
+            "GRIHA_PRAVESH_AFTER_TRAVEL-078",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-084",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-085",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-086",
+            "GRIHA_PRAVESH_AFTER_TRAVEL-087"
+          ],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P6-EDGE-001",
+        "P6-EDGE-006"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "vivah",
+      "source_profiles": [],
+      "exception_precedence_edge_ids": [],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    },
+    {
+      "activity": "travel",
+      "source_profiles": [
+        {
+          "id": "WITNESS-070508fd9d9e",
+          "source_work": "Vishvakarma Prakasha (ch.10 Grihapravesha)",
+          "source_class": "jyotisha",
+          "edition": "TransLiteral typed Sanskrit with Hindi translation (shloka 21-40); print edition/imprint U; verse numbers as in e-text",
+          "url": "https://www.transliteral.org/pages/z100409053001/view",
+          "record_ids": [
+            "TRAVEL-092",
+            "TRAVEL-093"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        },
+        {
+          "id": "WITNESS-97d4b00b62d5",
+          "source_work": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)",
+          "source_class": "jyotisha",
+          "edition": "Gangavishnu Shrikrishnadas, Lakshmi Venkateshwar Steam Press, Kalyan-Bombay (year not read); IA scan; printed pp.36, 154-155",
+          "url": "https://archive.org/details/zvcn-vasishtha-samhita-vasishtha",
+          "record_ids": [
+            "TRAVEL-094"
+          ],
+          "general_scope_record_ids": [],
+          "complete": false
+        }
+      ],
+      "exception_precedence_edge_ids": [
+        "P6-EDGE-001"
+      ],
+      "complete_set_of_conditions_certified": false,
+      "unknown_is_permission": false
+    }
+  ],
+  "policy": "Rev6 profiles are per source witness. Do not union profiles or rank them without a cited source-local edge."
+}

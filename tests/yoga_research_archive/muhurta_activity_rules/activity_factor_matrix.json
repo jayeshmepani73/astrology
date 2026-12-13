@@ -1,6 +1,6 @@
 {
   "format": "activity_factor_matrix",
-  "revision": "pass7d",
+  "revision": "rev7d",
   "legend": {
     "A": "at least one typed/scan evidence assertion; not complete, agreed, regional default or executable permission",
     "O": "secondary/preliminary evidence only",
@@ -3009,5 +3009,5 @@
   ],
   "shared_window_profiles_separate": true,
   "timestamp": "2026-11-13 17:45 IST",
-  "pass7d_note": "Regenerated from rules.json after pass7d; cells A = a non-bundle record with status P/T, O = record of another status, U = no record (absence is not permission)."
+  "rev7d_note": "Regenerated from rules.json after rev7d; cells A = a non-bundle record with status P/T, O = record of another status, U = no record (absence is not permission)."
 }

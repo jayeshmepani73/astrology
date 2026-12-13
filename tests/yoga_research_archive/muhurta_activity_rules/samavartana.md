@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### SAMAVARTANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Upanayana-prescribed day and related factors explicitly imported.
 
@@ -27,9 +27,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "समावर्तनमिष्यते" (text-stated cross-reference "व्रतोक्तदिवसादौ")
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: SAMAVARTANA-001@pass2
+- supersedes: SAMAVARTANA-001@rev2
 
 
 ### SAMAVARTANA-002
@@ -38,7 +38,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Sureshvara: Tue/Sat, with upanayana stars and tara/chandra shuddhi. Direct tension with wholesale inheritance of upanayana weekday rules.
 
@@ -50,7 +50,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “भौमभानुजयोर्वारेनक्षत्रेचव्रतोदिते”
 
-- supersedes: SAMAVARTANA-002@pass2
+- supersedes: SAMAVARTANA-002@rev2
 
 - split_children: ['SAMAVARTANA-002-P3C01', 'SAMAVARTANA-002-P3C02', 'SAMAVARTANA-002-P3C03', 'SAMAVARTANA-002-P3C04']
 
@@ -61,7 +61,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Vasishtha: midday auspicious hora; failing that forenoon. Sudarshana bhashya permits dakshinayana when followed by dakshinayana marriage.
 
@@ -71,7 +71,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130726003514/view
 
-- supersedes: SAMAVARTANA-003@pass2
+- supersedes: SAMAVARTANA-003@rev2
 
 - split_children: ['SAMAVARTANA-003-P3C01', 'SAMAVARTANA-003-P3C02']
 
@@ -82,7 +82,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sureshvara: Tue/Sat, not an unqualified upanayana weekday inheritance.
 
@@ -98,7 +98,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Samavartana, Sureshvara"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: SAMAVARTANA-002
 
@@ -113,7 +113,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Use upanayana stars in the Sureshvara prescription.
 
@@ -129,7 +129,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Samavartana, Sureshvara"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: SAMAVARTANA-002
 
@@ -144,7 +144,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Tara shuddhi required in that prescription.
 
@@ -160,7 +160,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Samavartana, Sureshvara"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: SAMAVARTANA-002
 
@@ -175,7 +175,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Chandra shuddhi required in that prescription.
 
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Samavartana, Sureshvara"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: SAMAVARTANA-002
 
@@ -206,7 +206,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Vasishtha: midday auspicious hora; failing that forenoon (explicit fallback).
 
@@ -222,7 +222,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथसमावर्तनं"; the quoted verse does not repeat it (स्नान = the samāvartana bath)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SAMAVARTANA-003
 
@@ -230,7 +230,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726003514_body.txt), Samavartana, Vasishtha
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726003514_body.txt), Samavartana, Vasishtha
 
 
 ### SAMAVARTANA-003-P3C02
@@ -239,7 +239,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sudarshana bhashya permits dakshinayana where followed by dakshinayana marriage.
 
@@ -255,7 +255,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "समावर्तनम्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SAMAVARTANA-003
 
@@ -263,7 +263,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726003514_body.txt), Samavartana, Sudarshana-bhashya
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130726003514_body.txt), Samavartana, Sudarshana-bhashya
 
 
 ### SAMAVARTANA-004
@@ -272,7 +272,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Use vratabandha-prescribed times by explicit cross-reference.
 
@@ -297,7 +297,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Jupiter and Venus visible in the samavartana opening condition.
 
@@ -309,7 +309,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -322,7 +322,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Guru-directed permission and the observant/pure state of the dvija are part of the samavartana opening condition. Precise compound reading requires further philological work; no timing exemption is inferred.
 
@@ -334,7 +334,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -347,7 +347,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Samavartana in Uttarayana.
 
@@ -359,7 +359,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -372,7 +372,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / reviewed_unresolved
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Includes Chitra, three Uttaras, Mrigashira, Punarvasu, Pushya, Revati, Shravana, Anuradha. Hindi also has a Mrigashira-starting group; compact root and full group expansion remain UNVERIFIED. This is a partial star set, not an exhaustive whitelist.
 
@@ -384,7 +384,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -397,7 +397,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Sun/Mon/Thu/Fri/Wed.
 
@@ -409,7 +409,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -422,7 +422,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Use the star/day/navamsha prescription of upanayana by explicit cross-reference, unless the present samavartana clause overrides; do not duplicate this as a fresh star list.
 
@@ -434,7 +434,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -447,7 +447,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Avoid pratipada, full Moon, rikta, amavasya, seventh. This exclusion does not silently amend other sources.
 
@@ -459,7 +459,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf150.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf150.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -472,7 +472,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Hiranyakesin: the graduation bath in udagayana, waxing fortnight, under Rohini, Mrigashira, Tishya, Uttara Phalguni, Hasta, Chitra or Vishakha.
 

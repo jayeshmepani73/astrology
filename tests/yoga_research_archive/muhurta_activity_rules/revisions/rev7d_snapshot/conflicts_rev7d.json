@@ -1,0 +1,79 @@
+{
+  "revision": "rev7d",
+  "timestamp": "2026-11-12 11:28 IST",
+  "conflicts": [
+    {
+      "id": "P7D-C01",
+      "status": "UNRESOLVED",
+      "title": "Simanta and Guru/Shukra combustion: Raman ignores combustion; Piyushadhara limits the no-fault rule",
+      "record_ids": [
+        "SIMANTONNAYANA-008",
+        "SIMANTONNAYANA-012"
+      ],
+      "readings": {
+        "SIMANTONNAYANA-008": "So far as this particular ceremony is concerned, the month ranks first in importance. Hence even if Jupiter and Venus are combust, such a circumstance may be ignored.",
+        "SIMANTONNAYANA-012": "यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात् । स क्वचित्तु कुलाचारवशात्सीमन्तादौ नियत एव कालो विवक्षितो भवेत्तदा न दोषः ।"
+      },
+      "exposed_by": "SIMANTONNAYANA-012 correction (rev7d)",
+      "note": "Readings kept verbatim; no winner, union or intersection imposed."
+    },
+    {
+      "id": "P7D-C02",
+      "status": "UNRESOLVED",
+      "title": "Annaprashana and the year: VVS \"संवत्सरे वा\" (gloss \"वर्ष पर्यन्त\") vs Narada-in-Nirnayasindhu \"संवत्सरे वा संपूर्णे\" and Shankha \"संवत्सरेऽन्नप्राशनम्\"",
+      "record_ids": [
+        "ANNAPRASHANA-017",
+        "ANNAPRASHANA-007-P3C01",
+        "ANNAPRASHANA-007-P3C03"
+      ],
+      "readings": {
+        "ANNAPRASHANA-017": "युग्मेषु मासेषु च षष्ठमासात्संवत्सरे वा नियतं शिशूनाम्। / छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का",
+        "ANNAPRASHANA-007-P3C01": "जन्मतोमासिषष्ठेस्यात्सौरेणान्नाशनंपरं तदभावेऽष्टमेमासिनवमेदशमेपिवा द्वादशेवापिकुर्वीतप्रथमान्नाशनंपरं संवत्सरेवासंपूर्णेकेचिदिच्छंतिपंडिताः",
+        "ANNAPRASHANA-007-P3C03": "संवत्सरेऽन्नप्राशनमर्धसंवत्सरेवेति"
+      },
+      "exposed_by": "ANNAPRASHANA-017 correction (rev7d): with \"after a year\" removed, VVS (up to a year, per the gloss) and Narada (when the year is complete) read differently",
+      "note": "Readings kept verbatim; no winner, union or intersection imposed."
+    },
+    {
+      "id": "P7D-C03",
+      "status": "UNRESOLVED",
+      "title": "Jatakarma during another impurity: Dharmasindhu Marathi translation says birth impurity (\"सपिंडाचें सोयर\"); the 1907 Sanskrit says \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
+      "record_ids": [
+        "JATAKARMA-004-P3C03"
+      ],
+      "readings": {
+        "TransLiteral Marathi": "सपिंडाचें सोयर असतांनाच जर जनन होईल, तर पित्याला-स्नान, दान व जातकर्म करण्यास तत्काळ शुद्धि आहे.",
+        "Khemraj 1907 Sanskrit p.144": "अन्यसपिंडाशौचमध्ये जननेपि पितुस्तात्कालिकी स्नानदानादौ जातकर्मणि च शुद्धिः ॥"
+      },
+      "exposed_by": "JATAKARMA-004 settlement (rev7d)",
+      "note": "Readings kept verbatim; no winner, union or intersection imposed."
+    }
+  ],
+  "notes": [
+    {
+      "id": "P7D-N01",
+      "title": "Cradling day list: MC 5.15 and Muhurta Ganapati 14.52 give the same set (32/12/16/18/10); the record claim that they differ is withdrawn",
+      "record_ids": [
+        "CRADLING-001-P3C01",
+        "CRADLING-002"
+      ]
+    },
+    {
+      "id": "P7D-N02",
+      "title": "GRIHA_PRAVESH_AFTER_TRAVEL-002 (now under travel) overlaps TRAVEL-019 (same MC 11.80–81); not merged, IDs kept",
+      "record_ids": [
+        "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+        "TRAVEL-019"
+      ]
+    },
+    {
+      "id": "P7D-N03",
+      "title": "Surgery: 4th/9th/14th prescribed in Raman p.167 and KP p.162; no surgery record in the corpus avoids them, so no new conflict inside the activity",
+      "record_ids": [
+        "SURGERY_MEDICAL-005",
+        "SURGERY_MEDICAL-001-P3C05"
+      ]
+    }
+  ],
+  "prior_registers_unchanged_except": "conflicts_rev7.json P7-C09 title wording (history kept)"
+}

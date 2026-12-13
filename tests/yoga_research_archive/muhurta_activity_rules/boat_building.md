@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BOAT_BUILDING-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Exclusion expression yamya-traya-vishakhendra-sarpa-pitryesha is NOT fully expanded; exact yamya-traya parsing U. Thu/Fri/Sun and good lagna; see NS Candeshvara for explicit different list.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: BOAT_BUILDING-001@pass2
+- supersedes: BOAT_BUILDING-001@rev2
 
 - split_children: ['BOAT_BUILDING-001-P3C01', 'BOAT_BUILDING-001-P3C02', 'BOAT_BUILDING-001-P3C03']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Candeshvara list in Rnamoksha section: Revati,Ashvini,Shatabhisha,Anuradha,Chitra,Mrigashira,Hasta,Dhanishtha,Krittika;Thu/Fri.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130730235453/view
 
-- supersedes: BOAT_BUILDING-002@pass2
+- supersedes: BOAT_BUILDING-002@rev2
 
 - split_children: ['BOAT_BUILDING-002-P3C01', 'BOAT_BUILDING-002-P3C02']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Unexpanded exclusion expression yamya-traya-vishakhendra-sarpa-pitryesha retained; exact parsing unresolved.
 
@@ -69,7 +69,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BOAT_BUILDING-001
 
@@ -77,7 +77,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-001-P3C02
@@ -86,7 +86,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Thu/Fri/Sun.
 
@@ -102,7 +102,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BOAT_BUILDING-001
 
@@ -110,7 +110,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-001-P3C03
@@ -119,7 +119,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Good lagna.
 
@@ -135,7 +135,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "नौकाघटनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BOAT_BUILDING-001
 
@@ -143,7 +143,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.38 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### BOAT_BUILDING-002-P3C01
@@ -152,7 +152,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Candeshvara: Revati/Ashvini/Shatabhisha/Anuradha/Chitra/Mrigashira/Hasta/Dhanishtha/Krittika.
 
@@ -168,7 +168,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "नौकादिसंघटन"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BOAT_BUILDING-002
 
@@ -176,7 +176,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
 
 
 ### BOAT_BUILDING-002-P3C02
@@ -185,7 +185,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Thu/Fri.
 
@@ -201,7 +201,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "नौकादिसंघटन"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BOAT_BUILDING-002
 
@@ -209,7 +209,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130730235453_body.txt), Nauka, Candeshvara
 
 
 ### BOAT_BUILDING-003
@@ -218,7 +218,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shatabhisha is specified for boat-related work; construction/launch subdivision is unspecified here.
 
@@ -232,7 +232,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: contextual_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf16.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -243,7 +243,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Good lagna for making/launching boat; not a modern navigational safety rule.
 

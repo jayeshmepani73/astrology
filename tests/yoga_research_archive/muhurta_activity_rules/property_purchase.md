@@ -2,7 +2,7 @@
 
 Separate negotiation, purchase, possession, registration, disputed possession; no automatic equation.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### PROPERTY_PURCHASE-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] To buy land and cattle: Mon/Tue/Wed/Sat; weekday lord lagna.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: PROPERTY_PURCHASE-001@pass2
+- supersedes: PROPERTY_PURCHASE-001@rev2
 
 - split_children: ['PROPERTY_PURCHASE-001-P3C01', 'PROPERTY_PURCHASE-001-P3C02']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mon/Wed/Thu/Sat; some ancient authors allow Tue but Raman rejects it.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: PROPERTY_PURCHASE-002@pass2
+- supersedes: PROPERTY_PURCHASE-002@rev2
 
 - split_children: ['PROPERTY_PURCHASE-002-P3C01', 'PROPERTY_PURCHASE-002-P3C02']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,UPhalguni,Hasta,Swati,Anuradha,UAshadha,Shravana,Dhanishtha,Shatabhisha,UBhadrapada; avoid rikta.
 
@@ -63,7 +63,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: PROPERTY_PURCHASE-003@pass1
+- supersedes: PROPERTY_PURCHASE-003@rev1
 
 - split_children: ['PROPERTY_PURCHASE-003-C01', 'PROPERTY_PURCHASE-003-C02']
 
@@ -74,7 +74,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Final negotiations fixed lagna,Jupiter kendra/trikona,Mars11 not1; lagna/seventh lords harmonious; no11th lord12.
 
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: PROPERTY_PURCHASE-004@pass1
+- supersedes: PROPERTY_PURCHASE-004@rev1
 
 - split_children: ['PROPERTY_PURCHASE-004-C01', 'PROPERTY_PURCHASE-004-C02', 'PROPERTY_PURCHASE-004-C03', 'PROPERTY_PURCHASE-004-C04', 'PROPERTY_PURCHASE-004-C05', 'PROPERTY_PURCHASE-004-C06']
 
@@ -95,7 +95,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Tuesday is explicitly included in this scanned translation.
 
@@ -111,11 +111,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: PROPERTY_PURCHASE-005@pass2
+- supersedes: PROPERTY_PURCHASE-005@rev2
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-004-C01
@@ -124,7 +124,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman final landnegotiations preferfixedlagna.
 
@@ -140,13 +140,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C02
@@ -155,7 +155,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman final landnegotiations Jupiterkendra/trikona.
 
@@ -171,13 +171,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C03
@@ -186,7 +186,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman final landnegotiations Mars11.
 
@@ -202,13 +202,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C04
@@ -217,7 +217,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman final landnegotiations Marsnotlagna.
 
@@ -233,13 +233,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C05
@@ -248,7 +248,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman landnegotiations lagna/seventh lords harmonious.
 
@@ -264,13 +264,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-004-C06
@@ -279,7 +279,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman landnegotiations avoid11thlord12.
 
@@ -295,13 +295,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-003-C01
@@ -310,7 +310,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman landpurchase star list exactly as parent PROPERTY_PURCHASE-003.
 
@@ -326,13 +326,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "Buying Lands for Buildings"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-003-C02
@@ -341,7 +341,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman landpurchase rejectsrikta4/9/14.
 
@@ -357,13 +357,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PROPERTY_PURCHASE-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-006
@@ -372,7 +372,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
@@ -388,9 +388,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### PROPERTY_PURCHASE-001-P3C01
@@ -399,7 +399,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Buy land/cattle on Mon/Tue/Wed/Sat in KP.
 
@@ -415,7 +415,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-001
 
@@ -423,7 +423,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-001-P3C02
@@ -432,7 +432,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Weekday lord should occupy lagna at the transaction.
 
@@ -448,7 +448,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity with one other item ("To Buy Land and Cattle"); this sentence continues the same paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-001
 
@@ -456,7 +456,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.112 (sources/kalaprakashika.pdf pdf 142, page image)
 
 
 ### PROPERTY_PURCHASE-002-P3C01
@@ -465,7 +465,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Raman recommends Mon/Wed/Thu/Sat for land purchase.
 
@@ -481,7 +481,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-002
 
@@ -489,7 +489,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-002-P3C02
@@ -498,7 +498,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Some ancient authors allow Tuesday; Raman rejects it. Attribution contrast preserved.
 
@@ -514,7 +514,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Buying Lands for Buildings" section (printed p.137)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PROPERTY_PURCHASE-002
 
@@ -522,7 +522,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.137 (sources/raman.pdf pdf 130, page image)
 
 
 ### PROPERTY_PURCHASE-007
@@ -531,7 +531,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] House/field/land purchase AND sale: Thu/Fri. Distinct from land/cattle weekday lists in KP/Raman.
 
@@ -556,7 +556,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] For house/field/land purchase/sale: Nanda or Purna classes. Numeric expansion requires cited class definition, not publisher English alone.
 
@@ -581,7 +581,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Punarvasu explicitly added for land purchase/sale.
 

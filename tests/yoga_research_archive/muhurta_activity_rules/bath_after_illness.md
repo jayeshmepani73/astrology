@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BATH_AFTER_ILLNESS-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shripati rejects dhruva,Ashlesha,Punarvasu,Swati,Magha,Revati and Mon/Fri. Next Sanskrit says bahula-paksha; Marathi says Shukla. Preserve Sanskrit/translation conflict.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130731000107/view
 
-- supersedes: BATH_AFTER_ILLNESS-001@pass2
+- supersedes: BATH_AFTER_ILLNESS-001@rev2
 
 - split_children: ['BATH_AFTER_ILLNESS-001-P3C01', 'BATH_AFTER_ILLNESS-001-P3C02', 'BATH_AFTER_ILLNESS-001-P3C03']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shripati rejects dhruva/Ashlesha/Punarvasu/Swati/Magha/Revati.
 
@@ -48,7 +48,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "स्नानंरोगनिर्मुक्तजंतुः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BATH_AFTER_ILLNESS-001
 
@@ -56,7 +56,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ### BATH_AFTER_ILLNESS-001-P3C02
@@ -65,7 +65,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shripati rejects Mon/Fri.
 
@@ -81,7 +81,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "स्नानंरोगनिर्मुक्तजंतुः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BATH_AFTER_ILLNESS-001
 
@@ -89,7 +89,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ### BATH_AFTER_ILLNESS-001-P3C03
@@ -98,7 +98,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Next Sanskrit reads bahula, Marathi reads Shukla; unresolved translation conflict, not an implementable choice.
 
@@ -114,7 +114,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "स्नानंनराणांनिरुजत्वकारि" (bath of the sick, under the heading "अथारोग्यस्नानम्")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: BATH_AFTER_ILLNESS-001
 
@@ -122,7 +122,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000107_body.txt), Arogya-snana, Shripati
 
 
 ## Unindexed factors

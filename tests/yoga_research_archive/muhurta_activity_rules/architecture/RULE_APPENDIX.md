@@ -14,7 +14,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars. Vara-varana separately: dhruva stars, Krittika and three Purvas.
 
-Reversible pointer: frozen_pass3/rules.json#/sagai_vagdana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/sagai_vagdana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: SAGAI_VAGDANA-001-P3C01, SAGAI_VAGDANA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -30,7 +30,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Verse 6.11 says an auspicious day; no numeric weekday whitelist supplied here.
 
-Reversible pointer: frozen_pass3/rules.json#/sagai_vagdana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/sagai_vagdana/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -56,7 +56,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars.
 
-Reversible pointer: frozen_pass3/rules.json#/sagai_vagdana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/sagai_vagdana/rules/2
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -82,7 +82,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vara-varana, separately: dhruva stars, Krittika and three Purvas.
 
-Reversible pointer: frozen_pass3/rules.json#/sagai_vagdana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/sagai_vagdana/rules/3
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -90,7 +90,7 @@ Parent: SAGAI_VAGDANA-001; full raw parent context retained, never a second acti
 
 Predicate/applicability AST: normalized_corpus.json active_rules entry SAGAI_VAGDANA-001-P3C02; no arbitrary expression evaluation.
 
-Limits: Dhruva/three Purvas mapping unresolved; do not confuse vara-varana with kanya-varana or modern engagement.; MC2.2–8 glossary exists at frozen_pass3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary.
+Limits: Dhruva/three Purvas mapping unresolved; do not confuse vara-varana with kanya-varana or modern engagement.; MC2.2–8 glossary exists at frozen_rev3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary.
 
 Exact override edges: NONE; no inferred edge.
 
@@ -108,7 +108,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyotirgarga/Rajamartanda via Acaracudamani quoted here: kanya-samvarana allows ten months excluding Chaitra/Pausha; do not equate with every modern engagement.
 
-Reversible pointer: frozen_pass3/rules.json#/sagai_vagdana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/sagai_vagdana/rules/4
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -134,7 +134,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Without vedha: Mrigashira, Hasta, Mula, Anuradha, Magha, Rohini, Revati, three Uttaras and Swati. Do not globally reject Mula/Magha as gandamula.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/0
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-001-P3C01, VIVAH-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -150,7 +150,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject rikta (4,9,14) and amavasya in this verse; it does not give Raman’s additional exclusions.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/1
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -176,7 +176,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No planet in seventh from lagna or Moon (jamitra); Mars eighth and Venus sixth disfavoured; Moon/lagna lord not sixth/eighth. Exact planet-placement prescriptions and exceptions must remain separate, not compressed to one empty-house rule.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/2
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-003-C01, VIVAH-003-C02, VIVAH-003-C03, VIVAH-003-C04. No predicate/effect evaluation or active count.
 
@@ -192,7 +192,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Three gandantas, kartari, Moon conjunction, birth-lagna/rashi eighth and twelfth amsha issues; vedha/lata/pata/upagraha; rising/setting/navamsha defects.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/3
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -218,7 +218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Visha-nadi starts are encoded by star in 6.49–51; length four nadis scaled by actual star duration /60. Numeric table not decoded here because typed witness is visibly broken; U for executable offsets.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/4
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -244,7 +244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Budha/Shukra/Guru in kendra/trikona cancel specified defect groups in 6.89, not every imaginable ban. Additional cancellation claims in 6.68,90–91; keep all scopes distinct.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/5
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -270,7 +270,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wednesday Abhijit is prohibited among weekday durmuhurtas; Abhijit nakshatra definition in 6.55 is a DIFFERENT entity.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/6
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/6
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -296,7 +296,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Upagraha in Kuru/Bahlika; pata-star in Kalinga/Vanga; lata in Saurashtra/Shalva; vedha all countries.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/7
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-008-P3C01, VIVAH-008-P3C02, VIVAH-008-P3C03, VIVAH-008-P3C04. No predicate/effect evaluation or active count.
 
@@ -312,7 +312,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Godhuli declared free of many election checks in 6.100, yet 6.102 gives restrictions. Preserve both.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/8
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -338,7 +338,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good Magha, Phalguna, Vaishakha, Jyeshtha; ordinary Kartika/Margashirsha. Some allow Pausha with Sun Capricorn and Chaitra with Sun Aries. Tamil Ashadha before Sun Cancer differs from Andhra/Karnataka objection.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/9
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/9
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-010-P3C01, VIVAH-010-P3C02, VIVAH-010-P3C03, VIVAH-010-P3C04, VIVAH-010-P3C05. No predicate/effect evaluation or active count.
 
@@ -354,7 +354,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject Krishna 11 through amavasya, rikta, 8,12,6; best Shukla 2,3,5,7,10,11,13.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/10
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/10
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-011-C01, VIVAH-011-C02, VIVAH-011-C03, VIVAH-011-C04. No predicate/effect evaluation or active count.
 
@@ -370,7 +370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Fri best; Sun/Sat middling; Tue rejected.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/11
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/11
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIVAH-012-C01, VIVAH-012-C02, VIVAH-012-C03. No predicate/effect evaluation or active count.
 
@@ -386,7 +386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Scan confirms printed Dhruva in rejected list with Vyatipata,Mrityu,Ganda,Vajra,Shula,Vishkambha,Atiganda,Vyaghata,Parigha. This is not merely an OCR error; keep printed reading unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/12
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/12
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -412,7 +412,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik expressly says Abhijit unsuitable for marriage and upanayana; contrast Narada witness below.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/13
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/13
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -438,7 +438,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Narada marriage chapter in blog witness allows Abhijit and godhuli, including regional godhuli preference. Blog chapter numbering 27 differs from 1906 contents chapter 29; edition unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/14
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -464,7 +464,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage rejectsKrishna11 throughamavasya.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/15
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/15
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -490,7 +490,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage rejectsrikta4/9/14.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/16
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/16
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -516,7 +516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage rejects8/12/6.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/17
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/17
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -542,7 +542,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage prefersShukla2/3/5/7/10/11/13.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/18
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/18
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -568,7 +568,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage prefersMon/Wed/Thu/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/19
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/19
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -594,7 +594,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage treatsSun/Sat asmiddling.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/20
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/20
 
 Disposition: COMPLETE_CLAUSE; effect ORDINARY; scope SOURCE_CLAUSE_ONLY.
 
@@ -620,7 +620,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman marriage rejectsTuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/21
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/21
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -646,7 +646,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC marriage: no planet7from lagna orMoon (jamitra).
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/22
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -672,7 +672,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC marriage: Mars8 disfavoured, exceptions in6.88 remain.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/23
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -698,7 +698,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC marriage: Venus6 disfavoured, exceptions in6.88 remain.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/24
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -724,7 +724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC marriage: Moon/lagna lord not6/8, preserve6.86–88 context.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/25
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -750,7 +750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/26
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/26
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -776,7 +776,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing fortnight prescribed for the four explicitly named rites.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/27
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/27
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -802,7 +802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: An auspicious star required, but this sutra gives no exhaustive named-star list.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/28
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -828,7 +828,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some authorities allow marriage at all times; retained as a separate authorial alternative, not a cancellation of every later dosha.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/29
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -854,7 +854,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Marriage must take account of high/low local and village customs; no modern state mapping is supplied.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/30
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -880,7 +880,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/31
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -906,7 +906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/32
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/32
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -932,7 +932,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Roga remainder8; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/33
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/33
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -958,7 +958,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Mrityu remainder1; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/34
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/34
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -984,7 +984,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman explicitly calls natal star inauspicious for marriage; same paragraph says nuptials favourable. The word-scope ambiguity is retained, not silently reconciled.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/35
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/35
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -1010,7 +1010,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Marriage star whitelist: Mrigashira, Hasta, Mula, Anuradha, Magha, Rohini, Revati, three Uttaras, Swati. Mula/Magha are not globally prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/36
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/36
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -1036,7 +1036,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The marriage-star prescription is qualified by absence of vedha.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/37
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1062,7 +1062,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Upagraha consideration is specified for Kuru/Bahlika.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/38
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1088,7 +1088,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pata-star consideration is specified for Kalinga/Vanga.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/39
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1114,7 +1114,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lata consideration is specified for Saurashtra/Shalva.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/40
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1140,7 +1140,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vedha consideration is specified for all countries.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/41
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1166,7 +1166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman: Magha, Phalguna, Vaishakha, Jyeshtha good; Kartika and Margashirsha ordinary.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/42
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1192,7 +1192,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some authorities permit Pausha when Sun is in Capricorn.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/43
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/43
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -1218,7 +1218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some authorities permit Chaitra when Sun is in Aries.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/44
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/44
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -1244,7 +1244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tamil practice permits Ashadha marriage before Sun enters Cancer.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/45
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1270,7 +1270,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman reports Andhra/Karnataka objection to the Ashadha practice; retain separately from Tamil permission.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/46
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1296,7 +1296,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Pushya excludes marriage, even though it is praised for other works.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/47
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/47
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -1322,7 +1322,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nirnayasindhu quotes Kaladarsha allowing all twelve months IF marriage at night; source’s historical category discussion retained, not a modern universal permit.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/48
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/48
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1348,7 +1348,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nibandha quotes Vatsya: entire year; different from Raibhya’s ayana condition.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/49
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1374,7 +1374,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nibandha quotes Raibhya: uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/50
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/50
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -1400,7 +1400,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nibandha reports Mandavya disciples excluding spring.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/51
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/51
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -1426,7 +1426,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nibandha quotes Narada good Magha/Phalguna/Vaishakha/Jyeshtha; Kartika/Margashirsha middling, others criticized. This is NOT direct Narada-samhita collation.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/52
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1452,7 +1452,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Abhijit and godhulika are expressly said auspicious for marriage AND maunjibandhana in29.144. They are named windows, not a duration algorithm. Direct scan evidence; retain conflict with modern blanket bans.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/53
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/53
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -1478,7 +1478,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Godhulika especially praised for Prachya and Kalinga; Abhijit praised in all countries. Ancient territory names are not silently mapped to present-day North/South presets.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/54
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/54
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1504,7 +1504,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Abhijit described at midday, with praise for removing faults. Neither a quantified interval nor automatic cancellation of every other rule is supplied here.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/55
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/55
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1530,7 +1530,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Revati supports marriage.
 
-Reversible pointer: frozen_pass3/rules.json#/vivah/rules/56
+Reversible pointer: frozen_rev3/rules.json#/vivah/rules/56
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -1556,7 +1556,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth or eighth pregnancy month. Month-lord strong; male sign/navamsha.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: SIMANTONNAYANA-001-P3C01, SIMANTONNAYANA-001-P3C02, SIMANTONNAYANA-001-P3C03, SIMANTONNAYANA-001-P3C04. No predicate/effect evaluation or active count.
 
@@ -1572,7 +1572,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Guru, Ravi, Bhauma (Thu/Sun/Tue), unlike Raman.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -1598,7 +1598,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mrigashira, Pushya, Mula, Shravana, Punarvasu, Hasta; verse also adds dhruva and Revati in later clause.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/2
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -1606,7 +1606,7 @@ Parent: None; full raw parent context retained, never a second active vote.
 
 Predicate/applicability AST: normalized_corpus.json active_rules entry SIMANTONNAYANA-003; no arbitrary expression evaluation.
 
-Limits: Dhruva-class alternative still not expanded.; MC2.2–8 glossary exists at frozen_pass3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary.
+Limits: Dhruva-class alternative still not expanded.; MC2.2–8 glossary exists at frozen_rev3/corpus.md#G02; source-local group adapter/cross-reference compilation remains an implementation gap, not proof of absent glossary.
 
 Exact override edges: NONE; no inferred edge.
 
@@ -1624,7 +1624,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject rikta, amavasya, 12,6,8 (arka=12 in numeric context); retain Sanskrit for specialist collation.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/3
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -1650,7 +1650,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Use woman’s Moon strength for marriage and pregnancy samskara; other works husband’s strength.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: SIMANTONNAYANA-005-P3C01, SIMANTONNAYANA-005-P3C02. No predicate/effect evaluation or active count.
 
@@ -1666,7 +1666,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona, malefics 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: SIMANTONNAYANA-006-P3C01, SIMANTONNAYANA-006-P3C02. No predicate/effect evaluation or active count.
 
@@ -1682,7 +1682,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth or seventh month, first conception; if missed, before delivery (attributed to Shankha).
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/6
 
 EXCLUDED SOURCE BUNDLE; replacement children: SIMANTONNAYANA-007-C01, SIMANTONNAYANA-007-C02, SIMANTONNAYANA-007-C03. No predicate/effect evaluation or active count.
 
@@ -1698,7 +1698,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Month predominates, so combustion can be ignored.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1724,7 +1724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject Sun/Tue/Sat; Mon/Wed/Thu/Fri good.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/8
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -1750,7 +1750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth, eighth, sixth, fifth or ninth month; terminal time birth; if not performed before delivery, rite with son in hand allowed.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/9
 
 EXCLUDED SOURCE BUNDLE; replacement children: SIMANTONNAYANA-010-P3C01, SIMANTONNAYANA-010-P3C02, SIMANTONNAYANA-010-P3C03. No predicate/effect evaluation or active count.
 
@@ -1766,7 +1766,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uses pumsavana factors; some extend Krishna to tenth. In difficulty allow 6,8,12,14,full moon; first 8/14/10 ghatis respectively excluded for 6/8/12. Fallback Rohini, Revati, three Uttaras; text recommends middle padas.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1792,7 +1792,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Piyushadhara quotes Brhaspati: Guru/Shukra combustion not a defect in month-prescribed rites; applied here in simanta commentary.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1818,7 +1818,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman simanta in pregnancy month5 or7.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/12
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -1844,7 +1844,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman simanta ordained onlyfirstconception.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/13
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -1870,7 +1870,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman simanta missed prescribed month: performbefore delivery (Shankha attribution).
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1896,7 +1896,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth pregnancy month.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/15
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -1922,7 +1922,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing fortnight.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/16
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -1948,7 +1948,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon conjoined with a masculine star; no named-star list silently inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -1974,7 +1974,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Follow detailed guidance given by elder women whose husbands and offspring live; records ritual authority as written, not an endorsement of exclusion.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2000,7 +2000,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: First pregnancy, fourth month (month clause).
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/19
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2026,7 +2026,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: First pregnancy (eligibility clause).
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/20
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2052,7 +2052,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Seventh month, first pregnancy. Month differs from Asvalayana/Apastamba fourth.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/21
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2078,7 +2078,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2104,7 +2104,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After pumsavana in first pregnancy, month4/6/8 for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/23
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2130,7 +2130,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/24
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -2156,7 +2156,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Narada gives simanta month4/6/8.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/25
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2182,7 +2182,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Narada excludes Tuesday for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/26
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -2208,7 +2208,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Narada excludes Sunday for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/27
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -2234,7 +2234,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Narada excludes Saturday for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/28
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -2260,7 +2260,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kaladipika quotation in simanta section prescribes bright fortnight; do not promote to direct Kaladipika-edition verification.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/29
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2286,7 +2286,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Perform simanta in the sixth or eighth pregnancy month.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/30
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2312,7 +2312,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The lord of the pregnancy month should be strong.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2338,7 +2338,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Use a male rising sign.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2364,7 +2364,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Use a male navamsha.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2390,7 +2390,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For marriage and pregnancy samskaras, examine the woman’s Moon strength.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2416,7 +2416,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The source contrasts other works, for which it prescribes husband’s Moon strength; this is scope evidence, not a pregnancy permission.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2442,7 +2442,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in kendra/trikona for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2468,7 +2468,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics in houses 3/6/11 for simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2494,7 +2494,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dharmasindhu witness gives fourth, eighth, sixth, fifth or ninth pregnancy month as alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/38
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2520,7 +2520,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Delivery is the terminal ordinary time for this rite.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2546,7 +2546,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: If omitted before birth, performance holding the son is allowed in this source.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/40
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -2572,7 +2572,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sixth or eighth month of FIRST pregnancy.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/41
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/41
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2598,7 +2598,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Pregnancy month lord and Moon strong in joint pumsavana/simanta section.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/42
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2624,7 +2624,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth or eighth pregnancy month.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/43
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/43
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2650,7 +2650,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia documents sixth/eighth pregnancy month OR community/family custom. Does not make seventh-month folk celebration identical to every Vedic simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/44
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/44
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -2676,7 +2676,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia says male nakshatra for simanta; exact list not supplied in this subentry.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/45
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2702,7 +2702,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia describes first-pregnancy, once-only woman’s rite; custom/textual account, not universal consensus.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/46
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2728,7 +2728,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Marathi press documents Dohale Jevan in seventh pregnancy month. This is a described celebration custom, NOT primary-sutra simanta rule or clinical assertion.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/47
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/47
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2754,7 +2754,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Fourth/sixth/eighth pregnancy month in18.1.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/48
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/48
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -2780,7 +2780,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Pregnancy month lord strong.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/49
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2806,7 +2806,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Couple’s Chandra strength required; both spouses, not woman-only silently imposed.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/50
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2832,7 +2832,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Couple’s Tara strength required.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/51
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2858,7 +2858,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Root18.2 contains unnegated locative Tue/Thu/Sun. Own reading positive weekday branch; Hindi translation rejects the same days. Unresolved, not executable permission.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/52
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2884,7 +2884,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Hindi commentary on18.2 includes Tue/Thu/Sun in items to reject, unlike root’s positive-looking locative. Preserve both readings.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/53
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/53
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2910,7 +2910,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Exclude tikshna/mishra/ugra stars.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/54
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/54
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2936,7 +2936,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth house clear.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/55
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/55
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2962,7 +2962,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Benefics in5/9/kendras.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/56
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/56
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -2988,7 +2988,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Malefics in3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/57
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/57
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3014,7 +3014,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Moon not12/8/1 in this simanta witness.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/58
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/58
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3040,7 +3040,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu supports simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/59
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/59
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -3066,7 +3066,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha/Shatabhisha/Revati permit simanta in the separately named star lists.
 
-Reversible pointer: frozen_pass3/rules.json#/simantonnayana/rules/60
+Reversible pointer: frozen_rev3/rules.json#/simantonnayana/rules/60
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -3092,7 +3092,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Third pregnancy month; previous simanta factors imported by explicit cross-reference.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-001-P3C01, PUMSAVANA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -3108,7 +3108,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Explicit previous-rule cross-reference to MC 5.8, not a modern universal list.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3134,7 +3134,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Marathi Dharmasindhu witness: when pregnancy evident, second/fourth/sixth/eighth months, or along with simanta; every pregnancy.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-003-P3C01, PUMSAVANA-003-P3C02. No predicate/effect evaluation or active count.
 
@@ -3150,7 +3150,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shukla fifth through Krishna fifth, excluding 4/9/14 and full moon.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-004-P3C01, PUMSAVANA-004-P3C02. No predicate/effect evaluation or active count.
 
@@ -3166,7 +3166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun/Tue/Thu; some books also Mon/Wed/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-005-P3C01, PUMSAVANA-005-P3C02. No predicate/effect evaluation or active count.
 
@@ -3182,7 +3182,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pushya, Shravana, Hasta, Punarvasu, Mrigashira, Abhijit, Mula, Anuradha, Ashvini; priority Pushya, then Shravana, then Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-006-P3C01, PUMSAVANA-006-P3C02. No predicate/effect evaluation or active count.
 
@@ -3198,7 +3198,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: All except Gemini, Cancer, Virgo.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3224,7 +3224,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eighth empty; benefics kendra/trikona; Moon lagna or twelfth and Venus aspecting lagna favoured.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-008-C01, PUMSAVANA-008-C02, PUMSAVANA-008-C03, PUMSAVANA-008-C04. No predicate/effect evaluation or active count.
 
@@ -3240,7 +3240,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jatukarnya in Prayogaparijata: second/third or with simanta; Brhaspati: third except grsti (previously delivered woman), for whom4/6/8; Yama first/second. Preserve distinctions rather than choose one month.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/8
 
 EXCLUDED SOURCE BUNDLE; replacement children: PUMSAVANA-009-P3C01, PUMSAVANA-009-P3C02, PUMSAVANA-009-P3C03, PUMSAVANA-009-P3C04. No predicate/effect evaluation or active count.
 
@@ -3256,7 +3256,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyotirnibandha quoting Vasishtha: Sunday/Tuesday/Thursday beneficial, Monday/Wednesday/Friday/Saturday adverse. Not an independently verified Vasishtha-samhita verse.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3282,7 +3282,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Third pregnancy month when pregnancy signs evident.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3308,7 +3308,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject4/6/8/9/12/14/full/new Moon for pumsavana in Raman.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3334,7 +3334,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Fri favourable for pumsavana in Raman; differs from MC/NS Sun/Tue/Thu.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3360,7 +3360,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana: eighth house empty.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3386,7 +3386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana: benefics in kendra or trikona.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3412,7 +3412,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana: Moon in lagna or12 favourable.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3438,7 +3438,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana: Venus aspect on lagna favourable.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3464,7 +3464,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Conditional procedure if the Upanisadic rite is not studied: third pregnancy month. Preserve the conditional context, not a universal third-month override.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3490,7 +3490,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The same conditional procedure selects Tishya/Pushya.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3516,7 +3516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: When pregnancy is manifest, Tishya/Pushya star; manifest pregnancy is a prerequisite, no numerical month in root.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3542,7 +3542,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana when pregnancy is evident OR in the third month; root athava is retained as an alternative, not an AND.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3568,7 +3568,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pushya OR Shravana Moon for pumsavana.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3594,7 +3594,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude Cancer/Gemini/Virgo.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3620,7 +3620,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta tithis.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3646,7 +3646,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eighth house pure in pumsavana.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3672,7 +3672,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Fri in this witness, contrasting MC Sun/Tue/Thu.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3698,7 +3698,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana in the third pregnancy month in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3724,7 +3724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Other simanta factors are imported by explicit cross-reference, not by assumed identity of rites.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3750,7 +3750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Marathi Dharmasindhu: when pregnancy is evident, second/fourth/sixth/eighth months or together with simanta are alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3776,7 +3776,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: This source prescribes pumsavana in every pregnancy.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3802,7 +3802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pumsavana permitted interval: Shukla fifth through Krishna fifth.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3828,7 +3828,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Within that interval exclude 4/9/14 and full Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3854,7 +3854,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Main weekday prescription Sun/Tue/Thu.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3880,7 +3880,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Other books additionally permit Mon/Wed/Fri; a separately attributed alternative, not consensus.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3906,7 +3906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Whitelist Pushya, Shravana, Hasta, Punarvasu, Mrigashira, Abhijit, Mula, Anuradha, Ashvini.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3932,7 +3932,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Priority order among preferred stars: Pushya, then Shravana, then Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3958,7 +3958,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jatukarnya in Prayogaparijata: second/third pregnancy month, or with simanta.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -3984,7 +3984,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Brhaspati: third month, except previously delivered woman (grsti).
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4010,7 +4010,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For grsti, Brhaspati instead permits fourth/sixth/eighth month.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4036,7 +4036,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Yama: first/second month.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4062,7 +4062,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Second or third pregnancy month.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4088,7 +4088,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu/Pushya/Mula/Shravana/Mrigashira/Hasta in the pumsavana-adi prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/41
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4114,7 +4114,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Thu/Tue/Sun in this verse; verse17 gives a second list, kept separately.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/42
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4140,7 +4140,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fri/Mon/Wed/Thu in verse17; not collapsed with verse16 as one unanimous list.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/43
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/43
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4166,7 +4166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Before fetal movement (spandana), not a fixed numbered month in THIS Garuda witness.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/44
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/44
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4192,7 +4192,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Third OR odd pregnancy month, as in Sanskrit and Hindi of17.1; no invented fixed second-month prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/pumsavana/rules/45
+Reversible pointer: frozen_rev3/rules.json#/pumsavana/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4218,7 +4218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Three Uttaras, Mrigashira, Hasta, Anuradha, Rohini, Swati, Shravana, Dhanishtha, Shatabhisha good; Chitra/Punarvasu/Pushya/Ashvini middling.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: GARBHADHANA-001-P3C01, GARBHADHANA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -4234,7 +4234,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid bhadra,6,parva,rikta, sandhya, first four menstrual nights.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: GARBHADHANA-002-P3C01, GARBHADHANA-002-P3C02, GARBHADHANA-002-P3C03, GARBHADHANA-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -4250,7 +4250,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject Tue/Sun/Sat.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4276,7 +4276,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eclipse days, vyatipata, vaidhriti, first half parigha, parents’ shraddha day, day-time, gandanta and birth/eighth star exclusions.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: GARBHADHANA-004-P3C01, GARBHADHANA-004-P3C02, GARBHADHANA-004-P3C03, GARBHADHANA-004-P3C04, GARBHADHANA-004-P3C05, GARBHADHANA-004-P3C06, GARBHADHANA-004-P3C07. No predicate/effect evaluation or active count.
 
@@ -4292,7 +4292,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona, malefics 3/6/11; male-planet-aspected lagna, Moon odd navamsha, even night.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: GARBHADHANA-005-P3C01, GARBHADHANA-005-P3C02, GARBHADHANA-005-P3C03, GARBHADHANA-005-P3C04, GARBHADHANA-005-P3C05. No predicate/effect evaluation or active count.
 
@@ -4308,7 +4308,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ritual bathing after three nights from onset of menstruation in conception-rite context; historical prescription, not a claim about fertility timing.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4334,7 +4334,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Preliminary cooked-offering performed early in the morning in this conception rite; not a general hora whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4360,7 +4360,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good: three Uttaras, Mrigashira, Hasta, Anuradha, Rohini, Swati, Shravana, Dhanishtha, Shatabhisha.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4386,7 +4386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Middling, separately: Chitra/Punarvasu/Pushya/Ashvini.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4412,7 +4412,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid bhadra; retain source term and interpretation uncertainty rather than infer tithi-Bhadra.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4438,7 +4438,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid sixth, parva and rikta tithis.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4464,7 +4464,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid sandhya for garbhadhana; this is time-of-day, not planetary hora.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4490,7 +4490,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude the first four menstrual nights; do not turn this historical ritual rule into medical advice.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4516,7 +4516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid eclipse days for garbhadhana.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4542,7 +4542,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Vyatipata and Vaidhriti.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4568,7 +4568,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude the first half of Parigha, not necessarily its entire span.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4594,7 +4594,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid parents’ shraddha day.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4620,7 +4620,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid daytime; time-of-day rule, not planetary hora.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4646,7 +4646,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid gandanta.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4672,7 +4672,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid birth and eighth stars as specified in the parent citation.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4698,7 +4698,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in kendra/trikona.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4724,7 +4724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics in 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4750,7 +4750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lagna aspected by male planets.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4776,7 +4776,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon in odd navamsha, as read in this source; preserve against differing witnesses.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4802,7 +4802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even menstrual night; counting epoch remains menstrual commencement, not civil date parity.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4828,7 +4828,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude birth star, Bharani, Mula, Revati and Magha.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4854,7 +4854,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Vyatipata and Vaidhriti.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4880,7 +4880,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude half of Parigha; this short verse does not specify which half.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4906,7 +4906,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude parents’ shraddha day.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4932,7 +4932,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude twilight and daytime.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4958,7 +4958,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude the first four menstrual days.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -4984,7 +4984,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Vishti.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5010,7 +5010,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude solar ingress.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5036,7 +5036,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Svati, Hasta, Anuradha, Rohini, Shravana/Dhanishtha/Shatabhisha, three Uttaras and Mrigashira praised.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5062,7 +5062,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Even menstrual nights prescribed; keep menstrual counting epoch.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5088,7 +5088,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Moon in yugamsha: own reading even navamsha; preserve against MC odd-navamsa interpretation without reconciliation.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5114,7 +5114,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Chitra/Punarvasu/Pushya/Ashvini middling, not the same grade as main whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5140,7 +5140,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Garbhadhana-adi pregnancy rites exempted from Guru/Shukra asta defect in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5166,7 +5166,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Garbhadhana-adi pregnancy rites exempted from malamasa defect; malamasa equivalence to adhika is an interpretation, not a quoted identity.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5192,7 +5192,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Garbhadhana during rtu; clinical fertility timing is not inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5218,7 +5218,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Historical desired-son branch excludes Revati/Mula/Ashlesha/Magha; never a clinically effective sex-selection claim.
 
-Reversible pointer: frozen_pass3/rules.json#/garbhadhana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/garbhadhana/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5244,7 +5244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jatakarma and related rites on 11th/12th day in this compressed passage; precise scope of adi must be checked in commentary.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/0
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5270,7 +5270,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Parva and rikta excluded in 5.11; auspicious day and mridu/dhruva/kshipra stars.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/1
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: JATAKARMA-002-P3C01, JATAKARMA-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -5286,7 +5286,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth-time rite and ritual-impurity handling must be separated from postponed rite. This section contains birth-triggered purification and delayed performance conditions; not a blanket auspicious-day scheduler.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/2
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5312,7 +5312,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: If father under Jyotishtoma diksha, defer until avabhrtha; some defer under death impurity until it ends; immediate purification for birth impurity.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/3
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: JATAKARMA-004-P3C01, JATAKARMA-004-P3C02, JATAKARMA-004-P3C03. No predicate/effect evaluation or active count.
 
@@ -5328,7 +5328,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: At birth, before handling by others; historical rite only, no neonatal feeding advice.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/4
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5354,7 +5354,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jatakarma before nabhivardhana (cord-cutting); historical ritual relation, not clinical management.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/5
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5380,7 +5380,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth triggers lighting the fire and offering while holding the newborn; historical household rite, not neonatal clinical advice.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/6
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5406,7 +5406,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Speak vak three times close to right ear in birth-rite sequence; no planetary election supplied.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/7
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5432,7 +5432,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude parva and rikta in the postponed-rite passage MC 5.11.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/8
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5458,7 +5458,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/dhruva/kshipra stars in that postponed-rite passage.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/9
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5484,7 +5484,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Father under Jyotishtoma initiation: defer until avabhrtha.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/10
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5510,7 +5510,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some authorities defer under death impurity until it ends.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/11
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5536,7 +5536,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth impurity has an immediate-purification provision; distinguish from death impurity.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/12
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5562,7 +5562,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Father performs jatakarma immediately at birth.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/13
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5588,7 +5588,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Alternatively eleventh or twelfth day.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/14
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5614,7 +5614,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Only when prescribed time has passed: Revati/Ashvini, Pushya, Punarvasu, Anuradha, Shravana trio, Hasta trio, Rohini/Mrigashira, three Uttaras.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/15
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5640,7 +5640,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: At birth.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/16
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5666,7 +5666,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Father performs birth rites and abhyudaya shraddha; ritual prerequisite, not lunar election filter.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/17
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5692,7 +5692,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth-time OR end of sutaka are alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/18
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5718,7 +5718,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Pitri-pujana precedes birth rite in this verse.
 
-Reversible pointer: frozen_pass3/rules.json#/jatakarma/rules/19
+Reversible pointer: frozen_rev3/rules.json#/jatakarma/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5744,7 +5744,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Neonatal worship in the lying-in room on the sixth day; this passage is event-relative, not lunar tithi6.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/0
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/0
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -5770,7 +5770,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The same verse also prescribes worship on the twenty-first day; distinct event from neonatal sixth-day worship.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/1
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -5796,7 +5796,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Monthly Shukla Shashthi festival is separately prescribed; do not transfer this lunar-tithi condition to the neonatal sixth-day clause.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/2
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/2
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -5822,7 +5822,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Independent named-work witness also places neonatal worship on day6; textual parallel does not establish independent transmission.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/3
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/3
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -5848,7 +5848,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Baudhayaniya Brahmakarmasamuccaya allows the sixth OR seventh birth-relative day according to custom; this is a later paddhati, not a direct Baudhayana Grhyasutra verse.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/4
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/4
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -5874,7 +5874,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Brahmakarmasamuccaya procedure prescribes the first yama of night; numerical definition of yama not supplied here.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/5
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -5900,7 +5900,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik explicitly says no special muhurta is required because this is performed on the sixth birth-relative day. This is modern guidance; do not invent planetary exemptions attributed to the Purana.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/6
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/6
 
 Disposition: COMPLETE_CLAUSE; effect EXEMPTION_DECLARATION; scope SOURCE_CLAUSE_ONLY.
 
@@ -5926,7 +5926,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Neonatal rite in the lying-in room (location clause separate from day6).
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/7
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/7
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -5952,7 +5952,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Puja representation may be on salagrama, pot, banyan base OR a wall doll; alternatives preserved, not jointly required.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/8
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/8
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -5978,7 +5978,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Samskararatnamala quotation gives pradosha worship; mediated witness only, not direct verification of that quoted work.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/9
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6004,7 +6004,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Purana identifies Shashthi as Devaseṇa, wife of Skanda; preserve named identity without harmonizing with modern Katyayani description.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/10
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6030,7 +6030,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik modern ritual account identifies deity as Katyayani/sixth Durga; this is a modern documented custom-account, not direct Purana evidence.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/11
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6056,7 +6056,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fifth day from birth: worship Jivanti; distinguish from sixth-day Shashthi.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/12
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/12
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -6082,7 +6082,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fifth-day Jivanti worship at night.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/13
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/13
 
 Disposition: PARTIAL; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -6108,7 +6108,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sixth day from birth: worship Shashthika. It is a birth-relative day, NOT a monthly shashthi-tithi computation.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/14
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/14
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -6134,7 +6134,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sixth-day observance includes songs and vigil; the night modifier is explicit for fifth-day clause, while vigil is prescribed for sixth.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/15
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/15
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -6160,7 +6160,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia documents Shashthi worship on sixth day after birth.
 
-Reversible pointer: frozen_pass3/rules.json#/chhathi_shashthi_puja/rules/16
+Reversible pointer: frozen_rev3/rules.json#/chhathi_shashthi_puja/rules/16
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -6186,7 +6186,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Main time: Brahmana 12th or 11th day (some 10th); Kshatriya/Vaishya 13th/16th; Shudra 22nd day or month. Secondary times month/100 days/year stated. These are historical source categories, not recommended discrimination.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6212,7 +6212,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: At main prescribed time auspicious tithi/nakshatra/chandrabala need not be checked; after it, check. Yet vaidhriti/vyatipata/sankranti/eclipse/amavasya/bhadra prohibited even at main time. Adhika and Guru/Shukra asta no defect. Afternoon/night prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: NAMKARANA-002-P3C01, NAMKARANA-002-P3C02, NAMKARANA-002-P3C03, NAMKARANA-002-P3C04, NAMKARANA-002-P3C05, NAMKARANA-002-P3C06, NAMKARANA-002-P3C07, NAMKARANA-002-P3C08, NAMKARANA-002-P3C09, NAMKARANA-002-P3C10. No predicate/effect evaluation or active count.
 
@@ -6228,7 +6228,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Fri for postponed performance.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6254,7 +6254,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ashvini, three Uttaras, Rohini, Mrigashira, Punarvasu, Pushya, Hasta, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, Revati.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6280,7 +6280,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Taurus/Leo/Scorpio recommended.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6306,7 +6306,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: 10th,12th,16th day; otherwise auspicious day.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6332,7 +6332,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman naming rejects4/6/8/9/12/14/full/new Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6358,7 +6358,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman naming requires eighth house unoccupied.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6384,7 +6384,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: A name is assigned in the birth-rite sequence; do not confuse this with a universally mandated public naming date.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6410,7 +6410,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Male name may have two OR four syllables; alternatives not cumulative.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6436,7 +6436,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth-star name is declared at birth.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6462,7 +6462,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth-star name is secret.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6488,7 +6488,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Public naming on tenth day after mother rises and bathes; retain procedure condition.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6514,7 +6514,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Naming tenth OR twelfth day; auspicious tithi/muhurta/star alternatives in second half not normalized as universal hard AND.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6540,7 +6540,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Secret birth-rite name Veda; distinct from later public name and not a conflicting10/12-day public ceremony rule.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6566,7 +6566,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: At the main prescribed time, ordinary auspicious tithi/nakshatra/chandrabala need not be checked.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6592,7 +6592,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After the main prescribed time, ordinary auspicious-time checks apply.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6618,7 +6618,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even at the main time, Vaidhriti and Vyatipata remain prohibited in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6644,7 +6644,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even at the main time, sankranti remains prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6670,7 +6670,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even at the main time, eclipse remains prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6696,7 +6696,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even at the main time, amavasya remains prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6722,7 +6722,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even at the main time, bhadra remains prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6748,7 +6748,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Adhika month does not constitute a defect for naming in this source.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6774,7 +6774,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter/Venus setting does not constitute a naming defect in this source.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6800,7 +6800,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Afternoon and night prohibited; time-of-day, not planetary hora.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6826,7 +6826,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eleventh day.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6852,7 +6852,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Father names child on tenth day; preserved against Garuda eleventh-day prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6878,7 +6878,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia gives twelfth day OR customary appropriate time.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6904,7 +6904,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Naming at end of sutaka, according to family convention; exact numbered day not supplied by root20.1.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6930,7 +6930,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: For delayed naming after country/time interruption: Jupiter and Venus not set. Scope is postponed performance.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6956,7 +6956,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: For that delayed naming: uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -6982,7 +6982,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Chara/sthira/mridu/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7008,7 +7008,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Chandra strength required for delayed naming.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7034,7 +7034,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Tara strength required for delayed naming.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7060,7 +7060,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/namkarana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/namkarana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7086,7 +7086,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth month or twelfth day; use travel times by explicit cross-reference.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: NISHKRAMANA-001-P3C01, NISHKRAMANA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -7102,7 +7102,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyotirnibandha quoting Yama: third/fourth month; Sun sight in third, Moon in fourth. Madanaratna permits at annaprashana.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: NISHKRAMANA-002-P3C01, NISHKRAMANA-002-P3C02, NISHKRAMANA-002-P3C03, NISHKRAMANA-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -7118,7 +7118,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira; favourable tara and Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: NISHKRAMANA-003-P3C01, NISHKRAMANA-003-P3C02, NISHKRAMANA-003-P3C03. No predicate/effect evaluation or active count.
 
@@ -7134,7 +7134,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Thu/Fri; no rikta; lagna benefic-aspected. Sanskrit sign string includes mrgari; Marathi rendering only Virgo/Aquarius/Libra/Leo; exact sign parsing U.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7160,7 +7160,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth month for infant leaving the house.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7186,7 +7186,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth month or twelfth day from birth are alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7212,7 +7212,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel-time rules are imported by explicit cross-reference, not all journey-specific rituals.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7238,7 +7238,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Yama as quoted: third/fourth month for outing.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7264,7 +7264,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun sighting is prescribed in the third month.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7290,7 +7290,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon sighting is prescribed in the fourth month.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7316,7 +7316,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Madanaratna alternatively permits outing at annaprashana.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7342,7 +7342,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7368,7 +7368,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Favourable tara strength required.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7394,7 +7394,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Favourable Moon strength required.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7420,7 +7420,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fourth month from birth.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7446,7 +7446,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Alternative twelfth day from birth.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7472,7 +7472,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Use travel-prescribed day factors by explicit cross-reference.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7498,7 +7498,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth month.
 
-Reversible pointer: frozen_pass3/rules.json#/nishkramana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/nishkramana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7524,7 +7524,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Boys even months beginning sixth; girls odd months beginning fifth.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-001-P3C01, ANNAPRASHANA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -7540,7 +7540,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta,nanda,8,amavasya,dvadashi.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-002-C01, ANNAPRASHANA-002-C02, ANNAPRASHANA-002-C03. No predicate/effect evaluation or active count.
 
@@ -7556,7 +7556,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude Sat/Tue/Sun.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7582,7 +7582,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva,mridu,laghu,chara. Some reject Anuradha/Shatabhisha/Swati/birth-star; this is explicitly some authors, not consensus.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-004-P3C01, ANNAPRASHANA-004-P3C02. No predicate/effect evaluation or active count.
 
@@ -7598,7 +7598,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid birth-lagna’s eighth (including amsha), Pisces/Aries/Scorpio.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-005-P3C01, ANNAPRASHANA-005-P3C02. No predicate/effect evaluation or active count.
 
@@ -7614,7 +7614,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tenth empty; benefics kendra/trikona/third, malefics 3/6/11; Moon not 1/6/8.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-006-P3C01, ANNAPRASHANA-006-P3C02, ANNAPRASHANA-006-P3C03, ANNAPRASHANA-006-P3C04. No predicate/effect evaluation or active count.
 
@@ -7630,7 +7630,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Narada in Parijata: solar sixth, or eighth/ninth/tenth/twelfth or completed year. Laugakshi permits after teeth; Shankha half-year/year. Jyotirnibandha: boys sixth/eighth, girls fifth/seventh.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/6
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-007-P3C01, ANNAPRASHANA-007-P3C02, ANNAPRASHANA-007-P3C03, ANNAPRASHANA-007-P3C04. No predicate/effect evaluation or active count.
 
@@ -7646,7 +7646,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha quoted: birth-star favourable for annaprashana, upanayana, coronation; unfavourable marriage/simanta/travel. Direct conflict with MC some-authors restriction.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: ANNAPRASHANA-008-P3C01, ANNAPRASHANA-008-P3C02. No predicate/effect evaluation or active count.
 
@@ -7662,7 +7662,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Month is most important; combustion ignored.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7688,7 +7688,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman first food months6/8/9/12.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7714,7 +7714,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman first food requires tenth house unoccupied.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7740,7 +7740,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC annaprashana rejectsrikta4/9/14.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7766,7 +7766,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC annaprashana rejectsnanda; exactscopeconflictswithMarathipratipadaglossa andrequirescommentary.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7792,7 +7792,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC annaprashana rejects8/amavasya/dvadashi.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7818,7 +7818,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth month.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7844,7 +7844,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same ritual procedure for a girl; sutra does not establish an odd-month rule.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7870,7 +7870,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth month counted from birth.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7896,7 +7896,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth month.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7922,7 +7922,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth month; family auspicious custom is explicitly acknowledged in same verse.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7948,7 +7948,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Even month from sixth OR after a year, for boys; keep timing alternatives rather than automatic intersection with all named-month lists.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -7974,7 +7974,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Odd months prescribed for girls.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8000,7 +8000,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8026,7 +8026,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8052,7 +8052,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Boy: even pregnancy-independent age months beginning sixth.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8078,7 +8078,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Girl: odd age months beginning fifth.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8104,7 +8104,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Main star groups: dhruva/mridu/laghu/chara.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8130,7 +8130,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some authors reject Anuradha/Shatabhisha/Swati/birth star; retain as attributed restriction, not consensus.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8156,7 +8156,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid the eighth of birth lagna, including amsha.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8182,7 +8182,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Pisces/Aries/Scorpio.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8208,7 +8208,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tenth house empty.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8234,7 +8234,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona/third.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8260,7 +8260,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8286,7 +8286,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon not in 1/6/8.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8312,7 +8312,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Narada in Parijata: solar sixth, eighth/ninth/tenth/twelfth month, or completed year.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8338,7 +8338,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Laugakshi permits after teeth appear.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8364,7 +8364,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shankha permits half-year/year.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8390,7 +8390,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyotirnibandha: boys sixth/eighth, girls fifth/seventh.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8416,7 +8416,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Vasishtha: birth star favourable for annaprashana/upanayana/coronation; activity scope retained.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8442,7 +8442,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same quoted authority: birth star unfavourable for marriage/simanta/travel; contrasting scope evidence, not annaprashana ban.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8468,7 +8468,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Infant annaprashana included in exemption from Guru/Shukra asta.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8494,7 +8494,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Main stars Revati/Ashvini, Pushya/Punarvasu/Anuradha, Shravana trio, Hasta trio, Rohini/Mrigashira, Uttaras.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8520,7 +8520,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Pisces/Aries/Scorpio rising.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/41
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8546,7 +8546,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Boy even months beginning sixth; one sex-scoped age predicate.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/42
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8572,7 +8572,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Girl odd months beginning fifth.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/43
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/43
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8598,7 +8598,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Some authors reject Shatabhisha/Svati/Anuradha/birth-star; retain disagreement within this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/44
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/44
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8624,7 +8624,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth month.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/45
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8650,7 +8650,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Boy sixth/eighth month.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/46
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8676,7 +8676,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Girl fifth/seventh month.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/47
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/47
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8702,7 +8702,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta, tithi-kshaya, nanda,12/8/new Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/48
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/48
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8728,7 +8728,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Chara/sthira/mridu/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/49
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8754,7 +8754,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Tenth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/50
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8780,7 +8780,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Moon not12/6/8.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/51
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8806,7 +8806,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
-Reversible pointer: frozen_pass3/rules.json#/annaprashana/rules/52
+Reversible pointer: frozen_rev3/rules.json#/annaprashana/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8832,7 +8832,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Odd years from third; avoid Chaitra; uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-001-P3C01, MUNDAN_CHUDAKARANA-001-P3C02, MUNDAN_CHUDAKARANA-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -8848,7 +8848,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Mon/Fri/Thu; favourable matching lagna and amsha.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-002-P3C01, MUNDAN_CHUDAKARANA-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -8864,7 +8864,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid 8,12,rikta,pratipada,6,parva.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8890,7 +8890,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/chara/laghu with Jyeshtha, but not Anuradha; not birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-004-P3C01, MUNDAN_CHUDAKARANA-004-P3C02. No predicate/effect evaluation or active count.
 
@@ -8906,7 +8906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid natal-lagna eighth; eighth empty; malefics 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-005-P3C01, MUNDAN_CHUDAKARANA-005-P3C02, MUNDAN_CHUDAKARANA-005-P3C03. No predicate/effect evaluation or active count.
 
@@ -8922,7 +8922,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mother pregnancy beyond fifth month prohibits for young child; older than fifth year allowed; menstruating/puerperal mother prohibition. Taradosha can be mitigated by Moon strength under 5.32.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-006-P3C01, MUNDAN_CHUDAKARANA-006-P3C02, MUNDAN_CHUDAKARANA-006-P3C03, MUNDAN_CHUDAKARANA-006-P3C04. No predicate/effect evaluation or active count.
 
@@ -8938,7 +8938,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: From birth or conception: first/second/third/fifth year or with upanayana per family custom; Magha/Phalguna/Vaishakha/Jyeshtha; no birth month or adhika; eldest not Jyeshtha.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/6
 
 EXCLUDED SOURCE BUNDLE; replacement children: MUNDAN_CHUDAKARANA-007-P3C01, MUNDAN_CHUDAKARANA-007-P3C02, MUNDAN_CHUDAKARANA-007-P3C03, MUNDAN_CHUDAKARANA-007-P3C04, MUNDAN_CHUDAKARANA-007-P3C05. No predicate/effect evaluation or active count.
 
@@ -8954,7 +8954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shukla good; Krishna except last three tithis.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -8980,7 +8980,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: 2,3,5,7,10,11,13 recommended.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9006,7 +9006,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9032,7 +9032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing fortnight prescribed for the four explicitly named rites.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9058,7 +9058,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: An auspicious star required, but this sutra gives no exhaustive named-star list.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9084,7 +9084,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Third year OR according to family custom.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9110,7 +9110,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Arrange hair according to family custom.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9136,7 +9136,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Third year counted from birth.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9162,7 +9162,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu for caula.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9188,7 +9188,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Hair arrangement according to family practice, root following Rshi-pattern clause.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9214,7 +9214,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9240,7 +9240,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: First OR third year for the named dvijati population; the verse cites sruti but remains direct Smriti evidence here.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9266,7 +9266,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9292,7 +9292,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Odd years from the third.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9318,7 +9318,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9344,7 +9344,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana prescribed.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9370,7 +9370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Mon/Fri/Thu.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9396,7 +9396,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Favourable matching lagna and amsha.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9422,7 +9422,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/chara/laghu groups with Jyeshtha, but excluding Anuradha.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9448,7 +9448,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not use birth star in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9474,7 +9474,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid natal-lagna eighth.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9500,7 +9500,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eighth house empty.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9526,7 +9526,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9552,7 +9552,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mother pregnant beyond fifth month prohibits haircut for young child.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9578,7 +9578,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Child older than fifth year exempted from the maternal-pregnancy prohibition.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9604,7 +9604,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Menstruating/puerperal mother prohibition retained separately.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9630,7 +9630,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Taradosha mitigation by Moon strength under MC 5.32; do not extend to every defect.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9656,7 +9656,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: From birth/conception: first/second/third/fifth year or with upanayana, according to family custom.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9682,7 +9682,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Magha/Phalguna/Vaishakha/Jyeshtha month list.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9708,7 +9708,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid birth month.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9734,7 +9734,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid adhika month.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9760,7 +9760,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For eldest child avoid Jyeshtha month.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9786,7 +9786,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha is favourable for chaula.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9812,7 +9812,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Completed first year OR odd year beginning third, alternatives preserved.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9838,7 +9838,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/41
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9864,7 +9864,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/42
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9890,7 +9890,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Wed/Thu/Fri/Mon main list.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/43
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/43
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9916,7 +9916,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Mother beyond five months pregnant prohibits for young child; exception child over five years is a separate record.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/44
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/44
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9942,7 +9942,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Child older than five years exempted from maternal-pregnancy prohibition.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/45
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9968,7 +9968,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chaula according to family tradition.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/46
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -9994,7 +9994,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Third/fifth year OR family convention.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/47
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/47
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10020,7 +10020,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/48
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/48
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10046,7 +10046,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Jupiter/Venus not set.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/49
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10072,7 +10072,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: No parva/rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/50
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10098,7 +10098,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Fri/Wed/Thu/Mon.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/51
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10124,7 +10124,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/52
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10150,7 +10150,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Moon not6/8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/53
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/53
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10176,7 +10176,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
-Reversible pointer: frozen_pass3/rules.json#/mundan_chudakarana/rules/54
+Reversible pointer: frozen_rev3/rules.json#/mundan_chudakarana/rules/54
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10202,7 +10202,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: 6th/7th/8th month or odd year; day 12/16 alternative. Avoid Chaitra/Pausha/avama, Hari-sleep, birth month, even year.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/0
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: KARNAVEDHA-001-P3C01, KARNAVEDHA-001-P3C02, KARNAVEDHA-001-P3C03, KARNAVEDHA-001-P3C04, KARNAVEDHA-001-P3C05, KARNAVEDHA-001-P3C06. No predicate/effect evaluation or active count.
 
@@ -10218,7 +10218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Thu/Fri/Mon.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/1
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10244,7 +10244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shravana,Dhanishtha,Punarvasu,mridu,laghu; birth star excluded.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/2
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: KARNAVEDHA-003-P3C01, KARNAVEDHA-003-P3C02. No predicate/effect evaluation or active count.
 
@@ -10260,7 +10260,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/3
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: KARNAVEDHA-004-C01, KARNAVEDHA-004-C02, KARNAVEDHA-004-C03, KARNAVEDHA-004-C04. No predicate/effect evaluation or active count.
 
@@ -10276,7 +10276,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: GRETIL base at 99.6: Pushya,Mrigashira,Chitra,Shravana,Revati; variant parallel at Kern 98.17 has similar text. Do not duplicate as independent authorities.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/4
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10302,7 +10302,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman ear boring allows forenoon or afternoon, never night.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/5
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10328,7 +10328,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC karnavedha eighthclear.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/6
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10354,7 +10354,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC karnavedha beneficskendra/trikona/3/11.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/7
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10380,7 +10380,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC karnavedha malefics3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/8
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10406,7 +10406,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC karnavedha Jupiterlagnaespeciallygood.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/9
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10432,7 +10432,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixth/seventh/eighth month or odd year; day 12/16 are alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/10
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10458,7 +10458,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Chaitra/Pausha.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/11
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10484,7 +10484,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid avama.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/12
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10510,7 +10510,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Hari-sleep interval; endpoints not invented here.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/13
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10536,7 +10536,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid birth month.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/14
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10562,7 +10562,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid even year.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/15
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10588,7 +10588,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shravana/Dhanishtha/Punarvasu/mridu/laghu.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/16
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10614,7 +10614,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/17
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10640,7 +10640,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Revati/Ashvini, Pushya, Punarvasu/Anuradha, Shravana/Dhanishtha, Chitra/Mrigashira/Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/18
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10666,7 +10666,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Twelfth or sixteenth day from birth.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/19
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10692,7 +10692,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Alternative sixth/seventh/eighth age month.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/20
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10718,7 +10718,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude even year, birth month, Pausha and Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/21
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10744,7 +10744,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Hari-sleep interval; endpoints require separate calendar convention.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/22
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10770,7 +10770,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/karnavedha/rules/23
+Reversible pointer: frozen_rev3/rules.json#/karnavedha/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10796,7 +10796,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth year, Sun north; worship Ganesh,Vishnu,Sarasvati,Lakshmi.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/0
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIDYARAMBHA-001-P3C01, VIDYARAMBHA-001-P3C02, VIDYARAMBHA-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -10812,7 +10812,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Laghu,Shravana,Swati,Revati,Punarvasu,Ardra,Chitra,Anuradha.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/1
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10838,7 +10838,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Auspicious non-movable lagna. Exact tithi cryptogram left U rather than guessed.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/2
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10864,7 +10864,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nrsimha in Madanaratna: fifth year, uttarayana, exclude Kumbha month.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/3
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: VIDYARAMBHA-004-P3C01, VIDYARAMBHA-004-P3C02, VIDYARAMBHA-004-P3C03. No predicate/effect evaluation or active count.
 
@@ -10880,7 +10880,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shridhara: exclude1,rikta,6,8; full Moon strength, fixed or dual sign, eighth clear. Avoid Tue/Sat weekday, sign and amsha. Dipika excludes rainy season and anadhyaya.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/4
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10906,7 +10906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/5
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10932,7 +10932,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth year for first learning.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/6
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10958,7 +10958,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun north.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/7
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -10984,7 +10984,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Worship Ganesh/Vishnu/Sarasvati/Lakshmi before the learning rite; prerequisite list, not separate elections.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/8
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11010,7 +11010,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Nrsimha in Madanaratna: fifth year.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/9
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11036,7 +11036,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/10
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11062,7 +11062,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude Kumbha solar month.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/11
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11088,7 +11088,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Beginning letters in uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/12
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11114,7 +11114,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Revati/Ashvini, Pushya, Punarvasu/Anuradha, Ardra, Shravana, Hasta, Svati, Chitra.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/13
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11140,7 +11140,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fifth year for starting letters.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/14
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11166,7 +11166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gujarati encyclopedia allows first learning from Devaprabodhini to Devashayani Ekadashi; endpoints not converted to Gregorian/month defaults.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/15
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11192,7 +11192,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Shatabhisha permits vidyarambha in the star-work list.
 
-Reversible pointer: frozen_pass3/rules.json#/vidyarambha/rules/16
+Reversible pointer: frozen_rev3/rules.json#/vidyarambha/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11218,7 +11218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Brahmana8th or5th, Kshatriya6th/11th, Vaishya8th/12th from conception or birth; twice stated age is secondary limit. Preserve historical social scope as source metadata.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11244,7 +11244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: 2,3,5,11,12,10; Krishna first third permitted; not afternoon.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: UPANAYANA-002-P3C01, UPANAYANA-002-P3C02, UPANAYANA-002-P3C03. No predicate/effect evaluation or active count.
 
@@ -11260,7 +11260,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun/Wed/Thu/Fri/Mon in 5.40. Saturday/night/afternoon/pradosha/anadhyaya prohibitions 5.48.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: UPANAYANA-003-P3C01, UPANAYANA-003-P3C02, UPANAYANA-003-P3C03, UPANAYANA-003-P3C04. No predicate/effect evaluation or active count.
 
@@ -11276,7 +11276,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kshipra,dhruva,Ashlesha,chara,Mula,mridu,three Purvas,Ardra. Keep this broad MC list distinct from modern restricted lists.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11302,7 +11302,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics not6/8/12; malefics3/6/11; Venus/Moon not12; malefics not1/5/8; full Moon Taurus/Cancer lagna allowed. Jupiter dignity exception for 4/8/12 from natal Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: UPANAYANA-005-P3C01, UPANAYANA-005-P3C02, UPANAYANA-005-P3C03, UPANAYANA-005-P3C04, UPANAYANA-005-P3C05, UPANAYANA-005-P3C06. No predicate/effect evaluation or active count.
 
@@ -11318,7 +11318,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth star/month/lagna expressly favourable for specified first-born Brahmana case; other categories not first-born in 5.45.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11344,7 +11344,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anadhyaya/utpata arising after brahmaudana preparation / commencement can continue after shanti.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11370,7 +11370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Printed p64: Shukla2/3/5/7/10/13 and Krishna1/2/3 auspicious; reject4/8/9/11/12/14/full/new Moon. Some favour13;14 allowed if boy above prescribed age. First-pass OCR interpretation includingShukla6 was wrong.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: UPANAYANA-008-P3C01, UPANAYANA-008-P3C02, UPANAYANA-008-P3C03, UPANAYANA-008-P3C04. No predicate/effect evaluation or active count.
 
@@ -11386,7 +11386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman upanayana before noon.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11412,7 +11412,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11438,7 +11438,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing fortnight prescribed for the four explicitly named rites.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11464,7 +11464,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: An auspicious star required, but this sutra gives no exhaustive named-star list.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11490,7 +11490,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Brahmana eighth year, with conception-eighth alternative; birth/conception anchors remain explicit. Historical social scope not normative.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11516,7 +11516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Teacher stands north of the fire facing east.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11542,7 +11542,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pupil stands east of the fire facing west (paired with teacher position).
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11568,7 +11568,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11594,7 +11594,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Brahmana eighth year from conception; historical social scope, not current inclusion policy.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11620,7 +11620,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kshatriya eleventh year from conception, historical scope.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/17
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11646,7 +11646,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vaishya twelfth year from conception, historical scope.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/18
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11672,7 +11672,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Year count begins at conception; eighth for Brahmana,11thKshatriya,12thVaishya (latter numerical readings are context expansion of next two sutras). Historical social scope retained, not endorsed.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/19
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11698,7 +11698,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Initiation season spring for historically scoped Brahmana, according to sequential mapping in the sutra.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/20
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11724,7 +11724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Initiation season summer for historically scoped Kshatriya, according to sequential mapping in the sutra.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/21
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11750,7 +11750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Initiation season autumn for historically scoped Vaishya, according to sequential mapping in the sutra.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/22
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11776,7 +11776,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/23
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11802,7 +11802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Roga remainder8; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/24
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11828,7 +11828,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Mrityu remainder1; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/25
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11854,7 +11854,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/26
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11880,7 +11880,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC whitelist 2/3/5/11/12/10.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/27
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11906,7 +11906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: First third of Krishna permitted in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/28
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11932,7 +11932,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Not afternoon; time-of-day rule, not planetary hora.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/29
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11958,7 +11958,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Main whitelist Sun/Wed/Thu/Fri/Mon in MC 5.40.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/30
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -11984,7 +11984,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Saturday prohibition in MC 5.48.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/31
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12010,7 +12010,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Night/afternoon/pradosha prohibited in MC 5.48; temporal union predicate.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/32
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12036,7 +12036,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anadhyaya prohibited in MC 5.48.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/33
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12062,7 +12062,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics not in 6/8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/34
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12088,7 +12088,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics in 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/35
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12114,7 +12114,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Venus/Moon not in house 12.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/36
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12140,7 +12140,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics not in 1/5/8.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/37
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12166,7 +12166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Full Moon in Taurus/Cancer lagna permitted in this scoped clause.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/38
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12192,7 +12192,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter dignity exception for placement in 4/8/12 from natal Moon; retain original scope.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/39
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12218,7 +12218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Printed Raman p64: Shukla 2/3/5/7/10/13 and Krishna 1/2/3 auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/40
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12244,7 +12244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Printed rejection 4/8/9/11/12/14/full/new Moon, with the following exceptions retained.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/41
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12270,7 +12270,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some favour thirteenth.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/42
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12296,7 +12296,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourteenth permitted if boy is above prescribed age.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/43
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/43
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12322,7 +12322,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttara Phalguni supports vratabandha.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/44
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/44
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12348,7 +12348,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Shukla; some permit first third of Krishna.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/45
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12374,7 +12374,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Shukla whitelist 2/3/11/10/5/12.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/46
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12400,7 +12400,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Krishna whitelist printed 5/2/3, conditional on the permissive branch; not silently normalized to 1/2/3.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/47
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/47
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12426,7 +12426,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Verse106 prohibits Krishna, in tension with96/98; unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/48
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/48
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12452,7 +12452,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Saturday excluded in verse106.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/49
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12478,7 +12478,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude night/pradosha/afternoon.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/50
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12504,7 +12504,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Chaitra with Sun Pisces permits rite even with weak Jupiter.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/51
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12530,7 +12530,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Weak Jupiter can be made favourable through shanti in the stated-year case; not a blanket cancellation of every combustion restriction.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/52
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12556,7 +12556,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Jupiter/Venus visible in main upanayana prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/53
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/53
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12582,7 +12582,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/54
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/54
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12608,7 +12608,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/55
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/55
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12634,7 +12634,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu supports upanayana in this activity list.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/56
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/56
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12660,7 +12660,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Abhijit and godhulika are expressly said auspicious for marriage AND maunjibandhana in29.144. They are named windows, not a duration algorithm. Direct scan evidence; retain conflict with modern blanket bans.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/57
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/57
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12686,7 +12686,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Godhulika especially praised for Prachya and Kalinga; Abhijit praised in all countries. Ancient territory names are not silently mapped to present-day North/South presets.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/58
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/58
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12712,7 +12712,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Magha for desired wealth, Phalguna for wisdom, Chaitra for Vedic knowledge: goal-qualified month lookup, not three global permissions.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/59
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/59
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12738,7 +12738,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Vaishakha praised as wealthy/blessed; Jyeshtha upanayana makes eldest child excellent in the witness’s historical claim.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/60
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/60
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12764,7 +12764,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Shukla2/3/5/6/7; Krishna2/3/5. Retain paksha guard on this one tithi-set predicate.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/61
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/61
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12790,7 +12790,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Thu/Wed/Fri praised; Sun middling; other weekdays rejected by the verse.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/62
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/62
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12816,7 +12816,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Shravana, Dhanishtha, Shatabhisha, Hasta, Anuradha, Mrigashira, Pushya, Revati, Ashvini, Punarvasu, three Uttaras; compact deity synonyms are decoded with the witness Hindi commentary.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/63
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/63
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12842,7 +12842,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth star said auspicious for upanayana in this text; other election sources may differ.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/64
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/64
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12868,7 +12868,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth house clear in the prescribed lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/65
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/65
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12894,7 +12894,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha/Shatabhisha/Revati permit sacred-thread rites in the separately named star lists.
 
-Reversible pointer: frozen_pass3/rules.json#/upanayana/rules/66
+Reversible pointer: frozen_rev3/rules.json#/upanayana/rules/66
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12920,7 +12920,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixteenth year; days prescribed for chaula explicitly imported.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/0
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: KESHANTA-001-P3C01, KESHANTA-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -12936,7 +12936,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cross-reference mundan_chudakarana only for choulokta-divasa, not all age/child-specific conditions.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/1
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12962,7 +12962,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/2
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -12988,7 +12988,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing fortnight prescribed for the four explicitly named rites.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/3
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13014,7 +13014,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: An auspicious star required, but this sutra gives no exhaustive named-star list.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/4
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13040,7 +13040,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Godana/first beard-shaving in sixteenth year; not a generic cattle-gift election.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/5
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13066,7 +13066,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Godana in sixteenth year.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/6
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13092,7 +13092,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Godana may be in another star, unlike caula Punarvasu prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/7
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13118,7 +13118,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/8
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13144,7 +13144,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sixteenth year.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/9
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13170,7 +13170,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Use chaula-prescribed days by explicit cross-reference; not childhood age.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/10
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13196,7 +13196,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sixteenth year.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/11
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13222,7 +13222,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Use chaula-prescribed times; do not import childhood age as well.
 
-Reversible pointer: frozen_pass3/rules.json#/keshanta/rules/12
+Reversible pointer: frozen_rev3/rules.json#/keshanta/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13248,7 +13248,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Upanayana-prescribed day and related factors explicitly imported.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13274,7 +13274,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sureshvara: Tue/Sat, with upanayana stars and tara/chandra shuddhi. Direct tension with wholesale inheritance of upanayana weekday rules.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: SAMAVARTANA-002-P3C01, SAMAVARTANA-002-P3C02, SAMAVARTANA-002-P3C03, SAMAVARTANA-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -13290,7 +13290,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha: midday auspicious hora; failing that forenoon. Sudarshana bhashya permits dakshinayana when followed by dakshinayana marriage.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: SAMAVARTANA-003-P3C01, SAMAVARTANA-003-P3C02. No predicate/effect evaluation or active count.
 
@@ -13306,7 +13306,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sureshvara: Tue/Sat, not an unqualified upanayana weekday inheritance.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13332,7 +13332,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Use upanayana stars in the Sureshvara prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13358,7 +13358,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tara shuddhi required in that prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13384,7 +13384,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chandra shuddhi required in that prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13410,7 +13410,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha: midday auspicious hora; failing that forenoon (explicit fallback).
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13436,7 +13436,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sudarshana bhashya permits dakshinayana where followed by dakshinayana marriage.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13462,7 +13462,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Use vratabandha-prescribed times by explicit cross-reference.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13488,7 +13488,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Jupiter and Venus visible in the samavartana opening condition.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13514,7 +13514,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Guru-directed permission and the observant/pure state of the dvija are part of the samavartana opening condition. Precise compound reading requires further philological work; no timing exemption is inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13540,7 +13540,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Samavartana in Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/12
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13566,7 +13566,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Includes Chitra, three Uttaras, Mrigashira, Punarvasu, Pushya, Revati, Shravana, Anuradha. Hindi also has a Mrigashira-starting group; compact root and full group expansion remain UNVERIFIED. This is a partial star set, not an exhaustive whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/13
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13592,7 +13592,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Sun/Mon/Thu/Fri/Wed.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/14
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13618,7 +13618,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Use the star/day/navamsha prescription of upanayana by explicit cross-reference, unless the present samavartana clause overrides; do not duplicate this as a fresh star list.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/15
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13644,7 +13644,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Avoid pratipada, full Moon, rikta, amavasya, seventh. This exclusion does not silently amend other sources.
 
-Reversible pointer: frozen_pass3/rules.json#/samavartana/rules/16
+Reversible pointer: frozen_rev3/rules.json#/samavartana/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13670,7 +13670,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyeshtha,Magha,Phalguna,Vaishakha; uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/0
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-001-P3C01, GRIHA_PRAVESH_NEW-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -13686,7 +13686,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu and dhruva; fixed rising sign in natal lagna/Moon upachaya.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/1
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-002-P3C01, GRIHA_PRAVESH_NEW-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -13702,7 +13702,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth/eighth clear; no natal-star/eighth; avoid Sun/Tue,rikta,movable,amavasya,Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/2
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-003-P3C01, GRIHA_PRAVESH_NEW-003-P3C02, GRIHA_PRAVESH_NEW-003-P3C03, GRIHA_PRAVESH_NEW-003-P3C04, GRIHA_PRAVESH_NEW-003-P3C05, GRIHA_PRAVESH_NEW-003-P3C06. No predicate/effect evaluation or active count.
 
@@ -13718,7 +13718,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Door-specific: fulla group east, nanda south,bhadra west,jaya north; broad prohibitions still recorded separately.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/3
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-004-P3C01, GRIHA_PRAVESH_NEW-004-P3C02, GRIHA_PRAVESH_NEW-004-P3C03, GRIHA_PRAVESH_NEW-004-P3C04. No predicate/effect evaluation or active count.
 
@@ -13734,7 +13734,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ratnakosha quoted allows Pushya,Dhanishtha,Mrigashira,Shatabhisha,Rohini,three Uttaras; Vrddha Garga mridu+dhruva. Different quoted authorities in one source, not one union whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/4
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-005-P3C01, GRIHA_PRAVESH_NEW-005-P3C02. No predicate/effect evaluation or active count.
 
@@ -13750,7 +13750,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha Wed/Thu/Fri auspicious; Sat stable but theft fear.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/5
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-006-P3C01, GRIHA_PRAVESH_NEW-006-P3C02. No predicate/effect evaluation or active count.
 
@@ -13766,7 +13766,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fixed best,dual ordinary,movable prohibited unless navamsha Taurus; eighth empty. Natal rashi/star/lagna praised.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/6
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/6
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-007-C01, GRIHA_PRAVESH_NEW-007-C02, GRIHA_PRAVESH_NEW-007-C03, GRIHA_PRAVESH_NEW-007-C04, GRIHA_PRAVESH_NEW-007-C05, GRIHA_PRAVESH_NEW-007-C06, GRIHA_PRAVESH_NEW-007-C07. No predicate/effect evaluation or active count.
 
@@ -13782,7 +13782,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik removes Guru/Shukra set/combust dates and leap lunar month; published windows need location and further lagna selection.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/7
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRIHA_PRAVESH_NEW-008-P3C01, GRIHA_PRAVESH_NEW-008-P3C02, GRIHA_PRAVESH_NEW-008-P3C03. No predicate/effect evaluation or active count.
 
@@ -13798,7 +13798,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman house-entry not when wife pregnancy exceeds six months.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/8
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/8
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -13824,7 +13824,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry fixedsign best.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/9
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/9
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -13850,7 +13850,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry dualsign ordinary.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/10
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/10
 
 Disposition: COMPLETE_CLAUSE; effect ORDINARY; scope SOURCE_CLAUSE_ONLY.
 
@@ -13876,7 +13876,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry movablesign prohibited unlessnavamshaTaurus.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/11
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/11
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -13902,7 +13902,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry eighth empty.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/12
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13928,7 +13928,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry natalstar praised.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/13
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13954,7 +13954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry natalMoonsign praised.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/14
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -13980,7 +13980,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman new-entry natallagna praised.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/15
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14006,7 +14006,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Domestic fire installed in the northeast part of house.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/16
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14032,7 +14032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyeshtha/Magha/Phalguna/Vaishakha.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/17
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/17
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14058,7 +14058,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/18
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/18
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14084,7 +14084,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/dhruva stars.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/19
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14110,7 +14110,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fixed rising sign in natal lagna/Moon upachaya; relative-frame qualifier retained.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/20
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14136,7 +14136,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fourth/eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/21
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14162,7 +14162,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid natal star/eighth in the cited entry prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/22
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/22
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14188,7 +14188,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Sun/Tue.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/23
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/23
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14214,7 +14214,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid rikta/amavasya.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/24
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/24
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14240,7 +14240,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid movable lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/25
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/25
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14266,7 +14266,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/26
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/26
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14292,7 +14292,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: East-facing door: fulla group.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/27
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14318,7 +14318,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: South-facing door: nanda group.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/28
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14344,7 +14344,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: West-facing door: bhadra tithi group, not Vishti karana.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/29
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14370,7 +14370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: North-facing door: jaya group.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/30
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14396,7 +14396,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ratnakosha quoted: Pushya/Dhanishtha/Mrigashira/Shatabhisha/Rohini/three Uttaras.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/31
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/31
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14422,7 +14422,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vrddha Garga quoted: mridu+dhruva; do not union this with Ratnakosha as one authority.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/32
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14448,7 +14448,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha quoted: Wed/Thu/Fri auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/33
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/33
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14474,7 +14474,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Saturday brings stability with theft fear; retain qualified effect, not simple permission.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/34
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14500,7 +14500,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik excludes Jupiter/Venus combust dates.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/35
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14526,7 +14526,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik excludes leap lunar month.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/36
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/36
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14552,7 +14552,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Published Drik windows require location and additional lagna selection; display is not a final election.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/37
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14578,7 +14578,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttara Phalguni supports starting and entering a house; this record extracts the entry condition only.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/38
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/38
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14604,7 +14604,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana for new-house entry; verse addresses king.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/39
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/39
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -14630,7 +14630,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Vastu worship before entry.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/40
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/40
 
 Disposition: COMPLETE_CLAUSE; effect REQUIRE; scope SOURCE_CLAUSE_ONLY.
 
@@ -14656,7 +14656,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Magha/Phalguna/Vaishakha/Jyeshtha good for new house.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/41
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/41
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14682,7 +14682,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Shravana/Margashirsha/Kartika also praised for entry; verse3 extends same to rebuilt old house, without silently narrowing verse2.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/42
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/42
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14708,7 +14708,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Three Uttaras/Anuradha/Revati/Rohini/Mrigashira/Chitra.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/43
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/43
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14734,7 +14734,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Thu/Fri/Wed bring comfort/wealth.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/44
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/44
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -14760,7 +14760,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Saturday stability but some theft fear; qualified effect retained.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/45
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14786,7 +14786,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/46
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/46
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14812,7 +14812,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Tuesday/Sunday.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/47
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/47
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14838,7 +14838,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta and amavasya.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/48
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/48
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -14864,7 +14864,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Movable lagna AND movable navamsha adverse; not an unconditional movable-sign ban.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/49
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/49
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -14890,7 +14890,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Movable lagna permitted with good amsha and upachaya placement; referent of upachaya requires birth-frame verification.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/50
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14916,7 +14916,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona/11/2.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/51
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14942,7 +14942,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Malefics 11/3/6.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/52
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14968,7 +14968,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Eighth and fourth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/53
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/53
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -14994,7 +14994,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not enter roofless new house.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/54
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/54
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -15020,7 +15020,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not enter new house without doors.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/55
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/55
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -15046,7 +15046,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not enter without Vastu worship.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/56
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/56
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -15072,7 +15072,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Anuradha supports entry in the general activity list; new/old subtype not distinguished here.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/57
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/57
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15098,7 +15098,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha permits griha-pravesha in the list; new/old subtype unspecified.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/58
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/58
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15124,7 +15124,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Revati permits pravesha in this list; new/old subtype unspecified.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_new/rules/59
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_new/rules/59
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15150,7 +15150,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Old house or even new after fire/emergency: Margashirsha,Kartika,Shravana additionally good.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/0
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/0
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15176,7 +15176,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shatabhisha,Pushya,Swati,Dhanishtha additional stars.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/1
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15202,7 +15202,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No necessary asta etc consideration in this scoped old/emergency clause, NOT blanket exemption for all new entries.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/2
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/2
 
 Disposition: COMPLETE_CLAUSE; effect EXEMPTION_DECLARATION; scope SOURCE_CLAUSE_ONLY.
 
@@ -15228,7 +15228,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Same months apply to rebuilt old house by explicit verse3 cross-reference.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/3
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/3
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15254,7 +15254,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Urgent entry: do not examine asta; urgency qualifier retained.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/4
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/4
 
 Disposition: COMPLETE_CLAUSE; effect EXEMPTION_DECLARATION; scope SOURCE_CLAUSE_ONLY.
 
@@ -15280,7 +15280,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Old-house list additionally names Dhanishtha/Shatabhisha/Pushya/Svati with three Uttaras/Rohini/Mrigashira/Chitra/Anuradha/Revati.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_old/rules/5
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_old/rules/5
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15306,7 +15306,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Return-entry mridu/dhruva; next departure kshipra/chara. Chitra,Krittika,daruna/ugra have distinct feared results.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_after_travel/rules/0
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_after_travel/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15332,7 +15332,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same-day royal departure/entry: do not consider vara/star-shula,pratishukra,yogini; consider entry time rather than departure. Scope royal same-day case, not every journey.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_after_travel/rules/1
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_after_travel/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect EXEMPTION_DECLARATION; scope SOURCE_CLAUSE_ONLY.
 
@@ -15358,7 +15358,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sapurva return-entry: Uttaras/Chitra/Anuradha/Revati/Mrigashira/Rohini.
 
-Reversible pointer: frozen_pass3/rules.json#/griha_pravesh_after_travel/rules/2
+Reversible pointer: frozen_rev3/rules.json#/griha_pravesh_after_travel/rules/2
 
 Disposition: PARTIAL; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -15384,7 +15384,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva,mridu,Shatabhisha,Swati,Dhanishtha,Hasta,Pushya. Sutikagriha special Punarvasu.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/0
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15410,7 +15410,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject Sun/Tue,rikta,amavasya; lagna not movable; no panchaka; benefics exclude8/12, malefics3/6/11. Full exact compound in 12.18 merits commentary collation.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/1
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15436,7 +15436,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Door orientation conditioned by solar and lunar month, with alternative authors in12.16. Do NOT reduce these verses to month-only whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/2
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15462,7 +15462,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rahu-mukha direction and digging side in12.19; vrsavastu chakra12.13–14. Diagram and index expansion U.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/3
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15488,7 +15488,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyotirnibandha quoting Badarayana explicitly prescribes sutrarambha,shilanyasa,stambharambha in Vaishakha,Phalguna,Pausha,Shravana,Margashirsha. Narada quoted gives Margashirsha,Phalguna,Vaishakha,Magha,Shravana,Kartika for building. Kaladarsha interprets Vaishakha/Shravana/Kartika as SOLAR Taurus/Leo/Scorpio; do not conflate lunar months.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/4
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15514,7 +15514,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Pausha/Ashadha prohibitions scoped to principal house; allowed road-house/mathas. Kumbha month allowed buildings except granary; kitchen/dining have separate months. This is the source’s own scope interpretation, not corpus reconciliation.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/5
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15540,7 +15540,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: House-site slope south/west in this house-building rite; record as ritual prescription, not engineering advice.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/6
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15566,7 +15566,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/7
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15592,7 +15592,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Agni remainder2; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/8
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15618,7 +15618,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttara Phalguni supports beginning house construction, not every engineering decision.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/9
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15644,7 +15644,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Three Uttaras support vastu work; no geotechnical safety claim.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/10
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15670,7 +15670,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Begin house construction in Margashirsha/Phalguna/Vaishakha/Magha/Shravana/Kartika. Construction commencement, not every later house rite.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/11
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15696,7 +15696,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Stake-installation/house commencement: Sun/Mars not lagna; Moon not eighth; the root additionally mentions ayuh-sthana and the Hindi differs in house wording. Keep this as an unresolved bundled house-purity assertion, not three guessed executable predicates.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/12
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15722,7 +15722,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Install the stake under benefic aspect, then perform punyahavachana and auspicious songs. Stage-sequence only.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/13
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15748,7 +15748,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: House commencement: benefics in kendras/dhana (2), with11 also named by Hindi; malefics3/6/11. Moon-house clause is UNVERIFIED and not numerically decoded here. This witness-interpretation table is not silently corrected from other house rules.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/14
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15774,7 +15774,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: House allocation: kitchen SE, sleeping S, weapons SW in31.60. Remaining bath/storage/grain/money/shrine sequence of31.60–62 requires further compound/direction collation and is UNVERIFIED here. No complete room plan or building-safety standard asserted.
 
-Reversible pointer: frozen_pass3/rules.json#/bhoomi_pujan_shilanyas/rules/15
+Reversible pointer: frozen_rev3/rules.json#/bhoomi_pujan_shilanyas/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15800,7 +15800,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu,dhruva,kshipra,chara,Mula for vastu worship and bhutabali.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/0
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15826,7 +15826,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics1/2/3/4/5/7/9/10/11; malefics3/6/11 from verse’s kendra/trikona/aya/dhana/tri expression.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/1
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: VASTU_SHANTI-002-P3C01, VASTU_SHANTI-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -15842,7 +15842,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Matsya quoted: vastu-shamana before renovation,garden,house-entry,new-prasada,building transformation,door transformation. Separate ritual prerequisite, not new-day filter.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/2
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15868,7 +15868,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: House/site sprinkled three times clockwise in this house-establishment rite; not a lunar election.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/3
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15894,7 +15894,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in1/2/3/4/5/7/9/10/11.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/4
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15920,7 +15920,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics in3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/5
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15946,7 +15946,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Vastu worship: Shravana trio, Mrigashira/Mula/Anuradha/Revati, Hasta trio, Punarvasu/three Uttaras/Pushya/Rohini/Ashvini.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/6
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15972,7 +15972,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Bali offering precedes Vastu worship in this prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/7
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -15998,7 +15998,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After punyaha proclamation perform Vastu homa in installation sequence; not a universal house-entry rule.
 
-Reversible pointer: frozen_pass3/rules.json#/vastu_shanti/rules/8
+Reversible pointer: frozen_rev3/rules.json#/vastu_shanti/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16024,7 +16024,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: To buy land and cattle: Mon/Tue/Wed/Sat; weekday lord lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/0
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: PROPERTY_PURCHASE-001-P3C01, PROPERTY_PURCHASE-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -16040,7 +16040,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Sat; some ancient authors allow Tue but Raman rejects it.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/1
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: PROPERTY_PURCHASE-002-P3C01, PROPERTY_PURCHASE-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -16056,7 +16056,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,UPhalguni,Hasta,Swati,Anuradha,UAshadha,Shravana,Dhanishtha,Shatabhisha,UBhadrapada; avoid rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/2
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: PROPERTY_PURCHASE-003-C01, PROPERTY_PURCHASE-003-C02. No predicate/effect evaluation or active count.
 
@@ -16072,7 +16072,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Final negotiations fixed lagna,Jupiter kendra/trikona,Mars11 not1; lagna/seventh lords harmonious; no11th lord12.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/3
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: PROPERTY_PURCHASE-004-C01, PROPERTY_PURCHASE-004-C02, PROPERTY_PURCHASE-004-C03, PROPERTY_PURCHASE-004-C04, PROPERTY_PURCHASE-004-C05, PROPERTY_PURCHASE-004-C06. No predicate/effect evaluation or active count.
 
@@ -16088,7 +16088,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tuesday is explicitly included in this scanned translation.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/4
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16114,7 +16114,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman final landnegotiations preferfixedlagna.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/5
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16140,7 +16140,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman final landnegotiations Jupiterkendra/trikona.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/6
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16166,7 +16166,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman final landnegotiations Mars11.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/7
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16192,7 +16192,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman final landnegotiations Marsnotlagna.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/8
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16218,7 +16218,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman landnegotiations lagna/seventh lords harmonious.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/9
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16244,7 +16244,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman landnegotiations avoid11thlord12.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/10
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16270,7 +16270,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman landpurchase star list exactly as parent PROPERTY_PURCHASE-003.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/11
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16296,7 +16296,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman landpurchase rejectsrikta4/9/14.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/12
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16322,7 +16322,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/13
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16348,7 +16348,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Buy land/cattle on Mon/Tue/Wed/Sat in KP.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/14
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16374,7 +16374,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Weekday lord should occupy lagna at the transaction.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/15
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16400,7 +16400,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman recommends Mon/Wed/Thu/Sat for land purchase.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/16
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16426,7 +16426,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Some ancient authors allow Tuesday; Raman rejects it. Attribution contrast preserved.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/17
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16452,7 +16452,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: House/field/land purchase AND sale: Thu/Fri. Distinct from land/cattle weekday lists in KP/Raman.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/18
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16478,7 +16478,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: For house/field/land purchase/sale: Nanda or Purna classes. Numeric expansion requires cited class definition, not publisher English alone.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/19
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16504,7 +16504,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu explicitly added for land purchase/sale.
 
-Reversible pointer: frozen_pass3/rules.json#/property_purchase/rules/20
+Reversible pointer: frozen_rev3/rules.json#/property_purchase/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16530,7 +16530,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Movable Punarvasu,Swati,Shravana,Dhanishtha,Shatabhisha best; sweet/small stars also first drive.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/0
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: VEHICLE_PURCHASE-001-P3C01, VEHICLE_PURCHASE-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -16546,7 +16546,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Movable Aries/Cancer/Libra/Capricorn; dual Gemini/Virgo/Sagittarius/Pisces. Fortify auspicious lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/1
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: VEHICLE_PURCHASE-002-P3C01, VEHICLE_PURCHASE-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -16562,7 +16562,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Rahu-kala overlap; reject windows shorter5min; windows starting after21:00 omitted by display policy, not a classical prohibition.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/2
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: VEHICLE_PURCHASE-003-P3C01, VEHICLE_PURCHASE-003-P3C02, VEHICLE_PURCHASE-003-P3C03. No predicate/effect evaluation or active count.
 
@@ -16578,7 +16578,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Page explicitly rejects Pitru Paksha; no complete timeless date-rule inferred from generated calendar.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/3
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16604,7 +16604,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Movable Punarvasu/Swati/Shravana/Dhanishtha/Shatabhisha best in Drik vehicle note.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/4
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16630,7 +16630,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sweet/small stars are also specified for first drive; do not silently equate first use and purchase.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/5
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16656,7 +16656,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik recommends movable or dual signs; one union whitelist.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/6
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16682,7 +16682,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fortify auspicious lagna; precise fortification not invented.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/7
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16708,7 +16708,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Drik rejects Rahu-kala overlap for vehicle windows.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/8
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16734,7 +16734,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Under-five-minute windows excluded by display policy, not classical ban.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/9
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16760,7 +16760,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Windows starting after 21:00 omitted by display policy, not classical ban.
 
-Reversible pointer: frozen_pass3/rules.json#/vehicle_purchase/rules/10
+Reversible pointer: frozen_rev3/rules.json#/vehicle_purchase/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16786,7 +16786,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Buying jewellery: Sun and Moon well placed/aspected; usual unfavourable tithis/stars omitted here rather than guessed.
 
-Reversible pointer: frozen_pass3/rules.json#/gold_jewellery_purchase/rules/0
+Reversible pointer: frozen_rev3/rules.json#/gold_jewellery_purchase/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: GOLD_JEWELLERY_PURCHASE-001-C01, GOLD_JEWELLERY_PURCHASE-001-C02. No predicate/effect evaluation or active count.
 
@@ -16802,7 +16802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Generic BUYING stars MC2.16: Revati,Shatabhisha,Ashvini,Swati,Shravana,Chitra. This is generic purchase, not a gold-specific auspicious-festival rule.
 
-Reversible pointer: frozen_pass3/rules.json#/gold_jewellery_purchase/rules/1
+Reversible pointer: frozen_rev3/rules.json#/gold_jewellery_purchase/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16828,7 +16828,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman jewellerypurchase Sunwellplaced/aspected.
 
-Reversible pointer: frozen_pass3/rules.json#/gold_jewellery_purchase/rules/2
+Reversible pointer: frozen_rev3/rules.json#/gold_jewellery_purchase/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16854,7 +16854,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman jewellerypurchase Moonwellplaced/aspected; notanatalMoonrelativepredicate.
 
-Reversible pointer: frozen_pass3/rules.json#/gold_jewellery_purchase/rules/3
+Reversible pointer: frozen_rev3/rules.json#/gold_jewellery_purchase/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16880,7 +16880,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mitra(Anuradha),dhruva,kshipra; avoid rikta,Tue,Aquarius lagna. Moon/Venus lagna; malefics not8/12; benefics2/11/10.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/0
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: BUSINESS_SHOP_OPENING-001-P3C01, BUSINESS_SHOP_OPENING-001-P3C02, BUSINESS_SHOP_OPENING-001-P3C03, BUSINESS_SHOP_OPENING-001-P3C04, BUSINESS_SHOP_OPENING-001-P3C05, BUSINESS_SHOP_OPENING-001-P3C06, BUSINESS_SHOP_OPENING-001-P3C07. No predicate/effect evaluation or active count.
 
@@ -16896,7 +16896,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Buying stock for business is separate: Thu,tenth tithi,Pushya; reject Tue; Mercury/second lord/second house strong; avoid Mercury-Mars affliction. Do not silently apply to opening.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/1
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: BUSINESS_SHOP_OPENING-002-C01, BUSINESS_SHOP_OPENING-002-C02, BUSINESS_SHOP_OPENING-002-C03, BUSINESS_SHOP_OPENING-002-C04, BUSINESS_SHOP_OPENING-002-C05, BUSINESS_SHOP_OPENING-002-C06, BUSINESS_SHOP_OPENING-002-C07, BUSINESS_SHOP_OPENING-002-C08. No predicate/effect evaluation or active count.
 
@@ -16912,7 +16912,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness prefersThursday.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/2
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16938,7 +16938,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness prefers10.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/3
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16964,7 +16964,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness prefersPushya.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/4
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -16990,7 +16990,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness rejectsTuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/5
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17016,7 +17016,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness strengthensMercury.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/6
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17042,7 +17042,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness strengthenssecondlord.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/7
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17068,7 +17068,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness strengthenssecondhouse.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/8
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17094,7 +17094,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman buyingstockforbusiness avoidsMercuryafflictedbyMars.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/9
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17120,7 +17120,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha/dhruva/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/10
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17146,7 +17146,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/11
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17172,7 +17172,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/12
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17198,7 +17198,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Aquarius rising.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/13
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17224,7 +17224,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon/Venus in lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/14
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17250,7 +17250,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics not in 8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/15
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17276,7 +17276,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in 2/11/10.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/16
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17302,7 +17302,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Commerce stage, not explicitly shop inauguration: Anuradha/Uttara/Pushya/Revati/Rohini/Mrigashira/Hasta/Chitra/Ashvini. Uttara expansion U in this short verse.
 
-Reversible pointer: frozen_pass3/rules.json#/business_shop_opening/rules/17
+Reversible pointer: frozen_rev3/rules.json#/business_shop_opening/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17328,7 +17328,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kshipra or Anuradha.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/0
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17354,7 +17354,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Fri/Sun/Thu. Benefic lagna; Sun or Mars11; master-servant yoni and sign-lord friendship.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/1
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: NEW_JOB-002-P3C01, NEW_JOB-002-P3C02, NEW_JOB-002-P3C03, NEW_JOB-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -17370,7 +17370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/2
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17396,7 +17396,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Wed/Fri/Sun/Thu for beginning service.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/3
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17422,7 +17422,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefic lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/4
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17448,7 +17448,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun or Mars in house 11 (disjunction retained).
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/5
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17474,7 +17474,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Master/servant yoni and sign-lord friendship; historical service scope retained.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/6
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17500,7 +17500,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Beginning royal service: Hasta/Chitra, Anuradha, Revati/Ashvini, Mrigashira, Pushya; modern employment generalization is not asserted.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/7
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17526,7 +17526,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: For that royal-service stage: Wed/Thu/Fri/Sun.
 
-Reversible pointer: frozen_pass3/rules.json#/new_job/rules/8
+Reversible pointer: frozen_rev3/rules.json#/new_job/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17552,7 +17552,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: BS kaulava promotes friendship/choice of friends, vanij commerce; these are thematic support, not proof of a contract-signature rule.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/0
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17578,7 +17578,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mercury hora is specifically recommended for finalizing a written agreement.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/1
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17604,7 +17604,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For sandhana (friendship/alliance), Pushya/Anuradha/Purva Phalguni.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/2
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/2
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17630,7 +17630,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For sandhana, Ashtami or Dvadashi (the Hari term is glossed Dvadashi by Piyushadhara).
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/3
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/3
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17656,7 +17656,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For sandhana, Taitila karana.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/4
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/4
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17682,7 +17682,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For sandhana, a benefic weekday; no new decoded numerical whitelist inferred here.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/5
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17708,7 +17708,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For sandhana, lagna aspected by Venus in the root; commentary additionally quotes Venus in lagna as an alternative authority.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/6
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17734,7 +17734,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Generic purchasing: Revati,Shatabhisha,Ashvini,Swati,Shravana,Chitra (MC2.16).
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/7
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/7
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17760,7 +17760,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not sell in buying-stars or buy in selling-stars; preserve transaction side rather than intersecting the lists (MC2.16).
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/8
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17786,7 +17786,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vyavahara is polysemous: legal procedure, commercial dealing and lending are not automatically a single modern contract activity. No election inferred from a dharma-law document-form prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/9
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17812,7 +17812,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman selling for profit prefersMonday/Wednesday/Thursday; transaction stage is sales, not all contracts.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/10
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/10
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -17838,7 +17838,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mutually agreed transaction recorded in writing with witnesses. This is documentary law, not election.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/11
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17864,7 +17864,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Document begins with creditor; scope financial transaction, not every modern contract.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/12
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17890,7 +17890,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Record year/month/half-month/day in instrument; recording date is NOT a favourable-date selection rule.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/13
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17916,7 +17916,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Borrower writes own name after the agreed matter; consent statement specified.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/14
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17942,7 +17942,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Witnesses write attestation in their own hand with paternal identity.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/15
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17968,7 +17968,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman selling for profit avoidsTuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/16
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -17994,7 +17994,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman selling for profit treatsFriday unpropitious.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/17
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18020,7 +18020,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman selling for profit treatsSaturday middling.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/18
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18046,7 +18046,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kasyapasamhita quotation recommends Krittika for sandhi as well as vigraha; this is alliance/political scope, not all written contracts. Direct VrddhaVasistha ROOT verification is not claimed.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/19
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18072,7 +18072,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Piyushadhara/Pitambara2.16 discusses distinct purchasing/selling roles and the apparent impossibility of simultaneous opposite-side timing. Do not mechanically turn these into a universal daily prohibition on all signatures; full commentarial logical normalization remains unfinished.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/20
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18098,7 +18098,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Mula supports sandhi in an explicit sandhi/vigraha context; political pact, not proof of every private contract.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/21
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18124,7 +18124,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Enemy peace treaty (shatru-sandhi): Anuradha/Magha/Pushya. Political treaty subtype only.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/22
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18150,7 +18150,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Enemy peace treaty: Taitila karana.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/23
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18176,7 +18176,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Enemy peace treaty: lagna benefic-aspected.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/24
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18202,7 +18202,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Enemy peace treaty: eighth or twelfth tithi.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/25
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18228,7 +18228,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Ardra supports sandhi/vigraha; political pact context, not every modern contract.
 
-Reversible pointer: frozen_pass3/rules.json#/contracts/rules/26
+Reversible pointer: frozen_rev3/rules.json#/contracts/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18254,7 +18254,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ashvini,Punarvasu,Anuradha,Mrigashira,Pushya,Revati,Hasta,Shravana,Dhanishtha.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/0
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/0
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -18280,7 +18280,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reject6,12,8,Shukla1,full/new Moon,rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/1
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/1
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18306,7 +18306,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Directional shula: east Jyeshtha and Mon/Sat; south Purvabhadrapada and Thu; west Rohini and Sun/Fri; north Uttaraphalguni and Tue/Wed.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/2
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04. No predicate/effect evaluation or active count.
 
@@ -18322,7 +18322,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha,Hasta,Pushya,Ashvini support all directions; urgent parigha exception subject direction-lagna shuddhi11.37.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/3
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-004-P3C01, TRAVEL-004-P3C02. No predicate/effect evaluation or active count.
 
@@ -18338,7 +18338,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dawn except east,godhuli except west,midnight except north,Abhijit except south.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/4
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/4
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-005-P3C01, TRAVEL-005-P3C02, TRAVEL-005-P3C03, TRAVEL-005-P3C04. No predicate/effect evaluation or active count.
 
@@ -18354,7 +18354,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona; malefics3/6/10/11; Moon not1/6/8/12; Saturn not10,Venus not7; lagna lord not7/6/8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/5
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/5
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-006-C01, TRAVEL-006-C02, TRAVEL-006-C03, TRAVEL-006-C04, TRAVEL-006-C05, TRAVEL-006-C06. No predicate/effect evaluation or active count.
 
@@ -18370,7 +18370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Definitions of departure attributed: Garga house-to-house,Bhrgu boundary-to-boundary,Bharadvaja arrow-distance,Vasishtha outside town; further distance variants in11.94. These are genuine rule disagreements, not unit conversions.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/6
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/6
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-007-P3C01, TRAVEL-007-P3C02, TRAVEL-007-P3C03, TRAVEL-007-P3C04. No predicate/effect evaluation or active count.
 
@@ -18386,7 +18386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Yogini tithi directions in unidentified TransLiteral travel compilation:1/9 E,2/10 N,3/11 SE,4/12 SW,5/13 S,6/14 W,7/15 NW,8/amavasya NE. Left/behind favourable; right/front prohibited for civil travel, but right allowed enemy-conquest travel. Attribution to Jyotirnibandha is mediated quote, not direct verification.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/7
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/7
 
 EXCLUDED SOURCE BUNDLE; replacement children: TRAVEL-008-P3C01, TRAVEL-008-P3C02, TRAVEL-008-P3C03. No predicate/effect evaluation or active count.
 
@@ -18402,7 +18402,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After mounting the chariot first move east OR north, then go where required; not a dishashula prohibition on the final destination.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/8
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18428,7 +18428,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: East travel shula onMon/Sat or Jyeshtha.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/9
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/9
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18454,7 +18454,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: South travel shula onThu or PurvaBhadrapada.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/10
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/10
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18480,7 +18480,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: West travel shula onSun/Fri or Rohini.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/11
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/11
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18506,7 +18506,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: North travel shula onTue/Wed or UttaraPhalguni.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/12
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/12
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18532,7 +18532,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel beneficskendra/trikona.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/13
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18558,7 +18558,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel malefics3/6/10/11.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/14
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18584,7 +18584,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel Moonnot1/6/8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/15
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18610,7 +18610,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel Saturnnot10.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/16
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18636,7 +18636,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel Venusnot7.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/17
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18662,7 +18662,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Travel lagnalordnot7/6/8/12.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/18
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18688,7 +18688,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: BhumaNiketan transit-Moon abode: firetrinesE,earthtrinesS,airtrinesW,watertrinesN. Absolute direction only; relative travel judgement and natalMoon strength not inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/19
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18714,7 +18714,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/20
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/20
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -18740,7 +18740,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman activity-scoped arithmetic-panchaka: avoid Chora remainder6; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/21
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/21
 
 Disposition: COMPLETE_CLAUSE; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18766,7 +18766,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman explicitly calls natal star inauspicious for travel; distinguish the separate short-journey panchaka exemption.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/22
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/22
 
 Disposition: COMPLETE_CLAUSE; effect DISFAVOUR; scope SOURCE_CLAUSE_ONLY.
 
@@ -18792,7 +18792,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For ordinary short journeys Raman says favourable tarabala suffices without panchaka consideration; not an unrestricted travel exemption.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/23
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18818,7 +18818,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha/Hasta/Pushya/Ashvini support all directions.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/24
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/24
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -18844,7 +18844,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Urgent parigha exception remains subject to direction-lagna shuddhi in MC 11.37.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/25
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -18870,7 +18870,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dawn journey: except east.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/26
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/26
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18896,7 +18896,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Godhuli journey: except west.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/27
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/27
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18922,7 +18922,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Midnight journey: except north.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/28
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/28
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18948,7 +18948,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Abhijit journey: except south.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/29
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/29
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -18974,7 +18974,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Garga departure boundary: house to house.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/30
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19000,7 +19000,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Bhrgu departure boundary: boundary to boundary.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/31
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19026,7 +19026,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Bharadvaja departure boundary: arrow distance.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/32
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19052,7 +19052,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vasishtha departure boundary: outside town.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/33
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19078,7 +19078,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Yogini directions: 1/9 E, 2/10 N, 3/11 SE, 4/12 SW, 5/13 S, 6/14 W, 7/full NW, 8/new NE; secondary witness attribution retained.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/34
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19104,7 +19104,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ordinary civil travel: yogini left/behind favourable; front/right prohibited.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/35
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/35
 
 Disposition: PARTIAL; effect FORBID; scope SOURCE_CLAUSE_ONLY.
 
@@ -19130,7 +19130,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Enemy-conquest travel permits yogini on right; do not apply to ordinary travel.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/36
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/36
 
 Disposition: PARTIAL; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -19156,7 +19156,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Hasta supports journey.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/37
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/37
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -19182,7 +19182,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu supports journey.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/38
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/38
 
 Disposition: COMPLETE_CLAUSE; effect RECOMMEND; scope SOURCE_CLAUSE_ONLY.
 
@@ -19208,7 +19208,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Revati permits yana/journey in this list.
 
-Reversible pointer: frozen_pass3/rules.json#/travel/rules/39
+Reversible pointer: frozen_rev3/rules.json#/travel/rules/39
 
 Disposition: COMPLETE_CLAUSE; effect ALLOW; scope SOURCE_CLAUSE_ONLY.
 
@@ -19234,7 +19234,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Tue/Sat,Mars strong,eighth empty; Ardra/Jyeshtha/Ashlesha/Mula with rikta4/9/14; Aries/Cancer/Virgo/Taurus lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/0
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: SURGERY_MEDICAL-001-P3C01, SURGERY_MEDICAL-001-P3C02, SURGERY_MEDICAL-001-P3C03, SURGERY_MEDICAL-001-P3C04, SURGERY_MEDICAL-001-P3C05, SURGERY_MEDICAL-001-P3C06. No predicate/effect evaluation or active count.
 
@@ -19250,7 +19250,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Waxing Moon preferred; exact full Moon avoided; do not operate body-part ruled by transiting Moon sign, natal Moon sign avoided. Historical claims, not validated surgical advice.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/1
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: SURGERY_MEDICAL-002-C01, SURGERY_MEDICAL-002-C02, SURGERY_MEDICAL-002-C03, SURGERY_MEDICAL-002-C04. No predicate/effect evaluation or active count.
 
@@ -19266,7 +19266,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Empty eighth,strong Mars,fortify body-part house,avoid Mars-Saturn mutual aspects.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/2
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: SURGERY_MEDICAL-003-C01, SURGERY_MEDICAL-003-C02, SURGERY_MEDICAL-003-C03, SURGERY_MEDICAL-003-C04. No predicate/effect evaluation or active count.
 
@@ -19282,7 +19282,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgical election: Tuesday or Saturday; never delay actual clinical care.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/3
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19308,7 +19308,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery: rikta4/9/14.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/4
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19334,7 +19334,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery: Ardra,Jyeshtha,Ashlesha,Mula.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/5
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19360,7 +19360,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery preferswaxingMoon; clinicalcareoverrides.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/6
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19386,7 +19386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery avoidsexactfullMoon; clinicalcareoverrides.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/7
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19412,7 +19412,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery avoidsMooninnatalMoonsign.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/8
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19438,7 +19438,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery avoidsbodypart correspondingtotransitMoonsign; no anatomicaltablederived.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/9
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19464,7 +19464,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery eighthunoccupied.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/10
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19490,7 +19490,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery Marspowerful.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/11
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19516,7 +19516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery fortifybodyparthouse; numericmappingnotfullyextracted.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/12
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19542,7 +19542,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman surgery avoidMars-Saturn mutualaspect.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/13
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19568,7 +19568,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Historical KP surgical weekday whitelist Tue/Sat; never delay necessary care.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/14
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19594,7 +19594,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Mars strong.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/15
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19620,7 +19620,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth house empty.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/16
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19646,7 +19646,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Ardra/Jyeshtha/Ashlesha/Mula.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/17
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19672,7 +19672,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Rikta 4/9/14.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/18
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19698,7 +19698,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Aries/Cancer/Virgo/Taurus.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/19
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19724,7 +19724,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Bloodletting subtype: Hasta trio, Ashvini/Pushya/Shatabhisha/Rohini/Mrigashira/Shravana/Anuradha/Jyeshtha; NOT blanket surgery list.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/20
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19750,7 +19750,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Bloodletting Thu/Tue/Sun. Historical evidence only; NOT the adjacent purging/vomiting prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/21
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19776,7 +19776,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Purging/vomiting has the adjacent Fri/Mon weekday clause; scope distinct from bloodletting. Historical evidence only, not medical advice.
 
-Reversible pointer: frozen_pass3/rules.json#/surgery_medical/rules/22
+Reversible pointer: frozen_rev3/rules.json#/surgery_medical/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19802,7 +19802,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Laghu,mridu,chara,Mula; dual lagna; benefic weekdays and Sunday;12/7/8 clear; not birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/0
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: STARTING_MEDICINE-001-P3C01, STARTING_MEDICINE-001-P3C02, STARTING_MEDICINE-001-P3C03, STARTING_MEDICINE-001-P3C04, STARTING_MEDICINE-001-P3C05. No predicate/effect evaluation or active count.
 
@@ -19818,7 +19818,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Mula,Anuradha,Mrigashira,Pushya,Punarvasu,Revati,Ashvini,Shravana,Jyeshtha,Hasta,Chitra,Swati. Thu/Fri/Mon.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/1
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: STARTING_MEDICINE-002-P3C01, STARTING_MEDICINE-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -19834,7 +19834,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: General treatment: Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,three Uttaras,Hasta,Chitra,Swati,Anuradha,Shravana,Dhanishtha,Shatabhisha,Revati. Separate disease-specific prescriptions follow.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/2
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19860,7 +19860,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Laghu/mridu/chara/Mula.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/3
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19886,7 +19886,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dual lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/4
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19912,7 +19912,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefic weekdays and Sunday.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/5
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19938,7 +19938,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Houses 12/7/8 clear.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/6
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19964,7 +19964,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Not birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/7
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -19990,7 +19990,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Mula/Anuradha/Mrigashira/Pushya/Punarvasu/Revati/Ashvini/Shravana/Jyeshtha/Hasta/Chitra/Swati.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/8
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20016,7 +20016,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Thu/Fri/Mon.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/9
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20042,7 +20042,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Vishakha supports taking medicine in this historical prescription; never delay care.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/10
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20068,7 +20068,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude birth star in historical medicine preparation/taking section.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/11
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20094,7 +20094,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Dual sign prescribed.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/12
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20120,7 +20120,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Wed/Mon/Fri/Thu/Sun.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/13
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20146,7 +20146,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Houses7/8/12 clear.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/14
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20172,7 +20172,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha/Shatabhisha/Revati support bheshaja/aushadha work in these lists; taking vs preparing is not specified, so activity support is contextual only.
 
-Reversible pointer: frozen_pass3/rules.json#/starting_medicine/rules/15
+Reversible pointer: frozen_rev3/rules.json#/starting_medicine/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20198,7 +20198,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC2.29 refers back to ploughing stars and names Shravana,Shatabhisha,Punarvasu,Vishakha; Tue excluded. The exact additive scope of eteshu requires commentary collation; do not implement a subtractive list. Underlying ploughing includes Mula,Vishakha,Magha,chara,dhruva,mridu,kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/0
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: SOWING-001-P3C01, SOWING-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -20214,7 +20214,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Solar-star relative sowing/ploughing chakra in2.29 encoded numbers; not decoded here, executable table U.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/1
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20240,7 +20240,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gara explicitly supports agriculture and seed sowing.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/2
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20266,7 +20266,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda quoted: Rohini,Shravana,three Uttaras,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha;Thu/Sun/Mon/Fri/Wed;good lagna for sowing,planting AND harvesting. Do not confuse Rajamartanda with Muhurta Martanda.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/3
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: SOWING-004-P3C01, SOWING-004-P3C02, SOWING-004-P3C03. No predicate/effect evaluation or active count.
 
@@ -20282,7 +20282,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC 2.29 refers to ploughing stars and additionally names Shravana/Shatabhisha/Punarvasu/Vishakha; exact additive scope remains unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/4
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20308,7 +20308,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tuesday excluded for sowing in the cited clause.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/5
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20334,7 +20334,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda quoted: Rohini/Shravana/three Uttaras/Punarvasu/Magha/Hasta/Pushya/Ashvini/Revati/Mrigashira/Shatabhisha/Swati/Vishakha.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/6
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20360,7 +20360,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda: Thu/Sun/Mon/Fri/Wed.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/7
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20386,7 +20386,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good lagna for sowing/planting/harvesting; source’s multi-activity scope retained.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/8
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20412,7 +20412,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttara Ashadha supports seed planting.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/9
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20438,7 +20438,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Hasta trio/Magha/Pushya/three Uttaras/Rohini/Mrigashira/Dhanishtha/Revati/Ashvini/Mula/Anuradha.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/10
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20464,7 +20464,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Rahu-star seed wheel numeric groups printed in133 total27 when initial number read8; word-number typography conflicts. Keep arithmetic candidate non-executable pending scan.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/11
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20490,7 +20490,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Mridu/dhruva/kshipra plus Magha/Swati/Dhanishtha/Mula in seed-sowing prescription; Hindi gloss helps decode compact root.
 
-Reversible pointer: frozen_pass3/rules.json#/sowing/rules/12
+Reversible pointer: frozen_rev3/rules.json#/sowing/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20516,7 +20516,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: List encoded in2.31 includes tikshna,PBhadrapada,Hasta,Krittika,Dhanishtha,Shravana,Mrigashira,Swati,Magha,three Uttaras,Purvashadha,Bharani,Chitra,Pushya; preserve original for collation. Fixed lagna; no Sat/Tue/rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/0
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: HARVEST-001-P3C01, HARVEST-001-P3C02, HARVEST-001-P3C03, HARVEST-001-P3C04. No predicate/effect evaluation or active count.
 
@@ -20532,7 +20532,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fixed rising sign; distinct threshing/storage rules2.32–33 are not harvest synonyms.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/1
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20558,7 +20558,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda quoted: Rohini,Shravana,three Uttaras,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha;Thu/Sun/Mon/Fri/Wed;good lagna for sowing,planting AND harvesting. Do not confuse Rajamartanda with Muhurta Martanda.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/2
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: HARVEST-003-P3C01, HARVEST-003-P3C02, HARVEST-003-P3C03. No predicate/effect evaluation or active count.
 
@@ -20574,7 +20574,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC 2.31 compact list as retained in parent; expansion remains subject to commentary collation.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/3
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20600,7 +20600,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fixed lagna for harvesting.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/4
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20626,7 +20626,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No Sat/Tue.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/5
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20652,7 +20652,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/6
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20678,7 +20678,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda quoted: Rohini/Shravana/three Uttaras/Punarvasu/Magha/Hasta/Pushya/Ashvini/Revati/Mrigashira/Shatabhisha/Swati/Vishakha.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/7
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20704,7 +20704,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Rajamartanda: Thu/Sun/Mon/Fri/Wed.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/8
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20730,7 +20730,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good lagna for harvesting in the shared sowing/planting/harvesting prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/9
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20756,7 +20756,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Cutting grain: exclude Tuesday/Saturday.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/10
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20782,7 +20782,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Cutting grain: exclude rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/harvest/rules/11
+Reversible pointer: frozen_rev3/rules.json#/harvest/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20808,7 +20808,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Anuradha,Hasta,dhruva,Dhanishtha,Shatabhisha,Magha,Purvashadha,Revati,Pushya,Mrigashira (compacted Sanskrit list; commentary collation desirable).
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/0
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20834,7 +20834,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Weak malefics,Jupiter lagna,Mercury/Venus10,Moon watery amsha. Digging separate from consecrating reservoir MC2.61.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/1
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: WELL_DIGGING-002-P3C01, WELL_DIGGING-002-P3C02, WELL_DIGGING-002-P3C03, WELL_DIGGING-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -20850,7 +20850,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Varaha quoted: Hasta,Shatabhisha,Revati,Shravana,Magha,Anuradha,three Uttaras,Rohini,Pushya; alternate commencement list adds Mrigashira/Dhanishtha. Mon/Wed/Thu/Fri,non-rikta/non-chidra,Taurus/Capricorn/Cancer/Aquarius/Pisces,eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/2
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: WELL_DIGGING-003-P3C01, WELL_DIGGING-003-P3C02, WELL_DIGGING-003-P3C03, WELL_DIGGING-003-P3C04, WELL_DIGGING-003-P3C05, WELL_DIGGING-003-P3C06. No predicate/effect evaluation or active count.
 
@@ -20866,7 +20866,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Reservoir CONSECRATION distinct: Bhavishya via Hemadri says full of water,especially Kartika,some after uttarayana,and no fixed time because WATER is the cause. Dipika prescribes Magha-six-month Shukla excluding Vishnu sleep. Do not reconcile the water-event and seasonal rules.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/3
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20892,7 +20892,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Weak malefics.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/4
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20918,7 +20918,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter in lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/5
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20944,7 +20944,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mercury/Venus in house 10.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/6
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20970,7 +20970,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon in watery amsha.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/7
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -20996,7 +20996,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Quoted Varaha: Hasta/Shatabhisha/Revati/Shravana/Magha/Anuradha/three Uttaras/Rohini/Pushya.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/8
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21022,7 +21022,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Alternate commencement list adds Mrigashira/Dhanishtha.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/9
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21048,7 +21048,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mon/Wed/Thu/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/10
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21074,7 +21074,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Non-rikta/non-chidra.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/11
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21100,7 +21100,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Taurus/Capricorn/Cancer/Aquarius/Pisces.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/12
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21126,7 +21126,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/13
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21152,7 +21152,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Mula supports constructing vapi/kupa/tadaga.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/14
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21178,7 +21178,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Anuradha/Magha/Hasta/Revati, three Uttaras, Rohini/Mrigashira, Pushya, Dhanishtha/Shatabhisha, Purva Ashadha for starting wells/tanks.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/15
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21204,7 +21204,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Ashvini expressly supports digging wells/ponds in the general star-work list.
 
-Reversible pointer: frozen_pass3/rules.json#/well_digging/rules/16
+Reversible pointer: frozen_rev3/rules.json#/well_digging/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21230,7 +21230,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana; Jupiter/Moon/Venus visible; Shukla; mridu/kshipra/chara/dhruva or deity’s own star/tithi/time.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/0
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: IDOL_PRATISHTHA-001-P3C01, IDOL_PRATISHTHA-001-P3C02, IDOL_PRATISHTHA-001-P3C03, IDOL_PRATISHTHA-001-P3C04. No predicate/effect evaluation or active count.
 
@@ -21246,7 +21246,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta and Tue; malefics/Moon3/11,benefics not2/12/8.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/1
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: IDOL_PRATISHTHA-002-P3C01, IDOL_PRATISHTHA-002-P3C02, IDOL_PRATISHTHA-002-P3C03, IDOL_PRATISHTHA-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -21262,7 +21262,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun idol Leo,Vishnu Aquarius/Virgo/Gemini,Shiva Gemini,Devi dual,minor deities movable,all fixed; planet-installation Pushya,other entities Revati,Jina Shravana. The text compact mapping needs commentary check for punctuation/scope.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/2
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21288,7 +21288,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Matsya allows Chaitra,Phalguna,Jyeshtha,Vaishakha,Magha; Narada excludes Chaitra. Hemadri restricts Magha approval to non-Vishnu installation, citing Vishnudharma. Preserve quotation context.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/3
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: IDOL_PRATISHTHA-004-P3C01, IDOL_PRATISHTHA-004-P3C02, IDOL_PRATISHTHA-004-P3C03. No predicate/effect evaluation or active count.
 
@@ -21304,7 +21304,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vaikhanasa via Madhaviya permits also dakshinayana for Matrka,Bhairava,Varaha,Narasimha,Trivikrama,Mahishasuramardini. These are deity-scoped exceptions to generic uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/4
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21330,7 +21330,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Matsya:1,2,3,5,6,7,8,10,11,12,13,full Moon favourable with specified fruits;4 destructive except Yama/Vinayaka;9 destructive except Bhadrakali;14/amavasya adverse. Keep deity exceptions.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/5
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21356,7 +21356,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/6
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21382,7 +21382,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter/Moon/Venus visible in the source prescription; lunar visibility not reduced to Guru/Shukra combustion.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/7
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21408,7 +21408,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shukla fortnight.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/8
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21434,7 +21434,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/kshipra/chara/dhruva, or deity’s own star/tithi/time as an explicit alternative; deity-time branch remains scoped.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/9
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21460,7 +21460,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/10
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21486,7 +21486,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/11
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21512,7 +21512,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics/Moon in houses 3/11.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/12
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21538,7 +21538,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics not in 2/12/8; preserve source reading, not normalized to a common alternative.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/13
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21564,7 +21564,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Matsya quoted: Chaitra/Phalguna/Jyeshtha/Vaishakha/Magha.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/14
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21590,7 +21590,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Narada quoted: exclude Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/15
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21616,7 +21616,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Hemadri, citing Vishnudharma, restricts Magha approval to non-Vishnu installation.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/16
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21642,7 +21642,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Shravana supports devata-sthapana.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/17
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21668,7 +21668,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana for deity installation and water/garden dedication.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/18
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21694,7 +21694,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Exclude Chaitra in main prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/19
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21720,7 +21720,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Some call Chaitra middling, not universally excluded.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/20
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21746,7 +21746,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Shukla prescribed.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/21
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21772,7 +21772,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Dakshinayana allowed for Varaha/Matrs/Bhairava/Vamana/Mahishasura-hantri/Narasimha; Vamana differs from the mediated Trivikrama name and is not silently equated.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/22
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21798,7 +21798,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Specific mappings: Sun image Leo; Shiva Gemini; Vishnu Virgo; Brahma Aquarius. Deity-dependent lookup is ONE guarded predicate. Verse also permits fixed signs generally; these mappings are not exclusive whitelists.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/23
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21824,7 +21824,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chaitra/Phalguna/Jyeshtha/Madhava(Vaishakha, Interp.)/Magha good for all deities; no silently imported non-Vishnu Magha restriction.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/24
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21850,7 +21850,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shukla fortnight.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/25
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21876,7 +21876,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After dakshinayana has passed; own reading uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/26
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21902,7 +21902,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth/second/third/seventh/tenth/full Moon/thirteenth in this chapter; retain typed दशणी as a textual irregularity, interpreted tenth.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/27
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21928,7 +21928,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lagna and star aspected by Mercury/Jupiter/Venus praised.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/28
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21954,7 +21954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mandapa north or east of prasada.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/29
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -21980,7 +21980,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Adhivasana alternatives one/three/five/seven nights.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/30
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22006,7 +22006,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Linga installation for liberation can be at all times; bhoga branch uses devadina, whose precise calendar meaning is not decoded here.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/31
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22032,7 +22032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Five-month span beginning Magha, excluding Chaitra within that span.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/32
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22058,7 +22058,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter and Venus risen.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/33
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22084,7 +22084,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shukla, or Krishna through fifth by own reading of printed phrase; alternative and reading uncertainty retained.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/34
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22110,7 +22110,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude4/9/6/14 in this witness, including sixth despite Matsya permission elsewhere.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/35
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/35
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22136,7 +22136,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Aquarius/Leo/Scorpio/Libra/Virgo/Taurus/Sagittarius in95.5.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/36
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/36
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22162,7 +22162,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in kendras.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/37
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/37
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22188,7 +22188,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics in3/11/4 as printed; do not repair fourth to sixth.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/38
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/38
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22214,7 +22214,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lakshmi installation uses eight kalashas on bhadrapitha.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/39
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/39
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22240,7 +22240,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lakshmi eye-opening uses Hiranyavarnam harinim mantra.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/40
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/40
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22266,7 +22266,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The icon-consecration sequence starts with material collection, then icon making; one precedence relation.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/41
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/41
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22292,7 +22292,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mandapa construction follows icon making in the enumerated sequence.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/42
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/42
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22318,7 +22318,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Material acquisition for icon: good lagna; no numeric sign whitelist supplied here.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/43
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/43
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22344,7 +22344,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: During making, guru faces north.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/44
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/44
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22370,7 +22370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Image mula-mantra japa108 at making stage.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/45
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/45
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22396,7 +22396,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eye-opening in a two-eyed nakshatra; exact enumeration requires another source, not guessed.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/46
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/46
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22422,7 +22422,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Image faces east on the prepared sthandila.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/47
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/47
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22448,7 +22448,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Eye opening: right eye first, left second.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/48
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/48
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22474,7 +22474,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: For exterior accessory images, water-immersion/gem-deposit/circumambulation/bed-preparation may be omitted as specified; do not cancel main-icon prerequisites.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/49
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/49
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22500,7 +22500,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu supports pratishtha.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/50
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/50
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22526,7 +22526,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Deity installation in Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/51
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/51
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22552,7 +22552,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Jupiter and Venus visible.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/52
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/52
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22578,7 +22578,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Excludes Chaitra and names a Magha-starting five-month span. Literal formulation retained without guessing whether excluded Chaitra is inside or outside the count.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/53
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/53
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22604,7 +22604,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Shukla praised; Krishna up to fifth also praised.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/54
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/54
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22630,7 +22630,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Own deity’s tithi is favourable; additionally2/3/5 in30.3,10–13 and especially full Moon in30.4. One deity-guarded tithi-table; no universal rejection of the unspecified tithis inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/55
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/55
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22656,7 +22656,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Three Uttaras, Mrigashira, Revati, Hasta, Pushya in30.4; Ashvini, Rohini, Swati, Shravana, Anuradha, Dhanishtha in30.5.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/56
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/56
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22682,7 +22682,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: All weekdays except Tuesday in this installation prescription, conditional on the stated solar strength.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/57
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/57
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22708,7 +22708,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Sun strong, as expressly qualified in the weekday/star passage.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/58
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/58
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22734,7 +22734,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Chandra strength required.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/59
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/59
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22760,7 +22760,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Tara strength required.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/60
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/60
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22786,7 +22786,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Favourable lagna/rashi with benefic aspect, rather than a supplied exhaustive sign list.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/61
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/61
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22812,7 +22812,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth clear.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/62
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/62
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22838,7 +22838,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Verse30.8 discusses lunar strength despite a weak/adversely aspected sign. Exact cancellation domain and compound reading UNVERIFIED; no executable cancellation rule asserted.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/63
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/63
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22864,7 +22864,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Sun/Moon/Rahu/Saturn in lagna or kendras adverse; other planets praised there. One house-occupancy predicate with planet alternatives.
 
-Reversible pointer: frozen_pass3/rules.json#/idol_pratishtha/rules/64
+Reversible pointer: frozen_rev3/rules.json#/idol_pratishtha/rules/64
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22890,7 +22890,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Homa-ahuti: count Sun-star to Moon-star in triplets with planetary sequence Sun,Mercury,Venus,Saturn,Moon,Mars,Jupiter,Rahu,Ketu; malefic group adverse. Agnivasa: (tithi+weekday+1)/4; remainder3/0 earth good,1/2 other realms adverse. Weekday indexing needs commentator confirmation.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/0
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: YAJNA_HAVAN-001-P3C01, YAJNA_HAVAN-001-P3C02. No predicate/effect evaluation or active count.
 
@@ -22906,7 +22906,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Naimittika shanti/pushti in2.34 distinguished from elective auspicious works; do not impose every asta rule on obligatory daily agnihotra.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/1
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22932,7 +22932,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Initial agnyadhana: Sun north; mixed,dhruva,Revati,Mrigashira,Jyeshtha,Pushya stars; no rikta; Moon/Mars/Jupiter/Venus not fallen/combust/defeated/enemy. Not identical to every havan.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/2
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: YAJNA_HAVAN-003-P3C01, YAJNA_HAVAN-003-P3C02, YAJNA_HAVAN-003-P3C03, YAJNA_HAVAN-003-P3C04. No predicate/effect evaluation or active count.
 
@@ -22948,7 +22948,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kriyasara quoted: do not examine ahuti/agni chakra for nitya,naimittika,Durga and (Marathi explanatory scope) samskara homas. Explicit cancellation target is this chakra, not every muhurta factor.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/3
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -22974,7 +22974,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cooked-food household offerings in evening and morning; applies to this domestic offering, not every yajna.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/4
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23000,7 +23000,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/5
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23026,7 +23026,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Ahuti chakra: Sun-to-Moon star count, triplets Sun/Mercury/Venus/Saturn/Moon/Mars/Jupiter/Rahu/Ketu; malefic groups adverse.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/6
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23052,7 +23052,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Agnivasa: (tithi+weekday+1) mod 4; 0/3 good, 1/2 adverse. Weekday indexing remains unverified, so not executable.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/7
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23078,7 +23078,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Initial agnyadhana: Sun north; do not generalize to every homa.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/8
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23104,7 +23104,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mixed/dhruva/Revati/Mrigashira/Jyeshtha/Pushya for initial agnyadhana.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/9
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23130,7 +23130,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No rikta for initial agnyadhana.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/10
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23156,7 +23156,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Moon/Mars/Jupiter/Venus not fallen/combust/defeated/enemy in initial agnyadhana prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/11
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23182,7 +23182,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Ahuti chakra triplets Sun/Mercury/Venus/Saturn/Moon/Mars/Jupiter/Rahu/Ketu from Sun star; malefic group adverse.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/12
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23208,7 +23208,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Agnivasa (tithi+weekday+1) mod4: 0/3 earth good,1 heaven adverse,2 below adverse. Weekday index origin unverified.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/13
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23234,7 +23234,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lakshmi-pratishtha homa: lotus OR karavira flowers; historical ritual materials, NOT an ingestion instruction.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/14
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23260,7 +23260,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lakshmi-pratishtha oblation count alternatives1000 or100.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/15
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23286,7 +23286,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shanti homa north of the icon during construction-stage prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/yajna_havan/rules/16
+Reversible pointer: frozen_rev3/rules.json#/yajna_havan/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23312,7 +23312,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/0
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23338,7 +23338,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/1
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: DIKSHA-002-P3C01, DIKSHA-002-P3C02, DIKSHA-002-P3C03. No predicate/effect evaluation or active count.
 
@@ -23354,7 +23354,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/2
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: DIKSHA-003-P3C01, DIKSHA-003-P3C02, DIKSHA-003-P3C03, DIKSHA-003-P3C04, DIKSHA-003-P3C05, DIKSHA-003-P3C06. No predicate/effect evaluation or active count.
 
@@ -23370,7 +23370,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/3
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23396,7 +23396,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: KP whitelist Rohini/Ardra/Punarvasu/Pushya/Magha/three Uttaras/Hasta/Chitra/Swati/Anuradha/Jyeshtha/Mula/Shravana/Dhanishtha/Revati.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/4
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23422,7 +23422,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth/10th/19th stars beneficial for diksha in KP.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/5
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23448,7 +23448,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Sankranti beneficial for diksha in KP.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/6
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23474,7 +23474,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Reject fourth/eighth/amavasya for diksha.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/7
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23500,7 +23500,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Reject Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/8
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23526,7 +23526,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Movable best, dual neutral, fixed useless in this witness.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/9
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23552,7 +23552,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Eighth house empty.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/10
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23578,7 +23578,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Mantra-siddha four-square test is a separate compatibility procedure; table not fully encoded.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/11
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23604,7 +23604,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: For Narasimha, Sun, Adi-Varaha, Devi (Parah Prasadam/Navavarnam), or Sapindakshari mantras, four-square test may be dispensed with; KP p64 printed names retained.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/12
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23630,7 +23630,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Rohini/three Uttaras plus upanayana-prescribed stars for mantra initiation.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/13
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23656,7 +23656,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Eclipse mantra initiation explicitly allowed, attributed to Agama; this verifies Ganapati attribution, not a separately identified Agama passage.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/14
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23676,13 +23676,13 @@ Activity diksha; factor vara; supplied status T; source_class jyotisha; text_typ
 
 Citation: Kalaprakasika X printed62/PDF92 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: KP also praises Wednesday for initiation; omitted from old indexed bundle, now added without replacing its Tuesday rejection.
 
-Reversible pointer: frozen_pass3/rules.json#/diksha/rules/15
+Reversible pointer: frozen_rev3/rules.json#/diksha/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23708,7 +23708,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lending/investing: Swati,Punarvasu,mridu,Vishakha,Pushya,karna-traya,Ashvini. Karna-traya tentatively Shravana,Dhanishtha,Shatabhisha, pending commentary. Movable lagna;5/8/9 clear. This is NOT the similar-looking fever verse2.45.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/0
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: LOANS-001-P3C01, LOANS-001-P3C02, LOANS-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -23724,7 +23724,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Borrowing not Tue,sankranti,vrddhi-yoga,Hasta,Sunday; Wednesday do not give money. Scope borrow vs give retained.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/1
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: LOANS-002-P3C01, LOANS-002-P3C02, LOANS-002-P3C03, LOANS-002-P3C04, LOANS-002-P3C05. No predicate/effect evaluation or active count.
 
@@ -23740,7 +23740,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lending avoid Krittika,Magha,Mula,Shatabhisha,UPhalguni,Punarvasu,birth-star; borrowing avoid Krittika,Mula,Punarvasu,Dhanishtha,birth-star. Potential tension with MC2.27 karna-traya expansion; this expansion is not yet verified.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/2
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/2
 
 EXCLUDED SOURCE BUNDLE; replacement children: LOANS-003-C01, LOANS-003-C02. No predicate/effect evaluation or active count.
 
@@ -23756,7 +23756,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lending Tue/Fri bad; Saturday amavasya never lend; Moon Scorpio bad for lender.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/3
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/3
 
 EXCLUDED SOURCE BUNDLE; replacement children: LOANS-004-C01, LOANS-004-C02, LOANS-004-C03. No predicate/effect evaluation or active count.
 
@@ -23772,7 +23772,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Martanda prescribes movable lagna for lending/investment under kusida-vyavahara.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/4
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23798,7 +23798,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Martanda commentary says do not borrow on Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/5
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23824,7 +23824,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lending excludesKrittika/Magha/Mula/Shatabhisha/UttaraPhalguni/Punarvasu/natalstar.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/6
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23850,7 +23850,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman borrowing excludesKrittika/Mula/Punarvasu/Dhanishtha/natalstar.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/7
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23876,7 +23876,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lendingTue/Fri inauspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/8
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23902,7 +23902,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lending forbidden onSaturday-amavasya conjunction; compound isone predicate, not standaloneSaturdayban.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/9
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23928,7 +23928,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lending MoonScorpio adverse; transitingMoon signnot natalstrength.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/10
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23954,7 +23954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Lending/investing star list in parent; karna-traya expansion remains provisional, not silently finalized.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/11
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -23980,7 +23980,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Movable lagna for lending/investing.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/12
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24006,7 +24006,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Houses 5/8/9 clear for lending/investing.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/13
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24032,7 +24032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow on Tuesday/Sunday.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/14
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24058,7 +24058,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow on sankranti.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/15
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24084,7 +24084,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow in Vrddhi yoga.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/16
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24110,7 +24110,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow under Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/17
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24136,7 +24136,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Do not give money on Wednesday; lending/giving scope distinct from borrowing.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/18
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24162,7 +24162,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Lending/investment: Shravana trio, Chitra quartet, Revati/Ashvini, Punarvasu/Mrigashira/Pushya.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/19
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24188,7 +24188,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow on sankranti.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/20
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24214,7 +24214,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow in Vriddhi yoga.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/21
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24240,7 +24240,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow under Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/22
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24266,7 +24266,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not borrow on Sunday/Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/23
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24292,7 +24292,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Do not give money Wednesday; borrowing and giving are different verbs.
 
-Reversible pointer: frozen_pass3/rules.json#/loans/rules/24
+Reversible pointer: frozen_rev3/rules.json#/loans/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24318,7 +24318,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Filing suit: Ashvini,Rohini,Mrigashira,Pushya,UPhalguni,Hasta,Chitra,Anuradha,Dhanishtha,Revati; no Tue/Sat.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/0
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: LEGAL_MATTERS-001-C01, LEGAL_MATTERS-001-C02. No predicate/effect evaluation or active count.
 
@@ -24334,7 +24334,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter trikona; no malefic sixth; lagna/sixth lords far apart; Aries lagna or navamsha; benefics kendras imply peace. Do not override legal deadlines.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/1
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: LEGAL_MATTERS-002-C01, LEGAL_MATTERS-002-C02, LEGAL_MATTERS-002-C03, LEGAL_MATTERS-002-C04, LEGAL_MATTERS-002-C05. No predicate/effect evaluation or active count.
 
@@ -24350,7 +24350,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit star list as parent LEGAL_MATTERS-001.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/2
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24376,7 +24376,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit rejectsTue/Sat; do not misslegaldeadlines.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/3
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24402,7 +24402,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit Jupitertrikona.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/4
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24428,7 +24428,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit nomalefic6.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/5
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24454,7 +24454,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit lagna/sixthlords farapart; numericorb unspecified.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/6
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24480,7 +24480,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman filing suit Arieslagna OR Ariesnavamsha.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/7
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24506,7 +24506,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman beneficskendras indicatepeace, not permissiontoignoreotherclauses.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/8
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24532,7 +24532,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Ashlesha supports vivada; dispute stage, not a promise of judicial outcome.
 
-Reversible pointer: frozen_pass3/rules.json#/legal_matters/rules/9
+Reversible pointer: frozen_rev3/rules.json#/legal_matters/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24558,7 +24558,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/0
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: CRADLING-001-P3C01, CRADLING-001-P3C02, CRADLING-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -24574,7 +24574,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cradle day alternatives 12/16/6/10 in this witness; retain against Ganapati’s differing 18/12/16/10/32.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/1
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24600,7 +24600,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mridu/laghu/dhruva cradle stars.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/2
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24626,7 +24626,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Solar-star cradle chakra is separate, not decoded in this parent.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/3
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24652,7 +24652,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Cradle day alternatives 18/12/16/10/32 from birth, numeric glosses printed in typed witness.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/4
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24678,7 +24678,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Solar-star cradle count: first5 good, next15 bad, remaining7 good; Sun-star inclusive counting is interpretation requiring implementation guard.
 
-Reversible pointer: frozen_pass3/rules.json#/cradling/rules/5
+Reversible pointer: frozen_rev3/rules.json#/cradling/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24704,7 +24704,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth month; worship Earth/Varaha; Mars favourable,non-rikta. Dhruva,Mrigashira,Jyeshtha,Anuradha,laghu.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: UPAVESHANA-001-P3C01, UPAVESHANA-001-P3C02, UPAVESHANA-001-P3C03, UPAVESHANA-001-P3C04, UPAVESHANA-001-P3C05. No predicate/effect evaluation or active count.
 
@@ -24720,7 +24720,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fifth month.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24746,7 +24746,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Worship Earth/Varaha before seating child.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24772,7 +24772,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mars favourable.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24798,7 +24798,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Non-rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24824,7 +24824,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva/Mrigashira/Jyeshtha/Anuradha/laghu.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24850,7 +24850,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Fifth month for ground-seating/waist-thread rite.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24876,7 +24876,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Mars pure for seating rite.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24902,7 +24902,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Worship Varaha and Earth before seating child.
 
-Reversible pointer: frozen_pass3/rules.json#/upaveshana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/upaveshana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24928,7 +24928,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Vishakha,Mula,mridu,dhruva,Shatabhisha,kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/tree_planting/rules/0
+Reversible pointer: frozen_rev3/rules.json#/tree_planting/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24954,7 +24954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,three Uttaras,Ashvini,Shatabhisha. Differs from MC generic mridu/dhruva expansion.
 
-Reversible pointer: frozen_pass3/rules.json#/tree_planting/rules/1
+Reversible pointer: frozen_rev3/rules.json#/tree_planting/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -24980,7 +24980,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Mula supports forest/garden creation; broader than one particular tree species.
 
-Reversible pointer: frozen_pass3/rules.json#/tree_planting/rules/2
+Reversible pointer: frozen_rev3/rules.json#/tree_planting/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25006,7 +25006,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Hasta/Chitra/Uttaras/Mula/Anuradha/Revati/Ashvini/Vishakha/Rohini/Pushya/Mrigashira for garden planting.
 
-Reversible pointer: frozen_pass3/rules.json#/tree_planting/rules/3
+Reversible pointer: frozen_rev3/rules.json#/tree_planting/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25032,7 +25032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mula,Vishakha,Magha,chara,dhruva,mridu,kshipra; avoid Sun/Sat; weak malefics,well-grown Moon in watery navamsha,Jupiter lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/0
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: PLOUGHING-001-P3C01, PLOUGHING-001-P3C02, PLOUGHING-001-P3C03, PLOUGHING-001-P3C04, PLOUGHING-001-P3C05. No predicate/effect evaluation or active count.
 
@@ -25048,7 +25048,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Not Leo/Aquarius; verse repeats Cancer/Aries/Capricorn/Aquarius as loss-signs; no rikta/6. Keep textual repeat not silently repair.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/1
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: PLOUGHING-002-P3C01, PLOUGHING-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -25064,7 +25064,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mula/Vishakha/Magha/chara/dhruva/mridu/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/2
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25090,7 +25090,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Sun/Sat.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/3
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25116,7 +25116,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Weak malefics.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/4
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25142,7 +25142,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Well-grown Moon in watery navamsha.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/5
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25168,7 +25168,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter in lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/6
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25194,7 +25194,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Leo/Aquarius; subsequent loss-sign clause repeats Aquarius with Cancer/Aries/Capricorn. Preserve printed repetition.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/7
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25220,7 +25220,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No rikta/sixth for ploughing.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/8
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25246,7 +25246,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu/Pushya/Mula, three Uttaras, Rohini/Mrigashira, Hasta trio, Anuradha/Revati, Shravana trio, Ashvini.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/9
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25272,7 +25272,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Mridu/dhruva/kshipra/chara plus Vishakha/Magha/Mula for first ploughing.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/10
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25298,7 +25298,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Taurus rising for that ploughing prescription.
 
-Reversible pointer: frozen_pass3/rules.json#/ploughing/rules/11
+Reversible pointer: frozen_rev3/rules.json#/ploughing/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25324,7 +25324,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclude mixed,ugra,Ardra,Ashlesha,Jyeshtha; avoid Cancer/Aries/Libra lagna; auspicious day. Separate grain growth stars dhruva,Pushya,Vishakha,Jyeshtha,Ashvini,chara.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/0
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRAIN_STORAGE-001-P3C01, GRAIN_STORAGE-001-P3C02, GRAIN_STORAGE-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -25340,7 +25340,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Hasta,Chitra,Punarvasu,Swati,Revati,Shravana,Dhanishtha,Shatabhisha;Thu/Wed/Fri;fixed lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/1
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: GRAIN_STORAGE-002-P3C01, GRAIN_STORAGE-002-P3C02, GRAIN_STORAGE-002-P3C03. No predicate/effect evaluation or active count.
 
@@ -25356,7 +25356,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Storage exclusions: mixed/ugra/Ardra/Ashlesha/Jyeshtha.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/2
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25382,7 +25382,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Cancer/Aries/Libra.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/3
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25408,7 +25408,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Separate grain-growth star list is not silently inherited by storage; see retained parent for dhruva/Pushya/Vishakha/Jyeshtha/Ashvini/chara.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/4
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25434,7 +25434,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Hasta/Chitra/Punarvasu/Swati/Revati/Shravana/Dhanishtha/Shatabhisha.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/5
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25460,7 +25460,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Thu/Wed/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/6
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25486,7 +25486,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fixed lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/7
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25512,7 +25512,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Punarvasu/Mrigashira/Revati/Anuradha, Shravana trio, Hasta trio, Ashvini/Pushya/Rohini/three Uttaras.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/8
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25538,7 +25538,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Thu/Fri/Sun/Mon for grain protection in granary.
 
-Reversible pointer: frozen_pass3/rules.json#/grain_storage/rules/9
+Reversible pointer: frozen_rev3/rules.json#/grain_storage/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25564,7 +25564,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chara/kshipra/mridu,good lagna; avoid nanda,visha-ghati,Chaitra/Pausha,Sat/Tue.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/0
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: NEW_GRAIN_EATING-001-P3C01, NEW_GRAIN_EATING-001-P3C02, NEW_GRAIN_EATING-001-P3C03, NEW_GRAIN_EATING-001-P3C04, NEW_GRAIN_EATING-001-P3C05, NEW_GRAIN_EATING-001-P3C06. No predicate/effect evaluation or active count.
 
@@ -25580,7 +25580,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Agrayana before eating new grain in the non-Ahitagni procedure; keep ritual population scope.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/1
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25606,7 +25606,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chara/kshipra/mridu.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/2
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25632,7 +25632,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/3
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25658,7 +25658,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid nanda tithi group.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/4
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25684,7 +25684,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid visha-ghati.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/5
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25710,7 +25710,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Chaitra/Pausha.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/6
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25736,7 +25736,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Avoid Sat/Tue.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/7
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25762,7 +25762,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Hasta/Chitra/Anuradha/Revati/Rohini/Shravana/Dhanishtha/Mrigashira/Ashvini/Uttaras.
 
-Reversible pointer: frozen_pass3/rules.json#/new_grain_eating/rules/8
+Reversible pointer: frozen_rev3/rules.json#/new_grain_eating/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25788,7 +25788,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Revati,dhruva,Ashvini,Hasta,Pushya,Punarvasu plus compact panchaka/vasava expression in2.10 (exact expansion U); red garment Mars day special; avoid rikta/Sat/Mon/Tue generally.
 
-Reversible pointer: frozen_pass3/rules.json#/new_clothes/rules/0
+Reversible pointer: frozen_rev3/rules.json#/new_clothes/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25814,7 +25814,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: At marriage, Brahmana’s instruction or king’s affectionate gift, clothes may be worn on otherwise rejected star/day.
 
-Reversible pointer: frozen_pass3/rules.json#/new_clothes/rules/1
+Reversible pointer: frozen_rev3/rules.json#/new_clothes/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25840,7 +25840,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha supports clothing work; wearing is not explicitly distinguished from other clothing acts in this list.
 
-Reversible pointer: frozen_pass3/rules.json#/new_clothes/rules/2
+Reversible pointer: frozen_rev3/rules.json#/new_clothes/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25866,7 +25866,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: MC2.10 includes coral,teeth,conch,gold with clothes; wearing not purchase.
 
-Reversible pointer: frozen_pass3/rules.json#/jewellery_wearing/rules/0
+Reversible pointer: frozen_rev3/rules.json#/jewellery_wearing/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25892,7 +25892,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Revati supports ornamentation; wearing, not purchase.
 
-Reversible pointer: frozen_pass3/rules.json#/jewellery_wearing/rules/1
+Reversible pointer: frozen_rev3/rules.json#/jewellery_wearing/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25918,7 +25918,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Hasta supports ornamentation in the activity list; not purchase.
 
-Reversible pointer: frozen_pass3/rules.json#/jewellery_wearing/rules/2
+Reversible pointer: frozen_rev3/rules.json#/jewellery_wearing/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25944,7 +25944,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Tri-pushkara,chara,kshipra,dhruva for making ornaments; gems exclude tikshna/ugra; Sunday/Tuesday with Aries/Scorpio/Leo lagna; pearl ornaments additional chara/dhruva/mridu/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/jewellery_manufacture/rules/0
+Reversible pointer: frozen_rev3/rules.json#/jewellery_manufacture/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25970,7 +25970,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kshipra,Revati,Krittika,Jyeshtha,Mrigashira,Punarvasu,Shatabhisha,Dhanishtha for cattle buying/selling; 2.16 prohibits sale in buying-star and vice versa. Keep scoped cattle exception separate.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/0
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -25996,7 +25996,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cattle-work section excludes rikta tithis; applies to cattle buying/selling context, not all commerce.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/1
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26022,7 +26022,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Cattle-work section excludes sankranti; no universal ban on all activities inferred.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/2
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26048,7 +26048,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Purva Bhadrapada supports SELLING buffaloes/camels; not a general cattle-buying permission.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/3
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26074,7 +26074,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Vishakha/Revati/Pushya/Dhanishtha/Shatabhisha/Ashvini/Hasta/Punarvasu/Jyeshtha for animal purchase/sale.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/4
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26100,7 +26100,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Do not buy cattle in Chitra/Shravana/Rohini/three Uttaras in this verse; purchase, not every animal act.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/5
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26126,7 +26126,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Do not buy cattle on amavasya/eighth/fourteenth.
 
-Reversible pointer: frozen_pass3/rules.json#/cattle_trade/rules/6
+Reversible pointer: frozen_rev3/rules.json#/cattle_trade/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26152,7 +26152,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shridhara: Guru/Shani days/signs/amshas,rikta,on Saturday kulika rising; Anuradha second pada and Maitra muhurta. Exact AND/OR logical grouping requires punctuation collation, do not assume all simultaneous.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/0
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26178,7 +26178,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Gulika lagna Tue/Sat/Sun with9/14/4 respectively auspicious, but Vishti+Gulika on same weekday/tithi groups in following paragraph adverse. Internal conjunction-sensitive tension; do not globally ban gulika for repayment.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/1
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: DEBT_REPAYMENT-002-P3C01, DEBT_REPAYMENT-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -26194,7 +26194,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Martanda commentary permits debt discharge on Tuesday; distinct from Tuesday borrowing prohibition.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/2
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26220,7 +26220,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: KP good conjunction: Gulika lagna AND one paired combination Tue+ninth OR Sat+fourteenth OR Sun+fourth. Do not split weekday from its tithi.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/3
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26246,7 +26246,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: KP adverse conjunction: Vishti AND Gulika with the same paired weekday/tithi combinations. Vishti is an additional conjunct, not a universal contradiction.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/4
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26272,7 +26272,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Rna-ccheda at the previously named times by anaphoric tatha; exact antecedent range remains U, not a decoded weekday permission.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/5
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26292,13 +26292,13 @@ Activity debt_repayment; factor nakshatra; supplied status T; source_class jyoti
 
 Citation: Kalaprakasika XXXII printed165/PDF195 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Maitra muhurta: Anuradha OR Ashvini, WITH Moon in lagna. A conjunction-sensitive named combination, not two independent permissions.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/6
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26318,13 +26318,13 @@ Activity debt_repayment; factor lagna; supplied status T; source_class jyotisha;
 
 Citation: Kalaprakasika XXXII printed165/PDF195 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Movable lagna WITH Saturday AND pradosha favourable for paying debt. Keep all three conjuncts as guard.
 
-Reversible pointer: frozen_pass3/rules.json#/debt_repayment/rules/7
+Reversible pointer: frozen_rev3/rules.json#/debt_repayment/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26350,7 +26350,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Chaula weekdays/stars cross-reference; avoid vyatipata,11,12,9th day,sandhya,rikta,parva,night; context restrictions after bathing/oiling/eating and departure.
 
-Reversible pointer: frozen_pass3/rules.json#/shaving/rules/0
+Reversible pointer: frozen_rev3/rules.json#/shaving/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26376,7 +26376,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Royal order,brahmana consent,marriage,death impurity,release from bonds,sacrificial initiation permit all stars.
 
-Reversible pointer: frozen_pass3/rules.json#/shaving/rules/1
+Reversible pointer: frozen_rev3/rules.json#/shaving/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26402,7 +26402,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Dhanishtha/Shatabhisha/Revati permit kshaura in the separately named star lists; not automatically the first-tonsure rite.
 
-Reversible pointer: frozen_pass3/rules.json#/shaving/rules/2
+Reversible pointer: frozen_rev3/rules.json#/shaving/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26428,7 +26428,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: 6/8/4/14/9 good;2/12 reject;some1/6/11;movable best,fixed avoid,dual neutral;6/7/8 empty;fixed karanas and nitya-yogas good,Vishti reject.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/0
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: MEDICINE_PREPARATION-001-P3C01, MEDICINE_PREPARATION-001-P3C02, MEDICINE_PREPARATION-001-P3C03, MEDICINE_PREPARATION-001-P3C04, MEDICINE_PREPARATION-001-P3C05, MEDICINE_PREPARATION-001-P3C06, MEDICINE_PREPARATION-001-P3C07, MEDICINE_PREPARATION-001-P3C08. No predicate/effect evaluation or active count.
 
@@ -26444,7 +26444,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: The printed text itself permits Chara or Dwiswabhava and immediately rejects common signs. Both incompatible clauses verified; do not repair to fixed signs.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/1
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: MEDICINE_PREPARATION-002-C01, MEDICINE_PREPARATION-002-C02. No predicate/effect evaluation or active count.
 
@@ -26460,7 +26460,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman medicine preparation: sixth,seventh,eighth unoccupied.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/2
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26486,7 +26486,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman medicine preparation: Sun/Mon/Wed/Thu/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/3
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26512,7 +26512,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Historical Raman medicine preparation:1/6/8/4/9/14/11.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/4
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26538,7 +26538,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman medicinepreparation permitsmovableORdualsigns, printedclause1.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/5
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26564,7 +26564,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman medicinepreparation rejectscommonsigns, printedclause2; conflictswithdualinclusion.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/6
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26590,7 +26590,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: KP 6/8/4/14/9 good.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/7
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26616,7 +26616,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: KP reject 2/12.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/8
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26642,7 +26642,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Some authorities prefer 1/6/11; retain attributed alternative.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/9
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26668,7 +26668,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Movable best, fixed avoid, dual neutral.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/10
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26694,7 +26694,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Houses 6/7/8 empty.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/11
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26720,7 +26720,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Fixed karanas good in this source.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/12
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26746,7 +26746,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Nitya yogas good in this source.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/13
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26772,7 +26772,7 @@ Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Vishti rejected.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/14
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26798,7 +26798,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Same explicit medicine-making/taking heading: exclude birth star.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/15
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26824,7 +26824,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Krittika permits medicinal compounding (samyogaushadha); not a safety/efficacy claim or permission for unknown ingredients.
 
-Reversible pointer: frozen_pass3/rules.json#/medicine_preparation/rules/16
+Reversible pointer: frozen_rev3/rules.json#/medicine_preparation/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26850,7 +26850,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shripati rejects dhruva,Ashlesha,Punarvasu,Swati,Magha,Revati and Mon/Fri. Next Sanskrit says bahula-paksha; Marathi says Shukla. Preserve Sanskrit/translation conflict.
 
-Reversible pointer: frozen_pass3/rules.json#/bath_after_illness/rules/0
+Reversible pointer: frozen_rev3/rules.json#/bath_after_illness/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: BATH_AFTER_ILLNESS-001-P3C01, BATH_AFTER_ILLNESS-001-P3C02, BATH_AFTER_ILLNESS-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -26866,7 +26866,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shripati rejects dhruva/Ashlesha/Punarvasu/Swati/Magha/Revati.
 
-Reversible pointer: frozen_pass3/rules.json#/bath_after_illness/rules/1
+Reversible pointer: frozen_rev3/rules.json#/bath_after_illness/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26892,7 +26892,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shripati rejects Mon/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/bath_after_illness/rules/2
+Reversible pointer: frozen_rev3/rules.json#/bath_after_illness/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26918,7 +26918,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Next Sanskrit reads bahula, Marathi reads Shukla; unresolved translation conflict, not an implementable choice.
 
-Reversible pointer: frozen_pass3/rules.json#/bath_after_illness/rules/3
+Reversible pointer: frozen_rev3/rules.json#/bath_after_illness/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -26944,7 +26944,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Within16 days: even days and5/7/9; later odd year/month/day,after5th year unrestricted. Exact16-day boundary from coded astidina should be commentary-collated.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/0
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: BRIDE_ENTRY-001-P3C01, BRIDE_ENTRY-001-P3C02, BRIDE_ENTRY-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -26960,7 +26960,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva,kshipra,mridu,Shravana,Dhanishtha,Mula,Magha,Swati; no rikta/Tue/Sun; some also Wed.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/1
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: BRIDE_ENTRY-002-P3C01, BRIDE_ENTRY-002-P3C02, BRIDE_ENTRY-002-P3C03. No predicate/effect evaluation or active count.
 
@@ -26976,7 +26976,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Within source’s sixteen-day boundary: even days and 5/7/9; boundary interpretation remains qualified.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/2
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27002,7 +27002,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After that through fifth year: odd year/month/day.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/3
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27028,7 +27028,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: After fifth year unrestricted by this particular elapsed-time rule.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/4
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27054,7 +27054,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva/kshipra/mridu/Shravana/Dhanishtha/Mula/Magha/Swati.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/5
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27080,7 +27080,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/6
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27106,7 +27106,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No Tue/Sun; some additionally reject Wed, separately attributed.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/7
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27132,7 +27132,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Before sixteenth-day boundary: even days OR 5/7/9. Exact inclusive/exclusive endpoint is not repaired from the publisher summary.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/8
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27158,7 +27158,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Mon/Fri/Thu/Sat praised.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/9
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27184,7 +27184,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Wednesday middling; Tue/Sun rejected.
 
-Reversible pointer: frozen_pass3/rules.json#/bride_entry/rules/10
+Reversible pointer: frozen_rev3/rules.json#/bride_entry/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27210,7 +27210,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Odd year; Sun Aquarius/Scorpio/Aries;Sun/Jupiter shuddhi;benefic weekday;Gemini/Pisces/Virgo/Libra/Taurus lagna;kshipra/dhruva/chara/Mrigashira/mridu.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/0
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: DVIRAGAMANA-001-P3C01, DVIRAGAMANA-001-P3C02, DVIRAGAMANA-001-P3C03, DVIRAGAMANA-001-P3C04, DVIRAGAMANA-001-P3C05, DVIRAGAMANA-001-P3C06. No predicate/effect evaluation or active count.
 
@@ -27226,7 +27226,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Facing/right Venus prohibited for child,pregnant,newly married; city-entry,emergency,marriage,first deity/pilgrimage,royal harassment,bride-entry exemptions and lineage exemptions.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/1
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27252,7 +27252,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Odd year.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/2
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27278,7 +27278,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun in Aquarius/Scorpio/Aries.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/3
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27304,7 +27304,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Sun/Jupiter shuddhi.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/4
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27330,7 +27330,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefic weekday.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/5
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27356,7 +27356,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Gemini/Pisces/Virgo/Libra/Taurus.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/6
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27382,7 +27382,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Kshipra/dhruva/chara/Mrigashira/mridu.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/7
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27408,7 +27408,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Odd year from wedding.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/8
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27434,7 +27434,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Sun Aquarius/Aries/Scorpio.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/9
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27460,7 +27460,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Virgo/Pisces/Libra/Gemini/Taurus.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/10
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27486,7 +27486,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Festival-of-lamps bride-entry exception includes Jupiter in Leo and facing Venus; event-specific, not a permanent cancellation.
 
-Reversible pointer: frozen_pass3/rules.json#/dviragamana/rules/11
+Reversible pointer: frozen_rev3/rules.json#/dviragamana/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27512,7 +27512,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana; Jupiter/Moon/Venus risen/strong;Mars/Sun/lagna,dasha,natal lords strong; noChaitra/rikta/Tue/night/adhika.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/0
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: ROYAL_CORONATION-001-P3C01, ROYAL_CORONATION-001-P3C02, ROYAL_CORONATION-001-P3C03, ROYAL_CORONATION-001-P3C04, ROYAL_CORONATION-001-P3C05, ROYAL_CORONATION-001-P3C06, ROYAL_CORONATION-001-P3C07, ROYAL_CORONATION-001-P3C08. No predicate/effect evaluation or active count.
 
@@ -27528,7 +27528,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyeshtha,Shravana,kshipra,mridu,dhruva;shirsodaya or natal-upachaya rising;malefics3/6/11,benefics kendra/trikona/11/2/3.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/1
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: ROYAL_CORONATION-002-P3C01, ROYAL_CORONATION-002-P3C02, ROYAL_CORONATION-002-P3C03, ROYAL_CORONATION-002-P3C04. No predicate/effect evaluation or active count.
 
@@ -27544,7 +27544,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/2
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27570,7 +27570,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/3
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27596,7 +27596,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Uttarayana.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/4
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27622,7 +27622,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jupiter/Moon/Venus risen/strong.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/5
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27648,7 +27648,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Mars/Sun/lagna, dasha and natal lords strong; strength-family predicate retains full subject set.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/6
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27674,7 +27674,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No Chaitra.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/7
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27700,7 +27700,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No rikta.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/8
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27726,7 +27726,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/9
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27752,7 +27752,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No night; time-of-day, not planetary hora.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/10
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27778,7 +27778,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: No adhika month.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/11
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27804,7 +27804,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Jyeshtha/Shravana/kshipra/mridu/dhruva.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/12
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27830,7 +27830,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Shirsodaya or natal-upachaya lagna (alternatives retained).
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/13
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27856,7 +27856,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Malefics 3/6/11.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/14
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27882,7 +27882,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics kendra/trikona/11/2/3.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/15
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27908,7 +27908,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Uttara Bhadrapada supports abhisheka in the house/deity/royal-action list; coronation subtype interpretation is flagged.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/16
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27934,7 +27934,7 @@ Witness claim: narada_1906_scan; independently verified here: FALSE.
 
 Exact interpretation: Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
-Reversible pointer: frozen_pass3/rules.json#/royal_coronation/rules/17
+Reversible pointer: frozen_rev3/rules.json#/royal_coronation/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27960,7 +27960,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Veda-specific lists in5.57 (not one universal study list); broader study5.38; exact cryptogram expansions U.
 
-Reversible pointer: frozen_pass3/rules.json#/vedarambha/rules/0
+Reversible pointer: frozen_rev3/rules.json#/vedarambha/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -27984,9 +27984,9 @@ Edition: U — printed edition/imprint not independently identified; see literal
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
-Exact interpretation: Chapter IX printed57–60/PDF87–90 visually read in pass3. This retained ID is a SOURCE INDEX, not an election condition; extracted individual prescriptions are new pass3 records.
+Exact interpretation: Chapter IX printed57–60/PDF87–90 visually read in rev3. This retained ID is a SOURCE INDEX, not an election condition; extracted individual prescriptions are new rev3 records.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/0
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/0
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28006,13 +28006,13 @@ Activity upakarma; factor event_relative_day; supplied status T; source_class jy
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Yajurveda: full Moon following Ashadha new Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/1
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28032,13 +28032,13 @@ Activity upakarma; factor masa; supplied status T; source_class jyotisha; text_t
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Yajurveda in initial prescription: Sun Cancer.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/2
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28058,13 +28058,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Rigveda: Shravana star in the same seasonal period.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/3
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28084,13 +28084,13 @@ Activity upakarma; factor tithi; supplied status T; source_class jyotisha; text_
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Samaveda: Shukla fifth in Shravana, conditional on Hasta.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/4
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28110,13 +28110,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Samaveda: Hasta, conditional on Shukla fifth in Shravana.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/5
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28136,13 +28136,13 @@ Activity upakarma; factor eclipses; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Initial chapter rule prohibits eclipse coincidence.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/6
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28162,13 +28162,13 @@ Activity upakarma; factor other_doshas; supplied status T; source_class jyotisha
 
 Citation: Kalaprakasika IX printed p57; PDF p87 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Initial chapter rule prohibits solar-ingress coincidence.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/7
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28188,13 +28188,13 @@ Activity upakarma; factor masa; supplied status T; source_class jyotisha; text_t
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Shravana OR Proshthapada full Moon, even if Sun not Leo.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/8
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28214,13 +28214,13 @@ Activity upakarma; factor adhika_masa; supplied status T; source_class jyotisha;
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: No Upakarma in Athimasam or Malaimasam as named here; this witness defines them differently in footnotes, so do not collapse both into one modern intercalation algorithm.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/9
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/9
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28240,13 +28240,13 @@ Activity upakarma; factor eclipses; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: General rule rejects eclipse day.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/10
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/10
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28266,13 +28266,13 @@ Activity upakarma; factor other_doshas; supplied status T; source_class jyotisha
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: General rule rejects king’s death day or invasion.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/11
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/11
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28292,13 +28292,13 @@ Activity upakarma; factor guru_shukra_asta; supplied status T; source_class jyot
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: No rite when the planetary lord of one’s Veda is moudhya; not equivalent to always testing both Jupiter and Venus.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/12
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/12
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28318,13 +28318,13 @@ Activity upakarma; factor apavada; supplied status T; source_class jyotisha; tex
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Choose less-defective of Shravana/Proshthapada.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/13
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/13
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28344,13 +28344,13 @@ Activity upakarma; factor apavada; supplied status T; source_class jyotisha; tex
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: If Ashadha/Shravana/Proshthapada all defective, choose Shravana.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/14
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/14
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28370,13 +28370,13 @@ Activity upakarma; factor regional; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: South of printed river-name Nirbadha: Sun Cancer; river identity/geographic mapping UNVERIFIED.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/15
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/15
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28396,13 +28396,13 @@ Activity upakarma; factor regional; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Other side of printed river-name Nirbadha: Sun Leo; do not silently geocode as Narmada.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/16
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/16
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28422,13 +28422,13 @@ Activity upakarma; factor apavada; supplied status T; source_class jyotisha; tex
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Eclipse/ingress BEFORE midnight blocks that day; AFTER midnight does not, in this source’s own rule.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/17
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/17
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28448,13 +28448,13 @@ Activity upakarma; factor masa; supplied status T; source_class jyotisha; text_t
 
 Citation: Kalaprakasika IX printed p58; PDF p88 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Apastamba attribution within KP: Shravana full Moon only, not Bhadrapada/Ashadha. This is not direct Apastamba-sutra verification.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/18
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/18
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28474,13 +28474,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Avoid Shravana full Moon when associated with Mula/Purva Ashadha/Uttara Ashadha.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/19
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/19
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28500,13 +28500,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Day spanning BOTH Uttara Ashadha and Shravana is adverse in this passage.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/20
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/20
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28526,13 +28526,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Purva Ashadha or Revati adverse for Upakarma in this passage.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/21
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/21
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28552,13 +28552,13 @@ Activity upakarma; factor procedure; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Annual sacred-thread renewal on Upakarma day.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/22
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/22
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28578,13 +28578,13 @@ Activity upakarma; factor sequence; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Prescribed eclipse prayashcitta homa/mantras precede Upakarma; historical ritual, not protection from physical eclipse effects.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/23
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/23
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28604,13 +28604,13 @@ Activity upakarma; factor apavada; supplied status T; source_class jyotisha; tex
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: If full Moon ends/pratipada begins 12 ghatikas after sunrise, Upakarma and Gayatri homa same day. The printed boundary equality is retained, not silently changed to >=.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/24
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/24
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28630,13 +28630,13 @@ Activity upakarma; factor apavada; supplied status T; source_class jyotisha; tex
 
 Citation: Kalaprakasika IX printed p59; PDF p89 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: If that transition occurs BEFORE12 ghatikas after sunrise, Upakarma that day and Gayatri homa next day.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/25
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/25
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28656,13 +28656,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Yajur alternative: Uttara Ashadha/Shravana/Dhanishtha full Moon in solar OR lunar Shravana.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/26
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/26
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28682,13 +28682,13 @@ Activity upakarma; factor nakshatra; supplied status T; source_class jyotisha; t
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Yajur alternative: Shatabhisha/Purva Bhadrapada/Uttara Bhadrapada full Moon in solar OR lunar Bhadrapada.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/27
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/27
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28708,13 +28708,13 @@ Activity upakarma; factor eclipses; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Source ALSO permits Shravana full Moon despite eclipse/ingress because Vedic study is essential. Preserve against prohibitions on57/58/60.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/28
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/28
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28734,13 +28734,13 @@ Activity upakarma; factor guru_shukra_asta; supplied status T; source_class jyot
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: One of Jupiter/Venus combust allowed in this clause.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/29
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/29
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28760,13 +28760,13 @@ Activity upakarma; factor guru_shukra_asta; supplied status T; source_class jyot
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Both Jupiter/Venus combust: postpone.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/30
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/30
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28786,13 +28786,13 @@ Activity upakarma; factor sequence; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: If one planet exalted/own/friendly and other combust, propitiate combust planet BEFORE rite; Brhaspati attribution in KP, not separately verified original.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/31
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/31
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28812,13 +28812,13 @@ Activity upakarma; factor eclipses; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Same page again rejects eclipses; internal contradiction remains unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/32
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/32
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28838,13 +28838,13 @@ Activity upakarma; factor other_doshas; supplied status T; source_class jyotisha
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Reject Andha-Pournami, defined as lunar eclipse at twilight OR both Jupiter/Venus combust; do not reduce to ordinary full Moon.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/33
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/33
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28864,13 +28864,13 @@ Activity upakarma; factor eclipses; supplied status T; source_class jyotisha; te
 
 Citation: Kalaprakasika IX printed p60; PDF p90 — https://archive.org/details/Kalaprakashika
 
-Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 Witness claim: kalaprakashika_iyer_scan; independently verified here: FALSE.
 
 Exact interpretation: Lunar eclipse continuing beyond dawn: do not perform Upakarma on ensuing day.
 
-Reversible pointer: frozen_pass3/rules.json#/upakarma/rules/34
+Reversible pointer: frozen_rev3/rules.json#/upakarma/rules/34
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28896,7 +28896,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Exclusion expression yamya-traya-vishakhendra-sarpa-pitryesha is NOT fully expanded; exact yamya-traya parsing U. Thu/Fri/Sun and good lagna; see NS Candeshvara for explicit different list.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/0
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: BOAT_BUILDING-001-P3C01, BOAT_BUILDING-001-P3C02, BOAT_BUILDING-001-P3C03. No predicate/effect evaluation or active count.
 
@@ -28912,7 +28912,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara list in Rnamoksha section: Revati,Ashvini,Shatabhisha,Anuradha,Chitra,Mrigashira,Hasta,Dhanishtha,Krittika;Thu/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/1
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/1
 
 EXCLUDED SOURCE BUNDLE; replacement children: BOAT_BUILDING-002-P3C01, BOAT_BUILDING-002-P3C02. No predicate/effect evaluation or active count.
 
@@ -28928,7 +28928,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Unexpanded exclusion expression yamya-traya-vishakhendra-sarpa-pitryesha retained; exact parsing unresolved.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/2
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28954,7 +28954,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Thu/Fri/Sun.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/3
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -28980,7 +28980,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Good lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/4
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29006,7 +29006,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Candeshvara: Revati/Ashvini/Shatabhisha/Anuradha/Chitra/Mrigashira/Hasta/Dhanishtha/Krittika.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/5
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29032,7 +29032,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Thu/Fri.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/6
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29058,7 +29058,7 @@ Witness claim: ganapati_1885_scan; independently verified here: FALSE.
 
 Exact interpretation: Shatabhisha is specified for boat-related work; construction/launch subdivision is unspecified here.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/7
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/7
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29084,7 +29084,7 @@ Witness claim: ganapati_1910_typed_claimed; independently verified here: FALSE.
 
 Exact interpretation: Good lagna for making/launching boat; not a modern navigational safety rule.
 
-Reversible pointer: frozen_pass3/rules.json#/boat_building/rules/8
+Reversible pointer: frozen_rev3/rules.json#/boat_building/rules/8
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29110,7 +29110,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva,mridu,chara,kshipra;weekday cryptogram vindusaure is U pending commentary (do not add Tuesday);fulla/jaya tithi;not Guru/Shukra asta;benefics lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/0
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/0
 
 EXCLUDED SOURCE BUNDLE; replacement children: COIN_MINTING-001-P3C01, COIN_MINTING-001-P3C02, COIN_MINTING-001-P3C03, COIN_MINTING-001-P3C04, COIN_MINTING-001-P3C05. No predicate/effect evaluation or active count.
 
@@ -29126,7 +29126,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: NS says noSat/Mon. MC weekday cryptogram is unresolved here; NO verified conflict is claimed.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/1
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/1
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29152,7 +29152,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Dhruva/mridu/chara/kshipra.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/2
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/2
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29178,7 +29178,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Weekday cryptogram vindusaure remains unresolved; do not infer Tuesday.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/3
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/3
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29204,7 +29204,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Fulla/jaya tithi.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/4
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/4
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29230,7 +29230,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Not Jupiter/Venus asta.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/5
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/5
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 
@@ -29256,7 +29256,7 @@ Witness claim: UNSPECIFIED; independently verified here: FALSE.
 
 Exact interpretation: Benefics in lagna.
 
-Reversible pointer: frozen_pass3/rules.json#/coin_minting/rules/6
+Reversible pointer: frozen_rev3/rules.json#/coin_minting/rules/6
 
 Disposition: UNRESOLVED; effect UNRESOLVED; scope SOURCE_CLAUSE_ONLY.
 

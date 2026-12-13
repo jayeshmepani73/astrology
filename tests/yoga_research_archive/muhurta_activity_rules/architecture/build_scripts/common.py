@@ -1,8 +1,8 @@
 import json,re,collections
 from pathlib import Path
 ROOT=Path('/workspace/research/muhurta_activity_rules/architecture')
-S=ROOT/'frozen_pass7d'   # PASS7D: build ONLY from the frozen 7D state (rules, precedence_pass7, conflicts_pass7/7d, factor matrix)
-S7=ROOT/'frozen_pass7'    # files PASS7D did not re-issue (precedence/conflicts pass4-6, star bindings, sources) - byte-identical to the research dir at freeze time
+S=ROOT/'frozen_rev7d'   # REV7D: build ONLY from the frozen 7D state (rules, precedence_rev7, conflicts_rev7/7d, factor matrix)
+S7=ROOT/'frozen_rev7'    # files REV7D did not re-issue (precedence/conflicts rev4-6, star bindings, sources) - byte-identical to the research dir at freeze time
 RAW=json.loads((S/'rules.json').read_text())
 ALL={r['id']:r for a in RAW.values() for r in a['rules']}
 ACT_OF={r['id']:a for a,v in RAW.items() for r in v['rules']}
@@ -14,7 +14,7 @@ def work_key(w):
     k=re.sub(r'[\s]*[0-9][0-9.–\-]*(\s*[0-9.–\-]+)*$','',w).strip()
     k=re.sub(r'\s+v\d+.*$','',k) if k.startswith('Jyotirnibandha Simanton') else k
     return ALIASES.get(k,ALIASES.get(w,k))
-def active(r):return r['record_type']!='source_bundle' and r.get('rule_architect_exclusion') is not True
+def active(r):return r['record_type']!='source_bundle' and r.get('rule_specification_exclusion') is not True
 ALIASES.update({'Brhat Samhita':'Brhat Samhita (Varahamihira)','Kalaprakasika X printed61 / PDF':'Kalaprakasika','Kalaprakasika XXI printed112 / PDF':'Kalaprakasika','Muhurta Martanda':'Muhurta Martanda (Narayana)','Visnu Purana':'Vishnu Purana','VrddhaVasisthaSamhita Raina vol1 printed203/PDF':'Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)','Yajnavalkyasmrti Lekhyaprakarana':'Yajnavalkya Smrti','Jyotirnibandha Go-kraya-vikraya-adi section v':'Jyotirnibandha','Drik Hora':'Drik','Drik 2026 vehicle calendar':'Drik','Drik vehicle purchase notes':'Drik'})
 def layer(r):
     if r.get('commentary_layer') or 'commentary layer' in r.get('edition',''):return 'commentary'
@@ -24,7 +24,7 @@ def edition_family(r,wk):
     return 'single'
 def is_mediated(r):return r.get('witness_relationship')=='mediated_quotation' and bool(r.get('attributed_authority'))
 def source_key(r):
-    """PASS7D J-15 (relayed by J): a mediated quotation is a different source from its host text -> its own profile,
+    """REV7D note 15 (relayed by J): a mediated quotation is a different source from its host text -> its own profile,
     '<host work> quoting <attributed authority>'; never combined with the host's own rules."""
     wk=work_key(r['source_work'])
     if is_mediated(r):wk=wk+' quoting '+re.sub(r'[\s]*[0-9][0-9.–\-]*$','',r['attributed_authority']).strip()

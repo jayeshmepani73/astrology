@@ -1,0 +1,62 @@
+# diksha
+DIKSHA-001 F m=Ashadha,Bhadrapada,Margashirsha,Jyeshtha,Chaitra,Pausha  # effects: suffering/fatal/kin harm/child loss/evil/intellect ruin; Magha praised and prohibited (DIKSHA-004) -> not used
+DIKSHA-004 X Magha both praised and prohibited in one page
+DIKSHA-002-P3C01 A n=Rohini,Ardra,Punarvasu,Pushya,Magha,@uttara3,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati
+DIKSHA-003-P3C01 F t=4,8|ama
+DIKSHA-003-P3C03a A l=@movable,@dual
+DIKSHA-003-P3C03b F l=@fixed
+DIKSHA-005 A n=Rohini,@uttara3,@upanayana_stars
+DIKSHA-006 X eclipse not modelled
+DIKSHA-007 A v=Wed
+# loans
+LOANS-005 A l=@movable @rite=lend
+LOANS-006 F v=Tue @rite=borrow
+LOANS-003-C01 X modern profile (Raman)
+LOANS-003-C02 X modern profile (Raman)
+LOANS-004-C01 X modern profile (Raman)
+LOANS-004-C02 X modern profile (Raman)
+LOANS-001-P3C01 X star list provisional (karna-traya expansion)
+LOANS-001-P3C02 A l=@movable @rite=lend
+LOANS-002-P3C01 F v=Tue,Sun @rite=borrow
+LOANS-002-P3C03 F y=Vriddhi @rite=borrow
+LOANS-002-P3C04 F n=Hasta @rite=borrow
+LOANS-002-P3C05 F v=Wed @rite=lend
+LOANS-007 A n=Shravana,Dhanishtha,Shatabhisha,Chitra,Swati,Vishakha,Anuradha,Revati,Ashvini,Punarvasu,Mrigashira,Pushya @rite=lend
+LOANS-009 F y=Vriddhi @rite=borrow
+LOANS-010 F n=Hasta @rite=borrow
+LOANS-011 F v=Sun,Tue @rite=borrow
+LOANS-012 F v=Wed @rite=lend
+# legal_matters
+LEGAL_MATTERS-001-C01 X modern profile (Raman)
+LEGAL_MATTERS-001-C02 X modern profile (Raman)
+LEGAL_MATTERS-002-C04 X modern profile (Raman)
+LEGAL_MATTERS-003 A n=Ashlesha
+# cradling
+CRADLING-001-P3C02 A n=@mridu,@kshipra,@dhruva
+CRADLING-002 R bday=10,12,16,18,32
+# upaveshana
+UPAVESHANA-001-P3C01 R cond:child in 5th month
+UPAVESHANA-001-P3C05 A n=@dhruva,Mrigashira,Jyeshtha,Anuradha,@kshipra
+UPAVESHANA-002 R cond:child in 5th month
+# tree_planting
+TREE_PLANTING-001 A n=Vishakha,Mula,@mridu,@dhruva,Shatabhisha,@kshipra
+TREE_PLANTING-002 A n=Punarvasu,Mrigashira,Magha,Pushya,Vishakha,Revati,Mula,@uttara3,Ashvini,Shatabhisha
+TREE_PLANTING-003 A n=Mula
+TREE_PLANTING-004 A n=Hasta,Chitra,@uttara3,Mula,Anuradha,Revati,Ashvini,Vishakha,Rohini,Pushya,Mrigashira
+# ploughing
+PLOUGHING-001-P3C01 A n=Mula,Vishakha,Magha,@chara,@dhruva,@mridu,@kshipra
+PLOUGHING-002-P3C01 F l=Leo,Aquarius,Cancer,Aries,Capricorn
+PLOUGHING-003 A n=Punarvasu,Pushya,Mula,@uttara3,Rohini,Mrigashira,Hasta,Chitra,Swati,Anuradha,Revati,Shravana,Dhanishtha,Shatabhisha,Ashvini
+PLOUGHING-004 A n=@mridu,@dhruva,@kshipra,@chara,Vishakha,Magha,Mula
+PLOUGHING-005 A l=Taurus
+PLOUGHING-006 A n=UttaraBhadrapada,PurvaPhalguni,UttaraPhalguni,Rohini
+PLOUGHING-007 A n=Jyeshtha
+PLOUGHING-008 A n=Rohini
+# grain_storage
+GRAIN_STORAGE-001-P3C01 F n=@mishra,@ugra,Ardra,Ashlesha,Jyeshtha
+GRAIN_STORAGE-002-P3C03 A l=@fixed
+GRAIN_STORAGE-003 A n=Punarvasu,Mrigashira,Revati,Anuradha,Shravana,Dhanishtha,Shatabhisha,Hasta,Chitra,Swati,Ashvini,Pushya,Rohini,@uttara3
+GRAIN_STORAGE-004 A v=Thu,Fri,Sun,Mon
+# new_grain_eating
+NEW_GRAIN_EATING-001-P3C01 A n=@chara,@kshipra,@mridu
+NEW_GRAIN_EATING-001-P3C02 X good lagna class not stated

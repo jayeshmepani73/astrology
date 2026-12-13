@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NISHKRAMANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Fourth month or twelfth day; use travel times by explicit cross-reference.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “निष्क्रमणं चतुर्थमासे गमोक्तसमयेऽर्कमितेऽह्नि वा स्यात्”
 
-- supersedes: NISHKRAMANA-001@pass2
+- supersedes: NISHKRAMANA-001@rev2
 
 - split_children: ['NISHKRAMANA-001-P3C01', 'NISHKRAMANA-001-P3C02']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Jyotirnibandha quoting Yama: third/fourth month; Sun sight in third, Moon in fourth. Madanaratna permits at annaprashana.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
-- supersedes: NISHKRAMANA-002@pass2
+- supersedes: NISHKRAMANA-002@rev2
 
 - split_children: ['NISHKRAMANA-002-P3C01', 'NISHKRAMANA-002-P3C02', 'NISHKRAMANA-002-P3C03', 'NISHKRAMANA-002-P3C04']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira; favourable tara and Moon.
 
@@ -65,7 +65,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130710000944/view
 
-- supersedes: NISHKRAMANA-003@pass2
+- supersedes: NISHKRAMANA-003@rev2
 
 - split_children: ['NISHKRAMANA-003-P3C01', 'NISHKRAMANA-003-P3C02', 'NISHKRAMANA-003-P3C03']
 
@@ -76,7 +76,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Wed/Thu/Fri; no rikta; lagna benefic-aspected. Sanskrit sign string includes mrgari; Marathi rendering only Virgo/Aquarius/Libra/Leo; exact sign parsing U.
 
@@ -92,11 +92,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NISHKRAMANA-004@pass2
+- supersedes: NISHKRAMANA-004@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-005
@@ -105,7 +105,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Fourth month for infant leaving the house.
 
@@ -121,7 +121,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### NISHKRAMANA-001-P3C01
@@ -130,7 +130,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fourth month or twelfth day from birth are alternatives.
 
@@ -146,7 +146,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NISHKRAMANA-001
 
@@ -161,7 +161,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Travel-time rules are imported by explicit cross-reference, not all journey-specific rituals.
 
@@ -177,7 +177,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "निष्क्रमणं"/"niṣkramaṇaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NISHKRAMANA-001
 
@@ -192,7 +192,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Yama as quoted: third/fourth month for outing.
 
@@ -208,7 +208,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-002
 
@@ -216,7 +216,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama via Jyotirnibandha
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama via Jyotirnibandha
 
 
 ### NISHKRAMANA-002-P3C02
@@ -225,7 +225,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sun sighting is prescribed in the third month.
 
@@ -241,7 +241,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथनिष्क्रमणं"; the quoted verse does not repeat it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-002
 
@@ -249,7 +249,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
 
 
 ### NISHKRAMANA-002-P3C03
@@ -258,7 +258,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Moon sighting is prescribed in the fourth month.
 
@@ -274,7 +274,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथनिष्क्रमणं"; the quoted verse does not repeat it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-002
 
@@ -282,7 +282,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Yama
 
 
 ### NISHKRAMANA-002-P3C04
@@ -291,7 +291,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Madanaratna alternatively permits outing at annaprashana.
 
@@ -307,7 +307,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणक्रियां"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-002
 
@@ -315,7 +315,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Madanaratna
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Madanaratna
 
 
 ### NISHKRAMANA-003-P3C01
@@ -324,7 +324,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Anuradha, Pushya, Punarvasu, Ashvini, Revati, Hasta, Jyeshtha, Mrigashira.
 
@@ -340,7 +340,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-003
 
@@ -348,7 +348,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-003-P3C02
@@ -357,7 +357,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Favourable tara strength required.
 
@@ -373,7 +373,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-003
 
@@ -381,7 +381,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-003-P3C03
@@ -390,7 +390,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Favourable Moon strength required.
 
@@ -406,7 +406,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "निष्क्रमणं" (same verse)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NISHKRAMANA-003
 
@@ -414,7 +414,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710000944_body.txt), Nishkramana, Vyasa
 
 
 ### NISHKRAMANA-006
@@ -423,7 +423,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fourth month from birth.
 
@@ -448,7 +448,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Alternative twelfth day from birth.
 
@@ -473,7 +473,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Use travel-prescribed day factors by explicit cross-reference.
 
@@ -498,7 +498,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fourth month.
 

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CATTLE_TRADE-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Kshipra,Revati,Krittika,Jyeshtha,Mrigashira,Punarvasu,Shatabhisha,Dhanishtha for cattle buying/selling; 2.16 prohibits sale in buying-star and vice versa. Keep scoped cattle exception separate.
 
@@ -27,13 +27,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "गवां … क्रयो विक्रयः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CATTLE_TRADE-001@pass2
+- supersedes: CATTLE_TRADE-001@rev2
 
-- pass7c_quote_locator: MC 2.13 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.13 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 2.14 ("रक्षा पशूनां") and 2.16 also cited
+- rev7c_note: 2.14 ("रक्षा पशूनां") and 2.16 also cited
 
 
 ### CATTLE_TRADE-002
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Cattle-work section excludes rikta tithis; applies to cattle buying/selling context, not all commerce.
 
@@ -58,7 +58,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Go-kraya-vikraya-adi section"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CATTLE_TRADE-003
@@ -67,7 +67,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Cattle-work section excludes sankranti; no universal ban on all activities inferred.
 
@@ -83,7 +83,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Go-kraya-vikraya-adi section"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CATTLE_TRADE-004
@@ -92,7 +92,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Purva Bhadrapada supports SELLING buffaloes/camels; not a general cattle-buying permission.
 
@@ -106,7 +106,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf16.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -117,7 +117,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Vishakha/Revati/Pushya/Dhanishtha/Shatabhisha/Ashvini/Hasta/Punarvasu/Jyeshtha for animal purchase/sale.
 
@@ -142,7 +142,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Do not buy cattle in Chitra/Shravana/Rohini/three Uttaras in this verse; purchase, not every animal act.
 
@@ -165,7 +165,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Do not buy cattle on amavasya/eighth/fourteenth.
 

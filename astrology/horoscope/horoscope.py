@@ -360,7 +360,7 @@ def get_panchanga_predictions(panchanga_data):
 
     # 5. Karana
     karana = panchanga_data.get("Karana", {}).get("name", "")
-    if karana in ["Shakuni", "Chatushpada", "Naga", "Kimstughna"]:
+    if karana in ["Shakuni", "Chatushpada", "Naga", "Kintughna"]:
         preds["Karana"] = (
             f"Born in {karana} (Sthira Karana): Steady, fixed in purpose, may be slow but stable."
         )

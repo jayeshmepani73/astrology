@@ -1,0 +1,63 @@
+# travel
+TRAVEL-005-P3C01 X dawn span not stated
+TRAVEL-005-P3C02 X godhuli span not stated
+TRAVEL-005-P3C03 X midnight span not stated
+TRAVEL-005-P3C04 F abhijit&dir=south
+TRAVEL-029a A ts=3,8,13,5,10,15|tk=1,6,11  # jaya/purna best in Shukla; reverse (nanda best) in Krishna
+TRAVEL-029b F ts=4,9,14|tk=4,9,14  # rikta bad in both by the class table (rikta not reversed: "bad/middling/best" order applies to nanda..purna)
+TRAVEL-030a A p=S
+TRAVEL-030b F tk=11,12,13,14,15  # some: last third of the dark fortnight
+TRAVEL-030c F t=6,8,12
+TRAVEL-031 X conflict retained verbatim (pratipad/15th)
+TRAVEL-035a A n=Pushya,Hasta,Ashvini,Anuradha,Mrigashira,Revati,Shravana,Dhanishtha
+TRAVEL-035b F n=Ardra,PurvaBhadrapada,Ashlesha,Bharani,Swati,Krittika,Magha
+TRAVEL-036 X composite table needs split
+TRAVEL-037 A n=Hasta,Mrigashira,Shravana,Pushya
+TRAVEL-039a A v=Wed,Thu,Fri
+TRAVEL-039b F v=Sun,Mon,Tue,Sat
+TRAVEL-041a F k=Gara,Vanija,Vishti
+TRAVEL-041b A !k=Gara&!k=Vanija&!k=Vishti
+TRAVEL-042 A abhijit&!dir=south  # 8th of 15 day muhurtas (BY 6.4: muhurta = 1/15 of day)
+TRAVEL-046 X shirshodaya and direction-facing lagna classes not defined in corpus definitions
+TRAVEL-048 F y=Vyatipata,Vaidhriti
+TRAVEL-049 F adhika
+TRAVEL-050 X junction width not stated
+TRAVEL-051 X junction width not stated
+TRAVEL-052 X conflict verbatim
+TRAVEL-058 F t=6,8,12,4,9,14|ama|pur|ts=1
+TRAVEL-059 A n=Anuradha,Punarvasu,Mrigashira,Hasta,Revati,Ashvini,Shravana,Pushya,Dhanishtha  # tara exclusion needs natal star
+TRAVEL-064 X ayana-direction rule not formalized (Moon ayana not defined)
+TRAVEL-065 X Venus setting: orb not stated in corpus
+TRAVEL-067 F l=Aquarius|nav=Aquarius|l=@fixed
+TRAVEL-068 F panchaka&dir=south
+TRAVEL-069 O abhijit&!dir=south  # NP-local override: Abhijit gives results even without panchanga purity
+TRAVEL-071 X single festival day (Vijaya day)
+TRAVEL-078 F nq=Ashlesha:4,Jyeshtha:4,Revati:4,Magha:1,Mula:1,Ashvini:1
+TRAVEL-079 X substitution rule (muhurta deity table) not extracted
+TRAVEL-080 G GEN-YOGA-NP
+TRAVEL-081 F yghat=Vishkambha:3,Shula:5,Ganda:6,Atiganda:6,Vyaghata:9,Vajra:9|y=Parigha,Vyatipata,Vaidhriti
+TRAVEL-082 A l=@dual
+TRAVEL-084 X reading unverified
+TRAVEL-088 G GEN-YOGA-GARUDA
+TRAVEL-089 X narrative attestation, not a rule
+TRAVEL-090 X narrative attestation, not a rule
+TRAVEL-092 X exemption note (asta not computed)
+TRAVEL-098a F k=Vishti
+TRAVEL-098b A !k=Gara&!k=Vanija&!k=Vishti
+TRAVEL-099 X vishti order not defined
+TRAVEL-103 X vishti direction not defined
+# surgery_medical
+SURGERY_MEDICAL-004 X modern profile (Raman)
+SURGERY_MEDICAL-006 X modern profile (Raman)
+SURGERY_MEDICAL-002-C01 X modern profile (Raman)
+SURGERY_MEDICAL-002-C02 X modern profile (Raman)
+SURGERY_MEDICAL-001-P3C01 A v=Tue,Sat
+SURGERY_MEDICAL-007 A n=Hasta,Chitra,Swati,Ashvini,Pushya,Shatabhisha,Rohini,Mrigashira,Shravana,Anuradha,Jyeshtha  # bloodletting subtype
+SURGERY_MEDICAL-008 A v=Thu,Tue,Sun  # bloodletting subtype
+SURGERY_MEDICAL-009 X purging subtype
+# starting_medicine
+STARTING_MEDICINE-003 A n=Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,@uttara3,Hasta,Chitra,Swati,Anuradha,Shravana,Dhanishtha,Shatabhisha,Revati
+STARTING_MEDICINE-001-P3C01 A n=@kshipra,@mridu,@chara,Mula
+STARTING_MEDICINE-001-P3C03 A v=Sun  # benefic weekdays class not defined; Sunday named
+STARTING_MEDICINE-004 A n=Vishakha
+STARTING_MEDICINE-009 A n=Dhanishtha,Shatabhisha,Revati

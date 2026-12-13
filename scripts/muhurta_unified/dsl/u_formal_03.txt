@@ -1,0 +1,72 @@
+# chhathi_shashthi_puja
+CHHATHI_SHASHTHI_PUJA-001 S bday=6  # narrative-tier support for the sixth day (counted as implicit support only)
+CHHATHI_SHASHTHI_PUJA-002 X distinct event (21st day)
+CHHATHI_SHASHTHI_PUJA-003 X monthly festival, not the neonatal rite
+CHHATHI_SHASHTHI_PUJA-004 S bday=6
+CHHATHI_SHASHTHI_PUJA-020 G GEN-YOGA-NP
+CHHATHI_SHASHTHI_PUJA-034 X narrative attestation, not a rule
+CHHATHI_SHASHTHI_PUJA-035 X narrative attestation, not a rule
+CHHATHI_SHASHTHI_PUJA-041 A night  # nishitha (midnight) span not stated; night is the stated frame
+# namkarana
+NAMKARANA-001 R bday=10,11,12  # Brahmana main time (12th/11th, some 10th); other varna times not inputs
+NAMKARANA-003 A v=Mon,Wed,Thu,Fri
+NAMKARANA-006 X modern profile (Raman)
+NAMKARANA-007 X modern profile (Raman)
+NAMKARANA-013 R bday=10
+NAMKARANA-014 R bday=10,12
+NAMKARANA-002-P3C03 F y=Vaidhriti,Vyatipata
+NAMKARANA-002-P3C05 X eclipse not modelled
+NAMKARANA-002-P3C06 F ama
+NAMKARANA-002-P3C07 F k=Vishti
+NAMKARANA-002-P3C08 E adhika
+NAMKARANA-002-P3C09 X exemption note (asta not computed)
+NAMKARANA-002-P3C10 F afternoon|night  # afternoon = second half of daytime
+NAMKARANA-016 R bday=11
+NAMKARANA-017 R bday=10
+NAMKARANA-018 X modern encyclopedia
+NAMKARANA-019 X sutaka length not stated here
+NAMKARANA-020 X Jupiter/Venus setting: orb not stated in corpus
+NAMKARANA-021 A ay=U  # delayed naming
+NAMKARANA-026 A p=S|bday=12
+# nishkramana
+NISHKRAMANA-004a A v=Wed,Thu,Fri
+NISHKRAMANA-004b F t=4,9,14
+NISHKRAMANA-005 R cond:child in 4th month
+NISHKRAMANA-001-P3C01 R cond:child in 4th month or 12th day from birth
+NISHKRAMANA-002-P3C01 R cond:child in 3rd or 4th month
+NISHKRAMANA-002-P3C02 X sub-rite (sun sighting)
+NISHKRAMANA-002-P3C03 X sub-rite (moon sighting)
+NISHKRAMANA-006 R cond:child in 4th month
+NISHKRAMANA-007 R bday=12
+NISHKRAMANA-009 R cond:child in 4th month
+# annaprashana
+ANNAPRASHANA-009 X modern profile (Raman)
+ANNAPRASHANA-010 X modern profile (Raman)
+ANNAPRASHANA-002-C01 F t=4,9,14
+ANNAPRASHANA-002-C02 F t=1,6,11
+ANNAPRASHANA-002-C03 F t=8,12|ama
+ANNAPRASHANA-012 R cond:child in 6th month
+ANNAPRASHANA-014 R cond:child in 6th month from birth
+ANNAPRASHANA-015 R cond:child in 6th month
+ANNAPRASHANA-016 R cond:child in 6th month
+ANNAPRASHANA-017 R cond:boy: even months from the 6th, or within the year
+ANNAPRASHANA-018 R cond:girl: odd months
+ANNAPRASHANA-001-P3C01 R cond:boy: even months from the 6th
+ANNAPRASHANA-001-P3C02 R cond:girl: odd months from the 5th
+ANNAPRASHANA-004-P3C01 A n=@dhruva,@mridu,@kshipra,@chara
+ANNAPRASHANA-004-P3C02 F n=Anuradha,Shatabhisha,Swati  # attributed (some authors); birth-star part needs natal nakshatra
+ANNAPRASHANA-005-P3C01 X natal lagna is personal
+ANNAPRASHANA-007-P3C01 R cond:solar 6th, 8th, 9th, 10th or 12th month, or completed year
+ANNAPRASHANA-007-P3C03 R cond:half-year or year
+ANNAPRASHANA-007-P3C04 R cond:boys 6th/8th, girls 5th/7th month
+ANNAPRASHANA-021 X exemption note (asta not computed)
+ANNAPRASHANA-022 A n=Revati,Ashvini,Pushya,Punarvasu,Anuradha,Shravana,Dhanishtha,Shatabhisha,Hasta,Chitra,Swati,Rohini,Mrigashira,@uttara3
+ANNAPRASHANA-024 R cond:boy: even months from the 6th
+ANNAPRASHANA-025 R cond:girl: odd months from the 5th
+ANNAPRASHANA-026 F n=Shatabhisha,Swati,Anuradha  # attributed
+ANNAPRASHANA-027 R cond:child in 6th month
+ANNAPRASHANA-028 R cond:boy 6th/8th month
+ANNAPRASHANA-029 R cond:girl 5th/7th month
+ANNAPRASHANA-030 F t=4,9,14|t=1,6,11|t=12,8|ama  # tithi-kshaya part not formalized
+ANNAPRASHANA-035 R cond:6th month or when teeth have appeared
+ANNAPRASHANA-036 A p=S

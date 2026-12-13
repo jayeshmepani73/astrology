@@ -2,7 +2,7 @@
 
 Classical seva is joining service under a master, not every modern employment contract.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NEW_JOB-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Kshipra or Anuradha.
 
@@ -23,17 +23,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे”
 
-- Context quote (pass7c) [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
+- Context quote (rev7c) [VQ] “क्षिप्रे मैत्रे वित्सितार्केज्यवारे सौम्ये लग्नेऽर्के कुजे वा खलाभे योनेर्मैत्र्यां राशिपोश्चापि मैत्र्यां सेवा कार्या स्वामिनः सेवकेन २६”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NEW_JOB-001@pass2
+- supersedes: NEW_JOB-001@rev2
 
-- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Wed/Fri/Sun/Thu. Benefic lagna; Sun or Mars11; master-servant yoni and sign-lord friendship.
 
@@ -52,7 +52,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: NEW_JOB-002@pass2
+- supersedes: NEW_JOB-002@rev2
 
 - split_children: ['NEW_JOB-002-P3C01', 'NEW_JOB-002-P3C02', 'NEW_JOB-002-P3C03', 'NEW_JOB-002-P3C04']
 
@@ -63,7 +63,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -79,11 +79,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names occupation (the record's new-job scope)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+- rev7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### NEW_JOB-002-P3C01
@@ -92,7 +92,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Wed/Fri/Sun/Thu for beginning service.
 
@@ -108,7 +108,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NEW_JOB-002
 
@@ -116,7 +116,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C02
@@ -125,7 +125,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefic lagna.
 
@@ -141,7 +141,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NEW_JOB-002
 
@@ -149,7 +149,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C03
@@ -158,7 +158,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sun or Mars in house 11 (disjunction retained).
 
@@ -174,7 +174,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NEW_JOB-002
 
@@ -182,7 +182,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-002-P3C04
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Master/servant yoni and sign-lord friendship; historical service scope retained.
 
@@ -207,7 +207,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सेवा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: NEW_JOB-002
 
@@ -215,7 +215,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.26 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### NEW_JOB-004
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Beginning royal service: Hasta/Chitra, Anuradha, Revati/Ashvini, Mrigashira, Pushya; modern employment generalization is not asserted.
 
@@ -249,7 +249,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] For that royal-service stage: Wed/Thu/Fri/Sun.
 

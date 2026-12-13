@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### DIKSHA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Month effects: Chaitra suffering,Vaishakha gems,Jyeshtha fatal,Ashadha kin harm,Shravana status,Bhadrapada child loss,Ashvina wellbeing,Kartika mind-growth,Margashirsha evil,Pausha intellect ruin,Magha intellect growth,Phalguna loved; later SAME chapter rejects Ashadha/Bhadrapada/Margashirsha/Magha as pitru-masa. Magha internal tension retained.
 
@@ -27,13 +27,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: DIKSHA-001@pass2
+- supersedes: DIKSHA-001@rev2
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
-- pass7c_note: the month-by-month list follows on p.61; spellings in the print, e.g. "Pushya" (= Pausha month)
+- rev7c_note: the month-by-month list follows on p.61; spellings in the print, e.g. "Pushya" (= Pausha month)
 
 
 ### DIKSHA-002
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Rohini,Ardra,Punarvasu,Pushya,Magha,three Uttaras,Hasta,Chitra,Swati,Anuradha,Jyeshtha,Mula,Shravana,Dhanishtha,Revati; birth/10th/19th stars and sankranti beneficial.
 
@@ -52,7 +52,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: DIKSHA-002@pass2
+- supersedes: DIKSHA-002@rev2
 
 - split_children: ['DIKSHA-002-P3C01', 'DIKSHA-002-P3C02', 'DIKSHA-002-P3C03']
 
@@ -63,7 +63,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Reject4/8/amavasya,Tuesday; movable best,dual neutral,fixed useless;eighth empty; mantra-siddha chakra and deity-specific exceptions.
 
@@ -73,7 +73,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: DIKSHA-003@pass2
+- supersedes: DIKSHA-003@rev2
 
 - split_children: ['DIKSHA-003-P3C01', 'DIKSHA-003-P3C02', 'DIKSHA-003-P3C03', 'DIKSHA-003-P3C04', 'DIKSHA-003-P3C05', 'DIKSHA-003-P3C06']
 
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] The printed translation itself both praises and prohibits Magha in one page; this is not merely OCR noise.
 
@@ -100,13 +100,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: DIKSHA-004@pass2
+- supersedes: DIKSHA-004@rev2
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
-- pass7c_note: same page also has "Magha tends to intellectual growth", confirming the record's note that the print both praises and forbids Magha
+- rev7c_note: same page also has "Magha tends to intellectual growth", confirming the record's note that the print both praises and forbids Magha
 
 
 ### DIKSHA-002-P3C01
@@ -115,7 +115,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] KP whitelist Rohini/Ardra/Punarvasu/Pushya/Magha/three Uttaras/Hasta/Chitra/Swati/Anuradha/Jyeshtha/Mula/Shravana/Dhanishtha/Revati.
 
@@ -131,7 +131,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-002
 
@@ -139,7 +139,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
 
 ### DIKSHA-002-P3C02
@@ -148,7 +148,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Birth/10th/19th stars beneficial for diksha in KP.
 
@@ -164,7 +164,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-002
 
@@ -172,9 +172,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
 
-- pass7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
+- rev7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
 
 
 ### DIKSHA-002-P3C03
@@ -183,7 +183,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sankranti beneficial for diksha in KP.
 
@@ -199,7 +199,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-002
 
@@ -207,9 +207,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
 
-- pass7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
+- rev7c_note: the sentence opens with "The asterism of the individual at birth (Jenma-Nakshathra)"
 
 
 ### DIKSHA-003-P3C01
@@ -218,7 +218,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Reject fourth/eighth/amavasya for diksha.
 
@@ -234,7 +234,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -242,9 +242,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
-- pass7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
+- rev7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
 
 
 ### DIKSHA-003-P3C02
@@ -253,7 +253,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Reject Tuesday.
 
@@ -269,7 +269,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -277,9 +277,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
-- pass7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
+- rev7c_note: sentence begins "Avoid the Thithis,— Chathurthi," (first letter of Chathurthi damaged in the scan)
 
 
 ### DIKSHA-003-P3C03
@@ -288,7 +288,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Movable best, dual neutral, fixed useless in this witness.
 
@@ -304,7 +304,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -312,9 +312,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
-- pass7c_note: print says movable "good", the record says "best"; order of preference is the same
+- rev7c_note: print says movable "good", the record says "best"; order of preference is the same
 
 
 ### DIKSHA-003-P3C04
@@ -323,7 +323,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Eighth house empty.
 
@@ -339,7 +339,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -347,7 +347,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.61 (sources/kalaprakashika.pdf pdf 91, page image)
 
 
 ### DIKSHA-003-P3C05
@@ -356,7 +356,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mantra-siddha four-square test is a separate compatibility procedure; table not fully encoded.
 
@@ -372,7 +372,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.62 continues Chapter X
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -380,7 +380,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.62 (sources/kalaprakashika.pdf pdf 92, page image)
 
 
 ### DIKSHA-003-P3C06
@@ -389,7 +389,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] For Narasimha, Sun, Adi-Varaha, Devi (Parah Prasadam/Navavarnam), or Sapindakshari mantras, four-square test may be dispensed with; KP p64 printed names retained.
 
@@ -405,7 +405,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "INITIATION IN A MANTHRA." (Chapter X, printed p.61); p.64 continues Chapter X ("Exception:—In the case of the Manthras for Narasimha …")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DIKSHA-003
 
@@ -413,7 +413,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.64 (sources/kalaprakashika.pdf pdf 94, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.64 (sources/kalaprakashika.pdf pdf 94, page image)
 
 
 ### DIKSHA-005
@@ -422,7 +422,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Rohini/three Uttaras plus upanayana-prescribed stars for mantra initiation.
 
@@ -447,7 +447,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eclipse mantra initiation explicitly allowed, attributed to Agama; this verifies Ganapati attribution, not a separately identified Agama passage.
 
@@ -472,13 +472,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] KP also praises Wednesday for initiation; omitted from old indexed bundle, now added without replacing its Tuesday rejection.
 
 - Citation: Kalaprakasika X printed62/PDF92
 
-- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 - URL: https://archive.org/details/Kalaprakashika
 

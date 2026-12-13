@@ -2,11 +2,11 @@
 
 Neonatal day-relative Shashthi puja now attested in primary-work typed witnesses; sixth/seventh-night options preserved. Not Kartika solar Chhath or a generic lunar-Shashthi election. Printed editions of these typed witnesses remain uncollated.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_rev6.json + application_scope_rev7.json, precedence_rev6.json + precedence_rev7.json, blocker_resolution_rev7.json, conflicts_rev7.json + conflicts_rev7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### CHHATHI_SHASHTHI_PUJA-001
@@ -15,7 +15,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Neonatal worship in the lying-in room on the sixth day; this passage is event-relative, not lunar tithi6.
 
@@ -29,20 +29,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: narrative_attestation_not_rule
 
-- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+- source_activity_pair_support_basis: cited verse (local copy sources/rev2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-001@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-001@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Neonatal worship in the lying-in room on the sixth day; this passage is event-relative, not lunar tithi6.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -65,7 +65,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] The same verse also prescribes worship on the twenty-first day; distinct event from neonatal sixth-day worship.
 
@@ -79,20 +79,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: narrative_attestation_not_rule
 
-- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+- source_activity_pair_support_basis: cited verse (local copy sources/rev2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-002@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-002@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "The same verse also prescribes worship on the twenty-first day; distinct event from neonatal sixth-day worship.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -115,7 +115,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Monthly Shukla Shashthi festival is separately prescribed; do not transfer this lunar-tithi condition to the neonatal sixth-day clause.
 
@@ -129,20 +129,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: narrative_attestation_not_rule
 
-- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction; and the quote "प्रतिमासेषु शुक्लषष्ठ्यां" is the monthly Shukla-shashthi festival (v.45: "…शुक्लषष्ठ्यां महोत्सवम् । षष्ठ्या देव्याश्च…"), a different observance from the newborn sixth-day rite of v.46
+- source_activity_pair_support_basis: cited verse (local copy sources/rev2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction; and the quote "प्रतिमासेषु शुक्लषष्ठ्यां" is the monthly Shukla-shashthi festival (v.45: "…शुक्लषष्ठ्यां महोत्सवम् । षष्ठ्या देव्याश्च…"), a different observance from the newborn sixth-day rite of v.46
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-003@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-003@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Monthly Shukla Shashthi festival is separately prescribed; do not transfer this lunar-tithi condition to the neonatal sixth-day clause.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -165,7 +165,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Independent named-work witness also places neonatal worship on day6; textual parallel does not establish independent transmission.
 
@@ -179,20 +179,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: narrative_attestation_not_rule
 
-- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+- source_activity_pair_support_basis: cited verse (local copy sources/rev2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-004@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-004@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-2713ee178441",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Independent named-work witness also places neonatal worship on day6; textual parallel does not establish independent transmission.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -215,7 +215,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Baudhayaniya Brahmakarmasamuccaya allows the sixth OR seventh birth-relative day according to custom; this is a later paddhati, not a direct Baudhayana Grhyasutra verse.
 
@@ -227,26 +227,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शिशुजननात्षष्ठे सप्तमे वाह्नि यथाचारं”
 
-- Context quote (pass7c) [VQ] “शिशुजननात्षष्ठे सप्तमे वाह्नि यथाचारं”
+- Context quote (rev7c) [VQ] “शिशुजननात्षष्ठे सप्तमे वाह्नि यथाचारं”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: the same sentence names the rite: "षष्ठीपूजां करिष्ये"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-005@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-005@rev3
 
-- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt)
+- rev7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/rev2/brahmakarma_21.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Baudhayaniya Brahmakarmasamuccaya allows the sixth OR seventh birth-relative day according to custom; this is a later paddhati, not a direct Baudhayana Grhyasutra verse.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -269,7 +269,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Brahmakarmasamuccaya procedure prescribes the first yama of night; numerical definition of yama not supplied here.
 
@@ -281,26 +281,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “रात्रेः प्रथमयामे”
 
-- Context quote (pass7c) [VQ] “रात्रेः प्रथमयामे”
+- Context quote (rev7c) [VQ] “रात्रेः प्रथमयामे”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: the same sentence names the rite: "षष्ठीपूजां करिष्ये"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-006@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-006@rev3
 
-- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt)
+- rev7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/rev2/brahmakarma_21.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Brahmakarmasamuccaya procedure prescribes the first yama of night; numerical definition of yama not supplied here.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -323,7 +323,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Drik explicitly says no special muhurta is required because this is performed on the sixth birth-relative day. This is modern guidance; do not invent planetary exemptions attributed to the Purana.
 
@@ -339,18 +339,18 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Drik Shashthi-puja note"); quote is a clause from that section (modern website)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-007@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-007@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-b69a3c0d738b",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Drik explicitly says no special muhurta is required because this is performed on the sixth birth-relative day. This is modern guidance; do not invent planetary exemptions attributed to the Purana.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -373,7 +373,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Neonatal rite in the lying-in room (location clause separate from day6).
 
@@ -387,20 +387,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: narrative_attestation_not_rule
 
-- source_activity_pair_support_basis: cited verse (local copy sources/pass2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
+- source_activity_pair_support_basis: cited verse (local copy sources/rev2) is narrative: the king "कारयामास" (had it performed); the quote describes what was done, it is not an injunction (sixth-day / 21st-day worship of Shashthi in the lying-in room)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-008@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-008@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Neonatal rite in the lying-in room (location clause separate from day6).",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -423,7 +423,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Puja representation may be on salagrama, pot, banyan base OR a wall doll; alternatives preserved, not jointly required.
 
@@ -435,28 +435,28 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “शालग्रामे घटे वाऽथ वटमूले”
 
-- Context quote (pass7c) [VQ] “शालग्रामे घटे वाऽथ वटमूलेऽथवा मुने । भित्त्यां पुत्तलिकां कृत्वा पूजयेद्वा विचक्षणः”
+- Context quote (rev7c) [VQ] “शालग्रामे घटे वाऽथ वटमूलेऽथवा मुने । भित्त्यां पुत्तलिकां कृत्वा पूजयेद्वा विचक्षणः”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: chapter colophon/heading names Ṣaṣṭhī-devī worship ("षष्ठीदेव्युत्पत्तितत्पूजास्तोत्रादिक"); v.49 opens the worship procedure ("पूजाविधानं", v.48)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-009@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-009@rev3
 
-- pass7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/pass2/brahmavaivarta_2_43.txt) v.49
+- rev7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/rev2/brahmavaivarta_2_43.txt) v.49
 
-- pass7c_note: the sixth-day occasion appears only in the narrative v.46 ("सूतिकागारे षष्ठाहे … कारयामास"); v.49 itself names no day
+- rev7c_note: the sixth-day occasion appears only in the narrative v.46 ("सूतिकागारे षष्ठाहे … कारयामास"); v.49 itself names no day
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Puja representation may be on salagrama, pot, banyan base OR a wall doll; alternatives preserved, not jointly required.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -479,7 +479,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Samskararatnamala quotation gives pradosha worship; mediated witness only, not direct verification of that quoted work.
 
@@ -495,20 +495,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the Ṣaṣṭhī-devī worship, quoted inside section 21 "षष्ठीपूजा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-010@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-010@rev3
 
-- pass7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/pass2/brahmakarma_21.txt), quoting "सं॰ रत्नमालायाम्"
+- rev7c_quote_locator: Brahmakarmasamuccaya (Baudhāyanīya), Saṃskārakāṇḍa 21 "षष्ठीपूजा" (typed e-text, sources/rev2/brahmakarma_21.txt), quoting "सं॰ रत्नमालायाम्"
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Samskararatnamala quotation gives pradosha worship; mediated witness only, not direct verification of that quoted work.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -531,7 +531,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Purana identifies Shashthi as Devaseṇa, wife of Skanda; preserve named identity without harmonizing with modern Katyayani description.
 
@@ -543,26 +543,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “देवसेनाभिधा च सा”
 
-- Context quote (pass7c) [VQ] “मातृकासु च विख्याता देवसेनाभिधा च सा । प्राणाधिकप्रिया साध्वी स्कन्दभार्या च सुव्रता”
+- Context quote (rev7c) [VQ] “मातृकासु च विख्याता देवसेनाभिधा च सा । प्राणाधिकप्रिया साध्वी स्कन्दभार्या च सुव्रता”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse identifies the deity of the rite (v.4 "सा च षष्ठी प्रकीर्तिता"); deity identity, no day named
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-011@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-011@rev3
 
-- pass7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/pass2/brahmavaivarta_2_43.txt) v.5
+- rev7c_quote_locator: Brahmavaivarta Purāṇa 2 (Prakṛti-khaṇḍa) 43 (typed e-text, sources/rev2/brahmavaivarta_2_43.txt) v.5
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-9fbc27797277",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Purana identifies Shashthi as Devaseṇa, wife of Skanda; preserve named identity without harmonizing with modern Katyayani description.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -585,7 +585,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Drik modern ritual account identifies deity as Katyayani/sixth Durga; this is a modern documented custom-account, not direct Purana evidence.
 
@@ -599,22 +599,22 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Drik Panchang Hindi Shashthi-puja note (modern web page) has no copy in sources/; nothing to re-read
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-012@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-012@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-b69a3c0d738b",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Drik modern ritual account identifies deity as Katyayani/sixth Durga; this is a modern documented custom-account, not direct Purana evidence.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -637,7 +637,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Fifth day from birth: worship Jivanti; distinguish from sixth-day Shashthi.
 
@@ -651,20 +651,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-013@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-013@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Fifth day from birth: worship Jivanti; distinguish from sixth-day Shashthi.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -687,7 +687,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Fifth-day Jivanti worship at night.
 
@@ -701,20 +701,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-014@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-014@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Fifth-day Jivanti worship at night.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -737,7 +737,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Sixth day from birth: worship Shashthika. It is a birth-relative day, NOT a monthly shashthi-tithi computation.
 
@@ -751,20 +751,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-015@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-015@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Sixth day from birth: worship Shashthika. It is a birth-relative day, NOT a monthly shashthi-tithi computation.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -787,7 +787,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Sixth-day observance includes songs and vigil; the night modifier is explicit for fifth-day clause, while vigil is prescribed for sixth.
 
@@ -801,20 +801,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-016@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-016@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Sixth-day observance includes songs and vigil; the night modifier is explicit for fifth-day clause, while vigil is prescribed for sixth.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -837,7 +837,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Gujarati encyclopedia documents Shashthi worship on sixth day after birth.
 
@@ -851,18 +851,18 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: CHHATHI_SHASHTHI_PUJA-017@pass3
+- supersedes: CHHATHI_SHASHTHI_PUJA-017@rev3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-0fd7d511ca3f",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Gujarati encyclopedia documents Shashthi worship on sixth day after birth.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -885,7 +885,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Brahmakarmasamuccaya21 binds sixth OR seventh birth-relative night to family custom, with first night-yama performance by father or another pure performer. It does not authorize arbitrary day substitution or define sunrise-vs-elapsed-day counting.
 
@@ -901,14 +901,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Brahmakarmasamuccaya21 binds sixth OR seventh birth-relative night to family custom, with first night-yama performance by father or another pure performer. It does not authorize arbitrary day substitution or define sunrise-vs-elapsed-day counting.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -931,7 +931,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Within this paddhati, pradosha is quoted from Samskararatnamala and first yama appears in the operative procedure; precedence between the two named windows is unstated. Do not substitute a universal48-minute interval.
 
@@ -945,14 +945,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-43a4fa055029",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
   "predicate_as_indexed": "Within this paddhati, pradosha is quoted from Samskararatnamala and first yama appears in the operative procedure; precedence between the two named windows is unstated. Do not substitute a universal48-minute interval.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -975,7 +975,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (all acts) only: Parigha first half and initial ghatikas of named yogas condemned. No chhathi-specific NP verse found in 1.56 (jatakarma/namakarma at 326–327 only).
 
@@ -991,7 +991,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -999,7 +999,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (all acts) only: Parigha first half and initial ghatikas of named yogas condemned. No chhathi-specific NP verse found in 1.56 (jatakarma/namakarma at 326–327 only).",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1017,7 +1017,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Shashthi-puja after birth is done on the 5th and 6th days, or on the 6th day only (two stated alternatives).
 
@@ -1031,11 +1031,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf512.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1043,7 +1043,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shashthi-puja after birth is done on the 5th and 6th days, or on the 6th day only (two stated alternatives).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1061,7 +1061,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The puja is done in the first part of the night (pūrvarātra); the sankalpa says "this night". The extent of pūrvarātra is not defined here.
 
@@ -1075,11 +1075,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf512.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1087,7 +1087,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The puja is done in the first part of the night (pūrvarātra); the sankalpa says \"this night\". The extent of pūrvarātra is not defined here.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1105,7 +1105,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Sequence opens with Ganapati puja and kalasha-sthapana as subsidiary steps, then Kshetrapala and other deities with bali.
 
@@ -1119,11 +1119,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf512.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf512.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1131,7 +1131,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Sequence opens with Ganapati puja and kalasha-sthapana as subsidiary steps, then Kshetrapala and other deities with bali.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1149,7 +1149,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] After washing hands and feet, Ganapati is worshipped at the house door.
 
@@ -1163,11 +1163,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1175,7 +1175,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "After washing hands and feet, Ganapati is worshipped at the house door.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1193,7 +1193,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kshetrapala is worshipped on the right side of the door and Durga on the left side (relative to the door, not a compass direction).
 
@@ -1207,11 +1207,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1219,7 +1219,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kshetrapala is worshipped on the right side of the door and Durga on the left side (relative to the door, not a compass direction).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1237,7 +1237,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Durga on the left side of the door (pairs with S5).
 
@@ -1251,11 +1251,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1263,7 +1263,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Durga on the left side of the door (pairs with S5).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1281,7 +1281,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Then the seven mothers beginning with Nandini at the door; afterwards the worshipper enters the house to worship Shashthi.
 
@@ -1295,11 +1295,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf514.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf514.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1307,7 +1307,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Then the seven mothers beginning with Nandini at the door; afterwards the worshipper enters the house to worship Shashthi.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1325,7 +1325,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Shashthi Devi is worshipped inside the house (gṛhamadhya); the new lying-in room is to be decorated.
 
@@ -1339,11 +1339,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1351,7 +1351,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shashthi Devi is worshipped inside the house (gṛhamadhya); the new lying-in room is to be decorated.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1369,7 +1369,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The new lying-in room (sūtikāgṛha) is to be adorned.
 
@@ -1383,11 +1383,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1395,7 +1395,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The new lying-in room (sūtikāgṛha) is to be adorned.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1413,7 +1413,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The source itself says that the worship of these (preceding door deities etc.) is a certain local custom (deśācāra); no region named.
 
@@ -1427,11 +1427,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1439,7 +1439,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The source itself says that the worship of these (preceding door deities etc.) is a certain local custom (deśācāra); no region named.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1457,7 +1457,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The deities of the main sankalpa are Shashthi Devi and Jivantika.
 
@@ -1471,11 +1471,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf515.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf515.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1483,7 +1483,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The deities of the main sankalpa are Shashthi Devi and Jivantika.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1501,7 +1501,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] During birth impurity, giving and receiving gifts is not faulty on the 1st, 5th, 6th and 10th days; food is excluded.
 
@@ -1515,11 +1515,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf518.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1527,7 +1527,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "During birth impurity, giving and receiving gifts is not faulty on the 1st, 5th, 6th and 10th days; food is excluded.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1545,7 +1545,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] After Shashthi puja, dakshina to Brahmins "for completeness of the Shashthi-puja done this night".
 
@@ -1559,11 +1559,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/ganapati_pdf518.jpg
+- scan_image: sources/rev5/scan_checks/ganapati_pdf518.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c5a51fc1ac4e",
@@ -1571,7 +1571,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "After Shashthi puja, dakshina to Brahmins \"for completeness of the Shashthi-puja done this night\".",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1589,7 +1589,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Brahma Purana narrative: on the sixth day after birth Pradyumna was taken from the lying-in room by Shambara (narrative attestation of sixth-day danger, not a rule).
 
@@ -1605,7 +1605,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-5402cc57fea8",
@@ -1613,7 +1613,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Brahma Purana narrative: on the sixth day after birth Pradyumna was taken from the lying-in room by Shambara (narrative attestation of sixth-day danger, not a rule).",
   "source_activity_pair_support": "narrative_attestation_not_rule",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1631,7 +1631,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Visnu Purana parallel narrative (5.27.3).
 
@@ -1647,7 +1647,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dbeb7e41c4e9",
@@ -1655,7 +1655,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Visnu Purana parallel narrative (5.27.3).",
   "source_activity_pair_support": "narrative_attestation_not_rule",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1673,7 +1673,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] The lying-in room must not lack fire, water, incense, lamp, weapon, pestle, ashes and mustard; otherwise the Jataharini takes the child — protect it carefully (neonatal period generally; the 6th day is not named).
 
@@ -1689,7 +1689,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dca60e6f64ed",
@@ -1697,7 +1697,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The lying-in room must not lack fire, water, incense, lamp, weapon, pestle, ashes and mustard; otherwise the Jataharini takes the child — protect it carefully (neonatal period generally; the 6th day is not named).",
   "source_activity_pair_support": "related_neonatal_period_not_day_named",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1715,7 +1715,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same Markandeya passage: required items in the lying-in room (fire, water, incense, lamp, weapon, pestle, ashes, mustard).
 
@@ -1731,7 +1731,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dca60e6f64ed",
@@ -1739,7 +1739,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Markandeya passage: required items in the lying-in room (fire, water, incense, lamp, weapon, pestle, ashes, mustard).",
   "source_activity_pair_support": "related_neonatal_period_not_day_named",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1757,7 +1757,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Janmada goddesses dwelling in the lying-in room; purity is declared at birth for their worship (Vyasa, quoted).
 
@@ -1775,7 +1775,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -1783,7 +1783,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Janmada goddesses dwelling in the lying-in room; purity is declared at birth for their worship (Vyasa, quoted).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1801,7 +1801,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] On the 1st, 6th and 10th day there is no birth-impurity for a son's birth (for the stated acts).
 
@@ -1817,7 +1817,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -1825,7 +1825,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "On the 1st, 6th and 10th day there is no birth-impurity for a son's birth (for the stated acts).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1843,7 +1843,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Gold gift on the 1st, 6th or 7th; bali and food-gift on the 10th.
 
@@ -1859,7 +1859,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -1867,7 +1867,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Gold gift on the 1st, 6th or 7th; bali and food-gift on the 10th.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1885,9 +1885,9 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
-- [Interp.] Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with "first watch of night" (SK) and "purvaratre" (pass5).
+- [Interp.] Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with "first watch of night" (SK) and "purvaratre" (rev5).
 
 - Citation: Samskara Ganapati (Ramakrishna Pandit) pdf 507 (p.449)
 
@@ -1903,15 +1903,15 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
   "activity_scope": "neonatal/monthly/Jivanti branches MUST be distinguished",
-  "predicate_as_indexed": "Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with \"first watch of night\" (SK) and \"purvaratre\" (pass5).",
+  "predicate_as_indexed": "Nibandhasara (quoted): on the sixth of the first five(?) days, at midnight (nishitha), offer bali; worship the eight dikpalas; keep vigil with lamps. CONFLICTS with \"first watch of night\" (SK) and \"purvaratre\" (rev5).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1929,7 +1929,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Worship the eight dikpalas at the 6th-night bali (Nibandhasara, quoted).
 
@@ -1947,7 +1947,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -1955,7 +1955,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Worship the eight dikpalas at the 6th-night bali (Nibandhasara, quoted).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1973,7 +1973,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Vigil with lamps and peace-recitations; figures/collyrium at the door (Nibandhasara, quoted).
 
@@ -1991,7 +1991,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -1999,7 +1999,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vigil with lamps and peace-recitations; figures/collyrium at the door (Nibandhasara, quoted).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2017,7 +2017,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] The sixth night is to be specially guarded; night vigil, food-gift and bali (attributed to Markandeya Purana; not found in GRETIL Markandeya 1-93).
 
@@ -2035,7 +2035,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -2043,7 +2043,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The sixth night is to be specially guarded; night vigil, food-gift and bali (attributed to Markandeya Purana; not found in GRETIL Markandeya 1-93).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2061,7 +2061,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Men with weapons and women with dance/song keep vigil at night (same quotation; reading "janmadanam tatha balih" noted as variant).
 
@@ -2079,7 +2079,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -2087,7 +2087,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Men with weapons and women with dance/song keep vigil at night (same quotation; reading \"janmadanam tatha balih\" noted as variant).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2105,7 +2105,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Narada (quoted): on the 7th day after birth a killing death comes; protection that day; evening worship of Vighnesha with cakes. CONFLICTS on the day (6th vs 7th).
 
@@ -2123,7 +2123,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -2131,7 +2131,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): on the 7th day after birth a killing death comes; protection that day; evening worship of Vighnesha with cakes. CONFLICTS on the day (6th vs 7th).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2149,7 +2149,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Narada (quoted): evening (sayahna) worship of Vighnesha with various cakes.
 
@@ -2167,7 +2167,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -2175,7 +2175,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): evening (sayahna) worship of Vighnesha with various cakes.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2193,7 +2193,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Vighnesha (Ganesha) worshipped on the 7th-day protection (Narada, quoted).
 
@@ -2211,7 +2211,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-e1c5e420c2f3",
@@ -2219,7 +2219,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vighnesha (Ganesha) worshipped on the 7th-day protection (Narada, quoted).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2237,7 +2237,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Puja procedure: on the 5th or a following day, in the first watch of the night (spacing normalised).
 
@@ -2253,7 +2253,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-8a0be27993cb",
@@ -2261,7 +2261,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Puja procedure: on the 5th or a following day, in the first watch of the night (spacing normalised).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2279,7 +2279,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] The "ca" extends the no-impurity days to the 5th and 8th as well (commentary on the 1st/6th/10th rule).
 
@@ -2295,7 +2295,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-8a0be27993cb",
@@ -2303,7 +2303,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The \"ca\" extends the no-impurity days to the 5th and 8th as well (commentary on the 1st/6th/10th rule).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2321,7 +2321,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Janmada deities: Skanda, Raka etc., and Jivantika; Shashthi also called Jivanti, Skanda, Raka, Anumati, Sinivali, Kuhu, Bhagavati on the sword etc.
 
@@ -2337,7 +2337,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-8a0be27993cb",
@@ -2345,7 +2345,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Janmada deities: Skanda, Raka etc., and Jivantika; Shashthi also called Jivanti, Skanda, Raka, Anumati, Sinivali, Kuhu, Bhagavati on the sword etc.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2363,7 +2363,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Images drawn on the wall (or on rice heaps) for the Janmada worship.
 
@@ -2379,7 +2379,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-8a0be27993cb",
@@ -2387,7 +2387,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Images drawn on the wall (or on rice heaps) for the Janmada worship.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2405,7 +2405,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Father etc. of the child performs achamana and desha-kala sankirtana, then worships (procedure start).
 
@@ -2421,7 +2421,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-8a0be27993cb",
@@ -2429,7 +2429,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Father etc. of the child performs achamana and desha-kala sankirtana, then worships (procedure start).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",

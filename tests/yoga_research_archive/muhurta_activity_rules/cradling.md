@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CRADLING-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] Cradle raising on day 32/12/16/18/10 ("दन्तार्कभूपधृतिदिङ्मितवासरे"), auspicious day, mridu/laghu/dhruva. Solar-star cradle chakra separate.
 
@@ -21,13 +21,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: CRADLING-001@pass2
+- supersedes: CRADLING-001@rev2
 
 - split_children: ['CRADLING-001-P3C01', 'CRADLING-001-P3C02', 'CRADLING-001-P3C03']
 
-- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+- rev7d_source_local_copy: sources/rev6/typed/mc_raw.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, revision
 
 
 ### CRADLING-001-P3C01
@@ -36,7 +36,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] MC 5.15 "दन्तार्कभूपधृतिदिङ्मितवासरे": cradle-mounting (दोलाधिरूढि) on day 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति) or 10 (दिक्) — day alternatives. Same set as Muhurta Ganapati 14.52 (CRADLING-002: 18/12/16/10/32); the earlier claim that the two differ is withdrawn.
 
@@ -52,7 +52,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: CRADLING-001
 
@@ -60,15 +60,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_quote_conflict: RULE: MC 5.15 reads "दन्तार्कभूपधृतिदिङ्मितवासरे" = days 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति), 10 (दिक्); the record gives 12/16/6/10 "against Ganapati's differing 18/12/16/10/32" — the typed MC verse itself matches the 32/12/16/18/10 list and has no 6
+- rev7c_quote_conflict: RULE: MC 5.15 reads "दन्तार्कभूपधृतिदिङ्मितवासरे" = days 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति), 10 (दिक्); the record gives 12/16/6/10 "against Ganapati's differing 18/12/16/10/32" — the typed MC verse itself matches the 32/12/16/18/10 list and has no 6
 
-- pass7c_quote_conflict_status: corrected_in_pass7d
+- rev7c_quote_conflict_status: corrected_in_rev7d
 
-- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+- rev7d_source_local_copy: sources/rev6/typed/mc_raw.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, factor, interpretation, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, factor, interpretation, revision
 
 
 ### CRADLING-001-P3C02
@@ -77,7 +77,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mridu/laghu/dhruva cradle stars.
 
@@ -93,7 +93,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: CRADLING-001
 
@@ -101,7 +101,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### CRADLING-001-P3C03
@@ -110,7 +110,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Solar-star cradle chakra is separate, not decoded in this parent.
 
@@ -126,7 +126,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "दोलारोहे / दोलाधिरूढिः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: CRADLING-001
 
@@ -134,7 +134,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.14–15 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### CRADLING-002
@@ -143,7 +143,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Cradle day alternatives 18/12/16/10/32 from birth, numeric glosses printed in typed witness.
 
@@ -168,7 +168,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Solar-star cradle count: first5 good, next15 bad, remaining7 good; Sun-star inclusive counting is interpretation requiring implementation guard.
 

@@ -375,7 +375,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/0"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/0"
     },
     {
       "id": "WITNESS.8add7a7b9a27daf109ebb6cdacfee5055390f95ff59e70de45c6e935df653d5a",
@@ -487,7 +487,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/1"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/1"
     },
     {
       "id": "WITNESS.d6b0167ef0ef0e2fd936b603db4abae2c991168907903678ee63a2cce3a959fa",
@@ -503,7 +503,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/2"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/2"
     },
     {
       "id": "WITNESS.149a229558a47897337604ac378f49d394fec0487842a8b3ebbf154e49a3049b",
@@ -519,7 +519,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/3"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/3"
     },
     {
       "id": "WITNESS.d6d2c11facbd4f99937ebec26ef6fad4a1dff0a1bc83b42ce5441422faa24e86",
@@ -546,7 +546,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/4"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/4"
     },
     {
       "id": "WITNESS.7ad70b44245d471a5ba66fd3fc83d7fc020e46f06bdd226de3d6a842635b9c3e",
@@ -562,7 +562,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/5"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/5"
     },
     {
       "id": "WITNESS.beb49ec68157f6cc343d9b4099ff85ba11403216b4457c2c845e50df41912b50",
@@ -578,7 +578,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/6"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/6"
     },
     {
       "id": "WITNESS.106854cf3aae15a3d0bd8e0113a7d15538ab73500c194084bd19e2456d9704b5",
@@ -598,7 +598,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/7"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/7"
     },
     {
       "id": "WITNESS.bc99b5b69d9c0ecb918077f4c7672b620abdbfe4af9711397303e7b84da90131",
@@ -620,7 +620,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/8"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/8"
     },
     {
       "id": "WITNESS.a285a8f08c61fe36bdee20ab0422ed3480fb4bd5020e68ce747bc7ba1eff63c5",
@@ -672,7 +672,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/9"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/9"
     },
     {
       "id": "WITNESS.5eb1786d25265fb58cb7dc9559a430a3e868140de31100a0373b108ccc4e33b6",
@@ -692,7 +692,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/10"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/10"
     },
     {
       "id": "WITNESS.b4ffed631a22c45f4d90d481909af35963d63a99f2082a41400e6f8194cf0449",
@@ -715,7 +715,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/11"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/11"
     },
     {
       "id": "WITNESS.e642c38985295e1a6ef1a206b3ba972f43c1674f769b059af9ec59d56b12199f",
@@ -731,7 +731,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/12"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/12"
     },
     {
       "id": "WITNESS.cf923653ff145592bd5d57430dee5cd8069aca141c9e28c9f4cb4ae728eb2fbb",
@@ -748,7 +748,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/13"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/13"
     },
     {
       "id": "WITNESS.f1ce202b9678433fd8fa17715af1919c8257f8922495dbbfbde348586cdd9a78",
@@ -764,7 +764,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/14"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/14"
     },
     {
       "id": "WITNESS.775b77f75d42b3e5594ac1197c26594829c3cfff743144fee483566f2cdcea22",
@@ -781,7 +781,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/15"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/15"
     },
     {
       "id": "WITNESS.36a64c70bbae63da6dc2e60e3343f3feb7930f2cc2d682eb6670f5cb2602c1e3",
@@ -797,7 +797,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/16"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/16"
     },
     {
       "id": "WITNESS.cc047b77245d8d04e6324657211be33c9256e351a57ffe0b25cc452e4dda8f52",
@@ -813,7 +813,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/17"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/17"
     },
     {
       "id": "WITNESS.894ae935df9cbc45b7bff60a4a4e842687a6c4a6043de77b5586a8a4cd39880b",
@@ -832,7 +832,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/18"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/18"
     },
     {
       "id": "WITNESS.c6b1b43bc1e038daf189e85a9728b47f6782ad6bc3393b9d2f4e66da840fa751",
@@ -848,7 +848,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/19"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/19"
     },
     {
       "id": "WITNESS.c511a03ed438c80d412a575620ba89e077408f271993c82fb5a7feb6a401efe4",
@@ -875,7 +875,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/20"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/20"
     },
     {
       "id": "WITNESS.3acd3c2b2c95e251cd6edae7244ab53e8c2def1fb73aa8a18b112ce075ef344a",
@@ -896,7 +896,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/21"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/21"
     },
     {
       "id": "WITNESS.cf0e543795a722227270cb5bb276bfef823b0dae367e9ef37423955b3dee0e30",
@@ -912,7 +912,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/22"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/22"
     },
     {
       "id": "WITNESS.1e6d4df024dc2855c3657572cc590a450ad4cfa591a86db1ae964b259c12257f",
@@ -928,7 +928,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/23"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/23"
     },
     {
       "id": "WITNESS.cb0a99c84acdf3e030a993a699bfaa2735645ad1dc6dfe582846bd5396d0b1f1",
@@ -944,7 +944,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/24"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/24"
     },
     {
       "id": "WITNESS.0c6c4d2263a62cc80d5fc330945810fdb4fc4a9489013a77ea0aa7ab972e8815",
@@ -965,7 +965,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/25"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/25"
     },
     {
       "id": "WITNESS.88525595ad61c1b3fc0d4073088e70fa3a587b880840be3aac857719eefb4d22",
@@ -981,7 +981,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/26"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/26"
     },
     {
       "id": "WITNESS.fa2ee7d7d01884af22dc78ae99acf53cdd45ca618eb75aaad432cc150c504437",
@@ -997,7 +997,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/27"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/27"
     },
     {
       "id": "WITNESS.9380646b3d20ef759831629492988dcec856e6a240d48c40836ebf428a2f44be",
@@ -1013,7 +1013,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/28"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/28"
     },
     {
       "id": "WITNESS.11c50bc238ab13c703bcb23f06da73994a3e02fb8469c9337193ff7992796996",
@@ -1032,7 +1032,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/29"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/29"
     },
     {
       "id": "WITNESS.c798a1b2dbbd430b5ab06f42d6eb34194bc7202619a9956fabc7a234a61a606f",
@@ -1048,7 +1048,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/30"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/30"
     },
     {
       "id": "WITNESS.a35746ea0c782d40d152f3e27266f4ec42cb9f7fc409e140dae6aee98020a772",
@@ -1064,7 +1064,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/31"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/31"
     },
     {
       "id": "WITNESS.396bfa64ef2f0c4a34f8a43dbffcd8ab92211ffb0f7aacb9730167574bb7b0ca",
@@ -1080,7 +1080,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/32"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/32"
     },
     {
       "id": "WITNESS.1f42340b4ab0c080fab5de3e4f9b5a1afffca55d0a2f76a9944e370a379420e7",
@@ -1096,7 +1096,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/33"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/33"
     },
     {
       "id": "WITNESS.4ed81455df68214d8d4218d2f100b59d3ae0293c9064ccb10d64f0f8b2a46caa",
@@ -1112,7 +1112,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/34"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/34"
     },
     {
       "id": "WITNESS.afb4d8dc9d2dd41689adf9d95148973baa591cc37d1242eede99e9ff386e2bc9",
@@ -1129,7 +1129,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/35"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/35"
     },
     {
       "id": "WITNESS.f08808625632e599d37933eed5c7c696eab19e9fc4406dd098c959b1db2a3221",
@@ -1145,7 +1145,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/36"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/36"
     },
     {
       "id": "WITNESS.7583bbb149d6aed4d78cdd22c0f91f679807c9c1dbd8b01d1fd24b1be64dba81",
@@ -1161,7 +1161,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/37"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/37"
     },
     {
       "id": "WITNESS.56f4b83b1501f34602e3d0b9cecfbb9beb32a643ac96a55c610e80c2df338acb",
@@ -1177,7 +1177,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/38"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/38"
     },
     {
       "id": "WITNESS.6c1cc0877c7053d0f5840731d84683267b4002f8c36c34bd43f28fd7c0c82cae",
@@ -1193,7 +1193,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/39"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/39"
     },
     {
       "id": "WITNESS.13ee5c16a9ec00c392201192885947daf39f6c2c8527e75512134538cd9fae16",
@@ -1209,7 +1209,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/40"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/40"
     },
     {
       "id": "WITNESS.a7da6712d8144dda833652a70247da02526d20ef3eb2887766a486936919354c",
@@ -1225,7 +1225,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/41"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/41"
     },
     {
       "id": "WITNESS.4dafed0989c933eae97d95d1d3d33424d08bd0876f0b0dd2808e5e358de13491",
@@ -1241,7 +1241,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/42"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/42"
     },
     {
       "id": "WITNESS.16d527887bc887f9e06f984fa107825e4a89e11ea6ad3ecadae2b6429ce40c2f",
@@ -1257,7 +1257,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/43"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/43"
     },
     {
       "id": "WITNESS.ac2cfb13887b0f62d0cf076e6c77ea40fae7ee7774e4d3257b042db3cd2968bb",
@@ -1273,7 +1273,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/44"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/44"
     },
     {
       "id": "WITNESS.27f7e8affcda85e17ad87dc505db02ca5385929f7195d0d6fd26a718e50550a7",
@@ -1303,7 +1303,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/45"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/45"
     },
     {
       "id": "WITNESS.3ed532bfb3c1f2590cdd569b50ee01289778ff04dad6f301a3a4b7b8bdd40b04",
@@ -1319,7 +1319,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/46"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/46"
     },
     {
       "id": "WITNESS.6fed52c9c993aafad381b7f59057b147e0b701edc2df9613fc51ff7b6ca7a03d",
@@ -1335,7 +1335,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/47"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/47"
     },
     {
       "id": "WITNESS.553fe334c2cf6c010bd2c927ee78dbedefdf59989a17cc251eec3155e5d6bf81",
@@ -1351,7 +1351,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/48"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/48"
     },
     {
       "id": "WITNESS.ece401929b95dc5b83fe2fbd9eae9e0cc5efe7e3432a4bbf734e98851ae378ac",
@@ -1367,7 +1367,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/49"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/49"
     },
     {
       "id": "WITNESS.940f2375fb012e0ca36be7b623d5b49855cd9f7a607243fae9770b074f3f5d75",
@@ -1383,7 +1383,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/50"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/50"
     },
     {
       "id": "WITNESS.3fd06f59d8d49568ca00a0944d30e1ede4b92669f567550c79cec67de5c624e1",
@@ -1399,7 +1399,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/51"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/51"
     },
     {
       "id": "WITNESS.65bdeeeb62bfa9d314cf8d2cbc8ff8a41065f79f770c0f7b7fbbb425d7475b25",
@@ -1415,7 +1415,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/52"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/52"
     },
     {
       "id": "WITNESS.062758a8bb09a7d4e3a6dcb2f7dda124781ae37c780ddb0f85ad89d870c0f3cb",
@@ -1440,7 +1440,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/53"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/53"
     },
     {
       "id": "WITNESS.10de8a1716b82837dfd0368cbed7ebd32a34b5ad0b2829ee3c4ee0674bb4bbcf",
@@ -1457,7 +1457,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/54"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/54"
     },
     {
       "id": "WITNESS.fc422d6815573acc0869adfbd9f606a2483e910cffbe08f12fb73ff7111b27e8",
@@ -1480,7 +1480,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/55"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/55"
     },
     {
       "id": "WITNESS.d71d6fbda97d98373da8d221e9ec6c34a64a2b7fd4eba9ae0fb9e5550d51bec7",
@@ -1496,7 +1496,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/56"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/56"
     },
     {
       "id": "WITNESS.12404d4ff27cd398181890eca4ab69794a6a531566bbc13b3175062a3693fffc",
@@ -1512,7 +1512,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/57"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/57"
     },
     {
       "id": "WITNESS.a673c379cc5a7c40fbe1a3313ce4c8f799409202fcf628d31ef5200a6087eb68",
@@ -1528,7 +1528,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/58"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/58"
     },
     {
       "id": "WITNESS.3f990e52847e45d0cea79bd4bf297db16e8767d29d27eb42c78990184a32cd49",
@@ -1544,7 +1544,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/59"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/59"
     },
     {
       "id": "WITNESS.0a60257fb9eef72c7ffd62043b25a9c37a8a9d865a4bb31397120409b8faa9d0",
@@ -1561,7 +1561,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/60"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/60"
     },
     {
       "id": "WITNESS.5cd078faa1a174edc28bd6e3e047bae79ba9a7ee0643d9f27f95713841e3b9b7",
@@ -1584,7 +1584,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/61"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/61"
     },
     {
       "id": "WITNESS.a051a92f3130e9cf48d281a4d2919503f2f3c1c249f0d7338d2f07f46c88590a",
@@ -1600,7 +1600,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/62"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/62"
     },
     {
       "id": "WITNESS.5dca90b474939184d01402ba23740904b3e312735c049ccb77fb5b51d900a2bd",
@@ -1616,7 +1616,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/63"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/63"
     },
     {
       "id": "WITNESS.f778c0690e3947448929aaad93ab22068738ac88e319f0c67fc62f0c21d68cf3",
@@ -1633,7 +1633,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/64"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/64"
     },
     {
       "id": "WITNESS.80b71893793ac318be4a6874a1d6cf86b60ce376f3cb7ca3903299ae372bf5ad",
@@ -1649,7 +1649,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/65"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/65"
     },
     {
       "id": "WITNESS.df22f7e9ddf1ae09ac67adabe09ffd9a0d2427a4194e4ba8c221e0adca54f8bc",
@@ -1665,7 +1665,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/66"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/66"
     },
     {
       "id": "WITNESS.8976588e0728f679700b5beb265dab2e399ffe4047277e8b22ff11fd9f58a948",
@@ -1684,7 +1684,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/67"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/67"
     },
     {
       "id": "WITNESS.984c7f161a701dbeb52d3403c30d0f6024d225f4b9e3162172a656fbb9f0b0bc",
@@ -1704,7 +1704,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/68"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/68"
     },
     {
       "id": "WITNESS.e55a5483f0e8f177bf879b9d5e15a96e0f58077f5318f8014488428b9bf667e8",
@@ -1720,7 +1720,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/69"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/69"
     },
     {
       "id": "WITNESS.5e5497440df8f7feb4b0ef3b827e14d4fe240235fe1b7c833a1ec6db38c49288",
@@ -1736,7 +1736,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/70"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/70"
     },
     {
       "id": "WITNESS.dced04f453d05d20e2d4f054b958bffbef8006a6eec0bb544aa9399967361337",
@@ -1752,7 +1752,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/71"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/71"
     },
     {
       "id": "WITNESS.7542791a0b943cf8069d11698df49bb291082d3e7f60106f6b407e156c4c8bc8",
@@ -1770,7 +1770,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/72"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/72"
     },
     {
       "id": "WITNESS.f589578bffbe82aa011c30ba68dda999856334b610ff1e9be20d6d74abea56ff",
@@ -1786,7 +1786,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/73"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/73"
     },
     {
       "id": "WITNESS.f02543647ac01fc3eeeffb3f459ec04e1005f4863572d9262df0e1460c81e7be",
@@ -1804,7 +1804,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/74"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/74"
     },
     {
       "id": "WITNESS.50c52ea078ce14070d3ac5307cc3628d614ee641e2a2a879e09fe2b6c2b48add",
@@ -1820,7 +1820,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/75"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/75"
     },
     {
       "id": "WITNESS.9868fa5f3aa104233dbe51b19e47e6ae84e68a79c54487a5cb048ca00757a9aa",
@@ -1837,7 +1837,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/76"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/76"
     },
     {
       "id": "WITNESS.246012ab530a378e4f0bc6b5d562a5606181c183083d0ab89b7d03f0cbc96cfa",
@@ -1860,7 +1860,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/77"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/77"
     },
     {
       "id": "WITNESS.412055fce614b8cda7acfc737e9aea66e4515561b55653e44167348f32f5f376",
@@ -1882,7 +1882,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/78"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/78"
     },
     {
       "id": "WITNESS.101572320f87e2d2836ee044e7272747e48f2889e5e9ec050027c566aa97188e",
@@ -1901,7 +1901,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/79"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/79"
     },
     {
       "id": "WITNESS.8d21cb793121283d33c9da1f7f17e1b24cf59e59525a93bdfc64ac3e4f43cab4",
@@ -1917,7 +1917,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/80"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/80"
     },
     {
       "id": "WITNESS.144c3dce8ef78f6a41586792a1c0a8d876f586114291791e09929e337046a3bc",
@@ -1934,7 +1934,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/81"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/81"
     },
     {
       "id": "WITNESS.a9b4da733cc51e15e2b8225742f93aff03e354a0ae8b22ebd6efa7da2a7f071b",
@@ -1950,7 +1950,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/82"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/82"
     },
     {
       "id": "WITNESS.c0d233f79b8da52670e04c6b6e3fa106586ca4ff58381ac5c5c942d3e3d30e03",
@@ -1966,7 +1966,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/83"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/83"
     },
     {
       "id": "WITNESS.f42a79446f39937f359f7e8ee6fd49659825dc1f365b6adeeb7524492b58be28",
@@ -2017,7 +2017,7 @@
         "kalaprakashika_iyer_scan"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/84"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/84"
     },
     {
       "id": "WITNESS.10556cd0fe7a0fde5e9f2590646c8022ce597655b3bdb32bd5bd51b4301897f5",
@@ -2033,7 +2033,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/85"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/85"
     },
     {
       "id": "WITNESS.0adfe97b452a840a49284b96e497bdabbc1a47770280a48904997c21e4bf5054",
@@ -2058,7 +2058,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/86"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/86"
     },
     {
       "id": "WITNESS.02e5953c2be356882f2478f00a9978040aafdcd77fc2fffbed8ad1a13252f9c8",
@@ -2074,7 +2074,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/87"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/87"
     },
     {
       "id": "WITNESS.8596a46de944b2292bba1582b307067b00d3e20f7db6b1856049df0e251994f6",
@@ -2090,7 +2090,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/88"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/88"
     },
     {
       "id": "WITNESS.363466a4843d503701402378561f17a15cfcbfcac162dd85f009b7981bb54aa0",
@@ -2106,7 +2106,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/89"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/89"
     },
     {
       "id": "WITNESS.41281ea7619dfdafa3ca33af1f2d05c28cfd6eee63782aa8ead1ec510f1b976b",
@@ -2123,7 +2123,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/90"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/90"
     },
     {
       "id": "WITNESS.0046e6e8661c968e2b9932567a8b6e300206ed5e69e421af1ea06a8f1be3afa0",
@@ -2139,7 +2139,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/91"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/91"
     },
     {
       "id": "WITNESS.94c58655948241b672b4d008244e6d5e5e008e12288465830842a0628ea0dfb3",
@@ -2155,7 +2155,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/92"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/92"
     },
     {
       "id": "WITNESS.b3d477dec26cd5de4efded9a536c3f5b9b1e9efec91ab4c2b9ca5e1610ae4530",
@@ -2171,7 +2171,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/93"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/93"
     },
     {
       "id": "WITNESS.caf75c8a38ad9f76429ae7aa6d9b10b5111394b054108155a251c759e2eaeeb5",
@@ -2187,7 +2187,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/94"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/94"
     },
     {
       "id": "WITNESS.b4ffed631a22c45f4d90d481909af35963d63a99f2082a41400e6f8194cf0449",
@@ -2203,7 +2203,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/95"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/95"
     },
     {
       "id": "WITNESS.d1aa21e5028019d67bd5fc4e952b6f8be3ab3d39acdd0a2aef2fd73f7b239a5a",
@@ -2222,7 +2222,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/96"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/96"
     },
     {
       "id": "WITNESS.52b8c5a4f1ec09cf0b01862d40fc99c345a0dba5755eba1863e9c8cd35a4a24b",
@@ -2238,7 +2238,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/97"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/97"
     },
     {
       "id": "WITNESS.5423496589f7a1200d9404ac7cc3d3b30089287c1afb09d4802cbc35e3762bd3",
@@ -2254,7 +2254,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/98"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/98"
     },
     {
       "id": "WITNESS.f9b94bbb19ba9407c2b6b88afcfcdc6e4474819c56a02a3522af1f4a8d504937",
@@ -2276,7 +2276,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/99"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/99"
     },
     {
       "id": "WITNESS.770c1491feda02afbd7259aff1cd74f5fbe7a696285c8b8a1d1cb312dfac9945",
@@ -2303,7 +2303,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/100"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/100"
     },
     {
       "id": "WITNESS.b0515bb005d643d77a4ccc28b12f6c088113204699c844c4b24bcc488a787bc5",
@@ -2326,7 +2326,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/101"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/101"
     },
     {
       "id": "WITNESS.65ccf3ed1ce2abd38722f7189701948faa330b0de02ac2f62b6c8fbb304a914e",
@@ -2347,7 +2347,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/102"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/102"
     },
     {
       "id": "WITNESS.2317a37899a3fdf57e9faf8eda7683292bbe6c0c60e7d01999648ce9c27bd16d",
@@ -2363,7 +2363,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/103"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/103"
     },
     {
       "id": "WITNESS.69b8a204eea5ff145b2f1e881c9b460cfc2792897fb976f4729873fb4948e791",
@@ -2379,7 +2379,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/104"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/104"
     },
     {
       "id": "WITNESS.1bb8d1425f8472785003bba1395045c5fac0cd0d2bf810aa51f87ce69ae9ed01",
@@ -2395,7 +2395,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/105"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/105"
     },
     {
       "id": "WITNESS.f6d118d95bffedb32faaa8e6c85bf85fa874c853d2d6d6341feb356167c41e58",
@@ -2411,7 +2411,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/106"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/106"
     },
     {
       "id": "WITNESS.8b50848181b40559e31f4a002a69abcdc1a1804ad0589e5b2e619b0066a7f66a",
@@ -2428,7 +2428,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/107"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/107"
     },
     {
       "id": "WITNESS.3919ab0505b921438584351d87d892dac993550ea97423b7938d7b9b907648b6",
@@ -2444,7 +2444,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/108"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/108"
     },
     {
       "id": "WITNESS.93e35bb1d521c86b0b737d27d32cf594bd397e27fd5ee1325d70aad20200b00c",
@@ -2460,7 +2460,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/109"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/109"
     },
     {
       "id": "WITNESS.ba3fae7eb6900ceb0da4d043c010ea080b40a2a54bd67e4049f79140c8fd5a2e",
@@ -2477,7 +2477,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/110"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/110"
     },
     {
       "id": "WITNESS.2770a416492deb35b993ba3e4712c22d7caa72efed814c945f6cad8c607c2a87",
@@ -2497,7 +2497,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/111"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/111"
     },
     {
       "id": "WITNESS.cd5a28f2a0a55f5ce2004cf9db022323e440f7afac9f2717fca859e7d28a2617",
@@ -2528,7 +2528,7 @@
         "ganapati_1885_scan"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/112"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/112"
     },
     {
       "id": "WITNESS.289607f629f8b69ce5388f9eaa6853159b8e2e1d55d934ac7eac96a5de401c2a",
@@ -2579,7 +2579,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/113"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/113"
     },
     {
       "id": "WITNESS.19bab15b7df10b8f7ef568cc4695fd2969c3ec0ce27ca8fd4a13515a82c6a14d",
@@ -2624,7 +2624,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/114"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/114"
     },
     {
       "id": "WITNESS.28e8352ff0f6a146eb045f7aa5a89b0cd8a33a8f211c00d3b1579d68d21eb841",
@@ -2642,7 +2642,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/115"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/115"
     },
     {
       "id": "WITNESS.f7880361d7bbe76d6527b9d6b7727613e1d80dc71fb8253dbde2eabef182ed53",
@@ -2661,7 +2661,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/116"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/116"
     },
     {
       "id": "WITNESS.46ba829e4b88d1f044b7818d856282895357de7fe776a727103f10b96531acb8",
@@ -2688,7 +2688,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/117"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/117"
     },
     {
       "id": "WITNESS.6d5c80bcbbf896fe51a3844141a925d798b069f3df224d4cf818b7ee06d4cbf0",
@@ -2732,7 +2732,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/118"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/118"
     },
     {
       "id": "WITNESS.8ae9b0fe677afbd9e86566ac6852e7438d7604d3eb7353b60c2a0ef6d94e8f30",
@@ -2771,7 +2771,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/119"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/119"
     },
     {
       "id": "WITNESS.371f202606162c2be7dfffc5e216666bc3851e0b31e19a2f6a177b0f1c7d2213",
@@ -2792,7 +2792,7 @@
         "ganapati_1910_typed_claimed"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/120"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/120"
     },
     {
       "id": "WITNESS.dd12393ab207e9da41d072d75d03a27bc7b62d9b6b43f22beb1fdc88e520a82e",
@@ -2815,7 +2815,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/121"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/121"
     },
     {
       "id": "WITNESS.56030664ea7d7f342047347eff106ed962da25550e35170204aedcca7d9897df",
@@ -2832,7 +2832,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/122"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/122"
     },
     {
       "id": "WITNESS.b1444028e5faea5379a0a1b529499c17d8cee0ce78a461ca4def4cf3aafcb4b0",
@@ -2854,7 +2854,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/123"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/123"
     },
     {
       "id": "WITNESS.18e0cbfbaf820f8274eba0fef57cdb0752339544356830921c6c9e6845381b05",
@@ -2877,7 +2877,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/124"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/124"
     },
     {
       "id": "WITNESS.d26412d742a02bbac89b3ceaadf4b43a9b4acac8c1b608673a08d80da1845090",
@@ -2896,7 +2896,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/125"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/125"
     },
     {
       "id": "WITNESS.b33c73a2bca3fdf02d099f9c48a1109d739683efb086cbfae3e78936062c7a6b",
@@ -2922,7 +2922,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/126"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/126"
     },
     {
       "id": "WITNESS.20f2d9515faeefbac9bde6b321571db8a6ab2c7486ae527bf509cf4a29813661",
@@ -2943,7 +2943,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/127"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/127"
     },
     {
       "id": "WITNESS.d085db426c260d3ddb4b88a015738ae404f556a7490da43ba95ec665a5ad37cc",
@@ -2964,7 +2964,7 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/128"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/128"
     },
     {
       "id": "WITNESS.0ac0298d1d998e3daf9410a08cc6c61e27a874d57f40dfd8795cf0896071c564",
@@ -2980,12 +2980,12 @@
         "UNSPECIFIED"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/129"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/129"
     },
     {
       "id": "WITNESS.41e639976484c5cd84134f61d003cd209ee0ef08c11fb119241be79ba158a9a8",
       "source_work": "Kalaprakasika",
-      "edition": "N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list",
+      "edition": "N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list",
       "url": "https://archive.org/details/Kalaprakashika",
       "source_class": "jyotisha",
       "text_type": "electional_treatise_translation",
@@ -3033,7 +3033,7 @@
         "kalaprakashika_iyer_scan"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/130"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/130"
     },
     {
       "id": "WITNESS.6fb3104014fac509baa6fecdc7364aa46e6e2f2b38e114639f491f0167d2d5e7",
@@ -3154,7 +3154,7 @@
         "narada_1906_scan"
       ],
       "independently_primary_verified": false,
-      "raw_registry_pointer": "frozen_pass3/source_editions_pass3.json#/witnesses/131"
+      "raw_registry_pointer": "frozen_rev3/source_editions_rev3.json#/witnesses/131"
     }
   ],
   "policy": "No cross-edition evidence joins.1885 scans and claimed1910 typed text remain separate even where wording parallels; original metadata/verification_scope preserved."

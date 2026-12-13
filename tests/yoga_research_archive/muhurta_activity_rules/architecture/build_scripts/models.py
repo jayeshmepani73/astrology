@@ -1,4 +1,4 @@
-# Pass-7 architecture formalizations. Each entry is an architecture reading of ONE frozen record's
+# Rev7 architecture formalizations. Each entry is an architecture reading of ONE frozen record's
 # interpretation text; it never adds content. Non-executable records carry an explicit reason code.
 NAK=['Ashvini','Bharani','Krittika','Rohini','Mrigashira','Ardra','Punarvasu','Pushya','Ashlesha','Magha','PurvaPhalguni','UttaraPhalguni','Hasta','Chitra','Swati','Vishakha','Anuradha','Jyeshtha','Mula','PurvaAshadha','UttaraAshadha','Shravana','Dhanishtha','Shatabhisha','PurvaBhadrapada','UttaraBhadrapada','Revati']
 MASA=['Chaitra','Vaishakha','Jyeshtha','Ashadha','Shravana','Bhadrapada','Ashvina','Kartika','Margashirsha','Pausha','Magha','Phalguna']
@@ -13,7 +13,7 @@ def eqf(a,b):return {'op':'EQ_FIELDS','left':a,'right':b}
 st=lambda *s:m('scope.stage',s)
 MODELS={};NONEXEC={};NONGATING={}
 def M(rid,effect,pred,app=None,grade=None,notes=(),endpoints='CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS'):
-    MODELS[rid]={'effect':effect,'predicate':pred,'applicability':app,'grade':grade,'limitations':list(notes),'endpoints':endpoints,'formalization':'COMPLETE_CLAUSE','model_origin':'pass4_architecture_on_pass7'}
+    MODELS[rid]={'effect':effect,'predicate':pred,'applicability':app,'grade':grade,'limitations':list(notes),'endpoints':endpoints,'formalization':'COMPLETE_CLAUSE','model_origin':'rev4_architecture_on_rev7'}
 def X(rid,code,detail):NONEXEC[rid]={'code':code,'detail':detail}
 def N(rid,kind,detail=''):NONGATING[rid]={'kind':kind,'detail':detail}
 DAY='INTEGER_EQUALITY on caller-supplied birth-relative day ordinal; day-counting convention (sunrise/elapsed) NOT_STATED_IN_TEXTS'
@@ -37,7 +37,7 @@ M(C+'015','REQUIRE',m('birth.relative_day',[6]),st('neonatal_shashthi'),endpoint
 N(C+'016','RITUAL_INSTRUCTION','songs and vigil')
 M(C+'017','REQUIRE',m('birth.relative_day',[6]),st('neonatal_shashthi'),notes=['Documentary encyclopedia account.'],endpoints=DAY)
 M(C+'018','REQUIRE',AND(m('birth.relative_day',[6,7]),eqf('birth.relative_day','custom.selected_relative_day'),has('time.named_segments','first_yama_of_night'),m('scope.performer',['father','other_pure_performer'])),st('neonatal_shashthi'),notes=['Family custom binds day 6 or 7; no arbitrary substitution.'],endpoints=DAY+'; '+SEG)
-N(C+'019','SCOPE_NOTE','in-source statement that precedence between pradosha and first yama is unstated; PASS7B answers.2b: no quote joins CHHATHI-006/-010 as alternatives -> precedence NOT_STATED, both retained, no ranking, no variant group (P7A-ALT-CHHATHI-BKS-WINDOW dropped)')
+N(C+'019','SCOPE_NOTE','in-source statement that precedence between pradosha and first yama is unstated; REV7B answers.2b: no quote joins CHHATHI-006/-010 as alternatives -> precedence NOT_STATED, both retained, no ranking, no variant group (P7A-ALT-CHHATHI-BKS-WINDOW dropped)')
 M(C+'021','REQUIRE',m('birth.relative_day',[5,6]),st('neonatal_shashthi'),notes=['"is done on" read as a day prescription (same reading as CHHATHI-001/004/015/017).','Two stated alternatives: 5th and 6th days, or 6th only (variant group P7A-ALT-CHHATHI-021).'],endpoints=DAY)
 M(C+'022','REQUIRE',has('time.named_segments','purvaratra'),st('neonatal_shashthi'),notes=['Extent of purvaratra not defined in source.'],endpoints=SEG)
 for i in ['023','027','033']:N(C+i,'RITUAL_INSTRUCTION','sequence')
@@ -63,7 +63,7 @@ S='SAGAI_VAGDANA-'
 M(S+'003','FORBID',m('masa.name',['Chaitra','Pausha']),st('kanya_samvarana'),notes=['Month system NOT_STATED_IN_TEXTS.'])
 X(S+'002','UNDEFINED_EVALUATIVE_TERM','"auspicious day" with no weekday list')
 X(S+'001-P3C01','CROSS_REFERENCE_UNRESOLVED','"or marriage-appropriate stars" not enumerated in the clause')
-X(S+'001-P3C02','UNDEFINED_CLASS_IN_SOURCE','dhruva stars: MC glossary binding exists (star_class_bindings_pass4) but the clause still pairs it with unresolved vara-varana mapping; kept PARTIAL as in pass3')
+X(S+'001-P3C02','UNDEFINED_CLASS_IN_SOURCE','dhruva stars: MC glossary binding exists (star_class_bindings_rev4) but the clause still pairs it with unresolved vara-varana mapping; kept PARTIAL as in rev3')
 for i,stage in [('006','varana_wooing'),('007','varana_wooing'),('008','varana_wooing')]:
     M(S+i,'REQUIRE',m('nakshatra.name',['Krittika','Swati']+PURVAS),st(stage),notes=['"Purvas" read literally as the three Purva nakshatras.'])
 M(S+'009','REQUIRE',m('ayana',['Uttarayana']),st('varana_wooing'))
@@ -142,7 +142,7 @@ M(I+'140','REQUIRE',m('paksha',['Shukla']),st('simanta'))
 X(I+'141','CROSS_REFERENCE_UNRESOLVED','male stars shown under pumsavana');X(I+'145','UNDEFINED_CLASS_IN_SOURCE','male-named star');X(I+'146','UNDEFINED_CLASS_IN_SOURCE','male sign/navamsha');X(I+'147','UNDEFINED_CLASS_IN_SOURCE','benefics/malefics, month-lord strength')
 M(I+'148','FORBID',m('simanta.performed_in_earlier_pregnancy',[True]),AND(st('simanta'),m('simanta.samskara_view',['woman_samskara'])))
 M(I+'149','ALLOW',m('simanta.performed_in_earlier_pregnancy',[True]),AND(st('simanta'),m('simanta.samskara_view',['foetus_samskara'])))
-M(I+'150','ALLOW',AND(m('rite.omitted_before_birth',[True]),m('ritual.holding_son',[True])),st('simanta_postpartum_missed'),notes=['Record says "holding the child"; pass3 field ritual.holding_son reused as holding-the-child flag.'])
+M(I+'150','ALLOW',AND(m('rite.omitted_before_birth',[True]),m('ritual.holding_son',[True])),st('simanta_postpartum_missed'),notes=['Record says "holding the child"; rev3 field ritual.holding_son reused as holding-the-child flag.'])
 # ---------------- GRIHA PRAVESH ----------------
 G='GRIHA_PRAVESH_NEW-';O='GRIHA_PRAVESH_OLD-';T='GRIHA_PRAVESH_AFTER_TRAVEL-'
 for i in ['030','031','032']:X(G+i,'SUBTYPE_UNBOUND','record states new/old subtype not distinguished; not bound to apurva')
@@ -220,7 +220,7 @@ M(V+'186','FORBID',m('circumstance.death_in_either_family_after_vagdana',[True])
 V187_CONDS=AND(m('circumstance.death_in_either_family_after_vagdana',[True]),{'op':'NOT_STATED','term':'मासमंतरात्','reason':'"within a month" (masam antarat): anchor and endpoint of the month interval are not defined in the text; never guessed'},m('circumstance.shanti_performed',[True]),m('circumstance.cow_gift_performed',[True]),m('circumstance.vagdana_redone',[True]))
 M(V+'187','ALLOW',V187_CONDS,st('marriage'),notes=['Jyotishprakasha (quoted): प्रतिकूलेपिकर्तव्योविवाहोमासमंतरात् शान्तिंविधायगांदत्त्वावाग्दानादिचरेत्पुनः. Conjuncts as stated: adverse event (death after vagdana, per VIVAH-186 context), within a month (NOT_STATED endpoint), after a shanti, giving a cow, vagdana redone.'])
 X(V+'187','MONTH_INTERVAL_NOT_STATED','conjunct मासमंतरात् ("within a month") has no anchor/endpoint in the text; all other conjuncts executable; the record is PARTIAL and its conjunction can be FALSE or UNKNOWN, never TRUE')
-N(V+'188','SCOPE_NOTE','commentator gloss इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्: इत्येतत् refers back to the Jyotishprakasha allowance (VIVAH-187); मरणेपि = even on the death (no एव/only); पित्रोः = of mother and father (dual, glossed मातापित्रोः). Per J (relayed by parent, PASS7B answers.2c) the praudha/a-parent reading is dropped from the P7-EDGE-001 guard; the guard is the VIVAH-187 conjunction.')
+N(V+'188','SCOPE_NOTE','commentator gloss इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्: इत्येतत् refers back to the Jyotishprakasha allowance (VIVAH-187); मरणेपि = even on the death (no एव/only); पित्रोः = of mother and father (dual, glossed मातापित्रोः). Per J (relayed by parent, REV7B answers.2c) the praudha/a-parent reading is dropped from the P7-EDGE-001 guard; the guard is the VIVAH-187 conjunction.')
 M(V+'189','ALLOW',AND(m('girl.is_praudha',[True]),m('circumstance.famine_realm_collapse_or_parental_danger',[True])),st('marriage'))
 X(V+'015','TEXT_READING_UNCERTAIN','blog witness, status W')
 X(V+'018','UNDEFINED_CLASS_IN_SOURCE','auspicious star; no list')
@@ -253,7 +253,7 @@ X(R+'099','UNDEFINED_EVALUATIVE_TERM','"regular order" of vishti undefined')
 X(R+'100','UNDEFINED_EVALUATIVE_TERM','left/front relative Moon direction rule needs undefined sign-direction mapping')
 X(R+'102','DEFINITION_INCOMPLETE','gulika half-prahara direction cycle order not enumerated')
 X(R+'103','UNDEFINED_EVALUATIVE_TERM','vishti position in front/left undefined')
-# Disha shool (Muhurta Ganapati 20.35-36): mirror of MC 11.10 pass3 models
+# Disha shool (Muhurta Ganapati 20.35-36): mirror of MC 11.10 rev3 models
 for rid,d,vs,n in [('020','east',['Monday','Saturday'],'Jyeshtha'),('021','south',['Thursday'],'PurvaBhadrapada'),('022','west',['Sunday','Friday'],'Rohini'),('023','north',['Tuesday','Wednesday'],'UttaraPhalguni')]:
     M(R+rid,'FORBID',OR(m('vara',vs),m('nakshatra.name',[n])),AND(st('departure'),m('travel.direction',[d])),notes=['Cardinal-sector borders and day-boundary convention unstated.'])
 X(R+'024','HISTORICAL_REMEDY_GUARDED','weekday food remedy removes dikshula when necessary; executable only as P4-EDGE-023 guard; ingestion advice not operationalised')
@@ -280,7 +280,7 @@ M('CHHATHI_SHASHTHI_PUJA-018','REQUIRE',AND(m('birth.relative_day',[6,7]),eqf('b
 # CHHATHI-021: two stated alternatives inside one record
 MODELS['CHHATHI_SHASHTHI_PUJA-021']['alternatives']={'FIVE_AND_SIX':m('birth.relative_day',[5,6]),'SIX_ONLY':m('birth.relative_day',[6])}
 MODELS['CHHATHI_SHASHTHI_PUJA-021']['alternative_group']='P7A-ALT-CHHATHI-021'
-# Raman new-entry movable-lagna ban and its Taurus-navamsha exception (pass4 split of the pass3 bundle)
+# Raman new-entry movable-lagna ban and its Taurus-navamsha exception (rev4 split of the rev3 bundle)
 M('GRIHA_PRAVESH_NEW-007-C03-P4C01','FORBID',m('lagna.category',['movable']),st('new_house_entry'),notes=['Raman ordinary house-entry movable-lagna ban; Taurus-navamsha exception via P4-EDGE-007.'])
 M('GRIHA_PRAVESH_NEW-007-C03-P4C02','CANCEL_GUARD',m('navamsha.sign',['Taurus']),st('new_house_entry'))
 M('TRAVEL-014','CANCEL_GUARD',AND(m('travel.kind',['ordinary_short_journey']),m('tara_bala.favourable',[True])),None,notes=['Raman: favourable tarabala suffices without panchaka consideration (legacy EX-RAMAN-SHORT-TRAVEL-PANCHAKA).'])

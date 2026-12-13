@@ -1,0 +1,6742 @@
+# Blocker resolution — rev6
+
+2026-11-12 08:22 IST
+
+Input: 599 research blockers + 11 implementation items (610). Previous status = rev5. No architecture files edited. partial is never a full activity certificate.
+
+|Activity|not found (p5→p6)|partial (p5→p6)|unstated|resolved|not found→partial|…of which general-scope only|partial with new evidence|
+|---|---|---|---|---|---:|---:|---:|
+|sagai_vagdana|26→26|23→23|2|0|0|0|0|
+|simantonnayana|27→21|67→73|7|2|6|0|6|
+|chhathi_shashthi_puja|35→35|20→20|9|0|0|0|5|
+|griha_pravesh_new|21→20|58→59|19|1|1|0|4|
+|griha_pravesh_old|39→25|12→26|2|0|14|8|6|
+|griha_pravesh_after_travel|40→26|10→24|0|0|14|3|7|
+|vivah|15→15|60→60|21|2|0|0|0|
+|travel|21→21|52→52|8|0|0|0|2|
+
+**sagai_vagdana still not found:** lagna_shuddhi, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, apavada, regional, chandra_vasa, calendar_recording, disha_shool, event_relative_day, scope
+
+**simantonnayana still not found:** ayana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, chandra_vasa, age, disha_shool
+
+**chhathi_shashthi_puja still not found:** paksha, vara, nakshatra, tara_bala, chandra_bala, karana, lagna, lagna_shuddhi, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, chandra_vasa, age, calendar_recording, disha_shool
+
+**griha_pravesh_new still not found:** ritu, kharmas, holashtak, pitru_paksha, chaturmas, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool
+
+**griha_pravesh_old still not found:** karana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, ritual_location
+
+**griha_pravesh_after_travel still not found:** karana, ritu, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, ritual_location
+
+**vivah still not found:** adhika_masa, kharmas, holashtak, pitru_paksha, hora, choghadiya, rahu_kala, yamaganda, gulika, chandra_vasa, calendar_recording, disha_shool, event_relative_day, ritual_direction, abhijit
+
+**travel still not found:** kharmas, holashtak, pitru_paksha, chaturmas, bhadra, choghadiya, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, eclipses, chandra_vasa, age, calendar_recording, ritual_location, chandra_vasa, other_doshas, apavada, apavada
+
+
+## BLOCK.sagai_vagdana.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-013, SAGAI_VAGDANA-025, SAGAI_VAGDANA-042
+
+
+## BLOCK.sagai_vagdana.FACTOR.paksha
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-010
+
+
+## BLOCK.sagai_vagdana.FACTOR.vara
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-002, SAGAI_VAGDANA-031, SAGAI_VAGDANA-043
+
+
+## BLOCK.sagai_vagdana.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 7 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-001-P3C01, SAGAI_VAGDANA-001-P3C02, SAGAI_VAGDANA-006, SAGAI_VAGDANA-007, SAGAI_VAGDANA-008, SAGAI_VAGDANA-011, SAGAI_VAGDANA-030, SAGAI_VAGDANA-035, SAGAI_VAGDANA-046
+
+
+## BLOCK.sagai_vagdana.FACTOR.tara_bala
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-017, SAGAI_VAGDANA-026, SAGAI_VAGDANA-044
+
+
+## BLOCK.sagai_vagdana.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-016, SAGAI_VAGDANA-027, SAGAI_VAGDANA-045
+
+
+## BLOCK.sagai_vagdana.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-014, SAGAI_VAGDANA-023, SAGAI_VAGDANA-024, SAGAI_VAGDANA-028
+
+
+## BLOCK.sagai_vagdana.FACTOR.karana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-015, SAGAI_VAGDANA-029
+
+
+## BLOCK.sagai_vagdana.FACTOR.lagna
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-018
+
+
+## BLOCK.sagai_vagdana.FACTOR.lagna_shuddhi
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-003, SAGAI_VAGDANA-037
+
+
+## BLOCK.sagai_vagdana.FACTOR.ayana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-009
+
+
+## BLOCK.sagai_vagdana.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.guru_shukra_asta
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.panchaka
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.bhadra
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-022
+
+
+## BLOCK.sagai_vagdana.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.dur_muhurta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-021
+
+
+## BLOCK.sagai_vagdana.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.eclipses
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-040
+
+
+## BLOCK.sagai_vagdana.FACTOR.apavada
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.regional
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.age
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-041
+
+
+## BLOCK.sagai_vagdana.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.deity
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-033
+
+
+## BLOCK.sagai_vagdana.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.event_relative_day
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.sagai_vagdana.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-005, SAGAI_VAGDANA-012, SAGAI_VAGDANA-020, SAGAI_VAGDANA-032
+
+
+## BLOCK.sagai_vagdana.FACTOR.ritual_direction
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-036
+
+
+## BLOCK.sagai_vagdana.FACTOR.ritual_location
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-019, SAGAI_VAGDANA-039
+
+
+## BLOCK.sagai_vagdana.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-004, SAGAI_VAGDANA-034
+
+
+## BLOCK.sagai_vagdana.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-038
+
+
+## BLOCK.sagai_vagdana.FACTOR.scope
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.RECORD.SAGAI_VAGDANA-002
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-002
+
+
+## BLOCK.RECORD.SAGAI_VAGDANA-001-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-001-P3C01
+
+
+## BLOCK.RECORD.SAGAI_VAGDANA-001-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-001-P3C02
+
+
+## BLOCK.RECORD.SAGAI_VAGDANA-003
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-003
+
+
+## BLOCK.simantonnayana.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial. Rev6 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-117, SIMANTONNAYANA-118, SIMANTONNAYANA-119
+
+All evidence: SIMANTONNAYANA-004, SIMANTONNAYANA-048, SIMANTONNAYANA-054, SIMANTONNAYANA-072, SIMANTONNAYANA-085, SIMANTONNAYANA-117, SIMANTONNAYANA-118, SIMANTONNAYANA-119
+
+
+## BLOCK.simantonnayana.FACTOR.paksha
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-116
+
+All evidence: SIMANTONNAYANA-011-P4C02, SIMANTONNAYANA-014, SIMANTONNAYANA-027, SIMANTONNAYANA-060, SIMANTONNAYANA-116
+
+
+## BLOCK.simantonnayana.FACTOR.vara
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-122
+
+All evidence: SIMANTONNAYANA-002, SIMANTONNAYANA-009, SIMANTONNAYANA-024, SIMANTONNAYANA-025, SIMANTONNAYANA-026, SIMANTONNAYANA-039, SIMANTONNAYANA-040, SIMANTONNAYANA-073, SIMANTONNAYANA-084, SIMANTONNAYANA-122
+
+
+## BLOCK.simantonnayana.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-003, SIMANTONNAYANA-011-P4C06, SIMANTONNAYANA-015, SIMANTONNAYANA-032, SIMANTONNAYANA-041, SIMANTONNAYANA-046, SIMANTONNAYANA-047, SIMANTONNAYANA-049, SIMANTONNAYANA-053, SIMANTONNAYANA-066, SIMANTONNAYANA-074, SIMANTONNAYANA-083
+
+
+## BLOCK.simantonnayana.FACTOR.tara_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-120
+
+All evidence: SIMANTONNAYANA-022, SIMANTONNAYANA-038, SIMANTONNAYANA-071, SIMANTONNAYANA-120
+
+
+## BLOCK.simantonnayana.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-005-P3C01, SIMANTONNAYANA-005-P3C02, SIMANTONNAYANA-029, SIMANTONNAYANA-037, SIMANTONNAYANA-045, SIMANTONNAYANA-070
+
+
+## BLOCK.simantonnayana.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-080, SIMANTONNAYANA-081
+
+
+## BLOCK.simantonnayana.FACTOR.karana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-079
+
+
+## BLOCK.simantonnayana.FACTOR.lagna
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C03, SIMANTONNAYANA-001-P3C04, SIMANTONNAYANA-075, SIMANTONNAYANA-086
+
+
+## BLOCK.simantonnayana.FACTOR.lagna_shuddhi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C02, SIMANTONNAYANA-006-P3C01, SIMANTONNAYANA-006-P3C02, SIMANTONNAYANA-036, SIMANTONNAYANA-042, SIMANTONNAYANA-043, SIMANTONNAYANA-044, SIMANTONNAYANA-076
+
+
+## BLOCK.simantonnayana.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 13 new evidence record(s); still partial. Rev6 adds 7 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-087, SIMANTONNAYANA-091, SIMANTONNAYANA-092, SIMANTONNAYANA-098, SIMANTONNAYANA-108, SIMANTONNAYANA-109, SIMANTONNAYANA-110, SIMANTONNAYANA-111
+
+All evidence: SIMANTONNAYANA-001-P3C01, SIMANTONNAYANA-007-C01, SIMANTONNAYANA-007-C03, SIMANTONNAYANA-010-P3C01, SIMANTONNAYANA-013, SIMANTONNAYANA-017, SIMANTONNAYANA-019, SIMANTONNAYANA-021, SIMANTONNAYANA-023, SIMANTONNAYANA-028, SIMANTONNAYANA-030, SIMANTONNAYANA-031, SIMANTONNAYANA-034, SIMANTONNAYANA-035, SIMANTONNAYANA-055, SIMANTONNAYANA-056, SIMANTONNAYANA-057, SIMANTONNAYANA-058, SIMANTONNAYANA-059, SIMANTONNAYANA-061, SIMANTONNAYANA-062, SIMANTONNAYANA-063, SIMANTONNAYANA-064, SIMANTONNAYANA-065, SIMANTONNAYANA-067, SIMANTONNAYANA-069, SIMANTONNAYANA-082, SIMANTONNAYANA-087, SIMANTONNAYANA-091, SIMANTONNAYANA-092, SIMANTONNAYANA-098, SIMANTONNAYANA-108, SIMANTONNAYANA-109, SIMANTONNAYANA-110, SIMANTONNAYANA-111
+
+
+## BLOCK.simantonnayana.FACTOR.ayana
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.guru_shukra_asta
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-008, SIMANTONNAYANA-012
+
+
+## BLOCK.simantonnayana.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.panchaka
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.bhadra
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-078
+
+
+## BLOCK.simantonnayana.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.dur_muhurta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-077
+
+
+## BLOCK.simantonnayana.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.eclipses
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-007-C02, SIMANTONNAYANA-018, SIMANTONNAYANA-050, SIMANTONNAYANA-051
+
+
+## BLOCK.simantonnayana.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-007-C01, SIMANTONNAYANA-007-C03, SIMANTONNAYANA-010-P3C02, SIMANTONNAYANA-010-P3C03, SIMANTONNAYANA-011-P4C01, SIMANTONNAYANA-011-P4C02, SIMANTONNAYANA-011-P4C03, SIMANTONNAYANA-011-P4C04, SIMANTONNAYANA-011-P4C05, SIMANTONNAYANA-011-P4C06, SIMANTONNAYANA-033, SIMANTONNAYANA-052
+
+
+## BLOCK.simantonnayana.FACTOR.regional
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-016
+
+
+## BLOCK.simantonnayana.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-113, SIMANTONNAYANA-114, SIMANTONNAYANA-115
+
+All evidence: SIMANTONNAYANA-113, SIMANTONNAYANA-114, SIMANTONNAYANA-115
+
+
+## BLOCK.simantonnayana.FACTOR.deity
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-094, SIMANTONNAYANA-096, SIMANTONNAYANA-107
+
+All evidence: SIMANTONNAYANA-094, SIMANTONNAYANA-096, SIMANTONNAYANA-107
+
+
+## BLOCK.simantonnayana.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.simantonnayana.FACTOR.event_relative_day
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-088
+
+All evidence: SIMANTONNAYANA-088
+
+
+## BLOCK.simantonnayana.FACTOR.procedure
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-095, SIMANTONNAYANA-101
+
+All evidence: SIMANTONNAYANA-095, SIMANTONNAYANA-101
+
+
+## BLOCK.simantonnayana.FACTOR.ritual_direction
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (5 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-093, SIMANTONNAYANA-097, SIMANTONNAYANA-100, SIMANTONNAYANA-103, SIMANTONNAYANA-106
+
+All evidence: SIMANTONNAYANA-093, SIMANTONNAYANA-097, SIMANTONNAYANA-100, SIMANTONNAYANA-103, SIMANTONNAYANA-106
+
+
+## BLOCK.simantonnayana.FACTOR.ritual_location
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-020
+
+
+## BLOCK.simantonnayana.FACTOR.sequence
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: SIMANTONNAYANA-090, SIMANTONNAYANA-102, SIMANTONNAYANA-105, SIMANTONNAYANA-112
+
+All evidence: SIMANTONNAYANA-090, SIMANTONNAYANA-102, SIMANTONNAYANA-105, SIMANTONNAYANA-112
+
+
+## BLOCK.simantonnayana.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: SIMANTONNAYANA-089, SIMANTONNAYANA-099, SIMANTONNAYANA-104, SIMANTONNAYANA-121
+
+All evidence: SIMANTONNAYANA-068, SIMANTONNAYANA-089, SIMANTONNAYANA-099, SIMANTONNAYANA-104, SIMANTONNAYANA-121
+
+
+## BLOCK.simantonnayana.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-011-P4C01
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-002
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-002
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-003
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-003
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-004
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-004
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-008
+
+Rev5: partial → Rev6: **partial**
+
+Month-over-combustion is explicit in Raman; no separately indexed negative Raman combustion predicate/threshold is supplied as an exact target. Category waiver known, target-node closure remains partial. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-008, SIMANTONNAYANA-052
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-009
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-009
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-011
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-011, SIMANTONNAYANA-011-P4C01, SIMANTONNAYANA-011-P4C02, SIMANTONNAYANA-011-P4C03, SIMANTONNAYANA-011-P4C04, SIMANTONNAYANA-011-P4C05, SIMANTONNAYANA-011-P4C06
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-012
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-012
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-007-C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-007-C01, SIMANTONNAYANA-007-C03
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-007-C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-007-C02
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-007-C03
+
+Rev5: resolved → Rev6: **resolved**
+
+Missed Raman5/7-month schedule targets only month clause, with before-delivery boundary; Shankha attribution retained.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-007-C01, SIMANTONNAYANA-007-C03
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-013
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-013
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-014
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-014
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-015
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-015
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-016
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-016
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-017
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-017
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-018
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-018
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-019
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-019
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-020
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-020
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-021
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-021
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-022
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-022
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-023
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-023
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-024
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-024
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-025
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-025
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-026
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-026
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-027
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-027
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-001-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C01
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-001-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C02
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-001-P3C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C03
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-001-P3C04
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-001-P3C04
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-005-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-005-P3C01
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-005-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-005-P3C02
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-006-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-006-P3C01
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-006-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-006-P3C02
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-010-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-010-P3C01
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-010-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-010-P3C02, SIMANTONNAYANA-010-P3C03
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-010-P3C03
+
+Rev5: resolved → Rev6: **resolved**
+
+Dharmasindhu postpartum/holding-putra branch targets ordinary before-birth limit, not every muhurta factor.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-010-P3C02, SIMANTONNAYANA-010-P3C03
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-028
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-028
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-029
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-029
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-030
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-030
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-031
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-031
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-032
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-032
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-033
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-033
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-034
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-034
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-035
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-035
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-036
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-036
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-037
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-037
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-038
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-038
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-039
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-039
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-040
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-040
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-041
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-041
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-042
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-042
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-043
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-043
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-044
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-044
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-045
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-045
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-046
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-046
+
+
+## BLOCK.RECORD.SIMANTONNAYANA-047
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-047
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-003
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.vara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.nakshatra
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.tara_bala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.chandra_bala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-020
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.karana
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.lagna
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.lagna_shuddhi
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.ayana
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.guru_shukra_asta
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.panchaka
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.bhadra
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.dur_muhurta
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.eclipses
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.other_doshas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-007, CHHATHI_SHASHTHI_PUJA-032
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.regional
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-030
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.deity
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: CHHATHI_SHASHTHI_PUJA-038, CHHATHI_SHASHTHI_PUJA-042, CHHATHI_SHASHTHI_PUJA-048, CHHATHI_SHASHTHI_PUJA-051
+
+All evidence: CHHATHI_SHASHTHI_PUJA-011, CHHATHI_SHASHTHI_PUJA-012, CHHATHI_SHASHTHI_PUJA-031, CHHATHI_SHASHTHI_PUJA-038, CHHATHI_SHASHTHI_PUJA-042, CHHATHI_SHASHTHI_PUJA-048, CHHATHI_SHASHTHI_PUJA-051
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.event_relative_day
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: CHHATHI_SHASHTHI_PUJA-034, CHHATHI_SHASHTHI_PUJA-035, CHHATHI_SHASHTHI_PUJA-039, CHHATHI_SHASHTHI_PUJA-040, CHHATHI_SHASHTHI_PUJA-046, CHHATHI_SHASHTHI_PUJA-050
+
+All evidence: CHHATHI_SHASHTHI_PUJA-001, CHHATHI_SHASHTHI_PUJA-002, CHHATHI_SHASHTHI_PUJA-004, CHHATHI_SHASHTHI_PUJA-005, CHHATHI_SHASHTHI_PUJA-013, CHHATHI_SHASHTHI_PUJA-015, CHHATHI_SHASHTHI_PUJA-017, CHHATHI_SHASHTHI_PUJA-021, CHHATHI_SHASHTHI_PUJA-034, CHHATHI_SHASHTHI_PUJA-035, CHHATHI_SHASHTHI_PUJA-039, CHHATHI_SHASHTHI_PUJA-040, CHHATHI_SHASHTHI_PUJA-046, CHHATHI_SHASHTHI_PUJA-050
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: CHHATHI_SHASHTHI_PUJA-037, CHHATHI_SHASHTHI_PUJA-043, CHHATHI_SHASHTHI_PUJA-045, CHHATHI_SHASHTHI_PUJA-053
+
+All evidence: CHHATHI_SHASHTHI_PUJA-009, CHHATHI_SHASHTHI_PUJA-016, CHHATHI_SHASHTHI_PUJA-037, CHHATHI_SHASHTHI_PUJA-043, CHHATHI_SHASHTHI_PUJA-045, CHHATHI_SHASHTHI_PUJA-053
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.ritual_direction
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-025, CHHATHI_SHASHTHI_PUJA-026
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.ritual_location
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 3 new evidence record(s); still partial. Rev6 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: CHHATHI_SHASHTHI_PUJA-036, CHHATHI_SHASHTHI_PUJA-052
+
+All evidence: CHHATHI_SHASHTHI_PUJA-008, CHHATHI_SHASHTHI_PUJA-024, CHHATHI_SHASHTHI_PUJA-028, CHHATHI_SHASHTHI_PUJA-029, CHHATHI_SHASHTHI_PUJA-036, CHHATHI_SHASHTHI_PUJA-052
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-023, CHHATHI_SHASHTHI_PUJA-027, CHHATHI_SHASHTHI_PUJA-033
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: CHHATHI_SHASHTHI_PUJA-041, CHHATHI_SHASHTHI_PUJA-044, CHHATHI_SHASHTHI_PUJA-047, CHHATHI_SHASHTHI_PUJA-049
+
+All evidence: CHHATHI_SHASHTHI_PUJA-006, CHHATHI_SHASHTHI_PUJA-010, CHHATHI_SHASHTHI_PUJA-014, CHHATHI_SHASHTHI_PUJA-022, CHHATHI_SHASHTHI_PUJA-041, CHHATHI_SHASHTHI_PUJA-044, CHHATHI_SHASHTHI_PUJA-047, CHHATHI_SHASHTHI_PUJA-049
+
+
+## BLOCK.chhathi_shashthi_puja.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-018, CHHATHI_SHASHTHI_PUJA-019
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-001
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-001
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-002
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-002
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-003
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-003
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-004
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-004
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-005
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-005
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-006
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-006
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-007
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-007
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-008
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-008
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-009
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-009
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-010
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-010
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-011
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-011
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-012
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-012
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-013
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-013
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-014
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-014
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-015
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-015
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-016
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-016
+
+
+## BLOCK.RECORD.CHHATHI_SHASHTHI_PUJA-017
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: CHHATHI_SHASHTHI_PUJA-017
+
+
+## BLOCK.griha_pravesh_new.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C04, GRIHA_PRAVESH_NEW-004-P3C01, GRIHA_PRAVESH_NEW-004-P3C02, GRIHA_PRAVESH_NEW-004-P3C03, GRIHA_PRAVESH_NEW-004-P3C04, GRIHA_PRAVESH_NEW-021, GRIHA_PRAVESH_NEW-054, GRIHA_PRAVESH_NEW-074
+
+
+## BLOCK.griha_pravesh_new.FACTOR.paksha
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-040, GRIHA_PRAVESH_NEW-078
+
+
+## BLOCK.griha_pravesh_new.FACTOR.vara
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C03, GRIHA_PRAVESH_NEW-006-P3C01, GRIHA_PRAVESH_NEW-006-P3C02, GRIHA_PRAVESH_NEW-017, GRIHA_PRAVESH_NEW-018, GRIHA_PRAVESH_NEW-020, GRIHA_PRAVESH_NEW-053, GRIHA_PRAVESH_NEW-075
+
+
+## BLOCK.griha_pravesh_new.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 5 new evidence record(s); still partial. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_NEW-086
+
+All evidence: GRIHA_PRAVESH_NEW-002-P3C01, GRIHA_PRAVESH_NEW-005-P3C01, GRIHA_PRAVESH_NEW-005-P3C02, GRIHA_PRAVESH_NEW-011, GRIHA_PRAVESH_NEW-016, GRIHA_PRAVESH_NEW-030, GRIHA_PRAVESH_NEW-031, GRIHA_PRAVESH_NEW-032, GRIHA_PRAVESH_NEW-041, GRIHA_PRAVESH_NEW-047, GRIHA_PRAVESH_NEW-051, GRIHA_PRAVESH_NEW-067, GRIHA_PRAVESH_NEW-073, GRIHA_PRAVESH_NEW-086
+
+
+## BLOCK.griha_pravesh_new.FACTOR.tara_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C02, GRIHA_PRAVESH_NEW-007-C05
+
+
+## BLOCK.griha_pravesh_new.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C06, GRIHA_PRAVESH_NEW-072, GRIHA_PRAVESH_NEW-079
+
+
+## BLOCK.griha_pravesh_new.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-066, GRIHA_PRAVESH_NEW-071
+
+
+## BLOCK.griha_pravesh_new.FACTOR.karana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-065
+
+
+## BLOCK.griha_pravesh_new.FACTOR.lagna
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-002-P3C02, GRIHA_PRAVESH_NEW-003-P3C05, GRIHA_PRAVESH_NEW-007-C01, GRIHA_PRAVESH_NEW-007-C02, GRIHA_PRAVESH_NEW-007-C03-P4C01, GRIHA_PRAVESH_NEW-007-C03-P4C02, GRIHA_PRAVESH_NEW-007-C07, GRIHA_PRAVESH_NEW-022, GRIHA_PRAVESH_NEW-023, GRIHA_PRAVESH_NEW-038, GRIHA_PRAVESH_NEW-039, GRIHA_PRAVESH_NEW-057, GRIHA_PRAVESH_NEW-077
+
+
+## BLOCK.griha_pravesh_new.FACTOR.lagna_shuddhi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C01, GRIHA_PRAVESH_NEW-007-C04, GRIHA_PRAVESH_NEW-024, GRIHA_PRAVESH_NEW-025, GRIHA_PRAVESH_NEW-026, GRIHA_PRAVESH_NEW-058
+
+
+## BLOCK.griha_pravesh_new.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial. Rev6 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_NEW-082, GRIHA_PRAVESH_NEW-088
+
+All evidence: GRIHA_PRAVESH_NEW-001-P3C01, GRIHA_PRAVESH_NEW-003-P3C06, GRIHA_PRAVESH_NEW-014, GRIHA_PRAVESH_NEW-015, GRIHA_PRAVESH_NEW-019, GRIHA_PRAVESH_NEW-050, GRIHA_PRAVESH_NEW-076, GRIHA_PRAVESH_NEW-082, GRIHA_PRAVESH_NEW-088
+
+
+## BLOCK.griha_pravesh_new.FACTOR.ayana
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial. Rev6 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_NEW-085, GRIHA_PRAVESH_NEW-087
+
+All evidence: GRIHA_PRAVESH_NEW-001-P3C02, GRIHA_PRAVESH_NEW-012, GRIHA_PRAVESH_NEW-048, GRIHA_PRAVESH_NEW-085, GRIHA_PRAVESH_NEW-087
+
+
+## BLOCK.griha_pravesh_new.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.guru_shukra_asta
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C01, GRIHA_PRAVESH_NEW-033, GRIHA_PRAVESH_NEW-034, GRIHA_PRAVESH_NEW-052, GRIHA_PRAVESH_NEW-070
+
+
+## BLOCK.griha_pravesh_new.FACTOR.adhika_masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C02, GRIHA_PRAVESH_NEW-069
+
+
+## BLOCK.griha_pravesh_new.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.panchaka
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-068
+
+
+## BLOCK.griha_pravesh_new.FACTOR.bhadra
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-064
+
+
+## BLOCK.griha_pravesh_new.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.dur_muhurta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-063
+
+
+## BLOCK.griha_pravesh_new.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.eclipses
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_NEW-080
+
+All evidence: GRIHA_PRAVESH_NEW-080
+
+
+## BLOCK.griha_pravesh_new.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-036, GRIHA_PRAVESH_NEW-059
+
+
+## BLOCK.griha_pravesh_new.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C03-P4C02, GRIHA_PRAVESH_NEW-009, GRIHA_PRAVESH_NEW-022, GRIHA_PRAVESH_NEW-023, GRIHA_PRAVESH_NEW-037
+
+
+## BLOCK.griha_pravesh_new.FACTOR.regional
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.deity
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_new.FACTOR.event_relative_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-049
+
+
+## BLOCK.griha_pravesh_new.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-013, GRIHA_PRAVESH_NEW-027, GRIHA_PRAVESH_NEW-028, GRIHA_PRAVESH_NEW-029, GRIHA_PRAVESH_NEW-045, GRIHA_PRAVESH_NEW-062
+
+
+## BLOCK.griha_pravesh_new.FACTOR.ritual_direction
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-060
+
+
+## BLOCK.griha_pravesh_new.FACTOR.ritual_location
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-010
+
+
+## BLOCK.griha_pravesh_new.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_NEW-081, GRIHA_PRAVESH_NEW-083, GRIHA_PRAVESH_NEW-084
+
+All evidence: GRIHA_PRAVESH_NEW-043, GRIHA_PRAVESH_NEW-044, GRIHA_PRAVESH_NEW-046, GRIHA_PRAVESH_NEW-061, GRIHA_PRAVESH_NEW-081, GRIHA_PRAVESH_NEW-083, GRIHA_PRAVESH_NEW-084
+
+
+## BLOCK.griha_pravesh_new.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-042, GRIHA_PRAVESH_NEW-055, GRIHA_PRAVESH_NEW-056
+
+
+## BLOCK.griha_pravesh_new.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C03, GRIHA_PRAVESH_NEW-035
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-009
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-009
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C03
+
+Rev5: resolved → Rev6: **resolved**
+
+Split into movable-ban and Taurus-navamsha exception; exact same-source target linked. Other factors not cancelled.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C03, GRIHA_PRAVESH_NEW-007-C03-P4C01, GRIHA_PRAVESH_NEW-007-C03-P4C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C04
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C04
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C05
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C05
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C06
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C06
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-007-C07
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-007-C07
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-010
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-010
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-001-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-001-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-001-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-001-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-002-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-002-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-002-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-002-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C03
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C04
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C05
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C05
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-003-P3C06
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-003-P3C06
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-004-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-004-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-004-P3C03
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-004-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-004-P3C04
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-005-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-005-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-005-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-005-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-006-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-006-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-006-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-006-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C01
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C02
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-008-P3C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-008-P3C03
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-011
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-011
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-012
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-012
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-013
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-013
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-014
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-014
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-015
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-015
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-016
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-016
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-017
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-017
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-018
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-018
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-019
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-019
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-020
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-020
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-021
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-021
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-022
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-022, GRIHA_PRAVESH_NEW-023
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-023
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-022, GRIHA_PRAVESH_NEW-023
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-024
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-024
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-025
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-025
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-026
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-026
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-027
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-027
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-028
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-028
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-029
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-029
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-030
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-030
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-031
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-031
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_NEW-032
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-032
+
+
+## BLOCK.griha_pravesh_old.FACTOR.tithi
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-020, GRIHA_PRAVESH_OLD-033, GRIHA_PRAVESH_OLD-053, GRIHA_PRAVESH_OLD-059
+
+All evidence: GRIHA_PRAVESH_OLD-020, GRIHA_PRAVESH_OLD-033, GRIHA_PRAVESH_OLD-053, GRIHA_PRAVESH_OLD-059
+
+
+## BLOCK.griha_pravesh_old.FACTOR.paksha
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-062
+
+All evidence: GRIHA_PRAVESH_OLD-062
+
+
+## BLOCK.griha_pravesh_old.FACTOR.vara
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-021, GRIHA_PRAVESH_OLD-034, GRIHA_PRAVESH_OLD-052, GRIHA_PRAVESH_OLD-060
+
+All evidence: GRIHA_PRAVESH_OLD-021, GRIHA_PRAVESH_OLD-034, GRIHA_PRAVESH_OLD-052, GRIHA_PRAVESH_OLD-060
+
+
+## BLOCK.griha_pravesh_old.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 6 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-015, GRIHA_PRAVESH_OLD-017, GRIHA_PRAVESH_OLD-041, GRIHA_PRAVESH_OLD-048, GRIHA_PRAVESH_OLD-049, GRIHA_PRAVESH_OLD-061
+
+All evidence: GRIHA_PRAVESH_OLD-002, GRIHA_PRAVESH_OLD-006, GRIHA_PRAVESH_OLD-008, GRIHA_PRAVESH_OLD-015, GRIHA_PRAVESH_OLD-017, GRIHA_PRAVESH_OLD-041, GRIHA_PRAVESH_OLD-048, GRIHA_PRAVESH_OLD-049, GRIHA_PRAVESH_OLD-061
+
+
+## BLOCK.griha_pravesh_old.FACTOR.tara_bala
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-025, GRIHA_PRAVESH_OLD-036
+
+All evidence: GRIHA_PRAVESH_OLD-025, GRIHA_PRAVESH_OLD-036
+
+
+## BLOCK.griha_pravesh_old.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-026
+
+All evidence: GRIHA_PRAVESH_OLD-012, GRIHA_PRAVESH_OLD-026
+
+
+## BLOCK.griha_pravesh_old.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-023
+
+All evidence: GRIHA_PRAVESH_OLD-009, GRIHA_PRAVESH_OLD-023
+
+
+## BLOCK.griha_pravesh_old.FACTOR.karana
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.lagna
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (3 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-022, GRIHA_PRAVESH_OLD-035, GRIHA_PRAVESH_OLD-039
+
+All evidence: GRIHA_PRAVESH_OLD-022, GRIHA_PRAVESH_OLD-035, GRIHA_PRAVESH_OLD-039
+
+
+## BLOCK.griha_pravesh_old.FACTOR.lagna_shuddhi
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (3 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-024, GRIHA_PRAVESH_OLD-032, GRIHA_PRAVESH_OLD-040
+
+All evidence: GRIHA_PRAVESH_OLD-024, GRIHA_PRAVESH_OLD-032, GRIHA_PRAVESH_OLD-040
+
+
+## BLOCK.griha_pravesh_old.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 7 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-013, GRIHA_PRAVESH_OLD-014, GRIHA_PRAVESH_OLD-028, GRIHA_PRAVESH_OLD-044, GRIHA_PRAVESH_OLD-045, GRIHA_PRAVESH_OLD-046, GRIHA_PRAVESH_OLD-055
+
+All evidence: GRIHA_PRAVESH_OLD-001, GRIHA_PRAVESH_OLD-004, GRIHA_PRAVESH_OLD-013, GRIHA_PRAVESH_OLD-014, GRIHA_PRAVESH_OLD-028, GRIHA_PRAVESH_OLD-044, GRIHA_PRAVESH_OLD-045, GRIHA_PRAVESH_OLD-046, GRIHA_PRAVESH_OLD-055
+
+
+## BLOCK.griha_pravesh_old.FACTOR.ayana
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-030, GRIHA_PRAVESH_OLD-044, GRIHA_PRAVESH_OLD-045, GRIHA_PRAVESH_OLD-046
+
+All evidence: GRIHA_PRAVESH_OLD-030, GRIHA_PRAVESH_OLD-044, GRIHA_PRAVESH_OLD-045, GRIHA_PRAVESH_OLD-046
+
+
+## BLOCK.griha_pravesh_old.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.guru_shukra_asta
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-016, GRIHA_PRAVESH_OLD-054
+
+All evidence: GRIHA_PRAVESH_NEW-033, GRIHA_PRAVESH_NEW-034, GRIHA_PRAVESH_OLD-003, GRIHA_PRAVESH_OLD-005, GRIHA_PRAVESH_OLD-016, GRIHA_PRAVESH_OLD-054
+
+
+## BLOCK.griha_pravesh_old.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.panchaka
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.bhadra
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-011
+
+
+## BLOCK.griha_pravesh_old.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.dur_muhurta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-010
+
+
+## BLOCK.griha_pravesh_old.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.eclipses
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-018
+
+All evidence: GRIHA_PRAVESH_OLD-018
+
+
+## BLOCK.griha_pravesh_old.FACTOR.other_doshas
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-019, GRIHA_PRAVESH_OLD-029
+
+All evidence: GRIHA_PRAVESH_OLD-019, GRIHA_PRAVESH_OLD-029
+
+
+## BLOCK.griha_pravesh_old.FACTOR.apavada
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-014, GRIHA_PRAVESH_OLD-028, GRIHA_PRAVESH_OLD-057
+
+All evidence: GRIHA_PRAVESH_OLD-014, GRIHA_PRAVESH_OLD-028, GRIHA_PRAVESH_OLD-057
+
+
+## BLOCK.griha_pravesh_old.FACTOR.regional
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.deity
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.event_relative_day
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.procedure
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-037, GRIHA_PRAVESH_OLD-042
+
+All evidence: GRIHA_PRAVESH_OLD-037, GRIHA_PRAVESH_OLD-042
+
+
+## BLOCK.griha_pravesh_old.FACTOR.ritual_direction
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (3 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-027, GRIHA_PRAVESH_OLD-038, GRIHA_PRAVESH_OLD-056
+
+All evidence: GRIHA_PRAVESH_OLD-027, GRIHA_PRAVESH_OLD-038, GRIHA_PRAVESH_OLD-056
+
+
+## BLOCK.griha_pravesh_old.FACTOR.ritual_location
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_old.FACTOR.sequence
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-031
+
+All evidence: GRIHA_PRAVESH_OLD-031
+
+
+## BLOCK.griha_pravesh_old.FACTOR.time_of_day
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (3 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-050, GRIHA_PRAVESH_OLD-051, GRIHA_PRAVESH_OLD-058
+
+All evidence: GRIHA_PRAVESH_OLD-050, GRIHA_PRAVESH_OLD-051, GRIHA_PRAVESH_OLD-058
+
+
+## BLOCK.griha_pravesh_old.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 2 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_OLD-043, GRIHA_PRAVESH_OLD-047
+
+All evidence: GRIHA_PRAVESH_OLD-007, GRIHA_PRAVESH_OLD-043, GRIHA_PRAVESH_OLD-047
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-001
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-001
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-002
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-002
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-003
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-033, GRIHA_PRAVESH_OLD-003
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-004
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-004
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-005
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-034, GRIHA_PRAVESH_OLD-005
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_OLD-006
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-006
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.tithi
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-016, GRIHA_PRAVESH_AFTER_TRAVEL-037, GRIHA_PRAVESH_AFTER_TRAVEL-050, GRIHA_PRAVESH_AFTER_TRAVEL-079
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-016, GRIHA_PRAVESH_AFTER_TRAVEL-037, GRIHA_PRAVESH_AFTER_TRAVEL-050, GRIHA_PRAVESH_AFTER_TRAVEL-079
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.paksha
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-048, GRIHA_PRAVESH_AFTER_TRAVEL-064, GRIHA_PRAVESH_AFTER_TRAVEL-087
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-048, GRIHA_PRAVESH_AFTER_TRAVEL-064, GRIHA_PRAVESH_AFTER_TRAVEL-087
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.vara
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (5 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-017, GRIHA_PRAVESH_AFTER_TRAVEL-038, GRIHA_PRAVESH_AFTER_TRAVEL-049, GRIHA_PRAVESH_AFTER_TRAVEL-066, GRIHA_PRAVESH_AFTER_TRAVEL-080
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-017, GRIHA_PRAVESH_AFTER_TRAVEL-038, GRIHA_PRAVESH_AFTER_TRAVEL-049, GRIHA_PRAVESH_AFTER_TRAVEL-066, GRIHA_PRAVESH_AFTER_TRAVEL-080
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 8 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-013, GRIHA_PRAVESH_AFTER_TRAVEL-047, GRIHA_PRAVESH_AFTER_TRAVEL-061, GRIHA_PRAVESH_AFTER_TRAVEL-062, GRIHA_PRAVESH_AFTER_TRAVEL-063, GRIHA_PRAVESH_AFTER_TRAVEL-071, GRIHA_PRAVESH_AFTER_TRAVEL-081, GRIHA_PRAVESH_AFTER_TRAVEL-082
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-001, GRIHA_PRAVESH_AFTER_TRAVEL-003, GRIHA_PRAVESH_AFTER_TRAVEL-013, GRIHA_PRAVESH_AFTER_TRAVEL-047, GRIHA_PRAVESH_AFTER_TRAVEL-061, GRIHA_PRAVESH_AFTER_TRAVEL-062, GRIHA_PRAVESH_AFTER_TRAVEL-063, GRIHA_PRAVESH_AFTER_TRAVEL-071, GRIHA_PRAVESH_AFTER_TRAVEL-081, GRIHA_PRAVESH_AFTER_TRAVEL-082
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.tara_bala
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-021, GRIHA_PRAVESH_AFTER_TRAVEL-039, GRIHA_PRAVESH_AFTER_TRAVEL-083
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-021, GRIHA_PRAVESH_AFTER_TRAVEL-039, GRIHA_PRAVESH_AFTER_TRAVEL-083
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.chandra_bala
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-022, GRIHA_PRAVESH_AFTER_TRAVEL-041, GRIHA_PRAVESH_AFTER_TRAVEL-046, GRIHA_PRAVESH_AFTER_TRAVEL-084
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-022, GRIHA_PRAVESH_AFTER_TRAVEL-041, GRIHA_PRAVESH_AFTER_TRAVEL-046, GRIHA_PRAVESH_AFTER_TRAVEL-084
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-019
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-012, GRIHA_PRAVESH_AFTER_TRAVEL-019
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.karana
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.lagna
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (5 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-018, GRIHA_PRAVESH_AFTER_TRAVEL-033, GRIHA_PRAVESH_AFTER_TRAVEL-045, GRIHA_PRAVESH_AFTER_TRAVEL-051, GRIHA_PRAVESH_AFTER_TRAVEL-085
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-018, GRIHA_PRAVESH_AFTER_TRAVEL-033, GRIHA_PRAVESH_AFTER_TRAVEL-045, GRIHA_PRAVESH_AFTER_TRAVEL-051, GRIHA_PRAVESH_AFTER_TRAVEL-085
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.lagna_shuddhi
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-020, GRIHA_PRAVESH_AFTER_TRAVEL-036, GRIHA_PRAVESH_AFTER_TRAVEL-044, GRIHA_PRAVESH_AFTER_TRAVEL-086
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-020, GRIHA_PRAVESH_AFTER_TRAVEL-036, GRIHA_PRAVESH_AFTER_TRAVEL-044, GRIHA_PRAVESH_AFTER_TRAVEL-086
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.masa
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-025, GRIHA_PRAVESH_AFTER_TRAVEL-032, GRIHA_PRAVESH_AFTER_TRAVEL-070
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-025, GRIHA_PRAVESH_AFTER_TRAVEL-032, GRIHA_PRAVESH_AFTER_TRAVEL-070
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.ayana
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-031, GRIHA_PRAVESH_AFTER_TRAVEL-068
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-031, GRIHA_PRAVESH_AFTER_TRAVEL-068
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.ritu
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.guru_shukra_asta
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-067
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-067
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.panchaka
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.bhadra
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.abhijit
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.dur_muhurta
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.ganda_moola
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.eclipses
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-014
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-014
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-015, GRIHA_PRAVESH_AFTER_TRAVEL-024, GRIHA_PRAVESH_AFTER_TRAVEL-052, GRIHA_PRAVESH_AFTER_TRAVEL-053
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-005, GRIHA_PRAVESH_AFTER_TRAVEL-011, GRIHA_PRAVESH_AFTER_TRAVEL-015, GRIHA_PRAVESH_AFTER_TRAVEL-024, GRIHA_PRAVESH_AFTER_TRAVEL-052, GRIHA_PRAVESH_AFTER_TRAVEL-053
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Same-day royal shula waiver and entry-time priority explicit, but a verified MC-specific atomic yogini target is not yet indexed. Do not silently target the unidentified secondary yogini model. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, GRIHA_PRAVESH_AFTER_TRAVEL-076, TRAVEL-093
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-002, GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, GRIHA_PRAVESH_AFTER_TRAVEL-076, TRAVEL-019, TRAVEL-093
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.regional
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.deity
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.event_relative_day
+
+Rev5: not found → Rev6: **partial**
+
+Rev6 found source-local evidence for this factor (6 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, GRIHA_PRAVESH_AFTER_TRAVEL-029, GRIHA_PRAVESH_AFTER_TRAVEL-069, GRIHA_PRAVESH_AFTER_TRAVEL-088, TRAVEL-093
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, GRIHA_PRAVESH_AFTER_TRAVEL-029, GRIHA_PRAVESH_AFTER_TRAVEL-069, GRIHA_PRAVESH_AFTER_TRAVEL-088, TRAVEL-093
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 11 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-030, GRIHA_PRAVESH_AFTER_TRAVEL-040, GRIHA_PRAVESH_AFTER_TRAVEL-043, GRIHA_PRAVESH_AFTER_TRAVEL-054, GRIHA_PRAVESH_AFTER_TRAVEL-056, GRIHA_PRAVESH_AFTER_TRAVEL-057, GRIHA_PRAVESH_AFTER_TRAVEL-058, GRIHA_PRAVESH_AFTER_TRAVEL-072, GRIHA_PRAVESH_AFTER_TRAVEL-073, GRIHA_PRAVESH_AFTER_TRAVEL-074, GRIHA_PRAVESH_AFTER_TRAVEL-077
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-006, GRIHA_PRAVESH_AFTER_TRAVEL-007, GRIHA_PRAVESH_AFTER_TRAVEL-008, GRIHA_PRAVESH_AFTER_TRAVEL-009, GRIHA_PRAVESH_AFTER_TRAVEL-030, GRIHA_PRAVESH_AFTER_TRAVEL-040, GRIHA_PRAVESH_AFTER_TRAVEL-043, GRIHA_PRAVESH_AFTER_TRAVEL-054, GRIHA_PRAVESH_AFTER_TRAVEL-056, GRIHA_PRAVESH_AFTER_TRAVEL-057, GRIHA_PRAVESH_AFTER_TRAVEL-058, GRIHA_PRAVESH_AFTER_TRAVEL-072, GRIHA_PRAVESH_AFTER_TRAVEL-073, GRIHA_PRAVESH_AFTER_TRAVEL-074, GRIHA_PRAVESH_AFTER_TRAVEL-077
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.ritual_direction
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-023, GRIHA_PRAVESH_AFTER_TRAVEL-042
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-023, GRIHA_PRAVESH_AFTER_TRAVEL-042
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.ritual_location
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 3 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-028, GRIHA_PRAVESH_AFTER_TRAVEL-035, GRIHA_PRAVESH_AFTER_TRAVEL-055
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-010, GRIHA_PRAVESH_AFTER_TRAVEL-028, GRIHA_PRAVESH_AFTER_TRAVEL-035, GRIHA_PRAVESH_AFTER_TRAVEL-055
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.time_of_day
+
+Rev5: not found → Rev6: **partial** (general-scope evidence only)
+
+Rev6 found source-local evidence for this factor (2 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-065, GRIHA_PRAVESH_AFTER_TRAVEL-078
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-065, GRIHA_PRAVESH_AFTER_TRAVEL-078
+
+
+## BLOCK.griha_pravesh_after_travel.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-034, GRIHA_PRAVESH_AFTER_TRAVEL-059, GRIHA_PRAVESH_AFTER_TRAVEL-060, GRIHA_PRAVESH_AFTER_TRAVEL-075
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-004, GRIHA_PRAVESH_AFTER_TRAVEL-034, GRIHA_PRAVESH_AFTER_TRAVEL-059, GRIHA_PRAVESH_AFTER_TRAVEL-060, GRIHA_PRAVESH_AFTER_TRAVEL-075
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-001
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-001
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-002
+
+Rev5: partial → Rev6: **partial**
+
+Same-day royal shula waiver and entry-time priority explicit, but a verified MC-specific atomic yogini target is not yet indexed. Do not silently target the unidentified secondary yogini model. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-002, TRAVEL-019
+
+
+## BLOCK.RECORD.GRIHA_PRAVESH_AFTER_TRAVEL-003
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-003
+
+
+## BLOCK.vivah.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 14 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-002, VIVAH-011-C02, VIVAH-011-C03, VIVAH-011-C04, VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-059, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-084, VIVAH-124, VIVAH-159
+
+
+## BLOCK.vivah.FACTOR.paksha
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-011-C01, VIVAH-017, VIVAH-051, VIVAH-092, VIVAH-094, VIVAH-160, VIVAH-183
+
+
+## BLOCK.vivah.FACTOR.vara
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 6 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-012-C01, VIVAH-012-C02, VIVAH-012-C03, VIVAH-044, VIVAH-049, VIVAH-054, VIVAH-068, VIVAH-070, VIVAH-080, VIVAH-158
+
+
+## BLOCK.vivah.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 28 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-001-P3C01, VIVAH-018, VIVAH-026, VIVAH-035, VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-059, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-084, VIVAH-086, VIVAH-087, VIVAH-088, VIVAH-090, VIVAH-096, VIVAH-099, VIVAH-100, VIVAH-101, VIVAH-105, VIVAH-111, VIVAH-126, VIVAH-127, VIVAH-162, VIVAH-164, VIVAH-169, VIVAH-176, VIVAH-178, VIVAH-179, VIVAH-180, VIVAH-181, VIVAH-182, VIVAH-184
+
+
+## BLOCK.vivah.FACTOR.tara_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-022, VIVAH-025, VIVAH-057
+
+
+## BLOCK.vivah.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (7 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-058, VIVAH-065, VIVAH-067, VIVAH-081, VIVAH-137, VIVAH-138, VIVAH-185
+
+
+## BLOCK.vivah.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 17 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-013, VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-059, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-084, VIVAH-125, VIVAH-151, VIVAH-168, VIVAH-175, VIVAH-177
+
+
+## BLOCK.vivah.FACTOR.karana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (13 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-059, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-084, VIVAH-149
+
+
+## BLOCK.vivah.FACTOR.lagna
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (15 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-059, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-084, VIVAH-163, VIVAH-170, VIVAH-174
+
+
+## BLOCK.vivah.FACTOR.lagna_shuddhi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 5 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C01, VIVAH-003-C02, VIVAH-003-C03, VIVAH-003-C04-P4C01, VIVAH-003-C04-P4C02, VIVAH-004, VIVAH-036, VIVAH-037, VIVAH-039, VIVAH-043, VIVAH-063, VIVAH-064, VIVAH-134, VIVAH-136, VIVAH-171
+
+
+## BLOCK.vivah.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 12 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C01, VIVAH-027, VIVAH-028, VIVAH-029, VIVAH-031, VIVAH-045, VIVAH-046, VIVAH-048, VIVAH-049, VIVAH-050, VIVAH-054, VIVAH-068, VIVAH-070, VIVAH-080, VIVAH-102, VIVAH-103, VIVAH-104, VIVAH-114, VIVAH-121, VIVAH-156
+
+
+## BLOCK.vivah.FACTOR.ayana
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 9 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-016, VIVAH-029, VIVAH-031, VIVAH-046, VIVAH-053, VIVAH-071, VIVAH-089, VIVAH-091, VIVAH-093, VIVAH-095, VIVAH-107, VIVAH-108, VIVAH-112
+
+
+## BLOCK.vivah.FACTOR.ritu
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-030, VIVAH-098
+
+
+## BLOCK.vivah.FACTOR.guru_shukra_asta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-117, VIVAH-119, VIVAH-153, VIVAH-167
+
+
+## BLOCK.vivah.FACTOR.adhika_masa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.chaturmas
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (8 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-049, VIVAH-054, VIVAH-068, VIVAH-070, VIVAH-080, VIVAH-115, VIVAH-157, VIVAH-165
+
+
+## BLOCK.vivah.FACTOR.panchaka
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-023, VIVAH-024
+
+
+## BLOCK.vivah.FACTOR.bhadra
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-150, VIVAH-166
+
+
+## BLOCK.vivah.FACTOR.hora
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.abhijit
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-007, VIVAH-014, VIVAH-015, VIVAH-032, VIVAH-034
+
+
+## BLOCK.vivah.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.dur_muhurta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-131, VIVAH-132
+
+
+## BLOCK.vivah.FACTOR.varjyam
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-005, VIVAH-139
+
+
+## BLOCK.vivah.FACTOR.dwi_tri_pushkara
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). ALL of it is general-scope (rule stated for all/auspicious acts, or a cross-reference) — not activity-named; filter by source_activity_pair_support. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-152
+
+
+## BLOCK.vivah.FACTOR.ganda_moola
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-135
+
+
+## BLOCK.vivah.FACTOR.eclipses
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-109, VIVAH-122, VIVAH-140
+
+
+## BLOCK.vivah.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 10 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-001-P3C02, VIVAH-003-C01, VIVAH-004, VIVAH-039, VIVAH-060, VIVAH-062, VIVAH-116, VIVAH-118, VIVAH-120, VIVAH-123, VIVAH-128, VIVAH-133, VIVAH-141, VIVAH-154, VIVAH-155
+
+
+## BLOCK.vivah.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 30 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-006, VIVAH-009, VIVAH-010-P3C02, VIVAH-010-P3C03, VIVAH-019, VIVAH-036, VIVAH-037, VIVAH-038, VIVAH-039, VIVAH-040, VIVAH-041, VIVAH-042, VIVAH-043, VIVAH-044, VIVAH-045, VIVAH-046, VIVAH-052, VIVAH-055, VIVAH-056, VIVAH-058, VIVAH-059, VIVAH-061, VIVAH-063, VIVAH-064, VIVAH-065, VIVAH-066, VIVAH-072, VIVAH-073, VIVAH-075, VIVAH-076, VIVAH-077, VIVAH-079, VIVAH-082, VIVAH-083, VIVAH-084, VIVAH-110, VIVAH-116, VIVAH-118, VIVAH-120, VIVAH-123, VIVAH-128, VIVAH-129, VIVAH-130, VIVAH-133, VIVAH-141, VIVAH-143, VIVAH-144
+
+
+## BLOCK.vivah.FACTOR.regional
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 8 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-008-P3C01, VIVAH-008-P3C02, VIVAH-008-P3C03, VIVAH-008-P3C04, VIVAH-010-P3C04, VIVAH-010-P3C05, VIVAH-020, VIVAH-033, VIVAH-049, VIVAH-054, VIVAH-068, VIVAH-069, VIVAH-070, VIVAH-074, VIVAH-080, VIVAH-142
+
+
+## BLOCK.vivah.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.age
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-113
+
+
+## BLOCK.vivah.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.deity
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-148
+
+
+## BLOCK.vivah.FACTOR.disha_shool
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.event_relative_day
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-085, VIVAH-173
+
+
+## BLOCK.vivah.FACTOR.ritual_direction
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.vivah.FACTOR.ritual_location
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-021
+
+
+## BLOCK.vivah.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-106, VIVAH-146, VIVAH-147, VIVAH-172
+
+
+## BLOCK.vivah.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-078, VIVAH-097, VIVAH-145, VIVAH-161
+
+
+## BLOCK.vivah.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-047
+
+
+## BLOCK.RECORD.VIVAH-002
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-002
+
+
+## BLOCK.RECORD.VIVAH-004
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C01, VIVAH-004, VIVAH-039
+
+
+## BLOCK.RECORD.VIVAH-005
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-005
+
+
+## BLOCK.RECORD.VIVAH-006
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-006
+
+
+## BLOCK.RECORD.VIVAH-007
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-007
+
+
+## BLOCK.RECORD.VIVAH-009
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-009, VIVAH-042, VIVAH-043, VIVAH-044
+
+
+## BLOCK.RECORD.VIVAH-013
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-013
+
+
+## BLOCK.RECORD.VIVAH-014
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-014
+
+
+## BLOCK.RECORD.VIVAH-015
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the targeted reviewed passages/index. This is a bounded search outcome, NOT a claim no such rule exists anywhere. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-015
+
+
+## BLOCK.RECORD.VIVAH-011-C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-011-C01
+
+
+## BLOCK.RECORD.VIVAH-011-C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-011-C02
+
+
+## BLOCK.RECORD.VIVAH-011-C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-011-C03
+
+
+## BLOCK.RECORD.VIVAH-011-C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-011-C04
+
+
+## BLOCK.RECORD.VIVAH-012-C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-012-C01
+
+
+## BLOCK.RECORD.VIVAH-012-C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-012-C02
+
+
+## BLOCK.RECORD.VIVAH-012-C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-012-C03
+
+
+## BLOCK.RECORD.VIVAH-003-C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C01, VIVAH-004, VIVAH-039
+
+
+## BLOCK.RECORD.VIVAH-003-C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C02, VIVAH-036
+
+
+## BLOCK.RECORD.VIVAH-003-C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C03, VIVAH-037
+
+
+## BLOCK.RECORD.VIVAH-003-C04
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-003-C04, VIVAH-003-C04-P4C01, VIVAH-003-C04-P4C02
+
+
+## BLOCK.RECORD.VIVAH-016
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-016
+
+
+## BLOCK.RECORD.VIVAH-017
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-017
+
+
+## BLOCK.RECORD.VIVAH-018
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-018
+
+
+## BLOCK.RECORD.VIVAH-019
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-019
+
+
+## BLOCK.RECORD.VIVAH-020
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-020
+
+
+## BLOCK.RECORD.VIVAH-021
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-021
+
+
+## BLOCK.RECORD.VIVAH-022
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-022
+
+
+## BLOCK.RECORD.VIVAH-023
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-023
+
+
+## BLOCK.RECORD.VIVAH-024
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-024
+
+
+## BLOCK.RECORD.VIVAH-025
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-025
+
+
+## BLOCK.RECORD.VIVAH-001-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-001-P3C01
+
+
+## BLOCK.RECORD.VIVAH-001-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-001-P3C02
+
+
+## BLOCK.RECORD.VIVAH-008-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-008-P3C01
+
+
+## BLOCK.RECORD.VIVAH-008-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-008-P3C02
+
+
+## BLOCK.RECORD.VIVAH-008-P3C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-008-P3C03
+
+
+## BLOCK.RECORD.VIVAH-008-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-008-P3C04
+
+
+## BLOCK.RECORD.VIVAH-010-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C01
+
+
+## BLOCK.RECORD.VIVAH-010-P3C02
+
+Rev5: resolved → Rev6: **resolved**
+
+Authority-qualified Pausha/Capricorn exception targets Raman’s other-month rejection only.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C02, VIVAH-045
+
+
+## BLOCK.RECORD.VIVAH-010-P3C03
+
+Rev5: resolved → Rev6: **resolved**
+
+Authority-qualified Chaitra/Aries exception targets Raman’s other-month rejection only.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C03, VIVAH-045
+
+
+## BLOCK.RECORD.VIVAH-010-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C04
+
+
+## BLOCK.RECORD.VIVAH-010-P3C05
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C05
+
+
+## BLOCK.RECORD.VIVAH-026
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-026
+
+
+## BLOCK.RECORD.VIVAH-027
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-027
+
+
+## BLOCK.RECORD.VIVAH-028
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-028
+
+
+## BLOCK.RECORD.VIVAH-029
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-029, VIVAH-031, VIVAH-046
+
+
+## BLOCK.RECORD.VIVAH-030
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-030
+
+
+## BLOCK.RECORD.VIVAH-031
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-029, VIVAH-031, VIVAH-046
+
+
+## BLOCK.RECORD.VIVAH-032
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-032
+
+
+## BLOCK.RECORD.VIVAH-033
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-033
+
+
+## BLOCK.RECORD.VIVAH-034
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-034
+
+
+## BLOCK.RECORD.VIVAH-035
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-035
+
+
+## BLOCK.travel.FACTOR.tithi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 9 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-001, TRAVEL-002, TRAVEL-019, TRAVEL-029, TRAVEL-031, TRAVEL-035, TRAVEL-038, TRAVEL-058, TRAVEL-059, TRAVEL-069, TRAVEL-070, TRAVEL-080
+
+
+## BLOCK.travel.FACTOR.paksha
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-030
+
+
+## BLOCK.travel.FACTOR.vara
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-039, TRAVEL-040
+
+
+## BLOCK.travel.FACTOR.nakshatra
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 10 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-001, TRAVEL-002, TRAVEL-004-P3C01, TRAVEL-015, TRAVEL-016, TRAVEL-017, TRAVEL-019, TRAVEL-029, TRAVEL-035, TRAVEL-038, TRAVEL-058, TRAVEL-059, TRAVEL-069, TRAVEL-070, TRAVEL-080, TRAVEL-083, TRAVEL-084, TRAVEL-085, TRAVEL-090
+
+
+## BLOCK.travel.FACTOR.tara_bala
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-011, TRAVEL-013, TRAVEL-060
+
+
+## BLOCK.travel.FACTOR.chandra_bala
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (5 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-043, TRAVEL-044, TRAVEL-045, TRAVEL-087, TRAVEL-091
+
+
+## BLOCK.travel.FACTOR.yoga
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (8 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-048, TRAVEL-058, TRAVEL-059, TRAVEL-069, TRAVEL-070, TRAVEL-080, TRAVEL-081, TRAVEL-088
+
+
+## BLOCK.travel.FACTOR.karana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-041
+
+
+## BLOCK.travel.FACTOR.lagna
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-046, TRAVEL-047, TRAVEL-067, TRAVEL-082
+
+
+## BLOCK.travel.FACTOR.lagna_shuddhi
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C01, TRAVEL-006-C02, TRAVEL-006-C03, TRAVEL-006-C04, TRAVEL-006-C05, TRAVEL-006-C06
+
+
+## BLOCK.travel.FACTOR.masa
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-071
+
+
+## BLOCK.travel.FACTOR.ayana
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-050, TRAVEL-064
+
+
+## BLOCK.travel.FACTOR.ritu
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-051
+
+
+## BLOCK.travel.FACTOR.guru_shukra_asta
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (2 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: TRAVEL-092
+
+All evidence: TRAVEL-065, TRAVEL-066, TRAVEL-092
+
+
+## BLOCK.travel.FACTOR.adhika_masa
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-049
+
+
+## BLOCK.travel.FACTOR.kharmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.holashtak
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.pitru_paksha
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.chaturmas
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.panchaka
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-012, TRAVEL-068
+
+
+## BLOCK.travel.FACTOR.bhadra
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.hora
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C01, TRAVEL-005-P3C02, TRAVEL-005-P3C03
+
+
+## BLOCK.travel.FACTOR.choghadiya
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.abhijit
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 6 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C04, TRAVEL-042, TRAVEL-058, TRAVEL-059, TRAVEL-069, TRAVEL-070, TRAVEL-080
+
+
+## BLOCK.travel.FACTOR.rahu_kala
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.yamaganda
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.gulika
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.dur_muhurta
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.varjyam
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.dwi_tri_pushkara
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.ganda_moola
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-078
+
+
+## BLOCK.travel.FACTOR.eclipses
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.other_doshas
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-008-P3C01, TRAVEL-054, TRAVEL-063, TRAVEL-072, TRAVEL-076
+
+
+## BLOCK.travel.FACTOR.apavada
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 17 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-008-P3C02, TRAVEL-008-P3C03, TRAVEL-014, TRAVEL-018, TRAVEL-019, TRAVEL-024, TRAVEL-025, TRAVEL-027, TRAVEL-028, TRAVEL-029, TRAVEL-032, TRAVEL-033, TRAVEL-035, TRAVEL-038, TRAVEL-039, TRAVEL-040, TRAVEL-044, TRAVEL-045, TRAVEL-058, TRAVEL-063, TRAVEL-065, TRAVEL-066, TRAVEL-070, TRAVEL-072, TRAVEL-076, TRAVEL-077
+
+
+## BLOCK.travel.FACTOR.regional
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-007-P3C01, TRAVEL-007-P3C02, TRAVEL-007-P3C03, TRAVEL-007-P3C04
+
+
+## BLOCK.travel.FACTOR.chandra_vasa
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-010
+
+
+## BLOCK.travel.FACTOR.age
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.calendar_recording
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.deity
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-075
+
+
+## BLOCK.travel.FACTOR.disha_shool
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 6 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018, TRAVEL-019, TRAVEL-020, TRAVEL-021, TRAVEL-022, TRAVEL-023, TRAVEL-032, TRAVEL-033, TRAVEL-034, TRAVEL-061, TRAVEL-062, TRAVEL-086
+
+
+## BLOCK.travel.FACTOR.event_relative_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate. Rev6 adds 4 new evidence record(s); still partial.
+
+New rev6 evidence: GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, TRAVEL-093, TRAVEL-094
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-026, GRIHA_PRAVESH_AFTER_TRAVEL-027, TRAVEL-052, TRAVEL-093, TRAVEL-094
+
+
+## BLOCK.travel.FACTOR.procedure
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (4 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-053, TRAVEL-056, TRAVEL-057, TRAVEL-074
+
+
+## BLOCK.travel.FACTOR.ritual_direction
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-009
+
+
+## BLOCK.travel.FACTOR.ritual_location
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the rev1–5 reviewed passages/index (bounded search outcome, NOT a claim that no such rule exists).
+
+New rev6 evidence: none
+
+All evidence: NONE FOUND in bounded search
+
+
+## BLOCK.travel.FACTOR.sequence
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (1 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-073
+
+
+## BLOCK.travel.FACTOR.time_of_day
+
+Rev5: partial → Rev6: **partial**
+
+Rev5 found source-local evidence for this factor (3 record(s)). At least one record names the activity directly. Scope, endpoints, tradition binding and cross-source precedence are NOT established; no full factor certificate.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-036, TRAVEL-037, TRAVEL-079, TRAVEL-089
+
+
+## BLOCK.travel.FACTOR.scope
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5 adds 1 new evidence record(s); still partial.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-026, TRAVEL-055
+
+
+## BLOCK.RECORD.TRAVEL-001
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-001, TRAVEL-002, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-002
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-001, TRAVEL-002, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-009
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-009
+
+
+## BLOCK.RECORD.TRAVEL-003-C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-003-C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-003-C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-003-C04
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018, TRAVEL-019
+
+
+## BLOCK.RECORD.TRAVEL-006-C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C01
+
+
+## BLOCK.RECORD.TRAVEL-006-C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C02
+
+
+## BLOCK.RECORD.TRAVEL-006-C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C03
+
+
+## BLOCK.RECORD.TRAVEL-006-C04
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C04
+
+
+## BLOCK.RECORD.TRAVEL-006-C05
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C05
+
+
+## BLOCK.RECORD.TRAVEL-006-C06
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-006-C06
+
+
+## BLOCK.RECORD.TRAVEL-010
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the targeted reviewed passages/index. This is a bounded search outcome, NOT a claim no such rule exists anywhere. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-010
+
+
+## BLOCK.RECORD.TRAVEL-011
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-011
+
+
+## BLOCK.RECORD.TRAVEL-012
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-012
+
+
+## BLOCK.RECORD.TRAVEL-013
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-013
+
+
+## BLOCK.RECORD.TRAVEL-014
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-014
+
+
+## BLOCK.RECORD.TRAVEL-004-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-004-P3C01
+
+
+## BLOCK.RECORD.TRAVEL-004-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-003-C01, TRAVEL-003-C02, TRAVEL-003-C03, TRAVEL-003-C04, TRAVEL-004-P3C02, TRAVEL-018
+
+
+## BLOCK.RECORD.TRAVEL-005-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C01
+
+
+## BLOCK.RECORD.TRAVEL-005-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C02
+
+
+## BLOCK.RECORD.TRAVEL-005-P3C03
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C03
+
+
+## BLOCK.RECORD.TRAVEL-005-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-005-P3C04
+
+
+## BLOCK.RECORD.TRAVEL-007-P3C01
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-007-P3C01
+
+
+## BLOCK.RECORD.TRAVEL-007-P3C02
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-007-P3C02
+
+
+## BLOCK.RECORD.TRAVEL-007-P3C03
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-007-P3C03
+
+
+## BLOCK.RECORD.TRAVEL-007-P3C04
+
+Rev5: unstated in the sources → Rev6: **unstated in the sources**
+
+Within the cited reviewed passage, no additional hierarchy/target list or computational endpoint convention answering the remaining questions is stated. Source binding is known; silence is not cancellation. This does NOT claim whole-text or whole-tradition silence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-007-P3C04
+
+
+## BLOCK.RECORD.TRAVEL-008-P3C01
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the targeted reviewed passages/index. This is a bounded search outcome, NOT a claim no such rule exists anywhere. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-008-P3C01
+
+
+## BLOCK.RECORD.TRAVEL-008-P3C02
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the targeted reviewed passages/index. This is a bounded search outcome, NOT a claim no such rule exists anywhere. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-008-P3C02
+
+
+## BLOCK.RECORD.TRAVEL-008-P3C03
+
+Rev5: not found → Rev6: **not found**
+
+No verified applicable primary activity/factor evidence found in the targeted reviewed passages/index. This is a bounded search outcome, NOT a claim no such rule exists anywhere. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-008-P3C03
+
+
+## BLOCK.RECORD.TRAVEL-015
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-015
+
+
+## BLOCK.RECORD.TRAVEL-016
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-016
+
+
+## BLOCK.RECORD.TRAVEL-017
+
+Rev5: partial → Rev6: **partial**
+
+Cited conditions/guards or retained evidence exist, but full scope, parameter definitions, endpoints or cross-source precedence are not established. See record contracts and exact edge selectors. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: TRAVEL-017
+
+
+## BLOCK.IMPLEMENTATION.SIMANTONNAYANA-009
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-009
+
+
+## BLOCK.IMPLEMENTATION.VIVAH-010-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-010-P3C01
+
+
+## BLOCK.IMPLEMENTATION.VIVAH-031
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-029, VIVAH-031, VIVAH-046
+
+
+## BLOCK.IMPLEMENTATION.SAGAI_VAGDANA-001-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-001-P3C01
+
+
+## BLOCK.IMPLEMENTATION.SAGAI_VAGDANA-001-P3C02
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SAGAI_VAGDANA-001-P3C02
+
+
+## BLOCK.IMPLEMENTATION.SIMANTONNAYANA-003
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: SIMANTONNAYANA-003
+
+
+## BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_NEW-005-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-005-P3C01
+
+
+## BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_NEW-016
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_NEW-016
+
+
+## BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_OLD-006
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_OLD-006
+
+
+## BLOCK.IMPLEMENTATION.GRIHA_PRAVESH_AFTER_TRAVEL-003
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: GRIHA_PRAVESH_AFTER_TRAVEL-003
+
+
+## BLOCK.IMPLEMENTATION.VIVAH-001-P3C01
+
+Rev5: partial → Rev6: **partial**
+
+Source-local MC glossary and evidence supplied, but engine/name adapters and remaining cross-reference guards are not implemented; architecture untouched. Rev5: no new record-level evidence. Rev6: no new record-level evidence.
+
+New rev6 evidence: none
+
+All evidence: VIVAH-001-P3C01

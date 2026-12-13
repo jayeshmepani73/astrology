@@ -1,0 +1,553 @@
+{
+ "kind": "frozen_rev7d_manifest",
+ "frozen_at_ist": "2026-11-13T17:52:56.855212",
+ "source_dir": "/workspace/research/muhurta_activity_rules",
+ "note": "Copied read-only from the research dir (REV7D_REPORT.md 2026-11-13 17:48 IST). Research files not modified. revisions/rev7d_snapshot/ verified byte-identical to the top-level files of the same name.",
+ "files": {
+  "REV7D_REPORT.md": {
+   "sha256": "77472977e85af62e0b34f65945b684252ceb83110cc1dc0a4dc6b5e80398278e",
+   "bytes": 11270,
+   "mtime_ist": "2026-11-13T17:48:01.322096"
+  },
+  "j12_verification_rev7d.json": {
+   "sha256": "1c8b5b89aed0af0b797491feecb0858e47074c2455ba2380cab051dde0654fb9",
+   "bytes": 49871,
+   "mtime_ist": "2026-11-13T17:44:10.553553"
+  },
+  "j12_verification_rev7d.md": {
+   "sha256": "5ed433570154a439b5f011358003d944dcd99de74ecb97cc29c697f92b83e156",
+   "bytes": 28453,
+   "mtime_ist": "2026-11-13T17:44:10.553553"
+  },
+  "conflicts_rev7d.json": {
+   "sha256": "bdfacfcc32550000c26de73746b8caf8535010db11217d5eeb6c57b2f41acf70",
+   "bytes": 5012,
+   "mtime_ist": "2026-11-12T11:28:58.064459"
+  },
+  "coverage_rev7d.tsv": {
+   "sha256": "19d0a023a175cbf5642878509a16f9f6a0af9531f947623aa86e845768415dea",
+   "bytes": 24581,
+   "mtime_ist": "2026-11-13T17:45:32.117779"
+  },
+  "rules.json": {
+   "sha256": "212bf16b825ab0ff696aa191202f7962a99a61fa5b4d6a024596f666f1aba83b",
+   "bytes": 4639928,
+   "mtime_ist": "2026-11-12T11:28:58.048454"
+  },
+  "precedence_rev7.json": {
+   "sha256": "5e81f9a3dddca77a386853e279de429dc3ea1e68821e346ea96249d4a4da7417",
+   "bytes": 11452,
+   "mtime_ist": "2026-11-12T11:28:58.064459"
+  },
+  "conflicts_rev7.json": {
+   "sha256": "7f164b2597932199cc046a2c9c4b7b720bf0fe2fb365ff83193e631fce001b43",
+   "bytes": 9079,
+   "mtime_ist": "2026-11-12T11:28:58.064459"
+  },
+  "validation.json": {
+   "sha256": "b000ad1eaa04ad805e60c50f6b6d59db03fe136cb54f945a55d1ab348a7dd738",
+   "bytes": 47206,
+   "mtime_ist": "2026-11-13T17:47:04.321166"
+  },
+  "changes.json": {
+   "sha256": "f637920e7e748c45f6fbe277f3c4ae820f995c3e8842fe9d08659f7c0a7ccd90",
+   "bytes": 10583008,
+   "mtime_ist": "2026-11-13T17:47:04.385185"
+  },
+  "CHANGELOG.md": {
+   "sha256": "44a32ae2b78e34b37bd04614d427fff5fac11e87bfe4f832965da5348ad638fc",
+   "bytes": 671515,
+   "mtime_ist": "2026-11-13T17:47:04.409192"
+  },
+  "activity_factor_matrix.json": {
+   "sha256": "af1b29f7201cd36fe3c764d500c6e3619444acfdd8309be8804c2451fd1c6c8d",
+   "bytes": 70545,
+   "mtime_ist": "2026-11-13T17:45:32.109777"
+  },
+  "activity_factor_matrix.tsv": {
+   "sha256": "f711205e91354ed6a6bc9d0c03dd6156c56a5e698f437df43832789c007eb28f",
+   "bytes": 6892,
+   "mtime_ist": "2026-11-13T17:45:32.109777"
+  },
+  "coverage_rev7.tsv": {
+   "sha256": "79fc8d1a4852dc873c1150da1d38f1fe969f27b053be983f8dc63334982439b5",
+   "bytes": 23566,
+   "mtime_ist": "2026-11-13T17:45:32.117779"
+  },
+  "revisions/rev7d_snapshot/CHANGELOG.md": {
+   "sha256": "44a32ae2b78e34b37bd04614d427fff5fac11e87bfe4f832965da5348ad638fc",
+   "bytes": 671515,
+   "mtime_ist": "2026-11-13T17:48:01.346103"
+  },
+  "revisions/rev7d_snapshot/REV7D_REPORT.md": {
+   "sha256": "77472977e85af62e0b34f65945b684252ceb83110cc1dc0a4dc6b5e80398278e",
+   "bytes": 11270,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/activity_factor_matrix.json": {
+   "sha256": "af1b29f7201cd36fe3c764d500c6e3619444acfdd8309be8804c2451fd1c6c8d",
+   "bytes": 70545,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/activity_factor_matrix.tsv": {
+   "sha256": "f711205e91354ed6a6bc9d0c03dd6156c56a5e698f437df43832789c007eb28f",
+   "bytes": 6892,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/activity_md/annaprashana.md": {
+   "sha256": "99bac555ddb77bca8cfb2676695e0819497942bf9617e4afe69bd2dc699257db",
+   "bytes": 67761,
+   "mtime_ist": "2026-11-13T17:48:01.430128"
+  },
+  "revisions/rev7d_snapshot/activity_md/bath_after_illness.md": {
+   "sha256": "030ad06c30f446e2c37210ea3378ffb6c2652cb516c89b89fad537156cc7c3bc",
+   "bytes": 6320,
+   "mtime_ist": "2026-11-13T17:48:01.486145"
+  },
+  "revisions/rev7d_snapshot/activity_md/bhoomi_pujan_shilanyas.md": {
+   "sha256": "83e67f983826bc687cc3cd665884cb321969667af79b543a3ee11e464e17457c",
+   "bytes": 26471,
+   "mtime_ist": "2026-11-13T17:48:01.442132"
+  },
+  "revisions/rev7d_snapshot/activity_md/boat_building.md": {
+   "sha256": "4bf4b81b212646a42e98e37694940015aacbb4cf2d959e2a119c5545c9a53309",
+   "bytes": 11064,
+   "mtime_ist": "2026-11-13T17:48:01.494147"
+  },
+  "revisions/rev7d_snapshot/activity_md/bride_entry.md": {
+   "sha256": "d0720feb963ecf876e355658707ab6955d0e34bd2dc91519c6e3c7696bbf8d9c",
+   "bytes": 20008,
+   "mtime_ist": "2026-11-13T17:48:01.486145"
+  },
+  "revisions/rev7d_snapshot/activity_md/business_shop_opening.md": {
+   "sha256": "214ba75deb5d772191ed9cf84d486b627c158dab9d6cf08f4685d847f6c402d0",
+   "bytes": 20741,
+   "mtime_ist": "2026-11-13T17:48:01.450134"
+  },
+  "revisions/rev7d_snapshot/activity_md/cattle_trade.md": {
+   "sha256": "5bf289de067826f2e49b486456e6d3dc89108177f20ebfd746692b00cda3d33f",
+   "bytes": 7776,
+   "mtime_ist": "2026-11-13T17:48:01.478142"
+  },
+  "revisions/rev7d_snapshot/activity_md/chhathi_shashthi_puja.md": {
+   "sha256": "d6181eda75ed67f6603a0e33fe836c8a1d1dd57774e78c07e4b5c3d64ebd5b6c",
+   "bytes": 113305,
+   "mtime_ist": "2026-11-13T17:48:01.426127"
+  },
+  "revisions/rev7d_snapshot/activity_md/coin_minting.md": {
+   "sha256": "e3f002098fad47129447f2a10b893145270267a02b1013364ea75a8df6baf060",
+   "bytes": 11568,
+   "mtime_ist": "2026-11-13T17:48:01.494147"
+  },
+  "revisions/rev7d_snapshot/activity_md/contracts.md": {
+   "sha256": "65cc5392d005bb45f4b68d83a9c69bbcb2f3dd6b38a115409b67c31ecee894a5",
+   "bytes": 28440,
+   "mtime_ist": "2026-11-13T17:48:01.450134"
+  },
+  "revisions/rev7d_snapshot/activity_md/cradling.md": {
+   "sha256": "c1e8d4869f9c409aa33a13bf599a08bd6b162a35cce9c610b362c909f983bbd5",
+   "bytes": 9960,
+   "mtime_ist": "2026-11-13T17:48:01.470140"
+  },
+  "revisions/rev7d_snapshot/activity_md/debt_repayment.md": {
+   "sha256": "63807e5231fb19e4c4c2448aec5a552401376988369a1e29e381615c638a17da",
+   "bytes": 9140,
+   "mtime_ist": "2026-11-13T17:48:01.482144"
+  },
+  "revisions/rev7d_snapshot/activity_md/diksha.md": {
+   "sha256": "4028e024eb7b063860f1f9ed36c5b682a722f09a6a7a262cfed7ddac6a52a0c6",
+   "bytes": 19845,
+   "mtime_ist": "2026-11-13T17:48:01.466139"
+  },
+  "revisions/rev7d_snapshot/activity_md/dviragamana.md": {
+   "sha256": "2548cb146e6685b4a5571857f84defa627c096876c9e657b1531018750dc5d5a",
+   "bytes": 16470,
+   "mtime_ist": "2026-11-13T17:48:01.486145"
+  },
+  "revisions/rev7d_snapshot/activity_md/garbhadhana.md": {
+   "sha256": "9334e202c49856cf22cce886d3d2dc4eff2c04ed6acc2757a85ff81e91a1783f",
+   "bytes": 56409,
+   "mtime_ist": "2026-11-13T17:48:01.422126"
+  },
+  "revisions/rev7d_snapshot/activity_md/gold_jewellery_purchase.md": {
+   "sha256": "cca880b43849745940797c366d4c5b9e69ccb5341865bea995d2b123c6edee22",
+   "bytes": 5111,
+   "mtime_ist": "2026-11-13T17:48:01.450134"
+  },
+  "revisions/rev7d_snapshot/activity_md/grain_storage.md": {
+   "sha256": "53279f85f13bba7f25b172ef221911b253aeb8964667e183696ecb5ec2d2e69d",
+   "bytes": 13056,
+   "mtime_ist": "2026-11-13T17:48:01.474141"
+  },
+  "revisions/rev7d_snapshot/activity_md/griha_pravesh_after_travel.md": {
+   "sha256": "85b5d1a4fbeda62d854e2fc2d15c046bf0b456cd669441bcf0f584c5a29108fd",
+   "bytes": 165744,
+   "mtime_ist": "2026-11-13T17:48:01.442132"
+  },
+  "revisions/rev7d_snapshot/activity_md/griha_pravesh_new.md": {
+   "sha256": "42aef5240288e2b8e245fec6db179ee6e6625b8c5bb54a87488147a3459f97eb",
+   "bytes": 276990,
+   "mtime_ist": "2026-11-13T17:48:01.438130"
+  },
+  "revisions/rev7d_snapshot/activity_md/griha_pravesh_old.md": {
+   "sha256": "4eca3612266300f6b8967111056ac90de3f9edc65732240a9d882b82d39a7752",
+   "bytes": 130723,
+   "mtime_ist": "2026-11-13T17:48:01.442132"
+  },
+  "revisions/rev7d_snapshot/activity_md/harvest.md": {
+   "sha256": "af9e989d014fed19ec58db690ffed74168932c9b9099dfa71c9468b10a9af7b8",
+   "bytes": 15807,
+   "mtime_ist": "2026-11-13T17:48:01.458136"
+  },
+  "revisions/rev7d_snapshot/activity_md/idol_pratishtha.md": {
+   "sha256": "37272d033de98ae42bae0a2fa8bea20ee422163e4eec53101319d9049cee3253",
+   "bytes": 59982,
+   "mtime_ist": "2026-11-13T17:48:01.462138"
+  },
+  "revisions/rev7d_snapshot/activity_md/jatakarma.md": {
+   "sha256": "9a3aac5d2e2b372b116313aa746fe51d2e902da0c773e929878c8a06f38e3793",
+   "bytes": 26763,
+   "mtime_ist": "2026-11-13T17:48:01.422126"
+  },
+  "revisions/rev7d_snapshot/activity_md/jewellery_manufacture.md": {
+   "sha256": "a63f672b3791bc5d3be556b6b199579572711f5a2cac87930b996af63e4eeeab",
+   "bytes": 2452,
+   "mtime_ist": "2026-11-13T17:48:01.478142"
+  },
+  "revisions/rev7d_snapshot/activity_md/jewellery_wearing.md": {
+   "sha256": "0a8c60cbd02ad4dd15a576bdaa7257327aee776f5e14bd84800f4c4559761e43",
+   "bytes": 3673,
+   "mtime_ist": "2026-11-13T17:48:01.478142"
+  },
+  "revisions/rev7d_snapshot/activity_md/karnavedha.md": {
+   "sha256": "2cb5368d76674b7f960e920df1cb40da2f71e4d97415b02cf52ff6b54af82937",
+   "bytes": 30580,
+   "mtime_ist": "2026-11-13T17:48:01.430128"
+  },
+  "revisions/rev7d_snapshot/activity_md/keshanta.md": {
+   "sha256": "38ee2b54e050911cd12c2d47b34a962796a614f1757a3a7403c416d1a635396d",
+   "bytes": 13966,
+   "mtime_ist": "2026-11-13T17:48:01.434129"
+  },
+  "revisions/rev7d_snapshot/activity_md/legal_matters.md": {
+   "sha256": "0d8104e0e48e117d0be9e2158d9f916c80133b4ee380ead90a1c59a8eb73dd3e",
+   "bytes": 10450,
+   "mtime_ist": "2026-11-13T17:48:01.466139"
+  },
+  "revisions/rev7d_snapshot/activity_md/loans.md": {
+   "sha256": "79021616883558e19a9bb80068e61f5e5c9a2c00cec8e0907f5d087c4dc90a38",
+   "bytes": 26675,
+   "mtime_ist": "2026-11-13T17:48:01.466139"
+  },
+  "revisions/rev7d_snapshot/activity_md/medicine_preparation.md": {
+   "sha256": "95fce4d1b721ae4240cc75c9d4bcf2644e0deb0b7154f4967a4778d178e654dc",
+   "bytes": 19973,
+   "mtime_ist": "2026-11-13T17:48:01.482144"
+  },
+  "revisions/rev7d_snapshot/activity_md/mundan_chudakarana.md": {
+   "sha256": "7c5c52ff9618cea1c043fd7f106226d35757f91973fd6530abef92e66fd6742d",
+   "bytes": 65510,
+   "mtime_ist": "2026-11-13T17:48:01.430128"
+  },
+  "revisions/rev7d_snapshot/activity_md/namkarana.md": {
+   "sha256": "a504a42ba4e33afe8b0caa111a09791a5dca8b8647348b11526e9af69470b660",
+   "bytes": 36285,
+   "mtime_ist": "2026-11-13T17:48:01.426127"
+  },
+  "revisions/rev7d_snapshot/activity_md/new_clothes.md": {
+   "sha256": "c5fea7bbae03d8cda30ecab8ec02a6458376c42ea2a80786f0e061b9099187e3",
+   "bytes": 4081,
+   "mtime_ist": "2026-11-13T17:48:01.478142"
+  },
+  "revisions/rev7d_snapshot/activity_md/new_grain_eating.md": {
+   "sha256": "b66247cda3e433a8f8f902969fb6aeae5191776eef897ce635915c02121fd1cb",
+   "bytes": 11328,
+   "mtime_ist": "2026-11-13T17:48:01.474141"
+  },
+  "revisions/rev7d_snapshot/activity_md/new_job.md": {
+   "sha256": "37613f08410c6860276c2fba033c4bd3fd9c9e94930d679d25b25ac6efba65ba",
+   "bytes": 11649,
+   "mtime_ist": "2026-11-13T17:48:01.450134"
+  },
+  "revisions/rev7d_snapshot/activity_md/nishkramana.md": {
+   "sha256": "1d2a5e4f21c57db87c5db7aa0f92abd54af4ab9bff835fef2e78809ff899f846",
+   "bytes": 20370,
+   "mtime_ist": "2026-11-13T17:48:01.426127"
+  },
+  "revisions/rev7d_snapshot/activity_md/ploughing.md": {
+   "sha256": "b2b0aef401621ffdf3b7a781510c1dfbe98dd52cc6b1257f1f055aec5d12c3f5",
+   "bytes": 17850,
+   "mtime_ist": "2026-11-13T17:48:01.470140"
+  },
+  "revisions/rev7d_snapshot/activity_md/property_purchase.md": {
+   "sha256": "2bccc7075274189333f105bcdb8fce52dd8445fee9252dab910ac4aa034f682e",
+   "bytes": 22240,
+   "mtime_ist": "2026-11-13T17:48:01.446133"
+  },
+  "revisions/rev7d_snapshot/activity_md/pumsavana.md": {
+   "sha256": "e583b66456718edaa3a2c230f30efb16b512c83e071fa2fdf8f94434d17e6069",
+   "bytes": 54650,
+   "mtime_ist": "2026-11-13T17:48:01.422126"
+  },
+  "revisions/rev7d_snapshot/activity_md/royal_coronation.md": {
+   "sha256": "c291d7d2b14c8173c5481b329446d791923aa203654ad2493968bd2a4eb27fe4",
+   "bytes": 24054,
+   "mtime_ist": "2026-11-13T17:48:01.490146"
+  },
+  "revisions/rev7d_snapshot/activity_md/sagai_vagdana.md": {
+   "sha256": "4c686261c2b703e40a848a4feea48acfcf487e7ae94cfcf7f774caf34c3ac3e7",
+   "bytes": 118938,
+   "mtime_ist": "2026-11-13T17:48:01.414123"
+  },
+  "revisions/rev7d_snapshot/activity_md/samavartana.md": {
+   "sha256": "5631b92bb60f452677cad65e8349687813bf9240e53c2bf0d52a95e02a9d0299",
+   "bytes": 18535,
+   "mtime_ist": "2026-11-13T17:48:01.438130"
+  },
+  "revisions/rev7d_snapshot/activity_md/shaving.md": {
+   "sha256": "a7023c7eed1270b270f08d3ab0d3c6958aa676137f55ce3545a5fa92c11f978a",
+   "bytes": 4170,
+   "mtime_ist": "2026-11-13T17:48:01.482144"
+  },
+  "revisions/rev7d_snapshot/activity_md/simantonnayana.md": {
+   "sha256": "a0cfa88dd4df326c07604d32b343baa69d1e50b4affbf6cf089e2540adf7c709",
+   "bytes": 353568,
+   "mtime_ist": "2026-11-13T17:48:01.418124"
+  },
+  "revisions/rev7d_snapshot/activity_md/sowing.md": {
+   "sha256": "8f77fe74596004045ee7457ceebb7a253519483d62e456091cc1c824f0c5a5f6",
+   "bytes": 16127,
+   "mtime_ist": "2026-11-13T17:48:01.458136"
+  },
+  "revisions/rev7d_snapshot/activity_md/starting_medicine.md": {
+   "sha256": "ad5409805f43562aae9ccabfcda99f3250966b14f2f3d200b6f5657b62f4e475",
+   "bytes": 18912,
+   "mtime_ist": "2026-11-13T17:48:01.458136"
+  },
+  "revisions/rev7d_snapshot/activity_md/surgery_medical.md": {
+   "sha256": "65acfa84254f857a87a43d24c004a915b4b71c68a9dd6327e417d58083b38269",
+   "bytes": 29501,
+   "mtime_ist": "2026-11-13T17:48:01.454135"
+  },
+  "revisions/rev7d_snapshot/activity_md/travel.md": {
+   "sha256": "b451f75f8ddd0a54c4753821f21da5021d12b723a86e128eef921ab3ff496394",
+   "bytes": 262925,
+   "mtime_ist": "2026-11-13T17:48:01.454135"
+  },
+  "revisions/rev7d_snapshot/activity_md/tree_planting.md": {
+   "sha256": "2feb0bb3849769ac24ba16f59a807c470706e468bd9ae83dd82e055a92400326",
+   "bytes": 5215,
+   "mtime_ist": "2026-11-13T17:48:01.470140"
+  },
+  "revisions/rev7d_snapshot/activity_md/upakarma.md": {
+   "sha256": "39c1961168cd4d5f6514d6040795ceb6103eab20ab37c406759ffc530ff08de8",
+   "bytes": 26110,
+   "mtime_ist": "2026-11-13T17:48:01.490146"
+  },
+  "revisions/rev7d_snapshot/activity_md/upanayana.md": {
+   "sha256": "82ee86f49256e1e42fbad2106f1e95cf90f5f1f26a6fa1c7434a079475ce3fbf",
+   "bytes": 71635,
+   "mtime_ist": "2026-11-13T17:48:01.434129"
+  },
+  "revisions/rev7d_snapshot/activity_md/upaveshana.md": {
+   "sha256": "2395e948365c391fa9cff96844547fb5090f3bd3246bc71b860da8113a5a8e9e",
+   "bytes": 11476,
+   "mtime_ist": "2026-11-13T17:48:01.470140"
+  },
+  "revisions/rev7d_snapshot/activity_md/vastu_shanti.md": {
+   "sha256": "2422984a8e036cb674ffc38edc025ae59952ea9ec4ff006e9fcc8ae0c6f8c14d",
+   "bytes": 11639,
+   "mtime_ist": "2026-11-13T17:48:01.446133"
+  },
+  "revisions/rev7d_snapshot/activity_md/vedarambha.md": {
+   "sha256": "2bc231dbd882d8b2040869372e3cb6335724afaff92b4134dae97a987fb61e87",
+   "bytes": 2272,
+   "mtime_ist": "2026-11-13T17:48:01.490146"
+  },
+  "revisions/rev7d_snapshot/activity_md/vehicle_purchase.md": {
+   "sha256": "936afaa2ffc860bb226571165819b556b3e64a7129ad046ed0eb5ce7dced9a0d",
+   "bytes": 12921,
+   "mtime_ist": "2026-11-13T17:48:01.446133"
+  },
+  "revisions/rev7d_snapshot/activity_md/vidyarambha.md": {
+   "sha256": "cedc17bf97d9fb2882fa29828f8b08d0084ce9384e5c7943f225379d3bd30304",
+   "bytes": 19965,
+   "mtime_ist": "2026-11-13T17:48:01.434129"
+  },
+  "revisions/rev7d_snapshot/activity_md/vivah.md": {
+   "sha256": "8cdafd58fa7e85c1b297e02b1e75faee57601de79e6bf964b7aa93ca36351f5b",
+   "bytes": 432294,
+   "mtime_ist": "2026-11-13T17:48:01.418124"
+  },
+  "revisions/rev7d_snapshot/activity_md/well_digging.md": {
+   "sha256": "532fdf352648dfb09402fa551ec062becb2f653f0605749fedc878b8d3957d5d",
+   "bytes": 22455,
+   "mtime_ist": "2026-11-13T17:48:01.458136"
+  },
+  "revisions/rev7d_snapshot/activity_md/yajna_havan.md": {
+   "sha256": "115f8d5c9db1f0a283c0baea63cc560c4dad099df586dc3ea31f12f45080462e",
+   "bytes": 20484,
+   "mtime_ist": "2026-11-13T17:48:01.462138"
+  },
+  "revisions/rev7d_snapshot/changes.json": {
+   "sha256": "f637920e7e748c45f6fbe277f3c4ae820f995c3e8842fe9d08659f7c0a7ccd90",
+   "bytes": 10583008,
+   "mtime_ist": "2026-11-13T17:48:01.346103"
+  },
+  "revisions/rev7d_snapshot/conflicts_rev7.json": {
+   "sha256": "7f164b2597932199cc046a2c9c4b7b720bf0fe2fb365ff83193e631fce001b43",
+   "bytes": 9079,
+   "mtime_ist": "2026-11-13T17:48:01.330098"
+  },
+  "revisions/rev7d_snapshot/conflicts_rev7d.json": {
+   "sha256": "bdfacfcc32550000c26de73746b8caf8535010db11217d5eeb6c57b2f41acf70",
+   "bytes": 5012,
+   "mtime_ist": "2026-11-13T17:48:01.334100"
+  },
+  "revisions/rev7d_snapshot/coverage_rev7.tsv": {
+   "sha256": "79fc8d1a4852dc873c1150da1d38f1fe969f27b053be983f8dc63334982439b5",
+   "bytes": 23566,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/coverage_rev7d.tsv": {
+   "sha256": "19d0a023a175cbf5642878509a16f9f6a0af9531f947623aa86e845768415dea",
+   "bytes": 24581,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/j12_verification_rev7d.json": {
+   "sha256": "1c8b5b89aed0af0b797491feecb0858e47074c2455ba2380cab051dde0654fb9",
+   "bytes": 49871,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/j12_verification_rev7d.md": {
+   "sha256": "5ed433570154a439b5f011358003d944dcd99de74ecb97cc29c697f92b83e156",
+   "bytes": 28453,
+   "mtime_ist": "2026-11-13T17:48:01.350104"
+  },
+  "revisions/rev7d_snapshot/precedence_rev7.json": {
+   "sha256": "5e81f9a3dddca77a386853e279de429dc3ea1e68821e346ea96249d4a4da7417",
+   "bytes": 11452,
+   "mtime_ist": "2026-11-13T17:48:01.330098"
+  },
+  "revisions/rev7d_snapshot/rules.json": {
+   "sha256": "212bf16b825ab0ff696aa191202f7962a99a61fa5b4d6a024596f666f1aba83b",
+   "bytes": 4639928,
+   "mtime_ist": "2026-11-13T17:48:01.330098"
+  },
+  "revisions/rev7d_snapshot/validation.json": {
+   "sha256": "b000ad1eaa04ad805e60c50f6b6d59db03fe136cb54f945a55d1ab348a7dd738",
+   "bytes": 47206,
+   "mtime_ist": "2026-11-13T17:48:01.346103"
+  },
+  "sources/rev7d/architecture_manifest_at_start.json": {
+   "sha256": "e5eb8c2cc92af187377be17d341f6cf9ac33020809cb029affda5be7f8d9942a",
+   "bytes": 351691,
+   "mtime_ist": "2026-11-12T11:24:19.433700"
+  },
+  "sources/rev7d/ds_khemraj1907_djvu.txt": {
+   "sha256": "831abb9a4320c46403ffcc4e9bce68a2ca30ede5849a232ae5de2a6fb8b79f3d",
+   "bytes": 2454562,
+   "mtime_ist": "2026-11-12T11:23:11.577545"
+  },
+  "sources/rev7d/ds_khemraj1907_n172.jpg": {
+   "sha256": "9a55928e7059382238cb950b814a797e9e23e7e8e790ce13b326951af830ba4b",
+   "bytes": 964979,
+   "mtime_ist": "2026-11-12T11:23:40.114021"
+  },
+  "sources/rev7d/narada1906_pdf84_p74.png": {
+   "sha256": "4799325d10093496edd80ed37edc07a54aaabee8aa6b6153b6afb1a6f2604a98",
+   "bytes": 7236400,
+   "mtime_ist": "2026-11-13T17:40:15.379702"
+  },
+  "sources/rev7d/transcriptions_rev7d.txt": {
+   "sha256": "5587fad114d404ed0fd999742c33fb4622882cb3fd8f39941faab8c0cd841530",
+   "bytes": 9839,
+   "mtime_ist": "2026-11-13T17:40:53.771105"
+  },
+  "sources/rev7d/vasishtha1_pdf229_p201.png": {
+   "sha256": "9ed2956bec6369be188cc7920e4212babde996e81eb8ff3fbcb3cfb046f5da17",
+   "bytes": 131376,
+   "mtime_ist": "2026-11-13T17:40:15.367698"
+  },
+  "sources/rev7d/vasishtha1_pdf239_p211.png": {
+   "sha256": "e9aaf53514cba32be060075379597c1fa4092c28fd54d89ae3b78546e74693ef",
+   "bytes": 153411,
+   "mtime_ist": "2026-11-13T17:40:15.371700"
+  },
+  "sources/rev7d/vidyamadhaviya_325850_leaf0058_p28.jpg": {
+   "sha256": "bccfd37051cd746049b41ff239e2ddfb43bcc4ce841c0030f5d449953d01f657",
+   "bytes": 1767791,
+   "mtime_ist": "2026-11-13T17:40:15.363697"
+  },
+  "sources/rev7d/vidyamadhaviya_325850_leaf0059_p29.jpg": {
+   "sha256": "201cad66c807b769e111386267bc09d97503f4d786c86a6e8e42a75ee578f224",
+   "bytes": 1502709,
+   "mtime_ist": "2026-11-13T17:40:15.367698"
+  },
+  "sources/rev7d/vidyamadhaviya_325850_page_numbers.json": {
+   "sha256": "c7bf9362d8798c29b1be7c893efdc5f822194ec1899858c4789b55e088f5406a",
+   "bytes": 76570,
+   "mtime_ist": "2026-11-13T17:40:15.367698"
+  },
+  "sources/rev7d/vmo2_leaf0126_p246.jpg": {
+   "sha256": "71f26a8d736916971d8c858fc0e2a80ec4474123137b50b61ac99288d47d9115",
+   "bytes": 207848,
+   "mtime_ist": "2026-11-13T17:40:15.359696"
+  },
+  "sources/rev7d/z80512021020.html": {
+   "sha256": "6b2c662fe9d0dac7fea62070f73411178a9ac766e0a8d327c64c542ee71381c8",
+   "bytes": 49088,
+   "mtime_ist": "2026-11-12T11:21:33.720480"
+  },
+  "sources/rev7d/z80512021020_body.txt": {
+   "sha256": "20bd6762c5d2fcbea904f527ff91071e76d7c3e4fb4eec76453a98ba052ea2ec",
+   "bytes": 6145,
+   "mtime_ist": "2026-11-12T11:22:51.443565"
+  },
+  "rev7d_work/apply7d.py": {
+   "sha256": "6ed564be54c4391a1993cd4928aebd7bc778a4e4d6a26e143d784553776d7fde",
+   "bytes": 7773,
+   "mtime_ist": "2026-11-12T11:28:57.884405"
+  },
+  "rev7d_work/apply_data.json": {
+   "sha256": "a68c0381ac4a34de98f61c8383c976255f022d209cddfb65899eef25f522c5de",
+   "bytes": 25812,
+   "mtime_ist": "2026-11-12T11:28:58.064459"
+  },
+  "rev7d_work/edits7d.py": {
+   "sha256": "4301728cf0aa93e5313ab42eae2b0cd5a137d7b957d9b062d3db0daf14212746",
+   "bytes": 12669,
+   "mtime_ist": "2026-11-12T11:25:26.457608"
+  },
+  "rev7d_work/final_data.json": {
+   "sha256": "af46a8451b6a09b70bbfdacdf71266f1eead068543a2e34deffadf14196bd8ac",
+   "bytes": 4696,
+   "mtime_ist": "2026-11-13T17:47:04.409192"
+  },
+  "rev7d_work/finalize7d.py": {
+   "sha256": "40121210834f57c3ad2ef5f5d87b3ee7da5d5e45665a483b204cea6fb99a65e9",
+   "bytes": 15884,
+   "mtime_ist": "2026-11-13T17:47:01.636368"
+  },
+  "rev7d_work/j12_verify.py": {
+   "sha256": "8ea39fe1c74adf5633b9dc4fb9345b0ac608fab7073e7214b4dfabe31273b067",
+   "bytes": 34218,
+   "mtime_ist": "2026-11-13T17:44:10.457525"
+  },
+  "rev7d_work/regen7d.py": {
+   "sha256": "9037c7b59d312b60350b44c064eb194a3602a44a44da873fc0bad97089453147",
+   "bytes": 6802,
+   "mtime_ist": "2026-11-13T17:45:31.997744"
+  },
+  "rev7d_work/regen_data.json": {
+   "sha256": "482bcfcc657a43538f0b2657c8c9454f62588d3b2950940caa9e8eea8c61649c",
+   "bytes": 245,
+   "mtime_ist": "2026-11-13T17:45:32.149789"
+  },
+  "rev7d_work/report7d.py": {
+   "sha256": "a2f732fd6f5d912493b7163e4170640c68fc536391586ac5b6495554466702e2",
+   "bytes": 11262,
+   "mtime_ist": "2026-11-13T17:48:01.298089"
+  }
+ }
+}

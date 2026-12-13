@@ -4,7 +4,7 @@
  "groups": [
   {
    "id": "SIMANTA_MONTHS",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C02",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -50,7 +50,7 @@
   },
   {
    "id": "SIMANTA_WEEKDAYS",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C02",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -80,7 +80,7 @@
   },
   {
    "id": "VIVAH_TITHI",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C18",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -113,7 +113,7 @@
   },
   {
    "id": "VIVAH_ABHIJIT",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C07",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -152,7 +152,7 @@
   },
   {
    "id": "VIVAH_GODHULI",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C16",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -182,7 +182,7 @@
   },
   {
    "id": "NEW_ENTRY_STARS",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C17",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -223,7 +223,7 @@
   },
   {
    "id": "NEW_ENTRY_LAGNA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C18",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -261,7 +261,7 @@
   },
   {
    "id": "ENTRY_ASTA_SCOPE",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C17",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -293,7 +293,7 @@
   },
   {
    "id": "TRAVEL_DEPARTURE",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "G18",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -350,7 +350,7 @@
   },
   {
    "id": "C01_KSHIPRA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C01",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -373,7 +373,7 @@
   },
   {
    "id": "C03_SAMAVARTANA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C03",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -406,7 +406,7 @@
   },
   {
    "id": "C04_ANNAPRASHANA_JANMA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C04",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -438,7 +438,7 @@
   },
   {
    "id": "C05_KRISHNA_END",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C05",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -461,7 +461,7 @@
   },
   {
    "id": "C06_RECOVERY_PAKSHA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C06",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -494,7 +494,7 @@
   },
   {
    "id": "C08_RAHU_OVERLAP",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C08",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -517,7 +517,7 @@
   },
   {
    "id": "C10_MAGHA_DIKSHA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C10",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -548,7 +548,7 @@
   },
   {
    "id": "C11_TUESDAY_LAND",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C11",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -581,7 +581,7 @@
   },
   {
    "id": "C12_CHAITRA_INSTALLATION",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C12",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -614,7 +614,7 @@
   },
   {
    "id": "C13_INSTALLATION_AYANA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C13",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -647,7 +647,7 @@
   },
   {
    "id": "C14_RESERVOIR_TIME",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C14",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -682,7 +682,7 @@
   },
   {
    "id": "C15_ABHUKTA_MULA",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "C15",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -711,7 +711,7 @@
   },
   {
    "id": "P2-C01",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C01",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -743,7 +743,7 @@
   },
   {
    "id": "P2-C02",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C02",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -766,7 +766,7 @@
   },
   {
    "id": "P2-C03",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C03",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -793,7 +793,7 @@
   },
   {
    "id": "P2-C04",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C04",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -824,7 +824,7 @@
   },
   {
    "id": "P2-C05",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C05",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -859,7 +859,7 @@
   },
   {
    "id": "P2-C06",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C06",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -890,7 +890,7 @@
   },
   {
    "id": "P2-C07",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C07",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -949,7 +949,7 @@
   },
   {
    "id": "P2-C08",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C08",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -972,7 +972,7 @@
   },
   {
    "id": "P2-C09",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C09",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -995,7 +995,7 @@
   },
   {
    "id": "P2-C10",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C10",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1022,7 +1022,7 @@
   },
   {
    "id": "P2-C11",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P2-C11",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1052,7 +1052,7 @@
   },
   {
    "id": "P3-C01",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C01",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1083,7 +1083,7 @@
   },
   {
    "id": "P3-C02",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C02",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1112,7 +1112,7 @@
   },
   {
    "id": "P3-C03",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C03",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1143,7 +1143,7 @@
   },
   {
    "id": "P3-C04",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C04",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1173,7 +1173,7 @@
   },
   {
    "id": "P3-C05",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C05",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1206,7 +1206,7 @@
   },
   {
    "id": "P3-C06",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C06",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1236,7 +1236,7 @@
   },
   {
    "id": "P3-C07",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C07",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1265,7 +1265,7 @@
   },
   {
    "id": "P3-C08",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C08",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1309,7 +1309,7 @@
   },
   {
    "id": "P3-C09",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C09",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1349,7 +1349,7 @@
   },
   {
    "id": "P3-C10",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C10",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1381,7 +1381,7 @@
   },
   {
    "id": "P3-C11",
-   "origin": "pass1-3 register (carried from architecture backup)",
+   "origin": "rev1-3 register (carried from architecture backup)",
    "title_verbatim": "P3-C11",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -1410,7 +1410,7 @@
   },
   {
    "id": "P4-C01",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Dharmasindhu simanta once-only versus Katyayana every pregnancy",
    "note_verbatim": "Adjacent attributed branches, not a resolved universal frequency rule.",
    "status": "UNRESOLVED",
@@ -1440,7 +1440,7 @@
   },
   {
    "id": "P4-C02",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Ganapati short-journey factor stack versus Raman ordinary-short-journey exemption",
    "note_verbatim": "Different definitions of short/ordinary; no yojana threshold imported into Raman. Source-local profiles remain separate.",
    "status": "UNRESOLVED",
@@ -1471,7 +1471,7 @@
   },
   {
    "id": "P4-C03",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Ganapati old-house22.5 versus rebuilt purva-apurva22.23 lists",
    "note_verbatim": "Subtype distinction recorded; no proof later list supersedes earlier list, no union/intersection imposed.",
    "status": "UNRESOLVED",
@@ -1502,7 +1502,7 @@
   },
   {
    "id": "P4-C04",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Ganapati house-facing Purna group versus explicit amavasya ban",
    "note_verbatim": "Overlap remains unstated in reviewed verses; no generic positive-over-negative hierarchy invented.",
    "status": "UNRESOLVED",
@@ -1533,7 +1533,7 @@
   },
   {
    "id": "P4-C05",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Nirnayasindhu solar-month framing versus Raman lunar-month framing",
    "note_verbatim": "Nibandha’s concluding solar-month note and Raman’s explicit lunar framing retained; no shared enum without month-system discriminator.",
    "status": "UNRESOLVED",
@@ -1564,7 +1564,7 @@
   },
   {
    "id": "P4-C06",
-   "origin": "conflicts_pass4.json",
+   "origin": "conflicts_rev4.json",
    "title_verbatim": "Godhuli general exemption versus specific restrictions remains a source-profile issue",
    "note_verbatim": "Piyushadhara explicitly argues specific-over-general locally. This does not erase the earlier conflict or create agreement across all godhuli witnesses.",
    "status": "UNRESOLVED",
@@ -1611,7 +1611,7 @@
   },
   {
    "id": "P5-C01",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Simanta month across witnesses (Grhya 3/4/6/7/8, NP, Shighrabodha 8th only)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1741,7 +1741,7 @@
   },
   {
    "id": "P5-C02",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Yoga-ghatika avoidance values: Agni 127.1–2 vs Garuda 1.59.42–43 vs Narada Purana",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1797,7 +1797,7 @@
   },
   {
    "id": "P5-C03",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Pushya for marriage: NP 1.56.200–201 excludes; MBh 1.190.5 narrates Draupadi's marriage with Moon in Pushya (narrative, not rule)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1828,7 +1828,7 @@
   },
   {
    "id": "P5-C04",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "House entry time: NP 1.56.716 (day or night) vs 1.56.717 (forenoon)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1858,7 +1858,7 @@
   },
   {
    "id": "P5-C05",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Marriage season/month exclusions: ApGS 1.2.12 vs VGS 3.13 vs BGS 1.1.18–19 (eke) vs NP 1.56.416/422",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1923,7 +1923,7 @@
   },
   {
    "id": "P5-C06",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Griha pravesh months: Shighrabodha (Vaishakha, Shravana, Phalguna, Ashvina) vs NP 1.56.714 and Agni 121",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1954,7 +1954,7 @@
   },
   {
    "id": "P5-C07",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Muhurta Prakasha 5.150 (house: name-rashi) vs 5.152 (all auspicious rites: birth-rashi)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -1992,7 +1992,7 @@
   },
   {
    "id": "P5-C08",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Sagai/varana stars: Grhya (Krittika, Svati, Purvas) vs Jyotirnibandha (as quoted in Samskara Ratnamala) vs Muhurta Prakasha tika vs Kasyapa (marriage stars)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2067,7 +2067,7 @@
   },
   {
    "id": "P5-C09",
-   "origin": "conflicts_pass5.json",
+   "origin": "conflicts_rev5.json",
    "title_verbatim": "Chhathi day: Samskara Ganapati 5th+6th or 6th only, vs earlier sixth/seventh-night and fifth-day Jivanti branches",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2150,8 +2150,8 @@
   },
   {
    "id": "P6-C01",
-   "origin": "conflicts_pass6.json",
-   "title_verbatim": "Chhathi puja time: Samskara Ganapati purvaratre (pass5) vs Samskara Kaustubha first watch of night vs Nibandhasara (via SG) midnight vs Narada (via SG) evening Vighnesha puja on the 7th day",
+   "origin": "conflicts_rev6.json",
+   "title_verbatim": "Chhathi puja time: Samskara Ganapati purvaratre (rev5) vs Samskara Kaustubha first watch of night vs Nibandhasara (via SG) midnight vs Narada (via SG) evening Vighnesha puja on the 7th day",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -2223,7 +2223,6 @@
    ],
    "scope": "CROSS_SOURCE",
    "sources": [
-    "Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
     "Baudhayaniya Brahmakarmasamuccaya::single::root",
     "Muhurta Ganapati::1910_claimed_typed::root",
     "Samskara Ganapati (Ramakrishna Pandit)::single::root",
@@ -2233,7 +2232,7 @@
   },
   {
    "id": "P6-C02",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Chhathi/protection day: 6th (Nibandhasara, Markandeya-as-quoted) vs 7th (Narada-as-quoted) vs 5th onward (Samskara Kaustubha) vs 1st/6th/10th no-impurity days with 5th/8th added",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2298,7 +2297,7 @@
   },
   {
    "id": "P6-C03",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Old-house months: MC 13.2 (+Margashirsha, Kartika, Shravana) and Pramitakshara vyavastha vs Vishvakarma 10.10 (no month fault for dvandva/sapurvika) vs Vishvakarma 10.14 / Jyotishprakasha (construction months) vs Vyavaharatattva (Shravana, Margashirsha, Pausha)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2405,7 +2404,7 @@
   },
   {
    "id": "P6-C04",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Return-entry months/period purity: MC 13.1 and Shripati (uttarayana; Jyeshtha, Magha, Phalguna, Vaishakha; royal) and Vishvakarma 10.11 (solar-month purity) vs Vasishtha Samhita 38.2 (no kalashuddhi for sapurva)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2478,8 +2477,8 @@
   },
   {
    "id": "P6-C05",
-   "origin": "conflicts_pass6.json",
-   "title_verbatim": "Meaning of the entry-type terms: sapurva = end of a journey (Rajamartanda, Jyotishprakasha, Vasishtha) vs Samskara Ganapati 22.22 reading (pass5) vs Vishvakarma \"dvandva-sapurvika house\" usage; dvandva = fire-fear entry vs MC 13.2 jirna (old house / built by another)",
+   "origin": "conflicts_rev6.json",
+   "title_verbatim": "Meaning of the entry-type terms: sapurva = end of a journey (Rajamartanda, Jyotishprakasha, Vasishtha) vs Samskara Ganapati 22.22 reading (rev5) vs Vishvakarma \"dvandva-sapurvika house\" usage; dvandva = fire-fear entry vs MC 13.2 jirna (old house / built by another)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -2543,7 +2542,7 @@
   },
   {
    "id": "P6-C06",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Saturday for house entry: Vishvakarma 10.19 (avoid; some praise; thieves) vs Jyotirnibandha / Vasishtha (stable but fear of thieves)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2633,7 +2632,7 @@
   },
   {
    "id": "P6-C07",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Jupiter/Venus combustion for old house: Vishvakarma 10.28 (not considered) vs Narada-as-quoted in Jyotirnibandha (entry good when both visible; type not named)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2664,8 +2663,8 @@
   },
   {
    "id": "P6-C08",
-   "origin": "conflicts_pass6.json",
-   "title_verbatim": "Simanta month (pass6 additions): Kauthuma 4; Yajnavalkya 6/8; Gobhila 4/6/8; Laugakshi 3; Baijavapa 4/5/6; Jyotir-Vasishtha 4/7/6/8; Viramitrodaya 3-10 with fallback",
+   "origin": "conflicts_rev6.json",
+   "title_verbatim": "Simanta month (rev6 additions): Kauthuma 4; Yajnavalkya 6/8; Gobhila 4/6/8; Laugakshi 3; Baijavapa 4/5/6; Jyotir-Vasishtha 4/7/6/8; Viramitrodaya 3-10 with fallback",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -2746,7 +2745,7 @@
   },
   {
    "id": "P6-C09",
-   "origin": "conflicts_pass6.json",
+   "origin": "conflicts_rev6.json",
    "title_verbatim": "Simanta time of day: Gobhila morning, Kauthuma dawn bath, Apastamba silence until star-rise, Narada-as-quoted day only for Brahmin/Kshatriya",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2795,7 +2794,7 @@
   },
   {
    "id": "P7-C01",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Entry-type naming: Muhurta Martanda 6.20 \"dvyatmaka\" (house destroyed by fire etc.) vs Jyotirnibandha / Vasishtha \"dvandva\" (fire-fear) vs MC 13.2 \"jirna\" (old / other-built). Same or different subtype is not stated across works.",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -2844,7 +2843,7 @@
   },
   {
    "id": "P7-C02",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Nakshatras by entry type: MM 6.20 (apurva construction stars; sapurva dhruva+Anuradha; dvyatmaka construction stars + Shravana, Mula, Ashvini) vs Vidyamadhaviya 18 (new house: dhruva+mridu; kshipra/cara cause renewed travel) vs Vasishtha 38.10 / JN / Muhurta Ganapati lists",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3137,7 +3136,7 @@
   },
   {
    "id": "P7-C03",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Time of entry: MM 6.20 day only, night \"kvacit\" vs Vidyamadhaviya day auspicious / night middling (Guru: night good with strong benefic lagna lord; Jyotisharnava: day or night) vs NP 716 day or night vs NP 717 forenoon vs Vasishtha 38.4",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3260,7 +3259,7 @@
   },
   {
    "id": "P7-C04",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "New-house months: Vidyamadhaviya (not with Sun in Aquarius, Virgo, Cancer) and Pramitakshara (uttarayana months; Narada Margashirsha/Kartika middling) vs Vasishtha 38.8 and other month lists",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3385,7 +3384,7 @@
   },
   {
    "id": "P7-C05",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Kanya-varana stars: Saptarshi view (avoid Dhanishtha, Shravana, Ashvini; approve P.Ashadha, Ardra, three Purvas) vs Yavaneshvara (includes Dhanishtha, Ashvini, Svati, Anuradha...) vs Jyotirnibandha-as-quoted in Samskara Ratnamala vs Kasyapa (marriage stars)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3510,7 +3509,7 @@
   },
   {
    "id": "P7-C06",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Simanta tithi 15 (purnima): Vidyamadhaviya commentary/Guru (excluded) vs unnamed quote (allowed); also MM 3.4 \"parva excluded\" and other tithi lists",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3627,8 +3626,8 @@
   },
   {
    "id": "P7-C07",
-   "origin": "conflicts_pass7.json",
-   "title_verbatim": "Simanta month (pass7 additions): MM 3.4 4/6/8; Vidyamadhaviya-Atri 4/6/8 solar; Hemadri-quoted Shaunaka 4/6/8, Gobhila 4/6/8, Vishnu 6/8, Brihaspati 6/8, Baijavapa 4/5/6, Soma 6, Jyotihshastra 6/8, Shankha quickening-to-delivery",
+   "origin": "conflicts_rev7.json",
+   "title_verbatim": "Simanta month (rev7 additions): MM 3.4 4/6/8; Vidyamadhaviya-Atri 4/6/8 solar; Hemadri-quoted Shaunaka 4/6/8, Gobhila 4/6/8, Vishnu 6/8, Brihaspati 6/8, Baijavapa 4/5/6, Soma 6, Jyotihshastra 6/8, Shankha quickening-to-delivery",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -3723,7 +3722,7 @@
   },
   {
    "id": "P7-C08",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Simanta repetition: Harita (once; woman-samskara) vs Vishnu-as-quoted (every pregnancy; foetus-samskara) — Hemadri gives a by-view vyavastha, no winner",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3753,8 +3752,8 @@
   },
   {
    "id": "P7-C09",
-   "origin": "conflicts_pass7.json",
-   "title_verbatim": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary: JP applies to a grown girl (praudha), even on the death of the parents (पित्रोर्मरणेपि)",
+   "origin": "conflicts_rev7.json",
+   "title_verbatim": "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary restricts JP to praudha on parent death",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -3820,7 +3819,7 @@
   },
   {
    "id": "P7-C10",
-   "origin": "conflicts_pass7.json",
+   "origin": "conflicts_rev7.json",
    "title_verbatim": "Simanta weekdays: MM 3.4 Sun/Thu/Tue (commentary extension) and MC/NP (same) vs Raman and Narada-in-JN exclusions (existing conflict; MM joins the MC side)",
    "note_verbatim": "Readings kept verbatim in their records; no winner, union or intersection imposed.",
    "status": "UNRESOLVED",
@@ -3917,7 +3916,7 @@
    ],
    "scope": "CROSS_SOURCE",
    "sources": [
-    "Jyotirnibandha quoting Narada (work not specified in quotation)::single::root",
+    "Jyotirnibandha::single::root",
     "Muhurta Chintamani::single::root",
     "Muhurta Martanda (Narayana)::single::commentary",
     "Muhurtha (B.V.Raman)::single::root",
@@ -3925,108 +3924,6 @@
     "Narada Samhita (Jyotisha)::single::root",
     "Shighrabodha (with Hindi commentary)::single::root",
     "Viramitrodaya, Samskara Prakasha (Mitra Mishra)::single::root"
-   ]
-  },
-  {
-   "id": "P7D-C01",
-   "origin": "conflicts_pass7d.json",
-   "title_verbatim": "Simanta and Guru/Shukra combustion: Raman ignores combustion; Piyushadhara limits the no-fault rule",
-   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "options": [
-    {
-     "id": "SIMANTONNAYANA-008",
-     "label": "Raman, Muhurtha, 1948 first-edition witness, VII p.58",
-     "member_record_ids": [
-      "SIMANTONNAYANA-008"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "SIMANTONNAYANA-012",
-     "label": "MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288",
-     "member_record_ids": [
-      "SIMANTONNAYANA-012"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "CROSS_SOURCE",
-   "sources": [
-    "Muhurta Chintamani::single::root",
-    "Muhurtha (B.V.Raman)::single::root"
-   ]
-  },
-  {
-   "id": "P7D-C02",
-   "origin": "conflicts_pass7d.json",
-   "title_verbatim": "Annaprashana and the year: VVS \"संवत्सरे वा\" (gloss \"वर्ष पर्यन्त\") vs Narada-in-Nirnayasindhu \"संवत्सरे वा संपूर्णे\" and Shankha \"संवत्सरेऽन्नप्राशनम्\"",
-   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "options": [
-    {
-     "id": "ANNAPRASHANA-017",
-     "label": "VrddhaVasisthaSamhita27.1; VrddhaVasisthaSamhita, ChanderMauliRaina Sanskrit/Hindi witness, vol2; imprint/year U; printed27/PDF41",
-     "member_record_ids": [
-      "ANNAPRASHANA-017"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "ANNAPRASHANA-007-P3C01",
-     "label": "Nirnayasindhu III purvardha, Annaprashana",
-     "member_record_ids": [
-      "ANNAPRASHANA-007-P3C01"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "ANNAPRASHANA-007-P3C03",
-     "label": "Nirnayasindhu III purvardha, Annaprashana",
-     "member_record_ids": [
-      "ANNAPRASHANA-007-P3C03"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "CROSS_SOURCE",
-   "sources": [
-    "Nirnayasindhu::single::root",
-    "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha)::single::root"
-   ]
-  },
-  {
-   "id": "P7D-C03",
-   "origin": "conflicts_pass7d.json",
-   "title_verbatim": "Jatakarma during another impurity: Dharmasindhu Marathi translation says birth impurity (\"सपिंडाचें सोयर\"); the 1907 Sanskrit says \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
-   "note_verbatim": "Readings kept verbatim; no winner, union or intersection imposed.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "READING_VARIANT",
-   "record_alternatives": "JATAKARMA-004-P3C03",
-   "options": [
-    {
-     "id": "READING_MARATHI_TRANSLATION",
-     "label": "Dharmasindhu Marathi translation: birth impurity (\"सपिंडाचें सोयर\")",
-     "member_record_ids": [
-      "JATAKARMA-004-P3C03"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "READING_SANSKRIT_1907",
-     "label": "Dharmasindhu 1907 Sanskrit: \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
-     "member_record_ids": [
-      "JATAKARMA-004-P3C03"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "IN_SOURCE",
-   "sources": [
-    "Dharmasindhu::single::root"
    ]
   },
   {
@@ -4090,7 +3987,7 @@
   },
   {
    "id": "P4C-DEFVAR-GARBHADHANA-002-P3C02",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GARBHADHANA-002-P3C02",
+   "origin": "REV4C definitions registry: conflicting classical definitions of a class term used by GARBHADHANA-002-P3C02",
    "title_verbatim": "Avoid sixth, parva and rikta tithis.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -4131,144 +4028,8 @@
    ]
   },
   {
-   "id": "P4C-DEFVAR-GRAIN_STORAGE-002-P3C03",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRAIN_STORAGE-002-P3C03",
-   "title_verbatim": "Fixed lagna.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "DEFINITION_VARIANT",
-   "record_alternatives": "GRAIN_STORAGE-002-P3C03",
-   "definition_terms": [
-    "sthira_sign"
-   ],
-   "options": [
-    {
-     "id": "sthira_sign=JN+VM",
-     "label": "definition reading sthira_sign=JN+VM",
-     "member_record_ids": [
-      "GRAIN_STORAGE-002-P3C03"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
-     "member_record_ids": [
-      "GRAIN_STORAGE-002-P3C03"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "DEFINITION_VARIANT",
-   "sources": [
-    "Nirnayasindhu::single::root"
-   ]
-  },
-  {
-   "id": "P4C-DEFVAR-GRIHA_PRAVESH_NEW-022",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRIHA_PRAVESH_NEW-022",
-   "title_verbatim": "Movable lagna AND movable navamsha adverse; not an unconditional movable-sign ban.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "DEFINITION_VARIANT",
-   "record_alternatives": "GRIHA_PRAVESH_NEW-022",
-   "definition_terms": [
-    "chara_sign"
-   ],
-   "options": [
-    {
-     "id": "chara_sign=JN+PD+VM",
-     "label": "definition reading chara_sign=JN+PD+VM",
-     "member_record_ids": [
-      "GRIHA_PRAVESH_NEW-022"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "chara_sign=SPLIT",
-     "label": "definition reading chara_sign=SPLIT",
-     "member_record_ids": [
-      "GRIHA_PRAVESH_NEW-022"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "DEFINITION_VARIANT",
-   "sources": [
-    "Muhurta Ganapati::1910_claimed_typed::root"
-   ]
-  },
-  {
-   "id": "P4C-DEFVAR-GRIHA_PRAVESH_NEW-077",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by GRIHA_PRAVESH_NEW-077",
-   "title_verbatim": "Fixed lagna.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "DEFINITION_VARIANT",
-   "record_alternatives": "GRIHA_PRAVESH_NEW-077",
-   "definition_terms": [
-    "sthira_sign"
-   ],
-   "options": [
-    {
-     "id": "sthira_sign=JN+VM",
-     "label": "definition reading sthira_sign=JN+VM",
-     "member_record_ids": [
-      "GRIHA_PRAVESH_NEW-077"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
-     "member_record_ids": [
-      "GRIHA_PRAVESH_NEW-077"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "DEFINITION_VARIANT",
-   "sources": [
-    "Shighrabodha (with Hindi commentary)::single::root"
-   ]
-  },
-  {
-   "id": "P4C-DEFVAR-HARVEST-001-P3C02",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by HARVEST-001-P3C02",
-   "title_verbatim": "Fixed lagna for harvesting.",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "DEFINITION_VARIANT",
-   "record_alternatives": "HARVEST-001-P3C02",
-   "definition_terms": [
-    "sthira_sign"
-   ],
-   "options": [
-    {
-     "id": "sthira_sign=JN+VM",
-     "label": "definition reading sthira_sign=JN+VM",
-     "member_record_ids": [
-      "HARVEST-001-P3C02"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "sthira_sign=SPLIT",
-     "label": "definition reading sthira_sign=SPLIT",
-     "member_record_ids": [
-      "HARVEST-001-P3C02"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "DEFINITION_VARIANT",
-   "sources": [
-    "Muhurta Chintamani::single::root"
-   ]
-  },
-  {
    "id": "P4C-DEFVAR-MUNDAN_CHUDAKARANA-003",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-003",
+   "origin": "REV4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-003",
    "title_verbatim": "Avoid 8,12,rikta,pratipada,6,parva.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -4310,7 +4071,7 @@
   },
   {
    "id": "P4C-DEFVAR-MUNDAN_CHUDAKARANA-032",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-032",
+   "origin": "REV4C definitions registry: conflicting classical definitions of a class term used by MUNDAN_CHUDAKARANA-032",
    "title_verbatim": "No parva/rikta.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -4352,7 +4113,7 @@
   },
   {
    "id": "P4C-DEFVAR-SIMANTONNAYANA-072",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-072",
+   "origin": "REV4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-072",
    "title_verbatim": "On a non-rikta, non-parva day.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -4393,42 +4154,8 @@
    ]
   },
   {
-   "id": "P4C-DEFVAR-SIMANTONNAYANA-086",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-086",
-   "title_verbatim": "Lagna other than movable (cara).",
-   "status": "UNRESOLVED",
-   "default": "ALL_UNRESOLVED",
-   "kind": "DEFINITION_VARIANT",
-   "record_alternatives": "SIMANTONNAYANA-086",
-   "definition_terms": [
-    "chara_sign"
-   ],
-   "options": [
-    {
-     "id": "chara_sign=JN+PD+VM",
-     "label": "definition reading chara_sign=JN+PD+VM",
-     "member_record_ids": [
-      "SIMANTONNAYANA-086"
-     ],
-     "dropped_inactive_ids": []
-    },
-    {
-     "id": "chara_sign=SPLIT",
-     "label": "definition reading chara_sign=SPLIT",
-     "member_record_ids": [
-      "SIMANTONNAYANA-086"
-     ],
-     "dropped_inactive_ids": []
-    }
-   ],
-   "scope": "DEFINITION_VARIANT",
-   "sources": [
-    "Shighrabodha (with Hindi commentary)::single::root"
-   ]
-  },
-  {
    "id": "P4C-DEFVAR-SIMANTONNAYANA-124",
-   "origin": "PASS4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-124",
+   "origin": "REV4C definitions registry: conflicting classical definitions of a class term used by SIMANTONNAYANA-124",
    "title_verbatim": "Simanta on a tithi other than parvan and rikta tithis.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",
@@ -4470,7 +4197,7 @@
   },
   {
    "id": "P4C-ALT-CHHATHI-022-SCOPE",
-   "origin": "PASS4C J-7 rejected (relayed by J): the extent of पूर्वरात्रे over the two CHHATHI-021 options is grammatically open; NOT_STATED; optional within-source readings, no default",
+   "origin": "REV4C note 7 rejected (relayed by J): the extent of पूर्वरात्रे over the two CHHATHI-021 options is grammatically open; NOT_STATED; optional within-source readings, no default",
    "title_verbatim": "The puja is done in the first part of the night (pūrvarātra); the sankalpa says \"this night\". The extent of pūrvarātra is not defined here.",
    "status": "UNRESOLVED",
    "default": "ALL_UNRESOLVED",

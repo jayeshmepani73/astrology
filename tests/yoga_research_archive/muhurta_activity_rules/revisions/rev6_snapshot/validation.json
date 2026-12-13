@@ -1,0 +1,384 @@
+{
+  "activities": 59,
+  "activity_records": 1797,
+  "rev5_baseline_records": 1603,
+  "existing_ids_retained": 1603,
+  "new_evidence_records_rev6": 194,
+  "new_status_counts": {
+    "P": 110,
+    "W": 1,
+    "T": 83
+  },
+  "changed_existing_records": 0,
+  "precedence_edges_rev6": 6,
+  "source_activity_cells": 229,
+  "scan_supported_source_activity_cells": 77,
+  "full_activity_certificates": 0,
+  "validation_ok": true,
+  "validation_errors": [],
+  "architecture_files_unchanged": true,
+  "blocker_summary": {
+    "research_items": 599,
+    "implementation_items": 11,
+    "total_items": 610,
+    "previous_research_status_counts": {
+      "partial": 302,
+      "not found": 224,
+      "unstated in the sources": 68,
+      "resolved": 5
+    },
+    "new_research_status_counts": {
+      "partial": 337,
+      "not found": 189,
+      "unstated in the sources": 68,
+      "resolved": 5
+    },
+    "by_activity_research_only": {
+      "sagai_vagdana": {
+        "previous": {
+          "partial": 23,
+          "not found": 26,
+          "unstated in the sources": 2,
+          "resolved": 0
+        },
+        "new": {
+          "partial": 23,
+          "not found": 26,
+          "unstated in the sources": 2,
+          "resolved": 0
+        },
+        "not_found_to_partial": 0,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 0,
+        "still_not_found": [
+          "lagna_shuddhi",
+          "ritu",
+          "guru_shukra_asta",
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "panchaka",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "eclipses",
+          "apavada",
+          "regional",
+          "chandra_vasa",
+          "calendar_recording",
+          "disha_shool",
+          "event_relative_day",
+          "scope"
+        ]
+      },
+      "simantonnayana": {
+        "previous": {
+          "partial": 67,
+          "not found": 27,
+          "unstated in the sources": 7,
+          "resolved": 2
+        },
+        "new": {
+          "partial": 73,
+          "not found": 21,
+          "unstated in the sources": 7,
+          "resolved": 2
+        },
+        "not_found_to_partial": 6,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 6,
+        "still_not_found": [
+          "ayana",
+          "ritu",
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "panchaka",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "eclipses",
+          "chandra_vasa",
+          "age",
+          "disha_shool"
+        ]
+      },
+      "chhathi_shashthi_puja": {
+        "previous": {
+          "partial": 20,
+          "not found": 35,
+          "unstated in the sources": 9,
+          "resolved": 0
+        },
+        "new": {
+          "partial": 20,
+          "not found": 35,
+          "unstated in the sources": 9,
+          "resolved": 0
+        },
+        "not_found_to_partial": 0,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 5,
+        "still_not_found": [
+          "paksha",
+          "vara",
+          "nakshatra",
+          "tara_bala",
+          "chandra_bala",
+          "karana",
+          "lagna",
+          "lagna_shuddhi",
+          "masa",
+          "ayana",
+          "ritu",
+          "guru_shukra_asta",
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "panchaka",
+          "bhadra",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "dur_muhurta",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "eclipses",
+          "other_doshas",
+          "chandra_vasa",
+          "age",
+          "calendar_recording",
+          "disha_shool"
+        ]
+      },
+      "griha_pravesh_new": {
+        "previous": {
+          "partial": 58,
+          "not found": 21,
+          "unstated in the sources": 19,
+          "resolved": 1
+        },
+        "new": {
+          "partial": 59,
+          "not found": 20,
+          "unstated in the sources": 19,
+          "resolved": 1
+        },
+        "not_found_to_partial": 1,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 4,
+        "still_not_found": [
+          "ritu",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "regional",
+          "chandra_vasa",
+          "age",
+          "calendar_recording",
+          "deity",
+          "disha_shool"
+        ]
+      },
+      "griha_pravesh_old": {
+        "previous": {
+          "not found": 39,
+          "partial": 12,
+          "unstated in the sources": 2,
+          "resolved": 0
+        },
+        "new": {
+          "partial": 26,
+          "not found": 25,
+          "unstated in the sources": 2,
+          "resolved": 0
+        },
+        "not_found_to_partial": 14,
+        "not_found_to_partial_general_scope_only": 8,
+        "partial_with_new_rev6_evidence": 6,
+        "still_not_found": [
+          "karana",
+          "ritu",
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "panchaka",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "regional",
+          "chandra_vasa",
+          "age",
+          "calendar_recording",
+          "deity",
+          "disha_shool",
+          "event_relative_day",
+          "ritual_location"
+        ]
+      },
+      "griha_pravesh_after_travel": {
+        "previous": {
+          "not found": 40,
+          "partial": 10,
+          "resolved": 0,
+          "unstated in the sources": 0
+        },
+        "new": {
+          "partial": 24,
+          "not found": 26,
+          "resolved": 0,
+          "unstated in the sources": 0
+        },
+        "not_found_to_partial": 14,
+        "not_found_to_partial_general_scope_only": 3,
+        "partial_with_new_rev6_evidence": 7,
+        "still_not_found": [
+          "karana",
+          "ritu",
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "panchaka",
+          "bhadra",
+          "hora",
+          "choghadiya",
+          "abhijit",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "dur_muhurta",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "ganda_moola",
+          "regional",
+          "chandra_vasa",
+          "age",
+          "calendar_recording",
+          "deity",
+          "disha_shool",
+          "ritual_location"
+        ]
+      },
+      "vivah": {
+        "previous": {
+          "partial": 60,
+          "not found": 15,
+          "unstated in the sources": 21,
+          "resolved": 2
+        },
+        "new": {
+          "partial": 60,
+          "not found": 15,
+          "unstated in the sources": 21,
+          "resolved": 2
+        },
+        "not_found_to_partial": 0,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 0,
+        "still_not_found": [
+          "adhika_masa",
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "hora",
+          "choghadiya",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "chandra_vasa",
+          "calendar_recording",
+          "disha_shool",
+          "event_relative_day",
+          "ritual_direction",
+          "abhijit"
+        ]
+      },
+      "travel": {
+        "previous": {
+          "partial": 52,
+          "not found": 21,
+          "unstated in the sources": 8,
+          "resolved": 0
+        },
+        "new": {
+          "partial": 52,
+          "not found": 21,
+          "unstated in the sources": 8,
+          "resolved": 0
+        },
+        "not_found_to_partial": 0,
+        "not_found_to_partial_general_scope_only": 0,
+        "partial_with_new_rev6_evidence": 2,
+        "still_not_found": [
+          "kharmas",
+          "holashtak",
+          "pitru_paksha",
+          "chaturmas",
+          "bhadra",
+          "choghadiya",
+          "rahu_kala",
+          "yamaganda",
+          "gulika",
+          "dur_muhurta",
+          "varjyam",
+          "dwi_tri_pushkara",
+          "eclipses",
+          "chandra_vasa",
+          "age",
+          "calendar_recording",
+          "ritual_location",
+          "chandra_vasa",
+          "other_doshas",
+          "apavada",
+          "apavada"
+        ]
+      }
+    },
+    "implementation_status_counts": {
+      "partial": 11
+    }
+  },
+  "scope": "Research schema/link/quote integrity; not a production classifier."
+}

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### VASTU_SHANTI-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mridu,dhruva,kshipra,chara,Mula for vastu worship and bhutabali.
 
@@ -27,9 +27,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "वास्त्वर्चनं भूतबलिं च"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: VASTU_SHANTI-001@pass2
+- supersedes: VASTU_SHANTI-001@rev2
 
 
 ### VASTU_SHANTI-002
@@ -38,7 +38,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Benefics1/2/3/4/5/7/9/10/11; malefics3/6/11 from verse’s kendra/trikona/aya/dhana/tri expression.
 
@@ -48,7 +48,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: VASTU_SHANTI-002@pass2
+- supersedes: VASTU_SHANTI-002@rev2
 
 - split_children: ['VASTU_SHANTI-002-P3C01', 'VASTU_SHANTI-002-P3C02']
 
@@ -59,7 +59,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Matsya quoted: vastu-shamana before renovation,garden,house-entry,new-prasada,building transformation,door transformation. Separate ritual prerequisite, not new-day filter.
 
@@ -75,11 +75,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "वास्तूपशमनंकुर्यात्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: VASTU_SHANTI-003@pass2
+- supersedes: VASTU_SHANTI-003@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000521_body.txt), Grihapravesha, Matsya quoted
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000521_body.txt), Grihapravesha, Matsya quoted
 
 
 ### VASTU_SHANTI-004
@@ -88,7 +88,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] House/site sprinkled three times clockwise in this house-establishment rite; not a lunar election.
 
@@ -100,15 +100,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya”
 
-- Context quote (pass7c) [VQ] “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya brāhmaṇān bhojayed”
+- Context quote (rev7c) [VQ] “triḥ pradakṣiṇamantarato 'gāraṃ niveśanaṃ vā pariṣicya brāhmaṇān bhojayed”
 
 - source_activity_pair_support: related_rite_context_not_activity_named
 
 - source_activity_pair_support_basis: the sprinkling closes the house-building and entry rite of ĀpGS 17; vāstu-śānti as such is not named
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 17.13 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 17.13 (GRETIL typed e-text)
 
 
 ### VASTU_SHANTI-002-P3C01
@@ -117,7 +117,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics in1/2/3/4/5/7/9/10/11.
 
@@ -133,7 +133,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "वास्त्वर्चनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VASTU_SHANTI-002
 
@@ -141,9 +141,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: the lagna half of the verse may also govern the entry of 13.4
+- rev7c_note: the lagna half of the verse may also govern the entry of 13.4
 
 
 ### VASTU_SHANTI-002-P3C02
@@ -152,7 +152,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics in3/6/11.
 
@@ -168,7 +168,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "वास्त्वर्चनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: VASTU_SHANTI-002
 
@@ -176,9 +176,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 13.3 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: the lagna half of the verse may also govern the entry of 13.4
+- rev7c_note: the lagna half of the verse may also govern the entry of 13.4
 
 
 ### VASTU_SHANTI-005
@@ -187,7 +187,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Vastu worship: Shravana trio, Mrigashira/Mula/Anuradha/Revati, Hasta trio, Punarvasu/three Uttaras/Pushya/Rohini/Ashvini.
 
@@ -212,7 +212,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Bali offering precedes Vastu worship in this prescription.
 
@@ -237,7 +237,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] After punyaha proclamation perform Vastu homa in installation sequence; not a universal house-entry rule.
 
@@ -260,7 +260,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Jaiminiya: wishing increase of the house, perform grhashanti month by month, season by season or yearly, in the bright fortnight under a puṇya nakshatra.
 

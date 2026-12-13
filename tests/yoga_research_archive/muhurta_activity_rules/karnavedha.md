@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### KARNAVEDHA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] 6th/7th/8th month or odd year; day 12/16 alternative. Avoid Chaitra/Pausha/avama, Hari-sleep, birth month, even year.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: KARNAVEDHA-001@pass2
+- supersedes: KARNAVEDHA-001@rev2
 
 - split_children: ['KARNAVEDHA-001-P3C01', 'KARNAVEDHA-001-P3C02', 'KARNAVEDHA-001-P3C03', 'KARNAVEDHA-001-P3C04', 'KARNAVEDHA-001-P3C05', 'KARNAVEDHA-001-P3C06']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Wed/Thu/Fri/Mon.
 
@@ -48,11 +48,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: KARNAVEDHA-002@pass2
+- supersedes: KARNAVEDHA-002@rev2
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003
@@ -61,7 +61,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shravana,Dhanishtha,Punarvasu,mridu,laghu; birth star excluded.
 
@@ -71,7 +71,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: KARNAVEDHA-003@pass2
+- supersedes: KARNAVEDHA-003@rev2
 
 - split_children: ['KARNAVEDHA-003-P3C01', 'KARNAVEDHA-003-P3C02']
 
@@ -82,7 +82,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good.
 
@@ -92,7 +92,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: KARNAVEDHA-004@pass1
+- supersedes: KARNAVEDHA-004@rev1
 
 - split_children: ['KARNAVEDHA-004-C01', 'KARNAVEDHA-004-C02', 'KARNAVEDHA-004-C03', 'KARNAVEDHA-004-C04']
 
@@ -103,7 +103,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] GRETIL base at 99.6: Pushya,Mrigashira,Chitra,Shravana,Revati; variant parallel at Kern 98.17 has similar text. Do not duplicate as independent authorities.
 
@@ -119,9 +119,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "vedhyau ca karṇāv"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: KARNAVEDHA-005@pass2
+- supersedes: KARNAVEDHA-005@rev2
 
 
 ### KARNAVEDHA-006
@@ -130,7 +130,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman ear boring allows forenoon or afternoon, never night.
 
@@ -146,9 +146,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "Ear Boring ( Karnavedha )"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
 
 
 ### KARNAVEDHA-004-C01
@@ -157,7 +157,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC karnavedha eighthclear.
 
@@ -173,13 +173,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C02
@@ -188,7 +188,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC karnavedha beneficskendra/trikona/3/11.
 
@@ -204,13 +204,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C03
@@ -219,7 +219,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC karnavedha malefics3/6/11.
 
@@ -235,13 +235,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-004-C04
@@ -250,7 +250,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC karnavedha Jupiterlagnaespeciallygood.
 
@@ -266,13 +266,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.24 names the activity ("कर्णवेधः प्रशस्तः"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-004
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent KARNAVEDHA-004; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.25 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C01
@@ -281,7 +281,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sixth/seventh/eighth month or odd year; day 12/16 are alternatives.
 
@@ -297,7 +297,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -305,7 +305,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C02
@@ -314,7 +314,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Chaitra/Pausha.
 
@@ -330,7 +330,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -338,7 +338,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C03
@@ -347,7 +347,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid avama.
 
@@ -363,7 +363,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -371,7 +371,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C04
@@ -380,7 +380,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Hari-sleep interval; endpoints not invented here.
 
@@ -396,7 +396,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -404,7 +404,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C05
@@ -413,7 +413,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid birth month.
 
@@ -429,7 +429,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -437,7 +437,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-001-P3C06
@@ -446,7 +446,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid even year.
 
@@ -462,7 +462,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-001
 
@@ -470,7 +470,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003-P3C01
@@ -479,7 +479,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shravana/Dhanishtha/Punarvasu/mridu/laghu.
 
@@ -495,7 +495,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-003
 
@@ -503,7 +503,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-003-P3C02
@@ -512,7 +512,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Exclude birth star.
 
@@ -528,7 +528,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "कर्णवेधः प्रशस्तः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: KARNAVEDHA-003
 
@@ -536,7 +536,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.24 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KARNAVEDHA-007
@@ -545,7 +545,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Revati/Ashvini, Pushya, Punarvasu/Anuradha, Shravana/Dhanishtha, Chitra/Mrigashira/Hasta.
 
@@ -570,7 +570,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Twelfth or sixteenth day from birth.
 
@@ -595,7 +595,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Alternative sixth/seventh/eighth age month.
 
@@ -620,7 +620,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude even year, birth month, Pausha and Chaitra.
 
@@ -645,7 +645,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude Hari-sleep interval; endpoints require separate calendar convention.
 
@@ -670,7 +670,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude birth star.
 

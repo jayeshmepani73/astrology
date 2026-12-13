@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### IDOL_PRATISHTHA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Uttarayana; Jupiter/Moon/Venus visible; Shukla; mridu/kshipra/chara/dhruva or deity’s own star/tithi/time.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “जलाशयारामसुरप्रतिष्ठा सौम्यायने जीवशशाङ्कशुक्रे दृश्ये”
 
-- supersedes: IDOL_PRATISHTHA-001@pass2
+- supersedes: IDOL_PRATISHTHA-001@rev2
 
 - split_children: ['IDOL_PRATISHTHA-001-P3C01', 'IDOL_PRATISHTHA-001-P3C02', 'IDOL_PRATISHTHA-001-P3C03', 'IDOL_PRATISHTHA-001-P3C04']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Exclude rikta and Tue; malefics/Moon3/11,benefics not2/12/8.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: IDOL_PRATISHTHA-002@pass2
+- supersedes: IDOL_PRATISHTHA-002@rev2
 
 - split_children: ['IDOL_PRATISHTHA-002-P3C01', 'IDOL_PRATISHTHA-002-P3C02', 'IDOL_PRATISHTHA-002-P3C03', 'IDOL_PRATISHTHA-002-P3C04']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Sun idol Leo,Vishnu Aquarius/Virgo/Gemini,Shiva Gemini,Devi dual,minor deities movable,all fixed; planet-installation Pushya,other entities Revati,Jina Shravana. The text compact mapping needs commentary check for punctuation/scope.
 
@@ -71,11 +71,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "शिवो … देव्यः" (lagna by deity installed); the act is named in 2.61 "सुरप्रतिष्ठा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: IDOL_PRATISHTHA-003@pass2
+- supersedes: IDOL_PRATISHTHA-003@rev2
 
-- pass7c_quote_locator: MC 2.63 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.63 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-004
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Matsya allows Chaitra,Phalguna,Jyeshtha,Vaishakha,Magha; Narada excludes Chaitra. Hemadri restricts Magha approval to non-Vishnu installation, citing Vishnudharma. Preserve quotation context.
 
@@ -96,7 +96,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “नारदस्तुचैत्रंनिषेधति”
 
-- supersedes: IDOL_PRATISHTHA-004@pass2
+- supersedes: IDOL_PRATISHTHA-004@rev2
 
 - split_children: ['IDOL_PRATISHTHA-004-P3C01', 'IDOL_PRATISHTHA-004-P3C02', 'IDOL_PRATISHTHA-004-P3C03']
 
@@ -107,7 +107,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Vaikhanasa via Madhaviya permits also dakshinayana for Matrka,Bhairava,Varaha,Narasimha,Trivikrama,Mahishasuramardini. These are deity-scoped exceptions to generic uttarayana.
 
@@ -119,17 +119,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “मातृभैरववाराहनरसिंहत्रिविक्रमाः”
 
-- Context quote (pass7c) [VQ] “मातृभैरववाराहनरसिंहत्रिविक्रमाः माहिषासुरहत्र्त्रीचस्थाप्यावैदक्षिणायने”
+- Context quote (rev7c) [VQ] “मातृभैरववाराहनरसिंहत्रिविक्रमाः माहिषासुरहत्र्त्रीचस्थाप्यावैदक्षिणायने”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: quoted verse names the activity: "स्थाप्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: IDOL_PRATISHTHA-005@pass2
+- supersedes: IDOL_PRATISHTHA-005@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Vaikhanasa via Madhaviya
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Vaikhanasa via Madhaviya
 
 
 ### IDOL_PRATISHTHA-006
@@ -138,7 +138,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Matsya:1,2,3,5,6,7,8,10,11,12,13,full Moon favourable with specified fruits;4 destructive except Yama/Vinayaka;9 destructive except Bhadrakali;14/amavasya adverse. Keep deity exceptions.
 
@@ -154,11 +154,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Nirnayasindhu section heading names the activity: "अथमूर्तिप्रतिष्ठा"; the quoted verse does not repeat it; the tithi verses describe the प्रतिष्ठा with feminine predicates
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: IDOL_PRATISHTHA-006@pass2
+- supersedes: IDOL_PRATISHTHA-006@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Matsya
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130727004730_body.txt), Murtipratishtha, Matsya
 
 
 ### IDOL_PRATISHTHA-001-P3C01
@@ -167,7 +167,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Uttarayana.
 
@@ -183,7 +183,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -198,7 +198,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jupiter/Moon/Venus visible in the source prescription; lunar visibility not reduced to Guru/Shukra combustion.
 
@@ -214,7 +214,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -229,7 +229,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shukla fortnight.
 
@@ -245,7 +245,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -260,7 +260,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mridu/kshipra/chara/dhruva, or deity’s own star/tithi/time as an explicit alternative; deity-time branch remains scoped.
 
@@ -276,7 +276,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "सुरप्रतिष्ठा"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-001
 
@@ -291,7 +291,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Exclude rikta.
 
@@ -307,7 +307,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: IDOL_PRATISHTHA-002
 
@@ -315,7 +315,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C02
@@ -324,7 +324,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Exclude Tuesday.
 
@@ -340,7 +340,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: IDOL_PRATISHTHA-002
 
@@ -348,7 +348,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C03
@@ -357,7 +357,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics/Moon in houses 3/11.
 
@@ -373,7 +373,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: IDOL_PRATISHTHA-002
 
@@ -381,7 +381,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-002-P3C04
@@ -390,7 +390,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics not in 2/12/8; preserve source reading, not normalized to a common alternative.
 
@@ -406,7 +406,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 2.61 names deity installation in a list ("जलाशयारामसुरप्रतिष्ठा": reservoirs, gardens, deities); 2.62 continues it
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: IDOL_PRATISHTHA-002
 
@@ -414,7 +414,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.62 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### IDOL_PRATISHTHA-004-P3C01
@@ -423,7 +423,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Matsya quoted: Chaitra/Phalguna/Jyeshtha/Vaishakha/Magha.
 
@@ -439,7 +439,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-004
 
@@ -454,7 +454,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Narada quoted: exclude Chaitra.
 
@@ -470,7 +470,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-004
 
@@ -485,7 +485,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Hemadri, citing Vishnudharma, restricts Magha approval to non-Vishnu installation.
 
@@ -501,7 +501,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Murtipratishtha"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: IDOL_PRATISHTHA-004
 
@@ -516,7 +516,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shravana supports devata-sthapana.
 
@@ -530,7 +530,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -541,7 +541,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttarayana for deity installation and water/garden dedication.
 
@@ -566,7 +566,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude Chaitra in main prescription.
 
@@ -591,7 +591,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Some call Chaitra middling, not universally excluded.
 
@@ -616,7 +616,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla prescribed.
 
@@ -641,7 +641,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Dakshinayana allowed for Varaha/Matrs/Bhairava/Vamana/Mahishasura-hantri/Narasimha; Vamana differs from the mediated Trivikrama name and is not silently equated.
 
@@ -666,7 +666,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Specific mappings: Sun image Leo; Shiva Gemini; Vishnu Virgo; Brahma Aquarius. Deity-dependent lookup is ONE guarded predicate. Verse also permits fixed signs generally; these mappings are not exclusive whitelists.
 
@@ -691,7 +691,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chaitra/Phalguna/Jyeshtha/Madhava(Vaishakha, Interp.)/Magha good for all deities; no silently imported non-Vishnu Magha restriction.
 
@@ -714,7 +714,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla fortnight.
 
@@ -737,7 +737,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] After dakshinayana has passed; own reading uttarayana.
 
@@ -760,7 +760,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fifth/second/third/seventh/tenth/full Moon/thirteenth in this chapter; retain typed दशणी as a textual irregularity, interpreted tenth.
 
@@ -783,7 +783,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Lagna and star aspected by Mercury/Jupiter/Venus praised.
 
@@ -806,7 +806,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mandapa north or east of prasada.
 
@@ -829,7 +829,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Adhivasana alternatives one/three/five/seven nights.
 
@@ -852,7 +852,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Linga installation for liberation can be at all times; bhoga branch uses devadina, whose precise calendar meaning is not decoded here.
 
@@ -875,7 +875,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Five-month span beginning Magha, excluding Chaitra within that span.
 
@@ -898,7 +898,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Jupiter and Venus risen.
 
@@ -921,7 +921,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla, or Krishna through fifth by own reading of printed phrase; alternative and reading uncertainty retained.
 
@@ -944,7 +944,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude4/9/6/14 in this witness, including sixth despite Matsya permission elsewhere.
 
@@ -967,7 +967,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Aquarius/Leo/Scorpio/Libra/Virgo/Taurus/Sagittarius in95.5.
 
@@ -990,7 +990,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Benefics in kendras.
 
@@ -1013,7 +1013,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Malefics in3/11/4 as printed; do not repair fourth to sixth.
 
@@ -1036,7 +1036,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Lakshmi installation uses eight kalashas on bhadrapitha.
 
@@ -1059,7 +1059,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Lakshmi eye-opening uses Hiranyavarnam harinim mantra.
 
@@ -1082,7 +1082,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] The icon-consecration sequence starts with material collection, then icon making; one precedence relation.
 
@@ -1105,7 +1105,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mandapa construction follows icon making in the enumerated sequence.
 
@@ -1128,7 +1128,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Material acquisition for icon: good lagna; no numeric sign whitelist supplied here.
 
@@ -1151,7 +1151,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] During making, guru faces north.
 
@@ -1174,7 +1174,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Image mula-mantra japa108 at making stage.
 
@@ -1197,7 +1197,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eye-opening in a two-eyed nakshatra; exact enumeration requires another source, not guessed.
 
@@ -1220,7 +1220,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Image faces east on the prepared sthandila.
 
@@ -1243,7 +1243,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eye opening: right eye first, left second.
 
@@ -1266,7 +1266,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] For exterior accessory images, water-immersion/gem-deposit/circumambulation/bed-preparation may be omitted as specified; do not cancel main-icon prerequisites.
 
@@ -1289,7 +1289,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Punarvasu supports pratishtha.
 
@@ -1312,7 +1312,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Deity installation in Uttarayana.
 
@@ -1324,7 +1324,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1337,7 +1337,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Jupiter and Venus visible.
 
@@ -1349,7 +1349,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1362,7 +1362,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Excludes Chaitra and names a Magha-starting five-month span. Literal formulation retained without guessing whether excluded Chaitra is inside or outside the count.
 
@@ -1374,7 +1374,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1387,7 +1387,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla praised; Krishna up to fifth also praised.
 
@@ -1399,7 +1399,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1412,7 +1412,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Own deity’s tithi is favourable; additionally2/3/5 in30.3,10–13 and especially full Moon in30.4. One deity-guarded tithi-table; no universal rejection of the unspecified tithis inferred.
 
@@ -1424,7 +1424,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf195.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf195.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1437,7 +1437,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Three Uttaras, Mrigashira, Revati, Hasta, Pushya in30.4; Ashvini, Rohini, Swati, Shravana, Anuradha, Dhanishtha in30.5.
 
@@ -1449,7 +1449,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1462,7 +1462,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] All weekdays except Tuesday in this installation prescription, conditional on the stated solar strength.
 
@@ -1474,7 +1474,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1487,7 +1487,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Sun strong, as expressly qualified in the weekday/star passage.
 
@@ -1499,7 +1499,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1512,7 +1512,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chandra strength required.
 
@@ -1524,7 +1524,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1537,7 +1537,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Tara strength required.
 
@@ -1549,7 +1549,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1562,7 +1562,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Favourable lagna/rashi with benefic aspect, rather than a supplied exhaustive sign list.
 
@@ -1574,7 +1574,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1587,7 +1587,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eighth clear.
 
@@ -1599,7 +1599,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf197.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf197.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1612,7 +1612,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / reviewed_unresolved
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Verse30.8 discusses lunar strength despite a weak/adversely aspected sign. Exact cancellation domain and compound reading UNVERIFIED; no executable cancellation rule asserted.
 
@@ -1624,7 +1624,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf196.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf196.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1637,7 +1637,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Sun/Moon/Rahu/Saturn in lagna or kendras adverse; other planets praised there. One house-occupancy predicate with planet alternatives.
 
@@ -1649,7 +1649,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf197.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf197.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1662,7 +1662,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Installation of all deities in uttarayana with Jupiter/Venus visible, in months from Magha except Chaitra (five months).
 

@@ -2,7 +2,7 @@
 
 Historical ritual timing only. No biological/medical claim that rituals change fetal sex is endorsed.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### PUMSAVANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Third pregnancy month; previous simanta factors imported by explicit cross-reference.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “पूर्वोदितैः पुंसवनं विधेयं मासे तृतीये”
 
-- supersedes: PUMSAVANA-001@pass2
+- supersedes: PUMSAVANA-001@rev2
 
 - split_children: ['PUMSAVANA-001-P3C01', 'PUMSAVANA-001-P3C02']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Explicit previous-rule cross-reference to MC 5.8, not a modern universal list.
 
@@ -50,13 +50,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "पुंसवनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: PUMSAVANA-002@pass2
+- supersedes: PUMSAVANA-002@rev2
 
-- pass7c_quote_locator: MC 5.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: "पूर्वोदितैः" refers back to the 5.8 simanta factors
+- rev7c_note: "पूर्वोदितैः" refers back to the 5.8 simanta factors
 
 
 ### PUMSAVANA-003
@@ -65,7 +65,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Marathi Dharmasindhu witness: when pregnancy evident, second/fourth/sixth/eighth months, or along with simanta; every pregnancy.
 
@@ -75,7 +75,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
-- supersedes: PUMSAVANA-003@pass2
+- supersedes: PUMSAVANA-003@rev2
 
 - split_children: ['PUMSAVANA-003-P3C01', 'PUMSAVANA-003-P3C02']
 
@@ -86,7 +86,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shukla fifth through Krishna fifth, excluding 4/9/14 and full moon.
 
@@ -96,7 +96,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
-- supersedes: PUMSAVANA-004@pass2
+- supersedes: PUMSAVANA-004@rev2
 
 - split_children: ['PUMSAVANA-004-P3C01', 'PUMSAVANA-004-P3C02']
 
@@ -107,7 +107,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Sun/Tue/Thu; some books also Mon/Wed/Fri.
 
@@ -117,7 +117,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
-- supersedes: PUMSAVANA-005@pass2
+- supersedes: PUMSAVANA-005@rev2
 
 - split_children: ['PUMSAVANA-005-P3C01', 'PUMSAVANA-005-P3C02']
 
@@ -128,7 +128,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Pushya, Shravana, Hasta, Punarvasu, Mrigashira, Abhijit, Mula, Anuradha, Ashvini; priority Pushya, then Shravana, then Hasta.
 
@@ -138,7 +138,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z80512015706/view
 
-- supersedes: PUMSAVANA-006@pass2
+- supersedes: PUMSAVANA-006@rev2
 
 - split_children: ['PUMSAVANA-006-P3C01', 'PUMSAVANA-006-P3C02']
 
@@ -149,7 +149,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] All except Gemini, Cancer, Virgo.
 
@@ -165,11 +165,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: PUMSAVANA-007@pass2
+- supersedes: PUMSAVANA-007@rev2
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-008
@@ -178,7 +178,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Eighth empty; benefics kendra/trikona; Moon lagna or twelfth and Venus aspecting lagna favoured.
 
@@ -188,7 +188,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: PUMSAVANA-008@pass1
+- supersedes: PUMSAVANA-008@rev1
 
 - split_children: ['PUMSAVANA-008-C01', 'PUMSAVANA-008-C02', 'PUMSAVANA-008-C03', 'PUMSAVANA-008-C04']
 
@@ -199,7 +199,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Jatukarnya in Prayogaparijata: second/third or with simanta; Brhaspati: third except grsti (previously delivered woman), for whom4/6/8; Yama first/second. Preserve distinctions rather than choose one month.
 
@@ -211,7 +211,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “द्वितीयेवातृतीयेवामासिपुंसवनंभवेत्‍”
 
-- supersedes: PUMSAVANA-009@pass2
+- supersedes: PUMSAVANA-009@rev2
 
 - split_children: ['PUMSAVANA-009-P3C01', 'PUMSAVANA-009-P3C02', 'PUMSAVANA-009-P3C03', 'PUMSAVANA-009-P3C04']
 
@@ -222,7 +222,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Jyotirnibandha quoting Vasishtha: Sunday/Tuesday/Thursday beneficial, Monday/Wednesday/Friday/Saturday adverse. Not an independently verified Vasishtha-samhita verse.
 
@@ -234,17 +234,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “स्त्रीपुत्रलाभोरविभौमजीवैः”
 
-- Context quote (pass7c) [VQ] “मृत्युश्चसौरेस्तनहानिरिंदोर्मृतप्रजापुंसवनेबुधस्य काकीववंध्याभवतीहशुक्रेस्त्रीपुत्रलाभोरविभौमजीवैः”
+- Context quote (rev7c) [VQ] “मृत्युश्चसौरेस्तनहानिरिंदोर्मृतप्रजापुंसवनेबुधस्य काकीववंध्याभवतीहशुक्रेस्त्रीपुत्रलाभोरविभौमजीवैः”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: quoted verse names the activity: "पुंसवने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: PUMSAVANA-010@pass2
+- supersedes: PUMSAVANA-010@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051105_body.txt), Pumsavana, Vasishtha via Jyotirnibandha
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130624051105_body.txt), Pumsavana, Vasishtha via Jyotirnibandha
 
 
 ### PUMSAVANA-011
@@ -253,7 +253,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Third pregnancy month when pregnancy signs evident.
 
@@ -269,9 +269,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "Pumsavanam"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-012
@@ -280,7 +280,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Reject4/6/8/9/12/14/full/new Moon for pumsavana in Raman.
 
@@ -296,9 +296,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-013
@@ -307,7 +307,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Mon/Wed/Thu/Fri favourable for pumsavana in Raman; differs from MC/NS Sun/Tue/Thu.
 
@@ -323,9 +323,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
 
 ### PUMSAVANA-008-C01
@@ -334,7 +334,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Pumsavana: eighth house empty.
 
@@ -350,15 +350,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.56 (sources/raman.pdf pdf 61, page image)
 
-- pass7c_note: sentence continues on p.57: "should be vacant."
+- rev7c_note: sentence continues on p.57: "should be vacant."
 
 
 ### PUMSAVANA-008-C02
@@ -367,7 +367,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Pumsavana: benefics in kendra or trikona.
 
@@ -383,13 +383,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-008-C03
@@ -398,7 +398,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Pumsavana: Moon in lagna or12 favourable.
 
@@ -414,13 +414,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-008-C04
@@ -429,7 +429,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Pumsavana: Venus aspect on lagna favourable.
 
@@ -445,13 +445,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman paragraph on Pumsavanam (printed pp.56–57) names the rite (p.57 continues the paragraph)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-008
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent PUMSAVANA-008; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.57 (sources/raman.pdf pdf 62, page image)
 
 
 ### PUMSAVANA-014
@@ -460,7 +460,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Conditional procedure if the Upanisadic rite is not studied: third pregnancy month. Preserve the conditional context, not a universal third-month override.
 
@@ -472,15 +472,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “tṛtīye.garbha.māse”
 
-- Context quote (pass7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
+- Context quote (rev7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "upaniṣadi.garbha.lambhanam.puṃsavanam (1.13.1); puṃsavanam.puṃsavanam (1.13.3)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
 
 
 ### PUMSAVANA-015
@@ -489,7 +489,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] The same conditional procedure selects Tishya/Pushya.
 
@@ -501,15 +501,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “tiṣyeṇa”
 
-- Context quote (pass7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
+- Context quote (rev7c) [VQ] “yady.na.adhīyāt.tṛtīye.garbha.māse.tiṣyeṇa.upoṣitāyāḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "upaniṣadi.garbha.lambhanam.puṃsavanam (1.13.1); puṃsavanam.puṃsavanam (1.13.3)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.13.2 (GRETIL typed e-text)
 
 
 ### PUMSAVANA-016
@@ -518,7 +518,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] When pregnancy is manifest, Tishya/Pushya star; manifest pregnancy is a prerequisite, no numerical month in root.
 
@@ -534,7 +534,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "puṃsuvanaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### PUMSAVANA-017
@@ -543,7 +543,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Pumsavana when pregnancy is evident OR in the third month; root athava is retained as an alternative, not an AND.
 
@@ -555,15 +555,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “तृतीयेऽथवा”
 
-- Context quote (pass7c) [TRANSCRIBED] “कुर्यात्पुंसवनं प्रसिद्धविषये गर्भे तृतीयेऽथवा। मासि”
+- Context quote (rev7c) [TRANSCRIBED] “कुर्यात्पुंसवनं प्रसिद्धविषये गर्भे तृतीयेऽथवा। मासि”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
 
 ### PUMSAVANA-018
@@ -572,7 +572,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Pushya OR Shravana Moon for pumsavana.
 
@@ -588,11 +588,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
-- pass7c_note: वैष्णव = Shravana
+- rev7c_note: वैष्णव = Shravana
 
 
 ### PUMSAVANA-019
@@ -601,7 +601,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Exclude Cancer/Gemini/Virgo.
 
@@ -617,11 +617,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
-- pass7c_note: printed ligature "नृयुगम" read as नृयुग्मम् (Gemini); अबला = Virgo
+- rev7c_note: printed ligature "नृयुगम" read as नृयुग्मम् (Gemini); अबला = Virgo
 
 
 ### PUMSAVANA-020
@@ -630,7 +630,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Exclude rikta tithis.
 
@@ -646,9 +646,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
 
 ### PUMSAVANA-021
@@ -657,7 +657,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Eighth house pure in pumsavana.
 
@@ -673,9 +673,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
 
 ### PUMSAVANA-022
@@ -684,7 +684,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Mon/Wed/Thu/Fri in this witness, contrasting MC Sun/Tue/Thu.
 
@@ -700,11 +700,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS chapter/section heading names the activity ("अथ पुंसवन सीमन्ताध्यायः" / "पुंसवन संस्कार विधान") and verse 25.1 itself names it ("कुर्यात्पुंसवनं")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/pass2/vasishtha2.pdf pdf 33, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 25.1, printed p.19 (sources/rev2/vasishtha2.pdf pdf 33, page image)
 
-- pass7c_note: Venus, Moon, Mercury, Jupiter = Fri/Mon/Wed/Thu, as in the record
+- rev7c_note: Venus, Moon, Mercury, Jupiter = Fri/Mon/Wed/Thu, as in the record
 
 
 ### PUMSAVANA-001-P3C01
@@ -713,7 +713,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Pumsavana in the third pregnancy month in this witness.
 
@@ -729,7 +729,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-001
 
@@ -744,7 +744,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Other simanta factors are imported by explicit cross-reference, not by assumed identity of rites.
 
@@ -760,7 +760,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनं"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-001
 
@@ -775,7 +775,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Marathi Dharmasindhu: when pregnancy is evident, second/fourth/sixth/eighth months or together with simanta are alternatives.
 
@@ -791,7 +791,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-003
 
@@ -799,7 +799,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-003-P3C02
@@ -808,7 +808,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] This source prescribes pumsavana in every pregnancy.
 
@@ -824,7 +824,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "पुंसवन"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-003
 
@@ -832,7 +832,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-004-P3C01
@@ -841,7 +841,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Pumsavana permitted interval: Shukla fifth through Krishna fifth.
 
@@ -857,7 +857,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-004
 
@@ -865,7 +865,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-004-P3C02
@@ -874,7 +874,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Within that interval exclude 4/9/14 and full Moon.
 
@@ -890,7 +890,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-004
 
@@ -898,7 +898,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-005-P3C01
@@ -907,7 +907,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Main weekday prescription Sun/Tue/Thu.
 
@@ -923,7 +923,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-005
 
@@ -931,7 +931,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-005-P3C02
@@ -940,7 +940,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Other books additionally permit Mon/Wed/Fri; a separately attributed alternative, not consensus.
 
@@ -956,7 +956,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-005
 
@@ -964,7 +964,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-006-P3C01
@@ -973,7 +973,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Whitelist Pushya, Shravana, Hasta, Punarvasu, Mrigashira, Abhijit, Mula, Anuradha, Ashvini.
 
@@ -989,7 +989,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-006
 
@@ -997,7 +997,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-006-P3C02
@@ -1006,7 +1006,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Priority order among preferred stars: Pushya, then Shravana, then Hasta.
 
@@ -1022,7 +1022,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS pumsavana"; the text names the rite ("पुंसवनाबरोबरच", "पुंसवनसंस्कार")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: PUMSAVANA-006
 
@@ -1030,7 +1030,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80512015706_body.txt), Pumsavana
 
 
 ### PUMSAVANA-009-P3C01
@@ -1039,7 +1039,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jatukarnya in Prayogaparijata: second/third pregnancy month, or with simanta.
 
@@ -1055,7 +1055,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-009
 
@@ -1070,7 +1070,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Brhaspati: third month, except previously delivered woman (grsti).
 
@@ -1086,7 +1086,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-009
 
@@ -1101,7 +1101,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] For grsti, Brhaspati instead permits fourth/sixth/eighth month.
 
@@ -1117,7 +1117,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-009
 
@@ -1132,7 +1132,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Yama: first/second month.
 
@@ -1148,7 +1148,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "पुंसवनंभवेत्"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: PUMSAVANA-009
 
@@ -1163,7 +1163,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Second or third pregnancy month.
 
@@ -1190,7 +1190,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Punarvasu/Pushya/Mula/Shravana/Mrigashira/Hasta in the pumsavana-adi prescription.
 
@@ -1217,7 +1217,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Thu/Tue/Sun in this verse; verse17 gives a second list, kept separately.
 
@@ -1244,7 +1244,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fri/Mon/Wed/Thu in verse17; not collapsed with verse16 as one unanimous list.
 
@@ -1271,7 +1271,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Before fetal movement (spandana), not a fixed numbered month in THIS Garuda witness.
 
@@ -1296,7 +1296,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Third OR odd pregnancy month, as in Sanskrit and Hindi of17.1; no invented fixed second-month prescription.
 
@@ -1308,7 +1308,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf130_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf130_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1323,7 +1323,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Dharmasindhu Pumsavana explicitly ranks Pushya first, Shravana if absent, Hasta if that too absent. Simantakala imports auspicious stars; whether the whole ranking is obligatorily inherited is unstated.
 
@@ -1346,7 +1346,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Sankhayana: pumsavana in the 3rd month, under Pushya or Shravana.
 
@@ -1369,7 +1369,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Bharadvaja: pumsavana in the 3rd month or from the 4th, under Tishya, Hasta, Anuradha, the Uttaras or Proshthapadas.
 
@@ -1392,7 +1392,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vaikhanasa: pumsavana in the 4th month from garbhadhana, shukla paksha, pure day, forenoon. Differs from AsvGS/SGS 3rd month.
 

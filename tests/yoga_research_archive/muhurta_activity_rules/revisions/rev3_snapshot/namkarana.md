@@ -1,0 +1,408 @@
+# Namakarana
+
+
+
+Revision rev3. Stable earlier IDs retained. P=typed witness; T=visually checked scan; W=secondary/unverified witness. These are evidence records, NOT production election decisions. Missing factors are not permission.
+
+## Evidence records
+
+### NAMKARANA-001
+- Factor: `masa`; evidence: `P`; class: `nibandha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_unresolved`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] Main time: Brahmana 12th or 11th day (some 10th); Kshatriya/Vaishya 13th/16th; Shudra 22nd day or month. Secondary times month/100 days/year stated. These are historical source categories, not recommended discrimination.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- supersedes: NAMKARANA-001@rev2
+- atomicity_review_note: Historical category-specific main/secondary time table not normalized; preserving source table avoids guessing boundaries.
+
+### NAMKARANA-002
+- Factor: `apavada`; evidence: `P`; class: `nibandha`
+- Record type: `source_bundle`; atomicity: `split_parent_not_executable`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] At main prescribed time auspicious tithi/nakshatra/chandrabala need not be checked; after it, check. Yet vaidhriti/vyatipata/sankranti/eclipse/amavasya/bhadra prohibited even at main time. Adhika and Guru/Shukra asta no defect. Afternoon/night prohibited.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- supersedes: NAMKARANA-002@rev2
+- split_children: ['NAMKARANA-002-P3C01', 'NAMKARANA-002-P3C02', 'NAMKARANA-002-P3C03', 'NAMKARANA-002-P3C04', 'NAMKARANA-002-P3C05', 'NAMKARANA-002-P3C06', 'NAMKARANA-002-P3C07', 'NAMKARANA-002-P3C08', 'NAMKARANA-002-P3C09', 'NAMKARANA-002-P3C10']
+
+### NAMKARANA-003
+- Factor: `vara`; evidence: `P`; class: `nibandha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] Mon/Wed/Thu/Fri for postponed performance.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- supersedes: NAMKARANA-003@rev2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
+
+### NAMKARANA-004
+- Factor: `nakshatra`; evidence: `P`; class: `nibandha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] Ashvini, three Uttaras, Rohini, Mrigashira, Punarvasu, Pushya, Hasta, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, Revati.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- supersedes: NAMKARANA-004@rev2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
+
+### NAMKARANA-005
+- Factor: `lagna`; evidence: `P`; class: `nibandha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] Taurus/Leo/Scorpio recommended.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- supersedes: NAMKARANA-005@rev2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
+
+### NAMKARANA-006
+- Factor: `masa`; evidence: `T`; class: `jyotisha`
+- Record type: `evidence_assertion`; atomicity: `reviewed_single_predicate_or_scoped_table`
+- Revision/status: `rev3` / `changed_rev3`
+- [Interp.] 10th,12th,16th day; otherwise auspicious day.
+- Citation: Raman, Muhurtha, 1948 first-edition witness, VIII pp.58–59
+- Edition: B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified
+  https://archive.org/details/in.ernet.dli.2015.128092
+- supersedes: NAMKARANA-006@rev2
+- atomicity_review_note: One factor predicate or alternative-value table after manual review. Lists remain one predicate; qualifications remain in source scope.
+
+### NAMKARANA-007
+- Factor: `tithi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Raman naming rejects4/6/8/9/12/14/full/new Moon.
+- Citation: Raman Muhurtha first-edition1948, printed58/PDF63
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/in.ernet.dli.2015.128092
+
+### NAMKARANA-008
+- Factor: `lagna_shuddhi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Raman naming requires eighth house unoccupied.
+- Citation: Raman Muhurtha first-edition1948, printed58/PDF63
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://archive.org/details/in.ernet.dli.2015.128092
+
+### NAMKARANA-009
+- Factor: `procedure`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] A name is assigned in the birth-rite sequence; do not confuse this with a universally mandated public naming date.
+- Citation: Asvalayana Grhyasutra1.15.4; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “nāma.ca.asmai.dadyur”
+
+### NAMKARANA-010
+- Factor: `procedure`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Male name may have two OR four syllables; alternatives not cumulative.
+- Citation: Asvalayana Grhyasutra1.15.4–5; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+- [VQ] “catur.akṣaram.vā.”
+
+### NAMKARANA-011
+- Factor: `procedure`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Birth-star name is declared at birth.
+- Citation: Apastamba Grhyasutra15.2; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Edition: GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
+- [VQ] “nakṣatranāma ca nirdiśati”
+
+### NAMKARANA-012
+- Factor: `procedure`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Birth-star name is secret.
+- Citation: Apastamba Grhyasutra15.3; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Edition: GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
+- [VQ] “tadrahasyaṃ bhavati”
+
+### NAMKARANA-013
+- Factor: `event_relative_day`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Public naming on tenth day after mother rises and bathes; retain procedure condition.
+- Citation: Apastamba Grhyasutra15.8; GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+- Edition: GRETIL Sanskrit input from SanskritNet; not proofread; print edition unidentified; root separated from Haradatta/Sudarshana commentaries
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm
+- [VQ] “daśamyāmutthitāyāṃ snātāyāṃ”
+
+### NAMKARANA-014
+- Factor: `event_relative_day`; evidence: `P`; class: `smriti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Naming tenth OR twelfth day; auspicious tithi/muhurta/star alternatives in second half not normalized as universal hard AND.
+- Citation: Manusmrti2.30; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+- Edition: GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+  https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm
+- [VQ] “nāmadheyaṃ daśamyāṃ tu dvādaśyāṃ”
+
+### NAMKARANA-015
+- Factor: `procedure`; evidence: `P`; class: `shruti`
+- Record type: `atomic_condition`; atomicity: `single_editorial_condition`
+- Revision/status: `rev2` / `new`
+- [Interp.] Secret birth-rite name Veda; distinct from later public name and not a conflicting10/12-day public ceremony rule.
+- Citation: BrhadaranyakaUpanisad6.4.26; Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+- Edition: Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+  https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/brup___u.htm
+- [VQ] “tad asyaitad guhyam eva nāma bhavati”
+
+### NAMKARANA-002-P3C01
+- Factor: `apavada`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] At the main prescribed time, ordinary auspicious tithi/nakshatra/chandrabala need not be checked.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C02
+- Factor: `apavada`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] After the main prescribed time, ordinary auspicious-time checks apply.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C03
+- Factor: `yoga`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Even at the main time, Vaidhriti and Vyatipata remain prohibited in this witness.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C04
+- Factor: `other_doshas`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Even at the main time, sankranti remains prohibited.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C05
+- Factor: `eclipses`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Even at the main time, eclipse remains prohibited.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C06
+- Factor: `tithi`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Even at the main time, amavasya remains prohibited.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C07
+- Factor: `bhadra`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Even at the main time, bhadra remains prohibited.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C08
+- Factor: `adhika_masa`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Adhika month does not constitute a defect for naming in this source.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C09
+- Factor: `guru_shukra_asta`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Jupiter/Venus setting does not constitute a naming defect in this source.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-002-P3C10
+- Factor: `hora`; evidence: `P`; class: `nibandha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_inherited_context`
+- Revision/status: `rev3` / `new_split_child_rev3`
+- [Interp.] Afternoon and night prohibited; time-of-day, not planetary hora.
+- Citation: Dharmasindhu, Namakarana
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+  https://www.transliteral.org/pages/z80517015359/view
+- [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
+- split_from: NAMKARANA-002
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of NAMKARANA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-016
+- Factor: `event_relative_day`; evidence: `P`; class: `purana`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Eleventh day.
+- Citation: Garuda Purana 93.12
+- Edition: Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U
+  https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
+- [VQ] “अहन्येकादशे नाम”
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-017
+- Factor: `event_relative_day`; evidence: `P`; class: `purana`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Father names child on tenth day; preserved against Garuda eleventh-day prescription.
+- Citation: Vishnu Purana 3.10.8
+- Edition: Sanskrit Wikisource typed witness; underlying printed edition U
+  https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०
+- [VQ] “पितैव दशमेहनि”
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-018
+- Factor: `event_relative_day`; evidence: `P`; class: `custom`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Gujarati encyclopedia gives twelfth day OR customary appropriate time.
+- Citation: Gujarati Vishwakosh, Samskara Namakarana subentry
+- Edition: January 2007 entry by Natvarlal J.Shukla and Dashrathlal Gaurishankar Vediya; typed Gujarati
+  https://gujarativishwakosh.org/સંસ્કાર/
+- [VQ] “બારમા દિવસે”
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-019
+- Factor: `event_relative_day`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Naming at end of sutaka, according to family convention; exact numbered day not supplied by root20.1.
+- Citation: Narada Samhita (Jyotisha) 20.1
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-020
+- Factor: `guru_shukra_asta`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] For delayed naming after country/time interruption: Jupiter and Venus not set. Scope is postponed performance.
+- Citation: Narada Samhita (Jyotisha) 20.2
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-021
+- Factor: `ayana`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] For that delayed naming: uttarayana.
+- Citation: Narada Samhita (Jyotisha) 20.2
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-022
+- Factor: `nakshatra`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Chara/sthira/mridu/kshipra.
+- Citation: Narada Samhita (Jyotisha) 20.3
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-023
+- Factor: `chandra_bala`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Chandra strength required for delayed naming.
+- Citation: Narada Samhita (Jyotisha) 20.3
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- [TRANSCRIBED] “चंद्रताराबलोपेते”
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-024
+- Factor: `tara_bala`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Tara strength required for delayed naming.
+- Citation: Narada Samhita (Jyotisha) 20.3
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- [TRANSCRIBED] “चंद्रताराबलोपेते”
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+### NAMKARANA-025
+- Factor: `lagna_shuddhi`; evidence: `T`; class: `jyotisha`
+- Record type: `atomic_condition_evidence`; atomicity: `single_condition_with_context`
+- Revision/status: `rev3` / `new_evidence_rev3`
+- [Interp.] Eighth clear.
+- Citation: Narada Samhita (Jyotisha) 20.4
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+  https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+- execution_status: research_only_scope_compilation_required
+
+## Remaining factor gaps
+No indexed activity-specific assertion: paksha, karana, ritu, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, ritual_direction, ritual_location, sequence, time_of_day, scope.
+A factor marked present still may lack all values, exceptions, regional school, edition verification or source agreement. Shared windows are separately indexed; no default precedence inferred.

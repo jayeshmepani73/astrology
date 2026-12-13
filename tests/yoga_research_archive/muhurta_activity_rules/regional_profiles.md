@@ -1,6 +1,6 @@
-# Regional Profiles — pass4 rendering
+# Regional Profiles — rev4 rendering
 
-No new automatic regional default or window precedence inferred. Read application_scope_pass4.json and precedence_pass4.json; earlier profiles remain partial.
+No new automatic regional default or window precedence inferred. Read application_scope_rev4.json and precedence_rev4.json; earlier profiles remain partial.
 
 ## REGION-001
 
@@ -13,12 +13,12 @@ No new automatic regional default or window precedence inferred. Read applicatio
   "source_class": "custom",
   "text_type": "modern_calendar_option_note",
   "quote_kind": "Interp.",
-  "change_status": "changed_pass3",
-  "revision": "pass3",
+  "change_status": "changed_rev3",
+  "revision": "rev3",
   "note": "Drik FAQ names North states; no universal North ceremonial blackout profile.",
   "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
   "activity_variant_refs": [],
-  "supersedes": "REGION-001@pass2",
+  "supersedes": "REGION-001@rev2",
   "completeness": "PARTIAL_NOT_A_COMPLETE_REGIONAL_MUHURTA_PROFILE",
   "unknown_is_permission": false,
   "auto_select_on_geography": false,
@@ -28,7 +28,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
       "value": "purnimanta_option",
       "source_class": "custom",
       "text_type": "modern_calendar_option_note",
-      "citation": "Drik Panchang FAQ8, re-opened pass3",
+      "citation": "Drik Panchang FAQ8, re-opened rev3",
       "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
       "quote_kind": "Interp.",
       "qualification": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
@@ -86,8 +86,8 @@ No new automatic regional default or window precedence inferred. Read applicatio
   "source_class": "custom",
   "text_type": "modern_calendar_option_note",
   "quote_kind": "Interp.",
-  "change_status": "changed_pass3",
-  "revision": "pass3",
+  "change_status": "changed_rev3",
+  "revision": "rev3",
   "note": "Drik names Andhra/Karnataka etc; Tamil solar/custom profile not inferred.",
   "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
   "activity_variant_refs": [
@@ -95,7 +95,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
     "VIVAH-010-P3C04",
     "VIVAH-010-P3C05"
   ],
-  "supersedes": "REGION-002@pass2",
+  "supersedes": "REGION-002@rev2",
   "completeness": "PARTIAL_NOT_A_COMPLETE_REGIONAL_MUHURTA_PROFILE",
   "unknown_is_permission": false,
   "auto_select_on_geography": false,
@@ -105,7 +105,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
       "value": "amanta_option_in_selected_states",
       "source_class": "custom",
       "text_type": "modern_calendar_option_note",
-      "citation": "Drik Panchang FAQ8, re-opened pass3",
+      "citation": "Drik Panchang FAQ8, re-opened rev3",
       "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
       "quote_kind": "Interp.",
       "qualification": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
@@ -188,8 +188,8 @@ No new automatic regional default or window precedence inferred. Read applicatio
   "source_class": "custom",
   "text_type": "modern_calendar_option_note",
   "quote_kind": "Interp.",
-  "change_status": "changed_pass3",
-  "revision": "pass3",
+  "change_status": "changed_rev3",
+  "revision": "rev3",
   "note": "Gujarat option is not every ancient Gurjara/Saurashtra rule.",
   "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
   "activity_variant_refs": [
@@ -200,7 +200,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
     "SIMANTONNAYANA-033",
     "VIDYARAMBHA-010"
   ],
-  "supersedes": "REGION-003@pass2",
+  "supersedes": "REGION-003@rev2",
   "completeness": "PARTIAL_NOT_A_COMPLETE_REGIONAL_MUHURTA_PROFILE",
   "unknown_is_permission": false,
   "auto_select_on_geography": false,
@@ -210,7 +210,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
       "value": "amanta_option",
       "source_class": "custom",
       "text_type": "modern_calendar_option_note",
-      "citation": "Drik Panchang FAQ8, re-opened pass3",
+      "citation": "Drik Panchang FAQ8, re-opened rev3",
       "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
       "quote_kind": "Interp.",
       "qualification": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
@@ -346,14 +346,14 @@ No new automatic regional default or window precedence inferred. Read applicatio
   "source_class": "custom",
   "text_type": "modern_calendar_option_note",
   "quote_kind": "Interp.",
-  "change_status": "changed_pass3",
-  "revision": "pass3",
+  "change_status": "changed_rev3",
+  "revision": "rev3",
   "note": "Maharashtra option; no claim Maharashtra is Purnimanta.",
   "limitation": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",
   "activity_variant_refs": [
     "SIMANTONNAYANA-034"
   ],
-  "supersedes": "REGION-004@pass2",
+  "supersedes": "REGION-004@rev2",
   "completeness": "PARTIAL_NOT_A_COMPLETE_REGIONAL_MUHURTA_PROFILE",
   "unknown_is_permission": false,
   "auto_select_on_geography": false,
@@ -363,7 +363,7 @@ No new automatic regional default or window precedence inferred. Read applicatio
       "value": "amanta_option",
       "source_class": "custom",
       "text_type": "modern_calendar_option_note",
-      "citation": "Drik Panchang FAQ8, re-opened pass3",
+      "citation": "Drik Panchang FAQ8, re-opened rev3",
       "url": "https://www.drikpanchang.com/faq/faq-ans8.html",
       "quote_kind": "Interp.",
       "qualification": "FAQ explicitly disclaims authenticity of the state grouping; documented website options only, not universal ethnographic proof.",

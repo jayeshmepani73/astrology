@@ -1,0 +1,71 @@
+# pumsavana
+PUMSAVANA-002 X cross-reference only (MC 5.8 list formalized under its own record)
+PUMSAVANA-007 X modern profile (Raman)
+PUMSAVANA-010a A v=Sun,Tue,Thu
+PUMSAVANA-010b F v=Mon,Wed,Fri,Sat
+PUMSAVANA-011 X modern profile (Raman)
+PUMSAVANA-012 X modern profile (Raman)
+PUMSAVANA-013 X modern profile (Raman)
+PUMSAVANA-014 R pm=3
+PUMSAVANA-015 A n=Pushya
+PUMSAVANA-016 A n=Pushya
+PUMSAVANA-017 R pm=3
+PUMSAVANA-018 A n=Pushya,Shravana
+PUMSAVANA-022 A v=Mon,Wed,Thu,Fri
+PUMSAVANA-001-P3C01 R pm=3
+PUMSAVANA-003-P3C01 R pm=2,4,6,8
+PUMSAVANA-004-P3C01 A ts=5,6,7,8,9,10,11,12,13,14,15|tk=1,2,3,4,5
+PUMSAVANA-004-P3C02 F t=4,9,14|pur
+PUMSAVANA-005-P3C01 A v=Sun,Tue,Thu
+PUMSAVANA-005-P3C02 A v=Mon,Wed,Fri
+PUMSAVANA-006-P3C01 A n=Pushya,Shravana,Hasta,Punarvasu,Mrigashira,Mula,Anuradha,Ashvini  # Abhijit omitted: span not stated
+PUMSAVANA-006-P3C02 X priority order (used only for ranking text)
+PUMSAVANA-009-P3C01 R pm=2,3
+PUMSAVANA-009-P3C02 R pm=3
+PUMSAVANA-009-P3C03 R pm=4,6,8
+PUMSAVANA-009-P3C04 R pm=1,2
+PUMSAVANA-023 R pm=2,3
+PUMSAVANA-024 A n=Punarvasu,Pushya,Mula,Shravana,Mrigashira,Hasta
+PUMSAVANA-025 A v=Thu,Tue,Sun
+PUMSAVANA-026 A v=Fri,Mon,Wed,Thu
+PUMSAVANA-027 X before quickening: personal condition without month number
+PUMSAVANA-028 R pm=1,3,5,7,9
+PUMSAVANA-030a R pm=3
+PUMSAVANA-030b A n=Pushya,Shravana
+PUMSAVANA-031a R pm=3,4,5,6,7,8,9,10
+PUMSAVANA-031b A n=Pushya,Hasta,Anuradha,@uttara3,PurvaBhadrapada,UttaraBhadrapada
+PUMSAVANA-032a R pm=4
+PUMSAVANA-032b A p=S
+PUMSAVANA-032c A forenoon
+# garbhadhana
+GARBHADHANA-007 X ritual instruction
+GARBHADHANA-001-P3C02 A n=Chitra,Punarvasu,Pushya,Ashvini  # middling
+GARBHADHANA-002-P3C01 F k=Vishti  # bhadra read as Vishti (MC usage); flagged
+GARBHADHANA-002-P3C03 X sandhya span not stated
+GARBHADHANA-002-P3C04 X menstrual-night count is personal and not an input
+GARBHADHANA-004-P3C01 X eclipse days not modelled
+GARBHADHANA-004-P3C03 F yfrac=Parigha:1/2
+GARBHADHANA-004-P3C05 F day
+GARBHADHANA-004-P3C07 X birth star is personal (needs natal nakshatra)
+GARBHADHANA-005-P3C03 X aspect not defined in corpus
+GARBHADHANA-005-P3C05 X menstrual-night count is personal and not an input
+GARBHADHANA-008 F n=Bharani,Mula,Revati,Magha  # birth-star part needs natal nakshatra
+GARBHADHANA-010 F yfrac=Parigha:1/2  # which half not stated; first half per MC 5.4 parallel
+GARBHADHANA-012 F day
+GARBHADHANA-013 X menstrual-day count is personal and not an input
+GARBHADHANA-014 F k=Vishti
+GARBHADHANA-017 X menstrual-night count is personal and not an input
+GARBHADHANA-019 A n=Chitra,Punarvasu,Pushya,Ashvini
+GARBHADHANA-020 X exemption note (asta not computed)
+GARBHADHANA-021 E adhika  # exemption: adhika (malamasa) is no defect for garbhadhana
+GARBHADHANA-022 X rtu period is personal
+GARBHADHANA-023 F n=Revati,Mula,Ashlesha,Magha
+# jatakarma
+JATAKARMA-001 R bday=11,12
+JATAKARMA-002-P3C01 F parva|t=4,9,14
+JATAKARMA-002-P3C02 A n=@mridu,@dhruva,@kshipra
+JATAKARMA-009 R bel=0  # at birth: the birth civil date itself (no counting origin needed)
+JATAKARMA-010 R bday=11,12
+JATAKARMA-011 A n=Revati,Ashvini,Pushya,Punarvasu,Anuradha,Shravana,Dhanishtha,Shatabhisha,Hasta,Chitra,Swati,Rohini,Mrigashira,@uttara3  # trio = star and next two
+JATAKARMA-012 R bel=0
+JATAKARMA-014 X alternative: birth time or end of sutaka (sutaka length not stated here)

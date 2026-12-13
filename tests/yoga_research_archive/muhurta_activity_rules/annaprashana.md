@@ -2,7 +2,7 @@
 
 Historical ritual timing. Infant feeding and safe food choices follow paediatric guidance; source ritual recipes are not recommendations.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### ANNAPRASHANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Boys even months beginning sixth; girls odd months beginning fifth.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे”
 
-- supersedes: ANNAPRASHANA-001@pass2
+- supersedes: ANNAPRASHANA-001@rev2
 
 - split_children: ['ANNAPRASHANA-001-P3C01', 'ANNAPRASHANA-001-P3C02']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Exclude rikta,nanda,8,amavasya,dvadashi.
 
@@ -44,7 +44,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ANNAPRASHANA-002@pass1
+- supersedes: ANNAPRASHANA-002@rev1
 
 - split_children: ['ANNAPRASHANA-002-C01', 'ANNAPRASHANA-002-C02', 'ANNAPRASHANA-002-C03']
 
@@ -55,7 +55,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Exclude Sat/Tue/Sun.
 
@@ -71,11 +71,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: ANNAPRASHANA-003@pass2
+- supersedes: ANNAPRASHANA-003@rev2
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Dhruva,mridu,laghu,chara. Some reject Anuradha/Shatabhisha/Swati/birth-star; this is explicitly some authors, not consensus.
 
@@ -94,7 +94,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ANNAPRASHANA-004@pass2
+- supersedes: ANNAPRASHANA-004@rev2
 
 - split_children: ['ANNAPRASHANA-004-P3C01', 'ANNAPRASHANA-004-P3C02']
 
@@ -105,7 +105,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Avoid birth-lagna’s eighth (including amsha), Pisces/Aries/Scorpio.
 
@@ -115,7 +115,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ANNAPRASHANA-005@pass2
+- supersedes: ANNAPRASHANA-005@rev2
 
 - split_children: ['ANNAPRASHANA-005-P3C01', 'ANNAPRASHANA-005-P3C02']
 
@@ -126,7 +126,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Tenth empty; benefics kendra/trikona/third, malefics 3/6/11; Moon not 1/6/8.
 
@@ -136,7 +136,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: ANNAPRASHANA-006@pass2
+- supersedes: ANNAPRASHANA-006@rev2
 
 - split_children: ['ANNAPRASHANA-006-P3C01', 'ANNAPRASHANA-006-P3C02', 'ANNAPRASHANA-006-P3C03', 'ANNAPRASHANA-006-P3C04']
 
@@ -147,7 +147,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Narada in Parijata: solar sixth, or eighth/ninth/tenth/twelfth or completed year. Laugakshi permits after teeth; Shankha half-year/year. Jyotirnibandha: boys sixth/eighth, girls fifth/seventh.
 
@@ -157,7 +157,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z130710001733/view
 
-- supersedes: ANNAPRASHANA-007@pass2
+- supersedes: ANNAPRASHANA-007@rev2
 
 - split_children: ['ANNAPRASHANA-007-P3C01', 'ANNAPRASHANA-007-P3C02', 'ANNAPRASHANA-007-P3C03', 'ANNAPRASHANA-007-P3C04']
 
@@ -168,7 +168,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Vasishtha quoted: birth-star favourable for annaprashana, upanayana, coronation; unfavourable marriage/simanta/travel. Direct conflict with MC some-authors restriction.
 
@@ -180,7 +180,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “बालान्नभुक्तौव्रतबंधनेचराजाभिषेकेखलुजन्मधिष्ण्यं शुभं”
 
-- supersedes: ANNAPRASHANA-008@pass2
+- supersedes: ANNAPRASHANA-008@rev2
 
 - split_children: ['ANNAPRASHANA-008-P3C01', 'ANNAPRASHANA-008-P3C02']
 
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Month is most important; combustion ignored.
 
@@ -207,11 +207,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: continues the "First Feeding on Rice ( Annaprasana )" section begun on p.59 ("this function")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: ANNAPRASHANA-009@pass2
+- supersedes: ANNAPRASHANA-009@rev2
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.60 (sources/raman.pdf pdf 65, page image)
 
 
 ### ANNAPRASHANA-010
@@ -220,7 +220,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman first food months6/8/9/12.
 
@@ -236,9 +236,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "First Feeding on Rice ( Annaprasana )"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
 
 
 ### ANNAPRASHANA-011
@@ -247,7 +247,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman first food requires tenth house unoccupied.
 
@@ -263,9 +263,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "First Feeding on Rice ( Annaprasana )" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.59 (sources/raman.pdf pdf 64, page image)
 
 
 ### ANNAPRASHANA-002-C01
@@ -274,7 +274,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC annaprashana rejectsrikta4/9/14.
 
@@ -290,13 +290,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-002-C02
@@ -305,7 +305,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC annaprashana rejectsnanda; exactscopeconflictswithMarathipratipadaglossa andrequirescommentary.
 
@@ -321,13 +321,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-002-C03
@@ -336,7 +336,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] MC annaprashana rejects8/amavasya/dvadashi.
 
@@ -352,13 +352,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent ANNAPRASHANA-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-012
@@ -367,7 +367,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Sixth month.
 
@@ -383,7 +383,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### ANNAPRASHANA-013
@@ -392,7 +392,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Same ritual procedure for a girl; sutra does not establish an odd-month rule.
 
@@ -404,15 +404,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “āvṛtā.eva.kumāryai.”
 
-- Context quote (pass7c) [VQ] “āvṛtā.eva.kumāryai./ (AsvGS_1.16-6)”
+- Context quote (rev7c) [VQ] “āvṛtā.eva.kumāryai./ (AsvGS_1.16-6)”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "ṣaṣṭhe.māsy.anna.prāśanam (1.16.1)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.16.6 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.16.6 (GRETIL typed e-text)
 
 
 ### ANNAPRASHANA-014
@@ -421,7 +421,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Sixth month counted from birth.
 
@@ -433,15 +433,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “janmano 'dhi ṣaṣṭhe māsi”
 
-- Context quote (pass7c) [VQ] “janmano 'dhi ṣaṣṭhe māsi brāhmaṇān bhojayitvā'śiṣo vācayitvā dadhi madhu ghṛtamodanamiti saṃsṛjyottarairmantraiḥ kumāraṃ prāśayet”
+- Context quote (rev7c) [VQ] “janmano 'dhi ṣaṣṭhe māsi brāhmaṇān bhojayitvā'śiṣo vācayitvā dadhi madhu ghṛtamodanamiti saṃsṛjyottarairmantraiḥ kumāraṃ prāśayet”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names the first feeding of the child ("… odanam … kumāraṃ prāśayet"); the compound annaprāśana is not used
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 16.1 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 16.1 (GRETIL typed e-text)
 
 
 ### ANNAPRASHANA-015
@@ -450,7 +450,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Sixth month.
 
@@ -466,7 +466,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### ANNAPRASHANA-016
@@ -475,7 +475,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Sixth month; family auspicious custom is explicitly acknowledged in same verse.
 
@@ -491,7 +491,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "anna.prāśanam"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### ANNAPRASHANA-017
@@ -500,7 +500,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] Boys: even months from the sixth ("षष्ठमासात्"), "संवत्सरे वा" — or in the year; Raina's Hindi gloss on the same page: even months after six months, up to a year ("वर्ष पर्यन्त"). The text does not say "after" a year. Keep timing alternatives rather than automatic intersection with all named-month lists.
 
@@ -512,23 +512,23 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “युग्मेषु मासेषु च षष्ठमासात्संवत्सरे वा नियतं शिशूनाम्।”
 
-- Gloss quote (pass7d) [TRANSCRIBED] “छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का”
+- Gloss quote (rev7d) [TRANSCRIBED] “छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: VVS section heading names the activity ("अन्नप्राशन का समय") and verse 27.1 names it ("नवान्नसंप्राशनम्")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/pass2/vasishtha2.pdf pdf 41, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/rev2/vasishtha2.pdf pdf 41, page image)
 
-- pass7c_quote_conflict: RULE: the record reads the second alternative as "after a year"; the verse has "संवत्सरे वा" ("or in the year") and Raina's Hindi gloss on the same page reads "वर्ष पर्यन्त" ("up to a year"). Neither says "after" a year. Rule not changed.
+- rev7c_quote_conflict: RULE: the record reads the second alternative as "after a year"; the verse has "संवत्सरे वा" ("or in the year") and Raina's Hindi gloss on the same page reads "वर्ष पर्यन्त" ("up to a year"). Neither says "after" a year. Rule not changed.
 
-- pass7c_quote_conflict_status: corrected_in_pass7d
+- rev7c_quote_conflict_status: corrected_in_rev7d
 
-- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+- rev7d_source_local_copy: sources/rev7c/transcriptions_rev7c.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, pass7d_gloss_quote, pass7d_gloss_quote_kind, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, rev7d_gloss_quote, rev7d_gloss_quote_kind, revision
 
 
 ### ANNAPRASHANA-018
@@ -537,7 +537,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Odd months prescribed for girls.
 
@@ -553,11 +553,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: VVS section heading names the activity ("अन्नप्राशन का समय") and verse 27.1 names it ("नवान्नसंप्राशनम्")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/pass2/vasishtha2.pdf pdf 41, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.1, printed p.27 (sources/rev2/vasishtha2.pdf pdf 41, page image)
 
-- pass7c_note: the preceding word ("अयुग्ममासेषु", odd months) is printed in an unclear ligature and not quoted; the Hindi gloss on the page reads "कन्याओं का विषम मासों में"
+- rev7c_note: the preceding word ("अयुग्ममासेषु", odd months) is printed in an unclear ligature and not quoted; the Hindi gloss on the page reads "कन्याओं का विषम मासों में"
 
 
 ### ANNAPRASHANA-019
@@ -566,7 +566,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
@@ -578,15 +578,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “शुभं”
 
-- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+- Context quote (rev7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/rev2/vasishtha2.pdf pdf 42, page image)
 
 
 ### ANNAPRASHANA-020
@@ -595,7 +595,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
@@ -611,9 +611,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### ANNAPRASHANA-001-P3C01
@@ -622,7 +622,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Boy: even pregnancy-independent age months beginning sixth.
 
@@ -634,13 +634,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे”
 
-- Context quote (pass7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+- Context quote (rev7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-001
 
@@ -648,7 +648,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-001-P3C02
@@ -657,7 +657,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Girl: odd age months beginning fifth.
 
@@ -669,13 +669,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे”
 
-- Context quote (pass7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
+- Context quote (rev7c) [VQ] “रिक्तानन्दाष्टदर्शं हरिदिवसमथो सौरिभौमार्कवारान् लग्नं जन्मर्क्षलग्नाष्टमगृहलवगं मीनमेषालिकं च हित्वा षष्ठात्समे मास्यथ हि मृगदृशां पञ्चमादोजमासे नक्षत्रैः स्यात् स्थिराख्यैः समृदुलघुचरैर्बालकाऽन्नाशनं सत् १७ केन्द्रत्रिकोणसहजेषु शुभैः खशुद्धे लग्ने त्रिलाभरिपुगैश्च वदन्ति पापैः लग्नाष्टषष्ठरहितं शशिनं प्रशस्तं मैत्राम्बुपानिलजनुर्भमसच्च केचित् १८”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-001
 
@@ -683,7 +683,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004-P3C01
@@ -692,7 +692,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Main star groups: dhruva/mridu/laghu/chara.
 
@@ -708,7 +708,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-004
 
@@ -716,7 +716,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-004-P3C02
@@ -725,7 +725,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Some authors reject Anuradha/Shatabhisha/Swati/birth star; retain as attributed restriction, not consensus.
 
@@ -741,7 +741,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-004
 
@@ -749,7 +749,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17–18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-005-P3C01
@@ -758,7 +758,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid the eighth of birth lagna, including amsha.
 
@@ -774,7 +774,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-005
 
@@ -782,7 +782,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-005-P3C02
@@ -791,7 +791,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Pisces/Aries/Scorpio.
 
@@ -807,7 +807,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "बालकाऽन्नाशनं सत्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-005
 
@@ -815,7 +815,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.17 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C01
@@ -824,7 +824,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Tenth house empty.
 
@@ -840,7 +840,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-006
 
@@ -848,7 +848,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C02
@@ -857,7 +857,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics kendra/trikona/third.
 
@@ -873,7 +873,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-006
 
@@ -881,7 +881,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C03
@@ -890,7 +890,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics 3/6/11.
 
@@ -906,7 +906,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-006
 
@@ -914,7 +914,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-006-P3C04
@@ -923,7 +923,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Moon not in 1/6/8.
 
@@ -939,7 +939,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.17 names the activity ("बालकाऽन्नाशनं सत्"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-006
 
@@ -947,7 +947,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### ANNAPRASHANA-007-P3C01
@@ -956,7 +956,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Narada in Parijata: solar sixth, eighth/ninth/tenth/twelfth month, or completed year.
 
@@ -972,7 +972,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अन्नाशनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-007
 
@@ -980,7 +980,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Parijata
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Parijata
 
 
 ### ANNAPRASHANA-007-P3C02
@@ -989,7 +989,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Laugakshi permits after teeth appear.
 
@@ -1005,7 +1005,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-007
 
@@ -1013,7 +1013,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Laugakshi via Madanaratna
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Laugakshi via Madanaratna
 
 
 ### ANNAPRASHANA-007-P3C03
@@ -1022,7 +1022,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Shankha permits half-year/year.
 
@@ -1038,7 +1038,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनम्"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-007
 
@@ -1046,7 +1046,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Shankha
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Shankha
 
 
 ### ANNAPRASHANA-007-P3C04
@@ -1055,7 +1055,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jyotirnibandha: boys sixth/eighth, girls fifth/seventh.
 
@@ -1071,7 +1071,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "अन्नप्राशनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: ANNAPRASHANA-007
 
@@ -1079,7 +1079,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Jyotirnibandha
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130710001733_body.txt), Annaprashana, Narada via Jyotirnibandha
 
 
 ### ANNAPRASHANA-008-P3C01
@@ -1088,7 +1088,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Quoted Vasishtha: birth star favourable for annaprashana/upanayana/coronation; activity scope retained.
 
@@ -1104,7 +1104,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity in a list: "बालान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: ANNAPRASHANA-008
 
@@ -1119,7 +1119,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Same quoted authority: birth star unfavourable for marriage/simanta/travel; contrasting scope evidence, not annaprashana ban.
 
@@ -1135,7 +1135,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity in a list: "बालान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: ANNAPRASHANA-008
 
@@ -1150,7 +1150,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Infant annaprashana included in exemption from Guru/Shukra asta.
 
@@ -1177,7 +1177,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Main stars Revati/Ashvini, Pushya/Punarvasu/Anuradha, Shravana trio, Hasta trio, Rohini/Mrigashira, Uttaras.
 
@@ -1204,7 +1204,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude Pisces/Aries/Scorpio rising.
 
@@ -1231,7 +1231,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Boy even months beginning sixth; one sex-scoped age predicate.
 
@@ -1258,7 +1258,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Girl odd months beginning fifth.
 
@@ -1285,7 +1285,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Some authors reject Shatabhisha/Svati/Anuradha/birth-star; retain disagreement within this witness.
 
@@ -1312,7 +1312,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Sixth month.
 
@@ -1337,7 +1337,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Boy sixth/eighth month.
 
@@ -1349,7 +1349,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1364,7 +1364,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Girl fifth/seventh month.
 
@@ -1376,7 +1376,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1391,7 +1391,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude rikta, tithi-kshaya, nanda,12/8/new Moon.
 
@@ -1403,7 +1403,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1418,7 +1418,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chara/sthira/mridu/kshipra.
 
@@ -1430,7 +1430,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1445,7 +1445,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Tenth clear.
 
@@ -1457,7 +1457,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf134_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf134_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1472,7 +1472,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Moon not12/6/8.
 
@@ -1484,7 +1484,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1499,7 +1499,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
@@ -1526,7 +1526,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kathaka: annaprashana in the 6th month or when the teeth have appeared.
 
@@ -1549,7 +1549,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vaikhanasa: annaprashana in the 6th month, shukla paksha, on a pure day.
 

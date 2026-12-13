@@ -1,0 +1,96 @@
+{
+ "kind": "criteria_audit",
+ "version": "4.0.0",
+ "criteria": [
+  {
+   "n": 1,
+   "criterion": "Forward chain deterministic top-down pass no backtracking.",
+   "status": "PASS",
+   "evidence": "validate.py evaluate_* single pass; check deterministic_forward_pass; variant combinations enumerated, never backtracked."
+  },
+  {
+   "n": 2,
+   "criterion": "Explicit IF/ELSE IF/ELSE not lookup tables.",
+   "status": "PASS",
+   "evidence": "SPEC §3 pseudocode and validate.py use IF/ELIF chains for verdicts. Data tables (records/edges/groups) are corpus data, not decision logic. Note: outcome→verdict mapping in EXPECT is test-only."
+  },
+  {
+   "n": 3,
+   "criterion": "Precompute named AND/OR/NOT booleans; no complex inline tests.",
+   "status": "PASS",
+   "evidence": "evaluate_rule/evaluate_combination name is_not_applicable, is_app_unknown, has_forbid, has_missing, has_qualified, has_positive, has_cancelled, cancel_true, cancel_unknown."
+  },
+  {
+   "n": 4,
+   "criterion": "Name thresholds/arithmetic no magic numbers.",
+   "status": "PASS",
+   "evidence": "SAFE_INT, MAX_VARIANT_COMBINATIONS, ALL_UNRESOLVED, ALL_PROFILES; thresholds live in model AST with field names; input ranges in input_fields.json."
+  },
+  {
+   "n": 5,
+   "criterion": "Number priorities in comments; justify N over N+1; match execution.",
+   "status": "PASS",
+   "evidence": "SPEC §1 P1–P9 with N-over-N+1 justification; comments in evaluate_combination follow the same order."
+  },
+  {
+   "n": 6,
+   "criterion": "Per check open/closed/half-open endpoints; flag mixed boundaries.",
+   "status": "PASS (with flags)",
+   "evidence": "Every executable model has endpoints; GE closed, GT open; mixed boundary flagged for CHHATHI_SHASHTHI_PUJA-049; unstated endpoints marked NOT_STATED_IN_TEXTS rather than defaulted."
+  },
+  {
+   "n": 7,
+   "criterion": "Separate selection/evaluation/candidate-comparison functions.",
+   "status": "PASS",
+   "evidence": "select_profiles / variant_dimensions (selection), evaluate_rule / evaluate_combination / evaluate_profile / evaluate_activity (evaluation), compare_candidates (comparison)."
+  },
+  {
+   "n": 8,
+   "criterion": "Every branch fallback named NONE/null unless EXTRACT lacks it.",
+   "status": "PASS",
+   "evidence": "Fallbacks: NOT_STATED/ALL_APPLICABLE_RULES_SILENT, NONE/NO_CANDIDATES, NONE/NO_ELIGIBLE_CANDIDATE, computed_value null by default."
+  },
+  {
+   "n": 9,
+   "criterion": "Boolean flags for optional rules.",
+   "status": "PASS",
+   "evidence": "6 optional flags in config.json; 3 retired flags documented."
+  },
+  {
+   "n": 10,
+   "criterion": "Branch by differing category/tier/jurisdiction/tradition.",
+   "status": "PASS",
+   "evidence": "Profiles split by work, edition family (Muhurta Ganapati 1885 vs 1910), layer (root/commentary); stages by scope.stage; variant groups IN_SOURCE vs CROSS_SOURCE; tiers T0–T4 recorded per record."
+  },
+  {
+   "n": 11,
+   "criterion": "Early RETURN when higher-priority terminal rule fires.",
+   "status": "PASS",
+   "evidence": "Each terminal RETURNs immediately (INVALID_* first, then profile/activity order)."
+  },
+  {
+   "n": 12,
+   "criterion": "RESULT status/valid/computed_value/reason, rejected candidates/reasons.",
+   "status": "PASS",
+   "evidence": "result() always yields status, valid, computed_value, reason, rejected_candidates; FORBIDDEN carries rejected record ids + citations; candidate comparison lists rejected candidates."
+  },
+  {
+   "n": 13,
+   "criterion": "Unique status and reason per terminal path including rejection/null.",
+   "status": "PASS",
+   "evidence": "35 (status, reason) pairs, uniqueness checked; all reached by fixtures."
+  },
+  {
+   "n": 14,
+   "criterion": "Name later overrides negating earlier qualification.",
+   "status": "PASS",
+   "evidence": "Edges in precedence.json named by id with runtime mode (CANCEL, RESTRICT, NON_CANCELLATION_ASSERTION, …); cancelled outcomes record cancelled_by."
+  },
+  {
+   "n": 15,
+   "criterion": "Test missing/malformed, zero/negative,endpoints,barely-pass/fail,empty sets.",
+   "status": "PASS",
+   "evidence": "Fixture categories: empty_set 2, endpoint 6, endpoint_barely_fail 1, endpoint_barely_rev1, malformed 15, missing 6, negative 2, zero 5"
+  }
+ ]
+}

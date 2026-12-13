@@ -25,8 +25,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SAGAI_VAGDANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SAGAI_VAGDANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SAGAI_VAGDANA-002",
@@ -52,8 +52,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SAGAI_VAGDANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SAGAI_VAGDANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-001",
@@ -79,8 +79,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-002",
@@ -106,8 +106,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-003",
@@ -135,7 +135,7 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-003@pass1",
+      "supersedes": "VIVAH-003@rev1",
       "reason": "No planet in seventh from lagna or Moon (jamitra); Mars eighth and Venus sixth disfavoured; Moon/lagna lord not sixth/eighth. Exact planet-placement prescriptions and exceptions must remain separate, not compressed to one empty-house rule."
     },
     {
@@ -162,8 +162,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-005",
@@ -189,8 +189,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-006",
@@ -216,8 +216,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-007",
@@ -243,8 +243,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-007@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-007@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-008",
@@ -270,8 +270,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-008@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-008@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-009",
@@ -297,8 +297,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-009@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-009@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-010",
@@ -329,7 +329,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "VIVAH-010@pass1",
+      "supersedes": "VIVAH-010@rev1",
       "reason": "Good Magha, Phalguna, Vaishakha, Jyeshtha; ordinary Kartika/Margashirsha. Some allow Pausha with Sun Capricorn and Chaitra with Sun Aries. Tamil Ashadha before Sun Cancer differs from Andhra/Karnataka objection."
     },
     {
@@ -363,7 +363,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "VIVAH-011@pass1",
+      "supersedes": "VIVAH-011@rev1",
       "reason": "Reject Krishna 11 through amavasya, rikta, 8,12,6; best Shukla 2,3,5,7,10,11,13."
     },
     {
@@ -397,7 +397,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "VIVAH-012@pass1",
+      "supersedes": "VIVAH-012@rev1",
       "reason": "Mon/Wed/Thu/Fri best; Sun/Sat middling; Tue rejected."
     },
     {
@@ -433,7 +433,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "VIVAH-013@pass1",
+      "supersedes": "VIVAH-013@rev1",
       "reason": "Scan confirms printed Dhruva in rejected list with Vyatipata,Mrityu,Ganda,Vajra,Shula,Vishkambha,Atiganda,Vyaghata,Parigha. This is not merely an OCR error; keep printed reading unresolved."
     },
     {
@@ -460,8 +460,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIVAH-014@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-014@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-015",
@@ -487,8 +487,8 @@
       "old_status": "W",
       "new_status": "W",
       "split_from": null,
-      "supersedes": "VIVAH-015@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIVAH-015@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIVAH-011-C01",
@@ -1265,8 +1265,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-002",
@@ -1292,8 +1292,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-003",
@@ -1319,8 +1319,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-004",
@@ -1346,8 +1346,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-005",
@@ -1373,8 +1373,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-006",
@@ -1400,8 +1400,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-007",
@@ -1434,7 +1434,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-007@pass1",
+      "supersedes": "SIMANTONNAYANA-007@rev1",
       "reason": "Fifth or seventh month, first conception; if missed, before delivery (attributed to Shankha)."
     },
     {
@@ -1466,7 +1466,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-008@pass1",
+      "supersedes": "SIMANTONNAYANA-008@rev1",
       "reason": "Month predominates, so combustion can be ignored."
     },
     {
@@ -1498,7 +1498,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-009@pass1",
+      "supersedes": "SIMANTONNAYANA-009@rev1",
       "reason": "Reject Sun/Tue/Sat; Mon/Wed/Thu/Fri good."
     },
     {
@@ -1525,8 +1525,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-010@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-010@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-011",
@@ -1552,8 +1552,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SIMANTONNAYANA-011@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SIMANTONNAYANA-011@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SIMANTONNAYANA-012",
@@ -2262,8 +2262,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-002",
@@ -2289,8 +2289,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-003",
@@ -2316,8 +2316,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-004",
@@ -2343,8 +2343,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-005",
@@ -2370,8 +2370,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-006",
@@ -2397,8 +2397,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-007",
@@ -2429,7 +2429,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PUMSAVANA-007@pass1",
+      "supersedes": "PUMSAVANA-007@rev1",
       "reason": "All except Gemini, Cancer, Virgo."
     },
     {
@@ -2463,7 +2463,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PUMSAVANA-008@pass1",
+      "supersedes": "PUMSAVANA-008@rev1",
       "reason": "Eighth empty; benefics kendra/trikona; Moon lagna or twelfth and Venus aspecting lagna favoured."
     },
     {
@@ -2490,8 +2490,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-009@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-009@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-010",
@@ -2517,8 +2517,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PUMSAVANA-010@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PUMSAVANA-010@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PUMSAVANA-011",
@@ -3127,8 +3127,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GARBHADHANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GARBHADHANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GARBHADHANA-002",
@@ -3154,8 +3154,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GARBHADHANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GARBHADHANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GARBHADHANA-003",
@@ -3181,8 +3181,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GARBHADHANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GARBHADHANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GARBHADHANA-004",
@@ -3208,8 +3208,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GARBHADHANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GARBHADHANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GARBHADHANA-005",
@@ -3235,8 +3235,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GARBHADHANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GARBHADHANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GARBHADHANA-006",
@@ -3328,8 +3328,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JATAKARMA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JATAKARMA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JATAKARMA-002",
@@ -3355,8 +3355,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JATAKARMA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JATAKARMA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JATAKARMA-003",
@@ -3382,8 +3382,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JATAKARMA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JATAKARMA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JATAKARMA-004",
@@ -3409,8 +3409,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JATAKARMA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JATAKARMA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JATAKARMA-005",
@@ -3976,8 +3976,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NAMKARANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NAMKARANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NAMKARANA-002",
@@ -4003,8 +4003,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NAMKARANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NAMKARANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NAMKARANA-003",
@@ -4030,8 +4030,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NAMKARANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NAMKARANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NAMKARANA-004",
@@ -4057,8 +4057,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NAMKARANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NAMKARANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NAMKARANA-005",
@@ -4084,8 +4084,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NAMKARANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NAMKARANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NAMKARANA-006",
@@ -4116,7 +4116,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "NAMKARANA-006@pass1",
+      "supersedes": "NAMKARANA-006@rev1",
       "reason": "10th,12th,16th day; otherwise auspicious day."
     },
     {
@@ -4446,8 +4446,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NISHKRAMANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NISHKRAMANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NISHKRAMANA-002",
@@ -4473,8 +4473,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NISHKRAMANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NISHKRAMANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NISHKRAMANA-003",
@@ -4500,8 +4500,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NISHKRAMANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NISHKRAMANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NISHKRAMANA-004",
@@ -4527,8 +4527,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NISHKRAMANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NISHKRAMANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NISHKRAMANA-005",
@@ -4587,8 +4587,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-002",
@@ -4616,7 +4616,7 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-002@pass1",
+      "supersedes": "ANNAPRASHANA-002@rev1",
       "reason": "Exclude rikta,nanda,8,amavasya,dvadashi."
     },
     {
@@ -4643,8 +4643,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-004",
@@ -4670,8 +4670,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-005",
@@ -4697,8 +4697,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-006",
@@ -4724,8 +4724,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-007",
@@ -4751,8 +4751,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-007@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-007@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-008",
@@ -4778,8 +4778,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-008@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ANNAPRASHANA-008@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ANNAPRASHANA-009",
@@ -4810,7 +4810,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "ANNAPRASHANA-009@pass1",
+      "supersedes": "ANNAPRASHANA-009@rev1",
       "reason": "Month is most important; combustion ignored."
     },
     {
@@ -5329,8 +5329,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-002",
@@ -5356,8 +5356,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-003",
@@ -5383,8 +5383,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-004",
@@ -5410,8 +5410,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-005",
@@ -5437,8 +5437,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-006",
@@ -5464,8 +5464,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-007",
@@ -5491,8 +5491,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-007@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-007@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-008",
@@ -5518,8 +5518,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-008@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-008@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-009",
@@ -5545,8 +5545,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "MUNDAN_CHUDAKARANA-009@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MUNDAN_CHUDAKARANA-009@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MUNDAN_CHUDAKARANA-010",
@@ -5942,8 +5942,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KARNAVEDHA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KARNAVEDHA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KARNAVEDHA-002",
@@ -5969,8 +5969,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KARNAVEDHA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KARNAVEDHA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KARNAVEDHA-003",
@@ -5996,8 +5996,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KARNAVEDHA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KARNAVEDHA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KARNAVEDHA-004",
@@ -6025,7 +6025,7 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KARNAVEDHA-004@pass1",
+      "supersedes": "KARNAVEDHA-004@rev1",
       "reason": "Eighth clear, benefics kendra/trikona/3/11, malefics3/6/11; Jupiter lagna especially good."
     },
     {
@@ -6052,8 +6052,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KARNAVEDHA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KARNAVEDHA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KARNAVEDHA-006",
@@ -6255,8 +6255,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIDYARAMBHA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIDYARAMBHA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIDYARAMBHA-002",
@@ -6282,8 +6282,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIDYARAMBHA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIDYARAMBHA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIDYARAMBHA-003",
@@ -6309,8 +6309,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIDYARAMBHA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIDYARAMBHA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIDYARAMBHA-004",
@@ -6336,8 +6336,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIDYARAMBHA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIDYARAMBHA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIDYARAMBHA-005",
@@ -6363,8 +6363,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VIDYARAMBHA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VIDYARAMBHA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VIDYARAMBHA-006",
@@ -6426,8 +6426,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-002",
@@ -6453,8 +6453,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-003",
@@ -6480,8 +6480,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-004",
@@ -6507,8 +6507,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-005",
@@ -6534,8 +6534,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-006",
@@ -6561,8 +6561,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-007",
@@ -6588,8 +6588,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPANAYANA-007@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPANAYANA-007@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPANAYANA-008",
@@ -6624,7 +6624,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "UPANAYANA-008@pass1",
+      "supersedes": "UPANAYANA-008@rev1",
       "reason": "Printed p64: Shukla2/3/5/7/10/13 and Krishna1/2/3 auspicious; reject4/8/9/11/12/14/full/new Moon. Some favour13;14 allowed if boy above prescribed age. First-pass OCR interpretation includingShukla6 was wrong."
     },
     {
@@ -7300,8 +7300,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KESHANTA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KESHANTA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KESHANTA-002",
@@ -7327,8 +7327,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "KESHANTA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "KESHANTA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "KESHANTA-003",
@@ -7585,8 +7585,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SAMAVARTANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SAMAVARTANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SAMAVARTANA-002",
@@ -7612,8 +7612,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SAMAVARTANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SAMAVARTANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SAMAVARTANA-003",
@@ -7639,8 +7639,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SAMAVARTANA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SAMAVARTANA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-001",
@@ -7666,8 +7666,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-002",
@@ -7693,8 +7693,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-003",
@@ -7720,8 +7720,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-004",
@@ -7747,8 +7747,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-005",
@@ -7774,8 +7774,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-006",
@@ -7801,8 +7801,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-007",
@@ -7835,7 +7835,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-007@pass1",
+      "supersedes": "GRIHA_PRAVESH_NEW-007@rev1",
       "reason": "Fixed best,dual ordinary,movable prohibited unless navamsha Taurus; eighth empty. Natal rashi/star/lagna praised."
     },
     {
@@ -7862,8 +7862,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_NEW-008@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_NEW-008@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_NEW-009",
@@ -8224,8 +8224,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_OLD-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_OLD-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_OLD-002",
@@ -8251,8 +8251,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_OLD-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_OLD-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_OLD-003",
@@ -8278,8 +8278,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_OLD-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_OLD-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_AFTER_TRAVEL-001",
@@ -8305,8 +8305,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_AFTER_TRAVEL-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_AFTER_TRAVEL-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
@@ -8332,8 +8332,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRIHA_PRAVESH_AFTER_TRAVEL-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRIHA_PRAVESH_AFTER_TRAVEL-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-001",
@@ -8359,8 +8359,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-002",
@@ -8386,8 +8386,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-003",
@@ -8413,8 +8413,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-004",
@@ -8440,8 +8440,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-005",
@@ -8467,8 +8467,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-006",
@@ -8494,8 +8494,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BHOOMI_PUJAN_SHILANYAS-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BHOOMI_PUJAN_SHILANYAS-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BHOOMI_PUJAN_SHILANYAS-007",
@@ -8626,8 +8626,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VASTU_SHANTI-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VASTU_SHANTI-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VASTU_SHANTI-002",
@@ -8653,8 +8653,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VASTU_SHANTI-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VASTU_SHANTI-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VASTU_SHANTI-003",
@@ -8680,8 +8680,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VASTU_SHANTI-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VASTU_SHANTI-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VASTU_SHANTI-004",
@@ -8740,8 +8740,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "PROPERTY_PURCHASE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PROPERTY_PURCHASE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PROPERTY_PURCHASE-002",
@@ -8774,7 +8774,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PROPERTY_PURCHASE-002@pass1",
+      "supersedes": "PROPERTY_PURCHASE-002@rev1",
       "reason": "Mon/Wed/Thu/Sat; some ancient authors allow Tue but Raman rejects it."
     },
     {
@@ -8808,7 +8808,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PROPERTY_PURCHASE-003@pass1",
+      "supersedes": "PROPERTY_PURCHASE-003@rev1",
       "reason": "Ashvini,Rohini,Mrigashira,Punarvasu,Pushya,UPhalguni,Hasta,Swati,Anuradha,UAshadha,Shravana,Dhanishtha,Shatabhisha,UBhadrapada; avoid rikta."
     },
     {
@@ -8842,7 +8842,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PROPERTY_PURCHASE-004@pass1",
+      "supersedes": "PROPERTY_PURCHASE-004@rev1",
       "reason": "Final negotiations fixed lagna,Jupiter kendra/trikona,Mars11 not1; lagna/seventh lords harmonious; no11th lord12."
     },
     {
@@ -8869,8 +8869,8 @@
       "old_status": "T",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "PROPERTY_PURCHASE-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PROPERTY_PURCHASE-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PROPERTY_PURCHASE-004-C01",
@@ -9236,8 +9236,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VEHICLE_PURCHASE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VEHICLE_PURCHASE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VEHICLE_PURCHASE-002",
@@ -9263,8 +9263,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VEHICLE_PURCHASE-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VEHICLE_PURCHASE-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VEHICLE_PURCHASE-003",
@@ -9290,8 +9290,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VEHICLE_PURCHASE-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VEHICLE_PURCHASE-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "VEHICLE_PURCHASE-004",
@@ -9317,8 +9317,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VEHICLE_PURCHASE-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VEHICLE_PURCHASE-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GOLD_JEWELLERY_PURCHASE-001",
@@ -9351,7 +9351,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "GOLD_JEWELLERY_PURCHASE-001@pass1",
+      "supersedes": "GOLD_JEWELLERY_PURCHASE-001@rev1",
       "reason": "Buying jewellery: Sun and Moon well placed/aspected; usual unfavourable tithis/stars omitted here rather than guessed."
     },
     {
@@ -9378,8 +9378,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GOLD_JEWELLERY_PURCHASE-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GOLD_JEWELLERY_PURCHASE-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GOLD_JEWELLERY_PURCHASE-001-C01",
@@ -9482,8 +9482,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BUSINESS_SHOP_OPENING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BUSINESS_SHOP_OPENING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BUSINESS_SHOP_OPENING-002",
@@ -9516,7 +9516,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "BUSINESS_SHOP_OPENING-002@pass1",
+      "supersedes": "BUSINESS_SHOP_OPENING-002@rev1",
       "reason": "Buying stock for business is separate: Thu,tenth tithi,Pushya; reject Tue; Mercury/second lord/second house strong; avoid Mercury-Mars affliction. Do not silently apply to opening."
     },
     {
@@ -9847,8 +9847,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NEW_JOB-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NEW_JOB-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NEW_JOB-002",
@@ -9874,8 +9874,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NEW_JOB-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NEW_JOB-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NEW_JOB-003",
@@ -9937,8 +9937,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "CONTRACTS-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "CONTRACTS-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "CONTRACTS-002",
@@ -10680,8 +10680,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-002",
@@ -10707,8 +10707,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-003",
@@ -10736,7 +10736,7 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-003@pass1",
+      "supersedes": "TRAVEL-003@rev1",
       "reason": "Directional shula: east Jyeshtha and Mon/Sat; south Purvabhadrapada and Thu; west Rohini and Sun/Fri; north Uttaraphalguni and Tue/Wed."
     },
     {
@@ -10763,8 +10763,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-005",
@@ -10790,8 +10790,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-006",
@@ -10819,7 +10819,7 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-006@pass1",
+      "supersedes": "TRAVEL-006@rev1",
       "reason": "Benefics kendra/trikona; malefics3/6/10/11; Moon not1/6/8/12; Saturn not10,Venus not7; lagna lord not7/6/8/12."
     },
     {
@@ -10846,8 +10846,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TRAVEL-007@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-007@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-008",
@@ -10873,8 +10873,8 @@
       "old_status": "W",
       "new_status": "W",
       "split_from": null,
-      "supersedes": "TRAVEL-008@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TRAVEL-008@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TRAVEL-009",
@@ -11462,8 +11462,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "SURGERY_MEDICAL-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SURGERY_MEDICAL-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SURGERY_MEDICAL-002",
@@ -11496,7 +11496,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "SURGERY_MEDICAL-002@pass1",
+      "supersedes": "SURGERY_MEDICAL-002@rev1",
       "reason": "Waxing Moon preferred; exact full Moon avoided; do not operate body-part ruled by transiting Moon sign, natal Moon sign avoided. Historical claims, not validated surgical advice."
     },
     {
@@ -11530,7 +11530,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "SURGERY_MEDICAL-003@pass1",
+      "supersedes": "SURGERY_MEDICAL-003@rev1",
       "reason": "Empty eighth,strong Mars,fortify body-part house,avoid Mars-Saturn mutual aspects."
     },
     {
@@ -11969,8 +11969,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "STARTING_MEDICINE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "STARTING_MEDICINE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "STARTING_MEDICINE-002",
@@ -11996,8 +11996,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "STARTING_MEDICINE-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "STARTING_MEDICINE-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "STARTING_MEDICINE-003",
@@ -12023,8 +12023,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "STARTING_MEDICINE-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "STARTING_MEDICINE-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SOWING-001",
@@ -12050,8 +12050,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SOWING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SOWING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SOWING-002",
@@ -12077,8 +12077,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SOWING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SOWING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SOWING-003",
@@ -12104,8 +12104,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SOWING-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SOWING-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SOWING-004",
@@ -12131,8 +12131,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SOWING-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SOWING-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "HARVEST-001",
@@ -12158,8 +12158,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "HARVEST-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "HARVEST-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "HARVEST-002",
@@ -12185,8 +12185,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "HARVEST-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "HARVEST-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "HARVEST-003",
@@ -12212,8 +12212,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "HARVEST-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "HARVEST-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "WELL_DIGGING-001",
@@ -12239,8 +12239,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "WELL_DIGGING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "WELL_DIGGING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "WELL_DIGGING-002",
@@ -12266,8 +12266,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "WELL_DIGGING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "WELL_DIGGING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "WELL_DIGGING-003",
@@ -12293,8 +12293,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "WELL_DIGGING-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "WELL_DIGGING-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "WELL_DIGGING-004",
@@ -12320,8 +12320,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "WELL_DIGGING-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "WELL_DIGGING-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-001",
@@ -12347,8 +12347,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-002",
@@ -12374,8 +12374,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-003",
@@ -12401,8 +12401,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-004",
@@ -12428,8 +12428,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-005",
@@ -12455,8 +12455,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-005@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-005@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "IDOL_PRATISHTHA-006",
@@ -12482,8 +12482,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "IDOL_PRATISHTHA-006@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "IDOL_PRATISHTHA-006@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "YAJNA_HAVAN-001",
@@ -12509,8 +12509,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "YAJNA_HAVAN-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "YAJNA_HAVAN-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "YAJNA_HAVAN-002",
@@ -12536,8 +12536,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "YAJNA_HAVAN-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "YAJNA_HAVAN-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "YAJNA_HAVAN-003",
@@ -12563,8 +12563,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "YAJNA_HAVAN-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "YAJNA_HAVAN-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "YAJNA_HAVAN-004",
@@ -12590,8 +12590,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "YAJNA_HAVAN-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "YAJNA_HAVAN-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "YAJNA_HAVAN-005",
@@ -12686,8 +12686,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "DIKSHA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DIKSHA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DIKSHA-002",
@@ -12713,8 +12713,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "DIKSHA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DIKSHA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DIKSHA-003",
@@ -12740,8 +12740,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "DIKSHA-003@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DIKSHA-003@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DIKSHA-004",
@@ -12767,8 +12767,8 @@
       "old_status": "T",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "DIKSHA-004@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DIKSHA-004@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "LOANS-001",
@@ -12794,8 +12794,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "LOANS-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "LOANS-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "LOANS-002",
@@ -12821,8 +12821,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "LOANS-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "LOANS-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "LOANS-003",
@@ -12855,7 +12855,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "LOANS-003@pass1",
+      "supersedes": "LOANS-003@rev1",
       "reason": "Lending avoid Krittika,Magha,Mula,Shatabhisha,UPhalguni,Punarvasu,birth-star; borrowing avoid Krittika,Mula,Punarvasu,Dhanishtha,birth-star. Potential tension with MC2.27 karna-traya expansion; this expansion is not yet verified."
     },
     {
@@ -12889,7 +12889,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "LOANS-004@pass1",
+      "supersedes": "LOANS-004@rev1",
       "reason": "Lending Tue/Fri bad; Saturday amavasya never lend; Moon Scorpio bad for lender."
     },
     {
@@ -13187,7 +13187,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "LEGAL_MATTERS-001@pass1",
+      "supersedes": "LEGAL_MATTERS-001@rev1",
       "reason": "Filing suit: Ashvini,Rohini,Mrigashira,Pushya,UPhalguni,Hasta,Chitra,Anuradha,Dhanishtha,Revati; no Tue/Sat."
     },
     {
@@ -13221,7 +13221,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "LEGAL_MATTERS-002@pass1",
+      "supersedes": "LEGAL_MATTERS-002@rev1",
       "reason": "Jupiter trikona; no malefic sixth; lagna/sixth lords far apart; Aries lagna or navamsha; benefics kendras imply peace. Do not override legal deadlines."
     },
     {
@@ -13514,8 +13514,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "CRADLING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "CRADLING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPAVESHANA-001",
@@ -13541,8 +13541,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "UPAVESHANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPAVESHANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TREE_PLANTING-001",
@@ -13568,8 +13568,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TREE_PLANTING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TREE_PLANTING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "TREE_PLANTING-002",
@@ -13595,8 +13595,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "TREE_PLANTING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "TREE_PLANTING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PLOUGHING-001",
@@ -13622,8 +13622,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PLOUGHING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PLOUGHING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "PLOUGHING-002",
@@ -13649,8 +13649,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "PLOUGHING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "PLOUGHING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRAIN_STORAGE-001",
@@ -13676,8 +13676,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRAIN_STORAGE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRAIN_STORAGE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "GRAIN_STORAGE-002",
@@ -13703,8 +13703,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "GRAIN_STORAGE-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "GRAIN_STORAGE-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NEW_GRAIN_EATING-001",
@@ -13730,8 +13730,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NEW_GRAIN_EATING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NEW_GRAIN_EATING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NEW_GRAIN_EATING-002",
@@ -13790,8 +13790,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NEW_CLOTHES-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NEW_CLOTHES-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "NEW_CLOTHES-002",
@@ -13817,8 +13817,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "NEW_CLOTHES-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "NEW_CLOTHES-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JEWELLERY_WEARING-001",
@@ -13844,8 +13844,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JEWELLERY_WEARING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JEWELLERY_WEARING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "JEWELLERY_MANUFACTURE-001",
@@ -13871,8 +13871,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "JEWELLERY_MANUFACTURE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "JEWELLERY_MANUFACTURE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "CATTLE_TRADE-001",
@@ -13898,8 +13898,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "CATTLE_TRADE-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "CATTLE_TRADE-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "CATTLE_TRADE-002",
@@ -13997,8 +13997,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "DEBT_REPAYMENT-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DEBT_REPAYMENT-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DEBT_REPAYMENT-002",
@@ -14024,8 +14024,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "DEBT_REPAYMENT-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DEBT_REPAYMENT-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DEBT_REPAYMENT-003",
@@ -14086,8 +14086,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SHAVING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SHAVING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "SHAVING-002",
@@ -14113,8 +14113,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "SHAVING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "SHAVING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MEDICINE_PREPARATION-001",
@@ -14140,8 +14140,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "MEDICINE_PREPARATION-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "MEDICINE_PREPARATION-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "MEDICINE_PREPARATION-002",
@@ -14179,7 +14179,7 @@
       "old_status": "O",
       "new_status": "T",
       "split_from": null,
-      "supersedes": "MEDICINE_PREPARATION-002@pass1",
+      "supersedes": "MEDICINE_PREPARATION-002@rev1",
       "reason": "The printed text itself permits Chara or Dwiswabhava and immediately rejects common signs. Both incompatible clauses verified; do not repair to fixed signs."
     },
     {
@@ -14392,8 +14392,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BATH_AFTER_ILLNESS-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BATH_AFTER_ILLNESS-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BRIDE_ENTRY-001",
@@ -14419,8 +14419,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BRIDE_ENTRY-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BRIDE_ENTRY-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BRIDE_ENTRY-002",
@@ -14446,8 +14446,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BRIDE_ENTRY-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BRIDE_ENTRY-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DVIRAGAMANA-001",
@@ -14473,8 +14473,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "DVIRAGAMANA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DVIRAGAMANA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "DVIRAGAMANA-002",
@@ -14500,8 +14500,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "DVIRAGAMANA-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "DVIRAGAMANA-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ROYAL_CORONATION-001",
@@ -14527,8 +14527,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ROYAL_CORONATION-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ROYAL_CORONATION-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ROYAL_CORONATION-002",
@@ -14554,8 +14554,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "ROYAL_CORONATION-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "ROYAL_CORONATION-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "ROYAL_CORONATION-003",
@@ -14657,8 +14657,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "VEDARAMBHA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "VEDARAMBHA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "UPAKARMA-001",
@@ -14684,8 +14684,8 @@
       "old_status": "O",
       "new_status": "O",
       "split_from": null,
-      "supersedes": "UPAKARMA-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "UPAKARMA-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BOAT_BUILDING-001",
@@ -14711,8 +14711,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BOAT_BUILDING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BOAT_BUILDING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "BOAT_BUILDING-002",
@@ -14738,8 +14738,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "BOAT_BUILDING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "BOAT_BUILDING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "COIN_MINTING-001",
@@ -14765,8 +14765,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "COIN_MINTING-001@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "COIN_MINTING-001@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     },
     {
       "id": "COIN_MINTING-002",
@@ -14792,8 +14792,8 @@
       "old_status": "P",
       "new_status": "P",
       "split_from": null,
-      "supersedes": "COIN_MINTING-002@pass1",
-      "reason": "Schema/provenance enrichment; see changed fields and retained pass1 snapshot."
+      "supersedes": "COIN_MINTING-002@rev1",
+      "reason": "Schema/provenance enrichment; see changed fields and retained rev1 snapshot."
     }
   ]
 }

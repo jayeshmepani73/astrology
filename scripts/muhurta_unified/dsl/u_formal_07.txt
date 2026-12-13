@@ -1,0 +1,45 @@
+BHOOMI_PUJAN_SHILANYAS-023 F m=Chaitra,Jyeshtha,Bhadrapada,Ashvina,Pausha,Magha
+BHOOMI_PUJAN_SHILANYAS-024 A n=Ashvini,Rohini,Mula,@uttara3,Mrigashira,Swati,Hasta,Anuradha
+BHOOMI_PUJAN_SHILANYAS-025a F adhika
+BHOOMI_PUJAN_SHILANYAS-025b F jup=Leo  # Jupiter in Leo (sidereal); gurvaditya / Venus setting parts not formalized
+# vastu_shanti
+VASTU_SHANTI-001 A n=@mridu,@dhruva,@kshipra,@chara,Mula
+VASTU_SHANTI-005 A n=Shravana,Dhanishtha,Shatabhisha,Mrigashira,Mula,Anuradha,Revati,Hasta,Chitra,Swati,Punarvasu,@uttara3,Pushya,Rohini,Ashvini
+VASTU_SHANTI-008 A p=S
+# property_purchase
+PROPERTY_PURCHASE-005 A v=Tue
+PROPERTY_PURCHASE-004-C01 X modern profile (Raman)
+PROPERTY_PURCHASE-003-C01 X modern profile (Raman)
+PROPERTY_PURCHASE-003-C02 X modern profile (Raman)
+PROPERTY_PURCHASE-001-P3C01 A v=Mon,Tue,Wed,Sat
+PROPERTY_PURCHASE-002-P3C01 X modern profile (Raman)
+PROPERTY_PURCHASE-002-P3C02 X modern profile (Raman)
+PROPERTY_PURCHASE-007 A v=Thu,Fri
+PROPERTY_PURCHASE-008 A t=1,6,11,5,10,15
+PROPERTY_PURCHASE-009 A n=Punarvasu
+# vehicle_purchase
+VEHICLE_PURCHASE-004 X modern profile (Drik)
+VEHICLE_PURCHASE-001-P3C01 X modern profile (Drik)
+VEHICLE_PURCHASE-005 A p=S
+# business_shop_opening
+BUSINESS_SHOP_OPENING-002-C01 X modern profile (Raman)
+BUSINESS_SHOP_OPENING-002-C02 X modern profile (Raman)
+BUSINESS_SHOP_OPENING-002-C03 X modern profile (Raman)
+BUSINESS_SHOP_OPENING-002-C04 X modern profile (Raman)
+BUSINESS_SHOP_OPENING-001-P3C01 A n=Anuradha,@dhruva,@kshipra
+BUSINESS_SHOP_OPENING-003 A n=Anuradha,@uttara3,Pushya,Revati,Rohini,Mrigashira,Hasta,Chitra,Ashvini  # contextual (commerce)
+# new_job
+NEW_JOB-001 A n=@kshipra,Anuradha
+NEW_JOB-003 X modern arithmetic panchaka (modern profile)
+NEW_JOB-002-P3C01 A v=Wed,Fri,Sun,Thu
+NEW_JOB-002-P3C02 X benefic lagna class not defined in corpus
+NEW_JOB-004 A n=Hasta,Chitra,Anuradha,Revati,Ashvini,Mrigashira,Pushya
+NEW_JOB-005 A v=Wed,Thu,Fri,Sun
+# contracts
+CONTRACTS-006 X benefic weekday class not defined
+CONTRACTS-020 A n=Krittika  # alliance scope (contextual)
+CONTRACTS-022 A n=Mula
+CONTRACTS-023 A n=Anuradha,Magha,Pushya
+CONTRACTS-024 A k=Taitila
+CONTRACTS-026 A t=8,12
+CONTRACTS-027 A n=Ardra

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### MEDICINE_PREPARATION-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] 6/8/4/14/9 good;2/12 reject;some1/6/11;movable best,fixed avoid,dual neutral;6/7/8 empty;fixed karanas and nitya-yogas good,Vishti reject.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: MEDICINE_PREPARATION-001@pass2
+- supersedes: MEDICINE_PREPARATION-001@rev2
 
 - split_children: ['MEDICINE_PREPARATION-001-P3C01', 'MEDICINE_PREPARATION-001-P3C02', 'MEDICINE_PREPARATION-001-P3C03', 'MEDICINE_PREPARATION-001-P3C04', 'MEDICINE_PREPARATION-001-P3C05', 'MEDICINE_PREPARATION-001-P3C06', 'MEDICINE_PREPARATION-001-P3C07', 'MEDICINE_PREPARATION-001-P3C08']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] The printed text itself permits Chara or Dwiswabhava and immediately rejects common signs. Both incompatible clauses verified; do not repair to fixed signs.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: MEDICINE_PREPARATION-002@pass1
+- supersedes: MEDICINE_PREPARATION-002@rev1
 
 - split_children: ['MEDICINE_PREPARATION-002-C01', 'MEDICINE_PREPARATION-002-C02']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Historical Raman medicine preparation: sixth,seventh,eighth unoccupied.
 
@@ -69,9 +69,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
 
 ### MEDICINE_PREPARATION-004
@@ -80,7 +80,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Historical Raman medicine preparation: Sun/Mon/Wed/Thu/Fri.
 
@@ -96,9 +96,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
 
 ### MEDICINE_PREPARATION-005
@@ -107,7 +107,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Historical Raman medicine preparation:1/6/8/4/9/14/11.
 
@@ -123,9 +123,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "To Prepare Medicines" section (printed p.168)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
 
 ### MEDICINE_PREPARATION-002-C01
@@ -134,7 +134,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman medicinepreparation permitsmovableORdualsigns, printedclause1.
 
@@ -150,15 +150,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "To Prepare Medicines"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
-- pass7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
+- rev7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
 
 
 ### MEDICINE_PREPARATION-002-C02
@@ -167,7 +167,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman medicinepreparation rejectscommonsigns, printedclause2; conflictswithdualinclusion.
 
@@ -183,15 +183,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "To Prepare Medicines"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
-- pass7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
+- rev7c_note: as printed: "Dwiswabhava" (dual) is allowed and "Common signs" (= dual) rejected in consecutive sentences
 
 
 ### MEDICINE_PREPARATION-001-P3C01
@@ -200,7 +200,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] KP 6/8/4/14/9 good.
 
@@ -216,7 +216,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C02
@@ -233,7 +233,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] KP reject 2/12.
 
@@ -249,7 +249,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -257,7 +257,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C03
@@ -266,7 +266,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Some authorities prefer 1/6/11; retain attributed alternative.
 
@@ -282,7 +282,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -290,7 +290,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C04
@@ -299,7 +299,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Movable best, fixed avoid, dual neutral.
 
@@ -315,7 +315,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -323,7 +323,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C05
@@ -332,7 +332,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Houses 6/7/8 empty.
 
@@ -348,7 +348,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -356,7 +356,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C06
@@ -365,7 +365,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fixed karanas good in this source.
 
@@ -381,7 +381,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -389,7 +389,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C07
@@ -398,7 +398,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Nitya yogas good in this source.
 
@@ -414,7 +414,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -422,7 +422,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-001-P3C08
@@ -431,7 +431,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Vishti rejected.
 
@@ -447,7 +447,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section heading names the activity: "TO PREPARE MEDICINES."
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MEDICINE_PREPARATION-001
 
@@ -455,7 +455,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.163 (sources/kalaprakashika.pdf pdf 193, page image)
 
 
 ### MEDICINE_PREPARATION-006
@@ -464,7 +464,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Same explicit medicine-making/taking heading: exclude birth star.
 
@@ -491,7 +491,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Krittika permits medicinal compounding (samyogaushadha); not a safety/efficacy claim or permission for unknown ingredients.
 
@@ -503,7 +503,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf78.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf78.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

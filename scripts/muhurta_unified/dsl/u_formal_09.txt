@@ -1,0 +1,68 @@
+# sowing
+SOWING-003 A k=Gara
+SOWING-001-P3C01 A n=Shravana,Shatabhisha,Punarvasu,Vishakha  # named additions (ploughing-star cross-reference not imported)
+SOWING-001-P3C02 F v=Tue
+SOWING-004-P3C01 A n=Rohini,Shravana,@uttara3,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha
+SOWING-004-P3C02 A v=Thu,Sun,Mon,Fri,Wed
+SOWING-004-P3C03 X good lagna class not stated
+SOWING-005 A n=UttaraAshadha
+SOWING-006 A n=Hasta,Chitra,Swati,Magha,Pushya,@uttara3,Rohini,Mrigashira,Dhanishtha,Revati,Ashvini,Mula,Anuradha
+SOWING-008 A n=@mridu,@dhruva,@kshipra,Magha,Swati,Dhanishtha,Mula
+# harvest
+HARVEST-002 A l=@fixed
+HARVEST-001-P3C01 X compact list subject to commentary collation
+HARVEST-001-P3C02 A l=@fixed
+HARVEST-003-P3C01 A n=Rohini,Shravana,@uttara3,Punarvasu,Magha,Hasta,Pushya,Ashvini,Revati,Mrigashira,Shatabhisha,Swati,Vishakha
+HARVEST-003-P3C02 A v=Thu,Sun,Mon,Fri,Wed
+HARVEST-003-P3C03 X good lagna class not stated
+HARVEST-004 F v=Tue,Sat
+HARVEST-005 F t=4,9,14
+# well_digging
+WELL_DIGGING-001 A n=Anuradha,Hasta,@dhruva,Dhanishtha,Shatabhisha,Magha,PurvaAshadha,Revati,Pushya,Mrigashira
+WELL_DIGGING-003-P3C02 A n=Mrigashira,Dhanishtha
+WELL_DIGGING-003-P3C04 F t=4,9,14  # chidra part not defined
+WELL_DIGGING-005 A n=Mula
+WELL_DIGGING-006 A n=Anuradha,Magha,Hasta,Revati,@uttara3,Rohini,Mrigashira,Pushya,Dhanishtha,Shatabhisha,PurvaAshadha
+WELL_DIGGING-007 A n=Ashvini
+# idol_pratishtha
+IDOL_PRATISHTHA-003 X deity input not modelled
+IDOL_PRATISHTHA-006a A t=1,2,3,5,6,7,8,10,11,12,13|pur
+IDOL_PRATISHTHA-006b F t=4,9,14|ama  # deity exceptions (Yama/Vinayaka, Bhadrakali) need deity input
+IDOL_PRATISHTHA-001-P3C02 X planet visibility: orb not stated in corpus
+IDOL_PRATISHTHA-001-P3C04 A n=@mridu,@kshipra,@chara,@dhruva
+IDOL_PRATISHTHA-002-P3C01 F t=4,9,14
+IDOL_PRATISHTHA-002-P3C02 F v=Tue
+IDOL_PRATISHTHA-007 A n=Shravana
+IDOL_PRATISHTHA-008 A ay=U
+IDOL_PRATISHTHA-009 F m=Chaitra
+IDOL_PRATISHTHA-010 A m=Chaitra  # some call Chaitra middling (attributed)
+IDOL_PRATISHTHA-013 A l=@fixed  # deity mappings need deity input; fixed signs generally permitted
+IDOL_PRATISHTHA-014 A m=Chaitra,Phalguna,Jyeshtha,Vaishakha,Magha
+IDOL_PRATISHTHA-016 A ay=U
+IDOL_PRATISHTHA-017 A t=5,2,3,7,10,13|pur
+IDOL_PRATISHTHA-022a A m=Magha,Phalguna,Vaishakha,Jyeshtha
+IDOL_PRATISHTHA-022b F m=Chaitra
+IDOL_PRATISHTHA-023 X Jupiter/Venus rising: orb not stated in corpus
+IDOL_PRATISHTHA-024 A p=S|tk=1,2,3,4,5
+IDOL_PRATISHTHA-025 F t=4,9,6,14
+IDOL_PRATISHTHA-026 A l=Aquarius,Leo,Scorpio,Libra,Virgo,Taurus,Sagittarius
+IDOL_PRATISHTHA-033 X sub-rite (material acquisition)
+IDOL_PRATISHTHA-036 X two-eyed star class not enumerated
+IDOL_PRATISHTHA-040 A n=Punarvasu
+IDOL_PRATISHTHA-041 A ay=U
+IDOL_PRATISHTHA-042 X Jupiter/Venus visibility: orb not stated in corpus
+IDOL_PRATISHTHA-043a A m=Magha,Phalguna,Vaishakha,Jyeshtha
+IDOL_PRATISHTHA-043b F m=Chaitra
+IDOL_PRATISHTHA-044 A p=S|tk=1,2,3,4,5
+IDOL_PRATISHTHA-045 A t=2,3,5|pur
+IDOL_PRATISHTHA-046 A n=@uttara3,Mrigashira,Revati,Hasta,Pushya,Ashvini,Rohini,Swati,Shravana,Anuradha,Dhanishtha
+IDOL_PRATISHTHA-047 F v=Tue
+IDOL_PRATISHTHA-051 X benefic aspect not defined in corpus
+IDOL_PRATISHTHA-055a A ay=U
+IDOL_PRATISHTHA-055b A m=Magha,Phalguna,Vaishakha,Jyeshtha
+IDOL_PRATISHTHA-055c F m=Chaitra
+# yajna_havan
+YAJNA_HAVAN-005 A day  # morning and evening offering (domestic): day frame
+YAJNA_HAVAN-003-P3C01 A ay=U
+YAJNA_HAVAN-003-P3C02 A n=@mishra,@dhruva,Revati,Mrigashira,Jyeshtha,Pushya
+YAJNA_HAVAN-003-P3C03 F t=4,9,14

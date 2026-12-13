@@ -1,0 +1,1852 @@
+{
+  "frozen_at_ist": "2026-11-07T08:39:45.110600",
+  "reported_revision": "7ee68bd",
+  "revision_verified": false,
+  "files": [
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 132208,
+      "sha256": "abfd1e9c84431313342ed00372006f58735742c8a3ecff27902520b83f44a1e2"
+    },
+    {
+      "path": "REV2_REPORT.md",
+      "bytes": 7142,
+      "sha256": "26e7fa4287a9f509f949cbbc1246b708313edb2d567b97dc95fef171ccd756f7"
+    },
+    {
+      "path": "__pycache__/rev2_update.cpython-313.pyc",
+      "bytes": 50704,
+      "sha256": "840216b0676f3eb995de51886060d076c4493ba55e4870d7c8e3124be54ffc9a"
+    },
+    {
+      "path": "activity_factor_matrix.json",
+      "bytes": 68997,
+      "sha256": "0ae9c30b01f56c50ed654e0bfcc682147bd37f6c9ff02e0ea950b96ba51cb45e"
+    },
+    {
+      "path": "activity_factor_matrix.tsv",
+      "bytes": 6768,
+      "sha256": "fc474fa80a37666702a6ac12b8a267d90a231ef2deebdfca86049cf9db6eb546"
+    },
+    {
+      "path": "annaprashana.md",
+      "bytes": 12620,
+      "sha256": "8b4bfedbdbffbe06bf0abce8ef4454568cf532debef8b2cc441a46a1cd17f13b"
+    },
+    {
+      "path": "bath_after_illness.md",
+      "bytes": 2122,
+      "sha256": "e66ad40164710969469e467a1bd20073c7510618e1c2cc6aba1a9f980f3b3675"
+    },
+    {
+      "path": "bhoomi_pujan_shilanyas.md",
+      "bytes": 6937,
+      "sha256": "ff36ee9b0991aad76e54a32e4ccbb768e2d869ab49084e0d3e7471e77e4952fa"
+    },
+    {
+      "path": "boat_building.md",
+      "bytes": 2614,
+      "sha256": "33d2d1175ba8df5e4d5f5fd4138d3b0028bfc7224976ba5cc31aef7d33f82028"
+    },
+    {
+      "path": "bride_entry.md",
+      "bytes": 2530,
+      "sha256": "52ecad1072d85aacac369a4a96f1f5a9e56d2c3ca9d83abcd260af9036de65ef"
+    },
+    {
+      "path": "build_corpus.py",
+      "bytes": 53192,
+      "sha256": "713151f013468abbbeaba74e7f88fb27662d203bb9b953c5bb20fcea8b1a8281"
+    },
+    {
+      "path": "business_shop_opening.md",
+      "bytes": 7001,
+      "sha256": "22724d827343f7aac40abc8665c1470479ed3d8910dd4bbb8e2acc8b4fca950e"
+    },
+    {
+      "path": "cattle_trade.md",
+      "bytes": 3495,
+      "sha256": "417981a57867f7721d6f2cb00e10f778a0f0fa0d774cf545eb7a1b33f3a5b6e2"
+    },
+    {
+      "path": "changes.json",
+      "bytes": 363084,
+      "sha256": "ce3e59d23dec804df4db3634770183b6dceb7cce8d92d4f0433e007c4c9233a8"
+    },
+    {
+      "path": "chhathi_shashthi_puja.md",
+      "bytes": 8236,
+      "sha256": "1236eb33463f51e2da78da9fd4bab8120f2a7f5de3e316eb7f342128bae6cfa0"
+    },
+    {
+      "path": "coin_minting.md",
+      "bytes": 2534,
+      "sha256": "8b3344b619b85e0b65f40d2df27f1e1fd07c76dde55e012b9f67f75367da89bd"
+    },
+    {
+      "path": "collation_register.json",
+      "bytes": 779259,
+      "sha256": "1bb5b51c649797dafd5cfad2cafea9d4b2ccceb02b7ae5bc01e7ca2e8ccd1eee"
+    },
+    {
+      "path": "collation_register.tsv",
+      "bytes": 284879,
+      "sha256": "467d45669f4f8cc191b1784fcfbad4bdcfb30c1c748ab63c5608ccc962552eaa"
+    },
+    {
+      "path": "conflicts_rev2.json",
+      "bytes": 5110,
+      "sha256": "34eafdf6ef811505a76a23e0b3e59a192ae75799b787c1d1b5a223b9f1a7c630"
+    },
+    {
+      "path": "conflicts_rev2.md",
+      "bytes": 3549,
+      "sha256": "0d0d34dc4bcb7f4377b355d62b81143a953db2d3774c88bec24e6f3d9a0349ca"
+    },
+    {
+      "path": "contracts.md",
+      "bytes": 12085,
+      "sha256": "e771cf0ca8d3a265cfeb5c4a7cefb4f714133007ae086996583a85f38023fea7"
+    },
+    {
+      "path": "corpus.md",
+      "bytes": 76428,
+      "sha256": "4700d24aca9bf3fe56f87887788e16dc587cbc0ab77d3c1747943d1039b8c76f"
+    },
+    {
+      "path": "coverage_rev2.tsv",
+      "bytes": 26497,
+      "sha256": "676cfad59736935706f2fe0c4cb0b6df331e3d53a18b3bf83c14fa34843198ed"
+    },
+    {
+      "path": "cradling.md",
+      "bytes": 2045,
+      "sha256": "f2c1b8e3145fa320a1489386b7e87e3b506bec7204996928994dd4d109bde499"
+    },
+    {
+      "path": "debt_repayment.md",
+      "bytes": 3296,
+      "sha256": "a048d5676310634a459fba1419be0a47843e324742d384155bdc04404bb67fb1"
+    },
+    {
+      "path": "diksha.md",
+      "bytes": 3876,
+      "sha256": "8ad52d9944b8d64d53bef9f0d1fab96e2afc1fa29e6e24c670cdce5622b87a80"
+    },
+    {
+      "path": "dviragamana.md",
+      "bytes": 2633,
+      "sha256": "d6d0e6ca77b75d7ad9b3596ce5ee8dcd4e46be2e1247159649ba24fd3c8b6eae"
+    },
+    {
+      "path": "file_inventory.tsv",
+      "bytes": 47259,
+      "sha256": "9f48451704d6fcab2631dffdbdfa3ebe99b3a503164ddf4d213a2ef83ee3eb46"
+    },
+    {
+      "path": "finalize_rev2.py",
+      "bytes": 46660,
+      "sha256": "57d40ec256854dfdd802da83527440d154841be16af54b749d3518b79da196dc"
+    },
+    {
+      "path": "finish_corpus.py",
+      "bytes": 48405,
+      "sha256": "3f6936f1c56681946caddde75a9acbd83629ec0434a2e2bb0e52b53fe16ce558"
+    },
+    {
+      "path": "garbhadhana.md",
+      "bytes": 5337,
+      "sha256": "eebe1555f9985a3493d53fb47fbb602722c18b96682a4300579be3e903d6e691"
+    },
+    {
+      "path": "gold_jewellery_purchase.md",
+      "bytes": 4145,
+      "sha256": "a10dd0da727377b0333d3134987983cffe579cc3c25bbab1c688d15c277b0c04"
+    },
+    {
+      "path": "grain_storage.md",
+      "bytes": 2550,
+      "sha256": "159f34291f54685210d62781f552ec833602147611c01ab2b38f52ee6ca82cf6"
+    },
+    {
+      "path": "griha_pravesh_after_travel.md",
+      "bytes": 2909,
+      "sha256": "d50f0e390c85d3799f1433e0b514594bb72f834b4959bde85caf9391b6f9dffe"
+    },
+    {
+      "path": "griha_pravesh_new.md",
+      "bytes": 10181,
+      "sha256": "d6b433e26e7175f9023bc53bd08c4ea1fbcf6404144ea0f7c1adde74b29199c5"
+    },
+    {
+      "path": "griha_pravesh_old.md",
+      "bytes": 3111,
+      "sha256": "98e77e2c5d59cbc5c60f14e7cdfa550b44b4793d8bbeccfb0890c4e9b8901763"
+    },
+    {
+      "path": "harvest.md",
+      "bytes": 3159,
+      "sha256": "993a1c8d1fac5907381c5a1a22eb7c10f7945bdf57dc87f5445eb532140344f5"
+    },
+    {
+      "path": "idol_pratishtha.md",
+      "bytes": 4993,
+      "sha256": "a107480a085a617d1490486eeca65a17e8d6a5d68ac22ca3080006da5c1ec84a"
+    },
+    {
+      "path": "jatakarma.md",
+      "bytes": 5898,
+      "sha256": "45ed9fb45497ec95df1e3ffa86688edbe20e0d952c53bb4e6d765b9d9f5ccfee"
+    },
+    {
+      "path": "jewellery_manufacture.md",
+      "bytes": 2145,
+      "sha256": "15fc61f1943ef8b75499ee71746c2fa3456a740b3e152b7c50b3257bd9f92710"
+    },
+    {
+      "path": "jewellery_wearing.md",
+      "bytes": 2028,
+      "sha256": "c79d548c17aef8a9a73f83b59cc27f25cf24b70cf7964a3f40afd5b4b717bb66"
+    },
+    {
+      "path": "karnavedha.md",
+      "bytes": 5946,
+      "sha256": "b34af6af3d2c409410d4fde580a15a44beb9b4ade380ce4b833cb752d355fbd9"
+    },
+    {
+      "path": "keshanta.md",
+      "bytes": 5976,
+      "sha256": "d2fdc9d7ad211e5892c3b63af0df917e4cb1a99acbe1a4e9d287d84cbc0335b4"
+    },
+    {
+      "path": "legal_matters.md",
+      "bytes": 6357,
+      "sha256": "71137febfc38ad97e02b3706d3662fcc4cbad2394d2e5308ee782c4753283cec"
+    },
+    {
+      "path": "loans.md",
+      "bytes": 7283,
+      "sha256": "759ef0fc3d475b9037a86d3b3992dbac72a2672038a308325490cbb8a68cb908"
+    },
+    {
+      "path": "medicine_preparation.md",
+      "bytes": 5237,
+      "sha256": "54d67407fec7e3d7721ee4fe941a18f590e03cc73dbfc270ca431cbfb06081db"
+    },
+    {
+      "path": "mundan_chudakarana.md",
+      "bytes": 10996,
+      "sha256": "68c106529381954d5fed93a568cbbb7ec8e0673c080e241adc7c11dd0e5419b1"
+    },
+    {
+      "path": "namkarana.md",
+      "bytes": 8875,
+      "sha256": "09417b84881ecb0d6f98eb56f91ef27d551068bdedc065f8c80af1b3ba06dfab"
+    },
+    {
+      "path": "new_clothes.md",
+      "bytes": 2710,
+      "sha256": "2293dc89ae7725e598705f5db7f5d5f18cfe312d99048ec4fb1763f3bbcda759"
+    },
+    {
+      "path": "new_grain_eating.md",
+      "bytes": 2605,
+      "sha256": "acaa443b9fb078dfb446c49f39545da519508ba401b44d10f5907728ba78442f"
+    },
+    {
+      "path": "new_job.md",
+      "bytes": 3081,
+      "sha256": "a63495506d3af107fa2f7b7759731e53d09da1ccfb50a633ffd55d8bc888ecc9"
+    },
+    {
+      "path": "nishkramana.md",
+      "bytes": 4070,
+      "sha256": "d2e978efd9157708e10630aff0fdda74bcd68a0ebce350bf5c9f50eb902fcfc8"
+    },
+    {
+      "path": "rev2_update.py",
+      "bytes": 46369,
+      "sha256": "8dfc6b8637ea77255230728abab549cca88e07e9ba0f07dd2b16c6b634d94498"
+    },
+    {
+      "path": "rev2_windows.py",
+      "bytes": 12522,
+      "sha256": "400405ba9a6d0c4e946c0858ba927f1957b41d562587689b79fe5fa03cbf4360"
+    },
+    {
+      "path": "ploughing.md",
+      "bytes": 2526,
+      "sha256": "9a825c980d0fbca1352f285163125caa53ec8efc3625a6e4362687a4856d86d7"
+    },
+    {
+      "path": "property_purchase.md",
+      "bytes": 8998,
+      "sha256": "b6749d3cdb3b45e7912fbfb7bfdf3f8e0182095d962d5f9c4263ae9cd45748ea"
+    },
+    {
+      "path": "pumsavana.md",
+      "bytes": 14256,
+      "sha256": "1f610a7827b2433c9e01a61fcc3c7aa576a57b228b1390b4eb80512247f99818"
+    },
+    {
+      "path": "regional_profiles.json",
+      "bytes": 2558,
+      "sha256": "1313a58975e06355c5d1d879449a1354f5514492774ce3bd35ddac69589c5140"
+    },
+    {
+      "path": "regional_profiles.md",
+      "bytes": 1581,
+      "sha256": "d23d4b7c9129fffcb89d7377d4c1b04d1d4eb2105c8ad4ccb8ba63bf67c7caa8"
+    },
+    {
+      "path": "revisions/rev1_snapshot/activity_factor_matrix.json",
+      "bytes": 52432,
+      "sha256": "51ac2ff032a6059e00733ebfc890a36161bd3855c2660e0a8c084da9b61eb07d"
+    },
+    {
+      "path": "revisions/rev1_snapshot/activity_factor_matrix.tsv",
+      "bytes": 5404,
+      "sha256": "f1a582cf84479af2cc3ea38ed2aac6c022c45ab1a313352ba6560c4822a9a711"
+    },
+    {
+      "path": "revisions/rev1_snapshot/annaprashana.md",
+      "bytes": 6816,
+      "sha256": "7c21ebe94c58c03c395a034f830cf8edb15ee1f52bfe7e5d134d21dbec416d2f"
+    },
+    {
+      "path": "revisions/rev1_snapshot/bath_after_illness.md",
+      "bytes": 4208,
+      "sha256": "8d94beeb70139b83384fc992ffe700ae2568ba4d12f051bab74597314eef70d7"
+    },
+    {
+      "path": "revisions/rev1_snapshot/bhoomi_pujan_shilanyas.md",
+      "bytes": 6690,
+      "sha256": "f19dcc3d22bb43b8ae804ff53e3846dbac8df92c893ae5354aa15b0ca3b0714c"
+    },
+    {
+      "path": "revisions/rev1_snapshot/boat_building.md",
+      "bytes": 4597,
+      "sha256": "651b99d6196c28405d16a5aecd6e9d8dd19a11605aba52c1d0651252b965d871"
+    },
+    {
+      "path": "revisions/rev1_snapshot/bride_entry.md",
+      "bytes": 4454,
+      "sha256": "816708d0f3d8bd698ed50441fc0df9cd285b321f764d99012813ee3f3d6c572a"
+    },
+    {
+      "path": "revisions/rev1_snapshot/business_shop_opening.md",
+      "bytes": 4649,
+      "sha256": "98b20d8d2f437eb7e343c83b30b5fa9a57bde1e28d15cf073290c6159d7ed581"
+    },
+    {
+      "path": "revisions/rev1_snapshot/cattle_trade.md",
+      "bytes": 4230,
+      "sha256": "8e58909bb641332c62450260f129639fa9ccfdf6f0130fa9b9e9ba4185f9a986"
+    },
+    {
+      "path": "revisions/rev1_snapshot/chhathi_shashthi_puja.md",
+      "bytes": 4052,
+      "sha256": "3f67205b860b5540cf6bf1a9016590bdc3abd2f68a73dcea9bb44c2919089385"
+    },
+    {
+      "path": "revisions/rev1_snapshot/coin_minting.md",
+      "bytes": 4464,
+      "sha256": "7a003895582ac5aa132f5944560d22695b1e5289300e97d24021a95ec47a66f2"
+    },
+    {
+      "path": "revisions/rev1_snapshot/contracts.md",
+      "bytes": 4415,
+      "sha256": "044668528735dc1af8c519496bbf5ac998b9d159d9d62a954a7eca0f974f6ce5"
+    },
+    {
+      "path": "revisions/rev1_snapshot/corpus.md",
+      "bytes": 68349,
+      "sha256": "f06c7b88f7efcd0d7447fb07b1af0497f9d108b36ba740f11ec5640e32f3f6b1"
+    },
+    {
+      "path": "revisions/rev1_snapshot/cradling.md",
+      "bytes": 4125,
+      "sha256": "1fdd99fc500c50644e1dd9b59762c7e22c226861e79d4d7a139998def9ae1c57"
+    },
+    {
+      "path": "revisions/rev1_snapshot/debt_repayment.md",
+      "bytes": 4742,
+      "sha256": "0f722ad14f37bae63d495fa5bd74d2380a57c377434f6c0422f44d17278425ff"
+    },
+    {
+      "path": "revisions/rev1_snapshot/diksha.md",
+      "bytes": 5577,
+      "sha256": "60bdf2fbaeebc63c58a600f922e6c7f61899a1d4cd773d092fd526bae17eeb39"
+    },
+    {
+      "path": "revisions/rev1_snapshot/dviragamana.md",
+      "bytes": 4557,
+      "sha256": "a4a8aec546278d4feaf126ac9c60b2b1d08be56cdb512fe1335304a7cce7da3e"
+    },
+    {
+      "path": "revisions/rev1_snapshot/garbhadhana.md",
+      "bytes": 5537,
+      "sha256": "0de08c44ac74217b66078d1023c056bfd37d6a6e4ae7ffb366155adca8cf035f"
+    },
+    {
+      "path": "revisions/rev1_snapshot/gold_jewellery_purchase.md",
+      "bytes": 4828,
+      "sha256": "c6942b620df3c5cc927ac45137f24e48c764805d016eacd2f8a7a2c410cc16fa"
+    },
+    {
+      "path": "revisions/rev1_snapshot/grain_storage.md",
+      "bytes": 4533,
+      "sha256": "22f4b939f6f8a3b051938c6eee2f801bf7602529fdc079f5cab80f0cf4b19e5e"
+    },
+    {
+      "path": "revisions/rev1_snapshot/griha_pravesh_after_travel.md",
+      "bytes": 4833,
+      "sha256": "d9f7e3bd3434d1e5eb46cba29db589c3ee24c657db2f9c622c1c4906b0cd7ba8"
+    },
+    {
+      "path": "revisions/rev1_snapshot/griha_pravesh_new.md",
+      "bytes": 6660,
+      "sha256": "488eacbf8ad53b9a314cd576cec1ee523099c84e6598ea16249599f30a4a9827"
+    },
+    {
+      "path": "revisions/rev1_snapshot/griha_pravesh_old.md",
+      "bytes": 4879,
+      "sha256": "40242b4152920b2fedda54f316a453f103871a372bf47e6108ed9ba2d4d14618"
+    },
+    {
+      "path": "revisions/rev1_snapshot/harvest.md",
+      "bytes": 4986,
+      "sha256": "7142af7e3df24b739e154aade2f58802bf372996b36c741f54922fce1b1b00c7"
+    },
+    {
+      "path": "revisions/rev1_snapshot/idol_pratishtha.md",
+      "bytes": 6364,
+      "sha256": "879a609e4046cb3195e818125fbe880bba1620a705d2b462846ec09d95d0dae4"
+    },
+    {
+      "path": "revisions/rev1_snapshot/jatakarma.md",
+      "bytes": 5316,
+      "sha256": "dc6b8f46b0fb21a88364f8b045029aeb9b8bfaa77024fd3ea243d488d367e1a2"
+    },
+    {
+      "path": "revisions/rev1_snapshot/jewellery_manufacture.md",
+      "bytes": 4225,
+      "sha256": "940d2d61ccf602cbf23e665dfb243519ab3d3a35acccdbae1287f17b60a3eeda"
+    },
+    {
+      "path": "revisions/rev1_snapshot/jewellery_wearing.md",
+      "bytes": 4108,
+      "sha256": "e62b642bf8bf5a02d9e467b925f99c3ce19bf15da6aa09561fe74c09bbbbc423"
+    },
+    {
+      "path": "revisions/rev1_snapshot/karnavedha.md",
+      "bytes": 5374,
+      "sha256": "e160967e806f5ecd86d5d8bde6a902b85c7b249b71b85fd63e0460da0b707a59"
+    },
+    {
+      "path": "revisions/rev1_snapshot/keshanta.md",
+      "bytes": 4485,
+      "sha256": "a9beee94c3b5382ecf4b987425a7221cbd6dae07a68c3d2f77293cf19271df75"
+    },
+    {
+      "path": "revisions/rev1_snapshot/legal_matters.md",
+      "bytes": 4512,
+      "sha256": "6e5b4003ee84e51e5cca9428bb6b35f0d33739cfe18cfc7c3e44202d4f399879"
+    },
+    {
+      "path": "revisions/rev1_snapshot/loans.md",
+      "bytes": 5378,
+      "sha256": "e69dd4c8fe65edb8c9bc5fac8987a4b2e47f4219eafcd561ac79f0330e98a022"
+    },
+    {
+      "path": "revisions/rev1_snapshot/medicine_preparation.md",
+      "bytes": 4532,
+      "sha256": "3c09ab971b329208f709af66d35618cf76b5a417816c44c7e71adcee2c694f10"
+    },
+    {
+      "path": "revisions/rev1_snapshot/mundan_chudakarana.md",
+      "bytes": 6366,
+      "sha256": "314c1ce17af36c49c76ca5d87136f5a0ba252c9fce60788424ace250729973fd"
+    },
+    {
+      "path": "revisions/rev1_snapshot/namkarana.md",
+      "bytes": 5734,
+      "sha256": "be42fc563cc0977a5096f9fab1941db49670fd79cea5484a8b604dd0284bf192"
+    },
+    {
+      "path": "revisions/rev1_snapshot/new_clothes.md",
+      "bytes": 4634,
+      "sha256": "63e900dbd6748df13f5b2fb9f8b6a9061bce6ec85746e57fdced843728d196ee"
+    },
+    {
+      "path": "revisions/rev1_snapshot/new_grain_eating.md",
+      "bytes": 4130,
+      "sha256": "3a589dc043baaaea261fac1ae25bc522de1f1d1ed8e09a25b66c4dfccd9db419"
+    },
+    {
+      "path": "revisions/rev1_snapshot/new_job.md",
+      "bytes": 4507,
+      "sha256": "9d55242090ceb287f0e5137a26723fcf26b4de7e67bf1094f75eadb3defd2c36"
+    },
+    {
+      "path": "revisions/rev1_snapshot/nishkramana.md",
+      "bytes": 5249,
+      "sha256": "2f497ad46341dff0d1271dc2ec522b22d7d71a396d530c1fee93fd53022321e6"
+    },
+    {
+      "path": "revisions/rev1_snapshot/ploughing.md",
+      "bytes": 4450,
+      "sha256": "e853a0746bb3f5cdacd852f97a0781b6cf02622f8ce104e82746919704f66134"
+    },
+    {
+      "path": "revisions/rev1_snapshot/property_purchase.md",
+      "bytes": 5602,
+      "sha256": "13e03131b2b022cf826a3ddad6bc750f34f0b8933484cf21ce55dcd081fd2c4f"
+    },
+    {
+      "path": "revisions/rev1_snapshot/pumsavana.md",
+      "bytes": 7237,
+      "sha256": "3a6c184c7fe68ce0dec336676c135589cd9cf3308dccc485e638b69f3a0607ba"
+    },
+    {
+      "path": "revisions/rev1_snapshot/royal_coronation.md",
+      "bytes": 4480,
+      "sha256": "d82db685717483dfec6ab3217fbb4c45fe07636058ccbe12fc2d8dfed338a672"
+    },
+    {
+      "path": "revisions/rev1_snapshot/rules.json",
+      "bytes": 104035,
+      "sha256": "2c7b30613263a9e98e334efdac44439a969811d8cfa6baefe90f4e10b7c0d39c"
+    },
+    {
+      "path": "revisions/rev1_snapshot/sagai_vagdana.md",
+      "bytes": 4842,
+      "sha256": "32c9a8cc15c48284a492381c9dce46a0808ab9a39077e04c1b489f4cfc63f3f1"
+    },
+    {
+      "path": "revisions/rev1_snapshot/samavartana.md",
+      "bytes": 4972,
+      "sha256": "2455b1ec3d720a91ec77228535ffde77bf16407dd45b2755ff30307186c1116b"
+    },
+    {
+      "path": "revisions/rev1_snapshot/shaving.md",
+      "bytes": 4540,
+      "sha256": "7103355e99acd797b51ad5a525799be1eed4553355d74ab23396280dddf60188"
+    },
+    {
+      "path": "revisions/rev1_snapshot/simantonnayana.md",
+      "bytes": 7382,
+      "sha256": "5e31edc8e6b732bd1545e598c7222299cc74ceb19a678c772a59c07f92d26ef2"
+    },
+    {
+      "path": "revisions/rev1_snapshot/sowing.md",
+      "bytes": 5358,
+      "sha256": "137c444ed2e86e4cd48e75e210ffe299f8ca5b9311d2428bf7e0b53f83dd5255"
+    },
+    {
+      "path": "revisions/rev1_snapshot/starting_medicine.md",
+      "bytes": 5278,
+      "sha256": "dfd6f87a2a8302d0b61930694a48fd0e4dd88467aa7b6aaba93047e2c690b2f1"
+    },
+    {
+      "path": "revisions/rev1_snapshot/surgery_medical.md",
+      "bytes": 5006,
+      "sha256": "5b8b0a19c0f5811440de697c2b75185bea854938761715c73e75932e5427ba1b"
+    },
+    {
+      "path": "revisions/rev1_snapshot/travel.md",
+      "bytes": 6920,
+      "sha256": "c70452e9b2624155d2c8112438a318fb11d0d6842c7757c5cdc4692844a98f12"
+    },
+    {
+      "path": "revisions/rev1_snapshot/tree_planting.md",
+      "bytes": 4469,
+      "sha256": "bb09ff8114a8b3f3ff335cc2b46aab55c50a24c8071903360c4e5ad1c57bb76e"
+    },
+    {
+      "path": "revisions/rev1_snapshot/upakarma.md",
+      "bytes": 4188,
+      "sha256": "e20e340ebaba93240c99f389b108074743ff5e3bf3153410cc78fc06981b94b9"
+    },
+    {
+      "path": "revisions/rev1_snapshot/upanayana.md",
+      "bytes": 6322,
+      "sha256": "9790e350a72a583d346fa9722cfb215aac0dbe56bb39e1ce941c4079fb8b987a"
+    },
+    {
+      "path": "revisions/rev1_snapshot/upaveshana.md",
+      "bytes": 4130,
+      "sha256": "6fde65cef63e9effc71fc24d44b1ba703825dbe741c55f6b45f086535b86b548"
+    },
+    {
+      "path": "revisions/rev1_snapshot/validation.json",
+      "bytes": 337,
+      "sha256": "5f8bda0b4af0726d80d4c6f508920007b26f7a6171c132bf85992dc1361e4d08"
+    },
+    {
+      "path": "revisions/rev1_snapshot/vastu_shanti.md",
+      "bytes": 4920,
+      "sha256": "0a3eea4cbd5a32e4a3ec8c8e6ed09be568df6de5d88d539051ee87a13afc3e42"
+    },
+    {
+      "path": "revisions/rev1_snapshot/vedarambha.md",
+      "bytes": 4145,
+      "sha256": "3eaebbbf16731365bc603d0808d982a3750dc127e549f8cedce56147b9777f59"
+    },
+    {
+      "path": "revisions/rev1_snapshot/vehicle_purchase.md",
+      "bytes": 5426,
+      "sha256": "4c4106f10d56423aa27f40985eddcd99dd32ebe05ca177251a32bc0422f2b759"
+    },
+    {
+      "path": "revisions/rev1_snapshot/vidyarambha.md",
+      "bytes": 5260,
+      "sha256": "be1f89f0e4db9adea1607cab79362015b1ba31328298bd8a15291448dbd902fe"
+    },
+    {
+      "path": "revisions/rev1_snapshot/vivah.md",
+      "bytes": 9668,
+      "sha256": "28d134b731207a0164ec374e294fab918efcf2bb15fb897bff28742396a57c94"
+    },
+    {
+      "path": "revisions/rev1_snapshot/well_digging.md",
+      "bytes": 5534,
+      "sha256": "10324fa43e6b166902452e034f1eb697811e57b7df0980308729576da6109d83"
+    },
+    {
+      "path": "revisions/rev1_snapshot/yajna_havan.md",
+      "bytes": 5558,
+      "sha256": "94ddf18ed8a983d62dd9604bf8f5f77468f2fa0f331c126f967191a2a4141e44"
+    },
+    {
+      "path": "royal_coronation.md",
+      "bytes": 3678,
+      "sha256": "b36d937c14721b1ab4aa72389d7f1f145a6ed37478587cc2ddadbaa8a3395cdf"
+    },
+    {
+      "path": "rules.json",
+      "bytes": 580673,
+      "sha256": "98289aabff1334021321ddcf2f8f5670b0e7da8c972c7c5be7b09ad1502e1283"
+    },
+    {
+      "path": "sagai_vagdana.md",
+      "bytes": 2918,
+      "sha256": "277dccf8cb6ddf0da37f2c1c8b64b30314513738983ddaeaad50102b92b564a5"
+    },
+    {
+      "path": "samavartana.md",
+      "bytes": 3192,
+      "sha256": "9296f7cfb88dc8c6383e41128a1438df3f55a6a457ecddfb357dc6a56e2857d4"
+    },
+    {
+      "path": "shaving.md",
+      "bytes": 2616,
+      "sha256": "955f6caacccbd10c37fa9affe0efd84229c8b59be491a94a248e6705275ea271"
+    },
+    {
+      "path": "simantonnayana.md",
+      "bytes": 17352,
+      "sha256": "a9b5ab084223c56404b6b06ba7bf5b52ff61b524253b952112959fe59574d6f7"
+    },
+    {
+      "path": "source_scope_register.json",
+      "bytes": 20921,
+      "sha256": "f8475179695c190178c2d0d456f0ed9ea8786be3c730ffb9c921cb250431f11c"
+    },
+    {
+      "path": "source_scope_register.tsv",
+      "bytes": 11605,
+      "sha256": "45682bc8477d7791e1417dff593d4e8df7ec7b7f550b7b54cb1d22f4c903f5a3"
+    },
+    {
+      "path": "sources/Jyotirnibandh_metadata.json",
+      "bytes": 6670,
+      "sha256": "258b6de02f2e2954f41d9b5cf0fdd4b6f416e9f8f6589319f3623ca857ff1c50"
+    },
+    {
+      "path": "sources/MuhurtaGanapati1885NavalKishorePress_metadata.json",
+      "bytes": 10937,
+      "sha256": "2bd3aa058eaf97f1b03fc99b7bfeaf1485b859cc67b9fda01eac4af9177d7ce5"
+    },
+    {
+      "path": "sources/crzy-muhurta-martanda-with-martanda-vallabha-commentary_metadata.json",
+      "bytes": 11498,
+      "sha256": "2462d61131cfbcd872052b6417811becb5c3bbb02b80b30279bc25de3f90f7b4"
+    },
+    {
+      "path": "sources/dharmasindhu_meta.json",
+      "bytes": 9727,
+      "sha256": "fea7b4a28424f5f38c57a7cdbcc79934fd735325d871a1f081c83e9f6f4e6a71"
+    },
+    {
+      "path": "sources/jyotirnibandhaofshivarajaranganathashastrivaidyaanandashram85astrology_202003_740_H_metadata.json",
+      "bytes": 11405,
+      "sha256": "5299834d7b092b8c937dc66946dd775ec34cc3ce27792f1aab42b5c54f31fe92"
+    },
+    {
+      "path": "sources/kalaprakashika.pdf",
+      "bytes": 6887265,
+      "sha256": "b4169b4883d6f92085d516a623c8c52f6a2a313476925071c33ff649aa5644b6"
+    },
+    {
+      "path": "sources/kalaprakashika_meta.json",
+      "bytes": 6145,
+      "sha256": "471574961d529b05a99eaa41301ff79697133362dc06e896c4ca7c2833873522"
+    },
+    {
+      "path": "sources/kalaprakashika_ocr.txt",
+      "bytes": 467805,
+      "sha256": "64b847d0b04a6c8a56742c01e150e468ca5c46deb407153aa8fcc9e7bbce8fe9"
+    },
+    {
+      "path": "sources/kalaprakashika_pdf_text.txt",
+      "bytes": 520253,
+      "sha256": "54d25c2618d425a9eda973bdc49954ce8686a8d8324dc14a1dc53ba966a97a65"
+    },
+    {
+      "path": "sources/mc_piyushadhara_meta.json",
+      "bytes": 8322,
+      "sha256": "a38e5e5ac850e7b8422d3a8e5390486e84ee5e3dc1bdfd8de74aa57fc86bc138"
+    },
+    {
+      "path": "sources/nirnayasindhu_index.html",
+      "bytes": 127203,
+      "sha256": "38e11b33b435a5273923a2d6c092dcabcd70148494e11e84526626a4072b36e1"
+    },
+    {
+      "path": "sources/nirnayasindhu_meta.json",
+      "bytes": 7956,
+      "sha256": "4906ddc95bc80e1bd50c0da655451b04f9a10037e9bd45c133066e6bfee20025"
+    },
+    {
+      "path": "sources/rev2/MC_contract_hits.txt",
+      "bytes": 13087,
+      "sha256": "127c561f7685f92cfd3605da1d66d10654c7ac30a98d395132b522d562805753"
+    },
+    {
+      "path": "sources/rev2/apastamba.html",
+      "bytes": 850564,
+      "sha256": "7756fdb9a9bb1a1af017874878a8eac27484cb2812ab73b5a3559d239edac0bc"
+    },
+    {
+      "path": "sources/rev2/apastamba.txt",
+      "bytes": 604400,
+      "sha256": "55c4bd9045589e620643fcd1e838529295fd13f6286095cad6092ec3dfbc86e1"
+    },
+    {
+      "path": "sources/rev2/ashvalayana.html",
+      "bytes": 145980,
+      "sha256": "ae0ebd70f19739c17f05b8ac8ac3aa11924267af0470804b7cd7c667ef6f8bb8"
+    },
+    {
+      "path": "sources/rev2/ashvalayana.txt",
+      "bytes": 72959,
+      "sha256": "1512b39b329f0dbee1c90f412d7ce9d19d30fa31c61341eb3930470b9ad99fcc"
+    },
+    {
+      "path": "sources/rev2/baudhayana_dharma.html",
+      "bytes": 178489,
+      "sha256": "ca3aa642bc725cde8c607d7bd613dc7b2b9455a7d8a9bb2c7d9b2fc85eb0b675"
+    },
+    {
+      "path": "sources/rev2/baudhayana_dharma.txt",
+      "bytes": 168508,
+      "sha256": "146f59ee8d21c351453687869b85e47c0064c6e5a8b8fdf2f2fb407efae4e7d1"
+    },
+    {
+      "path": "sources/rev2/brahmakarma_21.html",
+      "bytes": 40168,
+      "sha256": "e593be0f857ec05e10879b660890790d70f1d46366c13ea65fb791bc1b072889"
+    },
+    {
+      "path": "sources/rev2/brahmakarma_21.txt",
+      "bytes": 4899,
+      "sha256": "c3e9ec10cba20fc601f0d883912950c44a44903ed5b0687d5681fc4212cd71e1"
+    },
+    {
+      "path": "sources/rev2/brahmavaivarta_2_43.html",
+      "bytes": 61889,
+      "sha256": "2ed222a296496edb965ccc5ddfa0c0a94b9d6b6f8c8d42321534be4a6cc21007"
+    },
+    {
+      "path": "sources/rev2/brahmavaivarta_2_43.txt",
+      "bytes": 24402,
+      "sha256": "6da2f773075d01b6f2c89d4ba2be72d366886e5dffe86da7b5ee13293a00f9ab"
+    },
+    {
+      "path": "sources/rev2/brhadaranyaka.html",
+      "bytes": 170841,
+      "sha256": "2ca225941bed601f8c5a2b41c3cf057b212f0d09c5b89b7071a07e8fba9dcd80"
+    },
+    {
+      "path": "sources/rev2/brhadaranyaka.txt",
+      "bytes": 152437,
+      "sha256": "1102b9f40ea77ecc3bfc14839e4354699263e8ff9bb7949cdd2a567bcc7b906e"
+    },
+    {
+      "path": "sources/rev2/contract_search_hits.txt",
+      "bytes": 44303,
+      "sha256": "653925b4d36d48736a1c6cc0a1843f808d2219ba4ca2de25b2b7f9ae69b702fe"
+    },
+    {
+      "path": "sources/rev2/devibhagavata9_46.html",
+      "bytes": 93387,
+      "sha256": "8f7c74c0c2f7dd73951830ec079f39a934703fbe4a3e02706e0006928ff732ec"
+    },
+    {
+      "path": "sources/rev2/devibhagavata9_46.txt",
+      "bytes": 40483,
+      "sha256": "82ea2fa189d349acbc1b84d57982b03b4738c11c37c688179eab227ace0e4235"
+    },
+    {
+      "path": "sources/rev2/ganapati_djvu.xml",
+      "bytes": 1724069,
+      "sha256": "ed488c96a2735a5b0fc6ae47bccfad72640863b322a8b7a8e0a46edd605c7a25"
+    },
+    {
+      "path": "sources/rev2/ganapati_pages_ocr.json",
+      "bytes": 210284,
+      "sha256": "ad100c99cb2b259a0460f0118d043ddbb0a5e96a518f482b07730fe0fdb4d84b"
+    },
+    {
+      "path": "sources/rev2/ganapati_text.pdf",
+      "bytes": 65293195,
+      "sha256": "5594847db6cdeed2bf54a21884a0d07b86e7fef0b9ee95fe822e4832b6942e5f"
+    },
+    {
+      "path": "sources/rev2/jyotirnibandha.pdf",
+      "bytes": 10532513,
+      "sha256": "bacfcd17072b416146428765a98b3b1faf37cd24cae324f3aacccae0c411f146"
+    },
+    {
+      "path": "sources/rev2/jyotirnibandha_djvu.xml",
+      "bytes": 9482006,
+      "sha256": "539d36576a02d9ff93551a686791627100c64981c071cd75ec87e4d24d51237a"
+    },
+    {
+      "path": "sources/rev2/jyotirnibandha_pages_ocr.json",
+      "bytes": 1909767,
+      "sha256": "c10721b811c4b9f2c928918e3feef4e75d930b55ab37ec2bb2f48a18ea133ce9"
+    },
+    {
+      "path": "sources/rev2/manu.html",
+      "bytes": 2460363,
+      "sha256": "318215a125fd30edc8f801e5a0c82ececa28e21a396055c37b0c0575b5a8d8d5"
+    },
+    {
+      "path": "sources/rev2/manu.txt",
+      "bytes": 768049,
+      "sha256": "27f64658c4ca8e78cabbcde6a9a042048d5515f2e82841691b8058a058cb13e4"
+    },
+    {
+      "path": "sources/rev2/martanda_djvu.xml",
+      "bytes": 2516649,
+      "sha256": "91e58a281f8d75be172f4f50f4af3b425fac9d81fd071eea30788a57bc881939"
+    },
+    {
+      "path": "sources/rev2/martanda_pages_ocr.json",
+      "bytes": 717350,
+      "sha256": "1749c389ed8598d17e3c8ab52472d11dc3c4052a3436ffb1a12f7dc81b71eb48"
+    },
+    {
+      "path": "sources/rev2/martanda_text.pdf",
+      "bytes": 10267250,
+      "sha256": "6bd52caa06959a4414790e12b1407dc2e7b6d8f35c61926f329a104fa0424ee1"
+    },
+    {
+      "path": "sources/rev2/narada_djvu.txt",
+      "bytes": 781897,
+      "sha256": "376d6e5cd1403db90ac1bd6e24c63f97668152b3523ae2ae87babec21e4da84c"
+    },
+    {
+      "path": "sources/rev2/narada_djvu.xml",
+      "bytes": 4982172,
+      "sha256": "b24a46ed0020d208a0a8469955d7763d05fef5d6b98dbe66d3ade7c78ce9d06a"
+    },
+    {
+      "path": "sources/rev2/narada_metadata.json",
+      "bytes": 9692,
+      "sha256": "c751036c0e00457bc40e45faef0aba8a95ee617b16ee48240c76cdbec490da31"
+    },
+    {
+      "path": "sources/rev2/narada_pages_ocr.json",
+      "bytes": 783806,
+      "sha256": "0f59abd7d3fdbe946a84577b6665bb5d8a9b73642a71f82ea177b75abcf8a6be"
+    },
+    {
+      "path": "sources/rev2/piyushadhara_djvu.txt",
+      "bytes": 4164788,
+      "sha256": "6b3de924fc2d118f0cee2a2372fe4bd0724cccbba5211ff231e5ef0f9e0f8b97"
+    },
+    {
+      "path": "sources/rev2/piyushadhara_djvu.xml",
+      "bytes": 20904010,
+      "sha256": "e3dce26c3043cd889623cde657df7d48e24af49e94ce2f1dc47706e50eb7c130"
+    },
+    {
+      "path": "sources/rev2/piyushadhara_pages_ocr.json",
+      "bytes": 4148473,
+      "sha256": "3495440674c0db93e862e844d93f97136f33c3fd8169abe3a0525f0c835eea7d"
+    },
+    {
+      "path": "sources/rev2/piyushadhara_text.pdf",
+      "bytes": 111685585,
+      "sha256": "7bdf1b6458ed4a28aae7cf41dd052cc26c94af9a8f9dfa81db145165631a4ad1"
+    },
+    {
+      "path": "sources/rev2/primary_fetch_log.json",
+      "bytes": 1490,
+      "sha256": "dd939ee1d0c4d5a9c883723206998e96de4282f0722f8952e5760ba87315e662"
+    },
+    {
+      "path": "sources/rev2/raman_djvu.xml",
+      "bytes": 2162734,
+      "sha256": "de0a336a9a6c0e59775ffae7f3e6a464e6224a893abc0362bf9cf9b83eb4a719"
+    },
+    {
+      "path": "sources/rev2/raman_pages_ocr.json",
+      "bytes": 238682,
+      "sha256": "969fcefdc6866ec3273927ff2dbe1ef7b447c79b163e7db57a665669ef8dd7b7"
+    },
+    {
+      "path": "sources/rev2/sankhayana.html",
+      "bytes": 138928,
+      "sha256": "05d7f0f8b10f3f2c6469398224a0861c1cfc381bb7bd775f63d5fe3705677cd1"
+    },
+    {
+      "path": "sources/rev2/sankhayana.txt",
+      "bytes": 107655,
+      "sha256": "532cf767ccfce82a576da5a3d30843468e4e199ccb5715d67020b748796bac16"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf103.png",
+      "bytes": 452679,
+      "sha256": "a5d039458e764837283d1ba5f722282ebe74211cc5280683efadcff6f270273f"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf104.png",
+      "bytes": 454237,
+      "sha256": "1c405fb85e8bb37a50d039bdb3e8a0c2b058a60bb56776be9ee0c7f3ef7ec1fc"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf105.png",
+      "bytes": 519126,
+      "sha256": "cfce8c51d43798c27947c3866704ab03396c4dc32fc8c0a992de62105a40affd"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf128.png",
+      "bytes": 462767,
+      "sha256": "f35c62573fa1cc95b64413fe0deb27910e575f994b252847bd30d6fd9f5c3759"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf129.png",
+      "bytes": 476873,
+      "sha256": "921b615eea36a31edc7d0474e49908f8e48e85634c605ee41fa1601b560f3218"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf130.png",
+      "bytes": 459930,
+      "sha256": "d52da545a5ca45900d48b3fcf01616e114cf64494ab55297bf170af304d6adc1"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf155.png",
+      "bytes": 490690,
+      "sha256": "4951ff989677b1bd004507bf2e4ad743ef5fcdf041f330d255e8c5e31c0c1602"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf156.png",
+      "bytes": 481122,
+      "sha256": "c6f022d831323efc3c1edd9009e1bcddd2f9937129af8f50631d097fec0ce60a"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf164.png",
+      "bytes": 549943,
+      "sha256": "24396503c0c2a0de9c3e2701cbf677319d9285b7dadb98157ef95ea65dfe41dd"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf20.png",
+      "bytes": 598743,
+      "sha256": "85069cdc173b86fa11bee6c725cb78072faaa856bc5a4175cc373195cc728591"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf21.png",
+      "bytes": 646716,
+      "sha256": "894785317e433899dca7c7bc9f619fcc1db866ddc5fa7391536717564806be44"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf24.png",
+      "bytes": 640873,
+      "sha256": "3c08090bc73164cb127a680a4b4c88ada8d19b049e9ef65ada90854303408818"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf25.png",
+      "bytes": 618986,
+      "sha256": "69987c01e213cff5030e69092b01d1e33b3d8fa426ec0ad51c5b640ebaca3540"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf26.png",
+      "bytes": 677674,
+      "sha256": "ea8222a5d96da5792b60e140a0a28190bca0e2cc85c4d6885acd8750dc6d18d1"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf27.png",
+      "bytes": 691692,
+      "sha256": "ccefa677ad657bf2b380df7b0e78044501a9893aca3b3639392dd27ee5ab93e4"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf61.png",
+      "bytes": 504488,
+      "sha256": "a50cb6a9f2959ece9429c5896a5a9130dfed8d96a5a26850a5d960864cfb70e0"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf62.png",
+      "bytes": 494659,
+      "sha256": "9639b3b78898affb4413f26b9dc1ea4b637a5f192438c86ff69b52e5d7aaaade"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf63.png",
+      "bytes": 429465,
+      "sha256": "9e30adf64a5e7ac1f45c00b2fdb2e98a0641558fef22b5c754f7926ea4e9c272"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf64.png",
+      "bytes": 480093,
+      "sha256": "99422470ccacd44771e5c85f39c261a947717c4336f074d39e752ab05b949c4e"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf65.png",
+      "bytes": 493857,
+      "sha256": "063429e588470d172e57dc2dbfbfdb16d943cd0b62549cc437d8a517b65cc540"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf67.png",
+      "bytes": 488250,
+      "sha256": "da195680498d05776173a187f241464f0d6347202ef7f52f22da82e014832f78"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf68.png",
+      "bytes": 454805,
+      "sha256": "7daa128f51258599fba1195cb4d548348ef8690b6395296dc242d3962a40adc7"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf93.png",
+      "bytes": 472257,
+      "sha256": "453dd93aba1b3d7dc40f8452901e38a3abbeb54014c50c7cd4988dbb097aef06"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf94.png",
+      "bytes": 478985,
+      "sha256": "fde70323355620a6df5c86923b00b1e3a20bb695cf6784344fece57451856b76"
+    },
+    {
+      "path": "sources/rev2/scan_checks/Raman_pdf95.png",
+      "bytes": 493526,
+      "sha256": "19a414cfb951c1da67c7d6607f63ab36b836e685dfc96fcf4b5d7f8d427156dd"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_pdf3.png",
+      "bytes": 3180735,
+      "sha256": "b478f59d17de9eeea2b8f7a91b7d056d317f4b4ec7d5b68849b07741119587a3"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_pdf40.png",
+      "bytes": 2296687,
+      "sha256": "1d144581e9546e7c883205d2c17d084b172cdedbcebea91c3e67a5ea887e11bb"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_pdf41.png",
+      "bytes": 2409551,
+      "sha256": "ccbe34ffee29f2175ea2c2d8327e3faf0b8cc2b1797136c4c2dd133b62345e6d"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_pdf97.png",
+      "bytes": 2274476,
+      "sha256": "907f45b2b200abe1124887d3a7280df9387709fd2479778d42e45c05e4c1535c"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_text_pdf194.png",
+      "bytes": 3662658,
+      "sha256": "d6975c290a0e3d17b1741ad1c4166238fb39fc6fd2e140f2a0cdab5bb6f78145"
+    },
+    {
+      "path": "sources/rev2/scan_checks/ganapati_text_pdf196.png",
+      "bytes": 3688206,
+      "sha256": "dcd85785dcdc2bd8f5f6c511c4d30896dd9d519fa0264d3af88cfa774a9302a4"
+    },
+    {
+      "path": "sources/rev2/scan_checks/jyotirnibandha_pdf129.png",
+      "bytes": 1043872,
+      "sha256": "04e7a04ee8ec9448b78cef27c29aae10d2f4abfa286506e756a2b66bf7a1f96b"
+    },
+    {
+      "path": "sources/rev2/scan_checks/jyotirnibandha_pdf2.png",
+      "bytes": 233903,
+      "sha256": "79e7d1eba64dfd5be4746e60b215d4a9b9aeae1b140b1335f3ad60f89f58ce6b"
+    },
+    {
+      "path": "sources/rev2/scan_checks/jyotirnibandha_pdf253.png",
+      "bytes": 1035723,
+      "sha256": "4d86e67a16706675694670e2d23a8a937646453a09283b561d4583cc7393eee8"
+    },
+    {
+      "path": "sources/rev2/scan_checks/jyotirnibandha_pdf355.png",
+      "bytes": 442979,
+      "sha256": "fd8b31ea6303c83dcd561002840122cc6acd5aad4599412fbbb57f17e7a00cfa"
+    },
+    {
+      "path": "sources/rev2/scan_checks/martanda_pdf131.png",
+      "bytes": 1136834,
+      "sha256": "8c83f30b48e1e0c533952c0eb9ed33622752cb8451a034bb183b1efc6485a674"
+    },
+    {
+      "path": "sources/rev2/scan_checks/martanda_pdf132.png",
+      "bytes": 1176707,
+      "sha256": "926b9096500daa2fe10c10d96ec5ac0ce4c46ab940bda7942e28a0da7191733e"
+    },
+    {
+      "path": "sources/rev2/scan_checks/martanda_pdf20.png",
+      "bytes": 1253164,
+      "sha256": "3419a13c9d3b957572f6a5368dec3e9b6b14be549670af555ddacc04b23d0202"
+    },
+    {
+      "path": "sources/rev2/scan_checks/martanda_pdf3.png",
+      "bytes": 2732161,
+      "sha256": "7a995d2ea18bb5e988c219c35c908626eb82a4bf2ed6f7e1c75f6cea12dd9f5f"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf138.png",
+      "bytes": 2718772,
+      "sha256": "b6c255a99f0173149aecbb54939f81c0453e10a428ad2fd203d761c6a916cf3c"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf139.png",
+      "bytes": 2592673,
+      "sha256": "15ae1743bd4cbdecb998fe016ce0cf103bdfef011e6bf9c5c1ecffe998af5b55"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf161.png",
+      "bytes": 2064795,
+      "sha256": "20cc85cc8e27405c9405d3d1689fe2a996d3eba63f648a30b6787d8e30c56dce"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf162.png",
+      "bytes": 2172349,
+      "sha256": "1a0ecadb176ea05f6cc474144636d367a85cfbcd2f6779746925c6f076927431"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf19.png",
+      "bytes": 2238027,
+      "sha256": "b1ed519c92651d48c2ec8199126d666e7c6b73216a809b6eaafee4bd5aab1b9a"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf288.png",
+      "bytes": 2221545,
+      "sha256": "5a4a2f5b7e248744ff0b7afe2d8a540597dae37421223b4598fcf160b8d61546"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf3.png",
+      "bytes": 2415832,
+      "sha256": "40d521af7a95c0d1195b0b50fb19d53d966fbd17243a56e47ec9ab39e09aee11"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf426.png",
+      "bytes": 2347204,
+      "sha256": "3ef30aa70ed796be6e5403c7b5aca76d28f4ead66216fade10f2286288ce3cea"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf427.png",
+      "bytes": 2006374,
+      "sha256": "ab7fdc8ad0c83174429f0669d08897df6bca1b4d5bb74cbc6ab1f8edb00fa0c4"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf428.png",
+      "bytes": 2336042,
+      "sha256": "7cbc91269d4224da7d46b732dfd3b75d77caecf4dab9657e59996ea511e82642"
+    },
+    {
+      "path": "sources/rev2/scan_checks/piyushadhara_pdf429.png",
+      "bytes": 2246209,
+      "sha256": "2637f90090bc2c1c480d32a54fd97bbacd4926a237e1b3ce6170fe95b0a8daa1"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha1_pdf231.png",
+      "bytes": 682663,
+      "sha256": "31b37a67beefc714cbc164d8ea378f8b689c25804dd163a60c02bc74dba51abc"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha2_pdf13.png",
+      "bytes": 669236,
+      "sha256": "b23c22a868e24662f968fc85008320376989c2417f49a0ccd9b87559d4b77de2"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha2_pdf33.png",
+      "bytes": 966489,
+      "sha256": "f4f02a609d1383453e90d70c315a01815567520fb67827448b110e46a463e422"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha2_pdf34.png",
+      "bytes": 1518596,
+      "sha256": "d89f690fa7890a8799538f6923e83e4f63a9ebd4ccd59b6ddc6f23936a7d5ed4"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha2_pdf41.png",
+      "bytes": 1058922,
+      "sha256": "ac46829d3bbff1c92af2fa67dc8fd017b13d41335c813ec25ee987b672326af4"
+    },
+    {
+      "path": "sources/rev2/scan_checks/vasishtha2_pdf42.png",
+      "bytes": 949234,
+      "sha256": "c99f5d388ae346dcb924ff96860ed195b2fa3edf71e78b219408f8e5d10a1a2b"
+    },
+    {
+      "path": "sources/rev2/vasishtha1.pdf",
+      "bytes": 31831831,
+      "sha256": "52e9ff5bf8007781d5232babc3ea01e08725e05ce15c4208f3c287a3bae2f772"
+    },
+    {
+      "path": "sources/rev2/vasishtha1_djvu.txt",
+      "bytes": 1348615,
+      "sha256": "80dcc48bb9ef5a3be099d140fc4584adef44e683b0ecd317066eb582b68d1935"
+    },
+    {
+      "path": "sources/rev2/vasishtha1_djvu.xml",
+      "bytes": 6681826,
+      "sha256": "9b4e855d36ae2b1e706aab846e279af0c8e9d256cae0b408f7b018b440d05b84"
+    },
+    {
+      "path": "sources/rev2/vasishtha1_metadata.json",
+      "bytes": 9608,
+      "sha256": "0cb93d47689dbb0345a2a3436d1147fdf2878c02e259e7f1703f084f0b9adec7"
+    },
+    {
+      "path": "sources/rev2/vasishtha1_pages_ocr.json",
+      "bytes": 2397946,
+      "sha256": "dfd7f97867d3a1603a695d7046b0432e49ee7e7187796afa46c1f044008e2d26"
+    },
+    {
+      "path": "sources/rev2/vasishtha2.pdf",
+      "bytes": 46901854,
+      "sha256": "a6b454bb0499534027295c9b941b770838d77d35b2669bd89afb20267300e3c4"
+    },
+    {
+      "path": "sources/rev2/vasishtha2_djvu.txt",
+      "bytes": 1774395,
+      "sha256": "848d2c8e558180d4b73d9e746f37cb8d9a8b30009748dd3475ed039aff96fb6e"
+    },
+    {
+      "path": "sources/rev2/vasishtha2_djvu.xml",
+      "bytes": 9027458,
+      "sha256": "deab8eb832defd3e3c406e3d67f94dbd87a62baac814599cff7f149faf65aa29"
+    },
+    {
+      "path": "sources/rev2/vasishtha2_metadata.json",
+      "bytes": 10803,
+      "sha256": "594281f04abcfcc979edc2a4ff83fd653914110c68949873e34b0ce7e2559406"
+    },
+    {
+      "path": "sources/rev2/vasishtha2_pages_ocr.json",
+      "bytes": 3208916,
+      "sha256": "f487bfbc86bf6e3c2ee81a2fae9a214aa5e973ba55a78c77c0444325b64e1357"
+    },
+    {
+      "path": "sources/rev2/vriddha_vasishtha.pdf",
+      "bytes": 46718368,
+      "sha256": "308803d2087c15e5f9c457d74e9eb879ebeccfc595ee7b4dd3d27568131d55a2"
+    },
+    {
+      "path": "sources/rev2/vriddha_vasishtha_pdf_text.txt",
+      "bytes": 15531,
+      "sha256": "a65a9d939940510fe7ca76054534813e23788439e877a707911964142e738a0f"
+    },
+    {
+      "path": "sources/rev2/yajnavalkya.html",
+      "bytes": 192644,
+      "sha256": "0008e7969022fc71c040ba37ea75ff71cf61bc5c9e39f523f0f804379ae25244"
+    },
+    {
+      "path": "sources/rev2/yajnavalkya.txt",
+      "bytes": 137158,
+      "sha256": "7b1033ee3b1b10e606b638f712476c046afd2c18b3c967da96c9a2b4b07c39ce"
+    },
+    {
+      "path": "sources/raman.pdf",
+      "bytes": 3289548,
+      "sha256": "14768b4674586d59c81ed0b9617b7a5bd0a165388eabf35a77f67d06c3855421"
+    },
+    {
+      "path": "sources/raman_edition_ia_ocr.txt",
+      "bytes": 238966,
+      "sha256": "dfd15e4c22d5edb74797b6e8ed0d6378e26218530c1cf92622cb8f3bb8aa0b1c"
+    },
+    {
+      "path": "sources/raman_meta.json",
+      "bytes": 7021,
+      "sha256": "60b472ec753598c3a76794a933bf35e375ba4eab7dd0143d86e172e885df2ffe"
+    },
+    {
+      "path": "sources/retrieve_sections.py",
+      "bytes": 2120,
+      "sha256": "f1d909b1bf821d69b1a08c464436158ec8b367f1c4ce32effcb5ad61176eac27"
+    },
+    {
+      "path": "sources/sections_manifest.json",
+      "bytes": 6517,
+      "sha256": "348002f8813174d43461233a97e0dfa091d16595a5fd264a2af801bcedc3e253"
+    },
+    {
+      "path": "sources/verified_scan_pages/KP_print112_pdf142.png",
+      "bytes": 361221,
+      "sha256": "410b138e770c196756a4ae863652177dda1264d2fb9e7b9eb06fadf6a10618ce"
+    },
+    {
+      "path": "sources/verified_scan_pages/KP_print61_pdf91.png",
+      "bytes": 346011,
+      "sha256": "13ab5d8b50fdf5fe1b9f36001a84c178d051744db1e1dc5e28f84acc2c8f6f7b"
+    },
+    {
+      "path": "sources/z130617044118.html",
+      "bytes": 44176,
+      "sha256": "01ff0fa8fe4baec834fbf71f3588702249f082c2f272ae44fe4b5d86f33d04fd"
+    },
+    {
+      "path": "sources/z130617044118.txt",
+      "bytes": 18351,
+      "sha256": "0030e393853e357424ec21f071a747fcc8577ea01957e1b3f6fe06698c04a77f"
+    },
+    {
+      "path": "sources/z130617044118_body.txt",
+      "bytes": 16538,
+      "sha256": "57b29ca8035e3ecb381fe7d5df6ef59f3908f5dae49aecce3e959dda77d9c8d8"
+    },
+    {
+      "path": "sources/z130624051105.html",
+      "bytes": 48580,
+      "sha256": "a65516325b4793addbd3718cfca62b5a22e4be55f5cc6d5e00a1c4d2f8ee4920"
+    },
+    {
+      "path": "sources/z130624051105.txt",
+      "bytes": 12685,
+      "sha256": "8dff327204a766f8836a5b2c972b750d594c551cea431e857b195578f72bfe92"
+    },
+    {
+      "path": "sources/z130624051105_body.txt",
+      "bytes": 7924,
+      "sha256": "a01213fb21d6687cd08f5684127d01016315de6db3a06f9d851ed3d411944249"
+    },
+    {
+      "path": "sources/z130624051334.html",
+      "bytes": 75893,
+      "sha256": "f0ada4d69c9bb7369b647c833d2f49b58a060c9ed9c556e426fccbc94a9e3772"
+    },
+    {
+      "path": "sources/z130624051334.txt",
+      "bytes": 39513,
+      "sha256": "74e0f2a10ca650a47fb90a7f42bccab119cb1c65f8dfa6f0330d28f21cca3c6c"
+    },
+    {
+      "path": "sources/z130624051334_body.txt",
+      "bytes": 8487,
+      "sha256": "bbe5c3a2a92ef13bc01fd1832ce234a994caf3edfdea1e4ef67da91ccfe3b7fb"
+    },
+    {
+      "path": "sources/z130624051529.html",
+      "bytes": 55418,
+      "sha256": "c828f85420bd01a68111e63bc04081d5af0d2e4c89ca55468dc0e12bb40d960c"
+    },
+    {
+      "path": "sources/z130624051529.txt",
+      "bytes": 19399,
+      "sha256": "2b9a2ff72816c5f2324096ac7be8626d55162425891b7fa80a06618e2f289aef"
+    },
+    {
+      "path": "sources/z130624051529_body.txt",
+      "bytes": 5622,
+      "sha256": "28d14e4df39becee93b75b78c7282ea95f22172e7579f9d9452282a28934ac7a"
+    },
+    {
+      "path": "sources/z130710000356.html",
+      "bytes": 44278,
+      "sha256": "fe0d1704b5a4236be0df084948dfd8de81d3a2a42f105211e478cc0a09303326"
+    },
+    {
+      "path": "sources/z130710000356.txt",
+      "bytes": 8230,
+      "sha256": "e689471300705731ff889512ac9c3e1c374f2f286beff1527f1430481039e7c1"
+    },
+    {
+      "path": "sources/z130710000356_body.txt",
+      "bytes": 3116,
+      "sha256": "fe8ac5c01c8f09606dd756031aabfb9b42d9b7fc9029a254f4044804bcccf368"
+    },
+    {
+      "path": "sources/z130710000702.html",
+      "bytes": 49136,
+      "sha256": "15ca810fc7106f0f416df6693b40196cc9b1117ed86b6492b758efa3dfe646d0"
+    },
+    {
+      "path": "sources/z130710000702.txt",
+      "bytes": 12442,
+      "sha256": "61ed3f903c7f3a5f518a42ee52e1c6c13e4ba609e4583f021e8d1b59a03704be"
+    },
+    {
+      "path": "sources/z130710000702_body.txt",
+      "bytes": 7465,
+      "sha256": "65ff065f19b38013f214b021819b2b9aa4117721fcf86bc0d5211ab9c4f63b23"
+    },
+    {
+      "path": "sources/z130710000944.html",
+      "bytes": 47034,
+      "sha256": "78ca8184f3462e58854fbdd97f6437c38aaedf82873ea7b49be56c640a6ed291"
+    },
+    {
+      "path": "sources/z130710000944.txt",
+      "bytes": 11181,
+      "sha256": "96bffd1573828f4237de006ff732f530d27c1e16c1d8c2ea1d0f66f5b9ed5670"
+    },
+    {
+      "path": "sources/z130710000944_body.txt",
+      "bytes": 6355,
+      "sha256": "6a1a9e9dd0ac0224ef2b917b391a7c1ed9d2d30da3534e512ebdc3d10cd27aa8"
+    },
+    {
+      "path": "sources/z130710001220.html",
+      "bytes": 45417,
+      "sha256": "0a8f70ede4694c1d1808cd4a7fdbce91be648081575f0e39e5bad97fcd2b5f90"
+    },
+    {
+      "path": "sources/z130710001220.txt",
+      "bytes": 8508,
+      "sha256": "6b5f9c8b2d67ff8f3649dcf70955d006cea2171eaae9b2cf4a790f2e80d9fe98"
+    },
+    {
+      "path": "sources/z130710001220_body.txt",
+      "bytes": 3589,
+      "sha256": "6d887f4b1ac45648ecd2adc3d598381f1522a7b8b214cf00d5e5782e2a349045"
+    },
+    {
+      "path": "sources/z130710001733.html",
+      "bytes": 48288,
+      "sha256": "38e3a4da3a43284f7f7f6978245a5390d4dead2bb6ea2d1f703d981f0aac059d"
+    },
+    {
+      "path": "sources/z130710001733.txt",
+      "bytes": 11904,
+      "sha256": "295a9c311727259752f4faf928eaa89753a5504a56e033bd247c89b401093408"
+    },
+    {
+      "path": "sources/z130710001733_body.txt",
+      "bytes": 6869,
+      "sha256": "67bcacdfe10bcb2b0ced035c031a5acd71d4ccf5a75b1059a11a716f5d412408"
+    },
+    {
+      "path": "sources/z130726001758.html",
+      "bytes": 79147,
+      "sha256": "02c7239f11a6d633214ad71a469403dca64dec087799c2e47cb7439f195fcc03"
+    },
+    {
+      "path": "sources/z130726001758.txt",
+      "bytes": 42669,
+      "sha256": "12dedd2c09f6576136f4b2ba4226705549b2d13a5a816374376d67d6a19eab6d"
+    },
+    {
+      "path": "sources/z130726001758_body.txt",
+      "bytes": 9056,
+      "sha256": "9195341b09c5970afcd415c535a732819fd77d527bab5894418163cd5afa09c1"
+    },
+    {
+      "path": "sources/z130726001917.html",
+      "bytes": 53262,
+      "sha256": "2d07c99229cd8073bb7d4d55b1b0f41f3df779de8ac57e68f64a3565261116e7"
+    },
+    {
+      "path": "sources/z130726001917.txt",
+      "bytes": 16747,
+      "sha256": "a2459af32cc87088f893007e1acb1da2295e0126878e5337f5acd20245ca0ccc"
+    },
+    {
+      "path": "sources/z130726001917_body.txt",
+      "bytes": 4313,
+      "sha256": "41ea40301d61d89a6f4b038e97f2a9304b5850fcee4f4030e4536181e13c0da8"
+    },
+    {
+      "path": "sources/z130726002035.html",
+      "bytes": 132902,
+      "sha256": "610c6da1e3e8854f95c6406afd0611ebde95e8ba01a585305f5f5e6233a5e0cb"
+    },
+    {
+      "path": "sources/z130726002035.txt",
+      "bytes": 95764,
+      "sha256": "0162a0df320962d0d3d7cde7e4d84ec15a10593df8fc8dc443a93481cea728a2"
+    },
+    {
+      "path": "sources/z130726002035_body.txt",
+      "bytes": 6402,
+      "sha256": "e1cb3b117a3b47d36446479df35fd3daa5814d786809c5fe0a407aabfe248a36"
+    },
+    {
+      "path": "sources/z130726003514.html",
+      "bytes": 53265,
+      "sha256": "ebffbd26cbbb8612cefee92ad14167e18886ba471dce8b5a7d6244b164016d0d"
+    },
+    {
+      "path": "sources/z130726003514.txt",
+      "bytes": 17186,
+      "sha256": "50268903f14b007e3adc43699340dcc4477ddc542c1676b2fc9f30fc528d3890"
+    },
+    {
+      "path": "sources/z130726003514_body.txt",
+      "bytes": 10279,
+      "sha256": "b1d3b2f679e1a0e32c5726bd8e2d63549a60353c30d9e74c83a8f35e140837a9"
+    },
+    {
+      "path": "sources/z130726005726.html",
+      "bytes": 58407,
+      "sha256": "79bd1b1ab4f07913331dc1e532594482d768cfd0058f80262594c68f19fefc69"
+    },
+    {
+      "path": "sources/z130726005726.txt",
+      "bytes": 22172,
+      "sha256": "3c59ba6f975422d5559b640906ea6706fb15bb62b5d7acc1c8cfaf1f48447c01"
+    },
+    {
+      "path": "sources/z130726005726_body.txt",
+      "bytes": 16857,
+      "sha256": "c4186cfdcf4caca750e8bb6141d0db404e99be34eb64dfade5548a8d3657541f"
+    },
+    {
+      "path": "sources/z130727004009.html",
+      "bytes": 48195,
+      "sha256": "6560b64efb011ff78682d56db3366e6c89269a2321ee0929ec2397bad6f89951"
+    },
+    {
+      "path": "sources/z130727004009.txt",
+      "bytes": 12155,
+      "sha256": "5663dc73861bdc941194a17e54e3bc0b49935a3612c487e5942584ada874f34f"
+    },
+    {
+      "path": "sources/z130727004009_body.txt",
+      "bytes": 7127,
+      "sha256": "38441db3c989e9bb7e945d7bd3238113ec40db51bea70659c744ad16ad1226b4"
+    },
+    {
+      "path": "sources/z130727004628.html",
+      "bytes": 41758,
+      "sha256": "071f0e3f4fbb3abbe91addb4384c02ef891240123fce8e44a5179952c4ae7e3d"
+    },
+    {
+      "path": "sources/z130727004628.txt",
+      "bytes": 5808,
+      "sha256": "cf4ce261a5fc6f0c751793c7275a1c42e85b0f9c06c959dbf5fe93a565ec6154"
+    },
+    {
+      "path": "sources/z130727004628_body.txt",
+      "bytes": 995,
+      "sha256": "aeef3ea0926b4cc22aca53c139fa3762cfcc8fa404e4b7e7d2993f5b509d7072"
+    },
+    {
+      "path": "sources/z130727004730.html",
+      "bytes": 53615,
+      "sha256": "ed3e86ab07fd3db44cb0e8e51195af03d23cf3515fcdc66f47f9f67289137374"
+    },
+    {
+      "path": "sources/z130727004730.txt",
+      "bytes": 17186,
+      "sha256": "c4eb3f37a1e32a4fe16874f6f7d08c0bf9063898bd531c8d6683b19f29d43fe8"
+    },
+    {
+      "path": "sources/z130727004730_body.txt",
+      "bytes": 12236,
+      "sha256": "5e32b8700adad8f103975cd67df322e3608032abd25d1df6ef83c5f2c40770ce"
+    },
+    {
+      "path": "sources/z130730234058.html",
+      "bytes": 56536,
+      "sha256": "27cb316e42bb057107304498f0f2ec10d0e64321db7906c2220210c79761200a"
+    },
+    {
+      "path": "sources/z130730234058.txt",
+      "bytes": 20332,
+      "sha256": "b1c424101b60417f114af983961c328c9a73a4d5cfe48a293bde9d207f26e3ee"
+    },
+    {
+      "path": "sources/z130730234058_body.txt",
+      "bytes": 15490,
+      "sha256": "81aa4bfac18855b62033a51969a2f275d50a8da670d1dc2e593007a673c24a97"
+    },
+    {
+      "path": "sources/z130730234225.html",
+      "bytes": 54776,
+      "sha256": "23e0b3bbf0995adb0f2b3c82e9b98d5090d3d6d8598406c8a654828a99e0b869"
+    },
+    {
+      "path": "sources/z130730234225.txt",
+      "bytes": 18769,
+      "sha256": "aaa2763e02022da57219f645c63dc4f2e16ad5a29bf2521dafff174262f6b30c"
+    },
+    {
+      "path": "sources/z130730234225_body.txt",
+      "bytes": 13859,
+      "sha256": "750ae0f576750da5e1bac4c0a511b3d3aa21418ab4ccc3c82d9ade36ab9b65b4"
+    },
+    {
+      "path": "sources/z130730234637.html",
+      "bytes": 45202,
+      "sha256": "16dfe607e79f85d44dc48cd6f0396a5aca71c3c92346b4827c692c7d8f94b12e"
+    },
+    {
+      "path": "sources/z130730234637.txt",
+      "bytes": 9367,
+      "sha256": "4579e9e3a74b9aa2b22430044b93a84d542e32baa2e0aed345c349acdc3d388c"
+    },
+    {
+      "path": "sources/z130730234637_body.txt",
+      "bytes": 4587,
+      "sha256": "485e87c51dd47c8055b40867c3055516973a73ccdba7121903061de4f36ff0ed"
+    },
+    {
+      "path": "sources/z130730235453.html",
+      "bytes": 45509,
+      "sha256": "1ffd197bddd3662fd6f0a95903308b575d8bccafd3215e001642dd67aa75cb2b"
+    },
+    {
+      "path": "sources/z130730235453.txt",
+      "bytes": 9163,
+      "sha256": "3b91ed98565bf1c425b517eb10d89d0e1c44b6db45812b5728c9dfb147d692a1"
+    },
+    {
+      "path": "sources/z130730235453_body.txt",
+      "bytes": 4161,
+      "sha256": "537a7617c3f002e8f775cd34b90fab3bb26e7fcf29e386ff2c68d3fb1ab30e60"
+    },
+    {
+      "path": "sources/z130730235803.html",
+      "bytes": 46712,
+      "sha256": "333a44bce0d86d76bea0ba9f8ce8c5aaeaa539b94328781893997f8062c382ee"
+    },
+    {
+      "path": "sources/z130730235803.txt",
+      "bytes": 10389,
+      "sha256": "fa9ede80dcea6d9e177ebf04557576c81c3b017020ff145711402aff2672a7e2"
+    },
+    {
+      "path": "sources/z130730235803_body.txt",
+      "bytes": 4632,
+      "sha256": "1968be36e108f0c2c5f2a0d37ea718e6a99b8527e2fd38a92568c064b41b1b5b"
+    },
+    {
+      "path": "sources/z130731000107.html",
+      "bytes": 48424,
+      "sha256": "edd3fe6d22668af4e5886241925fb6d090cac272eabb845a2ea0e0e467345ee2"
+    },
+    {
+      "path": "sources/z130731000107.txt",
+      "bytes": 12284,
+      "sha256": "e3a70d8c5d0b6451fe41ee348f008e4e377b99f65cccce3b277bab40ca69bf61"
+    },
+    {
+      "path": "sources/z130731000107_body.txt",
+      "bytes": 7260,
+      "sha256": "2e59ccab79d24835f2ce48b717c88ac35f3a6868e3cc50c4920e3a3b690902e3"
+    },
+    {
+      "path": "sources/z130731000349.html",
+      "bytes": 67328,
+      "sha256": "9a275917e1c0f421458a1873f0dc1edd9813f975e9dd28c5546b86a68e1389d4"
+    },
+    {
+      "path": "sources/z130731000349.txt",
+      "bytes": 30697,
+      "sha256": "efe6d3936b8bb6140c1fcfe941033b6839b6aa9bce52113f603f7862eb383a46"
+    },
+    {
+      "path": "sources/z130731000349_body.txt",
+      "bytes": 8257,
+      "sha256": "d28951347310b8cadba13d7c41878a5365aa588bff57353da7998e52e44a712a"
+    },
+    {
+      "path": "sources/z130731000521.html",
+      "bytes": 56716,
+      "sha256": "025ab5c38894abf0edeeb74dbfb0b227b513a402665306493b3f7a49b7d46520"
+    },
+    {
+      "path": "sources/z130731000521.txt",
+      "bytes": 20558,
+      "sha256": "a6c659fb1c78af7792cdbc513b191ca4eefae9de45e1bbc01d4d45d122aa7231"
+    },
+    {
+      "path": "sources/z130731000521_body.txt",
+      "bytes": 15643,
+      "sha256": "65159fdebcbfd72ce7719a9e1db059bb277c64e86dba229772fee74002ee0957"
+    },
+    {
+      "path": "sources/z80422022058.html",
+      "bytes": 43676,
+      "sha256": "f948e98203edca9076f19a0b71e5bcbd4315b353984ce685a19b5a4de6d27dfd"
+    },
+    {
+      "path": "sources/z80422022058.txt",
+      "bytes": 9739,
+      "sha256": "c21fc3cf91315f5114f866723739eb824688ef91d745d04431aa80966318f83a"
+    },
+    {
+      "path": "sources/z80422022058_body.txt",
+      "bytes": 4728,
+      "sha256": "e536051af960aa1045785d233e8aeea33a253645d26cd1098df8581cad51d841"
+    },
+    {
+      "path": "sources/z80512015706.html",
+      "bytes": 46336,
+      "sha256": "bfad516f75704305e3e9630df6684c7c7afbc97cfae51c7007bc6388c1e1e5d6"
+    },
+    {
+      "path": "sources/z80512015706.txt",
+      "bytes": 9839,
+      "sha256": "eddf2da410251ae856692c2eb8d3eba074288955e2870c665d1fae626d070791"
+    },
+    {
+      "path": "sources/z80512015706_body.txt",
+      "bytes": 4347,
+      "sha256": "a10d077e6376b9b6577e732b176ef2cd2042764d34705c22866bdee9541ef73c"
+    },
+    {
+      "path": "sources/z80512015839.html",
+      "bytes": 49250,
+      "sha256": "8e07b2f51be478e1c5a2a4f787acc5350f048af21503524e2f14e50604a5cc50"
+    },
+    {
+      "path": "sources/z80512015839.txt",
+      "bytes": 12663,
+      "sha256": "8ad37a874f1edcdb50359338bd92544c64b0d2ee69bbc1b41cc07a21de038084"
+    },
+    {
+      "path": "sources/z80512015839_body.txt",
+      "bytes": 7193,
+      "sha256": "a4758033c22578e7afacf8039b39752f328855e190ef888e98df9a39b68a7858"
+    },
+    {
+      "path": "sources/z80513225817.html",
+      "bytes": 46473,
+      "sha256": "2be203478d2265713935716bbc5950a0755cde0ba21953f6a0de65a6e0366b29"
+    },
+    {
+      "path": "sources/z80513225817.txt",
+      "bytes": 11646,
+      "sha256": "2078ba110d55c858274211a36ad9c8a33189b7a13525a17860727ae683a4185e"
+    },
+    {
+      "path": "sources/z80513225817_body.txt",
+      "bytes": 6422,
+      "sha256": "19c4c995da4c78fa69dff09c6b2575d1add299f133e8bc86be908a82c05c66f7"
+    },
+    {
+      "path": "sources/z80517015359.html",
+      "bytes": 45348,
+      "sha256": "6015198df89f3b0fab11133e664fd8e8d822557b8c763cf8b6d010909cd56944"
+    },
+    {
+      "path": "sources/z80517015359.txt",
+      "bytes": 8889,
+      "sha256": "78f6356e182392283e0003f8f8cdf1ed2a571c4ef0ed6e2b13dad2710d1fcad4"
+    },
+    {
+      "path": "sources/z80517015359_body.txt",
+      "bytes": 3367,
+      "sha256": "7973cc61d661255431877bf1ae1baa4cf196a5113e0e56af7b2368f7a589655a"
+    },
+    {
+      "path": "sources_sha256.tsv",
+      "bytes": 23588,
+      "sha256": "46425eb97e63d9ca645928fb87b5de65b7774a09918a8480d8bd5577876d12a5"
+    },
+    {
+      "path": "sowing.md",
+      "bytes": 3687,
+      "sha256": "54ef0447b7b8fe60be5dbace76c0138dc78e08a724c584e4ded599011c73c580"
+    },
+    {
+      "path": "starting_medicine.md",
+      "bytes": 3398,
+      "sha256": "148d6790182553abb31e72c064f5003356b028f655acb63e16cee73aa67a0122"
+    },
+    {
+      "path": "surgery_medical.md",
+      "bytes": 8899,
+      "sha256": "d28942dc33c24ce83cf7b947ec8b3afcc26afc1e72ac669353b4009a8e81e07a"
+    },
+    {
+      "path": "travel.md",
+      "bytes": 12959,
+      "sha256": "fc49e47a7f902e6808a1c73b8f91d2ea0e3380dcb55bf0712964bd34e3679c0f"
+    },
+    {
+      "path": "tree_planting.md",
+      "bytes": 2486,
+      "sha256": "9a0abba536a8911a33d188f08af1cd0f40d92c76b2024c3607384060da51b548"
+    },
+    {
+      "path": "upakarma.md",
+      "bytes": 2108,
+      "sha256": "2ab8770dd55ec810a1663d855df1e88fab3fd47f1bd09c8b38102302493092cb"
+    },
+    {
+      "path": "upanayana.md",
+      "bytes": 14956,
+      "sha256": "c7e33fb5561001e8a8aa8039e02d0658cf4cd535dfb9eaa66fe09b922887161d"
+    },
+    {
+      "path": "upaveshana.md",
+      "bytes": 2050,
+      "sha256": "904aa048b9e8bdbaa1741e782919bca7bec21e2dea03e675fb95264c2198b104"
+    },
+    {
+      "path": "validation.json",
+      "bytes": 9742,
+      "sha256": "197cedd8aba92e07f1f14e6acdd81982532aa67f6c044b752066639b2352eb16"
+    },
+    {
+      "path": "vastu_shanti.md",
+      "bytes": 3744,
+      "sha256": "ce47a876ca1a8477361a143a89884522e010d445a0e9d9a8f05ef95ac3698a44"
+    },
+    {
+      "path": "vedarambha.md",
+      "bytes": 2065,
+      "sha256": "c980a13525fdb5f40f7497aa64383e94c98a9a861123e24bdfe14815180c3d56"
+    },
+    {
+      "path": "vehicle_purchase.md",
+      "bytes": 3810,
+      "sha256": "8568e62810c5357225ec13709510d28c129b56d26b4859553950dc0c78fe30c3"
+    },
+    {
+      "path": "vidyarambha.md",
+      "bytes": 4261,
+      "sha256": "13795fc40de8e113031ee2b8dbeacbe5b6706784135a6b3c0481f9381c3a9435"
+    },
+    {
+      "path": "vivah.md",
+      "bytes": 20105,
+      "sha256": "db38dc7a6da5e9300325cf98bd4fc6fa6aea053e0b9d902ff83825190c495816"
+    },
+    {
+      "path": "well_digging.md",
+      "bytes": 3857,
+      "sha256": "aa4fc9f3bde7f21bd675b1c592baf634e3e2c666a0894e013d7eeb06c2b084e9"
+    },
+    {
+      "path": "window_algorithms.json",
+      "bytes": 27069,
+      "sha256": "ee99652c59c10ccb5ba15b2f7f27940b932ef1da7a2a30aab5622c518e25c1a2"
+    },
+    {
+      "path": "window_algorithms.md",
+      "bytes": 26055,
+      "sha256": "c78487482d06dd9feff02a4c5931ba9a9dd919ccd8ddb91eaeb24a9e4ca2be35"
+    },
+    {
+      "path": "yajna_havan.md",
+      "bytes": 4942,
+      "sha256": "4f21f66a900380767e75bf46609b7b3a3113ec57e96c39e2a022f2c332821829"
+    }
+  ]
+}

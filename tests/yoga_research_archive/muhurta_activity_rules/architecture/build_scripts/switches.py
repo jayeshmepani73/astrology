@@ -1,4 +1,4 @@
-"""PASS7D evidence switches (config.optional_flags). SWITCH predicate nodes are specialised to one branch
+"""REV7D evidence switches (config.optional_flags). SWITCH predicate nodes are specialised to one branch
 before evaluation; record roles/states and profile certificates are pre-computed for every switch combination."""
 import itertools
 SWITCH_FLAGS = ['include_adjacent_verse_tags', 'include_cross_source_definitions', 'include_cross_source_readings', 'include_synonym_gloss_decodings']

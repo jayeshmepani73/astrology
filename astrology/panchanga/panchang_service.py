@@ -7,6 +7,7 @@ from typing import Any, Optional
 
 import pytz
 
+from astrology.constants import CHARA_KARANAS, STHIRA_KARANAS
 from astrology.core import (
     format_angle,
     format_date_time,
@@ -1121,7 +1122,12 @@ class PanchangService:
                 ],
             },
             "karana": {
-                "current": Karana(ck_idx).get_name() if 1 <= ck_idx <= 11 else "None",
+                # ck_idx is the karana number 1..60 of the lunar month.
+                "current": (
+                    STHIRA_KARANAS[ck_idx]
+                    if ck_idx in STHIRA_KARANAS
+                    else CHARA_KARANAS[(ck_idx - 2) % 7]
+                ),
                 "windows": [
                     self._fmt_win(i, "karana", tz)
                     for i in self.interval_tracker.collect_karana_intervals(jd_s, jd_e)

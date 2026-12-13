@@ -1,0 +1,379 @@
+# Preparing medicine
+
+
+
+Revision rev6. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+
+
+### MEDICINE_PREPARATION-001
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: source_bundle / split_parent_not_executable
+
+- Revision/change: rev3 / changed_rev3
+
+- [Interp.] 6/8/4/14/9 good;2/12 reject;some1/6/11;movable best,fixed avoid,dual neutral;6/7/8 empty;fixed karanas and nitya-yogas good,Vishti reject.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- supersedes: MEDICINE_PREPARATION-001@rev2
+
+- split_children: ['MEDICINE_PREPARATION-001-P3C01', 'MEDICINE_PREPARATION-001-P3C02', 'MEDICINE_PREPARATION-001-P3C03', 'MEDICINE_PREPARATION-001-P3C04', 'MEDICINE_PREPARATION-001-P3C05', 'MEDICINE_PREPARATION-001-P3C06', 'MEDICINE_PREPARATION-001-P3C07', 'MEDICINE_PREPARATION-001-P3C08']
+
+
+### MEDICINE_PREPARATION-002
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: source_bundle / split_parent_retained
+
+- Revision/change: rev2 / changed_and_split
+
+- [Interp.] The printed text itself permits Chara or Dwiswabhava and immediately rejects common signs. Both incompatible clauses verified; do not repair to fixed signs.
+
+- Citation: Raman, Muhurtha, 1948 first-edition witness, XV p.168
+
+- Edition: B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- supersedes: MEDICINE_PREPARATION-002@rev1
+
+- split_children: ['MEDICINE_PREPARATION-002-C01', 'MEDICINE_PREPARATION-002-C02']
+
+
+### MEDICINE_PREPARATION-003
+
+- Factor/status/class: `lagna_shuddhi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Historical Raman medicine preparation: sixth,seventh,eighth unoccupied.
+
+- Citation: Raman Muhurtha first-edition1948, printed168/PDF156
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+
+### MEDICINE_PREPARATION-004
+
+- Factor/status/class: `vara` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Historical Raman medicine preparation: Sun/Mon/Wed/Thu/Fri.
+
+- Citation: Raman Muhurtha first-edition1948, printed168/PDF156
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+
+### MEDICINE_PREPARATION-005
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Historical Raman medicine preparation:1/6/8/4/9/14/11.
+
+- Citation: Raman Muhurtha first-edition1948, printed168/PDF156
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+
+### MEDICINE_PREPARATION-002-C01
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / split
+
+- [Interp.] Raman medicinepreparation permitsmovableORdualsigns, printedclause1.
+
+- Citation: Raman, Muhurtha, 1948 first-edition witness, XV p.168
+
+- Edition: B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- split_from: MEDICINE_PREPARATION-002
+
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
+
+
+### MEDICINE_PREPARATION-002-C02
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / split
+
+- [Interp.] Raman medicinepreparation rejectscommonsigns, printedclause2; conflictswithdualinclusion.
+
+- Citation: Raman, Muhurtha, 1948 first-edition witness, XV p.168
+
+- Edition: B.V.Raman, Muhurtha, first-edition1948 witness; publisher not title-page verified
+
+- URL: https://archive.org/details/in.ernet.dli.2015.128092
+
+- split_from: MEDICINE_PREPARATION-002
+
+- condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent MEDICINE_PREPARATION-002; source bundle remains authoritative.
+
+
+### MEDICINE_PREPARATION-001-P3C01
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] KP 6/8/4/14/9 good.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C02
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] KP reject 2/12.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C03
+
+- Factor/status/class: `tithi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Some authorities prefer 1/6/11; retain attributed alternative.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C04
+
+- Factor/status/class: `lagna` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Movable best, fixed avoid, dual neutral.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C05
+
+- Factor/status/class: `lagna_shuddhi` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Houses 6/7/8 empty.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C06
+
+- Factor/status/class: `karana` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Fixed karanas good in this source.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C07
+
+- Factor/status/class: `yoga` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Nitya yogas good in this source.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-001-P3C08
+
+- Factor/status/class: `bhadra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Vishti rejected.
+
+- Citation: Kalaprakasika, N. P. Subramonia Iyer translation, XXXI p.163
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://archive.org/details/Kalaprakashika
+
+- split_from: MEDICINE_PREPARATION-001
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of MEDICINE_PREPARATION-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### MEDICINE_PREPARATION-006
+
+- Factor/status/class: `tara_bala` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Same explicit medicine-making/taking heading: exclude birth star.
+
+- Citation: Muhurta Ganapati 11.159
+
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+
+- URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-11?page=3
+
+- [VQ] “विजन्मभे”
+
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### MEDICINE_PREPARATION-007
+
+- Factor/status/class: `nakshatra` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Krittika permits medicinal compounding (samyogaushadha); not a safety/efficacy claim or permission for unknown ingredients.
+
+- Citation: Narada Samhita (Jyotisha) 6.6; printed68/PDF78
+
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+
+- URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/rev3/scan_checks/Narada_pdf78.png
+
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+## Unindexed factors
+
+paksha, chandra_bala, masa, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, apavada, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, event_relative_day, procedure, ritual_direction, ritual_location, sequence, time_of_day, scope; absence is not permission.

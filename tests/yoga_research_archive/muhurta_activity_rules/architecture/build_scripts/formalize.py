@@ -1,7 +1,7 @@
-"""PASS4B text-only formalizer. Accepts a record only when its interpretation text is fully
+"""REV4B text-only formalizer. Accepts a record only when its interpretation text is fully
 parsed into explicit enumerations of one factor kind plus whitelisted connective / polarity /
 activity-scope words. Anything else stays NOT_FORMALIZED with an exact grouped reason.
-PASS4C: class terms (rikta/nanda/jaya/purna/parva, star classes, sign classes) are expanded only through the
+REV4C: class terms (rikta/nanda/jaya/purna/parva, star classes, sign classes) are expanded only through the
 definitions registry (definitions.py -> definitions.json): same_text > same_tradition > cross_source; conflicting
 definitions become selectable record alternatives; an undefined or illegible definition becomes a NOT_STATED node."""
 import re, json, itertools
@@ -46,7 +46,7 @@ RANGE_RE=re.compile(r'(\d+)\s*[-–]\s*(\d+)')
 ATTR_RE=re.compile(r"^(?:Quoted\s+)?(?:[A-Z][A-Za-z\-\.]*\s*){1,3}(?:\(quoted\)|quoted)?$")
 def strip_attr(t):
     """Strip a leading authority attribution 'Name:' / 'Name quoted:' only; any other prefix is kept (and will fail parsing)."""
-    m=re.match(r'^\s*([^:;,()]{1,60}(?:\s*\(quoted\))?):\s+(.*)$',t,re.S)  # PASS4C: J-5 names 'X (quoted):'; the pass-4B regex excluded parentheses (bug)
+    m=re.match(r'^\s*([^:;,()]{1,60}(?:\s*\(quoted\))?):\s+(.*)$',t,re.S)  # REV4C: note 5 names 'X (quoted):'; the rev4B regex excluded parentheses (bug)
     if m and ATTR_RE.match(m.group(1).strip()) and m.group(1).strip().lower() not in ('good','bad','avoid','exclude'):return m.group(2),m.group(1).strip()
     if m and m.group(1).strip().lower() in ('good',):return m.group(2)+' good',None
     return t,None
@@ -109,7 +109,7 @@ def parse(text,factor,ctx=None,full=None):
         if tl=='only':only=True;continue
         if tl in FILL or tl in ('course','path','sun','sun\'s') and kind=='ayana':continue
         if tl in FILL:continue
-        if actw and any(tl.startswith(w[:-1]) for w in actw):continue  # PASS4C: the record's own activity name (e.g. ploughing/harvesting) is scope, not a factor value
+        if actw and any(tl.startswith(w[:-1]) for w in actw):continue  # REV4C: the record's own activity name (e.g. ploughing/harvesting) is scope, not a factor value
         unk.append(t)
     if unk:return None,'UNPARSED_TOKENS:'+','.join(sorted(set(unk)))[:120]
     if not vals and not classes:return None,'NO_ENUMERATED_VALUES'
@@ -130,7 +130,7 @@ def parse(text,factor,ctx=None,full=None):
     res=[]
     _seen_terms=set()
     for tok,term in classes:
-        if term in _seen_terms:continue  # PASS7D: two tokens naming the same class term (e.g. "movable (cara)") resolve once, so a definition variant is chosen once
+        if term in _seen_terms:continue  # REV7D: two tokens naming the same class term (e.g. "movable (cara)") resolve once, so a definition variant is chosen once
         _seen_terms.add(term)
         r=DEFS.resolve(tok,ckind,ctx['work'],ctx['layer'],DEFS.author_group_of(ctx['work']),ctx.get('modern',False),field=field if ckind=='sign' else None)
         res.append(r)
@@ -159,7 +159,7 @@ def parse(text,factor,ctx=None,full=None):
 _CACHE={}
 MODERN_TEXT_TYPES={'modern_compilation','modern_custom_note','regional_press_custom_documentation','regional_encyclopedic_custom_documentation'}
 def auto(r,factor,wk,layer,mcb,act):
-    """Deterministic: (core or None, reason or None) for a frozen record. (mcb kept for call compatibility; unused since PASS4C)"""
+    """Deterministic: (core or None, reason or None) for a frozen record. (mcb kept for call compatibility; unused since REV4C)"""
     k=r['id']
     if k in _CACHE:return _CACHE[k]
     full=r['interpretation'];t,attr=strip_attr(full)
@@ -168,13 +168,13 @@ def auto(r,factor,wk,layer,mcb,act):
     _CACHE[k]=(core,why);return _CACHE[k]
 def calls(core):
     c=set()
-    if core['effect']=='ALLOW':c.add('J-1')
-    if core['effect']=='FORBID':c.add('J-6')
-    if any(x.get('scope')=='same_text' and x['status']=='RESOLVED' and any(d.startswith('DEF-STAR') and d.endswith('-MC') for d in x['definition_ids']) for x in core['class_resolutions']):c.add('J-4')
+    if core['effect']=='ALLOW':c.add('note 1')
+    if core['effect']=='FORBID':c.add('note 6')
+    if any(x.get('scope')=='same_text' and x['status']=='RESOLVED' and any(d.startswith('DEF-STAR') and d.endswith('-MC') for d in x['definition_ids']) for x in core['class_resolutions']):c.add('note 4')
     for x in core['class_resolutions']:
         for d in x.get('definition_ids',[]):
             dd=next((y for y in DEFS.D if y['id']==d),None)
             if dd and x['status']=='RESOLVED':c|=set(dd['judgment_calls'])
-    if core['literal_group']:c.add('J-2')
-    if core['attribution']:c.add('J-5')
-    c.add('J-3');return sorted(c)
+    if core['literal_group']:c.add('note 2')
+    if core['attribution']:c.add('note 5')
+    c.add('note 3');return sorted(c)

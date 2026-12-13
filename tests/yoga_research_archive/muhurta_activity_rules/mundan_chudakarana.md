@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### MUNDAN_CHUDAKARANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Odd years from third; avoid Chaitra; uttarayana.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: MUNDAN_CHUDAKARANA-001@pass2
+- supersedes: MUNDAN_CHUDAKARANA-001@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-001-P3C01', 'MUNDAN_CHUDAKARANA-001-P3C02', 'MUNDAN_CHUDAKARANA-001-P3C03']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Wed/Mon/Fri/Thu; favourable matching lagna and amsha.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: MUNDAN_CHUDAKARANA-002@pass2
+- supersedes: MUNDAN_CHUDAKARANA-002@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-002-P3C01', 'MUNDAN_CHUDAKARANA-002-P3C02']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Avoid 8,12,rikta,pratipada,6,parva.
 
@@ -69,11 +69,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: MUNDAN_CHUDAKARANA-003@pass2
+- supersedes: MUNDAN_CHUDAKARANA-003@rev2
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004
@@ -82,7 +82,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mridu/chara/laghu with Jyeshtha, but not Anuradha; not birth star.
 
@@ -92,7 +92,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: MUNDAN_CHUDAKARANA-004@pass2
+- supersedes: MUNDAN_CHUDAKARANA-004@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-004-P3C01', 'MUNDAN_CHUDAKARANA-004-P3C02']
 
@@ -103,7 +103,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Avoid natal-lagna eighth; eighth empty; malefics 3/6/11.
 
@@ -113,7 +113,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: MUNDAN_CHUDAKARANA-005@pass2
+- supersedes: MUNDAN_CHUDAKARANA-005@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-005-P3C01', 'MUNDAN_CHUDAKARANA-005-P3C02', 'MUNDAN_CHUDAKARANA-005-P3C03']
 
@@ -124,7 +124,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mother pregnancy beyond fifth month prohibits for young child; older than fifth year allowed; menstruating/puerperal mother prohibition. Taradosha can be mitigated by Moon strength under 5.32.
 
@@ -134,7 +134,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: MUNDAN_CHUDAKARANA-006@pass2
+- supersedes: MUNDAN_CHUDAKARANA-006@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-006-P3C01', 'MUNDAN_CHUDAKARANA-006-P3C02', 'MUNDAN_CHUDAKARANA-006-P3C03', 'MUNDAN_CHUDAKARANA-006-P3C04']
 
@@ -145,7 +145,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] From birth or conception: first/second/third/fifth year or with upanayana per family custom; Magha/Phalguna/Vaishakha/Jyeshtha; no birth month or adhika; eldest not Jyeshtha.
 
@@ -155,7 +155,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://www.transliteral.org/pages/z80513225817/view
 
-- supersedes: MUNDAN_CHUDAKARANA-007@pass2
+- supersedes: MUNDAN_CHUDAKARANA-007@rev2
 
 - split_children: ['MUNDAN_CHUDAKARANA-007-P3C01', 'MUNDAN_CHUDAKARANA-007-P3C02', 'MUNDAN_CHUDAKARANA-007-P3C03', 'MUNDAN_CHUDAKARANA-007-P3C04', 'MUNDAN_CHUDAKARANA-007-P3C05']
 
@@ -166,7 +166,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shukla good; Krishna except last three tithis.
 
@@ -182,11 +182,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: MUNDAN_CHUDAKARANA-008@pass2
+- supersedes: MUNDAN_CHUDAKARANA-008@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-009
@@ -195,7 +195,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] 2,3,5,7,10,11,13 recommended.
 
@@ -211,11 +211,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: MUNDAN_CHUDAKARANA-009@pass2
+- supersedes: MUNDAN_CHUDAKARANA-009@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.4
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.4
 
 
 ### MUNDAN_CHUDAKARANA-010
@@ -224,7 +224,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
@@ -236,15 +236,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-011
@@ -253,7 +253,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Waxing fortnight prescribed for the four explicitly named rites.
 
@@ -265,15 +265,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “āpūryamāṇa.pakṣe”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-012
@@ -282,7 +282,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] An auspicious star required, but this sutra gives no exhaustive named-star list.
 
@@ -294,15 +294,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-013
@@ -311,7 +311,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Third year OR according to family custom.
 
@@ -327,7 +327,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "caulam"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### MUNDAN_CHUDAKARANA-014
@@ -336,7 +336,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Arrange hair according to family custom.
 
@@ -348,17 +348,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “yathā.kula.dharmam.keśa.veśān.kārayet.”
 
-- Context quote (pass7c) [VQ] “yathā.kula.dharmam.keśa.veśān.kārayet./”
+- Context quote (rev7c) [VQ] “yathā.kula.dharmam.keśa.veśān.kārayet./”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "tṛjīye.varṣe.caulam (1.17.1)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.17.18 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.17.18 (GRETIL typed e-text)
 
-- pass7c_note: e-text spells "tṛjīye" (for tṛtīye)
+- rev7c_note: e-text spells "tṛjīye" (for tṛtīye)
 
 
 ### MUNDAN_CHUDAKARANA-015
@@ -367,7 +367,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Third year counted from birth.
 
@@ -379,15 +379,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “janmano 'dhi tṛtīye varṣe”
 
-- Context quote (pass7c) [VQ] “janmano 'dhi tṛtīye varṣe caulaṃ punarvasvoḥ”
+- Context quote (rev7c) [VQ] “janmano 'dhi tṛtīye varṣe caulaṃ punarvasvoḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names the activity: "caulaṃ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 16.3 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 16.3 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-016
@@ -396,7 +396,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Punarvasu for caula.
 
@@ -412,7 +412,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "caulaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### MUNDAN_CHUDAKARANA-017
@@ -421,7 +421,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Hair arrangement according to family practice, root following Rshi-pattern clause.
 
@@ -433,17 +433,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “kuladharmaḥ syāt”
 
-- Context quote (pass7c) [VQ] “keśān vinīya yatharṣi śikhā nidadhāti // ĀpGs_16.6 //”
+- Context quote (rev7c) [VQ] “keśān vinīya yatharṣi śikhā nidadhāti // ĀpGs_16.6 //”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "caulaṃ (16.3)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 16.6–7 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 16.6–7 (GRETIL typed e-text)
 
-- pass7c_note: 16.7 "yathā vaiṣāṃ kuladharmaḥ syāt"
+- rev7c_note: 16.7 "yathā vaiṣāṃ kuladharmaḥ syāt"
 
 
 ### MUNDAN_CHUDAKARANA-018
@@ -452,7 +452,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
@@ -464,15 +464,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
-- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+- Context quote (rev7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of five rites
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
+- rev7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-019
@@ -481,7 +481,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] First OR third year for the named dvijati population; the verse cites sruti but remains direct Smriti evidence here.
 
@@ -493,15 +493,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “prathame 'bde tṛtīye vā”
 
-- Context quote (pass7c) [VQ] “cūḍākarma dvijātīnāṃ sarveṣām eva dharmataḥ prathame 'bde tṛtīye vā”
+- Context quote (rev7c) [VQ] “cūḍākarma dvijātīnāṃ sarveṣām eva dharmataḥ prathame 'bde tṛtīye vā”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "cūḍākarma"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Manu 2.35 (GRETIL typed e-text)
+- rev7c_quote_locator: Manu 2.35 (GRETIL typed e-text)
 
 
 ### MUNDAN_CHUDAKARANA-020
@@ -510,7 +510,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
@@ -522,15 +522,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “शुभं”
 
-- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+- Context quote (rev7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/rev2/vasishtha2.pdf pdf 42, page image)
 
 
 ### MUNDAN_CHUDAKARANA-001-P3C01
@@ -539,7 +539,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Odd years from the third.
 
@@ -555,7 +555,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-001
 
@@ -563,7 +563,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-001-P3C02
@@ -572,7 +572,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid Chaitra.
 
@@ -588,7 +588,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-001
 
@@ -596,7 +596,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-001-P3C03
@@ -605,7 +605,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Uttarayana prescribed.
 
@@ -621,7 +621,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-001
 
@@ -629,7 +629,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-002-P3C01
@@ -638,7 +638,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Wed/Mon/Fri/Thu.
 
@@ -654,7 +654,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-002
 
@@ -662,7 +662,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-002-P3C02
@@ -671,7 +671,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Favourable matching lagna and amsha.
 
@@ -687,7 +687,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-002
 
@@ -695,7 +695,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004-P3C01
@@ -704,7 +704,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mridu/chara/laghu groups with Jyeshtha, but excluding Anuradha.
 
@@ -720,7 +720,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-004
 
@@ -728,7 +728,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-004-P3C02
@@ -737,7 +737,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Do not use birth star in this witness.
 
@@ -753,7 +753,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-004
 
@@ -761,7 +761,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C01
@@ -770,7 +770,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid natal-lagna eighth.
 
@@ -786,7 +786,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-005
 
@@ -794,7 +794,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C02
@@ -803,7 +803,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Eighth house empty.
 
@@ -819,7 +819,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-005
 
@@ -827,7 +827,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-005-P3C03
@@ -836,7 +836,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics 3/6/11.
 
@@ -852,7 +852,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चूडा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-005
 
@@ -860,7 +860,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.29–30 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C01
@@ -869,7 +869,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mother pregnant beyond fifth month prohibits haircut for young child.
 
@@ -885,7 +885,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चौलं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-006
 
@@ -893,7 +893,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C02
@@ -902,7 +902,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Child older than fifth year exempted from the maternal-pregnancy prohibition.
 
@@ -918,7 +918,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चौलं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-006
 
@@ -926,7 +926,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.31 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C03
@@ -935,7 +935,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Menstruating/puerperal mother prohibition retained separately.
 
@@ -951,7 +951,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चौलादि"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-006
 
@@ -959,7 +959,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.33 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.33 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### MUNDAN_CHUDAKARANA-006-P3C04
@@ -968,7 +968,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Taradosha mitigation by Moon strength under MC 5.32; do not extend to every defect.
 
@@ -984,7 +984,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "क्षौरं" (tonsure within the chaula block 5.29–33)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-006
 
@@ -992,9 +992,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.32 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.32 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 5.32 also extends the rule to "क्षौरयात्रादिकृत्ये"
+- rev7c_note: 5.32 also extends the rule to "क्षौरयात्रादिकृत्ये"
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C01
@@ -1003,7 +1003,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] From birth/conception: first/second/third/fifth year or with upanayana, according to family custom.
 
@@ -1019,7 +1019,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "चौलकर्म"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-007
 
@@ -1027,7 +1027,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.1–2
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.1–2
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C02
@@ -1036,7 +1036,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Magha/Phalguna/Vaishakha/Jyeshtha month list.
 
@@ -1052,7 +1052,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-007
 
@@ -1060,7 +1060,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.2
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.2
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C03
@@ -1069,7 +1069,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid birth month.
 
@@ -1085,7 +1085,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-007
 
@@ -1093,7 +1093,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C04
@@ -1102,7 +1102,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Avoid adhika month.
 
@@ -1118,7 +1118,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-007
 
@@ -1126,7 +1126,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-007-P3C05
@@ -1135,7 +1135,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] For eldest child avoid Jyeshtha month.
 
@@ -1151,7 +1151,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Sanskrit verses of the "अथ चौलम्" section; verse 1 names the rite ("चौलकर्मप्रशस्यते")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: MUNDAN_CHUDAKARANA-007
 
@@ -1159,7 +1159,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80513225817_body.txt), Atha chaulam v.3
 
 
 ### MUNDAN_CHUDAKARANA-021
@@ -1168,7 +1168,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Dhanishtha is favourable for chaula.
 
@@ -1182,7 +1182,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf16.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf16.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1193,7 +1193,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Completed first year OR odd year beginning third, alternatives preserved.
 
@@ -1218,7 +1218,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttarayana.
 
@@ -1243,7 +1243,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude Chaitra.
 
@@ -1268,7 +1268,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Wed/Thu/Fri/Mon main list.
 
@@ -1293,7 +1293,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mother beyond five months pregnant prohibits for young child; exception child over five years is a separate record.
 
@@ -1318,7 +1318,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Child older than five years exempted from maternal-pregnancy prohibition.
 
@@ -1343,7 +1343,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chaula according to family tradition.
 
@@ -1366,7 +1366,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Third/fifth year OR family convention.
 
@@ -1378,7 +1378,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1391,7 +1391,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttarayana.
 
@@ -1403,7 +1403,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1416,7 +1416,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Jupiter/Venus not set.
 
@@ -1428,7 +1428,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1441,7 +1441,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] No parva/rikta.
 
@@ -1453,7 +1453,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1466,7 +1466,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Fri/Wed/Thu/Mon.
 
@@ -1478,7 +1478,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf135_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf135_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1491,7 +1491,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eighth clear.
 
@@ -1503,7 +1503,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf136_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1516,7 +1516,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Moon not6/8/12.
 
@@ -1528,7 +1528,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf136_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf136_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1541,7 +1541,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
@@ -1566,7 +1566,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vaikhanasa: chaula in the 1st or 3rd year, uttarayana, waxing fortnight, under a masculine-named (star).
 
@@ -1589,7 +1589,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Manava (chaula context): udagayana, bright fortnight, puṇya nakshatra, except the 9th (tithi?) — "anyatra navābhyām" read by Interp. as excluding ninth tithis; cf. VGrs_3.13 navamīvarjam.
 
@@ -1612,7 +1612,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Varaha: child rites (kumarakarmani) in shukla, udagayana, puṇya nakshatra, avoiding the 9th tithi.
 

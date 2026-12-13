@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### UPANAYANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Brahmana8th or5th, Kshatriya6th/11th, Vaishya8th/12th from conception or birth; twice stated age is secondary limit. Preserve historical social scope as source metadata.
 
@@ -27,11 +27,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतबन्धनं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: UPANAYANA-001@pass2
+- supersedes: UPANAYANA-001@rev2
 
-- pass7c_quote_locator: MC 5.39 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.39 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-002
@@ -40,7 +40,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] 2,3,5,11,12,10; Krishna first third permitted; not afternoon.
 
@@ -50,7 +50,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: UPANAYANA-002@pass2
+- supersedes: UPANAYANA-002@rev2
 
 - split_children: ['UPANAYANA-002-P3C01', 'UPANAYANA-002-P3C02', 'UPANAYANA-002-P3C03']
 
@@ -61,7 +61,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Sun/Wed/Thu/Fri/Mon in 5.40. Saturday/night/afternoon/pradosha/anadhyaya prohibitions 5.48.
 
@@ -71,7 +71,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: UPANAYANA-003@pass2
+- supersedes: UPANAYANA-003@rev2
 
 - split_children: ['UPANAYANA-003-P3C01', 'UPANAYANA-003-P3C02', 'UPANAYANA-003-P3C03', 'UPANAYANA-003-P3C04']
 
@@ -82,7 +82,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Kshipra,dhruva,Ashlesha,chara,Mula,mridu,three Purvas,Ardra. Keep this broad MC list distinct from modern restricted lists.
 
@@ -98,11 +98,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: UPANAYANA-004@pass2
+- supersedes: UPANAYANA-004@rev2
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005
@@ -111,7 +111,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Benefics not6/8/12; malefics3/6/11; Venus/Moon not12; malefics not1/5/8; full Moon Taurus/Cancer lagna allowed. Jupiter dignity exception for 4/8/12 from natal Moon.
 
@@ -121,7 +121,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: UPANAYANA-005@pass2
+- supersedes: UPANAYANA-005@rev2
 
 - split_children: ['UPANAYANA-005-P3C01', 'UPANAYANA-005-P3C02', 'UPANAYANA-005-P3C03', 'UPANAYANA-005-P3C04', 'UPANAYANA-005-P3C05', 'UPANAYANA-005-P3C06']
 
@@ -132,7 +132,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Birth star/month/lagna expressly favourable for specified first-born Brahmana case; other categories not first-born in 5.45.
 
@@ -148,11 +148,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रते"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: UPANAYANA-006@pass2
+- supersedes: UPANAYANA-006@rev2
 
-- pass7c_quote_locator: MC 5.45 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.45 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-007
@@ -161,7 +161,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Anadhyaya/utpata arising after brahmaudana preparation / commencement can continue after shanti.
 
@@ -177,11 +177,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतबन्ध"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: UPANAYANA-007@pass2
+- supersedes: UPANAYANA-007@rev2
 
-- pass7c_quote_locator: MC 5.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-008
@@ -190,7 +190,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Printed p64: Shukla2/3/5/7/10/13 and Krishna1/2/3 auspicious; reject4/8/9/11/12/14/full/new Moon. Some favour13;14 allowed if boy above prescribed age. First-pass OCR interpretation includingShukla6 was wrong.
 
@@ -200,7 +200,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: UPANAYANA-008@pass2
+- supersedes: UPANAYANA-008@rev2
 
 - split_children: ['UPANAYANA-008-P3C01', 'UPANAYANA-008-P3C02', 'UPANAYANA-008-P3C03', 'UPANAYANA-008-P3C04']
 
@@ -211,7 +211,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman upanayana before noon.
 
@@ -227,9 +227,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: running head names the activity: "GOOD DAYS FOR UPANAYANA"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.65 (sources/raman.pdf pdf 68, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.65 (sources/raman.pdf pdf 68, page image)
 
 
 ### UPANAYANA-010
@@ -238,7 +238,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
@@ -250,15 +250,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### UPANAYANA-011
@@ -267,7 +267,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Waxing fortnight prescribed for the four explicitly named rites.
 
@@ -279,15 +279,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “āpūryamāṇa.pakṣe”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### UPANAYANA-012
@@ -296,7 +296,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] An auspicious star required, but this sutra gives no exhaustive named-star list.
 
@@ -308,15 +308,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
 
 ### UPANAYANA-013
@@ -325,7 +325,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Brahmana eighth year, with conception-eighth alternative; birth/conception anchors remain explicit. Historical social scope not normative.
 
@@ -337,15 +337,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “garbha.aṣṭame.vā.”
 
-- Context quote (pass7c) [VQ] “garbha.aṣṭame.vā./”
+- Context quote (rev7c) [VQ] “garbha.aṣṭame.vā./”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "aṣṭame.varṣe.brāhmaṇam.upanayet (1.19.1)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.19.2 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.19.2 (GRETIL typed e-text)
 
 
 ### UPANAYANA-014
@@ -354,7 +354,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Teacher stands north of the fire facing east.
 
@@ -366,15 +366,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “uttarato.agneḥ.prān.mukha.ācāryo”
 
-- Context quote (pass7c) [VQ] “samanvārabdhe.hutvā.uttarato.agneḥ.prān.mukha.ācāryo.avatiṣṭhate”
+- Context quote (rev7c) [VQ] “samanvārabdhe.hutvā.uttarato.agneḥ.prān.mukha.ācāryo.avatiṣṭhate”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: the upanayana procedure begun in 1.19.1 ("upanayet") continues; 1.20 does not repeat the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.20.2 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.20.2 (GRETIL typed e-text)
 
 
 ### UPANAYANA-015
@@ -383,7 +383,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Pupil stands east of the fire facing west (paired with teacher position).
 
@@ -395,15 +395,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “purastāt.pratyan.mukha.itaraḥ.”
 
-- Context quote (pass7c) [VQ] “purastāt.pratyan.mukha.itaraḥ./ (AsvGS_1.20-3)”
+- Context quote (rev7c) [VQ] “purastāt.pratyan.mukha.itaraḥ./ (AsvGS_1.20-3)”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: the upanayana procedure begun in 1.19.1 ("upanayet") continues; 1.20 does not repeat the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.20.3 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.20.3 (GRETIL typed e-text)
 
 
 ### UPANAYANA-016
@@ -412,7 +412,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
@@ -424,15 +424,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
-- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+- Context quote (rev7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of five rites
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
+- rev7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
 
 
 ### UPANAYANA-017
@@ -441,7 +441,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Brahmana eighth year from conception; historical social scope, not current inclusion policy.
 
@@ -453,15 +453,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “garbhāṣṭame 'bde”
 
-- Context quote (pass7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
+- Context quote (rev7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "upanāyanam"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
+- rev7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
 
 
 ### UPANAYANA-018
@@ -470,7 +470,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Kshatriya eleventh year from conception, historical scope.
 
@@ -482,15 +482,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “garbhād ekādaśe rājño”
 
-- Context quote (pass7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
+- Context quote (rev7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "upanāyanam"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
+- rev7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
 
 
 ### UPANAYANA-019
@@ -499,7 +499,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Vaishya twelfth year from conception, historical scope.
 
@@ -511,15 +511,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “garbhāt tu dvādaśe viśaḥ”
 
-- Context quote (pass7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
+- Context quote (rev7c) [VQ] “garbhāṣṭame 'bde kurvīta brāhmaṇasyopanāyanam garbhād ekādaśe rājño garbhāt tu dvādaśe viśaḥ”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "upanāyanam"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
+- rev7c_quote_locator: Manu 2.36 (GRETIL typed e-text)
 
 
 ### UPANAYANA-020
@@ -528,7 +528,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Year count begins at conception; eighth for Brahmana,11thKshatriya,12thVaishya (latter numerical readings are context expansion of next two sutras). Historical social scope retained, not endorsed.
 
@@ -540,17 +540,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “garbha.ādiḥ saṃkhyā varṣāṇām”
 
-- Context quote (pass7c) [VQ] “garbha.ādiḥ saṃkhyā varṣāṇām / tad.aṣṭameṣu brāhmaṇam(upanayīta”
+- Context quote (rev7c) [VQ] “garbha.ādiḥ saṃkhyā varṣāṇām / tad.aṣṭameṣu brāhmaṇam(upanayīta”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names the activity: "upanayīta"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: BDhS 1.2.3.7 (GRETIL typed e-text)
+- rev7c_quote_locator: BDhS 1.2.3.7 (GRETIL typed e-text)
 
-- pass7c_note: 1.2.3.8–9 continue ("try.adhikeṣu rājanyam", "eka.adhikeṣu vaiśyam")
+- rev7c_note: 1.2.3.8–9 continue ("try.adhikeṣu rājanyam", "eka.adhikeṣu vaiśyam")
 
 
 ### UPANAYANA-021
@@ -559,7 +559,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Initiation season spring for historically scoped Brahmana, according to sequential mapping in the sutra.
 
@@ -571,15 +571,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “vasanto grīṣmaḥ śarad”
 
-- Context quote (pass7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
+- Context quote (rev7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra continues the upanayana rule of 1.2.3.7 ("upanayīta") within the same section
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
+- rev7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
 
 
 ### UPANAYANA-022
@@ -588,7 +588,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Initiation season summer for historically scoped Kshatriya, according to sequential mapping in the sutra.
 
@@ -600,15 +600,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “vasanto grīṣmaḥ śarad”
 
-- Context quote (pass7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
+- Context quote (rev7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra continues the upanayana rule of 1.2.3.7 ("upanayīta") within the same section
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
+- rev7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
 
 
 ### UPANAYANA-023
@@ -617,7 +617,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Initiation season autumn for historically scoped Vaishya, according to sequential mapping in the sutra.
 
@@ -629,15 +629,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “vasanto grīṣmaḥ śarad”
 
-- Context quote (pass7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
+- Context quote (rev7c) [VQ] “vasanto grīṣmaḥ śarad ity ṛtavo varṇa.ānupūrvyeṇa”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra continues the upanayana rule of 1.2.3.7 ("upanayīta") within the same section
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
+- rev7c_quote_locator: BDhS 1.2.3.10 (GRETIL typed e-text)
 
 
 ### UPANAYANA-024
@@ -646,7 +646,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth star favourable in the four explicitly named rites (annabhukti/chaula/vratabandha/coronation).
 
@@ -658,15 +658,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [TRANSCRIBED] “शुभं”
 
-- Context quote (pass7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
+- Context quote (rev7c) [TRANSCRIBED] “चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके खलु जन्मधिष्ण्यम्।”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: verse names the activity in a list of four rites: "चौलान्नभुक्तौ व्रतबंधने च राजाभिषेके"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/rev2/vasishtha2.pdf pdf 42, page image)
 
 
 ### UPANAYANA-025
@@ -675,7 +675,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Roga remainder8; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -691,11 +691,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a two-item list ("marriage and Upanayanam")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+- rev7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### UPANAYANA-026
@@ -704,7 +704,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Mrityu remainder1; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -720,11 +720,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a two-item list ("marriage and Upanayanam")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+- rev7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### UPANAYANA-027
@@ -733,7 +733,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman lists first feeding/upanayana/coronation/land buying/alphabet learning/sacrifices as favourable at natal star; this record applies only to its named activity, not every event called auspicious.
 
@@ -749,9 +749,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: activity named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
 
 ### UPANAYANA-002-P3C01
@@ -760,7 +760,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] MC whitelist 2/3/5/11/12/10.
 
@@ -776,7 +776,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-002
 
@@ -784,7 +784,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-002-P3C02
@@ -793,7 +793,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] First third of Krishna permitted in this witness.
 
@@ -809,7 +809,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-002
 
@@ -817,7 +817,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-002-P3C03
@@ -826,7 +826,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Not afternoon; time-of-day rule, not planetary hora.
 
@@ -842,7 +842,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-002
 
@@ -850,7 +850,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-003-P3C01
@@ -859,7 +859,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Main whitelist Sun/Wed/Thu/Fri/Mon in MC 5.40.
 
@@ -875,7 +875,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-003
 
@@ -883,9 +883,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 5.48 also cited
+- rev7c_note: 5.48 also cited
 
 
 ### UPANAYANA-003-P3C02
@@ -894,7 +894,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Saturday prohibition in MC 5.48.
 
@@ -910,7 +910,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-003
 
@@ -918,9 +918,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 5.48 also cited
+- rev7c_note: 5.48 also cited
 
 
 ### UPANAYANA-003-P3C03
@@ -929,7 +929,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Night/afternoon/pradosha prohibited in MC 5.48; temporal union predicate.
 
@@ -945,7 +945,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-003
 
@@ -953,9 +953,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 5.48 also cited
+- rev7c_note: 5.48 also cited
 
 
 ### UPANAYANA-003-P3C04
@@ -964,7 +964,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Anadhyaya prohibited in MC 5.48.
 
@@ -980,7 +980,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-003
 
@@ -988,9 +988,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.40 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 5.48 also cited
+- rev7c_note: 5.48 also cited
 
 
 ### UPANAYANA-005-P3C01
@@ -999,7 +999,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Benefics not in 6/8/12.
 
@@ -1015,7 +1015,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतबन्धे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1023,7 +1023,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005-P3C02
@@ -1032,7 +1032,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics in 3/6/11.
 
@@ -1048,7 +1048,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतबन्धे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1056,7 +1056,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005-P3C03
@@ -1065,7 +1065,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Venus/Moon not in house 12.
 
@@ -1081,7 +1081,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रते"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1089,7 +1089,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.41 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.41 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005-P3C04
@@ -1098,7 +1098,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Malefics not in 1/5/8.
 
@@ -1114,7 +1114,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रते"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1122,7 +1122,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.41 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.41 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005-P3C05
@@ -1131,7 +1131,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Full Moon in Taurus/Cancer lagna permitted in this scoped clause.
 
@@ -1147,7 +1147,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "व्रतबन्धे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1155,7 +1155,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-005-P3C06
@@ -1164,7 +1164,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jupiter dignity exception for placement in 4/8/12 from natal Moon; retain original scope.
 
@@ -1180,7 +1180,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: adjacent verse 5.46 (बटु = upanayana boy; the verse also covers the bride, कन्या) names the activity ("बटु"); the quoted verse continues it without repeating the name
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-005
 
@@ -1188,7 +1188,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 5.47 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.47 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### UPANAYANA-008-P3C01
@@ -1197,7 +1197,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Printed Raman p64: Shukla 2/3/5/7/10/13 and Krishna 1/2/3 auspicious.
 
@@ -1213,7 +1213,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman upanayana section (p.64 "at the time of Upanayanam"; p.65 running head "GOOD DAYS FOR UPANAYANA")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-008
 
@@ -1221,7 +1221,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
 
 
 ### UPANAYANA-008-P3C02
@@ -1230,7 +1230,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Printed rejection 4/8/9/11/12/14/full/new Moon, with the following exceptions retained.
 
@@ -1246,7 +1246,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman upanayana section (p.64 "at the time of Upanayanam"; p.65 running head "GOOD DAYS FOR UPANAYANA")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-008
 
@@ -1254,7 +1254,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
 
 
 ### UPANAYANA-008-P3C03
@@ -1263,7 +1263,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Some favour thirteenth.
 
@@ -1279,7 +1279,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman upanayana section (p.64 "at the time of Upanayanam"; p.65 running head "GOOD DAYS FOR UPANAYANA")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-008
 
@@ -1287,9 +1287,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
 
-- pass7c_note: 13th is also in the printed bright-half auspicious list of the same paragraph
+- rev7c_note: 13th is also in the printed bright-half auspicious list of the same paragraph
 
 
 ### UPANAYANA-008-P3C04
@@ -1298,7 +1298,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Fourteenth permitted if boy is above prescribed age.
 
@@ -1314,7 +1314,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman upanayana section (p.64 "at the time of Upanayanam"; p.65 running head "GOOD DAYS FOR UPANAYANA")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: UPANAYANA-008
 
@@ -1322,7 +1322,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.64 (sources/raman.pdf pdf 67, page image)
 
 
 ### UPANAYANA-028
@@ -1331,7 +1331,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttara Phalguni supports vratabandha.
 
@@ -1345,7 +1345,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -1356,7 +1356,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla; some permit first third of Krishna.
 
@@ -1381,7 +1381,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla whitelist 2/3/11/10/5/12.
 
@@ -1406,7 +1406,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Krishna whitelist printed 5/2/3, conditional on the permissive branch; not silently normalized to 1/2/3.
 
@@ -1431,7 +1431,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Verse106 prohibits Krishna, in tension with96/98; unresolved.
 
@@ -1456,7 +1456,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Saturday excluded in verse106.
 
@@ -1481,7 +1481,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Exclude night/pradosha/afternoon.
 
@@ -1506,7 +1506,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chaitra with Sun Pisces permits rite even with weak Jupiter.
 
@@ -1531,7 +1531,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Weak Jupiter can be made favourable through shanti in the stated-year case; not a blanket cancellation of every combustion restriction.
 
@@ -1545,7 +1545,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf139_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf139_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1558,7 +1558,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Jupiter/Venus visible in main upanayana prescription.
 
@@ -1572,7 +1572,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf139_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf139_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1585,7 +1585,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttarayana.
 
@@ -1597,7 +1597,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf139_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf139_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1610,7 +1610,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Birth star explicitly favourable for chaula/pattabandha/annaprashana/upanayana; this record indexes only the named activity. Other rites adverse in same verse, not a universal janma-tara allowance.
 
@@ -1635,7 +1635,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Punarvasu supports upanayana in this activity list.
 
@@ -1658,7 +1658,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Abhijit and godhulika are expressly said auspicious for marriage AND maunjibandhana in29.144. They are named windows, not a duration algorithm. Direct scan evidence; retain conflict with modern blanket bans.
 
@@ -1670,7 +1670,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf191.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf191.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1683,7 +1683,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Godhulika especially praised for Prachya and Kalinga; Abhijit praised in all countries. Ancient territory names are not silently mapped to present-day North/South presets.
 
@@ -1695,7 +1695,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf191.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf191.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1708,7 +1708,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Magha for desired wealth, Phalguna for wisdom, Chaitra for Vedic knowledge: goal-qualified month lookup, not three global permissions.
 
@@ -1720,7 +1720,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf140.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf140.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1733,7 +1733,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Vaishakha praised as wealthy/blessed; Jyeshtha upanayana makes eldest child excellent in the witness’s historical claim.
 
@@ -1745,7 +1745,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf140.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf140.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1758,7 +1758,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shukla2/3/5/6/7; Krishna2/3/5. Retain paksha guard on this one tithi-set predicate.
 
@@ -1770,7 +1770,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf140.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf140.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1783,7 +1783,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Thu/Wed/Fri praised; Sun middling; other weekdays rejected by the verse.
 
@@ -1795,7 +1795,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf141.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf141.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1808,7 +1808,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Shravana, Dhanishtha, Shatabhisha, Hasta, Anuradha, Mrigashira, Pushya, Revati, Ashvini, Punarvasu, three Uttaras; compact deity synonyms are decoded with the witness Hindi commentary.
 
@@ -1820,7 +1820,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf141.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf141.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1833,7 +1833,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Birth star said auspicious for upanayana in this text; other election sources may differ.
 
@@ -1845,7 +1845,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf141.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf141.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1858,7 +1858,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eighth house clear in the prescribed lagna.
 
@@ -1870,7 +1870,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf141.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf141.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -1883,7 +1883,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Dhanishtha/Shatabhisha/Revati permit sacred-thread rites in the separately named star lists.
 
@@ -1895,7 +1895,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf82.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 

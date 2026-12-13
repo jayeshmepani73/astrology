@@ -7,7 +7,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Samaveda",
@@ -15,7 +15,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Atharvaveda",
@@ -23,7 +23,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Taittiriya Samhita",
@@ -31,7 +31,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Vajasaneyi Samhita",
@@ -39,7 +39,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Satapatha Brahmana",
@@ -47,7 +47,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Taittiriya Brahmana",
@@ -55,7 +55,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Aitareya Brahmana",
@@ -63,7 +63,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Kausitaki Brahmana",
@@ -71,7 +71,7 @@
       "text_type": "veda_or_brahmana",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Brhadaranyaka Upanisad (Kanva)",
@@ -87,7 +87,7 @@
       "text_type": "grhya_sutra",
       "status": "selected_typed_passages",
       "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Apastamba Grhyasutra",
@@ -95,7 +95,7 @@
       "text_type": "grhya_sutra",
       "status": "selected_typed_passages",
       "url": "https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/5_vedang/2_grhya/apastgcu.htm",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Sankhayana Grhyasutra",
@@ -103,7 +103,7 @@
       "text_type": "grhya_sutra",
       "status": "selected_typed_passages",
       "url": "https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Paraskara Grhyasutra",
@@ -167,7 +167,7 @@
       "text_type": "dharma_sutra",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Gautama Dharmasutra",
@@ -175,7 +175,7 @@
       "text_type": "dharma_sutra",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Vasistha Dharmasutra",
@@ -183,7 +183,7 @@
       "text_type": "dharma_sutra",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Visnu Dharmasutra",
@@ -191,7 +191,7 @@
       "text_type": "dharma_sutra",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Manusmrti",
@@ -280,7 +280,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "NAMKARANA-017",
         "JATAKARMA-013"
       ]
@@ -324,7 +324,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://sa.wikisource.org/wiki/अग्निपुराणम्/अध्यायः_९५",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "IDOL_PRATISHTHA-021",
         "IDOL_PRATISHTHA-022",
         "IDOL_PRATISHTHA-023",
@@ -402,7 +402,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://sa.wikisource.org/wiki/मत्स्यपुराणम्/अध्यायः_२६४",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "IDOL_PRATISHTHA-014",
         "IDOL_PRATISHTHA-015",
         "IDOL_PRATISHTHA-016",
@@ -419,7 +419,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "GARBHADHANA-022",
         "PUMSAVANA-027",
         "SIMANTONNAYANA-030",
@@ -461,7 +461,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://vishvasa.github.io/AgamaH_shaivaH/sampradAyaH/28-Agama-sampradAyaH/AgamaH/28/kAmikAgamaH/1/68_pratimApratiShThAvidhiH/",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open. Requested six-class schema lacks agama; smriti administrative mapping only; text_type=shaiva_agama is controlling.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "IDOL_PRATISHTHA-031",
         "IDOL_PRATISHTHA-032",
         "IDOL_PRATISHTHA-033",
@@ -490,7 +490,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://www.transliteral.org/pages/z130726005726/view",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "VIVAH-027",
         "VIVAH-028",
         "VIVAH-029",
@@ -513,7 +513,7 @@
       "text_type": "ritual_digest",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Hemadri Chaturvarga Chintamani",
@@ -521,7 +521,7 @@
       "text_type": "ritual_digest",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Smriti Chandrika",
@@ -529,7 +529,7 @@
       "text_type": "ritual_digest",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Viramitrodaya Samskara Prakasha",
@@ -537,7 +537,7 @@
       "text_type": "ritual_digest",
       "status": "requested_not_processed",
       "url": "",
-      "note": "No rule asserted from this work in pass2."
+      "note": "No rule asserted from this work in rev2."
     },
     {
       "text": "Baudhayaniya Brahmakarmasamuccaya",
@@ -570,7 +570,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://archive.org/details/MuhurtaGanapati1885NavalKishorePress",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "VIVAH-026",
         "UPANAYANA-028",
         "GRIHA_PRAVESH_NEW-011",
@@ -756,7 +756,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "GARBHADHANA-023",
         "PUMSAVANA-028",
         "SIMANTONNAYANA-035",
@@ -896,7 +896,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://gujarativishwakosh.org/સંસ્કાર/",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "SIMANTONNAYANA-031",
         "SIMANTONNAYANA-032",
         "SIMANTONNAYANA-033",
@@ -912,7 +912,7 @@
       "status": "selected_passages_directly_read_NOT_full_text",
       "url": "https://saamtv.esakal.com/lifestyle/dohale-jevan-traditional-ritual-for-pregnant-women-celebrated-in-7-month-of-pregnancy-impoartance-history-msc01",
       "note": "Selected passages only. Editions and uncertainty in individual records. Other chapters, recensions and full collation remain open.",
-      "pass3_record_ids": [
+      "rev3_record_ids": [
         "SIMANTONNAYANA-034"
       ]
     },
@@ -925,6 +925,6 @@
       "note": "Useful citation tracer, not itself primary Shruti/Smriti."
     }
   ],
-  "revision": "pass4",
-  "pass4_note": "Targeted scope/precedence readings only; no additional whole-text completion claimed."
+  "revision": "rev4",
+  "rev4_note": "Targeted scope/precedence readings only; no additional whole-text completion claimed."
 }

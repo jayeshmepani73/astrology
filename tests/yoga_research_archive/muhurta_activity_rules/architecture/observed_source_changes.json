@@ -7,5 +7,5 @@
   "changed_live_paths": [],
   "missing_live_paths": [],
   "added_live_paths": [],
-  "policy": "All model/fixture evaluation uses frozen_pass3 only. Live differences never imported."
+  "policy": "All model/fixture evaluation uses frozen_rev3 only. Live differences never imported."
 }

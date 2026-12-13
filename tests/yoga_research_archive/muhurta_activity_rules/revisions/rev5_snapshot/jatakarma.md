@@ -1,0 +1,456 @@
+# Jatakarma
+
+Event-triggered birth rite is not an elective birth-delivery or Caesarean timing rule.
+
+Revision rev5. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate.
+
+
+### JATAKARMA-001
+
+- Factor/status/class: `masa` / `P` / `jyotisha`
+
+- Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
+
+- Revision/change: rev3 / changed_rev3
+
+- [Interp.] Jatakarma and related rites on 11th/12th day in this compressed passage; precise scope of adi must be checked in commentary.
+
+- Citation: MC 5.11
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+
+- [VQ] “तज्जातकर्मादि शिशोर्विधेयं”
+
+- supersedes: JATAKARMA-001@rev2
+
+
+### JATAKARMA-002
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: source_bundle / split_parent_not_executable
+
+- Revision/change: rev3 / changed_rev3
+
+- [Interp.] Parva and rikta excluded in 5.11; auspicious day and mridu/dhruva/kshipra stars.
+
+- Citation: MC 5.11
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+
+- supersedes: JATAKARMA-002@rev2
+
+- split_children: ['JATAKARMA-002-P3C01', 'JATAKARMA-002-P3C02']
+
+
+### JATAKARMA-003
+
+- Factor/status/class: `apavada` / `P` / `nibandha`
+
+- Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
+
+- Revision/change: rev3 / changed_rev3
+
+- [Interp.] Birth-time rite and ritual-impurity handling must be separated from postponed rite. This section contains birth-triggered purification and delayed performance conditions; not a blanket auspicious-day scheduler.
+
+- Citation: Nirnayasindhu III purvardha, Jatakarma
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://www.transliteral.org/pages/z130624051529/view
+
+- supersedes: JATAKARMA-003@rev2
+
+
+### JATAKARMA-004
+
+- Factor/status/class: `apavada` / `P` / `nibandha`
+
+- Record/atomicity: source_bundle / split_parent_not_executable
+
+- Revision/change: rev3 / changed_rev3
+
+- [Interp.] If father under Jyotishtoma diksha, defer until avabhrtha; some defer under death impurity until it ends; immediate purification for birth impurity.
+
+- Citation: Dharmasindhu, Jatakarma-samskara-vidhi
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://www.transliteral.org/pages/z80512021020/view
+
+- supersedes: JATAKARMA-004@rev2
+
+- split_children: ['JATAKARMA-004-P3C01', 'JATAKARMA-004-P3C02', 'JATAKARMA-004-P3C03']
+
+
+### JATAKARMA-005
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] At birth, before handling by others; historical rite only, no neonatal feeding advice.
+
+- Citation: Asvalayana Grhyasutra1.15.1; A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+
+- Edition: A.F.Stenzler1864, Abhandlungen3,4; GRETIL Tokunaga1995/TEI2020
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_AzvalAyanagRhyasUtra.htm
+
+- [VQ] “kumāram.jātam.purā.anyair.ālambhāt”
+
+
+### JATAKARMA-006
+
+- Factor/status/class: `sequence` / `P` / `smriti`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Jatakarma before nabhivardhana (cord-cutting); historical ritual relation, not clinical management.
+
+- Citation: Manusmrti2.29; GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+
+- Edition: GRETIL Yano/Ikari, Kulluka base (Shastri1983 compared Sastri/Nene1982), Medhatithi variants (Calcutta1967/Jha1992)
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_manusmRti.htm
+
+- [VQ] “prāṅ nābhivardhanāt”
+
+
+### JATAKARMA-007
+
+- Factor/status/class: `sequence` / `P` / `shruti`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Birth triggers lighting the fire and offering while holding the newborn; historical household rite, not neonatal clinical advice.
+
+- Citation: BrhadaranyakaUpanisad6.4.24; Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+
+- Edition: Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/brup___u.htm
+
+- [VQ] “jāte 'gnim”
+
+
+### JATAKARMA-008
+
+- Factor/status/class: `procedure` / `P` / `shruti`
+
+- Record/atomicity: atomic_condition / single_editorial_condition
+
+- Revision/change: rev2 / new
+
+- [Interp.] Speak vak three times close to right ear in birth-rite sequence; no planetary election supplied.
+
+- Citation: BrhadaranyakaUpanisad6.4.25; Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+
+- Edition: Kanva recension, GRETIL SanskritNet root extracted from Sankara-commented text; checked by editors against Limaye/Vadekar, EighteenPrincipalUpanisadsI,Poona1958 and TITUS; scan not collated here
+
+- URL: https://gretil.sub.uni-goettingen.de/gretil/1_sanskr/1_veda/4_upa/brup___u.htm
+
+- [VQ] “dakṣiṇaṃ karṇam abhinidhāya vāg vāg iti triḥ”
+
+
+### JATAKARMA-002-P3C01
+
+- Factor/status/class: `tithi` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Exclude parva and rikta in the postponed-rite passage MC 5.11.
+
+- Citation: MC 5.11
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+
+- split_from: JATAKARMA-002
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### JATAKARMA-002-P3C02
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Mridu/dhruva/kshipra stars in that postponed-rite passage.
+
+- Citation: MC 5.11
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
+
+- split_from: JATAKARMA-002
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-002. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### JATAKARMA-004-P3C01
+
+- Factor/status/class: `apavada` / `P` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Father under Jyotishtoma initiation: defer until avabhrtha.
+
+- Citation: Dharmasindhu, Jatakarma-samskara-vidhi
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://www.transliteral.org/pages/z80512021020/view
+
+- split_from: JATAKARMA-004
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### JATAKARMA-004-P3C02
+
+- Factor/status/class: `apavada` / `P` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Some authorities defer under death impurity until it ends.
+
+- Citation: Dharmasindhu, Jatakarma-samskara-vidhi
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://www.transliteral.org/pages/z80512021020/view
+
+- split_from: JATAKARMA-004
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### JATAKARMA-004-P3C03
+
+- Factor/status/class: `apavada` / `P` / `nibandha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
+
+- Revision/change: rev3 / new_split_child_rev3
+
+- [Interp.] Birth impurity has an immediate-purification provision; distinguish from death impurity.
+
+- Citation: Dharmasindhu, Jatakarma-samskara-vidhi
+
+- Edition: U — printed edition/imprint not independently identified; see literal citation and source register
+
+- URL: https://www.transliteral.org/pages/z80512021020/view
+
+- split_from: JATAKARMA-004
+
+- condition_context: Retains source, authority, ritual stage, antecedents and limiting context of JATAKARMA-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
+
+- execution_status: research_only_scope_compilation_required
+
+
+### JATAKARMA-009
+
+- Factor/status/class: `event_relative_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Father performs jatakarma immediately at birth.
+
+- Citation: Muhurta Ganapati 14.24
+
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+
+- URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
+
+- [VQ] “पिता तत्कालमाचरेत्”
+
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-010
+
+- Factor/status/class: `event_relative_day` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Alternatively eleventh or twelfth day.
+
+- Citation: Muhurta Ganapati 14.24
+
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+
+- URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
+
+- [VQ] “एकादशेह्नि वा”
+
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-011
+
+- Factor/status/class: `nakshatra` / `P` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Only when prescribed time has passed: Revati/Ashvini, Pushya, Punarvasu, Anuradha, Shravana trio, Hasta trio, Rohini/Mrigashira, three Uttaras.
+
+- Citation: Muhurta Ganapati 14.25
+
+- Edition: VedicPupil typed Sanskrit; publisher claims Sri Venkateshvara Steam Press, Mumbai 1910, mula only; claim NOT independently scan-collated
+
+- URL: https://vedicpupil.in/library/books/muhurta-ganapati/chapter-14
+
+- [VQ] “कालातिक्रमणे विदुः”
+
+- verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-012
+
+- Factor/status/class: `event_relative_day` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] At birth.
+
+- Citation: Garuda Purana 93.11
+
+- Edition: Sanskrit Wikisource Acara-kanda typed witness; underlying printed edition U
+
+- URL: https://sa.wikisource.org/wiki/गरुडपुराणम्/आचारकाण्डः/अध्यायः_९३
+
+- [VQ] “प्रसवे जातकर्म”
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-013
+
+- Factor/status/class: `procedure` / `P` / `purana`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Father performs birth rites and abhyudaya shraddha; ritual prerequisite, not lunar election filter.
+
+- Citation: Vishnu Purana 3.10.4
+
+- Edition: Sanskrit Wikisource typed witness; underlying printed edition U
+
+- URL: https://sa.wikisource.org/wiki/विष्णुपुराणम्/तृतीयांशः/अध्यायः_१०
+
+- [VQ] “श्राद्धं चाभ्युदयात्मकम्”
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-014
+
+- Factor/status/class: `event_relative_day` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Birth-time OR end of sutaka are alternatives.
+
+- Citation: Narada Samhita (Jyotisha) 19.1
+
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+
+- URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- scan_image: sources/rev3/scan_checks/Narada_pdf132_crop.png
+
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+### JATAKARMA-015
+
+- Factor/status/class: `sequence` / `T` / `jyotisha`
+
+- Record/atomicity: atomic_condition_evidence / single_condition_with_context
+
+- Revision/change: rev3 / new_evidence_rev3
+
+- [Interp.] Pitri-pujana precedes birth rite in this verse.
+
+- Citation: Narada Samhita (Jyotisha) 19.1
+
+- Edition: Khemraj Press 1906 catalog witness; 316-page scan; chapter numbering follows this witness, not earlier blog
+
+- URL: https://archive.org/details/NaradSamhitaJyotish1906KhemrajPress
+
+- [TRANSCRIBED] “पितृपूजनपूर्वकम्”
+
+- scan_image: sources/rev3/scan_checks/Narada_pdf132_crop.png
+
+- verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
+
+- execution_status: research_only_scope_compilation_required
+
+- safety_scope: Historical ritual/election evidence, not clinically validated medicine, sex selection, prognosis or a reason to delay necessary healthcare. Harmful historical practices are not instructions.
+
+
+## Unindexed factors
+
+paksha, vara, tara_bala, chandra_bala, yoga, karana, lagna, lagna_shuddhi, ayana, ritu, guru_shukra_asta, adhika_masa, kharmas, holashtak, pitru_paksha, chaturmas, panchaka, bhadra, hora, choghadiya, abhijit, rahu_kala, yamaganda, gulika, dur_muhurta, varjyam, dwi_tri_pushkara, ganda_moola, eclipses, other_doshas, regional, chandra_vasa, age, calendar_recording, deity, disha_shool, ritual_direction, ritual_location, time_of_day, scope; absence is not permission.

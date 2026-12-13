@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### NAMKARANA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Main time: Brahmana 12th or 11th day (some 10th); Kshatriya/Vaishya 13th/16th; Shudra 22nd day or month. Secondary times month/100 days/year stated. These are historical source categories, not recommended discrimination.
 
@@ -27,11 +27,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "नामकरण"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NAMKARANA-001@pass2
+- supersedes: NAMKARANA-001@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-002
@@ -40,7 +40,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] At main prescribed time auspicious tithi/nakshatra/chandrabala need not be checked; after it, check. Yet vaidhriti/vyatipata/sankranti/eclipse/amavasya/bhadra prohibited even at main time. Adhika and Guru/Shukra asta no defect. Afternoon/night prohibited.
 
@@ -52,7 +52,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “मुख्य काळ जर टळेल, तर शुभनक्षत्रादिक अवश्य पाहावींत.”
 
-- supersedes: NAMKARANA-002@pass2
+- supersedes: NAMKARANA-002@rev2
 
 - split_children: ['NAMKARANA-002-P3C01', 'NAMKARANA-002-P3C02', 'NAMKARANA-002-P3C03', 'NAMKARANA-002-P3C04', 'NAMKARANA-002-P3C05', 'NAMKARANA-002-P3C06', 'NAMKARANA-002-P3C07', 'NAMKARANA-002-P3C08', 'NAMKARANA-002-P3C09', 'NAMKARANA-002-P3C10']
 
@@ -63,7 +63,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Mon/Wed/Thu/Fri for postponed performance.
 
@@ -79,11 +79,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NAMKARANA-003@pass2
+- supersedes: NAMKARANA-003@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-004
@@ -92,7 +92,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Ashvini, three Uttaras, Rohini, Mrigashira, Punarvasu, Pushya, Hasta, Swati, Anuradha, Shravana, Dhanishtha, Shatabhisha, Revati.
 
@@ -108,11 +108,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NAMKARANA-004@pass2
+- supersedes: NAMKARANA-004@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-005
@@ -121,7 +121,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Taurus/Leo/Scorpio recommended.
 
@@ -137,11 +137,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: TransLiteral section "DS namakarana"; the passage continues "उक्‍त कालाचा अतिक्रम झाल्यास" after naming नामकरण
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NAMKARANA-005@pass2
+- supersedes: NAMKARANA-005@rev2
 
-- pass7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
+- rev7c_quote_locator: Dharmasindhu (Marathi translation, TransLiteral typed e-text, sources/z80517015359_body.txt), Namakarana
 
 
 ### NAMKARANA-006
@@ -150,7 +150,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] 10th,12th,16th day; otherwise auspicious day.
 
@@ -166,13 +166,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "Namakarana"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: NAMKARANA-006@pass2
+- supersedes: NAMKARANA-006@rev2
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
 
-- pass7c_note: continues "If this is not possible, then an auspicious day must be fixed for the purpose."
+- rev7c_note: continues "If this is not possible, then an auspicious day must be fixed for the purpose."
 
 
 ### NAMKARANA-007
@@ -181,7 +181,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman naming rejects4/6/8/9/12/14/full/new Moon.
 
@@ -197,9 +197,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Namakarana" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
 
 
 ### NAMKARANA-008
@@ -208,7 +208,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman naming requires eighth house unoccupied.
 
@@ -224,9 +224,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Namakarana" paragraph
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.58 (sources/raman.pdf pdf 63, page image)
 
 
 ### NAMKARANA-009
@@ -235,7 +235,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] A name is assigned in the birth-rite sequence; do not confuse this with a universally mandated public naming date.
 
@@ -251,7 +251,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "nāma ca asmai dadyur" (give him a name)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### NAMKARANA-010
@@ -260,7 +260,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Male name may have two OR four syllables; alternatives not cumulative.
 
@@ -272,15 +272,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “catur.akṣaram.vā.”
 
-- Context quote (pass7c) [VQ] “catur.akṣaram.vā./”
+- Context quote (rev7c) [VQ] “catur.akṣaram.vā./”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "nāma.ca.asmai.dadyur (1.15.4)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.15.5 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.15.5 (GRETIL typed e-text)
 
 
 ### NAMKARANA-011
@@ -289,7 +289,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth-star name is declared at birth.
 
@@ -305,7 +305,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "nakṣatranāma ca nirdiśati" (declares a star-name)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### NAMKARANA-012
@@ -314,7 +314,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Birth-star name is secret.
 
@@ -326,15 +326,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “tadrahasyaṃ bhavati”
 
-- Context quote (pass7c) [VQ] “tadrahasyaṃ bhavati // ĀpGs_15.3 //”
+- Context quote (rev7c) [VQ] “tadrahasyaṃ bhavati // ĀpGs_15.3 //”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra sequence (khaṇḍa) names the rite: "nakṣatranāma ca nirdiśati (15.2)"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 15.3 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 15.3 (GRETIL typed e-text)
 
 
 ### NAMKARANA-013
@@ -343,7 +343,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Public naming on tenth day after mother rises and bathes; retain procedure condition.
 
@@ -355,15 +355,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “daśamyāmutthitāyāṃ snātāyāṃ”
 
-- Context quote (pass7c) [VQ] “daśamyāmutthitāyāṃ snātāyāṃ putrasya nāma dadhāti pitā māteti”
+- Context quote (rev7c) [VQ] “daśamyāmutthitāyāṃ snātāyāṃ putrasya nāma dadhāti pitā māteti”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names the naming: "putrasya nāma dadhāti"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 15.8 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 15.8 (GRETIL typed e-text)
 
 
 ### NAMKARANA-014
@@ -372,7 +372,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Naming tenth OR twelfth day; auspicious tithi/muhurta/star alternatives in second half not normalized as universal hard AND.
 
@@ -388,7 +388,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "nāmadheyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### NAMKARANA-015
@@ -397,7 +397,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Secret birth-rite name Veda; distinct from later public name and not a conflicting10/12-day public ceremony rule.
 
@@ -413,7 +413,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "guhyam eva nāma"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### NAMKARANA-002-P3C01
@@ -422,7 +422,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] At the main prescribed time, ordinary auspicious tithi/nakshatra/chandrabala need not be checked.
 
@@ -438,7 +438,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -453,7 +453,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] After the main prescribed time, ordinary auspicious-time checks apply.
 
@@ -469,7 +469,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -484,7 +484,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Even at the main time, Vaidhriti and Vyatipata remain prohibited in this witness.
 
@@ -500,7 +500,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -515,7 +515,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Even at the main time, sankranti remains prohibited.
 
@@ -531,7 +531,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -546,7 +546,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Even at the main time, eclipse remains prohibited.
 
@@ -562,7 +562,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -577,7 +577,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Even at the main time, amavasya remains prohibited.
 
@@ -593,7 +593,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -608,7 +608,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Even at the main time, bhadra remains prohibited.
 
@@ -624,7 +624,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -639,7 +639,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Adhika month does not constitute a defect for naming in this source.
 
@@ -655,7 +655,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -670,7 +670,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Jupiter/Venus setting does not constitute a naming defect in this source.
 
@@ -686,7 +686,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -701,7 +701,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Afternoon and night prohibited; time-of-day, not planetary hora.
 
@@ -717,7 +717,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Namakarana"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: NAMKARANA-002
 
@@ -732,7 +732,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eleventh day.
 
@@ -755,7 +755,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Father names child on tenth day; preserved against Garuda eleventh-day prescription.
 
@@ -778,7 +778,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Gujarati encyclopedia gives twelfth day OR customary appropriate time.
 
@@ -801,7 +801,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Naming at end of sutaka, according to family convention; exact numbered day not supplied by root20.1.
 
@@ -813,7 +813,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -826,7 +826,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] For delayed naming after country/time interruption: Jupiter and Venus not set. Scope is postponed performance.
 
@@ -838,7 +838,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -851,7 +851,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] For that delayed naming: uttarayana.
 
@@ -863,7 +863,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -876,7 +876,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chara/sthira/mridu/kshipra.
 
@@ -888,7 +888,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -901,7 +901,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Chandra strength required for delayed naming.
 
@@ -915,7 +915,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -928,7 +928,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Tara strength required for delayed naming.
 
@@ -942,7 +942,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -955,7 +955,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Eighth clear.
 
@@ -967,7 +967,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf133_crop.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf133_crop.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -980,7 +980,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Jaiminiya: namakarman in the bright fortnight under a puṇya nakshatra, or on the 12th (day); father or teacher gives the name.
 

@@ -2,11 +2,11 @@
 
 Do not conflate new-house entry, old/emergency entry and return from travel.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_rev6.json + application_scope_rev7.json, precedence_rev6.json + precedence_rev7.json, blocker_resolution_rev7.json, conflicts_rev7.json + conflicts_rev7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### GRIHA_PRAVESH_OLD-001
@@ -15,7 +15,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Old house or even new after fire/emergency: Margashirsha,Kartika,Shravana additionally good.
 
@@ -31,20 +31,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: GRIHA_PRAVESH_OLD-001@pass3
+- supersedes: GRIHA_PRAVESH_OLD-001@rev3
 
-- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Old house or even new after fire/emergency: Margashirsha,Kartika,Shravana additionally good.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -66,7 +66,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Shatabhisha,Pushya,Swati,Dhanishtha additional stars.
 
@@ -82,20 +82,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहेऽग्न्यादिभयान्नवेऽपि"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: GRIHA_PRAVESH_OLD-002@pass3
+- supersedes: GRIHA_PRAVESH_OLD-002@rev3
 
-- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Shatabhisha,Pushya,Swati,Dhanishtha additional stars.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -117,7 +117,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] No necessary asta etc consideration in this scoped old/emergency clause, NOT blanket exemption for all new entries.
 
@@ -129,26 +129,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “नावश्यमस्तादिविचारणाऽत्र”
 
-- Context quote (pass7c) [VQ] “वेशोऽम्बुपेज्यानिलवासवेषु नावश्यमस्तादिविचारणाऽत्र”
+- Context quote (rev7c) [VQ] “वेशोऽम्बुपेज्यानिलवासवेषु नावश्यमस्तादिविचारणाऽत्र”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "जीर्णे गृहेऽग्न्यादिभयान्नवेऽपि"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: GRIHA_PRAVESH_OLD-003@pass3
+- supersedes: GRIHA_PRAVESH_OLD-003@rev3
 
-- pass7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 13.2 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "No necessary asta etc consideration in this scoped old/emergency clause, NOT blanket exemption for all new entries.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -172,7 +172,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Same months apply to rebuilt old house by explicit verse3 cross-reference.
 
@@ -186,20 +186,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: GRIHA_PRAVESH_OLD-004@pass3
+- supersedes: GRIHA_PRAVESH_OLD-004@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Same months apply to rebuilt old house by explicit verse3 cross-reference.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -221,7 +221,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Urgent entry: do not examine asta; urgency qualifier retained.
 
@@ -235,20 +235,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: GRIHA_PRAVESH_OLD-005@pass3
+- supersedes: GRIHA_PRAVESH_OLD-005@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Urgent entry: do not examine asta; urgency qualifier retained.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -272,7 +272,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Old-house list additionally names Dhanishtha/Shatabhisha/Pushya/Svati with three Uttaras/Rohini/Mrigashira/Chitra/Anuradha/Revati.
 
@@ -286,20 +286,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: GRIHA_PRAVESH_OLD-006@pass3
+- supersedes: GRIHA_PRAVESH_OLD-006@rev3
 
 - verification_scope: Typed Sanskrit primary-work witness directly read; claimed1910 print ancestry unverified. Do not relabel as1885 scan verification.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Old-house list additionally names Dhanishtha/Shatabhisha/Pushya/Svati with three Uttaras/Rohini/Mrigashira/Chitra/Anuradha/Revati.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -321,7 +321,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati22.22 distinguishes purva-apurva = other/rebuilt-house entry, contextual identification. Use ritual subtype selector, not a union of all three star lists.
 
@@ -337,14 +337,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Ganapati22.22 distinguishes purva-apurva = other/rebuilt-house entry, contextual identification. Use ritual subtype selector, not a union of all three star lists.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -366,7 +366,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati22.23 gives purva-apurva the construction-beginning star cross-reference plus Ashvini/Mula/Shravana/Hasta. Its relationship to22.5 generic old-house list is unstated, not later-verse supremacy.
 
@@ -382,14 +382,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
   "predicate_as_indexed": "Ganapati22.23 gives purva-apurva the construction-beginning star cross-reference plus Ashvini/Mula/Shravana/Hasta. Its relationship to22.5 generic old-house list is unstated, not later-verse supremacy.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -411,7 +411,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (all acts) only; NP 1.56 gives no old-house entry verse (its entry rules are for "nava-vastu").
 
@@ -427,7 +427,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -435,7 +435,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (all acts) only; NP 1.56 gives no old-house entry verse (its entry rules are for \"nava-vastu\").",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -453,7 +453,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (auspicious acts) only: weekday-forbidden muhurtas.
 
@@ -469,7 +469,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -477,7 +477,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (auspicious acts) only: weekday-forbidden muhurtas.",
   "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -495,7 +495,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General only: Vishti not desired in mangala.
 
@@ -511,7 +511,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -519,7 +519,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General only: Vishti not desired in mangala.",
   "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -537,7 +537,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same as S36 for an old/re-entered house (gṛhe is not sub-typed by the source; Interp.). Conflict with 5.152 kept.
 
@@ -551,11 +551,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: cross_reference_interp
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -563,7 +563,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same as S36 for an old/re-entered house (gṛhe is not sub-typed by the source; Interp.). Conflict with 5.152 kept.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -581,7 +581,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] For a dvandva or sapurvika house there is no month fault (masa-dosha). Identification of dvandva/sapurvika with an old house is Interp.; Ganapati 22.22 uses sapurva for return-entry (conflict of terms kept).
 
@@ -597,7 +597,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -605,7 +605,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "For a dvandva or sapurvika house there is no month fault (masa-dosha). Identification of dvandva/sapurvika with an old house is Interp.; Ganapati 22.22 uses sapurva for return-entry (conflict of terms kept).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -623,7 +623,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same clause read as a source-local exception: month restrictions of vv.9-10 do not apply to dvandva/sapurvika entry.
 
@@ -639,7 +639,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -647,7 +647,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same clause read as a source-local exception: month restrictions of vv.9-10 do not apply to dvandva/sapurvika entry.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -667,7 +667,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Old house (jirna): mridu/dhruva stars together with Pushya, Svati and the two Vasava stars (Dhanishtha, Shatabhisha; decoding Interp.).
 
@@ -683,7 +683,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -691,7 +691,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Old house (jirna): mridu/dhruva stars together with Pushya, Svati and the two Vasava stars (Dhanishtha, Shatabhisha; decoding Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -709,7 +709,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Jupiter/Venus combustion (maudhya) is not considered for an old house (also daily travel, first feeding, new clothes, bride entry, mangala).
 
@@ -725,7 +725,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -733,7 +733,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Jupiter/Venus combustion (maudhya) is not considered for an old house (also daily travel, first feeding, new clothes, bride entry, mangala).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -751,7 +751,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] In all three kinds of entry avoid a star joined with, pierced by or just left by a malefic, or spoiled by the three portents.
 
@@ -769,7 +769,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -777,7 +777,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "In all three kinds of entry avoid a star joined with, pierced by or just left by a malefic, or spoiled by the three portents.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -795,7 +795,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] In the three kinds of entry avoid a star spoiled by an eclipse (also latta and kranti-samya).
 
@@ -813,7 +813,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -821,7 +821,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "In the three kinds of entry avoid a star spoiled by an eclipse (also latta and kranti-samya).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -839,7 +839,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Three kinds of entry: avoid stars hit by latta and spoiled by kranti-samya (mahapata).
 
@@ -857,7 +857,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -865,7 +865,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Three kinds of entry: avoid stars hit by latta and spoiled by kranti-samya (mahapata).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -883,7 +883,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Entry: avoid rikta tithi.
 
@@ -899,7 +899,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -907,7 +907,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Entry: avoid rikta tithi.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -925,7 +925,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Entry: avoid Tuesday and Saturday; "some praise Saturday" but fear of thieves results (attributed alternative kept).
 
@@ -941,7 +941,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -949,7 +949,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Entry: avoid Tuesday and Saturday; \"some praise Saturday\" but fear of thieves results (attributed alternative kept).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -967,7 +967,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Entry: not in a bad yoga, malefic lagna, movable lagna or movable navamsha; whatever is to be avoided in auspicious acts is avoided here.
 
@@ -983,7 +983,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -991,7 +991,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Entry: not in a bad yoga, malefic lagna, movable lagna or movable navamsha; whatever is to be avoided in auspicious acts is avoided here.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1009,7 +1009,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Entry: avoid a bad yoga (kuyoga); which yogas is not listed (cross-reference to general auspicious-act rules).
 
@@ -1025,7 +1025,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1033,7 +1033,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Entry: avoid a bad yoga (kuyoga); which yogas is not listed (cross-reference to general auspicious-act rules).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1051,7 +1051,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Enter with benefics in trikona/kendra, fixed or dual lagna, malefics excluded from 2nd, trikona, kendra and 8th.
 
@@ -1067,7 +1067,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1075,7 +1075,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Enter with benefics in trikona/kendra, fixed or dual lagna, malefics excluded from 2nd, trikona, kendra and 8th.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1093,7 +1093,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Avoid the star counted 10th (karma), 16th (sanghata), 18th (samudaya), 23rd (vainashika) and 25th (manasa) from the birth star for auspicious acts.
 
@@ -1109,7 +1109,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1117,7 +1117,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Avoid the star counted 10th (karma), 16th (sanghata), 18th (samudaya), 23rd (vainashika) and 25th (manasa) from the birth star for auspicious acts.",
   "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1135,7 +1135,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Moon in the 8th nullifies all good yogas; waning Moon in 12/6/8 or lagna harms the wife.
 
@@ -1151,7 +1151,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1159,7 +1159,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Moon in the 8th nullifies all good yogas; waning Moon in 12/6/8 or lagna harms the wife.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1177,7 +1177,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Entry direction by the Sun's position (Sun to be on the left), per house-facing; computation of the five-house groups is Interp.
 
@@ -1193,7 +1193,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1201,7 +1201,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Entry direction by the Sun's position (Sun to be on the left), per house-facing; computation of the five-house groups is Interp.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1219,7 +1219,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Enter in the month, star and weekday stated for beginning construction (general). Relation to v.10 (no month fault for dvandva) unresolved.
 
@@ -1235,7 +1235,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1243,7 +1243,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Enter in the month, star and weekday stated for beginning construction (general). Relation to v.10 (no month fault for dvandva) unresolved.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1263,7 +1263,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Do not enter a house, village or town while the Sun is in Cancer, Virgo or Aquarius.
 
@@ -1279,7 +1279,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -1287,7 +1287,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Do not enter a house, village or town while the Sun is in Cancer, Virgo or Aquarius.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1305,7 +1305,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Old house / fear of fire etc.: MC 13.2 adds Margashirsha, Kartika and Shravana, which are outside uttarayana; whether 13.1's uttarayana clause still applies is not stated in 13.2 (Pramitakshara reconciles: see P6 scan batch).
 
@@ -1321,7 +1321,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1329,7 +1329,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Old house / fear of fire etc.: MC 13.2 adds Margashirsha, Kartika and Shravana, which are outside uttarayana; whether 13.1's uttarayana clause still applies is not stated in 13.2 (Pramitakshara reconciles: see P6 scan batch).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1347,7 +1347,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Vastu worship and bhuta-bali on mridu, dhruva, kshipra, chara stars or Mula (before entry; entry type not named).
 
@@ -1363,7 +1363,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1371,7 +1371,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vastu worship and bhuta-bali on mridu, dhruva, kshipra, chara stars or Mula (before entry; entry type not named).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1389,7 +1389,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Lagna: benefics in trikona, kendra, 11th, 2nd, 3rd; malefics in 3, 6, 11.
 
@@ -1405,7 +1405,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1413,7 +1413,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Lagna: benefics in trikona, kendra, 11th, 2nd, 3rd; malefics in 3, 6, 11.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1431,7 +1431,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Avoid rikta and amavasya (darsha).
 
@@ -1447,7 +1447,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1455,7 +1455,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Avoid rikta and amavasya (darsha).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1473,7 +1473,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Avoid Sunday and Tuesday.
 
@@ -1489,7 +1489,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1497,7 +1497,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Avoid Sunday and Tuesday.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1515,7 +1515,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Avoid movable (cara) lagna.
 
@@ -1531,7 +1531,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1539,7 +1539,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Avoid movable (cara) lagna.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1557,7 +1557,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Not the birth star or the 8th from birth sign (vijanurbha-mrtyu).
 
@@ -1573,7 +1573,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1581,7 +1581,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Not the birth star or the 8th from birth sign (vijanurbha-mrtyu).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1599,7 +1599,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Enter with a water-filled pot and Brahmins in front.
 
@@ -1615,7 +1615,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1623,7 +1623,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Enter with a water-filled pot and Brahmins in front.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1641,7 +1641,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Sun on the left by house facing (5-house groups from 8th/5th/2nd/11th).
 
@@ -1657,7 +1657,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-d92bc5144b0a",
@@ -1665,7 +1665,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Sun on the left by house facing (5-house groups from 8th/5th/2nd/11th).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1683,7 +1683,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Fixed (with "grāmya") rising sign for building or entering a house; entry type not named.
 
@@ -1699,7 +1699,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-68cd06579f09",
@@ -1707,7 +1707,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Fixed (with \"grāmya\") rising sign for building or entering a house; entry type not named.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1725,7 +1725,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] For all undertakings: 12th, kendras and 8th free of malefics, malefics in 3/6/11, Jupiter or Venus in a kendra or lagna.
 
@@ -1741,7 +1741,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-68cd06579f09",
@@ -1749,7 +1749,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "For all undertakings: 12th, kendras and 8th free of malefics, malefics in 3/6/11, Jupiter or Venus in a kendra or lagna.",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1767,7 +1767,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Naksatrakalpa: one should dwell in houses (take up residence) under Revati; equation with house entry is Interp.
 
@@ -1783,7 +1783,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-b37095e1eca0",
@@ -1791,7 +1791,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Naksatrakalpa: one should dwell in houses (take up residence) under Revati; equation with house entry is Interp.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1809,7 +1809,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Shanti for a house (or field, cow-pen) afflicted by the flesh-eating (funeral) fire: palasha amulet with "ye agnayah". Relevance to re-entry of an old house is Interp.
 
@@ -1825,7 +1825,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-117789d9a28d",
@@ -1833,7 +1833,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shanti for a house (or field, cow-pen) afflicted by the flesh-eating (funeral) fire: palasha amulet with \"ye agnayah\". Relevance to re-entry of an old house is Interp.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1851,7 +1851,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Pramitakshara: jirna = an old house or one built by another; repair after fire, heavy rain, royal wrath etc.
 
@@ -1869,7 +1869,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -1877,7 +1877,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pramitakshara: jirna = an old house or one built by another; repair after fire, heavy rain, royal wrath etc.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1895,7 +1895,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Pramitakshara: for an old house all the months stated earlier apply, and also Margashirsha, Kartika and Shravana.
 
@@ -1913,7 +1913,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -1921,7 +1921,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pramitakshara: for an old house all the months stated earlier apply, and also Margashirsha, Kartika and Shravana.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1941,7 +1941,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Sanatkumara (quoted): enter with the months, stars and weekdays stated for starting construction; the commentator: here the construction months are stated generally for entry.
 
@@ -1961,7 +1961,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -1969,7 +1969,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Sanatkumara (quoted): enter with the months, stars and weekdays stated for starting construction; the commentator: here the construction months are stated generally for entry.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1989,7 +1989,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Pramitakshara reconciles a contradiction: entry is elsewhere restricted to uttarayana, but Shravana, Kartika, Margashirsha are not in uttarayana; hence an arrangement (vyavastha) between new and old house entry — the Narada months outside uttarayana belong to old-house entry (reading of rows 5-6 moderate confidence; Interp.).
 
@@ -2007,7 +2007,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -2015,7 +2015,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pramitakshara reconciles a contradiction: entry is elsewhere restricted to uttarayana, but Shravana, Kartika, Margashirsha are not in uttarayana; hence an arrangement (vyavastha) between new and old house entry — the Narada months outside uttarayana belong to old-house entry (reading of rows 5-6 moderate confidence; Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2035,7 +2035,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same verse: dvandva entry arises from fire-fear etc. Scope: dvandva entry (arising from fire-fear etc.), the emergency branch — must be distinguished from ordinary old-house (jirna) entry; linking dvandva to the old-house profile is Interp.
 
@@ -2053,7 +2053,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2061,7 +2061,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same verse: dvandva entry arises from fire-fear etc. Scope: dvandva entry (arising from fire-fear etc.), the emergency branch — must be distinguished from ordinary old-house (jirna) entry; linking dvandva to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2079,7 +2079,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] The other (dvandva) entry in Ashvini, Mula, Shravana and the construction stars. Scope: dvandva entry (arising from fire-fear etc.), the emergency branch — must be distinguished from ordinary old-house (jirna) entry; linking dvandva to the old-house profile is Interp.
 
@@ -2097,7 +2097,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2105,7 +2105,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The other (dvandva) entry in Ashvini, Mula, Shravana and the construction stars. Scope: dvandva entry (arising from fire-fear etc.), the emergency branch — must be distinguished from ordinary old-house (jirna) entry; linking dvandva to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2123,7 +2123,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Sharngadhara (quoted): old house (jirna) in Pushya, Svati, the dhruva/maitra stars and the two Vasava stars.
 
@@ -2141,7 +2141,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2149,7 +2149,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Sharngadhara (quoted): old house (jirna) in Pushya, Svati, the dhruva/maitra stars and the two Vasava stars.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2167,7 +2167,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Narada (quoted): entry by day or by night is auspicious (avoiding Sun/Tue, rikta, amavasya).
 
@@ -2185,7 +2185,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2193,7 +2193,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): entry by day or by night is auspicious (avoiding Sun/Tue, rikta, amavasya).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2211,7 +2211,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Vasishtha (quoted) on night: day entry auspicious; at night with Sun and Moon strong; not on Friday night(?) or without (excluding) Sunday/its tithi at night — reading of the second half partly uncertain (Interp.).
 
@@ -2229,7 +2229,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2237,7 +2237,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vasishtha (quoted) on night: day entry auspicious; at night with Sun and Moon strong; not on Friday night(?) or without (excluding) Sunday/its tithi at night — reading of the second half partly uncertain (Interp.).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2255,7 +2255,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Weekday fruits of entry: fire on Sunday(?)/Tuesday; growth on Monday; wealth on Wed/Thu/Fri; Saturday stable but fear of thieves.
 
@@ -2271,7 +2271,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2279,7 +2279,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Weekday fruits of entry: fire on Sunday(?)/Tuesday; growth on Monday; wealth on Wed/Thu/Fri; Saturday stable but fear of thieves.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2297,7 +2297,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Avoid rikta and amavasya (Narada quoted; also v.5 avoids Sun/Tue, rikta, ama, kuyoga).
 
@@ -2315,7 +2315,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2323,7 +2323,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Avoid rikta and amavasya (Narada quoted; also v.5 avoids Sun/Tue, rikta, ama, kuyoga).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2341,7 +2341,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Narada (quoted): entry auspicious when Jupiter and Venus are visible (not combust). CONFLICTS with Vishvakarma 10.28 (no maudhya for old house).
 
@@ -2359,7 +2359,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2367,7 +2367,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): entry auspicious when Jupiter and Venus are visible (not combust). CONFLICTS with Vishvakarma 10.28 (no maudhya for old house).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2385,7 +2385,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Vyavaharatattva (quoted): uttarayana and Shravana, Margashirsha, Pausha (kept verbatim; tension with MC 13.1 month list noted, unresolved); type not named.
 
@@ -2403,7 +2403,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2411,7 +2411,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vyavaharatattva (quoted): uttarayana and Shravana, Margashirsha, Pausha (kept verbatim; tension with MC 13.1 month list noted, unresolved); type not named.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2429,7 +2429,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Enter by the star of the direction the door faces (dvara-nakshatra).
 
@@ -2445,7 +2445,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-dd196485de7d",
@@ -2453,7 +2453,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Enter by the star of the direction the door faces (dvara-nakshatra).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2471,7 +2471,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same v.2 for dvandva entry: no kalashuddhi requirement. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.
 
@@ -2487,7 +2487,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2495,7 +2495,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same v.2 for dvandva entry: no kalashuddhi requirement. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2513,7 +2513,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Day entry auspicious; at night by the strength of Sun and Moon(?), except Wednesday night and the night of the preceding tithi (reading Interp.); entry type not named.
 
@@ -2529,7 +2529,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2537,7 +2537,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Day entry auspicious; at night by the strength of Sun and Moon(?), except Wednesday night and the night of the preceding tithi (reading Interp.); entry type not named.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2555,7 +2555,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same v.7 (three entries): avoid rikta, amavasya, dagdha tithi. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.
 
@@ -2573,7 +2573,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2581,7 +2581,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same v.7 (three entries): avoid rikta, amavasya, dagdha tithi. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2599,7 +2599,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same v.7 for dvandva entry: avoid Sunday and Tuesday. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.
 
@@ -2617,7 +2617,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2625,7 +2625,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same v.7 for dvandva entry: avoid Sunday and Tuesday. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2643,7 +2643,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Same v.10 star list for dvandva entry. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.
 
@@ -2661,7 +2661,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2669,7 +2669,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same v.10 star list for dvandva entry. Dvandva = entry arising from fire-fear etc. (v.3); linking it to the old-house profile is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2687,7 +2687,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Bright fortnight for growth; dark fortnight up to the 10th (v.9, continuing the first-entry month verse; scope for other types Interp.).
 
@@ -2703,7 +2703,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -2711,7 +2711,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Bright fortnight for growth; dark fortnight up to the 10th (v.9, continuing the first-entry month verse; scope for other types Interp.).",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2729,7 +2729,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Dvyatmaka entry in the construction stars together with Shravana (acyuta), Mula and Ashvini (dasra). Subtype: dvyatmaka = re-entry into a house destroyed by fire etc. (MM name; JN/VVS call it dvandva).
 
@@ -2747,7 +2747,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2755,7 +2755,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Dvyatmaka entry in the construction stars together with Shravana (acyuta), Mula and Ashvini (dasra). Subtype: dvyatmaka = re-entry into a house destroyed by fire etc. (MM name; JN/VVS call it dvandva).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2773,7 +2773,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Martandavallabha: dvyatmaka = the entry made again into a house destroyed by fire etc.
 
@@ -2793,7 +2793,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2801,7 +2801,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Martandavallabha: dvyatmaka = the entry made again into a house destroyed by fire etc.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2819,7 +2819,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Same day-only / night-entry-sometimes clause.
 
@@ -2835,7 +2835,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2843,7 +2843,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same day-only / night-entry-sometimes clause.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2861,7 +2861,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Same Sun-star-counted exclusion for entry.
 
@@ -2877,7 +2877,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2885,7 +2885,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Sun-star-counted exclusion for entry.",
   "source_activity_pair_support": "general_entry_rule_entry_type_not_specified",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2903,7 +2903,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Same: uttarayana months auspicious for all three kinds of entry.
 
@@ -2921,7 +2921,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -2929,7 +2929,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same: uttarayana months auspicious for all three kinds of entry.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2947,9 +2947,9 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
-- [Interp.] Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes pass6 P4 (rows 5-6).
+- [Interp.] Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes rev6 P4 (rows 5-6).
 
 - Citation: Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)
 
@@ -2965,15 +2965,15 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
   "activity_scope": "old/rebuilt/emergency branches MUST be distinguished",
-  "predicate_as_indexed": "Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes pass6 P4 (rows 5-6).",
+  "predicate_as_indexed": "Pramitakshara vyavastha: the dakshinayana months, Shravana etc., belong to old-house (jirna) entry. Completes rev6 P4 (rows 5-6).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2993,7 +2993,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Pramitakshara inference from Narada: by implication (arthāt) Margashirsha and Kartika are excellent for old-house entry.
 
@@ -3011,7 +3011,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -3019,7 +3019,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pramitakshara inference from Narada: by implication (arthāt) Margashirsha and Kartika are excellent for old-house entry.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3037,7 +3037,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Root 13.2 as embedded in this lithograph: for the old house there is no necessary consideration of (planetary) setting etc.
 
@@ -3055,7 +3055,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-a018fe589794",
@@ -3063,7 +3063,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Root 13.2 as embedded in this lithograph: for the old house there is no necessary consideration of (planetary) setting etc.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",

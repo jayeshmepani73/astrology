@@ -2,7 +2,7 @@
 
 Historical astrology only, not medical advice. Never delay urgent treatment, medicines, surgery or emergency care for muhurta; clinician and patient safety override ritual timing.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### SURGERY_MEDICAL-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] Tue/Sat, Mars strong, eighth empty; Ardra/Jyeshtha/Ashlesha/Mula coinciding with (prescribed) 4th/9th/14th; Aries/Cancer/Virgo/Taurus lagna.
 
@@ -21,13 +21,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: SURGERY_MEDICAL-001@pass2
+- supersedes: SURGERY_MEDICAL-001@rev2
 
 - split_children: ['SURGERY_MEDICAL-001-P3C01', 'SURGERY_MEDICAL-001-P3C02', 'SURGERY_MEDICAL-001-P3C03', 'SURGERY_MEDICAL-001-P3C04', 'SURGERY_MEDICAL-001-P3C05', 'SURGERY_MEDICAL-001-P3C06']
 
-- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+- rev7d_source_local_copy: sources/rev7c/transcriptions_rev7c.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, revision
 
 
 ### SURGERY_MEDICAL-002
@@ -36,7 +36,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Waxing Moon preferred; exact full Moon avoided; do not operate body-part ruled by transiting Moon sign, natal Moon sign avoided. Historical claims, not validated surgical advice.
 
@@ -46,7 +46,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: SURGERY_MEDICAL-002@pass1
+- supersedes: SURGERY_MEDICAL-002@rev1
 
 - split_children: ['SURGERY_MEDICAL-002-C01', 'SURGERY_MEDICAL-002-C02', 'SURGERY_MEDICAL-002-C03', 'SURGERY_MEDICAL-002-C04']
 
@@ -57,7 +57,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Empty eighth,strong Mars,fortify body-part house,avoid Mars-Saturn mutual aspects.
 
@@ -67,7 +67,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: SURGERY_MEDICAL-003@pass1
+- supersedes: SURGERY_MEDICAL-003@rev1
 
 - split_children: ['SURGERY_MEDICAL-003-C01', 'SURGERY_MEDICAL-003-C02', 'SURGERY_MEDICAL-003-C03', 'SURGERY_MEDICAL-003-C04']
 
@@ -78,7 +78,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Historical Raman surgical election: Tuesday or Saturday; never delay actual clinical care.
 
@@ -94,9 +94,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "surgical operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-005
@@ -105,7 +105,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] Historical Raman surgery (p.167): surgery is to be commenced on the 4th, 9th or 14th lunar day ("coinciding with the 4th, 9th or 14th lunar day", with Aridra/Jyeshta/Aslesha/Moola, Tue/Sat, Mars powerful, 8th house unoccupied). These rikta tithis are PRESCRIBED, not avoided.
 
@@ -121,17 +121,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "surgical operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
-- pass7c_note: polarity: Raman PRESCRIBES the 4th/9th/14th (coinciding with the named stars) for commencing surgery; the record interpretation ("rikta 4/9/14") does not state whether they are required or avoided
+- rev7c_note: polarity: Raman PRESCRIBES the 4th/9th/14th (coinciding with the named stars) for commencing surgery; the record interpretation ("rikta 4/9/14") does not state whether they are required or avoided
 
-- pass7d_polarity: prescribed_not_avoided
+- rev7d_polarity: prescribed_not_avoided
 
-- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+- rev7d_source_local_copy: sources/rev7c/transcriptions_rev7c.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, pass7d_polarity, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, rev7d_polarity, revision
 
 
 ### SURGERY_MEDICAL-006
@@ -140,7 +140,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Historical Raman surgery: Ardra,Jyeshtha,Ashlesha,Mula.
 
@@ -156,9 +156,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "surgical operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-002-C01
@@ -167,7 +167,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery preferswaxingMoon; clinicalcareoverrides.
 
@@ -183,13 +183,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "Surgical Operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-002-C02
@@ -198,7 +198,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery avoidsexactfullMoon; clinicalcareoverrides.
 
@@ -214,13 +214,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Surgical Operations" section (running head "SURGICAL OPERATIONS")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-002-C03
@@ -229,7 +229,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery avoidsMooninnatalMoonsign.
 
@@ -245,13 +245,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Surgical Operations" section (running head "SURGICAL OPERATIONS")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-002-C04
@@ -260,7 +260,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery avoidsbodypart correspondingtotransitMoonsign; no anatomicaltablederived.
 
@@ -276,13 +276,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Surgical Operations" section (running head "SURGICAL OPERATIONS")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-003-C01
@@ -291,7 +291,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery eighthunoccupied.
 
@@ -307,13 +307,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "surgical operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-003-C02
@@ -322,7 +322,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery Marspowerful.
 
@@ -338,13 +338,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "surgical operations"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-003-C03
@@ -353,7 +353,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery fortifybodyparthouse; numericmappingnotfullyextracted.
 
@@ -369,13 +369,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Surgical Operations" section (running head "SURGICAL OPERATIONS")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.167 (sources/raman.pdf pdf 155, page image)
 
 
 ### SURGERY_MEDICAL-003-C04
@@ -384,7 +384,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Historical Raman surgery avoidMars-Saturn mutualaspect.
 
@@ -400,13 +400,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: end of the Raman "Surgical Operations" paragraph carried over to p.168
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-003
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent SURGERY_MEDICAL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.168 (sources/raman.pdf pdf 156, page image)
 
 
 ### SURGERY_MEDICAL-001-P3C01
@@ -415,7 +415,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Historical KP surgical weekday whitelist Tue/Sat; never delay necessary care.
 
@@ -431,7 +431,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments" (paragraph "Surgical and, other Treatments")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -439,7 +439,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
 
 ### SURGERY_MEDICAL-001-P3C02
@@ -448,7 +448,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Mars strong.
 
@@ -464,7 +464,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments" (paragraph "Surgical and, other Treatments")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -472,7 +472,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
 
 ### SURGERY_MEDICAL-001-P3C03
@@ -481,7 +481,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Eighth house empty.
 
@@ -497,7 +497,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments" (paragraph "Surgical and, other Treatments")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -505,7 +505,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
 
 ### SURGERY_MEDICAL-001-P3C04
@@ -514,7 +514,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Ardra/Jyeshtha/Ashlesha/Mula.
 
@@ -530,7 +530,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments" (paragraph "Surgical and, other Treatments")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -538,7 +538,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
 
 ### SURGERY_MEDICAL-001-P3C05
@@ -547,7 +547,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] KP p.162: operations with surgical instruments should commence on Chathurthi, Navami or Chathurdhasi (4th/9th/14th; "coinciding with Chathurthi, Navami, or Chathurdhasi"). PRESCRIBED, not avoided.
 
@@ -563,7 +563,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -571,15 +571,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
-- pass7c_note: KP prescribes ("coinciding with") Chathurthi/Navami/Chathurdhasi for surgery; the record's "Rikta 4/9/14" does not state polarity (same as Raman, SURGERY-005)
+- rev7c_note: KP prescribes ("coinciding with") Chathurthi/Navami/Chathurdhasi for surgery; the record's "Rikta 4/9/14" does not state polarity (same as Raman, SURGERY-005)
 
-- pass7d_polarity: prescribed_not_avoided
+- rev7d_polarity: prescribed_not_avoided
 
-- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+- rev7d_source_local_copy: sources/rev7c/transcriptions_rev7c.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, pass7d_polarity, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, rev7d_polarity, revision
 
 
 ### SURGERY_MEDICAL-001-P3C06
@@ -588,7 +588,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Aries/Cancer/Virgo/Taurus.
 
@@ -604,7 +604,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "operations with surgical instruments" (paragraph "Surgical and, other Treatments")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SURGERY_MEDICAL-001
 
@@ -612,7 +612,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.162 (sources/kalaprakashika.pdf pdf 192, page image)
 
 
 ### SURGERY_MEDICAL-007
@@ -621,7 +621,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Bloodletting subtype: Hasta trio, Ashvini/Pushya/Shatabhisha/Rohini/Mrigashira/Shravana/Anuradha/Jyeshtha; NOT blanket surgery list.
 
@@ -648,7 +648,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Bloodletting Thu/Tue/Sun. Historical evidence only; NOT the adjacent purging/vomiting prescription.
 
@@ -675,7 +675,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Purging/vomiting has the adjacent Fri/Mon weekday clause; scope distinct from bloodletting. Historical evidence only, not medical advice.
 

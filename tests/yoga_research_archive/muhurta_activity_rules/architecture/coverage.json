@@ -1384,6 +1384,7 @@
     "executable": [
      "SIMANTONNAYANA-001-P3C03",
      "SIMANTONNAYANA-001-P3C04",
+     "SIMANTONNAYANA-086",
      "SIMANTONNAYANA-131"
     ],
     "non_resolving_or_nongating_ids": [],
@@ -1525,6 +1526,7 @@
     ],
     "executable": [
      "SIMANTONNAYANA-003",
+     "SIMANTONNAYANA-041",
      "SIMANTONNAYANA-046",
      "SIMANTONNAYANA-047",
      "SIMANTONNAYANA-130"
@@ -2594,13 +2596,14 @@
    "apavada": {
     "status": "STATED",
     "gating_record_ids": [
-     "JATAKARMA-003",
+     "JATAKARMA-003"
+    ],
+    "executable": [],
+    "non_resolving_or_nongating_ids": [
      "JATAKARMA-004-P3C01",
      "JATAKARMA-004-P3C02",
      "JATAKARMA-004-P3C03"
     ],
-    "executable": [],
-    "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
      "JATAKARMA-004"
     ]
@@ -7041,7 +7044,6 @@
      "GRIHA_PRAVESH_NEW-007-C01",
      "GRIHA_PRAVESH_NEW-007-C02",
      "GRIHA_PRAVESH_NEW-007-C07",
-     "GRIHA_PRAVESH_NEW-002-P3C02",
      "GRIHA_PRAVESH_NEW-022",
      "GRIHA_PRAVESH_NEW-007-C03-P4C01",
      "GRIHA_PRAVESH_NEW-038",
@@ -7053,9 +7055,12 @@
     "executable": [
      "GRIHA_PRAVESH_NEW-007-C01",
      "GRIHA_PRAVESH_NEW-007-C02",
-     "GRIHA_PRAVESH_NEW-007-C03-P4C01"
+     "GRIHA_PRAVESH_NEW-022",
+     "GRIHA_PRAVESH_NEW-007-C03-P4C01",
+     "GRIHA_PRAVESH_NEW-077"
     ],
     "non_resolving_or_nongating_ids": [
+     "GRIHA_PRAVESH_NEW-002-P3C02",
      "GRIHA_PRAVESH_NEW-003-P3C05"
     ],
     "provenance_only_ids": [
@@ -7113,7 +7118,6 @@
    "nakshatra": {
     "status": "STATED",
     "gating_record_ids": [
-     "GRIHA_PRAVESH_NEW-002-P3C01",
      "GRIHA_PRAVESH_NEW-011",
      "GRIHA_PRAVESH_NEW-016",
      "GRIHA_PRAVESH_NEW-041",
@@ -7125,13 +7129,13 @@
      "GRIHA_PRAVESH_NEW-095"
     ],
     "executable": [
-     "GRIHA_PRAVESH_NEW-002-P3C01",
      "GRIHA_PRAVESH_NEW-011",
      "GRIHA_PRAVESH_NEW-016",
      "GRIHA_PRAVESH_NEW-067",
      "GRIHA_PRAVESH_NEW-073"
     ],
     "non_resolving_or_nongating_ids": [
+     "GRIHA_PRAVESH_NEW-002-P3C01",
      "GRIHA_PRAVESH_NEW-005-P3C01",
      "GRIHA_PRAVESH_NEW-005-P3C02",
      "GRIHA_PRAVESH_NEW-030",
@@ -7835,6 +7839,7 @@
     ],
     "executable": [],
     "non_resolving_or_nongating_ids": [
+     "GRIHA_PRAVESH_AFTER_TRAVEL-002",
      "GRIHA_PRAVESH_AFTER_TRAVEL-093"
     ],
     "provenance_only_ids": []
@@ -11182,7 +11187,6 @@
     ],
     "non_resolving_or_nongating_ids": [
      "TRAVEL-014",
-     "GRIHA_PRAVESH_AFTER_TRAVEL-002",
      "TRAVEL-095",
      "TRAVEL-096",
      "TRAVEL-097"
@@ -11987,7 +11991,6 @@
      "SURGERY_MEDICAL-001-P3C05"
     ],
     "executable": [
-     "SURGERY_MEDICAL-005",
      "SURGERY_MEDICAL-001-P3C05"
     ],
     "non_resolving_or_nongating_ids": [],
@@ -12918,7 +12921,9 @@
      "HARVEST-002",
      "HARVEST-001-P3C02"
     ],
-    "executable": [],
+    "executable": [
+     "HARVEST-001-P3C02"
+    ],
     "non_resolving_or_nongating_ids": [
      "HARVEST-003-P3C03"
     ],
@@ -15440,12 +15445,9 @@
    "event_relative_day": {
     "status": "STATED",
     "gating_record_ids": [
-     "CRADLING-001-P3C01",
      "CRADLING-002"
     ],
-    "executable": [
-     "CRADLING-001-P3C01"
-    ],
+    "executable": [],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
    },
@@ -15513,8 +15515,10 @@
     "provenance_only_ids": []
    },
    "masa": {
-    "status": "NOT_STATED_IN_TEXTS",
-    "gating_record_ids": [],
+    "status": "STATED",
+    "gating_record_ids": [
+     "CRADLING-001-P3C01"
+    ],
     "executable": [],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": [
@@ -16886,7 +16890,8 @@
      "GRAIN_STORAGE-002-P3C03"
     ],
     "executable": [
-     "GRAIN_STORAGE-001-P3C02"
+     "GRAIN_STORAGE-001-P3C02",
+     "GRAIN_STORAGE-002-P3C03"
     ],
     "non_resolving_or_nongating_ids": [],
     "provenance_only_ids": []
@@ -22678,18 +22683,17 @@
    "provenance_only": 7,
    "active": 167,
    "gating": 142,
-   "models_complete": 68,
-   "models_partial": 3,
+   "models_complete": 70,
+   "models_partial": 1,
    "models_unresolved": 71,
    "non_gating": 16,
    "non_resolving": 7,
-   "profiles": 36,
+   "profiles": 35,
    "profiles_complete": [
     "simantonnayana::Baudhayana Grhyasutra::single::root",
     "simantonnayana::Garuda Purana::single::root",
     "simantonnayana::Gobhila Grhyasutra::single::root",
-    "simantonnayana::Jyotirnibandha quoting Kaladipika::single::root",
-    "simantonnayana::Jyotirnibandha quoting Narada (work not specified in quotation)::single::root",
+    "simantonnayana::Jyotirnibandha::single::root",
     "simantonnayana::Kausitaki Grhyasutra::single::root",
     "simantonnayana::Kauthuma Grhyasutra::single::root",
     "simantonnayana::Khadira Grhyasutra::single::root",
@@ -22718,9 +22722,8 @@
    "models_unresolved": 1,
    "non_gating": 23,
    "non_resolving": 10,
-   "profiles": 14,
+   "profiles": 13,
    "profiles_complete": [
-    "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya quoting Samskararatnamala::single::root",
     "chhathi_shashthi_puja::Baudhayaniya Brahmakarmasamuccaya::single::root",
     "chhathi_shashthi_puja::Drik::single::root",
     "chhathi_shashthi_puja::Gujarati Vishwakosh, Samskara::single::root",
@@ -22740,12 +22743,12 @@
    "records_total": 136,
    "provenance_only": 10,
    "active": 126,
-   "gating": 75,
-   "models_complete": 24,
-   "models_partial": 6,
-   "models_unresolved": 45,
+   "gating": 73,
+   "models_complete": 25,
+   "models_partial": 4,
+   "models_unresolved": 44,
    "non_gating": 18,
-   "non_resolving": 33,
+   "non_resolving": 35,
    "profiles": 29,
    "profiles_complete": [
     "griha_pravesh_new::Sankhayana Grhyasutra::single::root"
@@ -22759,15 +22762,15 @@
   {
    "id": "griha_pravesh_after_travel",
    "priority": true,
-   "records_total": 94,
+   "records_total": 95,
    "provenance_only": 0,
-   "active": 94,
+   "active": 95,
    "gating": 40,
    "models_complete": 2,
    "models_partial": 0,
    "models_unresolved": 38,
    "non_gating": 10,
-   "non_resolving": 44,
+   "non_resolving": 45,
    "profiles": 27,
    "profiles_complete": [
     "griha_pravesh_after_travel::Muhurta Ganapati::1910_claimed_typed::root"
@@ -22827,14 +22830,14 @@
   {
    "id": "travel",
    "priority": true,
-   "records_total": 127,
+   "records_total": 126,
    "provenance_only": 6,
-   "active": 121,
+   "active": 120,
    "gating": 101,
    "models_complete": 24,
    "models_partial": 5,
    "models_unresolved": 72,
-   "non_gating": 12,
+   "non_gating": 11,
    "non_resolving": 7,
    "profiles": 20,
    "profiles_complete": [
@@ -22894,19 +22897,19 @@
    "records_total": 20,
    "provenance_only": 2,
    "active": 18,
-   "gating": 12,
+   "gating": 9,
    "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 12,
+   "models_unresolved": 9,
    "non_gating": 6,
    "non_resolving": 0,
    "profiles": 10,
    "profiles_complete": [],
    "profiles_partial": 0,
-   "profiles_unresolved": 6,
+   "profiles_unresolved": 5,
    "profiles_no_gating": 4,
-   "profiles_pair_support_unresolved_only": 0,
-   "not_deciding_gating_latent": 0
+   "profiles_pair_support_unresolved_only": 1,
+   "not_deciding_gating_latent": 3
   },
   {
    "id": "namkarana",
@@ -23255,15 +23258,15 @@
    "provenance_only": 3,
    "active": 20,
    "gating": 20,
-   "models_complete": 4,
+   "models_complete": 3,
    "models_partial": 0,
-   "models_unresolved": 16,
+   "models_unresolved": 17,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
    "profiles_complete": [],
-   "profiles_partial": 2,
-   "profiles_unresolved": 1,
+   "profiles_partial": 1,
+   "profiles_unresolved": 2,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
    "not_deciding_gating_latent": 0
@@ -23317,8 +23320,8 @@
    "provenance_only": 2,
    "active": 10,
    "gating": 7,
-   "models_complete": 2,
-   "models_partial": 1,
+   "models_complete": 3,
+   "models_partial": 0,
    "models_unresolved": 4,
    "non_gating": 0,
    "non_resolving": 3,
@@ -23457,15 +23460,15 @@
    "provenance_only": 1,
    "active": 5,
    "gating": 5,
-   "models_complete": 1,
+   "models_complete": 0,
    "models_partial": 0,
-   "models_unresolved": 4,
+   "models_unresolved": 5,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 2,
    "profiles_complete": [],
-   "profiles_partial": 1,
-   "profiles_unresolved": 1,
+   "profiles_partial": 0,
+   "profiles_unresolved": 2,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,
    "not_deciding_gating_latent": 0
@@ -23537,14 +23540,16 @@
    "provenance_only": 2,
    "active": 8,
    "gating": 8,
-   "models_complete": 3,
-   "models_partial": 1,
+   "models_complete": 4,
+   "models_partial": 0,
    "models_unresolved": 4,
    "non_gating": 0,
    "non_resolving": 0,
    "profiles": 3,
-   "profiles_complete": [],
-   "profiles_partial": 2,
+   "profiles_complete": [
+    "grain_storage::Nirnayasindhu::single::root"
+   ],
+   "profiles_partial": 1,
    "profiles_unresolved": 1,
    "profiles_no_gating": 0,
    "profiles_pair_support_unresolved_only": 0,

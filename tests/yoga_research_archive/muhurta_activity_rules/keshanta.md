@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### KESHANTA-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Sixteenth year; days prescribed for chaula explicitly imported.
 
@@ -23,7 +23,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “केशान्तं षोडशे वर्षे चौलोक्तदिवसे शुभम्”
 
-- supersedes: KESHANTA-001@pass2
+- supersedes: KESHANTA-001@rev2
 
 - split_children: ['KESHANTA-001-P3C01', 'KESHANTA-001-P3C02']
 
@@ -34,7 +34,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Cross-reference mundan_chudakarana only for choulokta-divasa, not all age/child-specific conditions.
 
@@ -50,11 +50,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "केशान्तं षोडशे वर्षे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: KESHANTA-002@pass2
+- supersedes: KESHANTA-002@rev2
 
-- pass7c_quote_locator: MC 5.60 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 5.60 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### KESHANTA-003
@@ -63,7 +63,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Uttarayana prescribed for the four explicitly named rites; no unlisted activity inherits it.
 
@@ -75,17 +75,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
-- pass7c_note: godāna = keśānta
+- rev7c_note: godāna = keśānta
 
 
 ### KESHANTA-004
@@ -94,7 +94,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Waxing fortnight prescribed for the four explicitly named rites.
 
@@ -106,17 +106,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “āpūryamāṇa.pakṣe”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
-- pass7c_note: godāna = keśānta
+- rev7c_note: godāna = keśānta
 
 
 ### KESHANTA-005
@@ -125,7 +125,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] An auspicious star required, but this sutra gives no exhaustive named-star list.
 
@@ -137,17 +137,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “kalyāṇe.nakṣatre”
 
-- Context quote (pass7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
+- Context quote (rev7c) [VQ] “udag.ayana.āpūryamāṇa.pakṣe.kalyāṇe.nakṣatre.caula.karma.upanayana.godāna.vivāhāḥ”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of four rites: "caula.karma.upanayana.godāna.vivāhāḥ"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.4.1 (GRETIL typed e-text)
 
-- pass7c_note: godāna = keśānta
+- rev7c_note: godāna = keśānta
 
 
 ### KESHANTA-006
@@ -156,7 +156,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Godana/first beard-shaving in sixteenth year; not a generic cattle-gift election.
 
@@ -168,15 +168,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “ṣoḍaśe.varṣe.”
 
-- Context quote (pass7c) [VQ] “etena.go.dānam./ (AsvGS_1.18-1) ṣoḍaśe.varṣe./”
+- Context quote (rev7c) [VQ] “etena.go.dānam./ (AsvGS_1.18-1) ṣoḍaśe.varṣe./”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names godāna (= keśānta, first shaving of the beard, 1.18.3 "śmaśru")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: AGS 1.18.1–2 (GRETIL typed e-text)
+- rev7c_quote_locator: AGS 1.18.1–2 (GRETIL typed e-text)
 
 
 ### KESHANTA-007
@@ -185,7 +185,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Godana in sixteenth year.
 
@@ -197,15 +197,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “ṣoḍaśe varṣe”
 
-- Context quote (pass7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
+- Context quote (rev7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names godāna (= keśānta)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
 
 
 ### KESHANTA-008
@@ -214,7 +214,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Godana may be in another star, unlike caula Punarvasu prescription.
 
@@ -226,15 +226,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “anyasminnapi nakṣatre”
 
-- Context quote (pass7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
+- Context quote (rev7c) [VQ] “evaṃ godānamanyasminnapi nakṣatre ṣoḍaśe varṣe”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names godāna (= keśānta)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 16.12 (GRETIL typed e-text)
 
 
 ### KESHANTA-009
@@ -243,7 +243,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] These five rites performed outside the hall/house (bahih-salayam); no automatic application to unnamed rites.
 
@@ -255,15 +255,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “pañcasu.bahiḥ.śālāyām.”
 
-- Context quote (pass7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
+- Context quote (rev7c) [VQ] “pañcasu.bahiḥ.śālāyām.vivāhe.cūḍā.karaṇa.upanayane.keśa.ante.sīmanta.unnayana.iti”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: sutra names the activity in a list of five rites
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
+- rev7c_quote_locator: ŚGS 1.5.2 (GRETIL typed e-text)
 
 
 ### KESHANTA-001-P3C01
@@ -272,7 +272,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Sixteenth year.
 
@@ -288,7 +288,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "केशान्तं" (P3C02: text-stated cross-reference "चौलोक्तदिवसे")
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: KESHANTA-001
 
@@ -303,7 +303,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] Use chaula-prescribed days by explicit cross-reference; not childhood age.
 
@@ -319,7 +319,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "केशान्तं" (P3C02: text-stated cross-reference "चौलोक्तदिवसे")
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: KESHANTA-001
 
@@ -334,7 +334,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Sixteenth year.
 
@@ -359,7 +359,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Use chaula-prescribed times; do not import childhood age as well.
 

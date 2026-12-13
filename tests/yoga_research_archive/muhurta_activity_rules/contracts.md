@@ -2,7 +2,7 @@
 
 Written agreement has modern explicit Mercury-hora evidence. Classical sandhana concerns friendship/alliance; buying, selling, lending and borrowing retain distinct subtypes. None implies a universal signature-time whitelist.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### CONTRACTS-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] BS kaulava promotes friendship/choice of friends, vanij commerce; these are thematic support, not proof of a contract-signature rule.
 
@@ -25,13 +25,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: BS 99.3–4 (GRETIL, VQ "samprīti^mitra^varaṇāni ca kaulave … syuḥ"; "vaṇiji … vaṇig^yutayaḥ") name friendship/choice of friends and commerce, not contracts; record already says thematic only
 
-- supersedes: CONTRACTS-001@pass2
+- supersedes: CONTRACTS-001@rev2
 
 
 ### CONTRACTS-002
@@ -40,7 +40,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Mercury hora is specifically recommended for finalizing a written agreement.
 
@@ -59,7 +59,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] For sandhana (friendship/alliance), Pushya/Anuradha/Purva Phalguni.
 
@@ -75,11 +75,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+- rev7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-004
@@ -88,7 +88,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] For sandhana, Ashtami or Dvadashi (the Hari term is glossed Dvadashi by Piyushadhara).
 
@@ -104,11 +104,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+- rev7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-005
@@ -117,7 +117,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] For sandhana, Taitila karana.
 
@@ -133,11 +133,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+- rev7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-006
@@ -146,7 +146,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] For sandhana, a benefic weekday; no new decoded numerical whitelist inferred here.
 
@@ -162,11 +162,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+- rev7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-007
@@ -175,7 +175,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] For sandhana, lagna aspected by Venus in the root; commentary additionally quotes Venus in lagna as an alternative authority.
 
@@ -191,11 +191,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "सन्धानम्" (alliance/agreement)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 2.42 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
+- rev7c_note: सन्धान = making an alliance or agreement; filing it under contracts is the record's mapping
 
 
 ### CONTRACTS-008
@@ -204,7 +204,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Generic purchasing: Revati,Shatabhisha,Ashvini,Swati,Shravana,Chitra (MC2.16).
 
@@ -216,9 +216,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
 
@@ -229,7 +229,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Do not sell in buying-stars or buy in selling-stars; preserve transaction side rather than intersecting the lists (MC2.16).
 
@@ -241,9 +241,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
 
@@ -254,7 +254,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: scope_guardrail / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Vyavahara is polysemous: legal procedure, commercial dealing and lending are not automatically a single modern contract activity. No election inferred from a dharma-law document-form prescription.
 
@@ -266,9 +266,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: no_source_passage: editorial disambiguation record; there is no single cited page to quote from
 
@@ -279,7 +279,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman selling for profit prefersMonday/Wednesday/Thursday; transaction stage is sales, not all contracts.
 
@@ -291,9 +291,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
@@ -304,7 +304,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Mutually agreed transaction recorded in writing with witnesses. This is documentary law, not election.
 
@@ -320,7 +320,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CONTRACTS-013
@@ -329,7 +329,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Document begins with creditor; scope financial transaction, not every modern contract.
 
@@ -345,7 +345,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CONTRACTS-014
@@ -354,7 +354,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Record year/month/half-month/day in instrument; recording date is NOT a favourable-date selection rule.
 
@@ -370,7 +370,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CONTRACTS-015
@@ -379,7 +379,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Borrower writes own name after the agreed matter; consent statement specified.
 
@@ -395,7 +395,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CONTRACTS-016
@@ -404,7 +404,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Witnesses write attestation in their own hand with paternal identity.
 
@@ -420,7 +420,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Lekhyaprakarana (written documents)"); quote is a clause from that section; CONTRACTS-012 quote also names "lekhyaṃ"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 
 ### CONTRACTS-017
@@ -429,7 +429,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman selling for profit avoidsTuesday.
 
@@ -441,9 +441,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
@@ -454,7 +454,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman selling for profit treatsFriday unpropitious.
 
@@ -466,9 +466,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
@@ -479,7 +479,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman selling for profit treatsSaturday middling.
 
@@ -491,9 +491,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: Raman p.112 (pdf 105, page image re-read) heads the passage "Selling for Profit" ("Tuesday should be avoided. Monday, Wednesday and Thursday are the best. While Friday is unpropitious, Saturday is middling."); contracts/agreements are not named
 
@@ -504,7 +504,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Kasyapasamhita quotation recommends Krittika for sandhi as well as vigraha; this is alliance/political scope, not all written contracts. Direct VrddhaVasistha ROOT verification is not claimed.
 
@@ -520,11 +520,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names सन्धि (alliance/treaty) in a list of acts for Krittika (अग्निभे)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.1), printed p.203, quoting Kashyapa-samhita 14.5–10 (sources/pass2/vasishtha1.pdf pdf 231, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.1), printed p.203, quoting Kashyapa-samhita 14.5–10 (sources/rev2/vasishtha1.pdf pdf 231, page image)
 
-- pass7c_note: सन्धि is treaty/alliance; mapping to "contracts" is the record's own and is limited as its interpretation says
+- rev7c_note: सन्धि is treaty/alliance; mapping to "contracts" is the record's own and is limited as its interpretation says
 
 
 ### CONTRACTS-021
@@ -533,7 +533,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: scope_guardrail / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Piyushadhara/Pitambara2.16 discusses distinct purchasing/selling roles and the apparent impossibility of simultaneous opposite-side timing. Do not mechanically turn these into a universal daily prohibition on all signatures; full commentarial logical normalization remains unfinished.
 
@@ -545,9 +545,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: activity_not_named: MC 2.16 names buying and selling ("क्रयर्क्षे विक्रयो नेष्टो"), not contracts/agreements; the commentary pages (PDF 138–139) were not re-read because the root verse already fixes the pair
 
@@ -558,7 +558,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Mula supports sandhi in an explicit sandhi/vigraha context; political pact, not proof of every private contract.
 
@@ -572,7 +572,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -583,7 +583,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Enemy peace treaty (shatru-sandhi): Anuradha/Magha/Pushya. Political treaty subtype only.
 
@@ -608,7 +608,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Enemy peace treaty: Taitila karana.
 
@@ -633,7 +633,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Enemy peace treaty: lagna benefic-aspected.
 
@@ -658,7 +658,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Enemy peace treaty: eighth or twelfth tithi.
 
@@ -683,7 +683,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Ardra supports sandhi/vigraha; political pact context, not every modern contract.
 

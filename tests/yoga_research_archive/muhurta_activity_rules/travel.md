@@ -2,11 +2,11 @@
 
 Civil/mercantile, royal military, pilgrimage, return and same-day travel must remain separate. Chandra-vasa is not a synonym of chandra-bala.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_rev6.json + application_scope_rev7.json, precedence_rev6.json + precedence_rev7.json, blocker_resolution_rev7.json, conflicts_rev7.json + conflicts_rev7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### TRAVEL-001
@@ -15,7 +15,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Ashvini,Punarvasu,Anuradha,Mrigashira,Pushya,Revati,Hasta,Shravana,Dhanishtha.
 
@@ -31,20 +31,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रा प्रशस्ता"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-001@pass3
+- supersedes: TRAVEL-001@rev3
 
-- pass7c_quote_locator: MC 11.9 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.9 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ashvini,Punarvasu,Anuradha,Mrigashira,Pushya,Revati,Hasta,Shravana,Dhanishtha.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -68,7 +68,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_single_predicate_or_scoped_table
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Reject6,12,8,Shukla1,full/new Moon,rikta.
 
@@ -84,20 +84,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रा प्रशस्ता"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-002@pass3
+- supersedes: TRAVEL-002@rev3
 
-- pass7c_quote_locator: MC 11.9 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.9 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Reject6,12,8,Shukla1,full/new Moon,rikta.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -121,7 +121,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Directional shula: east Jyeshtha and Mon/Sat; south Purvabhadrapada and Thu; west Rohini and Sun/Fri; north Uttaraphalguni and Tue/Wed.
 
@@ -131,7 +131,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: TRAVEL-003@pass1
+- supersedes: TRAVEL-003@rev1
 
 - split_children: ['TRAVEL-003-C01', 'TRAVEL-003-C02', 'TRAVEL-003-C03', 'TRAVEL-003-C04']
 
@@ -142,7 +142,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Anuradha,Hasta,Pushya,Ashvini support all directions; urgent parigha exception subject direction-lagna shuddhi11.37.
 
@@ -152,7 +152,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: TRAVEL-004@pass2
+- supersedes: TRAVEL-004@rev2
 
 - split_children: ['TRAVEL-004-P3C01', 'TRAVEL-004-P3C02']
 
@@ -163,7 +163,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Dawn except east,godhuli except west,midnight except north,Abhijit except south.
 
@@ -175,7 +175,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
-- supersedes: TRAVEL-005@pass2
+- supersedes: TRAVEL-005@rev2
 
 - split_children: ['TRAVEL-005-P3C01', 'TRAVEL-005-P3C02', 'TRAVEL-005-P3C03', 'TRAVEL-005-P3C04']
 
@@ -186,7 +186,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Benefics kendra/trikona; malefics3/6/10/11; Moon not1/6/8/12; Saturn not10,Venus not7; lagna lord not7/6/8/12.
 
@@ -196,7 +196,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: TRAVEL-006@pass1
+- supersedes: TRAVEL-006@rev1
 
 - split_children: ['TRAVEL-006-C01', 'TRAVEL-006-C02', 'TRAVEL-006-C03', 'TRAVEL-006-C04', 'TRAVEL-006-C05', 'TRAVEL-006-C06']
 
@@ -207,7 +207,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Definitions of departure attributed: Garga house-to-house,Bhrgu boundary-to-boundary,Bharadvaja arrow-distance,Vasishtha outside town; further distance variants in11.94. These are genuine rule disagreements, not unit conversions.
 
@@ -217,7 +217,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - URL: https://sa.wikisource.org/wiki/मुहूर्त्तचिन्तामणिः
 
-- supersedes: TRAVEL-007@pass2
+- supersedes: TRAVEL-007@rev2
 
 - split_children: ['TRAVEL-007-P3C01', 'TRAVEL-007-P3C02', 'TRAVEL-007-P3C03', 'TRAVEL-007-P3C04']
 
@@ -228,7 +228,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Yogini tithi directions in unidentified TransLiteral travel compilation:1/9 E,2/10 N,3/11 SE,4/12 SW,5/13 S,6/14 W,7/15 NW,8/amavasya NE. Left/behind favourable; right/front prohibited for civil travel, but right allowed enemy-conquest travel. Attribution to Jyotirnibandha is mediated quote, not direct verification.
 
@@ -240,7 +240,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “रिपोर्ज यार्थिनां याने योगिनी दक्षिणे शुभा । व्यवहारार्थिनां याने वामे शस्ता समीरिता ॥३४॥”
 
-- supersedes: TRAVEL-008@pass2
+- supersedes: TRAVEL-008@rev2
 
 - split_children: ['TRAVEL-008-P3C01', 'TRAVEL-008-P3C02', 'TRAVEL-008-P3C03']
 
@@ -251,7 +251,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] After mounting the chariot first move east OR north, then go where required; not a dishashula prohibition on the final destination.
 
@@ -267,18 +267,18 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: quote names the activity: "yāyāt" (should go)
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: TRAVEL-009@pass3
+- supersedes: TRAVEL-009@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-1d1b348654f4",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "After mounting the chariot first move east OR north, then go where required; not a dishashula prohibition on the final destination.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -300,7 +300,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] East travel shula onMon/Sat or Jyeshtha.
 
@@ -316,24 +316,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "न सौम्यककुभि व्रजेत्स्वजयजीवितार्थी बुधः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-003
 
-- supersedes: TRAVEL-003-C01@pass3
+- supersedes: TRAVEL-003-C01@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "East travel shula onMon/Sat or Jyeshtha.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -358,7 +358,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] South travel shula onThu or PurvaBhadrapada.
 
@@ -374,26 +374,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "न सौम्यककुभि व्रजेत्स्वजयजीवितार्थी बुधः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-003
 
-- supersedes: TRAVEL-003-C02@pass3
+- supersedes: TRAVEL-003-C02@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: typed e-text runs "यमदिशीनदैत्येज्ययोः" together; the planets for the west (इन, दैत्येज्य) follow
+- rev7c_note: typed e-text runs "यमदिशीनदैत्येज्ययोः" together; the planets for the west (इन, दैत्येज्य) follow
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "South travel shula onThu or PurvaBhadrapada.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -418,7 +418,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] West travel shula onSun/Fri or Rohini.
 
@@ -434,26 +434,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "न पाशिदिशि धातृभे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-003
 
-- supersedes: TRAVEL-003-C03@pass3
+- supersedes: TRAVEL-003-C03@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: west: Sun (इन) and Venus (दैत्येज्य) days and Rohini (धातृभे); e-text joins "यमदिशीनदैत्येज्ययोः"
+- rev7c_note: west: Sun (इन) and Venus (दैत्येज्य) days and Rohini (धातृभे); e-text joins "यमदिशीनदैत्येज्ययोः"
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "West travel shula onSun/Fri or Rohini.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -478,7 +478,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] North travel shula onTue/Wed or UttaraPhalguni.
 
@@ -494,24 +494,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "न सौम्यककुभि व्रजेत्स्वजयजीवितार्थी बुधः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-003
 
-- supersedes: TRAVEL-003-C04@pass3
+- supersedes: TRAVEL-003-C04@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-003; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "North travel shula onTue/Wed or UttaraPhalguni.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -536,7 +536,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel beneficskendra/trikona.
 
@@ -552,24 +552,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C01@pass3
+- supersedes: TRAVEL-006-C01@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel beneficskendra/trikona.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -591,7 +591,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel malefics3/6/10/11.
 
@@ -607,24 +607,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C02@pass3
+- supersedes: TRAVEL-006-C02@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel malefics3/6/10/11.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -646,7 +646,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel Moonnot1/6/8/12.
 
@@ -662,24 +662,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C03@pass3
+- supersedes: TRAVEL-006-C03@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel Moonnot1/6/8/12.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -701,7 +701,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel Saturnnot10.
 
@@ -717,24 +717,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C04@pass3
+- supersedes: TRAVEL-006-C04@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel Saturnnot10.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -756,7 +756,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel Venusnot7.
 
@@ -772,24 +772,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C05@pass3
+- supersedes: TRAVEL-006-C05@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel Venusnot7.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -811,7 +811,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Travel lagnalordnot7/6/8/12.
 
@@ -827,24 +827,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "शुभाः स्युर्याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-006
 
-- supersedes: TRAVEL-006-C06@pass3
+- supersedes: TRAVEL-006-C06@rev3
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent TRAVEL-006; source bundle remains authoritative.
 
-- pass7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.56 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Travel lagnalordnot7/6/8/12.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -866,7 +866,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] BhumaNiketan transit-Moon abode: firetrinesE,earthtrinesS,airtrinesW,watertrinesN. Absolute direction only; relative travel judgement and natalMoon strength not inferred.
 
@@ -878,22 +878,22 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: unresolved
 
-- source_activity_pair_support_basis: pass7c re-read: not decidable from a page in sources/
+- source_activity_pair_support_basis: rev7c re-read: not decidable from a page in sources/
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - source_activity_pair_support_unresolved_reason: source_not_in_sources: Shri BhumaNiketan ShubhMuhurt (web page, imprint unidentified) has no copy in sources/; nothing to re-read
 
-- supersedes: TRAVEL-010@pass3
+- supersedes: TRAVEL-010@rev3
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-1eafcac912c8",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "BhumaNiketan transit-Moon abode: firetrinesE,earthtrinesS,airtrinesW,watertrinesN. Absolute direction only; relative travel judgement and natalMoon strength not inferred.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -915,7 +915,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] VVS 27.5: the birth star ("जन्मधिष्ण्यम्") is auspicious for chaula, annaprashana, vratabandha and coronation, "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु" — but always inauspicious (अनिष्टं) in marriage, simanta, travel and similar auspicious acts; preserve named scope.
 
@@ -927,34 +927,34 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [TRANSCRIBED] “शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।”
 
-- Context quote (pass7c) [TRANSCRIBED] “शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।”
+- Context quote (rev7c) [TRANSCRIBED] “शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।”
 
 - source_activity_pair_support: contextual_activity
 
 - source_activity_pair_support_basis: verse names the activity in a list: "विवाहसीमन्तयात्रादिषु मंगलेषु"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-011@pass3
+- supersedes: TRAVEL-011@rev3
 
-- pass7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/pass2/vasishtha2.pdf pdf 42, page image)
+- rev7c_quote_locator: Vriddha Vasishtha Samhita (Raina vol.2) 27.5, printed p.28 (sources/rev2/vasishtha2.pdf pdf 42, page image)
 
-- pass7c_quote_conflict: QUOTE: existing record quote "निन्द्यं" is NOT on the cited page; the verse reads "शुभं त्वनिष्टं सततं" (अनिष्टं, "inauspicious"); the sense (birth star inauspicious) agrees with the record, the quoted word does not
+- rev7c_quote_conflict: QUOTE: existing record quote "निन्द्यं" is NOT on the cited page; the verse reads "शुभं त्वनिष्टं सततं" (अनिष्टं, "inauspicious"); the sense (birth star inauspicious) agrees with the record, the quoted word does not
 
-- pass7c_quote_conflict_status: corrected_in_pass7d
+- rev7c_quote_conflict_status: corrected_in_rev7d
 
-- pass7d_source_local_copy: sources/pass7c/transcriptions_pass7c.txt
+- rev7d_source_local_copy: sources/rev7c/transcriptions_rev7c.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, interpretation, quote, revision
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, interpretation, quote, revision
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-361b7bd1703c",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -976,7 +976,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Chora remainder6; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -992,22 +992,22 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: sentence names travel
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-012@pass3
+- supersedes: TRAVEL-012@rev3
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: the remainder number (6) for Chora is not on p.21 and was not re-checked here
+- rev7c_note: the remainder number (6) for Chora is not on p.21 and was not re-checked here
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Raman activity-scoped arithmetic-panchaka: avoid Chora remainder6; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1029,7 +1029,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Raman explicitly calls natal star inauspicious for travel; distinguish the separate short-journey panchaka exemption.
 
@@ -1045,20 +1045,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: travel named in a list of acts
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-013@pass3
+- supersedes: TRAVEL-013@rev3
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.22 (sources/raman.pdf pdf 27, page image)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Raman explicitly calls natal star inauspicious for travel; distinguish the separate short-journey panchaka exemption.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1080,7 +1080,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] For ordinary short journeys Raman says favourable tarabala suffices without panchaka consideration; not an unrestricted travel exemption.
 
@@ -1096,20 +1096,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: short journeys named in a list of examples ("such as interviewing superiors or going on short journeys")
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: TRAVEL-014@pass3
+- supersedes: TRAVEL-014@rev3
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.19 (sources/raman.pdf pdf 24, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.19 (sources/raman.pdf pdf 24, page image)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-d3220a9f9768",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "For ordinary short journeys Raman says favourable tarabala suffices without panchaka consideration; not an unrestricted travel exemption.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1131,7 +1131,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Anuradha/Hasta/Pushya/Ashvini support all directions.
 
@@ -1147,26 +1147,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रा शुभा"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-004
 
-- supersedes: TRAVEL-004-P3C01@pass3
+- supersedes: TRAVEL-004-P3C01@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.38 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.38 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Anuradha/Hasta/Pushya/Ashvini support all directions.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1188,7 +1188,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] MC11.37 urgency permits crossing parigha ONLY while leaving shula aside and retaining direction/lagna purity. It is NOT a Disha Shool cancellation.
 
@@ -1204,28 +1204,28 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "आवश्यकेऽपि परिघं प्रविलङ्घ्य गच्छे"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-004
 
-- supersedes: TRAVEL-004-P3C02@pass3
+- supersedes: TRAVEL-004-P3C02@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-004. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.37 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.37 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: continues "च्छूलं विहाय यदि दिक्तनुशुद्धिरस्ति"; consistent with the record (śūla avoided, direction/lagna purity kept)
+- rev7c_note: continues "च्छूलं विहाय यदि दिक्तनुशुद्धिरस्ति"; consistent with the record (śūla avoided, direction/lagna purity kept)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "MC11.37 urgency permits crossing parigha ONLY while leaving shula aside and retaining direction/lagna purity. It is NOT a Disha Shool cancellation.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1252,7 +1252,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Dawn journey: except east.
 
@@ -1264,32 +1264,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
-- Context quote (pass7c) [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
+- Context quote (rev7c) [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-005
 
-- supersedes: TRAVEL-005-P3C01@pass3
+- supersedes: TRAVEL-005-P3C01@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Dawn journey: except east.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1311,7 +1311,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Godhuli journey: except west.
 
@@ -1323,32 +1323,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
-- Context quote (pass7c) [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
+- Context quote (rev7c) [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-005
 
-- supersedes: TRAVEL-005-P3C02@pass3
+- supersedes: TRAVEL-005-P3C02@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Godhuli journey: except west.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1370,7 +1370,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Midnight journey: except north.
 
@@ -1382,32 +1382,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
-- Context quote (pass7c) [VQ] “विनोत्तरां निशीथः सन् याने याम्यां विनाऽभिजित्”
+- Context quote (rev7c) [VQ] “विनोत्तरां निशीथः सन् याने याम्यां विनाऽभिजित्”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-005
 
-- supersedes: TRAVEL-005-P3C03@pass3
+- supersedes: TRAVEL-005-P3C03@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Midnight journey: except north.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1429,7 +1429,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Abhijit journey: except south.
 
@@ -1441,32 +1441,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “उषःकालो विना पूर्वां गोधूलिः पश्चिमां विना”
 
-- Context quote (pass7c) [VQ] “विनोत्तरां निशीथः सन् याने याम्यां विनाऽभिजित्”
+- Context quote (rev7c) [VQ] “विनोत्तरां निशीथः सन् याने याम्यां विनाऽभिजित्”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-005
 
-- supersedes: TRAVEL-005-P3C04@pass3
+- supersedes: TRAVEL-005-P3C04@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-005. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.54 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Abhijit journey: except south.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1488,7 +1488,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Garga departure boundary: house to house.
 
@@ -1504,26 +1504,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रेति गर्गः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-007
 
-- supersedes: TRAVEL-007-P3C01@pass3
+- supersedes: TRAVEL-007-P3C01@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Garga departure boundary: house to house.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1545,7 +1545,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Bhrgu departure boundary: boundary to boundary.
 
@@ -1561,26 +1561,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रेति गर्गः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-007
 
-- supersedes: TRAVEL-007-P3C02@pass3
+- supersedes: TRAVEL-007-P3C02@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Bhrgu departure boundary: boundary to boundary.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1602,7 +1602,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Bharadvaja departure boundary: arrow distance.
 
@@ -1618,28 +1618,28 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "प्रस्थानं स्यादिति कथयतेऽथो भरद्वाज एवं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-007
 
-- supersedes: TRAVEL-007-P3C03@pass3
+- supersedes: TRAVEL-007-P3C03@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: Bharadvāja: "arrow-cast" distance = प्रस्थान (departure)
+- rev7c_note: Bharadvāja: "arrow-cast" distance = प्रस्थान (departure)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Bharadvaja departure boundary: arrow distance.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1661,7 +1661,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Vasishtha departure boundary: outside town.
 
@@ -1677,26 +1677,26 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "यात्रा कार्या"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: TRAVEL-007
 
-- supersedes: TRAVEL-007-P3C04@pass3
+- supersedes: TRAVEL-007-P3C04@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-007. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.93 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Vasishtha departure boundary: outside town.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1718,7 +1718,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Yogini directions: 1/9 E, 2/10 N, 3/11 SE, 4/12 SW, 5/13 S, 6/14 W, 7/full NW, 8/new NE; secondary witness attribution retained.
 
@@ -1734,24 +1734,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: quote names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: TRAVEL-008
 
-- supersedes: TRAVEL-008-P3C01@pass3
+- supersedes: TRAVEL-008-P3C01@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-008. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Yogini directions: 1/9 E, 2/10 N, 3/11 SE, 4/12 SW, 5/13 S, 6/14 W, 7/full NW, 8/new NE; secondary witness attribution retained.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1773,7 +1773,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Ordinary civil travel: yogini left/behind favourable; front/right prohibited.
 
@@ -1789,24 +1789,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: quote names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: TRAVEL-008
 
-- supersedes: TRAVEL-008-P3C02@pass3
+- supersedes: TRAVEL-008-P3C02@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-008. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ordinary civil travel: yogini left/behind favourable; front/right prohibited.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1828,7 +1828,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Enemy-conquest travel permits yogini on right; do not apply to ordinary travel.
 
@@ -1844,24 +1844,24 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: quote names the activity: "याने"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
 - split_from: TRAVEL-008
 
-- supersedes: TRAVEL-008-P3C03@pass3
+- supersedes: TRAVEL-008-P3C03@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of TRAVEL-008. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-ff175b32da2d",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Enemy-conquest travel permits yogini on right; do not apply to ordinary travel.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1883,7 +1883,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Hasta supports journey.
 
@@ -1897,20 +1897,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
-- supersedes: TRAVEL-015@pass3
+- supersedes: TRAVEL-015@rev3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-ed9b0db52332",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Hasta supports journey.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1932,7 +1932,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Punarvasu supports journey.
 
@@ -1944,20 +1944,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: TRAVEL-016@pass3
+- supersedes: TRAVEL-016@rev3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Punarvasu supports journey.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -1979,7 +1979,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Revati permits yana/journey in this list.
 
@@ -1991,22 +1991,22 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf82.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf82.png
 
-- supersedes: TRAVEL-017@pass3
+- supersedes: TRAVEL-017@rev3
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-afa6f2b46038",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Revati permits yana/journey in this list.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "retained_evidence_NOT_re_read_in_pass4",
+  "rev4_review": "retained_evidence_NOT_re_read_in_rev4",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2028,7 +2028,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] MC11.37 urgent parigha crossing expressly says shulam vihaya: direction spear remains excluded. Direction/lagna purity is an additional guard, not a waiver.
 
@@ -2044,14 +2044,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "MC11.37 urgent parigha crossing expressly says shulam vihaya: direction spear remains excluded. Direction/lagna purity is an additional guard, not a waiver.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2073,7 +2073,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] MC11.80 same-day king’s departure from one town and entry into another omits star/weekday-shula, pratishukra and yogini consideration;11.81 judges entry time rather than departure. Not every short or ordinary commuter trip.
 
@@ -2089,14 +2089,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "MC11.80 same-day king’s departure from one town and entry into another omits star/weekday-shula, pratishukra and yogini consideration;11.81 judges entry time rather than departure. Not every short or ordinary commuter trip.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2121,7 +2121,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] MC 11.80–82: when a king's departure from one city and entry into another fall on the same day ("महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ"), vara/star-shula, pratishukra and yogini are not considered; the entry time is examined, not the departure ("विचार्यः सुधिया प्रवेशकालो न यात्रिकस्तत्र"). City entry (पुरप्रवेश) by a king, not house entry; royal same-day case, not every journey.
 
@@ -2137,32 +2137,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: MC 11.80 names the journey and city entry: "पुरात् पुरे … गमनप्रवेशकौ"
 
-- source_activity_pair_support_revision: pass7d
+- source_activity_pair_support_revision: rev7d
 
 - scope_note: city entry by a king on the day of departure (MC 11.80–81), not entry into a house
 
-- supersedes: GRIHA_PRAVESH_AFTER_TRAVEL-002@pass3
+- supersedes: GRIHA_PRAVESH_AFTER_TRAVEL-002@rev3
 
-- pass7c_quote_locator: MC 11.81 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 11.81 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_quote_conflict: FILING: record is filed under house entry after travel; the verses speak of entering a city (पुरे), not a house
+- rev7c_quote_conflict: FILING: record is filed under house entry after travel; the verses speak of entering a city (पुरे), not a house
 
-- pass7c_quote_conflict_status: corrected_in_pass7d
+- rev7c_quote_conflict_status: corrected_in_rev7d
 
-- pass7d_previous_activity: griha_pravesh_after_travel
+- rev7d_previous_activity: griha_pravesh_after_travel
 
-- pass7d_source_local_copy: sources/pass6/typed/mc_raw.txt
+- rev7d_source_local_copy: sources/rev6/typed/mc_raw.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): activity, change_status, interpretation, revision, scope_note, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision
+- rev7d changes (before values kept in rules.json rev7d_history): activity, change_status, interpretation, revision, scope_note, source_activity_pair_support, source_activity_pair_support_basis, source_activity_pair_support_revision
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "return-entry, not ordinary first/new entry",
   "predicate_as_indexed": "Same-day royal departure/entry: do not consider vara/star-shula,pratishukra,yogini; consider entry time rather than departure. Scope royal same-day case, not every journey.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2184,7 +2184,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.35–36: avoid E if weekday is Mon,Sat OR star is Jyeshtha. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.
 
@@ -2198,14 +2198,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.35–36: avoid E if weekday is Mon,Sat OR star is Jyeshtha. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2231,7 +2231,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.35–36: avoid S if weekday is Thu OR star is Purva Bhadrapada. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.
 
@@ -2245,14 +2245,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.35–36: avoid S if weekday is Thu OR star is Purva Bhadrapada. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2278,7 +2278,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.35–36: avoid W if weekday is Sun,Fri OR star is Rohini. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.
 
@@ -2292,14 +2292,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.35–36: avoid W if weekday is Sun,Fri OR star is Rohini. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2325,7 +2325,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.35–36: avoid N if weekday is Tue,Wed OR star is Uttara Phalguni. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.
 
@@ -2339,14 +2339,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.35–36: avoid N if weekday is Tue,Wed OR star is Uttara Phalguni. Cardinal-sector angular borders and day-boundary convention are unstated in these verses.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2372,7 +2372,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.38–39: when necessary, prescribed weekday food removes dikshula fault: Sun ghee, Mon milk, Tue jaggery, Wed sesame, Thu curd, Fri barley, Sat black gram. Historical ritual assertion only, not empirical journey safety or medical advice.
 
@@ -2388,14 +2388,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.38–39: when necessary, prescribed weekday food removes dikshula fault: Sun ghee, Mon milk, Tue jaggery, Wed sesame, Thu curd, Fri barley, Sat black gram. Historical ritual assertion only, not empirical journey safety or medical advice.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2419,7 +2419,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.39–40 gives a separate weekday object list (Sun betel, Mon sandal, Tue earth, Wed flower, Thu curd, Fri ghee, Sat sesame) with giving/eating/wearing alternatives and shula relief. Historical evidence only: do NOT ingest earth/sandal or treat this as practical safety guidance. Scope relationship to necessity guard in preceding branch is unstated.
 
@@ -2435,14 +2435,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.39–40 gives a separate weekday object list (Sun betel, Mon sandal, Tue earth, Wed flower, Thu curd, Fri ghee, Sat sesame) with giving/eating/wearing alternatives and shula relief. Historical evidence only: do NOT ingest earth/sandal or treat this as practical safety guidance. Scope relationship to necessity guard in preceding branch is unstated.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2466,7 +2466,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: scoped_lookup_evidence / single_scoped_lookup_table
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.196 defines mita journey up to12yojanas, sama above12 through25;20.197–198 applies yogini/panchanga/time faults to mita and additionally lagna faults to sama, then further yogayatra faults to brhat. Yojana-to-km conversion not supplied. Do not import this threshold into Raman’s ordinary short journey exception.
 
@@ -2482,14 +2482,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.196 defines mita journey up to12yojanas, sama above12 through25;20.197–198 applies yogini/panchanga/time faults to mita and additionally lagna faults to sama, then further yogayatra faults to brhat. Yojana-to-km conversion not supplied. Do not import this threshold into Raman’s ordinary short journey exception.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2511,7 +2511,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.201 explicitly ranks clear mind above nimitta/shakuna, and says do not go without it. It does NOT expressly cancel Disha Shool or every other election prohibition.
 
@@ -2527,14 +2527,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.201 explicitly ranks clear mind above nimitta/shakuna, and says do not go without it. It does NOT expressly cancel Disha Shool or every other election prohibition.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2556,7 +2556,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Ganapati20.208 royal village-to-village same-day journey omits weekday/star shula and pratishukra;20.209 uses entry rather than departure time if both same day. Yogini is not explicitly named here as it is in MC11.80.
 
@@ -2572,14 +2572,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-6c9889be1756",
   "activity_scope": "departure vs return-entry; royal/ordinary/urgent/short separate",
   "predicate_as_indexed": "Ganapati20.208 royal village-to-village same-day journey omits weekday/star shula and pratishukra;20.209 uses entry rather than departure time if both same day. Yogini is not explicitly named here as it is in MC11.80.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -2603,7 +2603,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Tithi classes nanda/bhadra/jaya/rikta/purna give bad/middling/best in Shukla and the reverse in Krishna paksha.
 
@@ -2619,7 +2619,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2627,7 +2627,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Tithi classes nanda/bhadra/jaya/rikta/purna give bad/middling/best in Shukla and the reverse in Krishna paksha.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2647,7 +2647,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] All Shukla tithis are praised; some exclude the last third of the dark fortnight (bahula) and its last (amavasya). Going on 6th/8th or 12th quickly brings ruin even after gaining wealth.
 
@@ -2663,7 +2663,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2671,7 +2671,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "All Shukla tithis are praised; some exclude the last third of the dark fortnight (bahula) and its last (amavasya). Going on 6th/8th or 12th quickly brings ruin even after gaining wealth.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2689,7 +2689,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Some say pratipad and the 15th give no result / are not desired; experts call it tolerable (yapya); BY comments that such divergent statements leave no clear consistency. Conflict retained verbatim.
 
@@ -2705,7 +2705,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2713,7 +2713,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Some say pratipad and the 15th give no result / are not desired; experts call it tolerable (yapya); BY comments that such divergent statements leave no clear consistency. Conflict retained verbatim.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2731,7 +2731,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Directional star groups: seven stars per direction starting from Krittika (bahula) eastward; the danda (rod) line across the wind/fire directions; even Indra suffers crossing it. Star membership per direction not listed here explicitly.
 
@@ -2747,7 +2747,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2755,7 +2755,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Directional star groups: seven stars per direction starting from Krittika (bahula) eastward; the danda (rod) line across the wind/fire directions; even Indra suffers crossing it. Star membership per direction not listed here explicitly.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2775,7 +2775,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] A king may cross the danda at will, EXCEPT the shula (spear), provided direction-face and lagna are pure. Same guard as MC 11.37: shula remains excluded.
 
@@ -2791,7 +2791,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2799,7 +2799,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "A king may cross the danda at will, EXCEPT the shula (spear), provided direction-face and lagna are pure. Same guard as MC 11.37: shula remains excluded.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2819,7 +2819,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Star-shula exemplars: Jyeshtha facing east (Bali bound), Purva Bhadrapada (ajapada) south, Rohini west, Uttara Phalguni (aryaman) north — mythic exemplars matching the later star-shula list. Weekday-shula not stated in this verse.
 
@@ -2835,7 +2835,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2843,7 +2843,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Star-shula exemplars: Jyeshtha facing east (Bali bound), Purva Bhadrapada (ajapada) south, Rohini west, Uttara Phalguni (aryaman) north — mythic exemplars matching the later star-shula list. Weekday-shula not stated in this verse.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2861,7 +2861,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Best stars for travel: sarva-dvarika stars, Pushya (guru-bha), Hasta, Ashvini, Anuradha, Mrigashira (aindava), Revati, Shravana, Dhanishtha, with the first ones — always. Condemned: Ardra, Purva Bhadrapada, Ashlesha, Bharani, Svati, Krittika, Magha, Jyeshtha(?) etc. (reading of compound Interp.).
 
@@ -2877,7 +2877,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2885,7 +2885,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Best stars for travel: sarva-dvarika stars, Pushya (guru-bha), Hasta, Ashvini, Anuradha, Mrigashira (aindava), Revati, Shravana, Dhanishtha, with the first ones — always. Condemned: Ardra, Purva Bhadrapada, Ashlesha, Bharani, Svati, Krittika, Magha, Jyeshtha(?) etc. (reading of compound Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2905,7 +2905,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Star-specific day/night parts: e.g. in Mula, Mrigashira(?), Ashlesha, Ardra go to kill enemies except midday; Rohini, three Uttaras, Vishakha good for victory except first part of the day (Garga). Composite table; split needed before execution.
 
@@ -2921,7 +2921,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2929,7 +2929,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Star-specific day/night parts: e.g. in Mula, Mrigashira(?), Ashlesha, Ardra go to kill enemies except midday; Rohini, three Uttaras, Vishakha good for victory except first part of the day (Garga). Composite table; split needed before execution.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2947,7 +2947,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Hasta, Mrigashira, Shravana, Pushya: travel praised at any time (yatheshta-vela).
 
@@ -2963,7 +2963,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -2971,7 +2971,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Hasta, Mrigashira, Shravana, Pushya: travel praised at any time (yatheshta-vela).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2989,7 +2989,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] PRECEDENCE (Bhrigu): if tithi is good but star bad, going by day is beneficial; if star good but tithi faulty, travel by night is praised; one going contrary incurs the faults stated for star and tithi.
 
@@ -3005,7 +3005,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3013,7 +3013,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "PRECEDENCE (Bhrigu): if tithi is good but star bad, going by day is beneficial; if star good but tithi faulty, travel by night is praised; one going contrary incurs the faults stated for star and tithi.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3033,7 +3033,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Weekday results of departure: Sun day eye/stomach disease, loss of wealth; Monday wind/phlegm diseases, water trouble; Mars day fire/poison/blood troubles and enemy affliction; Saturday misery, separation, death; Mercury day defeats enemies; Jupiter gains; Venus pleasures. Plus: a good day is bad if the day-lord is in anupachaya; a malefic day is good if lord in upachaya (BY_5.4).
 
@@ -3049,7 +3049,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3057,7 +3057,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Weekday results of departure: Sun day eye/stomach disease, loss of wealth; Monday wind/phlegm diseases, water trouble; Mars day fire/poison/blood troubles and enemy affliction; Saturday misery, separation, death; Mercury day defeats enemies; Jupiter gains; Venus pleasures. Plus: a good day is bad if the day-lord is in anupachaya; a malefic day is good if lord in upachaya (BY_5.4).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3077,7 +3077,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Weekday override: a praised day becomes unfavourable if its lord is in anupachaya; a malefic day becomes good when its lord is in upachaya. Target: weekday results only.
 
@@ -3093,7 +3093,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3101,7 +3101,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Weekday override: a praised day becomes unfavourable if its lord is in anupachaya; a malefic day becomes good when its lord is in upachaya. Target: weekday results only.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3121,7 +3121,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Karanas except Gara, Vanija, Vishti are desirable for the traveller; some praise Gara too, and Vanija only for trade activities.
 
@@ -3137,7 +3137,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3145,7 +3145,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Karanas except Gara, Vanija, Vishti are desirable for the traveller; some praise Gara too, and Vanija only for trade activities.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3163,7 +3163,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The 8th muhurta of the day (vidhi/vibhu), at half-day, is auspicious: by it (Abhijit) travel is praised in all directions EXCEPT south. Muhurta = 1/15 of day or night (BY_6.4). Exact angular/time endpoints by shadow/water instruments.
 
@@ -3179,7 +3179,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3187,7 +3187,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The 8th muhurta of the day (vidhi/vibhu), at half-day, is auspicious: by it (Abhijit) travel is praised in all directions EXCEPT south. Muhurta = 1/15 of day or night (BY_6.4). Exact angular/time endpoints by shadow/water instruments.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3205,7 +3205,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Satya: Moon in janma rashi is harmful for travel; but if the Moon is purified by ashtakavarga it is praised even in janma. Attributed variants.
 
@@ -3221,7 +3221,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3229,7 +3229,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Satya: Moon in janma rashi is harmful for travel; but if the Moon is purified by ashtakavarga it is praised even in janma. Attributed variants.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3247,7 +3247,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Moon in 7th, 11th, 10th, 6th, 3rd, 1st is good unless planets in 2nd/8th...; and Moon in 4th/12th/9th/5th good if in reverse (Interp. U; complex verse).
 
@@ -3263,7 +3263,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3271,7 +3271,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Moon in 7th, 11th, 10th, 6th, 3rd, 1st is good unless planets in 2nd/8th...; and Moon in 4th/12th/9th/5th good if in reverse (Interp. U; complex verse).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3291,7 +3291,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Even a waning Moon in anupachaya: travel confidently if Moon is in a friend's/vashya/karaka sign; if not, do not travel even with full Moon in upachaya from lagna/janma. Target: Moon-strength condition.
 
@@ -3307,7 +3307,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3315,7 +3315,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Even a waning Moon in anupachaya: travel confidently if Moon is in a friend's/vashya/karaka sign; if not, do not travel even with full Moon in upachaya from lagna/janma. Target: Moon-strength condition.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3335,7 +3335,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Shirshodaya lagna gives success, prishthodaya fruitlessness; lagna facing the direction of travel is good, contrary lagna gives wasted effort.
 
@@ -3351,7 +3351,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3359,7 +3359,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shirshodaya lagna gives success, prishthodaya fruitlessness; lagna facing the direction of travel is good, contrary lagna gives wasted effort.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3377,7 +3377,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Pisces lagna (or Pisces navamsha) makes the road crooked and the task undone; Taurus, Scorpio, Cancer lagnas condemned by munis even when favourable.
 
@@ -3393,7 +3393,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3401,7 +3401,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pisces lagna (or Pisces navamsha) makes the road crooked and the task undone; Taurus, Scorpio, Cancer lagnas condemned by munis even when favourable.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3419,7 +3419,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vyatipata: great calamity or death for one who sets out; same with Vaidhriti and a tryahasprik (3-day touching) tithi.
 
@@ -3435,7 +3435,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3443,7 +3443,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vyatipata: great calamity or death for one who sets out; same with Vaidhriti and a tryahasprik (3-day touching) tithi.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3461,7 +3461,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Do not travel on an avamaratra (omitted lunar day); in an adhimasa there is calamity; a king desiring victory should not set out at the junction of ritu, ayana or yuga.
 
@@ -3477,7 +3477,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3485,7 +3485,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Do not travel on an avamaratra (omitted lunar day); in an adhimasa there is calamity; a king desiring victory should not set out at the junction of ritu, ayana or yuga.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3503,7 +3503,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] No departure at the junction (apti) of ritu, ayana or yuga for a king seeking victory.
 
@@ -3519,7 +3519,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3527,7 +3527,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "No departure at the junction (apti) of ritu, ayana or yuga for a king seeking victory.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3545,7 +3545,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same verse: ritu-junction prohibition.
 
@@ -3561,7 +3561,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3569,7 +3569,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same verse: ritu-junction prohibition.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3587,7 +3587,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] After staying at one place: Atri, Gautama and Cyavana say re-yoke the journey with an auspicious (time) after 3, 5 or 7 days; horashastra experts call this improper — the journey ends when its desired goal is attained. CONFLICT verbatim, unresolved.
 
@@ -3603,7 +3603,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3611,7 +3611,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "After staying at one place: Atri, Gautama and Cyavana say re-yoke the journey with an auspicious (time) after 3, 5 or 7 days; horashastra experts call this improper — the journey ends when its desired goal is attained. CONFLICT verbatim, unresolved.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3629,7 +3629,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Departure: placing the direction-lord in the heart, the king first puts forward the right foot; after 32 paces ... set out (prasthanika). Royal procedure.
 
@@ -3645,7 +3645,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3653,7 +3653,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Departure: placing the direction-lord in the heart, the king first puts forward the right foot; after 32 paces ... set out (prasthanika). Royal procedure.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3671,7 +3671,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] For siege acts: malefic lagna, vyatipata, rikta tithi, ritu-ends, vaidhriti, tikshna/ugra stars and dark fortnight bring success to fire/poison/violent acts (inverse election). Recorded to prevent misuse as ordinary travel permission.
 
@@ -3687,7 +3687,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3695,7 +3695,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "For siege acts: malefic lagna, vyatipata, rikta tithi, ritu-ends, vaidhriti, tikshna/ugra stars and dark fortnight bring success to fire/poison/violent acts (inverse election). Recorded to prevent misuse as ordinary travel permission.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3713,7 +3713,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] BY addresses a king's military expedition (yatra) and asks the astrologer to judge from the nativity; even without known birth time a praśna lagna may be used (Vasishtha). Scope: royal expedition; transfer to ordinary travel unstated.
 
@@ -3729,7 +3729,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-ade0c3a3ebd3",
@@ -3737,7 +3737,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "BY addresses a king's military expedition (yatra) and asks the astrologer to judge from the nativity; even without known birth time a praśna lagna may be used (Vasishtha). Scope: royal expedition; transfer to ordinary travel unstated.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3755,7 +3755,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Sankhayana: one without the srauta fires, about to travel, looks at the house (gṛhān samīkṣate).
 
@@ -3771,7 +3771,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-03fed3a248c3",
@@ -3779,7 +3779,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Sankhayana: one without the srauta fires, about to travel, looks at the house (gṛhān samīkṣate).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3797,7 +3797,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Asvalayana: before a long or dangerous journey, recite "sam pūṣann adhvanaḥ…".
 
@@ -3813,7 +3813,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-def4e9557966",
@@ -3821,7 +3821,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Asvalayana: before a long or dangerous journey, recite \"sam pūṣann adhvanaḥ…\".",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3839,7 +3839,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Travel on 6, 8, 12, rikta, amavasya, purnima, and Shukla pratipada leads to poverty and loss.
 
@@ -3855,7 +3855,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -3863,7 +3863,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Travel on 6, 8, 12, rikta, amavasya, purnima, and Shukla pratipada leads to poverty and loss.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3884,7 +3884,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Anuradha, Punarvasu, Mrigashira, Hasta, Revati, Ashvini, Shravana, Pushya, Dhanishtha (compact; decoding Interp.) give results — excluding the 7th, 5th, 3rd and 1st (taras).
 
@@ -3900,7 +3900,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -3908,7 +3908,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Anuradha, Punarvasu, Mrigashira, Hasta, Revati, Ashvini, Shravana, Pushya, Dhanishtha (compact; decoding Interp.) give results — excluding the 7th, 5th, 3rd and 1st (taras).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3928,7 +3928,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Excluding the 7th, 5th, 3rd and 1st (tara) — reading Interp.
 
@@ -3944,7 +3944,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -3952,7 +3952,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Excluding the 7th, 5th, 3rd and 1st (tara) — reading Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -3970,7 +3970,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Weekday direction bans: not east on Saturday/Monday, not south on Thursday, not west on Friday/Sunday, not north on Wednesday/Tuesday.
 
@@ -3986,7 +3986,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -3994,7 +3994,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Weekday direction bans: not east on Saturday/Monday, not south on Thursday, not west on Friday/Sunday, not north on Wednesday/Tuesday.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4012,7 +4012,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Nakshatra-shula: Jyeshtha, Purva Bhadrapada, Rohini, Uttara Phalguni are shula in the directions counted from east (east, south, west, north respectively — order Interp.); Anuradha, Hasta, Pushya, Ashvini "all-door" stars; 7-star direction groups from Krittika; parigha crossing (626) — decoding Interp.
 
@@ -4028,7 +4028,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4036,7 +4036,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Nakshatra-shula: Jyeshtha, Purva Bhadrapada, Rohini, Uttara Phalguni are shula in the directions counted from east (east, south, west, north respectively — order Interp.); Anuradha, Hasta, Pushya, Ashvini \"all-door\" stars; 7-star direction groups from Krittika; parigha crossing (626) — decoding Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4054,7 +4054,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Lalata (planet on the forehead of the direction): Sun in lagna for east, Venus 11/12 for SE, Mars 10th for south, Rahu 8/9 SW, Saturn 7th west, Moon 5/6 NW, Mercury 4th north, Jupiter 2/3 NE; avoid lalata.
 
@@ -4070,7 +4070,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4078,7 +4078,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Lalata (planet on the forehead of the direction): Sun in lagna for east, Venus 11/12 for SE, Mars 10th for south, Rahu 8/9 SW, Saturn 7th west, Moon 5/6 NW, Mercury 4th north, Jupiter 2/3 NE; avoid lalata.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4098,7 +4098,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The ayana of Sun and Moon favourable to the direction is auspicious; if absent, travel by day (Sun) or night (Moon) accordingly.
 
@@ -4114,7 +4114,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4122,7 +4122,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The ayana of Sun and Moon favourable to the direction is auspicious; if absent, travel by day (Sun) or night (Moon) accordingly.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4140,7 +4140,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Venus set — failure; pratishukra (Venus facing) — defeat, not removable by other planets.
 
@@ -4156,7 +4156,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4164,7 +4164,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Venus set — failure; pratishukra (Venus facing) — defeat, not removable by other planets.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4184,7 +4184,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Pratishukra does not apply to the five gotras Vasishtha, Kashyapa, Atri, Bharadvaja, Gautama; nor within one village, at marriage, famine, royal conflict, disturbance of Brahmins or king.
 
@@ -4200,7 +4200,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4208,7 +4208,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Pratishukra does not apply to the five gotras Vasishtha, Kashyapa, Atri, Bharadvaja, Gautama; nor within one village, at marriage, famine, royal conflict, disturbance of Brahmins or king.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4228,7 +4228,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Dual sign lagna with malefic aspect/conjunction gives failure; fixed lagna undesirable for travel; Pisces lagna/navamsha gives crooked path; Aquarius lagna/navamsha condemned in all journeys.
 
@@ -4244,7 +4244,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4252,7 +4252,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Dual sign lagna with malefic aspect/conjunction gives failure; fixed lagna undesirable for travel; Pisces lagna/navamsha gives crooked path; Aquarius lagna/navamsha condemned in all journeys.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4270,7 +4270,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] In the five stars from the latter half of Dhanishtha: no gathering grass/wood, no going south, no bed (-making), no roofing.
 
@@ -4286,7 +4286,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4294,7 +4294,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "In the five stars from the latter half of Dhanishtha: no gathering grass/wood, no going south, no bed (-making), no roofing.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4312,7 +4312,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Abhijit kshana for travel in all directions except south; gives results even on a day without panchanga purity (NP-local override statement).
 
@@ -4328,7 +4328,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4336,7 +4336,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Abhijit kshana for travel in all directions except south; gives results even on a day without panchanga purity (NP-local override statement).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4356,7 +4356,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vijaya: the tenth of the bright fortnight in Ashvina (Ishe) — travellers get victory, or a treaty, not defeat.
 
@@ -4372,7 +4372,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4380,7 +4380,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vijaya: the tenth of the bright fortnight in Ashvina (Ishe) — travellers get victory, or a treaty, not defeat.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4400,7 +4400,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vijaya day is Ashvina (Isha) Shukla 10 (reading "balakṣaya-pakṣa" as bright fortnight is Interp.).
 
@@ -4416,7 +4416,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4424,7 +4424,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vijaya day is Ashvina (Isha) Shukla 10 (reading \"balakṣaya-pakṣa\" as bright fortnight is Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4442,7 +4442,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] PRECEDENCE stated (NP-local): mental resolve (manodaya) is principal over nimitta and shakuna.
 
@@ -4458,7 +4458,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4466,7 +4466,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "PRECEDENCE stated (NP-local): mental resolve (manodaya) is principal over nimitta and shakuna.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4486,7 +4486,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Do not travel while a festival, upanayana, marriage, installation or impurity (death/birth) is unfinished.
 
@@ -4502,7 +4502,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4510,7 +4510,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Do not travel while a festival, upanayana, marriage, installation or impurity (death/birth) is unfinished.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4528,7 +4528,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Before setting out the king eats foods prescribed by direction (679–680), weekday (681–682) and star (682–684).
 
@@ -4544,7 +4544,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4552,7 +4552,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Before setting out the king eats foods prescribed by direction (679–680), weekday (681–682) and star (682–684).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4570,7 +4570,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Offer sesame into fire and worship the lord of the direction (Indra, Agni, Yama, Nirrti, Varuna, Vayu, Kubera, Ishana: 686–694) before departure.
 
@@ -4586,7 +4586,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4594,7 +4594,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Offer sesame into fire and worship the lord of the direction (Indra, Agni, Yama, Nirrti, Varuna, Vayu, Kubera, Ishana: 686–694) before departure.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4612,7 +4612,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] On untimely lightning, thunder, rain and the three kinds of portents, the king should not travel for seven nights.
 
@@ -4628,7 +4628,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4636,7 +4636,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "On untimely lightning, thunder, rain and the three kinds of portents, the king should not travel for seven nights.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4656,7 +4656,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] On a first adverse omen remember the chosen deity; on a second, worship Brahmins and return.
 
@@ -4672,7 +4672,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4680,7 +4680,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "On a first adverse omen remember the chosen deity; on a second, worship Brahmins and return.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4698,7 +4698,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Gandanta is deadly in travel (and birth, marriage, vrata).
 
@@ -4714,7 +4714,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4722,7 +4722,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Gandanta is deadly in travel (and birth, marriage, vrata).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4740,7 +4740,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Acts prescribed for a nakshatra may also be done in the muhurta whose deity is that nakshatra's deity — e.g. travel (substitution rule).
 
@@ -4756,7 +4756,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4764,7 +4764,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Acts prescribed for a nakshatra may also be done in the muhurta whose deity is that nakshatra's deity — e.g. travel (substitution rule).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4782,7 +4782,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (all acts): Parigha first half and named yoga ghatikas condemned.
 
@@ -4798,7 +4798,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -4806,7 +4806,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (all acts): Parigha first half and named yoga ghatikas condemned.",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4826,7 +4826,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same yoga-ghatika rule explicitly for travel and battle (yātrāyuddhādi).
 
@@ -4842,7 +4842,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-a9a840f554f8",
@@ -4850,7 +4850,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same yoga-ghatika rule explicitly for travel and battle (yātrāyuddhādi).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4868,7 +4868,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Dual-sign lagnas good for travel (with trade, battle, marriage).
 
@@ -4884,7 +4884,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-a9a840f554f8",
@@ -4892,7 +4892,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Dual-sign lagnas good for travel (with trade, battle, marriage).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4910,7 +4910,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The five kshipra/chara stars (Ashvini, Revati, Svati, Dhanishtha, Shatabhisha per 126.13cd) should be used by one wishing to travel; kshipra best for travel (126.16).
 
@@ -4926,7 +4926,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-a9a840f554f8",
@@ -4934,7 +4934,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The five kshipra/chara stars (Ashvini, Revati, Svati, Dhanishtha, Shatabhisha per 126.13cd) should be used by one wishing to travel; kshipra best for travel (126.16).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4952,7 +4952,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Purva triad, Dhanishtha, Ardra, Krittika, Mrigashira, Vishakha, Ashlesha, Ashvini: "yātrāsiddhi" — list as in the e-text; conflicts with 126.14 and with the common bans on Ardra/Ashlesha/Krittika; reading/sense UNVERIFIED.
 
@@ -4970,7 +4970,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-a9a840f554f8",
@@ -4978,7 +4978,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Purva triad, Dhanishtha, Ardra, Krittika, Mrigashira, Vishakha, Ashlesha, Ashvini: \"yātrāsiddhi\" — list as in the e-text; conflicts with 126.14 and with the common bans on Ardra/Ashlesha/Krittika; reading/sense UNVERIFIED.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -4996,7 +4996,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Travel stars: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta always good (with kanyapradana, installations).
 
@@ -5012,7 +5012,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c7bd790ca360",
@@ -5020,7 +5020,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Travel stars: Mrigashira, Ashvini, Chitra, Pushya, Mula, Hasta always good (with kanyapradana, installations).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5038,7 +5038,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Directional star groups: seven from Krittika go east, from Magha south, from Anuradha west; north travel praised in the seven from Dhanishtha.
 
@@ -5054,7 +5054,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c7bd790ca360",
@@ -5062,7 +5062,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Directional star groups: seven from Krittika go east, from Magha south, from Anuradha west; north travel praised in the seven from Dhanishtha.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5080,7 +5080,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Moon from the janma rashi: 1st contentment, 2nd no peace, 3rd royal honour, 4th quarrel, 5th gain of woman, 6th wealth, 7th pleasure, 8th danger to life, 9th treasury, 10th success, 11th victory, 12th death. Context is the travel/yatra section (activity-scope of this list Interp.).
 
@@ -5096,7 +5096,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c7bd790ca360",
@@ -5104,7 +5104,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Moon from the janma rashi: 1st contentment, 2nd no peace, 3rd royal honour, 4th quarrel, 5th gain of woman, 6th wealth, 7th pleasure, 8th danger to life, 9th treasury, 10th success, 11th victory, 12th death. Context is the travel/yatra section (activity-scope of this list Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5122,7 +5122,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same Garuda general yoga-ghatika rule (all acts).
 
@@ -5138,7 +5138,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c7bd790ca360",
@@ -5146,7 +5146,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5164,7 +5164,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Rama: departure (prayana) in this very muhurta — the Vijaya muhurta has come, the Sun is at midday.
 
@@ -5180,7 +5180,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-f6bfa14f5e23",
@@ -5188,7 +5188,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Rama: departure (prayana) in this very muhurta — the Vijaya muhurta has come, the Sun is at midday.",
   "source_activity_pair_support": "narrative_attestation_not_rule",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5206,7 +5206,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Today is Uttara Phalguni; tomorrow (the Moon) joins Hasta — let us set out.
 
@@ -5222,7 +5222,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-f6bfa14f5e23",
@@ -5230,7 +5230,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Today is Uttara Phalguni; tomorrow (the Moon) joins Hasta — let us set out.",
   "source_activity_pair_support": "narrative_attestation_not_rule",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5248,7 +5248,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] For travel (yātrādau) the birth rashi is primary for Moon/transit evaluation.
 
@@ -5262,11 +5262,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -5274,7 +5274,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "For travel (yātrādau) the birth rashi is primary for Moon/transit evaluation.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5292,7 +5292,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Daily/routine travel (nityayana): Jupiter/Venus combustion is not considered (same verse). Scope of nityayana undefined.
 
@@ -5308,7 +5308,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -5316,7 +5316,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Daily/routine travel (nityayana): Jupiter/Venus combustion is not considered (same verse). Scope of nityayana undefined.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5334,7 +5334,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Departure/entry not in the 9th year, month or day from the (previous) departure (same verse, travel side).
 
@@ -5350,7 +5350,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-070508fd9d9e",
@@ -5358,7 +5358,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Departure/entry not in the 9th year, month or day from the (previous) departure (same verse, travel side).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5378,7 +5378,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass6 / new_evidence_pass6
+- Revision/change: rev6 / new_evidence_rev6
 
 - [Interp.] Prayana-navami: do not depart on the 9th day from the (return) entry (same verse).
 
@@ -5394,7 +5394,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass6):
+- Scope contract (rev6):
 ```json
 {
   "source_profile_id": "WITNESS-97d4b00b62d5",
@@ -5402,7 +5402,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Prayana-navami: do not depart on the 9th day from the (return) entry (same verse).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass6_review": "selected_source_passage_read_pass6",
+  "rev6_review": "selected_source_passage_read_rev6",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5420,7 +5420,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Facing Venus/Mercury is not harmful: within one's own village, one city, own house, a four-faced/four-hall house, marriages, bride's entry, royal fear, famine, pilgrimage, on the master's order, and for Bhrigu, Vasishtha, Atri, Angiras, Kashyapa, Bharadvaja and Vatsa gotras.
 
@@ -5436,7 +5436,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -5444,7 +5444,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Facing Venus/Mercury is not harmful: within one's own village, one city, own house, a four-faced/four-hall house, marriages, bride's entry, royal fear, famine, pilgrimage, on the master's order, and for Bhrigu, Vasishtha, Atri, Angiras, Kashyapa, Bharadvaja and Vatsa gotras.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5462,7 +5462,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] When the Moon is in Revati (pūṣabha)–Aries portion Venus is "blind" and travel facing Venus is good (Garga, quoted: from Revati to the first quarter of Krittika).
 
@@ -5478,7 +5478,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -5486,7 +5486,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "When the Moon is in Revati (pūṣabha)–Aries portion Venus is \"blind\" and travel facing Venus is good (Garga, quoted: from Revati to the first quarter of Krittika).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5504,7 +5504,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] In necessity, travel west/east by reversing Venus (go west when Venus is in the east half, and vice versa) — urgent-travel branch.
 
@@ -5520,7 +5520,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -5528,7 +5528,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "In necessity, travel west/east by reversing Venus (go west when Venus is in the east half, and vice versa) — urgent-travel branch.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5546,7 +5546,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Commentary: among karanas vishti is avoided for travel, gara and vanija middling; quote: karanas other than gara, vanija, vishti are desirable for the traveller.
 
@@ -5564,7 +5564,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5572,7 +5572,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Commentary: among karanas vishti is avoided for travel, gara and vanija middling; quote: karanas other than gara, vanija, vishti are desirable for the traveller.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5590,7 +5590,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Guru (quoted): vishti (bhadra) arriving in regular order is always to be avoided; vishti arriving out of order is auspicious everywhere.
 
@@ -5610,7 +5610,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5618,7 +5618,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Guru (quoted): vishti (bhadra) arriving in regular order is always to be avoided; vishti arriving out of order is auspicious everywhere.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5636,7 +5636,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Narapati (quoted): the direction in which the Moon stands by sign is the rashi-chandra; a Moon on the left or in front gives victory at the start of travel.
 
@@ -5654,7 +5654,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5662,7 +5662,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narapati (quoted): the direction in which the Moon stands by sign is the rashi-chandra; a Moon on the left or in front gives victory at the start of travel.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5680,7 +5680,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Root (as printed): do not travel toward the direction where gulika, Saturn (arkaja) and vishti stand; behind they are auspicious. Commentary: gulika = kala, the half-prahara portion ruled by Saturn moving round the directions. TEXT-TIED to travel (direction rule); retained under the user's Nov-12 decision; not the modern clock-table "gulika kaal".
 
@@ -5698,7 +5698,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5706,7 +5706,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Root (as printed): do not travel toward the direction where gulika, Saturn (arkaja) and vishti stand; behind they are auspicious. Commentary: gulika = kala, the half-prahara portion ruled by Saturn moving round the directions. TEXT-TIED to travel (direction rule); retained under the user's Nov-12 decision; not the modern clock-table \"gulika kaal\".",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5724,7 +5724,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Commentary (quoting Sangramavijaya): where Saturn's son stands is the "kala" called gulika, ruling a half-prahara, counted round the directions.
 
@@ -5744,7 +5744,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5752,7 +5752,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Commentary (quoting Sangramavijaya): where Saturn's son stands is the \"kala\" called gulika, ruling a half-prahara, counted round the directions.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -5770,7 +5770,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Unnamed quote: vishti in front or on the left is to be avoided in travel and battle.
 
@@ -5788,7 +5788,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-e00e92ff6771",
@@ -5796,7 +5796,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Unnamed quote: vishti in front or on the left is to be avoided in travel and battle.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",

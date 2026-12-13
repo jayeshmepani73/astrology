@@ -2,7 +2,7 @@
 
 Earth worship, digging, foundation and full building start are distinct events; MC geharambha is direct for building commencement, not every modern bhoomi pujan.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### BHOOMI_PUJAN_SHILANYAS-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Dhruva,mridu,Shatabhisha,Swati,Dhanishtha,Hasta,Pushya. Sutikagriha special Punarvasu.
 
@@ -27,13 +27,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "प्रागपरमुखगृहं" in the vāstu chapter
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-001@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-001@rev2
 
-- pass7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: same verse: "सूतीगेहं … तत्र शस्तः प्रवेशः"
+- rev7c_note: same verse: "सूतीगेहं … तत्र शस्तः प्रवेशः"
 
 
 ### BHOOMI_PUJAN_SHILANYAS-002
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Reject Sun/Tue,rikta,amavasya; lagna not movable; no panchaka; benefics exclude8/12, malefics3/6/11. Full exact compound in 12.18 merits commentary collation.
 
@@ -54,17 +54,17 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके”
 
-- Context quote (pass7c) [VQ] “भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके व्यष्टान्त्यस्थैः शुभैर्गेहारम्भस्त्र्यायारिगैः खलैः १८”
+- Context quote (rev7c) [VQ] “भौमार्करिक्तामाद्यूने चरोनेऽङ्गे विपञ्चके व्यष्टान्त्यस्थैः शुभैर्गेहारम्भस्त्र्यायारिगैः खलैः १८”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "गेहारम्भः"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-002@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-002@rev2
 
-- pass7c_quote_locator: MC 12.18 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 12.18 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
 
 ### BHOOMI_PUJAN_SHILANYAS-003
@@ -73,7 +73,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Door orientation conditioned by solar and lunar month, with alternative authors in12.16. Do NOT reduce these verses to month-only whitelist.
 
@@ -89,13 +89,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "प्रागपरमुखगृहं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-003@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-003@rev2
 
-- pass7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 12.15 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 12.16 (alternative authors, "गेहं") and 12.17 (lunar-fortnight facing) continue
+- rev7c_note: 12.16 (alternative authors, "गेहं") and 12.17 (lunar-fortnight facing) continue
 
 
 ### BHOOMI_PUJAN_SHILANYAS-004
@@ -104,7 +104,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Rahu-mukha direction and digging side in12.19; vrsavastu chakra12.13–14. Diagram and index expansion U.
 
@@ -120,13 +120,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "गेहविधौ … खाते"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-004@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-004@rev2
 
-- pass7c_quote_locator: MC 12.19 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 12.19 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: 12.13–14 ("गेहाद्यारम्भे") also cited
+- rev7c_note: 12.13–14 ("गेहाद्यारम्भे") also cited
 
 
 ### BHOOMI_PUJAN_SHILANYAS-005
@@ -135,7 +135,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Jyotirnibandha quoting Badarayana explicitly prescribes sutrarambha,shilanyasa,stambharambha in Vaishakha,Phalguna,Pausha,Shravana,Margashirsha. Narada quoted gives Margashirsha,Phalguna,Vaishakha,Magha,Shravana,Kartika for building. Kaladarsha interprets Vaishakha/Shravana/Kartika as SOLAR Taurus/Leo/Scorpio; do not conflate lunar months.
 
@@ -151,9 +151,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quote names the activity: "शिलान्यासः"
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-005@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-005@rev2
 
 
 ### BHOOMI_PUJAN_SHILANYAS-006
@@ -162,7 +162,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Pausha/Ashadha prohibitions scoped to principal house; allowed road-house/mathas. Kumbha month allowed buildings except granary; kitchen/dining have separate months. This is the source’s own scope interpretation, not corpus reconciliation.
 
@@ -178,11 +178,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: quoted verse names the activity: "गृहारंभं"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: BHOOMI_PUJAN_SHILANYAS-006@pass2
+- supersedes: BHOOMI_PUJAN_SHILANYAS-006@rev2
 
-- pass7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000349_body.txt), Griharambha, Kaladarsha / Karanatantra
+- rev7c_quote_locator: Nirnayasindhu III pūrvārdha with Marathi (TransLiteral typed e-text, sources/z130731000349_body.txt), Griharambha, Kaladarsha / Karanatantra
 
 
 ### BHOOMI_PUJAN_SHILANYAS-007
@@ -191,7 +191,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] House-site slope south/west in this house-building rite; record as ritual prescription, not engineering advice.
 
@@ -203,15 +203,15 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - [VQ] “dakṣiṇāpratyakpravaṇam”
 
-- Context quote (pass7c) [VQ] “dakṣiṇāpratyakpravaṇamagarāvakāśamuddhatya”
+- Context quote (rev7c) [VQ] “dakṣiṇāpratyakpravaṇamagarāvakāśamuddhatya”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: sutra names the house site ("agarāvakāśam", typed e-text spelling) at the start of the house-building rite
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: ĀpGS 17.1 (GRETIL typed e-text)
+- rev7c_quote_locator: ĀpGS 17.1 (GRETIL typed e-text)
 
 
 ### BHOOMI_PUJAN_SHILANYAS-008
@@ -220,7 +220,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Raja remainder4; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -236,11 +236,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names house building
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+- rev7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### BHOOMI_PUJAN_SHILANYAS-009
@@ -249,7 +249,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Raman activity-scoped arithmetic-panchaka: avoid Agni remainder2; other panchaka families not imported. For new_job this records the source term occupation, not every hiring stage.
 
@@ -265,11 +265,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names house building
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.21 (sources/raman.pdf pdf 26, page image)
 
-- pass7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
+- rev7c_note: The remainder numbers of the panchaka (p.20) were not re-checked here
 
 
 ### BHOOMI_PUJAN_SHILANYAS-010
@@ -278,7 +278,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Uttara Phalguni supports beginning house construction, not every engineering decision.
 
@@ -292,7 +292,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Ganapati_pdf15.png
+- scan_image: sources/rev3/scan_checks/Ganapati_pdf15.png
 
 - execution_status: research_only_scope_compilation_required
 
@@ -303,7 +303,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Three Uttaras support vastu work; no geotechnical safety claim.
 
@@ -326,7 +326,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Begin house construction in Margashirsha/Phalguna/Vaishakha/Magha/Shravana/Kartika. Construction commencement, not every later house rite.
 
@@ -338,7 +338,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf205.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf205.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -351,7 +351,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / reviewed_unresolved
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Stake-installation/house commencement: Sun/Mars not lagna; Moon not eighth; the root additionally mentions ayuh-sthana and the Hindi differs in house wording. Keep this as an unresolved bundled house-purity assertion, not three guessed executable predicates.
 
@@ -363,7 +363,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -376,7 +376,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Install the stake under benefic aspect, then perform punyahavachana and auspicious songs. Stage-sequence only.
 
@@ -388,7 +388,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -401,7 +401,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / reviewed_unresolved
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] House commencement: benefics in kendras/dhana (2), with11 also named by Hindi; malefics3/6/11. Moon-house clause is UNVERIFIED and not numerically decoded here. This witness-interpretation table is not silently corrected from other house rules.
 
@@ -413,7 +413,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf209.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf209.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -426,7 +426,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / reviewed_unresolved
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] House allocation: kitchen SE, sleeping S, weapons SW in31.60. Remaining bath/storage/grain/money/shrine sequence of31.60–62 requires further compound/direction collation and is UNVERIFIED here. No complete room plan or building-safety standard asserted.
 
@@ -438,7 +438,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass3/scan_checks/Narada_pdf211.png
+- scan_image: sources/rev3/scan_checks/Narada_pdf211.png
 
 - verification_scope: Direct1906 scan visually read; OCR/XML used only as finding aid.
 
@@ -451,7 +451,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Bharadvaja salakarman (house building): waxing fortnight, puṇya nakshatra.
 
@@ -474,7 +474,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Hiranyakesin: one about to build a house — udagayana, waxing fortnight, under Rohini or the three Uttaras.
 
@@ -497,7 +497,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Paraskara: build the house on a puṇya day (tithi/day class not specified).
 
@@ -520,7 +520,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Gobhila: door to the east for fame/strength, north for sons and cattle, south for all desires; not a west-facing door. Building orientation, not entry direction.
 
@@ -543,7 +543,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] House construction: Margashirsha, Phalguna, Vaishakha, Magha, Shravana, Kartika give sons, health and wealth.
 
@@ -566,7 +566,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Peg (shanku) placed under soft, fixed and swift stars, avoiding rikta and amavasya, excluding Sun/Mars days and movable (cara) lagnas (compound "vyarkāracaralagneṣu" read with vi- applying to all three: Interp.), with 8th pure.
 
@@ -589,7 +589,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] House (building) auspicious in months other than Chaitra, Jyeshtha, Bhadra, Ashvina, Pausha, Magha.
 
@@ -612,7 +612,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Griharambha stars: Ashvini, Rohini, Mula, three Uttaras, Mrigashira, Svati, Hasta, Anuradha.
 
@@ -635,7 +635,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Avoid house work (gṛhakarma) when Jupiter is in Leo, in gurvaditya, in malimluca (intercalary month), and when Venus is child/old/set.
 

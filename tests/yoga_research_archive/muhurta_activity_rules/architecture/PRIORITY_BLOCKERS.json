@@ -59,7 +59,7 @@
        "record_id": "SAGAI_VAGDANA-041",
        "execution_state": "NON_EXECUTABLE",
        "code": "DO_NOT_IMPLEMENT",
-       "detail": "MP 5.146 historical child-age rule (safety_scope already set in pass5/6); do not implement.",
+       "detail": "MP 5.146 historical child-age rule (safety_scope already set in rev5/6); do not implement.",
        "citation": "Muhurta Prakasha (Chaturthi Lal, with Bhashatika) 5.146, printed p.78 (inferred)",
        "factor": "age"
       },
@@ -240,12 +240,11 @@
     "UNDEFINED_CLASS_IN_SOURCE": 15,
     "TEXT_SEMANTICS_NOT_SELECTION": 1,
     "CROSS_REFERENCE_UNRESOLVED": 2,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 46,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 46,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 5,
     "UNDEFINED_EVALUATIVE_TERM": 4,
     "TEXT_READING_UNCERTAIN": 1,
-    "PASS3_PARTIAL": 1,
-    "DEFINITION_MEMBER_NOT_STATED": 2,
+    "REV3_PARTIAL": 1,
     "IN_SOURCE_CROSS_REFERENCE": 1,
     "DO_NOT_IMPLEMENT": 1
    },
@@ -356,7 +355,7 @@
       {
        "record_id": "SIMANTONNAYANA-010-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "apavada"
@@ -364,7 +363,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "scope"
@@ -372,7 +371,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "paksha"
@@ -380,7 +379,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "apavada"
@@ -388,7 +387,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "apavada"
@@ -396,7 +395,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C05",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "apavada"
@@ -404,7 +403,7 @@
       {
        "record_id": "SIMANTONNAYANA-011-P4C06",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu, Simantakala",
        "factor": "nakshatra"
@@ -412,7 +411,7 @@
       {
        "record_id": "SIMANTONNAYANA-048",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: CROSS_REF_MARK",
        "citation": "Dharmasindhu Simantakala opening cross-reference + Pumsavana tithi paragraph",
        "factor": "tithi"
@@ -420,7 +419,7 @@
       {
        "record_id": "SIMANTONNAYANA-049",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu Simantakala cross-reference + Pumsavana star paragraph",
        "factor": "nakshatra"
@@ -428,7 +427,7 @@
       {
        "record_id": "SIMANTONNAYANA-050",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu Simantakala frequency sentences",
        "factor": "other_doshas"
@@ -436,7 +435,7 @@
       {
        "record_id": "SIMANTONNAYANA-051",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Dharmasindhu Simantakala Katyayana sentence",
        "factor": "other_doshas"
@@ -538,7 +537,7 @@
       {
        "record_id": "SIMANTONNAYANA-012",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC Samskaraprakarana5.8 commentary, Piyushadhara printed234/PDF288",
        "factor": "guru_shukra_asta"
@@ -546,7 +545,7 @@
       {
        "record_id": "SIMANTONNAYANA-001-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 5.8–10",
        "factor": "lagna_shuddhi"
@@ -554,7 +553,7 @@
       {
        "record_id": "SIMANTONNAYANA-006-P3C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 5.8",
        "factor": "lagna_shuddhi"
@@ -562,7 +561,7 @@
       {
        "record_id": "SIMANTONNAYANA-006-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 5.8",
        "factor": "lagna_shuddhi"
@@ -577,7 +576,7 @@
       {
        "record_id": "SIMANTONNAYANA-029",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 14.17",
        "factor": "chandra_bala"
@@ -631,7 +630,7 @@
       {
        "record_id": "SIMANTONNAYANA-008",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.58",
        "factor": "guru_shukra_asta"
@@ -639,7 +638,7 @@
       {
        "record_id": "SIMANTONNAYANA-009",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Negative weekday clause complete; favourable weekday clause remains separate residual.",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII p.57",
        "factor": "vara"
@@ -647,7 +646,7 @@
       {
        "record_id": "SIMANTONNAYANA-007-C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58",
        "factor": "apavada"
@@ -655,7 +654,7 @@
       {
        "record_id": "SIMANTONNAYANA-052",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurtha (B.V.Raman) VII printed58/PDF63",
        "factor": "apavada"
@@ -663,7 +662,7 @@
       {
        "record_id": "SIMANTONNAYANA-053",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurtha (B.V.Raman) VII printed57/PDF62",
        "factor": "nakshatra"
@@ -671,7 +670,7 @@
       {
        "record_id": "SIMANTONNAYANA-054",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Muhurtha (B.V.Raman) VII printed57/PDF62",
        "factor": "tithi"
@@ -693,7 +692,7 @@
       {
        "record_id": "SIMANTONNAYANA-069",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.320–321",
        "factor": "masa"
@@ -701,7 +700,7 @@
       {
        "record_id": "SIMANTONNAYANA-070",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321",
        "factor": "chandra_bala"
@@ -709,7 +708,7 @@
       {
        "record_id": "SIMANTONNAYANA-071",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.321",
        "factor": "tara_bala"
@@ -717,7 +716,7 @@
       {
        "record_id": "SIMANTONNAYANA-074",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322",
        "factor": "nakshatra"
@@ -725,7 +724,7 @@
       {
        "record_id": "SIMANTONNAYANA-075",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.322",
        "factor": "lagna"
@@ -733,7 +732,7 @@
       {
        "record_id": "SIMANTONNAYANA-076",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.323–325",
        "factor": "lagna_shuddhi"
@@ -748,7 +747,7 @@
       {
        "record_id": "SIMANTONNAYANA-036",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.1",
        "factor": "lagna_shuddhi"
@@ -756,7 +755,7 @@
       {
        "record_id": "SIMANTONNAYANA-037",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.1",
        "factor": "chandra_bala"
@@ -764,7 +763,7 @@
       {
        "record_id": "SIMANTONNAYANA-038",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.1",
        "factor": "tara_bala"
@@ -772,7 +771,7 @@
       {
        "record_id": "SIMANTONNAYANA-039",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.2 root",
        "factor": "vara"
@@ -780,23 +779,15 @@
       {
        "record_id": "SIMANTONNAYANA-040",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.2 Hindi tika",
        "factor": "vara"
       },
       {
-       "record_id": "SIMANTONNAYANA-041",
-       "execution_state": "PARTIAL",
-       "code": "DEFINITION_MEMBER_NOT_STATED",
-       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
-       "citation": "Narada Samhita (Jyotisha) 18.2",
-       "factor": "nakshatra"
-      },
-      {
        "record_id": "SIMANTONNAYANA-042",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.3",
        "factor": "lagna_shuddhi"
@@ -804,7 +795,7 @@
       {
        "record_id": "SIMANTONNAYANA-043",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.5",
        "factor": "lagna_shuddhi"
@@ -812,7 +803,7 @@
       {
        "record_id": "SIMANTONNAYANA-044",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.5",
        "factor": "lagna_shuddhi"
@@ -820,7 +811,7 @@
       {
        "record_id": "SIMANTONNAYANA-045",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Samhita (Jyotisha) 18.5",
        "factor": "chandra_bala"
@@ -847,14 +838,6 @@
        "detail": "rikta not defined in source",
        "citation": "Shighrabodha (with Hindi commentary) v.4, printed p.45 (inferred)",
        "factor": "tithi"
-      },
-      {
-       "record_id": "SIMANTONNAYANA-086",
-       "execution_state": "PARTIAL",
-       "code": "DEFINITION_MEMBER_NOT_STATED",
-       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
-       "citation": "Shighrabodha (with Hindi commentary) v.5, printed p.45 (inferred)",
-       "factor": "lagna"
       }
      ],
      "non_executable_edges": []
@@ -920,7 +903,7 @@
       {
        "record_id": "SIMANTONNAYANA-108",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.173",
        "factor": "masa"
@@ -928,7 +911,7 @@
       {
        "record_id": "SIMANTONNAYANA-113",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174",
        "factor": "calendar_recording"
@@ -936,7 +919,7 @@
       {
        "record_id": "SIMANTONNAYANA-114",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174",
        "factor": "calendar_recording"
@@ -944,7 +927,7 @@
       {
        "record_id": "SIMANTONNAYANA-115",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174",
        "factor": "calendar_recording"
@@ -952,7 +935,7 @@
       {
        "record_id": "SIMANTONNAYANA-116",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.174",
        "factor": "paksha"
@@ -960,7 +943,7 @@
       {
        "record_id": "SIMANTONNAYANA-117",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175",
        "factor": "tithi"
@@ -968,7 +951,7 @@
       {
        "record_id": "SIMANTONNAYANA-118",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175",
        "factor": "tithi"
@@ -976,7 +959,7 @@
       {
        "record_id": "SIMANTONNAYANA-120",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175",
        "factor": "tara_bala"
@@ -984,7 +967,7 @@
       {
        "record_id": "SIMANTONNAYANA-121",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175",
        "factor": "time_of_day"
@@ -992,7 +975,7 @@
       {
        "record_id": "SIMANTONNAYANA-122",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Viramitrodaya, Samskara Prakasha (Mitra Mishra) p.175",
        "factor": "vara"
@@ -1057,9 +1040,8 @@
     "CROSS_REFERENCE_UNRESOLVED": 4,
     "TEXT_READING_UNCERTAIN": 1,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 3,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 33,
-    "PASS3_PARTIAL": 2,
-    "DEFINITION_MEMBER_NOT_STATED": 2,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 32,
+    "REV3_PARTIAL": 2,
     "UNDEFINED_EVALUATIVE_TERM": 1,
     "UNDEFINED_RANGE": 1,
     "PARTIAL_VARIANT_UNSPLIT": 1
@@ -1176,17 +1158,9 @@
      "certificate": "PARTIAL",
      "blockers": [
       {
-       "record_id": "GRIHA_PRAVESH_NEW-002-P3C02",
-       "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
-       "detail": "markers: none",
-       "citation": "MC 13.1",
-       "factor": "lagna"
-      },
-      {
        "record_id": "GRIHA_PRAVESH_NEW-033",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 5.26–28 +13.2",
        "factor": "guru_shukra_asta"
@@ -1208,7 +1182,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-034",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 14.73–74",
        "factor": "guru_shukra_asta"
@@ -1216,7 +1190,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-035",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.22",
        "factor": "scope"
@@ -1224,7 +1198,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-036",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Muhurta Ganapati 22.10",
        "factor": "other_doshas"
@@ -1232,7 +1206,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-037",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Muhurta Ganapati 22.10,15",
        "factor": "apavada"
@@ -1240,7 +1214,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-038",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.12",
        "factor": "lagna"
@@ -1255,7 +1229,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-018",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.9",
        "factor": "vara"
@@ -1263,23 +1237,15 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-021",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Explicit amavasya subcondition compiled; rikta taxonomy binding not silently imported into this model.",
        "citation": "Muhurta Ganapati 22.10",
        "factor": "tithi"
       },
       {
-       "record_id": "GRIHA_PRAVESH_NEW-022",
-       "execution_state": "PARTIAL",
-       "code": "DEFINITION_MEMBER_NOT_STATED",
-       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
-       "citation": "Muhurta Ganapati 22.11",
-       "factor": "lagna"
-      },
-      {
        "record_id": "GRIHA_PRAVESH_NEW-023",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.11",
        "factor": "apavada"
@@ -1287,7 +1253,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-024",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.12",
        "factor": "lagna_shuddhi"
@@ -1295,7 +1261,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-025",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.12",
        "factor": "lagna_shuddhi"
@@ -1303,7 +1269,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-026",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 22.12",
        "factor": "lagna_shuddhi"
@@ -1311,7 +1277,7 @@
       {
        "edge_id": "P4-EDGE-008",
        "code": "IN_SOURCE_EDGE_NOT_EXECUTABLE",
-       "detail": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023,GRIHA_PRAVESH_NEW-022"
+       "detail": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023"
       }
      ],
      "non_executable_edges": [
@@ -1340,7 +1306,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-009",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Strict >6 comparison sourced; month-length/calendar/gestational counting convention unresolved. Known comparison signal only, not a complete source record verdict.",
        "citation": "Raman Muhurtha first-edition1948, printed136/PDF129",
        "factor": "apavada"
@@ -1348,7 +1314,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-007-C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
        "factor": "lagna_shuddhi"
@@ -1356,7 +1322,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-007-C05",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
        "factor": "tara_bala"
@@ -1364,7 +1330,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-007-C06",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
        "factor": "chandra_bala"
@@ -1372,7 +1338,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-007-C07",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
        "factor": "lagna"
@@ -1387,7 +1353,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-048",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713",
        "factor": "ayana"
@@ -1395,7 +1361,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-049",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.713",
        "factor": "event_relative_day"
@@ -1403,7 +1369,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-050",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.714",
        "factor": "masa"
@@ -1411,7 +1377,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-051",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715",
        "factor": "nakshatra"
@@ -1419,7 +1385,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-052",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.715",
        "factor": "guru_shukra_asta"
@@ -1427,7 +1393,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-055",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.716",
        "factor": "time_of_day"
@@ -1435,7 +1401,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-056",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717",
        "factor": "time_of_day"
@@ -1443,7 +1409,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-057",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.717",
        "factor": "lagna"
@@ -1451,7 +1417,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-058",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.718",
        "factor": "lagna_shuddhi"
@@ -1459,7 +1425,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-059",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.719",
        "factor": "other_doshas"
@@ -1474,23 +1440,15 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-076",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)",
        "factor": "masa"
       },
       {
-       "record_id": "GRIHA_PRAVESH_NEW-077",
-       "execution_state": "PARTIAL",
-       "code": "DEFINITION_MEMBER_NOT_STATED",
-       "detail": "a resolved definition carries a NOT_STATED member or token (see predicate reasons)",
-       "citation": "Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)",
-       "factor": "lagna"
-      },
-      {
        "record_id": "GRIHA_PRAVESH_NEW-078",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Shighrabodha (with Hindi commentary) v.42, printed p.53 (inferred)",
        "factor": "paksha"
@@ -1543,7 +1501,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-095",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)",
        "factor": "nakshatra"
@@ -1551,7 +1509,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-096",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II v.18 (p.283, n297)",
        "factor": "lagna"
@@ -1559,7 +1517,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-103",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)",
        "factor": "other_doshas"
@@ -1567,7 +1525,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-104",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)",
        "factor": "chandra_bala"
@@ -1575,7 +1533,7 @@
       {
        "record_id": "GRIHA_PRAVESH_NEW-105",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vidyamadhaviya (Vidyamadhava) vol.II (p.288, n302)",
        "factor": "event_relative_day"
@@ -1613,7 +1571,7 @@
    "blocked_profiles": 11,
    "blocker_code_counts": {
     "UNDEFINED_EVALUATIVE_TERM": 4,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 32,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 32,
     "UNDEFINED_CLASS_IN_SOURCE": 2,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 1
    },
@@ -1655,7 +1613,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-059",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Jyotirnibandha (Shivaraja) p.177 v.13",
        "factor": "scope"
@@ -1663,7 +1621,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-060",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Jyotirnibandha (Shivaraja) p.177 v.14",
        "factor": "scope"
@@ -1671,7 +1629,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-061",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Jyotirnibandha (Shivaraja) p.177 v.15",
        "factor": "nakshatra"
@@ -1679,7 +1637,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-062",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Jyotirnibandha (Shivaraja) p.177 v.16",
        "factor": "nakshatra"
@@ -1687,7 +1645,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-068",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Jyotirnibandha (Shivaraja) p.176 v.1",
        "factor": "ayana"
@@ -1695,7 +1653,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-069",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Jyotirnibandha (Shivaraja) p.176 v.1",
        "factor": "event_relative_day"
@@ -1725,7 +1683,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-001",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.109",
        "factor": "nakshatra"
@@ -1733,7 +1691,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-031",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Muhurta Chintamani 13.1",
        "factor": "ayana"
@@ -1741,7 +1699,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-032",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,CROSS_REF_MARK",
        "citation": "Muhurta Chintamani 13.1",
        "factor": "masa"
@@ -1749,7 +1707,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-033",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,CROSS_REF_MARK",
        "citation": "Muhurta Chintamani 13.1",
        "factor": "lagna"
@@ -1757,7 +1715,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-034",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Muhurta Chintamani 13.1",
        "factor": "scope"
@@ -1817,7 +1775,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-075",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.3",
        "factor": "scope"
@@ -1825,7 +1783,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-076",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.2",
        "factor": "apavada"
@@ -1833,7 +1791,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-079",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7",
        "factor": "tithi"
@@ -1841,7 +1799,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-081",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.7",
        "factor": "nakshatra"
@@ -1849,7 +1807,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-082",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.10",
        "factor": "nakshatra"
@@ -1857,7 +1815,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-083",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 38.14–15",
        "factor": "tara_bala"
@@ -1865,7 +1823,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-088",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vasishtha Samhita (Vriddha-Vasishtha, jyotisha) 12.23–24",
        "factor": "event_relative_day"
@@ -1880,7 +1838,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-013",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,CROSS_REF_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32",
        "factor": "nakshatra"
@@ -1888,7 +1846,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-014",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: CROSS_REF_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32",
        "factor": "eclipses"
@@ -1896,7 +1854,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-015",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: CROSS_REF_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32",
        "factor": "other_doshas"
@@ -1904,7 +1862,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-025",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.11",
        "factor": "masa"
@@ -1912,7 +1870,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-026",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.12",
        "factor": "event_relative_day"
@@ -1920,7 +1878,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-027",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.13",
        "factor": "apavada"
@@ -1928,7 +1886,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-029",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.2–3",
        "factor": "event_relative_day"
@@ -1950,7 +1908,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-044",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.12",
        "factor": "lagna_shuddhi"
@@ -1958,7 +1916,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-045",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.12",
        "factor": "lagna"
@@ -1966,7 +1924,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-046",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.12",
        "factor": "chandra_bala"
@@ -1974,7 +1932,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-047",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.13",
        "factor": "nakshatra"
@@ -1982,7 +1940,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-048",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.13",
        "factor": "paksha"
@@ -1990,7 +1948,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-049",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,NOT_LISTED_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.13",
        "factor": "vara"
@@ -1998,7 +1956,7 @@
       {
        "record_id": "GRIHA_PRAVESH_AFTER_TRAVEL-050",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Yogayatra (Varahamihira) YY_16.13",
        "factor": "tithi"
@@ -2014,7 +1972,7 @@
    "blocker_code_counts": {
     "CROSS_REFERENCE_UNRESOLVED": 3,
     "UNDEFINED_CLASS_IN_SOURCE": 2,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 15,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 15,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 2,
     "IN_SOURCE_CROSS_REFERENCE": 3
    },
@@ -2049,7 +2007,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-043",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)",
        "factor": "scope"
@@ -2057,7 +2015,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-044",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)",
        "factor": "masa"
@@ -2065,7 +2023,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-045",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)",
        "factor": "masa"
@@ -2073,7 +2031,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-046",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 (on 13.2)",
        "factor": "ayana"
@@ -2081,7 +2039,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-067",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)",
        "factor": "masa"
@@ -2089,7 +2047,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-068",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)",
        "factor": "ayana"
@@ -2097,7 +2055,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-069",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 rows 8-9 (on 13.2)",
        "factor": "masa"
@@ -2105,7 +2063,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-070",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani with Pramitakshara commentary pdf 236 row 7 (root 13.2)",
        "factor": "guru_shukra_asta"
@@ -2210,7 +2168,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-013",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10",
        "factor": "masa"
@@ -2218,7 +2176,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-014",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: CROSS_REF_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.10",
        "factor": "apavada"
@@ -2226,7 +2184,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-015",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.16",
        "factor": "nakshatra"
@@ -2234,7 +2192,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-016",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.28",
        "factor": "guru_shukra_asta"
@@ -2242,7 +2200,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-017",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.31–32",
        "factor": "nakshatra"
@@ -2250,7 +2208,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-018",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32",
        "factor": "eclipses"
@@ -2258,7 +2216,7 @@
       {
        "record_id": "GRIHA_PRAVESH_OLD-019",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vishvakarma Prakasha (ch.10 Grihapravesha) 10.32",
        "factor": "other_doshas"
@@ -2279,7 +2237,7 @@
    "activity_id": "vivah",
    "blocked_profiles": 18,
    "blocker_code_counts": {
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 109,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 109,
     "RITU_MONTH_MAPPING_NOT_STATED": 3,
     "UNDEFINED_EVALUATIVE_TERM": 7,
     "UNDEFINED_CLASS_IN_SOURCE": 2,
@@ -2287,7 +2245,7 @@
     "SUBJECT_NOT_STATED": 1,
     "QUANTITY_NOT_STATED": 2,
     "TABLE_NOT_EXTRACTED": 4,
-    "PASS3_PARTIAL": 1,
+    "REV3_PARTIAL": 1,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 14,
     "MONTH_INTERVAL_NOT_STATED": 1,
     "TEXT_READING_UNCERTAIN": 1
@@ -2300,7 +2258,7 @@
       {
        "record_id": "VIVAH-153",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.4cd",
        "factor": "guru_shukra_asta"
@@ -2308,7 +2266,7 @@
       {
        "record_id": "VIVAH-154",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.5",
        "factor": "other_doshas"
@@ -2316,7 +2274,7 @@
       {
        "record_id": "VIVAH-155",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Agni Purana 121.6",
        "factor": "other_doshas"
@@ -2324,7 +2282,7 @@
       {
        "record_id": "VIVAH-157",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.7ab",
        "factor": "chaturmas"
@@ -2332,7 +2290,7 @@
       {
        "record_id": "VIVAH-160",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Agni Purana 121.7cd",
        "factor": "paksha"
@@ -2340,7 +2298,7 @@
       {
        "record_id": "VIVAH-161",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.7cd",
        "factor": "time_of_day"
@@ -2348,7 +2306,7 @@
       {
        "record_id": "VIVAH-163",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Agni Purana 121.8cd",
        "factor": "lagna"
@@ -2356,7 +2314,7 @@
       {
        "record_id": "VIVAH-164",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 121.9",
        "factor": "nakshatra"
@@ -2364,7 +2322,7 @@
       {
        "record_id": "VIVAH-165",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 154.13ab",
        "factor": "chaturmas"
@@ -2372,7 +2330,7 @@
       {
        "record_id": "VIVAH-166",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 154.13cd",
        "factor": "bhadra"
@@ -2380,7 +2338,7 @@
       {
        "record_id": "VIVAH-167",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 154.14ab",
        "factor": "guru_shukra_asta"
@@ -2388,7 +2346,7 @@
       {
        "record_id": "VIVAH-168",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 154.14cd",
        "factor": "yoga"
@@ -2396,7 +2354,7 @@
       {
        "record_id": "VIVAH-169",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Agni Purana 154.15",
        "factor": "nakshatra"
@@ -2404,7 +2362,7 @@
       {
        "record_id": "VIVAH-170",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 154.16ab",
        "factor": "lagna"
@@ -2412,7 +2370,7 @@
       {
        "record_id": "VIVAH-171",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Agni Purana 154.16cd–18ab",
        "factor": "lagna_shuddhi"
@@ -2420,7 +2378,7 @@
       {
        "record_id": "VIVAH-174",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 127.17–18",
        "factor": "lagna"
@@ -2428,7 +2386,7 @@
       {
        "record_id": "VIVAH-175",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Agni Purana 127.1–2",
        "factor": "yoga"
@@ -2572,7 +2530,7 @@
       {
        "record_id": "VIVAH-004",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.43–51,56–71,81–88,108–110",
        "factor": "other_doshas"
@@ -2588,7 +2546,7 @@
       {
        "record_id": "VIVAH-006",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.68,88–91",
        "factor": "apavada"
@@ -2596,7 +2554,7 @@
       {
        "record_id": "VIVAH-003-C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.67,86–88",
        "factor": "lagna_shuddhi"
@@ -2604,7 +2562,7 @@
       {
        "record_id": "VIVAH-003-C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.67,86–88",
        "factor": "lagna_shuddhi"
@@ -2612,7 +2570,7 @@
       {
        "record_id": "VIVAH-003-C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.67,86–88",
        "factor": "lagna_shuddhi"
@@ -2620,7 +2578,7 @@
       {
        "record_id": "VIVAH-001-P3C01",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Three Uttaras mapping and parent vedha qualification remain unresolved; star subset only.",
        "citation": "MC 6.55–58",
        "factor": "nakshatra"
@@ -2628,7 +2586,7 @@
       {
        "record_id": "VIVAH-001-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.55–58",
        "factor": "other_doshas"
@@ -2636,7 +2594,7 @@
       {
        "record_id": "VIVAH-008-P3C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.63,69",
        "factor": "regional"
@@ -2644,7 +2602,7 @@
       {
        "record_id": "VIVAH-008-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.63,69",
        "factor": "regional"
@@ -2652,7 +2610,7 @@
       {
        "record_id": "VIVAH-008-P3C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.63,69",
        "factor": "regional"
@@ -2660,7 +2618,7 @@
       {
        "record_id": "VIVAH-008-P3C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.63,69",
        "factor": "regional"
@@ -2668,7 +2626,7 @@
       {
        "record_id": "VIVAH-003-C04-P4C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.67,86–88",
        "factor": "lagna_shuddhi"
@@ -2676,7 +2634,7 @@
       {
        "record_id": "VIVAH-003-C04-P4C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 6.67,86–88",
        "factor": "lagna_shuddhi"
@@ -2684,7 +2642,7 @@
       {
        "record_id": "VIVAH-036",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 6.88",
        "factor": "apavada"
@@ -2692,7 +2650,7 @@
       {
        "record_id": "VIVAH-037",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 6.88",
        "factor": "apavada"
@@ -2700,7 +2658,7 @@
       {
        "record_id": "VIVAH-038",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Muhurta Chintamani 6.88",
        "factor": "apavada"
@@ -2708,7 +2666,7 @@
       {
        "record_id": "VIVAH-039",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 6.68",
        "factor": "apavada"
@@ -2716,7 +2674,7 @@
       {
        "record_id": "VIVAH-040",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 6.89",
        "factor": "apavada"
@@ -2724,7 +2682,7 @@
       {
        "record_id": "VIVAH-041",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 6.90–91",
        "factor": "apavada"
@@ -2786,7 +2744,7 @@
       {
        "record_id": "VIVAH-010-P3C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
        "factor": "masa"
@@ -2794,7 +2752,7 @@
       {
        "record_id": "VIVAH-010-P3C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
        "factor": "regional"
@@ -2802,7 +2760,7 @@
       {
        "record_id": "VIVAH-010-P3C05",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Raman, Muhurtha, 1948 first-edition witness, IX pp.100–102",
        "factor": "regional"
@@ -2810,7 +2768,7 @@
       {
        "record_id": "VIVAH-045",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurtha (B.V.Raman) IX printed101/PDF94",
        "factor": "masa"
@@ -2838,7 +2796,7 @@
       {
        "record_id": "VIVAH-113",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.415",
        "factor": "age"
@@ -2846,7 +2804,7 @@
       {
        "record_id": "VIVAH-114",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.416",
        "factor": "masa"
@@ -2854,7 +2812,7 @@
       {
        "record_id": "VIVAH-115",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.420",
        "factor": "chaturmas"
@@ -2862,7 +2820,7 @@
       {
        "record_id": "VIVAH-116",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: STATUS_W",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.417",
        "factor": "other_doshas"
@@ -2870,7 +2828,7 @@
       {
        "record_id": "VIVAH-117",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418",
        "factor": "guru_shukra_asta"
@@ -2878,7 +2836,7 @@
       {
        "record_id": "VIVAH-118",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.418",
        "factor": "other_doshas"
@@ -2886,7 +2844,7 @@
       {
        "record_id": "VIVAH-119",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.419",
        "factor": "guru_shukra_asta"
@@ -2894,7 +2852,7 @@
       {
        "record_id": "VIVAH-120",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.421",
        "factor": "other_doshas"
@@ -2902,7 +2860,7 @@
       {
        "record_id": "VIVAH-121",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.422",
        "factor": "masa"
@@ -2910,7 +2868,7 @@
       {
        "record_id": "VIVAH-122",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.423–424",
        "factor": "eclipses"
@@ -2918,7 +2876,7 @@
       {
        "record_id": "VIVAH-123",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425",
        "factor": "other_doshas"
@@ -2926,7 +2884,7 @@
       {
        "record_id": "VIVAH-125",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.425",
        "factor": "yoga"
@@ -2934,7 +2892,7 @@
       {
        "record_id": "VIVAH-126",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.426",
        "factor": "nakshatra"
@@ -2942,7 +2900,7 @@
       {
        "record_id": "VIVAH-127",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.200–201",
        "factor": "nakshatra"
@@ -2950,7 +2908,7 @@
       {
        "record_id": "VIVAH-128",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.427",
        "factor": "other_doshas"
@@ -2958,7 +2916,7 @@
       {
        "record_id": "VIVAH-129",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.429–432",
        "factor": "apavada"
@@ -2966,7 +2924,7 @@
       {
        "record_id": "VIVAH-130",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.440",
        "factor": "apavada"
@@ -2990,7 +2948,7 @@
       {
        "record_id": "VIVAH-133",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.443–444",
        "factor": "other_doshas"
@@ -2998,7 +2956,7 @@
       {
        "record_id": "VIVAH-134",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.445–446",
        "factor": "lagna_shuddhi"
@@ -3006,7 +2964,7 @@
       {
        "record_id": "VIVAH-135",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447–449",
        "factor": "ganda_moola"
@@ -3014,7 +2972,7 @@
       {
        "record_id": "VIVAH-136",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.450–451",
        "factor": "lagna_shuddhi"
@@ -3022,7 +2980,7 @@
       {
        "record_id": "VIVAH-137",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.452–453",
        "factor": "chandra_bala"
@@ -3030,7 +2988,7 @@
       {
        "record_id": "VIVAH-138",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.454–455",
        "factor": "chandra_bala"
@@ -3046,7 +3004,7 @@
       {
        "record_id": "VIVAH-140",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.472",
        "factor": "eclipses"
@@ -3054,7 +3012,7 @@
       {
        "record_id": "VIVAH-141",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.482",
        "factor": "apavada"
@@ -3062,7 +3020,7 @@
       {
        "record_id": "VIVAH-142",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.486–489",
        "factor": "regional"
@@ -3070,7 +3028,7 @@
       {
        "record_id": "VIVAH-143",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.490",
        "factor": "apavada"
@@ -3078,7 +3036,7 @@
       {
        "record_id": "VIVAH-144",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.510–511",
        "factor": "apavada"
@@ -3086,7 +3044,7 @@
       {
        "record_id": "VIVAH-145",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.512–513",
        "factor": "time_of_day"
@@ -3145,7 +3103,7 @@
       {
        "record_id": "VIVAH-027",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III, Vivaha-masa-nirnaya, Kaladarsha quotation",
        "factor": "masa"
@@ -3153,7 +3111,7 @@
       {
        "record_id": "VIVAH-028",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III, same section, Vatsya quotation",
        "factor": "masa"
@@ -3161,7 +3119,7 @@
       {
        "record_id": "VIVAH-031",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III, same section, Narada quotation",
        "factor": "masa"
@@ -3169,7 +3127,7 @@
       {
        "record_id": "VIVAH-046",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III Vivaha-masa-nirnaya, Grhyasutra/Jyotisha reconciliation",
        "factor": "apavada"
@@ -3177,7 +3135,7 @@
       {
        "record_id": "VIVAH-047",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III Vivaha-masa-nirnaya, sarvakalameke interpretation",
        "factor": "scope"
@@ -3185,7 +3143,7 @@
       {
        "record_id": "VIVAH-048",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Nirnayasindhu III Vivaha-masa-nirnaya concluding Sanskrit parenthesis",
        "factor": "masa"
@@ -3260,7 +3218,7 @@
       {
        "record_id": "VIVAH-049",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_16",
        "factor": "masa"
@@ -3268,7 +3226,7 @@
       {
        "record_id": "VIVAH-050",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_16",
        "factor": "masa"
@@ -3276,7 +3234,7 @@
       {
        "record_id": "VIVAH-051",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_17",
        "factor": "paksha"
@@ -3284,7 +3242,7 @@
       {
        "record_id": "VIVAH-052",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_17",
        "factor": "tithi"
@@ -3292,7 +3250,7 @@
       {
        "record_id": "VIVAH-053",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_17",
        "factor": "ayana"
@@ -3300,7 +3258,7 @@
       {
        "record_id": "VIVAH-054",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_18",
        "factor": "vara"
@@ -3308,7 +3266,7 @@
       {
        "record_id": "VIVAH-055",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_19",
        "factor": "nakshatra"
@@ -3316,7 +3274,7 @@
       {
        "record_id": "VIVAH-056",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_20",
        "factor": "nakshatra"
@@ -3324,7 +3282,7 @@
       {
        "record_id": "VIVAH-057",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_21",
        "factor": "tara_bala"
@@ -3332,7 +3290,7 @@
       {
        "record_id": "VIVAH-058",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_21",
        "factor": "chandra_bala"
@@ -3340,7 +3298,7 @@
       {
        "record_id": "VIVAH-059",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_22",
        "factor": "karana"
@@ -3348,7 +3306,7 @@
       {
        "record_id": "VIVAH-060",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_22",
        "factor": "other_doshas"
@@ -3356,7 +3314,7 @@
       {
        "record_id": "VIVAH-061",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_23",
        "factor": "apavada"
@@ -3364,7 +3322,7 @@
       {
        "record_id": "VIVAH-062",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_24",
        "factor": "other_doshas"
@@ -3372,7 +3330,7 @@
       {
        "record_id": "VIVAH-063",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_39",
        "factor": "lagna_shuddhi"
@@ -3380,7 +3338,7 @@
       {
        "record_id": "VIVAH-064",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_40",
        "factor": "apavada"
@@ -3388,7 +3346,7 @@
       {
        "record_id": "VIVAH-065",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_41",
        "factor": "apavada"
@@ -3396,7 +3354,7 @@
       {
        "record_id": "VIVAH-066",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_44",
        "factor": "lagna"
@@ -3404,7 +3362,7 @@
       {
        "record_id": "VIVAH-067",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_47",
        "factor": "chandra_bala"
@@ -3412,7 +3370,7 @@
       {
        "record_id": "VIVAH-068",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_72",
        "factor": "regional"
@@ -3420,7 +3378,7 @@
       {
        "record_id": "VIVAH-069",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_73",
        "factor": "regional"
@@ -3428,7 +3386,7 @@
       {
        "record_id": "VIVAH-070",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_74",
        "factor": "chaturmas"
@@ -3436,7 +3394,7 @@
       {
        "record_id": "VIVAH-072",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_75",
        "factor": "yoga"
@@ -3444,7 +3402,7 @@
       {
        "record_id": "VIVAH-073",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_76",
        "factor": "yoga"
@@ -3452,7 +3410,7 @@
       {
        "record_id": "VIVAH-074",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_78",
        "factor": "regional"
@@ -3460,7 +3418,7 @@
       {
        "record_id": "VIVAH-075",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_79",
        "factor": "nakshatra"
@@ -3468,7 +3426,7 @@
       {
        "record_id": "VIVAH-076",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_80",
        "factor": "lagna"
@@ -3476,7 +3434,7 @@
       {
        "record_id": "VIVAH-077",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_81",
        "factor": "karana"
@@ -3484,7 +3442,7 @@
       {
        "record_id": "VIVAH-078",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_82",
        "factor": "time_of_day"
@@ -3492,7 +3450,7 @@
       {
        "record_id": "VIVAH-079",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_83",
        "factor": "apavada"
@@ -3500,7 +3458,7 @@
       {
        "record_id": "VIVAH-080",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_84",
        "factor": "regional"
@@ -3508,7 +3466,7 @@
       {
        "record_id": "VIVAH-081",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Vivahapatala (Varahamihira) VP_87",
        "factor": "chandra_bala"
@@ -3516,7 +3474,7 @@
       {
        "record_id": "VIVAH-082",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_88",
        "factor": "apavada"
@@ -3524,7 +3482,7 @@
       {
        "record_id": "VIVAH-083",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_89",
        "factor": "apavada"
@@ -3532,7 +3490,7 @@
       {
        "record_id": "VIVAH-084",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Vivahapatala (Varahamihira) VP_8",
        "factor": "tithi"
@@ -3574,12 +3532,12 @@
     "CROSS_REFERENCE_UNRESOLVED": 1,
     "UNDEFINED_CLASS_IN_SOURCE": 3,
     "TEXT_READING_UNCERTAIN": 5,
-    "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE": 54,
+    "NOT_FORMALIZED_IN_REV4_ARCHITECTURE": 54,
     "UNDEFINED_EVALUATIVE_TERM": 5,
     "IN_SOURCE_EDGE_NOT_EXECUTABLE": 10,
     "CYCLE_NOT_STATED": 1,
     "SUBJECT_SCOPE_INTERP": 1,
-    "PASS3_PARTIAL": 4,
+    "REV3_PARTIAL": 4,
     "SCOPE_RELATION_NOT_STATED": 1,
     "PARTIAL_GRADE_UNSPLIT": 1,
     "DEFINITION_INCOMPLETE": 1
@@ -3623,7 +3581,7 @@
       {
        "record_id": "TRAVEL-029",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_3.1",
        "factor": "tithi"
@@ -3631,7 +3589,7 @@
       {
        "record_id": "TRAVEL-030",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_3.2",
        "factor": "paksha"
@@ -3639,7 +3597,7 @@
       {
        "record_id": "TRAVEL-031",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_3.3",
        "factor": "tithi"
@@ -3655,7 +3613,7 @@
       {
        "record_id": "TRAVEL-033",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_4.2",
        "factor": "apavada"
@@ -3671,7 +3629,7 @@
       {
        "record_id": "TRAVEL-035",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK,UNCERTAIN_MARK",
        "citation": "Brhadyatra (Varahamihira) BY_4.5",
        "factor": "nakshatra"
@@ -3679,7 +3637,7 @@
       {
        "record_id": "TRAVEL-036",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: UNCERTAIN_MARK",
        "citation": "Brhadyatra (Varahamihira) BY_4.6",
        "factor": "time_of_day"
@@ -3687,7 +3645,7 @@
       {
        "record_id": "TRAVEL-037",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_4.9",
        "factor": "time_of_day"
@@ -3695,7 +3653,7 @@
       {
        "record_id": "TRAVEL-038",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_4.30",
        "factor": "apavada"
@@ -3703,7 +3661,7 @@
       {
        "record_id": "TRAVEL-039",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_5.1–5.4",
        "factor": "vara"
@@ -3711,7 +3669,7 @@
       {
        "record_id": "TRAVEL-040",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_5.4",
        "factor": "apavada"
@@ -3719,7 +3677,7 @@
       {
        "record_id": "TRAVEL-041",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_6.1",
        "factor": "karana"
@@ -3727,7 +3685,7 @@
       {
        "record_id": "TRAVEL-042",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_6.7",
        "factor": "abhijit"
@@ -3735,7 +3693,7 @@
       {
        "record_id": "TRAVEL-043",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_7.1–7.3",
        "factor": "chandra_bala"
@@ -3743,7 +3701,7 @@
       {
        "record_id": "TRAVEL-044",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Brhadyatra (Varahamihira) BY_7.4",
        "factor": "chandra_bala"
@@ -3751,7 +3709,7 @@
       {
        "record_id": "TRAVEL-045",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_7.9",
        "factor": "apavada"
@@ -3759,7 +3717,7 @@
       {
        "record_id": "TRAVEL-046",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_8.3",
        "factor": "lagna"
@@ -3767,7 +3725,7 @@
       {
        "record_id": "TRAVEL-048",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_12.1",
        "factor": "yoga"
@@ -3775,7 +3733,7 @@
       {
        "record_id": "TRAVEL-049",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_12.2",
        "factor": "adhika_masa"
@@ -3783,7 +3741,7 @@
       {
        "record_id": "TRAVEL-050",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_12.2",
        "factor": "ayana"
@@ -3791,7 +3749,7 @@
       {
        "record_id": "TRAVEL-051",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: CROSS_REF_MARK",
        "citation": "Brhadyatra (Varahamihira) BY_12.2",
        "factor": "ritu"
@@ -3799,7 +3757,7 @@
       {
        "record_id": "TRAVEL-052",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_29.3–29.4",
        "factor": "event_relative_day"
@@ -3807,7 +3765,7 @@
       {
        "record_id": "TRAVEL-054",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Brhadyatra (Varahamihira) BY_33.2",
        "factor": "other_doshas"
@@ -3815,7 +3773,7 @@
       {
        "record_id": "TRAVEL-055",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Brhadyatra (Varahamihira) BY_2.1–2.3",
        "factor": "scope"
@@ -3878,7 +3836,7 @@
       {
        "record_id": "TRAVEL-006-C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3886,7 +3844,7 @@
       {
        "record_id": "TRAVEL-006-C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3894,7 +3852,7 @@
       {
        "record_id": "TRAVEL-006-C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3902,7 +3860,7 @@
       {
        "record_id": "TRAVEL-006-C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3910,7 +3868,7 @@
       {
        "record_id": "TRAVEL-006-C05",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3918,7 +3876,7 @@
       {
        "record_id": "TRAVEL-006-C06",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.56",
        "factor": "lagna_shuddhi"
@@ -3926,7 +3884,7 @@
       {
        "record_id": "TRAVEL-004-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.37–38",
        "factor": "apavada"
@@ -3934,7 +3892,7 @@
       {
        "record_id": "TRAVEL-005-P3C01",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
        "citation": "MC 11.54",
        "factor": "time_of_day"
@@ -3942,7 +3900,7 @@
       {
        "record_id": "TRAVEL-005-P3C02",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
        "citation": "MC 11.54",
        "factor": "time_of_day"
@@ -3950,7 +3908,7 @@
       {
        "record_id": "TRAVEL-005-P3C03",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
        "citation": "MC 11.54",
        "factor": "time_of_day"
@@ -3958,7 +3916,7 @@
       {
        "record_id": "TRAVEL-005-P3C04",
        "execution_state": "PARTIAL",
-       "code": "PASS3_PARTIAL",
+       "code": "REV3_PARTIAL",
        "detail": "Source-period exclusion only; period endpoints/anchor absent. This does not cancel weekday/star shula.",
        "citation": "MC 11.54",
        "factor": "abhijit"
@@ -3966,7 +3924,7 @@
       {
        "record_id": "TRAVEL-007-P3C01",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.93–95",
        "factor": "regional"
@@ -3974,7 +3932,7 @@
       {
        "record_id": "TRAVEL-007-P3C02",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.93–95",
        "factor": "regional"
@@ -3982,7 +3940,7 @@
       {
        "record_id": "TRAVEL-007-P3C03",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.93–95",
        "factor": "regional"
@@ -3990,7 +3948,7 @@
       {
        "record_id": "TRAVEL-007-P3C04",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "MC 11.93–95",
        "factor": "regional"
@@ -3998,7 +3956,7 @@
       {
        "record_id": "TRAVEL-018",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Chintamani 11.37",
        "factor": "apavada"
@@ -4021,7 +3979,7 @@
       {
        "record_id": "TRAVEL-026",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: NOT_LISTED_MARK",
        "citation": "Muhurta Ganapati 20.196–198",
        "factor": "scope"
@@ -4029,7 +3987,7 @@
       {
        "record_id": "TRAVEL-027",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Muhurta Ganapati 20.201",
        "factor": "apavada"
@@ -4051,7 +4009,7 @@
       {
        "record_id": "TRAVEL-058",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.622",
        "factor": "tithi"
@@ -4059,7 +4017,7 @@
       {
        "record_id": "TRAVEL-059",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623",
        "factor": "nakshatra"
@@ -4067,7 +4025,7 @@
       {
        "record_id": "TRAVEL-060",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.623",
        "factor": "tara_bala"
@@ -4083,7 +4041,7 @@
       {
        "record_id": "TRAVEL-063",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.628–632",
        "factor": "other_doshas"
@@ -4091,7 +4049,7 @@
       {
        "record_id": "TRAVEL-064",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.634",
        "factor": "ayana"
@@ -4099,7 +4057,7 @@
       {
        "record_id": "TRAVEL-065",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.635",
        "factor": "guru_shukra_asta"
@@ -4107,7 +4065,7 @@
       {
        "record_id": "TRAVEL-066",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.636–637",
        "factor": "apavada"
@@ -4115,7 +4073,7 @@
       {
        "record_id": "TRAVEL-067",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.641,646",
        "factor": "lagna"
@@ -4123,7 +4081,7 @@
       {
        "record_id": "TRAVEL-068",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.642",
        "factor": "panchaka"
@@ -4131,7 +4089,7 @@
       {
        "record_id": "TRAVEL-069",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.650–651",
        "factor": "abhijit"
@@ -4139,7 +4097,7 @@
       {
        "record_id": "TRAVEL-070",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675–676",
        "factor": "apavada"
@@ -4147,7 +4105,7 @@
       {
        "record_id": "TRAVEL-071",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: INTERP_MARK",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.675",
        "factor": "masa"
@@ -4155,7 +4113,7 @@
       {
        "record_id": "TRAVEL-072",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.676–677",
        "factor": "apavada"
@@ -4163,7 +4121,7 @@
       {
        "record_id": "TRAVEL-076",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.697–698",
        "factor": "other_doshas"
@@ -4171,7 +4129,7 @@
       {
        "record_id": "TRAVEL-077",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.710",
        "factor": "apavada"
@@ -4179,7 +4137,7 @@
       {
        "record_id": "TRAVEL-078",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.447",
        "factor": "ganda_moola"
@@ -4187,7 +4145,7 @@
       {
        "record_id": "TRAVEL-079",
        "execution_state": "NOT_FORMALIZED",
-       "code": "NOT_FORMALIZED_IN_PASS4_ARCHITECTURE",
+       "code": "NOT_FORMALIZED_IN_REV4_ARCHITECTURE",
        "detail": "markers: none",
        "citation": "Narada Purana (Purvabhaga 1.56, jyotisha) 1.56.229",
        "factor": "time_of_day"

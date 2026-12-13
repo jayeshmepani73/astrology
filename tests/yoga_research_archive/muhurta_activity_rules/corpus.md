@@ -1,8 +1,8 @@
-# Muhurta activity corpus — pass7
+# Muhurta activity corpus — rev7
 
 2026-11-12 09:57 IST
 
-Targeted research, not a complete classifier. All 1797 pass6 IDs retained unchanged; 89 new records; architecture untouched; no commits.
+Targeted research, not a complete classifier. All 1797 rev6 IDs retained unchanged; 89 new records; architecture untouched; no commits.
 
 ## Current counts
 
@@ -11,15 +11,15 @@ Targeted research, not a complete classifier. All 1797 pass6 IDs retained unchan
 {
   "activities": 59,
   "activity_records": 1886,
-  "pass6_baseline_records": 1797,
+  "rev6_baseline_records": 1797,
   "existing_ids_retained": 1797,
-  "new_evidence_records_pass7": 89,
+  "new_evidence_records_rev7": 89,
   "new_status_counts": {
     "T": 86,
     "P": 3
   },
   "changed_existing_records": 33,
-  "precedence_edges_pass7": 3,
+  "precedence_edges_rev7": 3,
   "source_activity_cells": 245,
   "scan_supported_source_activity_cells": 92,
   "full_activity_certificates": 0
@@ -27,7 +27,7 @@ Targeted research, not a complete classifier. All 1797 pass6 IDs retained unchan
 
 ```
 
-## Pass7 blocker deltas (research items)
+## Rev7 blocker deltas (research items)
 
 |Activity|not found p6→p7|partial p6→p7|nf→partial (general-only)|
 |---|---|---|---|
@@ -40,13 +40,13 @@ Targeted research, not a complete classifier. All 1797 pass6 IDs retained unchan
 |vivah|15→15|60→60|1 (0)|
 |travel|21→18|52→55|3 (0)|
 
-## Pass7 sources
+## Rev7 sources
 
-Muhurta Martanda (IA 202112 page images; root + Martandavallabha; 1904 Khemraj and Gangavishnu scans as OCR concordance), Pramitakshara on MC 13.2 rows 7-9, Vidyamadhaviya with Muhurtadipika (DLI vols II-III, first obtained), Hemadri Caturvargacintamani Kalanirnaya simanta section (DLI 405504), Sankhayana GS 1.6 (chased from Kane). Kane HDH II.1, Sen dictionary, SBE 29/30 used as locators only. See text_checklist_pass7.md.
+Muhurta Martanda (IA 202112 page images; root + Martandavallabha; 1904 Khemraj and Gangavishnu scans as OCR concordance), Pramitakshara on MC 13.2 rows 7-9, Vidyamadhaviya with Muhurtadipika (DLI vols II-III, first obtained), Hemadri Caturvargacintamani Kalanirnaya simanta section (DLI 405504), Sankhayana GS 1.6 (chased from Kane). Kane HDH II.1, Sen dictionary, SBE 29/30 used as locators only. See text_checklist_rev7.md.
 
-## Pass7 deliverables
+## Rev7 deliverables
 
-[blocker_resolution_pass7.md](blocker_resolution_pass7.md), [precedence_pass7.json](precedence_pass7.json), [conflicts_pass7.md](conflicts_pass7.md), [application_scope_pass7.json](application_scope_pass7.json), [text_checklist_pass7.md](text_checklist_pass7.md), [PASS7_REPORT.md](PASS7_REPORT.md).
+[blocker_resolution_rev7.md](blocker_resolution_rev7.md), [precedence_rev7.json](precedence_rev7.json), [conflicts_rev7.md](conflicts_rev7.md), [application_scope_rev7.json](application_scope_rev7.json), [text_checklist_rev7.md](text_checklist_rev7.md), [REV7_REPORT.md](REV7_REPORT.md).
 
 ## Master activity × factor matrix
 
@@ -114,13 +114,13 @@ Evidence presence only: A=typed/scan; O=secondary/unverified; U=unindexed, not p
 |boat_building|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 |coin_minting|A|U|A|A|U|U|U|U|U|A|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-## Earlier passes (pass6 corpus overview retained below verbatim)
+## Earlier passes (rev6 corpus overview retained below verbatim)
 
-# Muhurta activity corpus — pass6
+# Muhurta activity corpus — rev6
 
 2026-11-12 08:22 IST
 
-Targeted research, not a complete classifier. All 1603 pass5 IDs retained unchanged; 194 new records; architecture untouched; no commits.
+Targeted research, not a complete classifier. All 1603 rev5 IDs retained unchanged; 194 new records; architecture untouched; no commits.
 
 ## Current counts
 
@@ -129,16 +129,16 @@ Targeted research, not a complete classifier. All 1603 pass5 IDs retained unchan
 {
   "activities": 59,
   "activity_records": 1797,
-  "pass5_baseline_records": 1603,
+  "rev5_baseline_records": 1603,
   "existing_ids_retained": 1603,
-  "new_evidence_records_pass6": 194,
+  "new_evidence_records_rev6": 194,
   "new_status_counts": {
     "P": 110,
     "W": 1,
     "T": 83
   },
   "changed_existing_records": 0,
-  "precedence_edges_pass6": 6,
+  "precedence_edges_rev6": 6,
   "source_activity_cells": 229,
   "scan_supported_source_activity_cells": 77,
   "full_activity_certificates": 0
@@ -146,7 +146,7 @@ Targeted research, not a complete classifier. All 1603 pass5 IDs retained unchan
 
 ```
 
-## Pass6 blocker deltas (research items)
+## Rev6 blocker deltas (research items)
 
 |Activity|not found p5→p6|partial p5→p6|nf→partial (general-only)|
 |---|---|---|---|
@@ -159,13 +159,13 @@ Targeted research, not a complete classifier. All 1603 pass5 IDs retained unchan
 |vivah|15→15|60→60|0 (0)|
 |travel|21→21|52→52|0 (0)|
 
-## Pass6 sources
+## Rev6 sources
 
-Vishvakarma Prakasha ch.10, Muhurta Chintamani ch.13 (Wikisource) + Pramitakshara on 13.2 (scan), Yogayatra, Brhatsamhita, Tikanikayatra, AV Parisista, Kauthuma GS, Yajnavalkya, Visnu Smrti, Manu, Gautama, Kausika-paddhati, Brahma/Visnu/Markandeya Puranas, Grhya simanta/return passages, and page-image-checked Samskara Ganapati, Samskara Kaustubha, Jyotirnibandha, Viramitrodaya Samskara Prakasha, Vriddha-Vasishtha Samhita. See source_editions_pass6.md and text_checklist_pass6.md.
+Vishvakarma Prakasha ch.10, Muhurta Chintamani ch.13 (Wikisource) + Pramitakshara on 13.2 (scan), Yogayatra, Brhatsamhita, Tikanikayatra, AV Parisista, Kauthuma GS, Yajnavalkya, Visnu Smrti, Manu, Gautama, Kausika-paddhati, Brahma/Visnu/Markandeya Puranas, Grhya simanta/return passages, and page-image-checked Samskara Ganapati, Samskara Kaustubha, Jyotirnibandha, Viramitrodaya Samskara Prakasha, Vriddha-Vasishtha Samhita. See source_editions_rev6.md and text_checklist_rev6.md.
 
-## Pass6 deliverables
+## Rev6 deliverables
 
-[blocker_resolution_pass6.md](blocker_resolution_pass6.md), [precedence_pass6.json](precedence_pass6.json), [conflicts_pass6.md](conflicts_pass6.md), [application_scope_pass6.json](application_scope_pass6.json), [text_checklist_pass6.md](text_checklist_pass6.md), [PASS6_REPORT.md](PASS6_REPORT.md).
+[blocker_resolution_rev6.md](blocker_resolution_rev6.md), [precedence_rev6.json](precedence_rev6.json), [conflicts_rev6.md](conflicts_rev6.md), [application_scope_rev6.json](application_scope_rev6.json), [text_checklist_rev6.md](text_checklist_rev6.md), [REV6_REPORT.md](REV6_REPORT.md).
 
 ## Master activity × factor matrix
 
@@ -233,13 +233,13 @@ Evidence presence only: A=typed/scan; O=secondary/unverified; U=unindexed, not p
 |boat_building|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 |coin_minting|A|U|A|A|U|U|U|U|U|A|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-## Earlier passes (pass5 corpus overview retained below verbatim)
+## Earlier passes (rev5 corpus overview retained below verbatim)
 
-# Muhurta activity corpus — pass5
+# Muhurta activity corpus — rev5
 
 2026-11-12 07:50 IST
 
-Targeted research, not a complete classifier. All 1228 pass4 IDs retained unchanged; 375 new records; architecture untouched; no commits.
+Targeted research, not a complete classifier. All 1228 rev4 IDs retained unchanged; 375 new records; architecture untouched; no commits.
 
 ## Current counts
 
@@ -248,16 +248,16 @@ Targeted research, not a complete classifier. All 1228 pass4 IDs retained unchan
 {
   "activities": 59,
   "activity_records": 1603,
-  "pass4_baseline_records": 1228,
+  "rev4_baseline_records": 1228,
   "existing_ids_retained": 1228,
-  "new_evidence_records_pass5": 375,
+  "new_evidence_records_rev5": 375,
   "new_status_counts": {
     "P": 322,
     "W": 2,
     "T": 51
   },
   "changed_existing_records": 0,
-  "precedence_edges_pass5": 17,
+  "precedence_edges_rev5": 17,
   "source_activity_cells": 190,
   "scan_supported_source_activity_cells": 65,
   "full_activity_certificates": 0
@@ -265,7 +265,7 @@ Targeted research, not a complete classifier. All 1228 pass4 IDs retained unchan
 
 ```
 
-## Pass5 blocker deltas (research items)
+## Rev5 blocker deltas (research items)
 
 |Activity|not found p4→p5|partial p4→p5|nf→partial (general-only)|
 |---|---|---|---|
@@ -278,13 +278,13 @@ Targeted research, not a complete classifier. All 1228 pass4 IDs retained unchan
 |vivah|30→15|45→60|15 (1)|
 |travel|39→21|34→52|18 (0)|
 
-## Pass5 sources
+## Rev5 sources
 
-Grhya Sutras (GRETIL/TITUS, 17 witnesses), Vivahapatala, Brhadyatra, Narada Purana 1.56, Agni Purana, Garuda Purana, RV/AV/Ramayana/MBh/Kumarasambhava (narrative only), and page-image-checked Samskara Ganapati, Samskara Ratnamala, Muhurta Prakasha, Shighrabodha. See source_editions_pass5.md and text_checklist_pass5.md.
+Grhya Sutras (GRETIL/TITUS, 17 witnesses), Vivahapatala, Brhadyatra, Narada Purana 1.56, Agni Purana, Garuda Purana, RV/AV/Ramayana/MBh/Kumarasambhava (narrative only), and page-image-checked Samskara Ganapati, Samskara Ratnamala, Muhurta Prakasha, Shighrabodha. See source_editions_rev5.md and text_checklist_rev5.md.
 
-## Pass5 deliverables
+## Rev5 deliverables
 
-[blocker_resolution_pass5.md](blocker_resolution_pass5.md), [precedence_pass5.json](precedence_pass5.json), [conflicts_pass5.md](conflicts_pass5.md), [application_scope_pass5.json](application_scope_pass5.json), [text_checklist_pass5.md](text_checklist_pass5.md), [PASS5_REPORT.md](PASS5_REPORT.md).
+[blocker_resolution_rev5.md](blocker_resolution_rev5.md), [precedence_rev5.json](precedence_rev5.json), [conflicts_rev5.md](conflicts_rev5.md), [application_scope_rev5.json](application_scope_rev5.json), [text_checklist_rev5.md](text_checklist_rev5.md), [REV5_REPORT.md](REV5_REPORT.md).
 
 ## Master activity × factor matrix
 
@@ -352,13 +352,13 @@ Evidence presence only: A=typed/scan; O=secondary/unverified; U=unindexed, not p
 |boat_building|U|U|A|A|U|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 |coin_minting|A|U|A|A|U|U|U|U|U|A|U|U|U|A|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|U|
 
-## Earlier passes (pass4 corpus overview retained below verbatim)
+## Earlier passes (rev4 corpus overview retained below verbatim)
 
-# Muhurta activity corpus — pass4
+# Muhurta activity corpus — rev4
 
 2026-11-07 09:44 IST
 
-Targeted research, not a complete classifier. All1173 pass3 IDs retained; architecture untouched. Primary scope/exception/precedence findings are separate from implementation.
+Targeted research, not a complete classifier. All1173 rev3 IDs retained; architecture untouched. Primary scope/exception/precedence findings are separate from implementation.
 
 ## Current counts
 
@@ -367,13 +367,13 @@ Targeted research, not a complete classifier. All1173 pass3 IDs retained; archit
 {
   "activities": 59,
   "activity_records": 1228,
-  "pass3_baseline_records": 1173,
+  "rev3_baseline_records": 1173,
   "existing_ids_retained": 1173,
   "new_evidence_records": 45,
   "new_split_children": 10,
   "new_records": 55,
   "changed_existing_records": 223,
-  "record_change_events_pass4": 278,
+  "record_change_events_rev4": 278,
   "source_bundle_parents_total": 126,
   "precedence_exception_edges": 25,
   "source_activity_cells": 87,
@@ -487,13 +487,13 @@ Counts below cover599 research items.11 implementation items are separately part
 
 ## Applicability / apavada / precedence deliverables
 
-[application_scope_pass4.json](application_scope_pass4.json); [precedence_pass4.json](precedence_pass4.json); [blocker_resolution_pass4.md](blocker_resolution_pass4.md) and JSON/TSV. No source silence is treated as approval. Numeric windows and operational tradition binding remain unknown unless separately cited.
+[application_scope_rev4.json](application_scope_rev4.json); [precedence_rev4.json](precedence_rev4.json); [blocker_resolution_rev4.md](blocker_resolution_rev4.md) and JSON/TSV. No source silence is treated as approval. Numeric windows and operational tradition binding remain unknown unless separately cited.
 
 ## General/shared rules — retained prior text
 
-The following earlier shared-rule/proposed architecture sections are historical evidence/context, not an endorsement of resolving conflicts. New pass3 witness distinctions and gaps govern current completeness statements.
+The following earlier shared-rule/proposed architecture sections are historical evidence/context, not an endorsement of resolving conflicts. New rev3 witness distinctions and gaps govern current completeness statements.
 
-## 2. Proposed lossless rule architecture (Interp.; design, not historical quotation)
+## 2. Proposed lossless the rule specificationure (Interp.; design, not historical quotation)
 
 Store evidence before decisions. Separate (1) source witness/edition, (2) exact passage, (3) attributed authority, (4) proposed reading, (5) activity/stage/person/region applicability, (6) astronomical inputs, (7) logical predicate, (8) effect: require/prefer/forbid/neutral, (9) exception and precise target, (10) conflicts. Keep versioned assertions rather than one blended allowlist.
 
@@ -722,7 +722,7 @@ Evidence presence only: A=typed/scan; O=secondary; U=unindexed, not permission.
 
 ## Earlier conflicts and editions — preserved verbatim
 
-Historical C01–C19 and S01–S13 are retained below without resolution. Confidence/completeness statements are supplemented by the current pass3 register; earlier statements that Ganapati/Narada were not extracted are historical only.
+Historical C01–C19 and S01–S13 are retained below without resolution. Confidence/completeness statements are supplemented by the current rev3 register; earlier statements that Ganapati/Narada were not extracted are historical only.
 
 ## 6. Conflicts and variants register — do not resolve
 
@@ -891,11 +891,11 @@ Archive.org, Wikisource, TransLiteral, Drik and existing GRETIL research supplie
 
 ## Current source/edition list
 
-See source_editions_pass4.md/.json. Typed print claims remain unverified where stated; source_class and exact chapter/verse retained for every record.
+See source_editions_rev4.md/.json. Typed print claims remain unverified where stated; source_class and exact chapter/verse retained for every record.
 
 ## Conflicts
 
-Earlier C01–C19, conflicts_pass2 and conflicts_pass3 are unchanged/unresolved. Additional differences in conflicts_pass4.md/.json remain unresolved. A commentator’s source-local hierarchy is not cross-source reconciliation.
+Earlier C01–C19, conflicts_rev2 and conflicts_rev3 are unchanged/unresolved. Additional differences in conflicts_rev4.md/.json remain unresolved. A commentator’s source-local hierarchy is not cross-source reconciliation.
 
 ## Gaps
 
@@ -903,7 +903,7 @@ No full activity certificates. Most of354 source/activity cells remain without a
 
 ## Rebuild / migration
 
-Use python3 finalize_pass4.py. Do not rerun older builders. changes.json → pass4.record_changes is the exact delta. Three newly split parents are non-executable; nested source-bundle links now occur. architecture/ was read only, no commits, no prohibited astrological code. Source quotations do not become MIT-licensed code.
+Use python3 finalize_rev4.py. Do not rerun older builders. changes.json → rev4.record_changes is the exact delta. Three newly split parents are non-executable; nested source-bundle links now occur. architecture/ was read only, no commits, no prohibited astrological code. Source quotations do not become MIT-licensed code.
 
 
 

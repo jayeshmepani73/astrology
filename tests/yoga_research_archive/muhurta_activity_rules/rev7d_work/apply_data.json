@@ -1,0 +1,549 @@
+{
+ "STAMP": "2026-11-12 11:28 IST",
+ "changed": [
+  "ANNAPRASHANA-017",
+  "CRADLING-001",
+  "CRADLING-001-P3C01",
+  "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+  "GRIHA_PRAVESH_NEW-002-P3C01",
+  "GRIHA_PRAVESH_NEW-002-P3C02",
+  "JATAKARMA-004-P3C01",
+  "JATAKARMA-004-P3C02",
+  "JATAKARMA-004-P3C03",
+  "SAGAI_VAGDANA-048",
+  "SIMANTONNAYANA-012",
+  "SIMANTONNAYANA-022",
+  "SURGERY_MEDICAL-001",
+  "SURGERY_MEDICAL-001-P3C05",
+  "SURGERY_MEDICAL-005",
+  "TRAVEL-011",
+  "VIVAH-022",
+  "VIVAH-187",
+  "VIVAH-188"
+ ],
+ "log": [
+  [
+   "VIVAH-022",
+   "quote",
+   "निन्द्यं",
+   "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+  ],
+  [
+   "VIVAH-022",
+   "interpretation",
+   "Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.",
+   "VVS 27.5: the birth star (\"जन्मधिष्ण्यम्\") is auspicious for chaula, annaprashana, vratabandha and coronation, \"शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु\" — but always inauspicious (अनिष्टं) in marriage, simanta, travel and similar auspicious acts; preserve named scope."
+  ],
+  [
+   "SIMANTONNAYANA-022",
+   "quote",
+   "निन्द्यं",
+   "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+  ],
+  [
+   "SIMANTONNAYANA-022",
+   "interpretation",
+   "Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.",
+   "VVS 27.5: the birth star (\"जन्मधिष्ण्यम्\") is auspicious for chaula, annaprashana, vratabandha and coronation, \"शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु\" — but always inauspicious (अनिष्टं) in marriage, simanta, travel and similar auspicious acts; preserve named scope."
+  ],
+  [
+   "TRAVEL-011",
+   "quote",
+   "निन्द्यं",
+   "शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु।।५।।"
+  ],
+  [
+   "TRAVEL-011",
+   "interpretation",
+   "Same verse disapproves birth star for marriage/simanta/travel and similar auspicious acts; preserve named scope.",
+   "VVS 27.5: the birth star (\"जन्मधिष्ण्यम्\") is auspicious for chaula, annaprashana, vratabandha and coronation, \"शुभं त्वनिष्टं सततं विवाहसीमन्तयात्रादिषु मंगलेषु\" — but always inauspicious (अनिष्टं) in marriage, simanta, travel and similar auspicious acts; preserve named scope."
+  ],
+  [
+   "SIMANTONNAYANA-012",
+   "interpretation",
+   "Piyushadhara quotes Brhaspati: Guru/Shukra combustion not a defect in month-prescribed rites; applied here in simanta commentary.",
+   "Piyushadhara on MC 5.8: for the simanta muhurta \"शुक्रास्तादिदोषविचारो नास्ति, नियतमासविहितत्वात्\", quoting Guru that combustion of Guru/Shukra is no fault in month-prescribed rites. LIMIT (same commentary): where simanta has a choice of three times (4th/6th/8th month), a time free of Venus-combustion etc. is to be taken where possible (\"तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात्\"); there is no fault only when family custom fixes a single time (\"कुलाचारवशात् … नियत एव कालो … तदा न दोषः\")."
+  ],
+  [
+   "SIMANTONNAYANA-012",
+   "rev7d_limit_quotes",
+   null,
+   [
+    "यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात् ।",
+    "स क्वचित्तु कुलाचारवशात्सीमन्तादौ नियत एव कालो विवक्षितो भवेत्तदा न दोषः ।"
+   ]
+  ],
+  [
+   "SIMANTONNAYANA-012",
+   "rev7d_limit_quote_kind",
+   null,
+   "TRANSCRIBED"
+  ],
+  [
+   "SIMANTONNAYANA-012",
+   "rev7d_limit_quote_local_copy",
+   null,
+   "sources/rev7c/transcriptions_rev7c.txt"
+  ],
+  [
+   "ANNAPRASHANA-017",
+   "interpretation",
+   "Even month from sixth OR after a year, for boys; keep timing alternatives rather than automatic intersection with all named-month lists.",
+   "Boys: even months from the sixth (\"षष्ठमासात्\"), \"संवत्सरे वा\" — or in the year; Raina's Hindi gloss on the same page: even months after six months, up to a year (\"वर्ष पर्यन्त\"). The text does not say \"after\" a year. Keep timing alternatives rather than automatic intersection with all named-month lists."
+  ],
+  [
+   "ANNAPRASHANA-017",
+   "rev7d_gloss_quote",
+   null,
+   "छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का"
+  ],
+  [
+   "ANNAPRASHANA-017",
+   "rev7d_gloss_quote_kind",
+   null,
+   "TRANSCRIBED"
+  ],
+  [
+   "CRADLING-001-P3C01",
+   "interpretation",
+   "Cradle day alternatives 12/16/6/10 in this witness; retain against Ganapati’s differing 18/12/16/10/32.",
+   "MC 5.15 \"दन्तार्कभूपधृतिदिङ्मितवासरे\": cradle-mounting (दोलाधिरूढि) on day 32 (दन्त), 12 (अर्क), 16 (भूप), 18 (धृति) or 10 (दिक्) — day alternatives. Same set as Muhurta Ganapati 14.52 (CRADLING-002: 18/12/16/10/32); the earlier claim that the two differ is withdrawn."
+  ],
+  [
+   "CRADLING-001-P3C01",
+   "factor",
+   "masa",
+   "event_relative_day"
+  ],
+  [
+   "CRADLING-001",
+   "interpretation",
+   "Cradle raising on12/16/6/10 days, auspicious day,mridu/laghu/dhruva. Solar-star cradle chakra separate.",
+   "Cradle raising on day 32/12/16/18/10 (\"दन्तार्कभूपधृतिदिङ्मितवासरे\"), auspicious day, mridu/laghu/dhruva. Solar-star cradle chakra separate."
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "interpretation",
+   "Same-day royal departure/entry: do not consider vara/star-shula,pratishukra,yogini; consider entry time rather than departure. Scope royal same-day case, not every journey.",
+   "MC 11.80–82: when a king's departure from one city and entry into another fall on the same day (\"महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ\"), vara/star-shula, pratishukra and yogini are not considered; the entry time is examined, not the departure (\"विचार्यः सुधिया प्रवेशकालो न यात्रिकस्तत्र\"). City entry (पुरप्रवेश) by a king, not house entry; royal same-day case, not every journey."
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "scope_note",
+   null,
+   "city entry by a king on the day of departure (MC 11.80–81), not entry into a house"
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "source_activity_pair_support",
+   "related_rite_context_not_activity_named",
+   "direct_activity"
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "source_activity_pair_support_basis",
+   "MC 11.80–81 (travel chapter) concern a king's same-day departure from and entry into a CITY (\"महीपतेरेकदिने पुरात् पुरे यदा भवेतां गमनप्रवेशकौ\"); entry into a house after travel is not named",
+   "MC 11.80 names the journey and city entry: \"पुरात् पुरे … गमनप्रवेशकौ\""
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "source_activity_pair_support_revision",
+   "rev7c",
+   "rev7d"
+  ],
+  [
+   "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+   "activity",
+   "griha_pravesh_after_travel",
+   "travel"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C01",
+   "source_activity_pair_support",
+   "general_entry_rule_entry_type_not_specified",
+   "direct_activity"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C01",
+   "source_activity_pair_support_basis",
+   "quote names entry (\"वेशनं\") but not the entry type (new/old/after travel)",
+   "MC 13.1 names the new house: \"नृपतेर्नवे गृहे\" (the same verse also names a king's return from a journey, \"यात्रानिवृत्तौ\")"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C01",
+   "source_activity_pair_support_revision",
+   "rev7b",
+   "rev7d"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C02",
+   "source_activity_pair_support",
+   "general_entry_rule_entry_type_not_specified",
+   "direct_activity"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C02",
+   "source_activity_pair_support_basis",
+   "quote names entry (\"वेशनं\") but not the entry type (new/old/after travel)",
+   "MC 13.1 names the new house: \"नृपतेर्नवे गृहे\" (the same verse also names a king's return from a journey, \"यात्रानिवृत्तौ\")"
+  ],
+  [
+   "GRIHA_PRAVESH_NEW-002-P3C02",
+   "source_activity_pair_support_revision",
+   "rev7b",
+   "rev7d"
+  ],
+  [
+   "SURGERY_MEDICAL-005",
+   "interpretation",
+   "Historical Raman surgery: rikta4/9/14.",
+   "Historical Raman surgery (p.167): surgery is to be commenced on the 4th, 9th or 14th lunar day (\"coinciding with the 4th, 9th or 14th lunar day\", with Aridra/Jyeshta/Aslesha/Moola, Tue/Sat, Mars powerful, 8th house unoccupied). These rikta tithis are PRESCRIBED, not avoided."
+  ],
+  [
+   "SURGERY_MEDICAL-005",
+   "rev7d_polarity",
+   null,
+   "prescribed_not_avoided"
+  ],
+  [
+   "SURGERY_MEDICAL-001-P3C05",
+   "interpretation",
+   "Rikta 4/9/14.",
+   "KP p.162: operations with surgical instruments should commence on Chathurthi, Navami or Chathurdhasi (4th/9th/14th; \"coinciding with Chathurthi, Navami, or Chathurdhasi\"). PRESCRIBED, not avoided."
+  ],
+  [
+   "SURGERY_MEDICAL-001-P3C05",
+   "rev7d_polarity",
+   null,
+   "prescribed_not_avoided"
+  ],
+  [
+   "SURGERY_MEDICAL-001",
+   "interpretation",
+   "Tue/Sat,Mars strong,eighth empty; Ardra/Jyeshtha/Ashlesha/Mula with rikta4/9/14; Aries/Cancer/Virgo/Taurus lagna.",
+   "Tue/Sat, Mars strong, eighth empty; Ardra/Jyeshtha/Ashlesha/Mula coinciding with (prescribed) 4th/9th/14th; Aries/Cancer/Virgo/Taurus lagna."
+  ],
+  [
+   "VIVAH-187",
+   "interpretation",
+   "Jyotishprakasha (quoted): even in an adverse event (pratikula) the marriage may be done within a month after performing a shanti and giving a cow, the vagdana etc. being done again; the commentator restricts this to a grown girl (praudha) when a parent dies.",
+   "Jyotishprakasha (quoted): even in an adverse event (pratikula) the marriage may be done within a month after performing a shanti and giving a cow, the vagdana etc. being done again; the commentator says this applies to a grown girl (praudha), even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\")."
+  ],
+  [
+   "VIVAH-187",
+   "scope_note",
+   "praudha kanya on parent death (commentator)",
+   "praudha kanya, even on the death of the parents (mother and father) (commentator, \"पित्रोर्मरणेपि\")"
+  ],
+  [
+   "VIVAH-188",
+   "interpretation",
+   "Commentator's restriction of the Jyotishprakasha exception: to a grown girl when a parent has died.",
+   "Commentator on the Jyotishprakasha exception: \"इत्येतत्\" (this) is to be understood for a grown girl (praudha), even on the death of the parents (mother and father; पित्रोः, glossed मातापित्रोः) — \"मरणेपि\" is \"even on the death\", not \"only\"."
+  ],
+  [
+   "SAGAI_VAGDANA-048",
+   "scope_note",
+   "praudha kanya on parent death (commentator)",
+   "praudha kanya, even on the death of the parents (mother and father) (commentator, \"पित्रोर्मरणेपि\")"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "quote",
+   "",
+   "ज्योतिष्टोम यज्ञाची जर दीक्षा घेतलेली असेल, तर ती घेणारानें स्वतः अथवा दुसर्‍याकडून जातकर्म करुं किंवा करवूं नये. यज्ञाच्या शेवटीं अवमृथस्नान होऊन दीक्षा संपल्यावर स्वतःच तें (जातकर्म) करावें."
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "quote_kind",
+   "Interp.",
+   "VQ"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "local_copy",
+   null,
+   "sources/rev7d/z80512021020_body.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "source_activity_pair_support",
+   "unresolved",
+   "direct_activity"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "source_activity_pair_support_basis",
+   "rev7c re-read: not decidable from a page in sources/",
+   "TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\""
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "source_activity_pair_support_revision",
+   "rev7c",
+   "rev7d"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "source_activity_pair_support_unresolved_reason",
+   "source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
+   null
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "rev7d_sanskrit_witness_quote",
+   null,
+   "ज्योतिष्टोमादिदीक्षावता स्वयमन्येन वा जातकर्म न कार्यं किं तु अवभृथस्नानांते दीक्षां विसृज्य स्वयं कार्यम् ॥"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "rev7d_sanskrit_witness_quote_kind",
+   null,
+   "TRANSCRIBED"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "rev7d_sanskrit_witness_locator",
+   null,
+   "Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 \"अथ जातकर्म\" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/rev7d/ds_khemraj1907_n172.jpg)"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "rev7d_sanskrit_witness_local_copy",
+   null,
+   "sources/rev7d/transcriptions_rev7d.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C01",
+   "rev7d_note",
+   null,
+   "Marathi prints \"अवमृथस्नान\" for अवभृथस्नान; the Sanskrit has \"अवभृथस्नानांते\""
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "quote",
+   "",
+   "मृताशौच (सुतक) असतांना जर जनन होईल, तर सुतक फिटल्यावर जातकर्म करावें असें कांहीं ग्रंथकार सांगतात."
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "quote_kind",
+   "Interp.",
+   "VQ"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "local_copy",
+   null,
+   "sources/rev7d/z80512021020_body.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "source_activity_pair_support",
+   "unresolved",
+   "direct_activity"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "source_activity_pair_support_basis",
+   "rev7c re-read: not decidable from a page in sources/",
+   "TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\""
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "source_activity_pair_support_revision",
+   "rev7c",
+   "rev7d"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "source_activity_pair_support_unresolved_reason",
+   "source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
+   null
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "rev7d_sanskrit_witness_quote",
+   null,
+   "केचिन्मृताशौचे पुत्रजनने जातकर्माशौचांते कार्यमित्याहुः ॥"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "rev7d_sanskrit_witness_quote_kind",
+   null,
+   "TRANSCRIBED"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "rev7d_sanskrit_witness_locator",
+   null,
+   "Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 \"अथ जातकर्म\" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/rev7d/ds_khemraj1907_n172.jpg)"
+  ],
+  [
+   "JATAKARMA-004-P3C02",
+   "rev7d_sanskrit_witness_local_copy",
+   null,
+   "sources/rev7d/transcriptions_rev7d.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "quote",
+   "",
+   "सपिंडाचें सोयर असतांनाच जर जनन होईल, तर पित्याला-स्नान, दान व जातकर्म करण्यास तत्काळ शुद्धि आहे."
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "quote_kind",
+   "Interp.",
+   "VQ"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "local_copy",
+   null,
+   "sources/rev7d/z80512021020_body.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "source_activity_pair_support",
+   "unresolved",
+   "direct_activity"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "source_activity_pair_support_basis",
+   "rev7c re-read: not decidable from a page in sources/",
+   "TransLiteral section \"धर्मसिंधु - जातकर्मसंस्कारविधि\" names the rite and the sentence names \"जातकर्म\""
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "source_activity_pair_support_revision",
+   "rev7c",
+   "rev7d"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "source_activity_pair_support_unresolved_reason",
+   "source_not_in_sources: the Dharmasindhu \"Jatakarma-samskara-vidhi\" section is not among the downloaded TransLiteral sections in sources/ (only pumsavana, simanta, namakarana, chaula, adhika); no copy to re-read",
+   null
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "rev7d_sanskrit_witness_quote",
+   null,
+   "अन्यसपिंडाशौचमध्ये जननेपि पितुस्तात्कालिकी स्नानदानादौ जातकर्मणि च शुद्धिः ॥"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "rev7d_sanskrit_witness_quote_kind",
+   null,
+   "TRANSCRIBED"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "rev7d_sanskrit_witness_locator",
+   null,
+   "Dharmasindhu (Sanskrit), Khemraj Shrikrishnadas, Bombay 1907, printed p.144 \"अथ जातकर्म\" (archive.org kict-dharmasindhu-by-kashinath-upadhyay-sanskrit-dharma, page image n172; sources/rev7d/ds_khemraj1907_n172.jpg)"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "rev7d_sanskrit_witness_local_copy",
+   null,
+   "sources/rev7d/transcriptions_rev7d.txt"
+  ],
+  [
+   "JATAKARMA-004-P3C03",
+   "rev7d_note",
+   null,
+   "Marathi \"सपिंडाचें सोयर\" (a sapinda's birth impurity); the Sanskrit says \"अन्यसपिंडाशौचमध्ये\" (during another sapinda's impurity) without naming birth, and contrasts it with \"मृताशौचे\" in the next sentence"
+  ]
+ ],
+ "art": [
+  [
+   "precedence_rev7.json",
+   "VIVAH-188",
+   "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti) applies to a grown girl on a parent's death; Bhrigu's bar stands otherwise (commentary-local)",
+   "Muhurta Martanda 4.51, Martandavallabha: the Jyotishprakasha exception (marriage within a month after shanti and gift of a cow, vagdana redone) applies to a grown girl, even on the death of the parents (mother and father) (\"पित्रोर्मरणेपि\"); Bhrigu's bar stands otherwise (commentary-local)"
+  ],
+  [
+   "conflicts_rev7.json",
+   "P7-C09",
+   "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary restricts JP to praudha on parent death",
+   "Marriage after a death following vagdana: Bhrigu (not to be performed) vs Jyotishprakasha (within a month after shanti; vagdana redone) vs Jyotihsagara (no waiting in famine etc. for a grown girl) — MM commentary: JP applies to a grown girl (praudha), even on the death of the parents (पित्रोर्मरणेपि)"
+  ]
+ ],
+ "new": [
+  {
+   "id": "P7D-C01",
+   "status": "UNRESOLVED",
+   "title": "Simanta and Guru/Shukra combustion: Raman ignores combustion; Piyushadhara limits the no-fault rule",
+   "record_ids": [
+    "SIMANTONNAYANA-008",
+    "SIMANTONNAYANA-012"
+   ],
+   "readings": {
+    "SIMANTONNAYANA-008": "So far as this particular ceremony is concerned, the month ranks first in importance. Hence even if Jupiter and Venus are combust, such a circumstance may be ignored.",
+    "SIMANTONNAYANA-012": "यत्र तु सीमन्तादौ चतुर्थषष्ठाष्टममासरूपं कालत्रय विधानं तत्र शुक्रास्तादिदोषरहितः कालो ग्राह्यः सम्भवात् । स क्वचित्तु कुलाचारवशात्सीमन्तादौ नियत एव कालो विवक्षितो भवेत्तदा न दोषः ।"
+   },
+   "exposed_by": "SIMANTONNAYANA-012 correction (rev7d)",
+   "note": "Readings kept verbatim; no winner, union or intersection imposed."
+  },
+  {
+   "id": "P7D-C02",
+   "status": "UNRESOLVED",
+   "title": "Annaprashana and the year: VVS \"संवत्सरे वा\" (gloss \"वर्ष पर्यन्त\") vs Narada-in-Nirnayasindhu \"संवत्सरे वा संपूर्णे\" and Shankha \"संवत्सरेऽन्नप्राशनम्\"",
+   "record_ids": [
+    "ANNAPRASHANA-017",
+    "ANNAPRASHANA-007-P3C01",
+    "ANNAPRASHANA-007-P3C03"
+   ],
+   "readings": {
+    "ANNAPRASHANA-017": "युग्मेषु मासेषु च षष्ठमासात्संवत्सरे वा नियतं शिशूनाम्। / छः मासों के पश्चात् सममासों में वर्ष पर्यन्त बालकों का",
+    "ANNAPRASHANA-007-P3C01": "जन्मतोमासिषष्ठेस्यात्सौरेणान्नाशनंपरं तदभावेऽष्टमेमासिनवमेदशमेपिवा द्वादशेवापिकुर्वीतप्रथमान्नाशनंपरं संवत्सरेवासंपूर्णेकेचिदिच्छंतिपंडिताः",
+    "ANNAPRASHANA-007-P3C03": "संवत्सरेऽन्नप्राशनमर्धसंवत्सरेवेति"
+   },
+   "exposed_by": "ANNAPRASHANA-017 correction (rev7d): with \"after a year\" removed, VVS (up to a year, per the gloss) and Narada (when the year is complete) read differently",
+   "note": "Readings kept verbatim; no winner, union or intersection imposed."
+  },
+  {
+   "id": "P7D-C03",
+   "status": "UNRESOLVED",
+   "title": "Jatakarma during another impurity: Dharmasindhu Marathi translation says birth impurity (\"सपिंडाचें सोयर\"); the 1907 Sanskrit says \"अन्यसपिंडाशौचमध्ये\" (impurity unspecified)",
+   "record_ids": [
+    "JATAKARMA-004-P3C03"
+   ],
+   "readings": {
+    "TransLiteral Marathi": "सपिंडाचें सोयर असतांनाच जर जनन होईल, तर पित्याला-स्नान, दान व जातकर्म करण्यास तत्काळ शुद्धि आहे.",
+    "Khemraj 1907 Sanskrit p.144": "अन्यसपिंडाशौचमध्ये जननेपि पितुस्तात्कालिकी स्नानदानादौ जातकर्मणि च शुद्धिः ॥"
+   },
+   "exposed_by": "JATAKARMA-004 settlement (rev7d)",
+   "note": "Readings kept verbatim; no winner, union or intersection imposed."
+  }
+ ],
+ "notes": [
+  {
+   "id": "P7D-N01",
+   "title": "Cradling day list: MC 5.15 and Muhurta Ganapati 14.52 give the same set (32/12/16/18/10); the record claim that they differ is withdrawn",
+   "record_ids": [
+    "CRADLING-001-P3C01",
+    "CRADLING-002"
+   ]
+  },
+  {
+   "id": "P7D-N02",
+   "title": "GRIHA_PRAVESH_AFTER_TRAVEL-002 (now under travel) overlaps TRAVEL-019 (same MC 11.80–81); not merged, IDs kept",
+   "record_ids": [
+    "GRIHA_PRAVESH_AFTER_TRAVEL-002",
+    "TRAVEL-019"
+   ]
+  },
+  {
+   "id": "P7D-N03",
+   "title": "Surgery: 4th/9th/14th prescribed in Raman p.167 and KP p.162; no surgery record in the corpus avoids them, so no new conflict inside the activity",
+   "record_ids": [
+    "SURGERY_MEDICAL-005",
+    "SURGERY_MEDICAL-001-P3C05"
+   ]
+  }
+ ]
+}

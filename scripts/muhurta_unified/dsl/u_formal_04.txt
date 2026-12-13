@@ -1,0 +1,103 @@
+# mundan_chudakarana
+MUNDAN_CHUDAKARANA-008a A p=S|tk=1,2,3,4,5,6,7,8,9,10,11,12
+MUNDAN_CHUDAKARANA-008b F tk=13,14,15
+MUNDAN_CHUDAKARANA-010 A ay=U
+MUNDAN_CHUDAKARANA-011 A p=S
+MUNDAN_CHUDAKARANA-012 X no star list
+MUNDAN_CHUDAKARANA-016 A n=Punarvasu
+MUNDAN_CHUDAKARANA-001-P3C01 R cond:child in an odd year from the 3rd
+MUNDAN_CHUDAKARANA-002-P3C02 X natal lagna matching is personal
+MUNDAN_CHUDAKARANA-004-P3C01a A n=@mridu,@chara,@kshipra,Jyeshtha
+MUNDAN_CHUDAKARANA-004-P3C01b F n=Anuradha
+MUNDAN_CHUDAKARANA-005-P3C01 X natal lagna is personal
+MUNDAN_CHUDAKARANA-007-P3C01 R cond:1st, 2nd, 3rd or 5th year, or with upanayana (family custom)
+MUNDAN_CHUDAKARANA-007-P3C03 R cond:not in the child's birth month
+MUNDAN_CHUDAKARANA-007-P3C04 F adhika
+MUNDAN_CHUDAKARANA-021 A n=Dhanishtha
+MUNDAN_CHUDAKARANA-022 R cond:completed first year, or an odd year from the 3rd
+MUNDAN_CHUDAKARANA-025 A v=Wed,Thu,Fri,Mon
+MUNDAN_CHUDAKARANA-031 X Jupiter/Venus setting: orb not stated in corpus
+MUNDAN_CHUDAKARANA-032 F parva|t=4,9,14
+MUNDAN_CHUDAKARANA-037a A ay=U
+MUNDAN_CHUDAKARANA-037b A p=S
+MUNDAN_CHUDAKARANA-037c A n=@male_star
+MUNDAN_CHUDAKARANA-038a A ay=U
+MUNDAN_CHUDAKARANA-038b A p=S
+MUNDAN_CHUDAKARANA-038c F t=9
+MUNDAN_CHUDAKARANA-039a A p=S
+MUNDAN_CHUDAKARANA-039b A ay=U
+MUNDAN_CHUDAKARANA-039c F t=9
+# karnavedha
+KARNAVEDHA-005 A n=Pushya,Mrigashira,Chitra,Shravana,Revati
+KARNAVEDHA-006 X modern profile (Raman)
+KARNAVEDHA-001-P3C01 R cond:6th/7th/8th month or odd year; or 12th/16th day from birth
+KARNAVEDHA-001-P3C04 F hari
+KARNAVEDHA-001-P3C05 R cond:not in the child's birth month
+KARNAVEDHA-001-P3C06 R cond:not in an even year of age
+KARNAVEDHA-003-P3C01 A n=Shravana,Dhanishtha,Punarvasu,@mridu,@kshipra
+KARNAVEDHA-008 R cond:12th or 16th day from birth
+KARNAVEDHA-009 R cond:6th/7th/8th month of age
+KARNAVEDHA-010a F m=Pausha,Chaitra
+KARNAVEDHA-010b R cond:not in an even year of age or the birth month
+KARNAVEDHA-011 F hari
+# vidyarambha
+VIDYARAMBHA-002 A n=@kshipra,Shravana,Swati,Revati,Punarvasu,Ardra,Chitra,Anuradha
+VIDYARAMBHA-003 F l=@movable
+VIDYARAMBHA-005a F t=1,4,9,14,6,8
+VIDYARAMBHA-005b A l=@fixed,@dual
+VIDYARAMBHA-005c F v=Tue,Sat
+VIDYARAMBHA-005d F r=Varsha
+VIDYARAMBHA-001-P3C01 R cond:child in 5th year
+VIDYARAMBHA-001-P3C02 A ay=U
+VIDYARAMBHA-004-P3C01 R cond:child in 5th year
+VIDYARAMBHA-004-P3C03 F sun=Aquarius
+VIDYARAMBHA-007 A ay=U
+VIDYARAMBHA-010 A !hari  # modern encyclopedia (Prabodhini to Shayani)
+VIDYARAMBHA-011 A n=Shatabhisha
+# upanayana
+UPANAYANA-001 R cond:age (5th/8th year for Brahmana, by varna) from conception or birth
+UPANAYANA-004 A n=@kshipra,@dhruva,Ashlesha,@chara,Mula,@mridu,@purva3,Ardra
+UPANAYANA-009 X modern profile (Raman)
+UPANAYANA-010 A ay=U
+UPANAYANA-011 A p=S
+UPANAYANA-012 X no star list
+UPANAYANA-021 A r=Vasanta  # Brahmana (default varna not assumed: support only)
+UPANAYANA-022 X Kshatriya-scoped
+UPANAYANA-023 X Vaishya-scoped
+UPANAYANA-025 X modern arithmetic panchaka (modern profile)
+UPANAYANA-026 X modern arithmetic panchaka (modern profile)
+UPANAYANA-002-P3C01 A t=2,3,5,11,12,10
+UPANAYANA-002-P3C02 A tk=1,2,3,4,5
+UPANAYANA-002-P3C03 F afternoon
+UPANAYANA-003-P3C01 A v=Sun,Wed,Thu,Fri,Mon
+UPANAYANA-003-P3C02 F v=Sat
+UPANAYANA-003-P3C03 F night|afternoon
+UPANAYANA-008-P3C01 X modern profile (Raman)
+UPANAYANA-008-P3C02 X modern profile (Raman)
+UPANAYANA-028 A n=UttaraPhalguni
+UPANAYANA-029 A p=S|tk=1,2,3,4,5
+UPANAYANA-030 A ts=2,3,11,10,5,12
+UPANAYANA-031 A tk=5,2,3
+UPANAYANA-032 X unresolved tension within witness
+UPANAYANA-033 F v=Sat
+UPANAYANA-034 F night|afternoon
+UPANAYANA-037 X Jupiter/Venus visibility: orb not stated in corpus
+UPANAYANA-040 A n=Punarvasu
+UPANAYANA-041 X Abhijit/godhuli spans not stated
+UPANAYANA-043 A m=Magha,Phalguna,Chaitra  # goal-qualified months
+UPANAYANA-044 A m=Vaishakha,Jyeshtha
+UPANAYANA-045 A ts=2,3,5,6,7|tk=2,3,5
+UPANAYANA-046a A v=Thu,Wed,Fri,Sun
+UPANAYANA-046b F v=Mon,Tue,Sat
+UPANAYANA-047 A n=Shravana,Dhanishtha,Shatabhisha,Hasta,Anuradha,Mrigashira,Pushya,Revati,Ashvini,Punarvasu,@uttara3
+UPANAYANA-050 A n=Dhanishtha,Shatabhisha,Revati
+# keshanta
+KESHANTA-003 A ay=U
+KESHANTA-004 A p=S
+KESHANTA-005 X no star list
+# samavartana
+SAMAVARTANA-002-P3C01 A v=Tue,Sat
+SAMAVARTANA-002-P3C02 A n=@upanayana_stars  # cross-reference to upanayana stars (MC 5 upanayana list)
+SAMAVARTANA-005 X Jupiter/Venus visibility: orb not stated in corpus
+SAMAVARTANA-008 A n=Chitra,@uttara3,Mrigashira,Punarvasu,Pushya,Revati,Shravana,Anuradha
+SAMAVARTANA-011 F t=1,7,4,9,14|pur|ama

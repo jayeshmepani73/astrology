@@ -1,0 +1,11 @@
+{
+  "kind": "manifest",
+  "version": "3.0.0",
+  "frozen_manifest": "frozen_rev3/FROZEN_MANIFEST.json",
+  "frozen_manifest_sha256": "335c466d7a341ee8b67120807e256868807c31f6aae981bf8e025f9a1955ef1c",
+  "frozen_at_ist": "2026-11-07T09:08:50.410507",
+  "reported_revision": "bd0354c",
+  "revision_independently_verified": false,
+  "backup": "../architecture_rev2_backup_20261107_0908/",
+  "generator_policy": "Frozen actual rev3 outputs used. REV3_REPORT, atomicity/source editions/conflicts/changes and actual clauses inspected. No research generator run; rev2 definitions reused only where frozen window outputs support them."
+}

@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### DEBT_REPAYMENT-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: evidence_assertion / reviewed_unresolved
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Shridhara: Guru/Shani days/signs/amshas,rikta,on Saturday kulika rising; Anuradha second pada and Maitra muhurta. Exact AND/OR logical grouping requires punctuation collation, do not assume all simultaneous.
 
@@ -27,9 +27,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: citation section heading names the activity ("Rnamoksha"); quote is a clause from that section
 
-- source_activity_pair_support_revision: pass7b
+- source_activity_pair_support_revision: rev7b
 
-- supersedes: DEBT_REPAYMENT-001@pass2
+- supersedes: DEBT_REPAYMENT-001@rev2
 
 
 ### DEBT_REPAYMENT-002
@@ -38,7 +38,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Gulika lagna Tue/Sat/Sun with9/14/4 respectively auspicious, but Vishti+Gulika on same weekday/tithi groups in following paragraph adverse. Internal conjunction-sensitive tension; do not globally ban gulika for repayment.
 
@@ -48,7 +48,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/Kalaprakashika
 
-- supersedes: DEBT_REPAYMENT-002@pass2
+- supersedes: DEBT_REPAYMENT-002@rev2
 
 - split_children: ['DEBT_REPAYMENT-002-P3C01', 'DEBT_REPAYMENT-002-P3C02']
 
@@ -59,7 +59,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / new
+- Revision/change: rev2 / new
 
 - [Interp.] Martanda commentary permits debt discharge on Tuesday; distinct from Tuesday borrowing prohibition.
 
@@ -75,11 +75,11 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: verse names the activity: "ऋणच्छेदः" (cutting off a debt) is good on Tuesday (कुजे)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- pass7c_quote_locator: Muhurta Martanda, commentary on miscellaneous v14, printed p.128 (sources/pass2/martanda_text.pdf pdf 132, page image)
+- rev7c_quote_locator: Muhurta Martanda, commentary on miscellaneous v14, printed p.128 (sources/rev2/martanda_text.pdf pdf 132, page image)
 
-- pass7c_note: also, a few lines later: "ऋणछेदं कुजे कुर्यात्"
+- rev7c_note: also, a few lines later: "ऋणछेदं कुजे कुर्यात्"
 
 
 ### DEBT_REPAYMENT-002-P3C01
@@ -88,7 +88,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] KP good conjunction: Gulika lagna AND one paired combination Tue+ninth OR Sat+fourteenth OR Sun+fourth. Do not split weekday from its tithi.
 
@@ -104,7 +104,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: chapter heading names the activity: "TO PAY UP DEBTS." (printed p.165)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DEBT_REPAYMENT-002
 
@@ -112,9 +112,9 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
 
-- pass7c_note: sentence opens "Mark the location of Gulika in the rising sign (at the time of discharging debt)"
+- rev7c_note: sentence opens "Mark the location of Gulika in the rising sign (at the time of discharging debt)"
 
 
 ### DEBT_REPAYMENT-002-P3C02
@@ -123,7 +123,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass3 / new_split_child_pass3
+- Revision/change: rev3 / new_split_child_rev3
 
 - [Interp.] KP adverse conjunction: Vishti AND Gulika with the same paired weekday/tithi combinations. Vishti is an additional conjunct, not a universal contradiction.
 
@@ -139,7 +139,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: sentence names the activity: "to liquidate a debt"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: DEBT_REPAYMENT-002
 
@@ -147,7 +147,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
+- rev7c_quote_locator: Kalaprakasika, tr. N. P. Subramonia Iyer, printed p.165 (sources/kalaprakashika.pdf pdf 195, page image)
 
 
 ### DEBT_REPAYMENT-004
@@ -156,7 +156,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Rna-ccheda at the previously named times by anaphoric tatha; exact antecedent range remains U, not a decoded weekday permission.
 
@@ -181,13 +181,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Maitra muhurta: Anuradha OR Ashvini, WITH Moon in lagna. A conjunction-sensitive named combination, not two independent permissions.
 
 - Citation: Kalaprakasika XXXII printed165/PDF195
 
-- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 - URL: https://archive.org/details/Kalaprakashika
 
@@ -204,13 +204,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Movable lagna WITH Saturday AND pradosha favourable for paying debt. Keep all three conjuncts as guard.
 
 - Citation: Kalaprakasika XXXII printed165/PDF195
 
-- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as pass1 source list
+- Edition: N.P.Subramonia Iyer English translation, existing downloaded witness; imprint details remain as rev1 source list
 
 - URL: https://archive.org/details/Kalaprakashika
 

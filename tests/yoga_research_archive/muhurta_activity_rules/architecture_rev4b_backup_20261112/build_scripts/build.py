@@ -1,0 +1,239 @@
+import sys;sys.path.insert(0,__import__('os').path.dirname(__import__('os').path.abspath(__file__)))
+from common import *
+import hashlib,copy,itertools
+import models as MD
+import models_4b as M4B
+import formalize as FZ
+import pair_tags as PT
+TAGS_DOC=PT.load_tags();TAG_ERRS=PT.validate_tags(TAGS_DOC,ALL);assert not TAG_ERRS,TAG_ERRS;TAGS=TAGS_DOC['tags'];UNRES=TAGS_DOC.get('unresolved',{})
+MCB={k.lower():[FZ.NAK_AL[v.lower()] for v in vs] for k,vs in json.loads((S/'star_class_bindings_rev4.json').read_text())['groups'].items() if k.lower()!='kshipra'}
+AUTO_LOG=[]
+P=ROOT;BK=ROOT.parent/'architecture_rev3_backup_20261112';V='4.0.0'
+def dump(n,x):(P/n).write_text(json.dumps(x,ensure_ascii=False,indent=1)+'\n')
+def jl(p):return json.loads(Path(p).read_text())
+P3=jl(Path(__file__).resolve().parent/'p3_models.json')
+NONSEL={'procedure','deity','ritual_location','ritual_direction','sequence'}
+MOD_AUD={'mislabelled_classical_time_of_day_not_planetary_hora':'CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA','hora_term_is_varga_division_not_modern_hora':'D2_VARGA_DIVISION_NOT_PLANETARY_HORA','ambiguous_hora_term_flag':'AMBIGUOUS_NOT_IMPLEMENTED'}
+P3_EFFECT={'ORDINARY':('QUALIFIED','ordinary_as_stated'),'DISFAVOUR':('QUALIFIED','disfavoured_as_stated'),'EXEMPTION_DECLARATION':('CANCEL_GUARD',None)}
+P3_DROP={'CONTRACTS-002':'record now rule_specification_exclusion=true (Drik hora page)','GRIHA_PRAVESH_NEW-007-C03':'record became a source_bundle in rev4 (split into -P4C01/-P4C02)'}
+SUBTYPE_TEXT=('subtype unspecified','subtype not distinguished','not distinguished here','new/old subtype unspecified','subtype not')
+def p3model(rid):
+    v=P3[rid];eff,grade=P3_EFFECT.get(v['effect'],(v['effect'],None))
+    return {'effect':eff,'predicate':v['predicate'],'applicability':v['applicability'],'grade':grade,'limitations':v['limitations'],'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':v['formalization'],'model_origin':'rev3_architecture_carried (raw changed only in metadata fields %s)'%v['raw_changed_fields']}
+records=[];order=0
+for act,a in RAW.items():
+    for i,r in enumerate(a['rules']):
+        rid=r['id'];mfa=r.get('modern_factor_audit');bundle=r['record_type']=='source_bundle';excl=r.get('rule_specification_exclusion') is True
+        ledger='PROVENANCE_SOURCE_BUNDLE' if bundle else 'PROVENANCE_SPEC_EXCLUDED' if excl else 'ACTIVE'
+        if bundle and excl:ledger='PROVENANCE_SOURCE_BUNDLE_AND_SPEC_EXCLUDED'
+        fnorm='time_of_day' if mfa=='mislabelled_classical_time_of_day_not_planetary_hora' else r['factor']
+        eff_sup,sup_origin=PT.effective_pair_support(r,TAGS,UNRES);sup=support_class(dict(r,source_activity_pair_support=eff_sup));sup='REV7B_UNRESOLVED_NOT_STATED' if sup_origin=='REV7B_UNRESOLVED' else sup;modern=fnorm in MODERN;retained=mfa=='text_tied_to_activity_retain'
+        model=None;state=None;code=None;detail=None;role=None
+        if ledger!='ACTIVE':role='PROVENANCE_ONLY'
+        elif sup.startswith('NON_RESOLVING'):role='NON_RESOLVING_EVIDENCE'
+        elif act.startswith('griha_pravesh') and any(t in r['interpretation'] for t in SUBTYPE_TEXT):role='SUBTYPE_UNBOUND_EVIDENCE'
+        elif rid in MD.NONGATING:role='NON_GATING:'+MD.NONGATING[rid]['kind']
+        elif rid=='CONTRACTS-014':role='NON_GATING:CALENDAR_RECORDING_NOT_SELECTION'
+        elif fnorm in NONSEL and rid not in MD.MODELS:role='NON_GATING:RITUAL_INSTRUCTION'
+        elif mfa=='ambiguous_hora_term_flag':role='GATING_CONDITION'
+        elif modern and not retained:role='MODERN_FACTOR_OUT_OF_SCOPE'
+        else:role='GATING_CONDITION'
+        latent_role=role
+        if role=='GATING_CONDITION' and sup in ('LEGACY_ACTIVITY_FILED_UNTAGGED','REV7B_UNRESOLVED_NOT_STATED'):role='NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_REV7B' if sup_origin=='REV7B_UNRESOLVED' else 'NOT_DECIDING:UNTAGGED_PAIR_SUPPORT'
+        trace=None;fz_attempt=None
+        if latent_role=='GATING_CONDITION':
+            if mfa=='ambiguous_hora_term_flag':state,code,detail='NON_EXECUTABLE','AMBIGUOUS_TERM',MD.NONEXEC[rid]['detail']
+            elif r.get('do_not_implement'):state,code,detail='NON_EXECUTABLE','DO_NOT_IMPLEMENT',r.get('do_not_implement_reason')
+            elif rid in MD.MODELS:
+                model=copy.deepcopy(MD.MODELS[rid])
+                if rid in MD.NONEXEC:state,code,detail='PARTIAL',MD.NONEXEC[rid]['code'],MD.NONEXEC[rid]['detail'];model['formalization']='PARTIAL'
+                elif r['status']=='W':state,code,detail='PARTIAL','TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
+                else:state='EXECUTABLE'
+            elif rid in M4B.H:
+                h=M4B.H[rid];model={k:copy.deepcopy(h[k]) for k in ('effect','predicate','applicability','grade','limitations')};model['endpoints']='CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS';model['formalization']='COMPLETE_CLAUSE';model['model_origin']='rev4b_hand_formalization'
+                state='EXECUTABLE' if r['status']!='W' else 'PARTIAL'
+                if state=='PARTIAL':code,detail='TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
+                trace={'origin':'REV4B_HAND','record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':h['rationale'],'judgment_calls':h['judgment_calls'],'tier':'T1','superseded_state':h['supersedes_state']}
+            elif rid in MD.NONEXEC and not (MD.NONEXEC[rid]['code']=='UNDEFINED_CLASS_IN_SOURCE' and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0] and FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]['classes']):state,code,detail='NON_EXECUTABLE',MD.NONEXEC[rid]['code'],MD.NONEXEC[rid]['detail'];fz_attempt=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[1]
+            elif rid in P3 and rid not in P3_DROP:
+                model=p3model(rid)
+                if model['effect']=='ALLOW' and P3[rid]['effect']=='ALLOW' and False:pass
+                if model['formalization']=='PARTIAL':state,code,detail='PARTIAL','REV3_PARTIAL','; '.join(model['limitations'])
+                elif r['status']=='W':state,code,detail='PARTIAL','TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
+                else:state='EXECUTABLE'
+            elif FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[0]:
+                core,_=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])
+                model={'effect':core['effect'],'predicate':{'op':'MEMBER','field':core['field'],'values':core['values']},'applicability':None,'grade':None,'limitations':[],'endpoints':'CATEGORICAL_AT_EVALUATION_INSTANT; element-transition endpoints NOT_STATED_IN_TEXTS','formalization':'COMPLETE_CLAUSE','model_origin':'rev4b_text_formalizer'}
+                state='EXECUTABLE' if r['status']!='W' else 'PARTIAL'
+                if state=='PARTIAL':code,detail='TEXT_READING_UNCERTAIN','frozen status W';model['formalization']='PARTIAL'
+                prev='NON_EXECUTABLE:'+MD.NONEXEC[rid]['code'] if rid in MD.NONEXEC else 'NOT_FORMALIZED'
+                trace={'origin':'REV4B_TEXT_FORMALIZER','record_id':rid,'quote_span':r.get('quote'),'interpretation_span':r['interpretation'],'citation':r['citation'],'rationale':'Interpretation fully parsed: %s of %s values %s (polarity %s)%s.'%(core['effect'],core['field'],core['values'],core['polarity_words'],'; same-source MC 2.2-8 class(es) '+','.join(core['classes']) if core['classes'] else ''),'judgment_calls':FZ.calls(core),'tier':'T1','superseded_state':prev}
+                AUTO_LOG.append(rid)
+            else:
+                fz_attempt=FZ.auto(r,fnorm,work_key(r['source_work']),layer(r),MCB,ACT_OF[rid])[1]
+                marks=[k for k,pat in [('STATUS_W',r['status']=='W'),('INTERP_MARK','Interp' in r['interpretation']),('UNCERTAIN_MARK',('?' in r['interpretation']) or ('UNCLEAR' in r['interpretation']) or ('not settled' in r['interpretation'])),('NOT_LISTED_MARK',any(s in r['interpretation'].lower() for s in ['not listed','not given','no list','not stated','not supplied','not defined','unstated'])),('CROSS_REF_MARK','same ' in r['interpretation'].lower()[:12] or 'cross-ref' in r['interpretation'].lower())] if pat]
+                state,code,detail='NOT_FORMALIZED','NOT_FORMALIZED_IN_REV4_ARCHITECTURE','markers: '+(','.join(marks) or 'none')
+        records.append({'id':rid,'activity_id':act,'original_order':i,'source_pointer':f'/{act}/rules/{i}','raw':r,'ledger':ledger,'active':ledger=='ACTIVE',
+          'profile_id':profile_id(r),'work_key':work_key(r['source_work']),'edition_family':edition_family(r,work_key(r['source_work'])),'layer':layer(r),
+          'support_class':sup,'factor_as_filed':r['factor'],'factor_normalized':fnorm,'hora_term_semantics':MOD_AUD.get(mfa),'modern_factor':modern,'modern_factor_audit':mfa,'text_tied_retained':retained,
+          'do_not_implement':bool(r.get('do_not_implement')),'role':role,'execution_state':state,'blocker_code':code,'blocker_detail':detail,'model':model,
+          'source_status_claim':r['status'],'independently_primary_verified':False,'tier':'T1' if trace else 'T2','latent_role':latent_role,'pair_support_effective':eff_sup,'pair_support_origin':sup_origin,'formalization_trace':trace,'formalization_attempt':fz_attempt})
+REC={x['id']:x for x in records}
+# REV4B note 3: auto models inherit the single stage applicability used by every other model of the same profile
+_byprof=collections.defaultdict(list)
+for x in records:
+    if x['model'] and (x['formalization_trace'] or {}).get('origin')!='REV4B_TEXT_FORMALIZER':_byprof[x['profile_id']].append(json.dumps(x['model']['applicability'],sort_keys=True))
+for x in records:
+    if (x['formalization_trace'] or {}).get('origin')=='REV4B_TEXT_FORMALIZER':
+        apps=set(_byprof.get(x['profile_id'],[]))
+        if len(apps)==1:
+            a=json.loads(next(iter(apps)))
+            if a and a.get('op')=='MEMBER' and a.get('field')=='scope.stage' and len(a['values'])==1:
+                x['model']['applicability']=a;x['formalization_trace']['applicability_basis']='note 3: inherited single stage %s used by all %d other models of this profile'%(a['values'][0],len(_byprof[x['profile_id']]));continue
+        x['formalization_trace']['applicability_basis']='note 3: no single profile stage to inherit; no stage restriction (text names none)'
+C=collections.Counter
+counts={'total_records':len(records),'activities':len(RAW),'source_bundles':sum(1 for x in records if x['raw']['record_type']=='source_bundle'),
+ 'rule_specification_exclusion_true':sum(1 for x in records if x['raw'].get('rule_specification_exclusion') is True),
+ 'excluded_overlap_bundle_and_exclusion':sum(1 for x in records if x['ledger']=='PROVENANCE_SOURCE_BUNDLE_AND_SPEC_EXCLUDED'),
+ 'provenance_only_total':sum(1 for x in records if not x['active']),'active_records':sum(1 for x in records if x['active']),
+ 'text_tied_to_activity_retain':sum(1 for x in records if x['text_tied_retained']),'text_tied_retain_active':sum(1 for x in records if x['text_tied_retained'] and x['active']),
+ 'hora_time_of_day_reinterpreted':sum(1 for x in records if x['hora_term_semantics']=='CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA'),
+ 'hora_d2_varga':sorted(x['id'] for x in records if x['hora_term_semantics']=='D2_VARGA_DIVISION_NOT_PLANETARY_HORA'),
+ 'hora_ambiguous':sorted(x['id'] for x in records if x['hora_term_semantics']=='AMBIGUOUS_NOT_IMPLEMENTED'),
+ 'do_not_implement':sorted(x['id'] for x in records if x['do_not_implement']),
+ 'role_counts_active':dict(C(x['role'] for x in records if x['active'])),'execution_state_counts_gating':dict(C(x['execution_state'] for x in records if x['role']=='GATING_CONDITION')),
+ 'support_class_counts_active':dict(C(x['support_class'].split(':')[0] for x in records if x['active']))}
+# ---------------- profiles ----------------
+prof=collections.defaultdict(list)
+for x in records:
+    if x['active']:prof[x['profile_id']].append(x['id'])
+# ---------------- edges ----------------
+EDGES=[];raw_edges={}
+for f in ['precedence_rev4.json','precedence_rev5.json','precedence_rev6.json','precedence_rev7.json']:
+    xx=json.loads((S/f).read_text())
+    for e in xx['edges']:raw_edges.setdefault(e['id'],[]).append((f,'edges',e))
+    for e in xx.get('p6_edge_fixes',[]):raw_edges.setdefault(e['id'],[]).append((f,'p6_edge_fixes',e))
+RUNTIME={'P4-EDGE-007':('CANCEL','GRIHA_PRAVESH_NEW-007-C03-P4C02','apply_newentry_navamsha_exception'),'P4-EDGE-021':('CANCEL','TRAVEL-019',None),'P4-EDGE-022':('CANCEL','TRAVEL-019',None),
+ 'P4-EDGE-023':('CANCEL','TRAVEL-024','apply_dikshula_remedy_cancellations'),'P4-EDGE-025':('CANCEL','TRAVEL-028',None)}
+for k in ['P4-EDGE-017','P4-EDGE-018','P4-EDGE-019','P4-EDGE-020']:RUNTIME[k]=('NON_CANCELLATION_ASSERTION',None,None)
+RUNTIME.update({'P7-EDGE-001':('RESTRICT',MD.V187_CONDS,None),
+ 'P7-EDGE-003':('ENCODED_IN_APPLICABILITY',None,None),'P5-EDGE-010':('ATTRIBUTED_ALTERNATIVE_VARIANT',None,None),'P5-EDGE-011':('ATTRIBUTED_ALTERNATIVE_VARIANT',None,None),
+ 'P5-EDGE-009':('NO_TARGET_REMEDY',None,None),'P6-EDGE-003':('NO_TARGET_CUSTOM_DEFERENCE',None,None)})
+def pkey(rid):x=REC[rid];return (x['work_key'],x['edition_family'],x['layer'])
+for eid,lst in raw_edges.items():
+    f,where,e=lst[-1]
+    superseded=[{'file':a,'section':b} for a,b,_ in lst[:-1]]
+    ids=e['winner_record_ids']+e['target_record_ids'];keys={pkey(i) for i in ids};works={k[0] for k in keys}
+    if len(works)>1:cls='CROSS_SOURCE_NOT_APPLIED'
+    elif len(keys)>1:cls='CROSS_EDITION_OR_LAYER_NOT_APPLIED'
+    else:cls='SAME_SOURCE'
+    rt=RUNTIME.get(eid);runtime=None;reason=None
+    if cls!='SAME_SOURCE':reason='Endpoints span sources/layers %s; owner rule: no cross-source precedence'%sorted(keys)
+    elif rt:
+        mode,guard,flag=rt
+        if mode in ('CANCEL','RESTRICT'):
+            tg=[t for t in e['target_record_ids'] if REC[t]['execution_state'] in ('EXECUTABLE','PARTIAL')]
+            if mode=='CANCEL' and REC[guard]['execution_state']!='EXECUTABLE':runtime=None;reason='guard record not executable'
+            elif len(tg)!=len(e['target_record_ids']):reason='some targets not executable: '+','.join(t for t in e['target_record_ids'] if t not in tg);runtime={'mode':mode,'guard_record':guard if mode=='CANCEL' else None,'guard':guard if mode=='RESTRICT' else None,'flag':flag,'targets':tg,'partial':True}
+            else:runtime={'mode':mode,'guard_record':guard if mode=='CANCEL' else None,'guard':guard if mode=='RESTRICT' else None,'flag':flag,'targets':tg,'partial':False}
+        else:runtime={'mode':mode,'targets':e['target_record_ids']}
+    else:
+        reason='guard/winner/target not formalized: '+','.join(i for i in ids if REC[i]['execution_state']!='EXECUTABLE') if any(REC[i]['execution_state']!='EXECUTABLE' for i in ids) else 'guard prose not formalized'
+        if {ACT_OF[i] for i in e['target_record_ids']}-{ACT_OF[i] for i in e['winner_record_ids']} and eid=='P6-EDGE-006':runtime={'mode':'CROSS_ACTIVITY_SCOPE_CONFIRMATION','targets':e['target_record_ids']};reason='targets lie in the apurva profile; winners scope sapurva/dvandva — no runtime effect needed'
+    if eid=='P7-EDGE-001' and runtime:
+        runtime['exception_record']=None;runtime['guard_source_record']='VIVAH-187';runtime['runtime_applied']=True
+        runtime['semantics']='REV4B/REV7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The "within a month" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. No praudha / single-parent condition.'
+        runtime['partial']=True;reason='guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable'
+    EDGES.append({'id':eid,'raw':e,'source_file':f,'source_section':where,'superseded_versions':superseded,'source_relation':cls,'target_profiles':sorted({REC[t]['profile_id'] for t in e['target_record_ids']}),'runtime':runtime,'executable':bool(runtime) and not (runtime or {}).get('partial'),'not_executable_reason':reason,'precedence_scope':e.get('precedence_scope'),'tier':'T4'})
+EDGES.append({'id':'EX-RAMAN-SHORT-TRAVEL-PANCHAKA','raw':{'winner_record_ids':['TRAVEL-014'],'target_record_ids':['TRAVEL-012'],'origin':'rev1-3 architecture exception edge (TRAVEL-014 explicitly scopes ordinary short journey with favourable tara)'},'source_file':'architecture_rev3_backup_20261112/normalized_corpus.json','source_section':'exception_edges','superseded_versions':[],'source_relation':'SAME_SOURCE','target_profiles':[REC['TRAVEL-012']['profile_id']],'runtime':{'mode':'CANCEL','guard_record':'TRAVEL-014','guard':None,'flag':'apply_short_travel_panchaka_exception','targets':['TRAVEL-012'],'partial':False},'executable':True,'not_executable_reason':None,'precedence_scope':'source_local_only','tier':'T2'})
+retired=[{'id':'EX-RAMAN-NEWENTRY-NAVAMSHA','replaced_by':'P4-EDGE-007','reason':'rev4 split GRIHA_PRAVESH_NEW-007-C03 into -P4C01 (ban) and -P4C02 (Taurus-navamsha exception); flag apply_newentry_navamsha_exception now gates P4-EDGE-007'}]
+# ---------------- variants ----------------
+groups=[]
+old=jl(BK/'variants.json')['groups']
+for g in old:
+    opts=[]
+    for o in g['options']:
+        ids=[i for i in o['active_rule_ids'] if i in REC and REC[i]['active']];gone=[i for i in o['active_rule_ids'] if i not in ids]
+        opts.append({'id':o['id'],'label':o['label'],'member_record_ids':ids,'dropped_inactive_ids':gone})
+    groups.append({'id':g['id'],'origin':'rev1-3 register (carried from architecture backup)','title_verbatim':g.get('conflict_or_shared_id'),'status':'UNRESOLVED','default':'ALL_UNRESOLVED','options':opts})
+for f in ['conflicts_rev4.json','conflicts_rev5.json','conflicts_rev6.json','conflicts_rev7.json']:
+    for c in json.loads((S/f).read_text())['conflicts']:
+        groups.append({'id':c['id'],'origin':f,'title_verbatim':c['title'],'note_verbatim':c['note'],'status':c['status'],'default':'ALL_UNRESOLVED','options':[{'id':rid,'label':REC[rid]['raw']['citation'],'member_record_ids':[rid] if REC[rid]['active'] else [],'dropped_inactive_ids':[] if REC[rid]['active'] else [rid]} for rid in c['record_ids']]})
+member_of=collections.defaultdict(set)
+for g in groups:
+    for o in g['options']:
+        for i in o['member_record_ids']:member_of[i].add(g['id'])
+for eid,(a,b) in {'P5-EDGE-010':('VIVAH-107','VIVAH-108'),'P5-EDGE-011':('VIVAH-103','VIVAH-104')}.items():
+    shared=member_of[a]&member_of[b]
+    if not shared:groups.append({'id':'P7A-ALT-'+eid,'origin':'architecture: in-source attributed alternative with no winner ('+eid+')','title_verbatim':raw_edges[eid][-1][2]['guard'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','options':[{'id':a,'label':REC[a]['raw']['citation'],'member_record_ids':[a],'dropped_inactive_ids':[]},{'id':b,'label':REC[b]['raw']['citation'],'member_record_ids':[b],'dropped_inactive_ids':[]}]})
+# P7A-ALT-CHHATHI-BKS-WINDOW dropped in REV4B (REV7B answers.2b: no quote joins CHHATHI-006/-010 as alternatives; precedence NOT_STATED)
+groups.append({'id':'P7A-ALT-CHHATHI-021','origin':'architecture: two alternatives stated inside CHHATHI_SHASHTHI_PUJA-021','title_verbatim':REC['CHHATHI_SHASHTHI_PUJA-021']['raw']['interpretation'],'status':'UNRESOLVED','default':'ALL_UNRESOLVED','record_alternatives':'CHHATHI_SHASHTHI_PUJA-021','options':[{'id':'FIVE_AND_SIX','label':'5th and 6th days','member_record_ids':['CHHATHI_SHASHTHI_PUJA-021'],'dropped_inactive_ids':[]},{'id':'SIX_ONLY','label':'6th day only','member_record_ids':['CHHATHI_SHASHTHI_PUJA-021'],'dropped_inactive_ids':[]}]})
+# edge-joint options where an in-source edge links members of a group
+for g in groups:
+    mem={i for o in g['options'] for i in o['member_record_ids']}
+    for e in EDGES:
+        if e['runtime'] and e['runtime']['mode'] in ('RESTRICT','CANCEL') and set(e['runtime']['targets'])&mem and e['source_relation']=='SAME_SOURCE':
+            g['options'].append({'id':'EDGE:'+e['id'],'label':'all members of this group in the edge source, with in-source edge '+e['id']+' applied','member_record_ids':sorted(mem),'dropped_inactive_ids':[],'edge_joint':True})
+member_of=collections.defaultdict(set)
+for g in groups:
+    for o in g['options']:
+        for i in o['member_record_ids']:member_of[i].add(g['id'])
+for x in records:x['variant_group_ids']=sorted(member_of.get(x['id'],[]))
+# ---------------- profiles & certificates ----------------
+profiles=[]
+for pid,ids in sorted(prof.items()):
+    act=pid.split('::')[0];rs=[REC[i] for i in ids];gating=[x for x in rs if x['role']=='GATING_CONDITION']
+    ex=[x['id'] for x in gating if x['execution_state']=='EXECUTABLE'];bl=[x for x in gating if x['execution_state']!='EXECUTABLE']
+    edge_bl=[e['id'] for e in EDGES if pid in e['target_profiles'] and e['source_relation']=='SAME_SOURCE' and not e['executable'] and not (e['runtime'] and e['runtime']['mode'] in ('CROSS_ACTIVITY_SCOPE_CONFIRMATION',))]
+    edge_ok=[e['id'] for e in EDGES if pid in e['target_profiles'] and e['executable']]
+    groups_here=sorted({g for x in gating for g in x['variant_group_ids']})
+    if not gating and any(x['role'].startswith('NOT_DECIDING') for x in rs):cert='NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED'
+    elif not gating:cert='NO_GATING_CONDITION' if any(x['role'].startswith('NON_GATING') for x in rs) else 'NO_RESOLVING_EVIDENCE'
+    elif not bl and not edge_bl:cert='COMPLETE'
+    elif ex:cert='PARTIAL'
+    else:cert='UNRESOLVED'
+    stages=sorted({s for x in gating if x['model'] for s in (lambda a:[v for n in ([a] if a else []) for v in (n.get('values',[]) if n.get('field')=='scope.stage' else [vv for c in n.get('args',[]) if c.get('field')=='scope.stage' for vv in c['values']])])(x['model']['applicability'])})
+    w=rs[0]
+    profiles.append({'id':pid,'activity_id':act,'work_key':w['work_key'],'edition_family':w['edition_family'],'layer':w['layer'],'source_classes':sorted({x['raw']['source_class'] for x in rs}),'record_ids':ids,
+      'gating_record_ids':[x['id'] for x in gating],'executable_record_ids':ex,'non_gating_record_ids':[x['id'] for x in rs if x['role'].startswith('NON_GATING')],'non_resolving_record_ids':[x['id'] for x in rs if x['role'] in ('NON_RESOLVING_EVIDENCE','SUBTYPE_UNBOUND_EVIDENCE','MODERN_FACTOR_OUT_OF_SCOPE')],'not_deciding_record_ids':[x['id'] for x in rs if x['role'].startswith('NOT_DECIDING')],
+      'certificate':cert,'blockers':[{'record_id':x['id'],'execution_state':x['execution_state'],'code':x['blocker_code'],'detail':x['blocker_detail'],'citation':x['raw']['citation'],'factor':x['factor_normalized']} for x in bl]+[{'edge_id':e,'code':'IN_SOURCE_EDGE_NOT_EXECUTABLE','detail':next(z['not_executable_reason'] for z in EDGES if z['id']==e)} for e in edge_bl],
+      'executable_edges':edge_ok,'variant_group_ids':groups_here,'stages':stages,
+      'stated_factors':sorted({x['factor_normalized'] for x in gating}),'certificate_basis':'COMPLETE iff >=1 gating condition, every gating condition of this source/edition/layer executable, and every same-source edge targeting it executable; unstated factors are NOT_STATED_IN_TEXTS and do not block (owner decision relayed by J, 2026-11-12).'})
+PROF={p['id']:p for p in profiles}
+for x in records:x['profile_certificate']=PROF[x['profile_id']]['certificate'] if x['active'] else None
+# ---------------- factor coverage ----------------
+FACTORS=sorted(set(json.loads((S/'activity_factor_matrix.json').read_text())['factors'])|{x['factor_normalized'] for x in records})
+coverage={}
+for act in RAW:
+    rs=[x for x in records if x['activity_id']==act];row={}
+    for f in FACTORS:
+        fr=[x for x in rs if x['factor_normalized']==f]
+        act_g=[x for x in fr if x['active'] and x['role']=='GATING_CONDITION']
+        if f in MODERN:
+            ret=[x for x in fr if x['text_tied_retained'] and x['active']]
+            status='TEXT_TIED_RETAINED' if ret else 'modern_factor_out_of_scope'
+        else:status='STATED' if act_g else 'NOT_STATED_IN_TEXTS'
+        row[f]={'status':status,'gating_record_ids':[x['id'] for x in act_g],'executable':[x['id'] for x in act_g if x['execution_state']=='EXECUTABLE'],'non_resolving_or_nongating_ids':[x['id'] for x in fr if x['active'] and x['role']!='GATING_CONDITION'],'provenance_only_ids':[x['id'] for x in fr if not x['active']]}
+    coverage[act]=row
+# ---------------- activity table ----------------
+PRIOR=['sagai_vagdana','simantonnayana','chhathi_shashthi_puja','griha_pravesh_new','griha_pravesh_after_travel','griha_pravesh_old','vivah','travel']
+acts=[]
+for act in PRIOR+[a for a in RAW if a not in PRIOR]:
+    rs=[x for x in records if x['activity_id']==act];ps=[p for p in profiles if p['activity_id']==act]
+    g=[x for x in rs if x['role']=='GATING_CONDITION']
+    acts.append({'id':act,'priority':act in PRIOR,'records_total':len(rs),'provenance_only':sum(not x['active'] for x in rs),'active':sum(x['active'] for x in rs),'gating':len(g),
+      'models_complete':sum(x['execution_state']=='EXECUTABLE' for x in g),'models_partial':sum(x['execution_state']=='PARTIAL' for x in g),'models_unresolved':sum(x['execution_state'] in ('NON_EXECUTABLE','NOT_FORMALIZED') for x in g),
+      'non_gating':sum(x['role'].startswith('NON_GATING') for x in rs),'non_resolving':sum(x['role'] in ('NON_RESOLVING_EVIDENCE','SUBTYPE_UNBOUND_EVIDENCE') for x in rs),
+      'profiles':len(ps),'profiles_complete':[p['id'] for p in ps if p['certificate']=='COMPLETE'],'profiles_partial':sum(p['certificate']=='PARTIAL' for p in ps),'profiles_unresolved':sum(p['certificate']=='UNRESOLVED' for p in ps),'profiles_no_gating':sum(p['certificate'] in ('NO_GATING_CONDITION','NO_RESOLVING_EVIDENCE') for p in ps),'profiles_pair_support_unresolved_only':sum(p['certificate']=='NO_DECIDING_EVIDENCE_PAIR_SUPPORT_UNRESOLVED' for p in ps),'not_deciding_gating_latent':sum(x['role'].startswith('NOT_DECIDING') for x in rs)})
+dump('normalized_corpus.json',{'kind':'normalized_corpus','version':V,'source':'frozen_rev7/rules.json','reported_revision':'UNREPORTED','revision_independently_verified':False,'counts':counts,'records':records,'retired_edges':retired})
+dump('profiles.json',{'kind':'profiles','version':V,'profiles':profiles,'policy':'One profile = activity x normalized source work x edition family x root/commentary layer. No union across profiles; no cross-source precedence.','work_key_aliases':ALIASES})
+dump('precedence.json',{'kind':'precedence','version':V,'edges':EDGES,'retired':retired,'policy':'Edges apply only when winner and target share source work, edition family and layer (owner decision relayed by J). Raw edge objects are copied verbatim from frozen precedence_rev4-7.json; p6_edge_fixes supersede rev6 P6-EDGE-003/006.'})
+for g in groups:
+    srcs={(REC[i]['work_key'],REC[i]['edition_family'],REC[i]['layer']) for o in g['options'] for i in o['member_record_ids']}
+    g['scope']='IN_SOURCE' if (g['id'].startswith('P7A-ALT') or len(srcs)==1) else 'CROSS_SOURCE'
+    g['sources']=sorted('::'.join(x) for x in srcs)
+dump('variants.json',{'kind':'variants','version':V,'groups':groups,'default_policy':'ALL_UNRESOLVED. IN_SOURCE groups (all members from one source/edition/layer, or architecture P7A-ALT groups for alternatives a single record or source states) are expanded inside the profile; differing outcomes give profile VARIANT. CROSS_SOURCE groups are never resolved inside a profile: each source keeps its own reading and disagreement surfaces as activity-level VARIANT (no cross-source precedence). Selecting an option (caller choice, never automatic) disables the member records of the other options of that group for that evaluation.'})
+dump('coverage.json',{'kind':'coverage','version':V,'factors':FACTORS,'modern_factors':sorted(MODERN),'activities':coverage,'activity_table':acts})
+print(json.dumps(counts,indent=1));print('profiles',C(p['certificate'] for p in profiles));print('edges',len(EDGES),C((e['source_relation'],e['executable']) for e in EDGES));print('groups',len(groups))
+for a in acts[:8]:print(a['id'],a['gating'],a['models_complete'],a['models_partial'],a['models_unresolved'],len(a['profiles_complete']),a['profiles_partial'],a['profiles_unresolved'],a['profiles_no_gating'])
+print([p['id'] for p in profiles if p['certificate']=='COMPLETE'])

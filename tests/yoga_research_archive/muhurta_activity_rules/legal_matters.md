@@ -2,7 +2,7 @@
 
 
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 
 ### LEGAL_MATTERS-001
@@ -11,7 +11,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Filing suit: Ashvini,Rohini,Mrigashira,Pushya,UPhalguni,Hasta,Chitra,Anuradha,Dhanishtha,Revati; no Tue/Sat.
 
@@ -21,7 +21,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: LEGAL_MATTERS-001@pass1
+- supersedes: LEGAL_MATTERS-001@rev1
 
 - split_children: ['LEGAL_MATTERS-001-C01', 'LEGAL_MATTERS-001-C02']
 
@@ -32,7 +32,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: source_bundle / split_parent_retained
 
-- Revision/change: pass2 / changed_and_split
+- Revision/change: rev2 / changed_and_split
 
 - [Interp.] Jupiter trikona; no malefic sixth; lagna/sixth lords far apart; Aries lagna or navamsha; benefics kendras imply peace. Do not override legal deadlines.
 
@@ -42,7 +42,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - URL: https://archive.org/details/in.ernet.dli.2015.128092
 
-- supersedes: LEGAL_MATTERS-002@pass1
+- supersedes: LEGAL_MATTERS-002@rev1
 
 - split_children: ['LEGAL_MATTERS-002-C01', 'LEGAL_MATTERS-002-C02', 'LEGAL_MATTERS-002-C03', 'LEGAL_MATTERS-002-C04', 'LEGAL_MATTERS-002-C05']
 
@@ -53,7 +53,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit star list as parent LEGAL_MATTERS-001.
 
@@ -69,13 +69,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: section names the activity: "Filing Lawsuits"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-001; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-001-C02
@@ -84,7 +84,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit rejectsTue/Sat; do not misslegaldeadlines.
 
@@ -100,13 +100,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-001
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-001; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C01
@@ -115,7 +115,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit Jupitertrikona.
 
@@ -131,13 +131,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C02
@@ -146,7 +146,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit nomalefic6.
 
@@ -162,13 +162,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C03
@@ -177,7 +177,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit lagna/sixthlords farapart; numericorb unspecified.
 
@@ -193,13 +193,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C04
@@ -208,7 +208,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman filing suit Arieslagna OR Ariesnavamsha.
 
@@ -224,13 +224,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-002-C05
@@ -239,7 +239,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition / single_editorial_condition
 
-- Revision/change: pass2 / split
+- Revision/change: rev2 / split
 
 - [Interp.] Raman beneficskendras indicatepeace, not permissiontoignoreotherclauses.
 
@@ -255,13 +255,13 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - source_activity_pair_support_basis: Raman "Filing Lawsuits" section (printed p.176)
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: LEGAL_MATTERS-002
 
 - condition_context: Inherits activity, stage, prerequisites and all limiting context of retained parent LEGAL_MATTERS-002; source bundle remains authoritative.
 
-- pass7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
+- rev7c_quote_locator: Raman, Muhurtha 1948, printed p.176 (sources/raman.pdf pdf 164, page image)
 
 
 ### LEGAL_MATTERS-003
@@ -270,7 +270,7 @@ Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision.
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass3 / new_evidence_pass3
+- Revision/change: rev3 / new_evidence_rev3
 
 - [Interp.] Ashlesha supports vivada; dispute stage, not a promise of judicial outcome.
 

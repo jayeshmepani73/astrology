@@ -22,10 +22,10 @@ D['model']={'type':'object','required':['effect','predicate','applicability','gr
  'grade':{'type':['string','null']},'limitations':{'type':'array','items':{'type':'string'}},'endpoints':str_(),'formalization':str_(),'model_origin':str_(),
  'alternatives':{'type':'object','additionalProperties':{'$ref':'#/$defs/predicate'}},'alternative_group':{'type':'string'},
  'day_count':{'type':'object','required':['event','event_date_field','candidate_date_field','ordinal_field','origin_convention','evaluation','readings','variant_label','default_reading','search','day_boundary','divergence'],'properties':{'origin_convention':{'enum':['NOT_STATED','STATED_EVENT_DAY_IS_DAY_1','STATED_NEXT_DAY_IS_DAY_1']},'evaluation':{'enum':['DUAL_READING','SINGLE_READING']},'readings':{'type':'object','required':['A','B']},'variant_label':{'const':'counting origin not stated in text'},'default_reading':{'type':'null'},'search':{'type':'object','required':['files','pins','result']}}}}}
-ROLES=['PROVENANCE_ONLY','NON_RESOLVING_EVIDENCE','SUBTYPE_UNBOUND_EVIDENCE','MODERN_FACTOR_OUT_OF_SCOPE','GATING_CONDITION','NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D','NOT_DECIDING:UNTAGGED_PAIR_SUPPORT']
+ROLES=['PROVENANCE_ONLY','NON_RESOLVING_EVIDENCE','SUBTYPE_UNBOUND_EVIDENCE','MODERN_FACTOR_OUT_OF_SCOPE','GATING_CONDITION','NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_REV7D','NOT_DECIDING:UNTAGGED_PAIR_SUPPORT']
 D['record']={'type':'object','required':['id','activity_id','raw','ledger','active','profile_id','role','execution_state','model','variant_group_ids','profile_certificate','support_class','factor_normalized'],
  'properties':{'id':str_(),'activity_id':str_(),'raw':{'type':'object','required':['id','factor','interpretation','citation']},
- 'ledger':{'enum':['ACTIVE','PROVENANCE_SOURCE_BUNDLE','PROVENANCE_ARCHITECT_EXCLUDED','PROVENANCE_SOURCE_BUNDLE_AND_ARCHITECT_EXCLUDED']},'active':{'type':'boolean'},
+ 'ledger':{'enum':['ACTIVE','PROVENANCE_SOURCE_BUNDLE','PROVENANCE_SPEC_EXCLUDED','PROVENANCE_SOURCE_BUNDLE_AND_SPEC_EXCLUDED']},'active':{'type':'boolean'},
  'role':{'anyOf':[{'enum':ROLES},{'type':'string','pattern':'^NON_GATING:[A-Z0-9_]+$'}]},
  'execution_state':{'enum':[None,'EXECUTABLE','PARTIAL','NON_EXECUTABLE','NOT_FORMALIZED']},'model':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/model'}]},
  'variant_group_ids':{'type':'array','items':{'type':'string'}},'hora_term_semantics':{'enum':[None,'CLASSICAL_TIME_OF_DAY_NOT_PLANETARY_HORA','D2_VARGA_DIVISION_NOT_PLANETARY_HORA','AMBIGUOUS_NOT_IMPLEMENTED']}},
@@ -57,6 +57,6 @@ D['definition']={'type':'object','required':['id','term','kind','field','members
   'predicate':{'oneOf':[{'type':'null'},{'$ref':'#/$defs/predicate'}]},'source':SRC,'conflicts_with':{'type':'array','items':{'type':'string'}},
   'unlocks':{'type':'array','items':{'type':'object','required':['record_id','scope'],'properties':{'scope':{'enum':['same_text','same_tradition','cross_source']}}}}}}
 D['definitions']={'type':'object','required':['kind','version','policy','token_map','excluded_tokens','witnesses','definitions','terms_not_stated_in_records'],'properties':{'kind':{'const':'definitions_registry'},'definitions':{'type':'array','minItems':1,'items':{'$ref':'#/$defs/definition'}}}}
-out={'$schema':S,'$id':'urn:jayesh:muhurta-activity-extract:4.0.0','title':'Muhurta activity rules — pass-4 architecture on frozen pass-7 corpus','description':'Validate an artifact with {"$ref":"#/$defs/<artifact>"}. Exact arithmetic: integers within +/-9007199254740991; no floats anywhere.','$defs':D}
+out={'$schema':S,'$id':'urn:jayesh:muhurta-activity-extract:4.0.0','title':'Muhurta activity rules — rev4 architecture on frozen rev7 corpus','description':'Validate an artifact with {"$ref":"#/$defs/<artifact>"}. Exact arithmetic: integers within +/-9007199254740991; no floats anywhere.','$defs':D}
 (P/'schema.json').write_text(json.dumps(out,indent=1)+'\n')
 print('ok')

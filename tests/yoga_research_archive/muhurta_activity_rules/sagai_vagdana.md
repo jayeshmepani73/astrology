@@ -2,11 +2,11 @@
 
 Modern engagement is not automatically identical to kanya-varana or vara-varana. Separate stages; no rule transfer without explicit mapping.
 
-Revision pass7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
+Revision rev7d (2026-11-13 17:45 IST). Each record shows its own last revision. P=typed witness, T=visually checked scan, W=unverified. VQ/TRANSCRIBED are literal short quotations; Interp. is our reading. No full classifier certificate. Pair-support tags here are research tags; the architecture build reads architecture/pair_support_tags.json.
 
 ## Applicability / exceptions / precedence
 
-See application_scope_pass6.json + application_scope_pass7.json, precedence_pass6.json + precedence_pass7.json, blocker_resolution_pass7.json, conflicts_pass7.json + conflicts_pass7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
+See application_scope_rev6.json + application_scope_rev7.json, precedence_rev6.json + precedence_rev7.json, blocker_resolution_rev7.json, conflicts_rev7.json + conflicts_rev7d.json. Records flagged general_rule_* are general-scope only. Source-local exceptions do not establish cross-book priority.
 
 
 ### SAGAI_VAGDANA-001
@@ -15,7 +15,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: source_bundle / split_parent_not_executable
 
-- Revision/change: pass3 / changed_pass3
+- Revision/change: rev3 / changed_rev3
 
 - [Interp.] Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars. Vara-varana separately: dhruva stars, Krittika and three Purvas.
 
@@ -27,7 +27,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः”
 
-- supersedes: SAGAI_VAGDANA-001@pass2
+- supersedes: SAGAI_VAGDANA-001@rev2
 
 - split_children: ['SAGAI_VAGDANA-001-P3C01', 'SAGAI_VAGDANA-001-P3C02']
 
@@ -38,7 +38,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: evidence_assertion / scope_or_crossreference_not_executable
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] MC6.11 requires an auspicious day specifically for vara-vriti (groom selection). It supplies no numeric weekday whitelist; do not silently extend its performer/stage clause to every modern sagai.
 
@@ -54,20 +54,20 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support_basis: verse names the activity: "वरवृतिं वस्त्रयज्ञोपवीतादिना"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
-- supersedes: SAGAI_VAGDANA-002@pass3
+- supersedes: SAGAI_VAGDANA-002@rev3
 
-- pass7c_quote_locator: MC 6.11 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 6.11 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "MC6.11 requires an auspicious day specifically for vara-vriti (groom selection). It supplies no numeric weekday whitelist; do not silently extend its performer/stage clause to every modern sagai.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -90,7 +90,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars.
 
@@ -102,34 +102,34 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः”
 
-- Context quote (pass7c) [VQ] “विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः”
+- Context quote (rev7c) [VQ] “विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "स्यादनु कन्यावरणं हि"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SAGAI_VAGDANA-001
 
-- supersedes: SAGAI_VAGDANA-001-P3C01@pass3
+- supersedes: SAGAI_VAGDANA-001-P3C01@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAGAI_VAGDANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 6.10 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 6.10 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- pass7c_note: e-text reads "वभ्वाग्नेयैः" (Dhanishtha reading of the record not re-derived here)
+- rev7c_note: e-text reads "वभ्वाग्नेयैः" (Dhanishtha reading of the record not re-derived here)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "Kanya-varana: Uttara Ashadha, Swati, Shravana, three Purvas, Anuradha, Dhanishtha, Krittika, or marriage-appropriate stars.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -152,7 +152,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_inherited_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Vara-varana, separately: dhruva stars, Krittika and three Purvas.
 
@@ -164,32 +164,32 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - [VQ] “विश्वस्वातीवैष्णवपूर्वात्रयमैत्रैर्वभ्वाग्नेयैर्वा करपीडोचितऋक्षैः”
 
-- Context quote (pass7c) [VQ] “ध्रुवयुतैर्वह्निपूर्वात्रयैराचरेत्”
+- Context quote (rev7c) [VQ] “ध्रुवयुतैर्वह्निपूर्वात्रयैराचरेत्”
 
 - source_activity_pair_support: direct_activity
 
 - source_activity_pair_support_basis: verse names the activity: "वरवृतिं वस्त्रयज्ञोपवीतादिना"
 
-- source_activity_pair_support_revision: pass7c
+- source_activity_pair_support_revision: rev7c
 
 - split_from: SAGAI_VAGDANA-001
 
-- supersedes: SAGAI_VAGDANA-001-P3C02@pass3
+- supersedes: SAGAI_VAGDANA-001-P3C02@rev3
 
 - condition_context: Retains source, authority, ritual stage, antecedents and limiting context of SAGAI_VAGDANA-001. Sibling alternatives/authority differences are NOT automatically conjuncts.
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7c_quote_locator: MC 6.11 (Wikisource typed e-text, sources/pass6/typed/mc_raw.txt)
+- rev7c_quote_locator: MC 6.11 (Wikisource typed e-text, sources/rev6/typed/mc_raw.txt)
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "Vara-varana, separately: dhruva stars, Krittika and three Purvas.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -212,7 +212,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_context
 
-- Revision/change: pass4 / changed_pass4
+- Revision/change: rev4 / changed_rev4
 
 - [Interp.] Jyotirgarga/Rajamartanda via Acaracudamani quoted here: kanya-samvarana allows ten months excluding Chaitra/Pausha; do not equate with every modern engagement.
 
@@ -226,18 +226,18 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- supersedes: SAGAI_VAGDANA-003@pass3
+- supersedes: SAGAI_VAGDANA-003@rev3
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-7282e6a53f82",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "Jyotirgarga/Rajamartanda via Acaracudamani quoted here: kanya-samvarana allows ten months excluding Chaitra/Pausha; do not equate with every modern engagement.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -260,7 +260,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Kanya-varana6.10 follows first satisfying/presenting clothes, ornaments, fruit and flowers; not the wedding hand-taking itself. No universal equation to modern sagai is supplied.
 
@@ -276,14 +276,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "Kanya-varana6.10 follows first satisfying/presenting clothes, ornaments, fruit and flowers; not the wedding hand-taking itself. No universal equation to modern sagai is supplied.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -306,7 +306,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass4 / new_evidence_pass4
+- Revision/change: rev4 / new_evidence_rev4
 
 - [Interp.] Vara-vriti6.11 is performed by a Brahmin or the girl’s brother, with clothing/sacred-thread gifts, songs and instruments on an auspicious day. Performer alternatives are not concurrent requirements.
 
@@ -322,14 +322,14 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass4):
+- Scope contract (rev4):
 ```json
 {
   "source_profile_id": "WITNESS-3d62601a929b",
   "activity_scope": "selection rite, not automatically modern ring engagement",
   "predicate_as_indexed": "Vara-vriti6.11 is performed by a Brahmin or the girl’s brother, with clothing/sacred-thread gifts, songs and instruments on an auspicious day. Performer alternatives are not concurrent requirements.",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass4_review": "selected_source_passages_re_read",
+  "rev4_review": "selected_source_passages_re_read",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited; no forced sunrise/elapsed-day/half-open convention",
@@ -352,7 +352,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Varana (wooing) is to be done under Krittika, Svati or the Purva stars. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -368,7 +368,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-5d7bf646cc6a",
@@ -376,7 +376,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Varana (wooing) is to be done under Krittika, Svati or the Purva stars. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -394,7 +394,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same varana star rule (Krittika, Svati, Purvas); independent Maitrayaniya-school witness. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -410,7 +410,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-0ce9e94b7980",
@@ -418,7 +418,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same varana star rule (Krittika, Svati, Purvas); independent Maitrayaniya-school witness. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -436,7 +436,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kathaka school: varana under Krittika, Svati, Purvas. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -452,7 +452,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-8af43d16f78a",
@@ -460,7 +460,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kathaka school: varana under Krittika, Svati, Purvas. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -478,7 +478,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Baudhayana: wooers (varan) are sent in udagayana. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -494,7 +494,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-543dea48e843",
@@ -502,7 +502,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Baudhayana: wooers (varan) are sent in udagayana. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -520,7 +520,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Baudhayana: wooers are sent in the waxing fortnight (apuryamana paksha). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -536,7 +536,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-543dea48e843",
@@ -544,7 +544,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Baudhayana: wooers are sent in the waxing fortnight (apuryamana paksha). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -562,7 +562,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Baudhayana: wooers are sent under a puṇya (auspicious) nakshatra; the list is not given in this sutra. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -578,7 +578,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-543dea48e843",
@@ -586,7 +586,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Baudhayana: wooers are sent under a puṇya (auspicious) nakshatra; the list is not given in this sutra. Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -604,7 +604,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Baudhayana: an even number (yugman) of Brahmins are sent as wooers; if the girl is given together with gifts (dakshina), no wooers are sent (1.1.16). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.
 
@@ -620,7 +620,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-543dea48e843",
@@ -628,7 +628,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Baudhayana: an even number (yugman) of Brahmins are sent as wooers; if the girl is given together with gifts (dakshina), no wooers are sent (1.1.16). Scope: wooing/varana (sending wooers / choosing), not automatically a modern ring engagement; transfer to sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -646,7 +646,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kanya-varana (formal choosing of the girl) on a day of panchanga purity (tithi, vara, nakshatra, yoga, karana pure); specific tithi list not given. Scope: varana, not automatically modern ring sagai.
 
@@ -662,7 +662,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -670,7 +670,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kanya-varana (formal choosing of the girl) on a day of panchanga purity (tithi, vara, nakshatra, yoga, karana pure); specific tithi list not given. Scope: varana, not automatically modern ring sagai.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -688,7 +688,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same: panchanga purity includes yoga (no list).
 
@@ -704,7 +704,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -712,7 +712,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same: panchanga purity includes yoga (no list).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -730,7 +730,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same: panchanga purity includes karana (no list).
 
@@ -746,7 +746,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -754,7 +754,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same: panchanga purity includes karana (no list).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -772,7 +772,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kanya-varana with Moon strength.
 
@@ -788,7 +788,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -796,7 +796,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kanya-varana with Moon strength.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -814,7 +814,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kanya-varana with tara strength.
 
@@ -830,7 +830,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -838,7 +838,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kanya-varana with tara strength.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -856,7 +856,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Or at the rising of a marriage star/lagna ("vivāhabhasyodaye"); reading Interp.
 
@@ -872,7 +872,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -880,7 +880,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Or at the rising of a marriage star/lagna (\"vivāhabhasyodaye\"); reading Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -898,7 +898,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The groom has the varana done at the girl's house with ornaments, flowers, betel, fruits, scents, white cloth, music and blessings; then her father gives her.
 
@@ -914,7 +914,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -922,7 +922,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The groom has the varana done at the girl's house with ornaments, flowers, betel, fruits, scents, white cloth, music and blessings; then her father gives her.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -940,7 +940,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Varana materials: ornaments, flowers, betel, fruit, scent, akshata, white cloths, songs and instruments, blessings.
 
@@ -956,7 +956,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -964,7 +964,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Varana materials: ornaments, flowers, betel, fruit, scent, akshata, white cloths, songs and instruments, blessings.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -982,7 +982,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (auspicious acts): the weekday-forbidden muhurtas are to be avoided in auspicious acts.
 
@@ -998,7 +998,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -1006,7 +1006,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (auspicious acts): the weekday-forbidden muhurtas are to be avoided in auspicious acts.",
   "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1024,7 +1024,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General: Vishti not desired in mangala.
 
@@ -1040,7 +1040,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -1048,7 +1048,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General: Vishti not desired in mangala.",
   "source_activity_pair_support": "general_rule_auspicious_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1066,7 +1066,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] General (all acts): Parigha first half and initial ghatikas of Vishkambha, Vajra, Ganda, Atiganda, Vyaghata, Shula condemned.
 
@@ -1082,7 +1082,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-94c0054e8e8c",
@@ -1090,7 +1090,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "General (all acts): Parigha first half and initial ghatikas of Vishkambha, Vajra, Ganda, Atiganda, Vyaghata, Shula condemned.",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1108,7 +1108,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same Garuda general yoga-ghatika rule (all acts).
 
@@ -1124,7 +1124,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-c7bd790ca360",
@@ -1132,7 +1132,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Garuda general yoga-ghatika rule (all acts).",
   "source_activity_pair_support": "general_rule_all_acts_scope_stated_by_source",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1150,7 +1150,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Vagdana avoids the first day of the month (māsādya), rikta tithis, ashtami and navami. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1166,11 +1166,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1178,7 +1178,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Vagdana avoids the first day of the month (māsādya), rikta tithis, ashtami and navami. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1196,7 +1196,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Requires a day with Moon and tara strength. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1212,11 +1212,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1224,7 +1224,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Requires a day with Moon and tara strength. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1242,7 +1242,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Requires Moon strength (same clause as S15). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1258,11 +1258,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1270,7 +1270,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Requires Moon strength (same clause as S15). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1288,7 +1288,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Requires a day pure in the five limbs (pañcāṅgaśuddhi); which yogas are impure is NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1304,11 +1304,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1316,7 +1316,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Requires a day pure in the five limbs (pañcāṅgaśuddhi); which yogas are impure is NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1334,7 +1334,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Same pañcāṅgaśuddhi clause; karana purity criteria are NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1350,11 +1350,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1362,7 +1362,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same pañcāṅgaśuddhi clause; karana purity criteria are NOT listed here (cross-reference). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1380,7 +1380,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Under the stars prescribed for marriage (cross-reference to marriage stars). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1396,11 +1396,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1408,7 +1408,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Under the stars prescribed for marriage (cross-reference to marriage stars). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1426,7 +1426,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] On a weekday other than Tuesday. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1442,11 +1442,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1454,7 +1454,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "On a weekday other than Tuesday. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1472,7 +1472,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The girl is chosen (varayet) together with a group of elderly Brahmins, with fragrances, garlands, rice and fruit. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1488,11 +1488,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1500,7 +1500,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The girl is chosen (varayet) together with a group of elderly Brahmins, with fragrances, garlands, rice and fruit. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1518,7 +1518,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Shachi (Indrani) is worshipped first. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1534,11 +1534,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1546,7 +1546,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shachi (Indrani) is worshipped first. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1564,7 +1564,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Shachi puja comes first, then everything else. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1580,11 +1580,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Kasyapa Samhita as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf537.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf537.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1592,7 +1592,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Shachi puja comes first, then everything else. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1610,7 +1610,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Jyotirnibandha (as quoted): Uttarashadha, the three Purvas, Shravana, Dhanishtha, Ashvini, Krittika, Anuradha, or the marriage stars (decoding given by the nibandha itself). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1626,11 +1626,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Jyotirnibandha as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1638,7 +1638,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Jyotirnibandha (as quoted): Uttarashadha, the three Purvas, Shravana, Dhanishtha, Ashvini, Krittika, Anuradha, or the marriage stars (decoding given by the nibandha itself). Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1656,7 +1656,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] The chooser faces west and chooses the girl, who faces east, with fruit etc. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1672,11 +1672,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: Jyotirnibandha as quoted by Samskara Ratnamala; original not seen
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1684,7 +1684,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "The chooser faces west and chooses the girl, who faces east, with fruit etc. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1702,7 +1702,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Another smriti (as quoted): vagdana in a month fit for marriage. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1718,11 +1718,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - quoted_authority: unnamed smrtyantara as quoted by Samskara Ratnamala
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1730,7 +1730,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Another smriti (as quoted): vagdana in a month fit for marriage. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1748,7 +1748,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Prayoga: at an auspicious muhurta indicated by an astrologer; no clock-time stated. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1762,11 +1762,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: cross_reference_interp
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1774,7 +1774,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Prayoga: at an auspicious muhurta indicated by an astrologer; no clock-time stated. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1792,7 +1792,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Prayoga: the groom's father and party go to the girl's house after seeing omens and sit in the courtyard. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1806,11 +1806,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1818,7 +1818,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Prayoga: the groom's father and party go to the girl's house after seeing omens and sit in the courtyard. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1836,7 +1836,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Prayoga: omens are observed before setting out (śakuna-darśana); which omens count is not stated here. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.
 
@@ -1850,11 +1850,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: cross_reference_interp
 
-- scan_image: sources/pass5/scan_checks/rm_pdf538.jpg
+- scan_image: sources/rev5/scan_checks/rm_pdf538.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-dc486a56fd0d",
@@ -1862,7 +1862,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Prayoga: omens are observed before setting out (śakuna-darśana); which omens count is not stated here. Scope: kanya-varana/vagdana (formal betrothal) as the nibandha uses the term; equivalence to a modern ring sagai is Interp.",
   "source_activity_pair_support": "cross_reference_interp",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1880,7 +1880,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Kumari-varana (and gift, mekhala-bandha) is auspicious after the 5th year from birth or conception. HISTORICAL source statement only; must not be operationalised (modern legal marriage-age law governs).
 
@@ -1894,13 +1894,13 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf92.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf92.jpg
 
 - execution_status: research_only_scope_compilation_required
 
 - safety_scope: historical_child_age_rule_do_not_implement
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -1908,7 +1908,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Kumari-varana (and gift, mekhala-bandha) is auspicious after the 5th year from birth or conception. HISTORICAL source statement only; must not be operationalised (modern legal marriage-age law governs).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1926,7 +1926,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Parallel of S14 (same verse, attributed to no authority here): avoid māsādya day, rikta, ashtami, navami. The Hindi tika reads māsādya as Shukla pratipada (commentator layer, Interp.).
 
@@ -1940,11 +1940,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -1952,7 +1952,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Parallel of S14 (same verse, attributed to no authority here): avoid māsādya day, rikta, ashtami, navami. The Hindi tika reads māsādya as Shukla pratipada (commentator layer, Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -1970,7 +1970,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Parallel of S20: weekday other than Tuesday.
 
@@ -1984,11 +1984,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -1996,7 +1996,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Parallel of S20: weekday other than Tuesday.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2014,7 +2014,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Parallel of S15: Moon and tara strength.
 
@@ -2028,11 +2028,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -2040,7 +2040,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Parallel of S15: Moon and tara strength.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2058,7 +2058,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Parallel of S16: Moon strength.
 
@@ -2072,11 +2072,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - source_activity_pair_support: direct_activity
 
-- scan_image: sources/pass5/scan_checks/mp_pdf93.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf93.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -2084,7 +2084,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Parallel of S16: Moon strength.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2102,7 +2102,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass5 / new_evidence_pass5
+- Revision/change: rev5 / new_evidence_rev5
 
 - [Interp.] Hindi tika to v.144 ("sagai ka muhurta"): three Purvas, Krittika, three Uttaras and Rohini are best for choosing the groom (vara-varana subtype).
 
@@ -2118,11 +2118,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - commentary_layer: Hindi Bhashatika
 
-- scan_image: sources/pass5/scan_checks/mp_pdf92.jpg
+- scan_image: sources/rev5/scan_checks/mp_pdf92.jpg
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass5):
+- Scope contract (rev5):
 ```json
 {
   "source_profile_id": "WITNESS-cf45a3ba1c89",
@@ -2130,7 +2130,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Hindi tika to v.144 (\"sagai ka muhurta\"): three Purvas, Krittika, three Uttaras and Rohini are best for choosing the groom (vara-varana subtype).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass5_review": "selected_source_passage_read_pass5",
+  "rev5_review": "selected_source_passage_read_rev5",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2148,7 +2148,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Same Bhrigu quote: a death in either family after vagdana blocks the marriage (betrothal-relative condition).
 
@@ -2168,7 +2168,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2176,7 +2176,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Bhrigu quote: a death in either family after vagdana blocks the marriage (betrothal-relative condition).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2194,7 +2194,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7d / changed_pass7d
+- Revision/change: rev7d / changed_rev7d
 
 - [Interp.] Same Jyotishprakasha quote: after shanti and gift of a cow, the vagdana etc. are performed again (re-betrothal).
 
@@ -2216,11 +2216,11 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- pass7d_source_local_copy: sources/pass7/scan_checks/transcriptions_pass7.txt
+- rev7d_source_local_copy: sources/rev7/scan_checks/transcriptions_rev7.txt
 
-- pass7d changes (before values kept in rules.json pass7d_history): change_status, revision, scope_note
+- rev7d changes (before values kept in rules.json rev7d_history): change_status, revision, scope_note
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-25f02ff20ad8",
@@ -2228,7 +2228,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Same Jyotishprakasha quote: after shanti and gift of a cow, the vagdana etc. are performed again (re-betrothal).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2246,7 +2246,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Saptarshis (quoted): for the acts preceding marriage — enquiry, omen, varana (choosing), giving, Shachi worship etc. — the lagna at performance must be auspicious.
 
@@ -2266,7 +2266,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2274,7 +2274,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Saptarshis (quoted): for the acts preceding marriage — enquiry, omen, varana (choosing), giving, Shachi worship etc. — the lagna at performance must be auspicious.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2292,7 +2292,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Narada (quoted): kanya-varana on a day pure in the five limbs (panchanga-shuddha).
 
@@ -2312,7 +2312,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2320,7 +2320,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): kanya-varana on a day pure in the five limbs (panchanga-shuddha).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2338,7 +2338,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Narada (quoted): with Moon and tara strength.
 
@@ -2358,7 +2358,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2366,7 +2366,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): with Moon and tara strength.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2384,7 +2384,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Narada (quoted): "vivāhabhasyodaye vā" — in a marriage star or at its rising (exact sense of udaya here not settled; Interp.).
 
@@ -2404,7 +2404,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2412,7 +2412,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Narada (quoted): \"vivāhabhasyodaye vā\" — in a marriage star or at its rising (exact sense of udaya here not settled; Interp.).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2430,7 +2430,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Saptarshi view (as reported): for kanya-varana avoid Dhanishtha, Shravana, Ashvini; Purvashadha (apya), Ardra and the three Purvas are approved. CONFLICTS with Yavaneshvara (V6).
 
@@ -2450,7 +2450,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2458,7 +2458,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Saptarshi view (as reported): for kanya-varana avoid Dhanishtha, Shravana, Ashvini; Purvashadha (apya), Ardra and the three Purvas are approved. CONFLICTS with Yavaneshvara (V6).",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2476,7 +2476,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] Yavaneshvara (quoted): kanya-varana in Dhanishtha (vasu), Uttarashadha (vishva), Ardra (ishvara), the Purvas, U.Bhadrapada (ahir[budhnya]; decoding Interp.), Anuradha, Ashvini, Svati. Names Dhanishtha and Ashvini which the Saptarshi view avoids.
 
@@ -2496,7 +2496,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-2a38a3f5223d",
@@ -2504,7 +2504,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "Yavaneshvara (quoted): kanya-varana in Dhanishtha (vasu), Uttarashadha (vishva), Ardra (ishvara), the Purvas, U.Bhadrapada (ahir[budhnya]; decoding Interp.), Anuradha, Ashvini, Svati. Names Dhanishtha and Ashvini which the Saptarshi view avoids.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2522,13 +2522,13 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] SGS 1.6.4: when the words are uttered they ask for the girl, the householders facing east and the visitors facing west.
 
 - Citation: Sankhayana Grhyasutra 1.6.4
 
-- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+- Edition: GRETIL TEI transformation (local copy sources/rev5/sa_zAGkhAyanagRhyasUtra.txt)
 
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
@@ -2538,7 +2538,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-8cd02c23b664",
@@ -2546,7 +2546,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "SGS 1.6.4: when the words are uttered they ask for the girl, the householders facing east and the visitors facing west.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2564,13 +2564,13 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] SGS 1.6.2: on arrival they carry flowers, fruit, barley and a water-pot.
 
 - Citation: Sankhayana Grhyasutra 1.6.2
 
-- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+- Edition: GRETIL TEI transformation (local copy sources/rev5/sa_zAGkhAyanagRhyasUtra.txt)
 
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
@@ -2580,7 +2580,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-8cd02c23b664",
@@ -2588,7 +2588,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "SGS 1.6.2: on arrival they carry flowers, fruit, barley and a water-pot.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",
@@ -2606,13 +2606,13 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - Record/atomicity: atomic_condition_evidence / single_condition_with_explicit_context
 
-- Revision/change: pass7 / new_evidence_pass7
+- Revision/change: rev7 / new_evidence_rev7
 
 - [Interp.] SGS 1.6.5: when both sides agree they touch a full vessel mixed with flowers, unhusked grain, barley and gold.
 
 - Citation: Sankhayana Grhyasutra 1.6.5
 
-- Edition: GRETIL TEI transformation (local copy sources/pass5/sa_zAGkhAyanagRhyasUtra.txt)
+- Edition: GRETIL TEI transformation (local copy sources/rev5/sa_zAGkhAyanagRhyasUtra.txt)
 
 - URL: https://gretil.sub.uni-goettingen.de/gretil/corpustei/transformations/html/sa_zAGkhAyanagRhyasUtra.htm
 
@@ -2622,7 +2622,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
 
 - execution_status: research_only_scope_compilation_required
 
-- Scope contract (pass7):
+- Scope contract (rev7):
 ```json
 {
   "source_profile_id": "WITNESS-8cd02c23b664",
@@ -2630,7 +2630,7 @@ See application_scope_pass6.json + application_scope_pass7.json, precedence_pass
   "predicate_as_indexed": "SGS 1.6.5: when both sides agree they touch a full vessel mixed with flowers, unhusked grain, barley and gold.",
   "source_activity_pair_support": "direct_activity",
   "binding": "Only this work/edition and named or quoted authority; no geographic auto-selection",
-  "pass7_review": "selected_source_passage_read_pass7",
+  "rev7_review": "selected_source_passage_read_rev7",
   "scope_complete": false,
   "unknown_is_permission": false,
   "calendar_endpoints": "UNSTATED unless independently cited",

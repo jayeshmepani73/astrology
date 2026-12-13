@@ -1,7 +1,7 @@
 {
  "$schema": "https://json-schema.org/draft/2020-12/schema",
  "$id": "urn:jayesh:muhurta-activity-extract:4.0.0",
- "title": "Muhurta activity rules \u2014 pass-4 architecture on frozen pass-7 corpus",
+ "title": "Muhurta activity rules \u2014 rev4 architecture on frozen rev7 corpus",
  "description": "Validate an artifact with {\"$ref\":\"#/$defs/<artifact>\"}. Exact arithmetic: integers within +/-9007199254740991; no floats anywhere.",
  "$defs": {
   "field": {
@@ -413,8 +413,8 @@
      "enum": [
       "ACTIVE",
       "PROVENANCE_SOURCE_BUNDLE",
-      "PROVENANCE_ARCHITECT_EXCLUDED",
-      "PROVENANCE_SOURCE_BUNDLE_AND_ARCHITECT_EXCLUDED"
+      "PROVENANCE_SPEC_EXCLUDED",
+      "PROVENANCE_SOURCE_BUNDLE_AND_SPEC_EXCLUDED"
      ]
     },
     "active": {
@@ -429,7 +429,7 @@
         "SUBTYPE_UNBOUND_EVIDENCE",
         "MODERN_FACTOR_OUT_OF_SCOPE",
         "GATING_CONDITION",
-        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_PASS7D",
+        "NOT_DECIDING:PAIR_SUPPORT_UNRESOLVED_REV7D",
         "NOT_DECIDING:UNTAGGED_PAIR_SUPPORT"
        ]
       },

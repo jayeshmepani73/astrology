@@ -4,7 +4,7 @@ Research date: 7 November 2026 (IST / Asia–Calcutta).
 
 ## 1. Status and limits — read first
 
-**Substantial but incomplete research tranche, NOT an exhaustive corpus or a production-ready lossless rule architecture.** There are 59 activity files, 214 activity-indexed evidence records, and an explicit 36-factor audit. Every requested activity has a file; a file is NOT a claim that its rules have been fully recovered. One record may contain several conditions and still has only one primary factor tag. The matrix therefore audits **primary-tag extraction**, not every word in the records, and is not an executable whitelist. Shared rules below are not automatically inherited into every cell.
+**Substantial but incomplete research tranche, NOT an exhaustive corpus or a production-ready lossless the rule specificationure.** There are 59 activity files, 214 activity-indexed evidence records, and an explicit 36-factor audit. Every requested activity has a file; a file is NOT a claim that its rules have been fully recovered. One record may contain several conditions and still has only one primary factor tag. The matrix therefore audits **primary-tag extraction**, not every word in the records, and is not an executable whitelist. Shared rules below are not automatically inherited into every cell.
 
 Primary-work typed witnesses, scan-derived OCR and modern commentary are deliberately distinguished. Most Sanskrit typed witnesses lack an identified printed edition. Exact chapter/verse is supplied where present; unnumbered sections are identified by work/section/attributed authority and stable URL. **Missing edition/page/verse is an unresolved bibliographic gap, not silently supplied.** The Piyushadhara, Martanda, Ganapati and Jyotirnibandha editions have not been collated against these readings. This tranche does not satisfy that part of the requested exhaustive edition-level verification.
 
@@ -18,7 +18,7 @@ Historical medical, obstetric and sex-prediction claims are recorded only as his
 - Record status **P** = checked typed primary-work witness, printed edition uncollated; **T** = explicitly identified visually checked scan excerpt only; **W** = attributed/secondary web witness; **O** = OCR-derived preliminary, not visually scan-verified. Drik is a modern typed source, not classical authority, despite P status in the first-stage export.
 - Matrix **A** = at least one typed or scan record under this factor; **O** = only preliminary/attributed evidence under it; **U** = no independently indexed activity-specific record. A does not mean exhaustive, agreed or implementation-ready. A composite record under another factor can still mention this factor. Shared rules must be evaluated for scope, not treated as default permissions.
 
-## 2. Proposed lossless rule architecture (Interp.; design, not historical quotation)
+## 2. Proposed lossless the rule specificationure (Interp.; design, not historical quotation)
 
 Store evidence before decisions. Separate (1) source witness/edition, (2) exact passage, (3) attributed authority, (4) proposed reading, (5) activity/stage/person/region applicability, (6) astronomical inputs, (7) logical predicate, (8) effect: require/prefer/forbid/neutral, (9) exception and precise target, (10) conflicts. Keep versioned assertions rather than one blended allowlist.
 

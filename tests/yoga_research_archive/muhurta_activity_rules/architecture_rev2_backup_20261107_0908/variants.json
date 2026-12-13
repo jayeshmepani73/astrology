@@ -1,0 +1,1151 @@
+{
+  "kind": "variants",
+  "version": "2.0.0",
+  "groups": [
+    {
+      "id": "SIMANTA_MONTHS",
+      "conflict_or_shared_id": "C02",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "SIMANTONNAYANA-001",
+          "label": "MC 5.8–10",
+          "runnable": false,
+          "active_rule_ids": [
+            "SIMANTONNAYANA-001"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-001"
+          ]
+        },
+        {
+          "id": "SIMANTONNAYANA-007",
+          "label": "Raman, Muhurtha, 1948 first-edition witness, VII pp.57–58",
+          "runnable": false,
+          "active_rule_ids": [
+            "SIMANTONNAYANA-007-C01",
+            "SIMANTONNAYANA-007-C02",
+            "SIMANTONNAYANA-007-C03"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-007"
+          ]
+        },
+        {
+          "id": "SIMANTONNAYANA-010",
+          "label": "Dharmasindhu, Simantakala",
+          "runnable": false,
+          "active_rule_ids": [
+            "SIMANTONNAYANA-010"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-010"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "SIMANTA_WEEKDAYS",
+      "conflict_or_shared_id": "C02",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "SIMANTONNAYANA-002",
+          "label": "MC 5.8",
+          "runnable": false,
+          "active_rule_ids": [
+            "SIMANTONNAYANA-002"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-002"
+          ]
+        },
+        {
+          "id": "SIMANTONNAYANA-009",
+          "label": "Raman, Muhurtha, 1948 first-edition witness, VII p.57",
+          "runnable": false,
+          "active_rule_ids": [
+            "SIMANTONNAYANA-009"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-009"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "VIVAH_TITHI",
+      "conflict_or_shared_id": "C18",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "VIVAH-002",
+          "label": "MC 6.55",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-002"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-002"
+          ]
+        },
+        {
+          "id": "VIVAH-011",
+          "label": "Raman, Muhurtha, 1948 first-edition witness, IX pp.101–102",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-011-C01",
+            "VIVAH-011-C02",
+            "VIVAH-011-C03",
+            "VIVAH-011-C04"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-011"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "VIVAH_ABHIJIT",
+      "conflict_or_shared_id": "C07",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "VIVAH-007",
+          "label": "MC 6.52–55",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-007"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-007"
+          ]
+        },
+        {
+          "id": "VIVAH-014",
+          "label": "Drik, About Abhijit Muhurat",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-014"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-014"
+          ]
+        },
+        {
+          "id": "VIVAH-015",
+          "label": "Naradasamhita blog witness 27.144–148",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-015"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-015"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "VIVAH_GODHULI",
+      "conflict_or_shared_id": "C16",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "VIVAH-009",
+          "label": "MC 6.100–102",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-009"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-009"
+          ]
+        },
+        {
+          "id": "VIVAH-015",
+          "label": "Naradasamhita blog witness 27.144–148",
+          "runnable": false,
+          "active_rule_ids": [
+            "VIVAH-015"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-015"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "NEW_ENTRY_STARS",
+      "conflict_or_shared_id": "C17",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_CLASS",
+          "label": "MC classes with placement dependencies",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-002"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-002"
+          ]
+        },
+        {
+          "id": "NS_RATNAKOSHA",
+          "label": "Ratnakosha as quoted; not original independently verified",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-005"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-005"
+          ]
+        },
+        {
+          "id": "NS_VRDDHA_GARGA",
+          "label": "Vrddha Garga as quoted; not original independently verified",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-005"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-005"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "NEW_ENTRY_LAGNA",
+      "conflict_or_shared_id": "C18",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "GRIHA_PRAVESH_NEW-002",
+          "label": "MC 13.1",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-002"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-002"
+          ]
+        },
+        {
+          "id": "GRIHA_PRAVESH_NEW-007",
+          "label": "Raman, Muhurtha, 1948 first-edition witness, XII pp.135–136",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-007-C01",
+            "GRIHA_PRAVESH_NEW-007-C02",
+            "GRIHA_PRAVESH_NEW-007-C03",
+            "GRIHA_PRAVESH_NEW-007-C04",
+            "GRIHA_PRAVESH_NEW-007-C05",
+            "GRIHA_PRAVESH_NEW-007-C06",
+            "GRIHA_PRAVESH_NEW-007-C07"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-007"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "ENTRY_ASTA_SCOPE",
+      "conflict_or_shared_id": "C17",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "GRIHA_PRAVESH_NEW-008",
+          "label": "Drik 2026 griha-pravesha notes",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_NEW-008"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_NEW-008"
+          ]
+        },
+        {
+          "id": "GRIHA_PRAVESH_OLD-003",
+          "label": "MC 13.2",
+          "runnable": false,
+          "active_rule_ids": [
+            "GRIHA_PRAVESH_OLD-003"
+          ],
+          "provenance_rule_ids": [
+            "GRIHA_PRAVESH_OLD-003"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "TRAVEL_DEPARTURE",
+      "conflict_or_shared_id": "G18",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "GARGA",
+          "label": "Garga: house-to-house",
+          "runnable": false,
+          "active_rule_ids": [
+            "TRAVEL-007"
+          ],
+          "provenance_rule_ids": [
+            "TRAVEL-007"
+          ]
+        },
+        {
+          "id": "BHRGU",
+          "label": "Bhrgu: boundary-to-boundary",
+          "runnable": false,
+          "active_rule_ids": [
+            "TRAVEL-007"
+          ],
+          "provenance_rule_ids": [
+            "TRAVEL-007"
+          ]
+        },
+        {
+          "id": "BHARADVAJA",
+          "label": "Bharadvaja: arrow-distance",
+          "runnable": false,
+          "active_rule_ids": [
+            "TRAVEL-007"
+          ],
+          "provenance_rule_ids": [
+            "TRAVEL-007"
+          ]
+        },
+        {
+          "id": "VASISHTHA",
+          "label": "Vasishtha: outside town",
+          "runnable": false,
+          "active_rule_ids": [
+            "TRAVEL-007"
+          ],
+          "provenance_rule_ids": [
+            "TRAVEL-007"
+          ]
+        }
+      ],
+      "selection_note": "Selection records source choice only. It does not formalize unresolved prose, verify OCR, or establish religious precedence."
+    },
+    {
+      "id": "C01_KSHIPRA",
+      "conflict_or_shared_id": "C01",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_ABHIJIT_INCLUDED",
+          "label": "MC 2.6 includes Abhijit",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "BS_THREE_STARS",
+          "label": "BS 97.9 lists Hasta/Ashvini/Pushya; preserve 27/28-star question",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C03_SAMAVARTANA",
+      "conflict_or_shared_id": "C03",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_IMPORTED_DAY",
+          "label": "MC imports upanayana day",
+          "runnable": false,
+          "active_rule_ids": [
+            "SAMAVARTANA-001"
+          ],
+          "provenance_rule_ids": [
+            "SAMAVARTANA-001"
+          ]
+        },
+        {
+          "id": "NS_SURESHVARA",
+          "label": "NS quoted Sureshvara Tuesday/Saturday",
+          "runnable": false,
+          "active_rule_ids": [
+            "SAMAVARTANA-002"
+          ],
+          "provenance_rule_ids": [
+            "SAMAVARTANA-002"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C04_ANNAPRASHANA_JANMA",
+      "conflict_or_shared_id": "C04",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_SOME_AUTHORS",
+          "label": "MC some authors reject birth-star; not consensus",
+          "runnable": false,
+          "active_rule_ids": [
+            "ANNAPRASHANA-004"
+          ],
+          "provenance_rule_ids": [
+            "ANNAPRASHANA-004"
+          ]
+        },
+        {
+          "id": "NS_VASISHTHA",
+          "label": "NS quoting Vasishtha favours birth-star",
+          "runnable": false,
+          "active_rule_ids": [
+            "ANNAPRASHANA-008"
+          ],
+          "provenance_rule_ids": [
+            "ANNAPRASHANA-008"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C05_KRISHNA_END",
+      "conflict_or_shared_id": "C05",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "NS_SANSKRIT_THREE",
+          "label": "NS Sanskrit last three; exact syntax/scope unresolved",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "NS_MARATHI_FIVE",
+          "label": "NS Marathi last five; translation discrepancy",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C06_RECOVERY_PAKSHA",
+      "conflict_or_shared_id": "C06",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "NS_SANSKRIT_BAHULA",
+          "label": "Sanskrit bahula, dark fortnight",
+          "runnable": false,
+          "active_rule_ids": [
+            "BATH_AFTER_ILLNESS-001"
+          ],
+          "provenance_rule_ids": [
+            "BATH_AFTER_ILLNESS-001"
+          ]
+        },
+        {
+          "id": "NS_MARATHI_SHUKLA",
+          "label": "Marathi bright fortnight",
+          "runnable": false,
+          "active_rule_ids": [
+            "BATH_AFTER_ILLNESS-001"
+          ],
+          "provenance_rule_ids": [
+            "BATH_AFTER_ILLNESS-001"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C08_RAHU_OVERLAP",
+      "conflict_or_shared_id": "C08",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "DRIK_CHOGHADIYA_REJECT",
+          "label": "Modern choghadiya page recommends abandoning overlap",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "DRIK_RAHU_BENEFIC",
+          "label": "Modern Rahu page says benefic yogas prevail; scope unparsed",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C10_MAGHA_DIKSHA",
+      "conflict_or_shared_id": "C10",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "KP_MAGHA_PRAISE",
+          "label": "Same translation praises Magha intellectual growth",
+          "runnable": false,
+          "active_rule_ids": [
+            "DIKSHA-001",
+            "DIKSHA-004"
+          ],
+          "provenance_rule_ids": [
+            "DIKSHA-001",
+            "DIKSHA-004"
+          ]
+        },
+        {
+          "id": "KP_MAGHA_REJECT",
+          "label": "Same translation later prohibits Magha",
+          "runnable": false,
+          "active_rule_ids": [
+            "DIKSHA-001",
+            "DIKSHA-004"
+          ],
+          "provenance_rule_ids": [
+            "DIKSHA-001",
+            "DIKSHA-004"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C11_TUESDAY_LAND",
+      "conflict_or_shared_id": "C11",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "KP_TRANSLATION_ALLOW",
+          "label": "Tuesday included; short prior scan check supplied",
+          "runnable": false,
+          "active_rule_ids": [
+            "PROPERTY_PURCHASE-001",
+            "PROPERTY_PURCHASE-005"
+          ],
+          "provenance_rule_ids": [
+            "PROPERTY_PURCHASE-001",
+            "PROPERTY_PURCHASE-005"
+          ]
+        },
+        {
+          "id": "RAMAN_OCR_REJECT",
+          "label": "Raman OCR rejects Tuesday; not independently scan checked",
+          "runnable": false,
+          "active_rule_ids": [
+            "PROPERTY_PURCHASE-002"
+          ],
+          "provenance_rule_ids": [
+            "PROPERTY_PURCHASE-002"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C12_CHAITRA_INSTALLATION",
+      "conflict_or_shared_id": "C12",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "NS_MATSYA",
+          "label": "NS quoted Matsya permits Chaitra",
+          "runnable": false,
+          "active_rule_ids": [
+            "IDOL_PRATISHTHA-004"
+          ],
+          "provenance_rule_ids": [
+            "IDOL_PRATISHTHA-004"
+          ]
+        },
+        {
+          "id": "NS_NARADA",
+          "label": "NS quoted Narada rejects Chaitra",
+          "runnable": false,
+          "active_rule_ids": [
+            "IDOL_PRATISHTHA-004"
+          ],
+          "provenance_rule_ids": [
+            "IDOL_PRATISHTHA-004"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C13_INSTALLATION_AYANA",
+      "conflict_or_shared_id": "C13",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_UTTARAYANA",
+          "label": "Generic uttarayana condition",
+          "runnable": false,
+          "active_rule_ids": [
+            "IDOL_PRATISHTHA-001"
+          ],
+          "provenance_rule_ids": [
+            "IDOL_PRATISHTHA-001"
+          ]
+        },
+        {
+          "id": "NS_VAIKHANASA_SCOPE",
+          "label": "Named-deity dakshinayana exception, not a universal contradiction",
+          "runnable": false,
+          "active_rule_ids": [
+            "IDOL_PRATISHTHA-005"
+          ],
+          "provenance_rule_ids": [
+            "IDOL_PRATISHTHA-005"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C14_RESERVOIR_TIME",
+      "conflict_or_shared_id": "C14",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_SEASONAL",
+          "label": "MC 2.61 consecration seasonal rule; distinct from digging",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "NS_BHAVISHYA_WATER",
+          "label": "Quoted water-triggered reservoir consecration",
+          "runnable": false,
+          "active_rule_ids": [
+            "WELL_DIGGING-004"
+          ],
+          "provenance_rule_ids": [
+            "WELL_DIGGING-004"
+          ]
+        },
+        {
+          "id": "NS_DIPIKA_SEASON",
+          "label": "Quoted Dipika seasonal limits; no forced reconciliation",
+          "runnable": false,
+          "active_rule_ids": [
+            "WELL_DIGGING-004"
+          ],
+          "provenance_rule_ids": [
+            "WELL_DIGGING-004"
+          ]
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "C15_ABHUKTA_MULA",
+      "conflict_or_shared_id": "C15",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_QUOTED_NARADA",
+          "label": "Four ghatis, exact junction split uncollated",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "MC_QUOTED_VASISHTHA",
+          "label": "One/two-ghati description, exact split uncollated",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        },
+        {
+          "id": "MC_QUOTED_BRHASPATI",
+          "label": "One-ghati description, exact split uncollated",
+          "runnable": false,
+          "active_rule_ids": [],
+          "provenance_rule_ids": []
+        }
+      ],
+      "selection_note": "Preserved nonpriority source/language/scope option only, not a fully elaborated or executable tradition. Empty rule_ids points to the complete raw conflict section by conflict_or_shared_id, not an invented activity record."
+    },
+    {
+      "id": "P2-C01",
+      "conflict_or_shared_id": "P2-C01",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "PURANA_DAY6",
+          "label": "PURANA_DAY6",
+          "active_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-001",
+            "CHHATHI_SHASHTHI_PUJA-004"
+          ],
+          "provenance_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-001",
+            "CHHATHI_SHASHTHI_PUJA-004"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "PADDHATI_CUSTOM_6_OR_7",
+          "label": "PADDHATI_CUSTOM_6_OR_7",
+          "active_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-005"
+          ],
+          "provenance_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-005"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "VQ Brahmavaivarta2.43.46 “षष्ठाहे”; VQ Brahmakarmasamuccaya21 “षष्ठे सप्तमे वाह्नि यथाचारं”. Variant, not proof that the Purana forbids seventh. Printed editions U."
+    },
+    {
+      "id": "P2-C02",
+      "conflict_or_shared_id": "P2-C02",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "DRIK_QUALIFIED_LOKA",
+          "label": "DRIK_QUALIFIED_LOKA",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        },
+        {
+          "id": "REPORTED_FOOTER_UNVERIFIED",
+          "label": "REPORTED_FOOTER_UNVERIFIED",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        }
+      ],
+      "selection_note": "VQ Drik Bhadra-vasa: “the period when it resides in Swarga and Patala Loka it is considered auspicious”. A blanket footer ban was reported in research notes but not returned by the current refetch; that side is UNVERIFIED and not promoted to a confirmed verbatim conflict."
+    },
+    {
+      "id": "P2-C03",
+      "conflict_or_shared_id": "P2-C03",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "RAMAN_PRINTED_DHRUVA",
+          "label": "RAMAN_PRINTED_DHRUVA",
+          "active_rule_ids": [
+            "VIVAH-013"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-013"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "MC_GENERAL_YOGA_NOT_IDENTICAL_SCOPE",
+          "label": "MC_GENERAL_YOGA_NOT_IDENTICAL_SCOPE",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED Raman printed102/PDF95: “Dhruva”. Do not repair it to Vaidhriti. MC1.34–35 has the other general bad-yoga framework (Interp., not a direct same-scope contradiction)."
+    },
+    {
+      "id": "P2-C04",
+      "conflict_or_shared_id": "P2-C04",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "RAMAN_CHARA_OR_DUAL",
+          "label": "RAMAN_CHARA_OR_DUAL",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [
+            "MEDICINE_PREPARATION-002"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "RAMAN_REJECT_COMMON",
+          "label": "RAMAN_REJECT_COMMON",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [
+            "MEDICINE_PREPARATION-002"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED Raman printed168/PDF156: “Chara or Dwiswabhava”; same paragraph “Common signs should be invariably rejected.” Both retained. Kalaprakasika comparative reading remains separately preliminary unless its scan is checked."
+    },
+    {
+      "id": "P2-C05",
+      "conflict_or_shared_id": "P2-C05",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "RAMAN_CHECKED_LIST",
+          "label": "RAMAN_CHECKED_LIST",
+          "active_rule_ids": [
+            "UPANAYANA-008"
+          ],
+          "provenance_rule_ids": [
+            "UPANAYANA-008"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "MC_TYPED_LIST",
+          "label": "MC_TYPED_LIST",
+          "active_rule_ids": [
+            "UPANAYANA-002"
+          ],
+          "provenance_rule_ids": [
+            "UPANAYANA-002"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED Raman printed64/PDF67 rejects “11th, 12th”. Interp. MC5.40 includes11/12; this side has not received a new printed-edition check. Raman list actually hasShukla5, not first-pass OCR6."
+    },
+    {
+      "id": "P2-C06",
+      "conflict_or_shared_id": "P2-C06",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "ASVALAYANA_TIMED",
+          "label": "ASVALAYANA_TIMED",
+          "active_rule_ids": [
+            "VIVAH-016",
+            "VIVAH-017",
+            "VIVAH-018"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-016",
+            "VIVAH-017",
+            "VIVAH-018"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "SOME_ALL_TIMES",
+          "label": "SOME_ALL_TIMES",
+          "active_rule_ids": [
+            "VIVAH-019"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-019"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "VQ AsvGS1.4.1 “udag.ayana.āpūryamāṇa.pakṣe”; 1.4.2 “sārvakālam.eke.vivāham.” Alternative authorities within the same typed work, not silently resolved."
+    },
+    {
+      "id": "P2-C07",
+      "conflict_or_shared_id": "P2-C07",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "ASVALAYANA_FOURTH",
+          "label": "ASVALAYANA_FOURTH",
+          "active_rule_ids": [
+            "SIMANTONNAYANA-013"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-013"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "APASTAMBA_FIRST_FOURTH",
+          "label": "APASTAMBA_FIRST_FOURTH",
+          "active_rule_ids": [
+            "SIMANTONNAYANA-017",
+            "SIMANTONNAYANA-018"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-017",
+            "SIMANTONNAYANA-018"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "SANKHAYANA_FIRST_SEVENTH",
+          "label": "SANKHAYANA_FIRST_SEVENTH",
+          "active_rule_ids": [
+            "SIMANTONNAYANA-019"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-019"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "VASISTHA_4_6_8",
+          "label": "VASISTHA_4_6_8",
+          "active_rule_ids": [
+            "SIMANTONNAYANA-021"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-021"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "RAMAN_FIRST_5_7",
+          "label": "RAMAN_FIRST_5_7",
+          "active_rule_ids": [
+            "SIMANTONNAYANA-007-C01",
+            "SIMANTONNAYANA-007-C02"
+          ],
+          "provenance_rule_ids": [
+            "SIMANTONNAYANA-007-C01",
+            "SIMANTONNAYANA-007-C02"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "VQ AsvGS1.14.1 “caturthe.garbha.māse”; VQ Sankhayana1.22.1 “saptame.māsi.prathama.garbhe”. Apastamba14.1 givesfourth, VrddhaVasistha25.4 gives4/6/8 and Raman57 gives5/7 (Interp. from checked scans). First-pregnancy/prior-pumsavana qualifiers retained."
+    },
+    {
+      "id": "P2-C08",
+      "conflict_or_shared_id": "P2-C08",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_TOYA_RAKSHASA",
+          "label": "MC_TOYA_RAKSHASA",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        },
+        {
+          "id": "QUOTED_NARADA_RAKSHASA_SARPA",
+          "label": "QUOTED_NARADA_RAKSHASA_SARPA",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED MC6.54 printed375/PDF429 root “तोयरक्षौ”; quoted Narada there “रक्षःसार्पौ”. Mediated Narada quotation only. Toya could point to Ambu6 or Udakanatha13 in the day sequence; no silent choice or reconciliation."
+    },
+    {
+      "id": "P2-C09",
+      "conflict_or_shared_id": "P2-C09",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "MC_PIYUSHADHARA_WINDOW008",
+          "label": "MC_PIYUSHADHARA_WINDOW008",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        },
+        {
+          "id": "RAMAN_UNREPAIRED_WINDOW016",
+          "label": "RAMAN_UNREPAIRED_WINDOW016",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED Raman printed15/PDF20: “Bharani 4”, “Uttara 1”, “Moola 20”. MC6.49–51/Piyushadhara printed372–374/PDF426–428 gives Bharani24, UttaraPhalguni18, Mula56; PurvaAshadha24 versus Raman20 (Interp. of visually checked numbers). Raman Uttarabhadra number is not independently printed; leave null instead of supplying24."
+    },
+    {
+      "id": "P2-C10",
+      "conflict_or_shared_id": "P2-C10",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "RAMAN_NUPTIALS_WORDING",
+          "label": "RAMAN_NUPTIALS_WORDING",
+          "active_rule_ids": [],
+          "provenance_rule_ids": [],
+          "runnable": false
+        },
+        {
+          "id": "RAMAN_MARRIAGE_SEXUAL_UNION_WORDING",
+          "label": "RAMAN_MARRIAGE_SEXUAL_UNION_WORDING",
+          "active_rule_ids": [
+            "VIVAH-025"
+          ],
+          "provenance_rule_ids": [
+            "VIVAH-025"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "TRANSCRIBED Raman printed22/PDF27: favourable “nuptials”; adverse “sexual union” and “marriage”. No synonym normalization or invented resolution. Other listed natal-star activities exported individually."
+    },
+    {
+      "id": "P2-C11",
+      "conflict_or_shared_id": "P2-C11",
+      "tier": "T4",
+      "default": "ALL_UNRESOLVED",
+      "options": [
+        {
+          "id": "PURANA_DEVASENA",
+          "label": "PURANA_DEVASENA",
+          "active_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-011"
+          ],
+          "provenance_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-011"
+          ],
+          "runnable": false
+        },
+        {
+          "id": "MODERN_KATYAYANI",
+          "label": "MODERN_KATYAYANI",
+          "active_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-012"
+          ],
+          "provenance_rule_ids": [
+            "CHHATHI_SHASHTHI_PUJA-012"
+          ],
+          "runnable": false
+        }
+      ],
+      "selection_note": "VQ Brahmavaivarta2.43.5 “देवसेनाभिधा च सा”; VQ Drik modern account “देवी कात्यायनी अर्थात छठी दुर्गा”. Named identity variant; no theological harmonization asserted."
+    }
+  ],
+  "new_conflicts_raw": [
+    {
+      "id": "P2-C01",
+      "title": "Neonatal sixth day versus sixth/seventh customary option",
+      "unresolved_evidence": "VQ Brahmavaivarta2.43.46 “षष्ठाहे”; VQ Brahmakarmasamuccaya21 “षष्ठे सप्तमे वाह्नि यथाचारं”. Variant, not proof that the Purana forbids seventh. Printed editions U.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C02",
+      "title": "Bhadra qualified versus reported blanket ban — provisional",
+      "unresolved_evidence": "VQ Drik Bhadra-vasa: “the period when it resides in Swarga and Patala Loka it is considered auspicious”. A blanket footer ban was reported in research notes but not returned by the current refetch; that side is UNVERIFIED and not promoted to a confirmed verbatim conflict.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C03",
+      "title": "Raman Dhruva printed reading confirmed",
+      "unresolved_evidence": "TRANSCRIBED Raman printed102/PDF95: “Dhruva”. Do not repair it to Vaidhriti. MC1.34–35 has the other general bad-yoga framework (Interp., not a direct same-scope contradiction).",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C04",
+      "title": "Raman medicine dual/common internal contradiction confirmed",
+      "unresolved_evidence": "TRANSCRIBED Raman printed168/PDF156: “Chara or Dwiswabhava”; same paragraph “Common signs should be invariably rejected.” Both retained. Kalaprakasika comparative reading remains separately preliminary unless its scan is checked.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C05",
+      "title": "Upanayana tithi lists; OCR6 corrected to printed5",
+      "unresolved_evidence": "TRANSCRIBED Raman printed64/PDF67 rejects “11th, 12th”. Interp. MC5.40 includes11/12; this side has not received a new printed-edition check. Raman list actually hasShukla5, not first-pass OCR6.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C06",
+      "title": "Asvalayana general timing and all-time marriage alternative",
+      "unresolved_evidence": "VQ AsvGS1.4.1 “udag.ayana.āpūryamāṇa.pakṣe”; 1.4.2 “sārvakālam.eke.vivāham.” Alternative authorities within the same typed work, not silently resolved.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C07",
+      "title": "Simanta pregnancy month alternatives",
+      "unresolved_evidence": "VQ AsvGS1.14.1 “caturthe.garbha.māse”; VQ Sankhayana1.22.1 “saptame.māsi.prathama.garbhe”. Apastamba14.1 givesfourth, VrddhaVasistha25.4 gives4/6/8 and Raman57 gives5/7 (Interp. from checked scans). First-pregnancy/prior-pumsavana qualifiers retained.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C08",
+      "title": "Durmuhurta Thursday named-slot difference",
+      "unresolved_evidence": "TRANSCRIBED MC6.54 printed375/PDF429 root “तोयरक्षौ”; quoted Narada there “रक्षःसार्पौ”. Mediated Narada quotation only. Toya could point to Ambu6 or Udakanatha13 in the day sequence; no silent choice or reconciliation.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C09",
+      "title": "Varjyam numeric disagreements are printed, not just OCR",
+      "unresolved_evidence": "TRANSCRIBED Raman printed15/PDF20: “Bharani 4”, “Uttara 1”, “Moola 20”. MC6.49–51/Piyushadhara printed372–374/PDF426–428 gives Bharani24, UttaraPhalguni18, Mula56; PurvaAshadha24 versus Raman20 (Interp. of visually checked numbers). Raman Uttarabhadra number is not independently printed; leave null instead of supplying24.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C10",
+      "title": "Raman natal-star nuptials versus marriage scope ambiguity",
+      "unresolved_evidence": "TRANSCRIBED Raman printed22/PDF27: favourable “nuptials”; adverse “sexual union” and “marriage”. No synonym normalization or invented resolution. Other listed natal-star activities exported individually.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    },
+    {
+      "id": "P2-C11",
+      "title": "Shashthi deity identification variant",
+      "unresolved_evidence": "VQ Brahmavaivarta2.43.5 “देवसेनाभिधा च सा”; VQ Drik modern account “देवी कात्यायनी अर्थात छठी दुर्गा”. Named identity variant; no theological harmonization asserted.",
+      "status": "unresolved",
+      "change_status": "new",
+      "revision": "rev2"
+    }
+  ],
+  "original_conflicts_pointer": "frozen_rev2/corpus.md#6-conflicts-and-variants-register",
+  "default_policy": "ALL_UNRESOLVED is no merged religious rule; options remain witness/language/scope labels."
+}

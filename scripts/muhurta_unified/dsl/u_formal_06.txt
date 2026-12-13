@@ -1,0 +1,92 @@
+GRIHA_PRAVESH_OLD-041 A n=Revati
+GRIHA_PRAVESH_OLD-044 A m=Magha,Phalguna,Vaishakha,Jyeshtha,Margashirsha,Kartika,Shravana
+GRIHA_PRAVESH_OLD-045 A m=@construction_months
+GRIHA_PRAVESH_OLD-046 A m=Shravana,Kartika,Margashirsha
+GRIHA_PRAVESH_OLD-048 A n=Ashvini,Mula,Shravana,@construction_stars
+GRIHA_PRAVESH_OLD-049 A n=Pushya,Swati,@dhruva,Anuradha,Dhanishtha,Shatabhisha  # maitra read as Anuradha (MM, GPAT-089)
+GRIHA_PRAVESH_OLD-050a A day|night
+GRIHA_PRAVESH_OLD-050b F v=Sun,Tue|t=4,9,14|ama
+GRIHA_PRAVESH_OLD-051 A day
+GRIHA_PRAVESH_OLD-052a A v=Mon,Wed,Thu,Fri,Sat
+GRIHA_PRAVESH_OLD-052b F v=Tue
+GRIHA_PRAVESH_OLD-053 F t=4,9,14|ama
+GRIHA_PRAVESH_OLD-054 X Jupiter/Venus visibility: orb not stated in corpus
+GRIHA_PRAVESH_OLD-055a A ay=U|m=Shravana,Margashirsha,Pausha
+GRIHA_PRAVESH_OLD-058 A day
+GRIHA_PRAVESH_OLD-059 F t=4,9,14|ama  # dagdha tithi table not extracted
+GRIHA_PRAVESH_OLD-061 A n=Ashvini,Mula,Shravana,@construction_stars  # v.10 dvandva list (same as JN)
+GRIHA_PRAVESH_OLD-062 A p=S|tk=1,2,3,4,5,6,7,8,9,10
+GRIHA_PRAVESH_OLD-063 A n=@construction_stars,Shravana,Mula,Ashvini
+GRIHA_PRAVESH_OLD-065 A day
+GRIHA_PRAVESH_OLD-066 X Sun-star count chakra not formalized
+GRIHA_PRAVESH_OLD-067 A ay=U
+GRIHA_PRAVESH_OLD-068 A ay=D  # dakshinayana months belong to old-house entry (vyavastha)
+GRIHA_PRAVESH_OLD-069 A m=Margashirsha,Kartika
+GRIHA_PRAVESH_OLD-070 X exemption note (asta not computed)
+# griha_pravesh_after_travel
+GRIHA_PRAVESH_AFTER_TRAVEL-001a A n=@mridu,@dhruva
+GRIHA_PRAVESH_AFTER_TRAVEL-001b F n=Chitra,Krittika,@tikshna,@ugra  # distinct feared results
+GRIHA_PRAVESH_AFTER_TRAVEL-012 G GEN-YOGA-NP
+GRIHA_PRAVESH_AFTER_TRAVEL-013 X same rule as entry v.31-32 (malefic-star) not formalized
+GRIHA_PRAVESH_AFTER_TRAVEL-014 X eclipse star history not modelled
+GRIHA_PRAVESH_AFTER_TRAVEL-016 F t=4,9,14
+GRIHA_PRAVESH_AFTER_TRAVEL-017a F v=Tue,Sat
+GRIHA_PRAVESH_AFTER_TRAVEL-017b A v=Sat  # some praise
+GRIHA_PRAVESH_AFTER_TRAVEL-018 F l=@movable|nav=@movable
+GRIHA_PRAVESH_AFTER_TRAVEL-019 X kuyoga list not given
+GRIHA_PRAVESH_AFTER_TRAVEL-025 X royal long-absence solar-month purity undefined
+GRIHA_PRAVESH_AFTER_TRAVEL-026 F tdep=9  # 9th day counted from departure (dual reading)
+GRIHA_PRAVESH_AFTER_TRAVEL-029 X ritual instruction (previous day)
+GRIHA_PRAVESH_AFTER_TRAVEL-031 A ay=U
+GRIHA_PRAVESH_AFTER_TRAVEL-032 A m=Jyeshtha,Magha,Phalguna,Vaishakha
+GRIHA_PRAVESH_AFTER_TRAVEL-033 A l=@fixed  # upachaya qualifier personal
+GRIHA_PRAVESH_AFTER_TRAVEL-037 F t=4,9,14|ama
+GRIHA_PRAVESH_AFTER_TRAVEL-038 F v=Sun,Tue
+GRIHA_PRAVESH_AFTER_TRAVEL-045 A l=@fixed
+GRIHA_PRAVESH_AFTER_TRAVEL-047 A n=Revati,Dhanishtha,Shatabhisha,Rohini,@uttara3
+GRIHA_PRAVESH_AFTER_TRAVEL-048 A p=S  # aksina candra read as bright fortnight (Interp.)
+GRIHA_PRAVESH_AFTER_TRAVEL-049 X weekday list not given
+GRIHA_PRAVESH_AFTER_TRAVEL-050 F t=4,9,14
+GRIHA_PRAVESH_AFTER_TRAVEL-051 A l=@fixed
+GRIHA_PRAVESH_AFTER_TRAVEL-061 A n=@dhruva,Anuradha
+GRIHA_PRAVESH_AFTER_TRAVEL-062 A n=@mridu,@dhruva
+GRIHA_PRAVESH_AFTER_TRAVEL-063 A n=Pushya,Dhanishtha,@mridu,Shatabhisha,Rohini,@uttara3
+GRIHA_PRAVESH_AFTER_TRAVEL-064 A p=S
+GRIHA_PRAVESH_AFTER_TRAVEL-065 A day|night
+GRIHA_PRAVESH_AFTER_TRAVEL-066a A v=Mon,Wed,Thu,Fri,Sat
+GRIHA_PRAVESH_AFTER_TRAVEL-066b F v=Tue
+GRIHA_PRAVESH_AFTER_TRAVEL-067 X Jupiter/Venus visibility: orb not stated in corpus
+GRIHA_PRAVESH_AFTER_TRAVEL-068 A ay=U
+GRIHA_PRAVESH_AFTER_TRAVEL-069 X ritual instruction (previous day)
+GRIHA_PRAVESH_AFTER_TRAVEL-070 A m=Margashirsha,Kartika,Magha,Phalguna,Vaishakha,Jyeshtha
+GRIHA_PRAVESH_AFTER_TRAVEL-071 X planet-free star not formalized
+GRIHA_PRAVESH_AFTER_TRAVEL-078 A day
+GRIHA_PRAVESH_AFTER_TRAVEL-079 F t=4,9,14|ama
+GRIHA_PRAVESH_AFTER_TRAVEL-081 X malefic-occupied star not formalized
+GRIHA_PRAVESH_AFTER_TRAVEL-082 A n=Chitra,@uttara3,Rohini,Mrigashira,Anuradha,Dhanishtha,Revati,Shatabhisha
+GRIHA_PRAVESH_AFTER_TRAVEL-085a A l=@fixed,@dual
+GRIHA_PRAVESH_AFTER_TRAVEL-085b F nav=@movable
+GRIHA_PRAVESH_AFTER_TRAVEL-087 A p=S|tk=1,2,3,4,5,6,7,8,9,10
+GRIHA_PRAVESH_AFTER_TRAVEL-088 F tdep=9
+GRIHA_PRAVESH_AFTER_TRAVEL-089 A n=@dhruva,Anuradha
+GRIHA_PRAVESH_AFTER_TRAVEL-091 A day
+GRIHA_PRAVESH_AFTER_TRAVEL-092 X Sun-star count chakra not formalized
+GRIHA_PRAVESH_AFTER_TRAVEL-094 A ay=U
+GRIHA_PRAVESH_AFTER_TRAVEL-095 F k=Vishti
+# bhoomi_pujan_shilanyas
+BHOOMI_PUJAN_SHILANYAS-001 A n=@dhruva,@mridu,Shatabhisha,Swati,Dhanishtha,Hasta,Pushya
+BHOOMI_PUJAN_SHILANYAS-003 X door orientation input not modelled
+BHOOMI_PUJAN_SHILANYAS-005 A m=Vaishakha,Phalguna,Pausha,Shravana,Margashirsha,Magha,Kartika
+BHOOMI_PUJAN_SHILANYAS-008 X modern arithmetic panchaka (modern profile)
+BHOOMI_PUJAN_SHILANYAS-009 X modern arithmetic panchaka (modern profile)
+BHOOMI_PUJAN_SHILANYAS-010 A n=UttaraPhalguni
+BHOOMI_PUJAN_SHILANYAS-011 A n=@uttara3
+BHOOMI_PUJAN_SHILANYAS-012 A m=Margashirsha,Phalguna,Vaishakha,Magha,Shravana,Kartika
+BHOOMI_PUJAN_SHILANYAS-017 A p=S
+BHOOMI_PUJAN_SHILANYAS-018a A n=Rohini,@uttara3
+BHOOMI_PUJAN_SHILANYAS-018b A ay=U
+BHOOMI_PUJAN_SHILANYAS-018c A p=S
+BHOOMI_PUJAN_SHILANYAS-019 X punya day: no classical definition
+BHOOMI_PUJAN_SHILANYAS-021 A m=Margashirsha,Phalguna,Vaishakha,Magha,Shravana,Kartika
+BHOOMI_PUJAN_SHILANYAS-022a A n=@mridu,@dhruva,@kshipra
+BHOOMI_PUJAN_SHILANYAS-022b F t=4,9,14|ama|v=Sun,Tue|l=@movable

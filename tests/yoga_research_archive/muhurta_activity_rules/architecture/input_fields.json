@@ -12,17 +12,9 @@
     "Dakshinayana"
    ]
   },
-  "birth.civil_date": {
-   "type": "civil_date",
-   "format": "YYYY-MM-DD",
-   "calendar": "proleptic Gregorian",
-   "note": "civil date (\"YYYY-MM-DD\") of the birth of the child; must not be later than candidate.civil_date (else INVALID_FACTS)"
-  },
-  "candidate.civil_date": {
-   "type": "civil_date",
-   "format": "YYYY-MM-DD",
-   "calendar": "proleptic Gregorian",
-   "note": "civil date (proleptic Gregorian, \"YYYY-MM-DD\") the caller assigns to the candidate instant; day boundary NOT_STATED_IN_TEXTS (caller-declared, same boundary for both dates)"
+  "birth.relative_day": {
+   "type": "integer",
+   "minimum": 1
   },
   "child.sex": {
    "type": "string",
@@ -51,8 +43,7 @@
   },
   "custom.selected_relative_day": {
    "type": "integer",
-   "minimum": 1,
-   "note": "7D-FINAL-1.0.2: the day number the family custom names (e.g. 6 or 7), in the text's own count; compared with birth.day_ordinal under each reading (A and B), never converted."
+   "minimum": 1
   },
   "day.is_surya_sankranti": {
    "type": "boolean"
@@ -84,13 +75,6 @@
     "fixed",
     "dual"
    ]
-  },
-  "lagna.degree_in_sign": {
-   "type": "exact",
-   "minimum": 0,
-   "exclusive_maximum": 30,
-   "unit": "degree of arc within the lagna sign (exact rational, 0 <= d < 30)",
-   "note": "PASS7D: only the Vidyamadhaviya commentary dual-sign split (DEF-SIGN-*-VM-SPLIT) reads it, behind include_cross_source_definitions; boundary 15 = 30/2 exact, the point 15 itself NOT_STATED (J-18). 7D-FINAL-1.0.1: sign length 30 bhagas stated in the corpus (Martandavallabha \"राशिभागास्त्रिंशत् ३०\", definitions.json sign_length_basis, sha256-pinned)."
   },
   "lagna.sign": {
    "type": "string",
@@ -165,6 +149,14 @@
    ],
    "open_domain": true
   },
+  "navamsha.category": {
+   "type": "string",
+   "enum": [
+    "movable",
+    "fixed",
+    "dual"
+   ]
+  },
   "navamsha.sign": {
    "type": "string",
    "enum": [
@@ -187,8 +179,7 @@
    "enum": [
     "Shukla",
     "Krishna"
-   ],
-   "note": "7D-FINAL-1.0.2: from a panchang tithi number n: Shukla for n <= 15, Krishna for n >= 16 (definitions.json tithi_input)."
+   ]
   },
   "panchaka.namespace": {
    "type": "string",
@@ -370,18 +361,23 @@
    "note": "Caller-declared set of named segments containing the candidate instant; boundaries NOT_STATED_IN_TEXTS. Empty array = no named segment."
   },
   "tithi.is_amavasya": {
-   "type": "boolean",
-   "note": "Caller field; the evaluator never derives it. 7D-FINAL-1.0.2: the port may set it from n = 30 (Muhurta Prakasha vv.10-11 \"कृष्णपक्षे त्वमा स्मृता\", pinned; numeral 30 from the modern gloss, flagged)."
+   "type": "boolean"
   },
   "tithi.is_purnima": {
-   "type": "boolean",
-   "note": "Caller field; the evaluator never derives it. 7D-FINAL-1.0.2: the port may set it from n = 15 (Muhurta Prakasha vv.10-11 \"पूर्णिमा शुक्लपक्षेऽन्त्या\", pinned; numeral 15 from the modern gloss, flagged)."
+   "type": "boolean"
   },
   "tithi.ordinal": {
    "type": "integer",
    "minimum": 1,
-   "maximum": 15,
-   "note": "1..15 within the paksha. 7D-FINAL-1.0.2: a port holding a panchang tithi number n (1..30 from Shukla pratipad) sets ordinal = n for n <= 15, n - 15 otherwise (definitions.json tithi_input; flagged)."
+   "maximum": 15
+  },
+  "travel.days_since_previous_departure": {
+   "type": "integer",
+   "minimum": 0
+  },
+  "travel.days_since_return_entry": {
+   "type": "integer",
+   "minimum": 0
   },
   "travel.direction": {
    "type": "string",
@@ -414,18 +410,6 @@
     "midnight"
    ],
    "open_domain": true
-  },
-  "travel.previous_departure_civil_date": {
-   "type": "civil_date",
-   "format": "YYYY-MM-DD",
-   "calendar": "proleptic Gregorian",
-   "note": "civil date (\"YYYY-MM-DD\") of the departure (निर्गम) of the previous journey; must not be later than candidate.civil_date (else INVALID_FACTS)"
-  },
-  "travel.return_entry_civil_date": {
-   "type": "civil_date",
-   "format": "YYYY-MM-DD",
-   "calendar": "proleptic Gregorian",
-   "note": "civil date (\"YYYY-MM-DD\") of the entry (प्रवेश) on return; must not be later than candidate.civil_date (else INVALID_FACTS)"
   },
   "travel.years_since_previous_departure": {
    "type": "integer",
@@ -471,142 +455,6 @@
    ],
    "open_domain": true
   }
- },
- "derived_fields": {
-  "birth.day_ordinal": {
-   "type": "integer",
-   "derived": true,
-   "minimum": 0,
-   "event": "birth",
-   "event_date_field": "birth.civil_date",
-   "candidate_date_field": "candidate.civil_date",
-   "readings": {
-    "A": {
-     "label": "the event day is day 1",
-     "ordinal": "elapsed + 1"
-    },
-    "B": {
-     "label": "the next day is day 1 (the event day is day 0)",
-     "ordinal": "elapsed"
-    }
-   },
-   "not_a_caller_input": "computed by the evaluator from the two civil dates under each reading; a caller-supplied value is ignored (unregistered key)"
-  },
-  "travel.day_ordinal_from_previous_departure": {
-   "type": "integer",
-   "derived": true,
-   "minimum": 0,
-   "event": "previous_departure",
-   "event_date_field": "travel.previous_departure_civil_date",
-   "candidate_date_field": "candidate.civil_date",
-   "readings": {
-    "A": {
-     "label": "the event day is day 1",
-     "ordinal": "elapsed + 1"
-    },
-    "B": {
-     "label": "the next day is day 1 (the event day is day 0)",
-     "ordinal": "elapsed"
-    }
-   },
-   "not_a_caller_input": "computed by the evaluator from the two civil dates under each reading; a caller-supplied value is ignored (unregistered key)"
-  },
-  "travel.day_ordinal_from_return_entry": {
-   "type": "integer",
-   "derived": true,
-   "minimum": 0,
-   "event": "return_entry",
-   "event_date_field": "travel.return_entry_civil_date",
-   "candidate_date_field": "candidate.civil_date",
-   "readings": {
-    "A": {
-     "label": "the event day is day 1",
-     "ordinal": "elapsed + 1"
-    },
-    "B": {
-     "label": "the next day is day 1 (the event day is day 0)",
-     "ordinal": "elapsed"
-    }
-   },
-   "not_a_caller_input": "computed by the evaluator from the two civil dates under each reading; a caller-supplied value is ignored (unregistered key)"
-  }
- },
- "day_count": {
-  "readings": {
-   "A": {
-    "label": "the event day is day 1",
-    "ordinal": "elapsed + 1"
-   },
-   "B": {
-    "label": "the next day is day 1 (the event day is day 0)",
-    "ordinal": "elapsed"
-   }
-  },
-  "elapsed": "date(candidate.civil_date).toordinal() - date(<event date>).toordinal(), exact integer days; negative -> INVALID_INPUT.INVALID_FACTS",
-  "day_boundary": "NOT_STATED_IN_TEXTS: no searched text states where a civil day begins (sunrise, midnight or other) for these counts. The caller declares both civil dates under one boundary of its choice; elapsed = date(candidate) - date(event) in whole days (proleptic Gregorian day numbers, exact integers). Night-time conditions (sixth night, first watch of the night) take the civil date the caller assigns to the candidate instant (flagged)."
- },
- "tithi_input": {
-  "evaluator_fields": [
-   "paksha",
-   "tithi.ordinal",
-   "tithi.is_purnima",
-   "tithi.is_amavasya"
-  ],
-  "evaluator_rule": "The evaluator reads only these four caller fields. It never derives tithi.is_purnima / tithi.is_amavasya from tithi.ordinal (or the reverse) and never checks them against each other.",
-  "port_may_use": "A panchang tithi number n (JSON integer 1..30, counted from Shukla pratipad) for the tithi in force at the candidate instant. The port converts it BEFORE evaluation; n itself is not an evaluator field.",
-  "mapping": [
-   {
-    "n": "1..14",
-    "paksha": "Shukla",
-    "tithi.ordinal": "n",
-    "tithi.is_purnima": false,
-    "tithi.is_amavasya": false
-   },
-   {
-    "n": "15",
-    "paksha": "Shukla",
-    "tithi.ordinal": 15,
-    "tithi.is_purnima": true,
-    "tithi.is_amavasya": false
-   },
-   {
-    "n": "16..29",
-    "paksha": "Krishna",
-    "tithi.ordinal": "n - 15",
-    "tithi.is_purnima": false,
-    "tithi.is_amavasya": false
-   },
-   {
-    "n": "30",
-    "paksha": "Krishna",
-    "tithi.ordinal": 15,
-    "tithi.is_purnima": false,
-    "tithi.is_amavasya": true
-   }
-  ],
-  "basis": [
-   {
-    "witness": "W-MP-tithi-10-11",
-    "status": "classical verse (OCR)",
-    "states": "the fourteen tithis प्रतिपद् … चतुर्दशी, then \"पूर्णिमा शुक्लपक्षेऽन्त्या कृष्णपक्षे त्वमा स्मृता\": purnima is the last (15th) tithi of the Shukla paksha, amā(vasya) the last (15th) of the Krishna paksha"
-   },
-   {
-    "witness": "W-MP-tithi-gloss",
-    "status": "modern Hindi gloss (never supplies members; cited for the numerals only)",
-    "states": "\"शुक्लपक्षके अन्तमें पूर्णिमा १५ और कृष्णपक्षके अन्तमें अमावास्या ३० होती है\""
-   },
-   {
-    "witness": "W-MP-parva",
-    "status": "numerals printed in the Muhurta Prakasha line; authorial or editorial not determinable",
-    "states": "\"पर्वाणि १५।३०\""
-   }
-  ],
-  "flags": [
-   "FLAG: the continuous 1..30 numbering (Krishna tithis 16..30, amavasya = 30) is stated only in the modern gloss and in numerals of uncertain status; the classical verse gives only \"last of Shukla = purnima, last of Krishna = amavasya\". The mapping is the panchang convention, consistent with that verse; flagged, not text-derived.",
-   "FLAG: when a tithi begins or ends (and whether the tithi at sunrise or at the instant governs) is NOT_STATED_IN_TEXTS; the caller declares the tithi in force at the candidate instant.",
-   "FLAG: purnimanta vs amanta month naming does not affect this mapping (n counts tithis within the paksha pair from Shukla pratipad)."
-  ],
-  "note_scope": "The pass-3 note \"do not silently infer … a Krishna ordinal15→amavasya mapping\" (VIVAH-011-C01; similar TRAVEL-002) governs formalization only: a text that says \"amavasya\" is encoded as tithi.is_amavasya, not rewritten as Krishna ∧ tithi.ordinal 15, and a text that says \"Krishna 15th\" would be encoded as such, not as amavasya. It does not forbid the port from setting the booleans from n = 15 / n = 30; the note wording was corrected in 7D-FINAL-1.0.2."
  },
  "unknown_fields_policy": "Unregistered keys are ignored and never executable. A registered key absent or null makes dependent predicates UNKNOWN (three-state).",
  "exact_arithmetic": "Integers must be JSON integers within +/-9007199254740991; exact quantities as {\"numerator\":\"..\",\"denominator\":\"..\"} strings; floats rejected."

@@ -24,7 +24,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -58,7 +58,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -92,7 +92,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "Does not cancel other muhurta conditions. Sex-inclusive application of literal putra is unstated."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -126,7 +126,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -160,7 +160,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "Not a waiver of all procedure/tithi/roof/door/Vastu rules; not Drik policy override."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -194,7 +194,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "CROSS_EDITION_OR_LAYER_NOT_APPLIED",
@@ -228,7 +228,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cancellation of eighth-house vacancy, pregnancy restriction or other factors."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -271,7 +271,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "Birth/reference frame and source-local good-navamsa definition remain unstated in this verse; not a Taurus-only rule."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -280,7 +280,7 @@
    ],
    "runtime": null,
    "executable": false,
-   "not_executable_reason": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023,GRIHA_PRAVESH_NEW-022",
+   "not_executable_reason": "guard/winner/target not formalized: GRIHA_PRAVESH_NEW-023",
    "precedence_scope": "source_local_only",
    "tier": "T4"
   },
@@ -305,7 +305,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -339,7 +339,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -373,7 +373,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -407,7 +407,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -444,7 +444,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "Original root/commentary and cross-source conflicts retained unresolved; this is the commentator’s stated local hierarchy."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "CROSS_SOURCE_NOT_APPLIED",
@@ -478,7 +478,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No compulsory adoption over the main authority. Does not cancel every dosha in that month."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -512,7 +512,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No compulsory adoption over the main authority. Does not cancel every dosha in that month."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -546,7 +546,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -580,7 +580,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -619,7 +619,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -658,7 +658,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -697,7 +697,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -738,7 +738,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -784,7 +784,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -830,7 +830,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -878,7 +878,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "Historical alternatives are not instructions to ingest harmful materials. Not a general cancellation of other travel factors."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -914,7 +914,7 @@
     "precedence_scope": "source_local_only",
     "limitations": "No cross-source precedence established."
    },
-   "source_file": "precedence_pass4.json",
+   "source_file": "precedence_rev4.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -972,7 +972,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1008,7 +1008,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1044,7 +1044,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1084,7 +1084,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1120,7 +1120,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1157,7 +1157,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1193,7 +1193,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1229,7 +1229,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch1_vp_by"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1265,7 +1265,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch2_grhya"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1302,7 +1302,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch2_grhya"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1343,7 +1343,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch2_grhya"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1384,7 +1384,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1420,7 +1420,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1461,7 +1461,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1497,7 +1497,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1534,7 +1534,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1575,7 +1575,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev_batch3_narada_purana"
    },
-   "source_file": "precedence_pass5.json",
+   "source_file": "precedence_rev5.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1612,7 +1612,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev6_batch1_vishvakarma"
    },
-   "source_file": "precedence_pass6.json",
+   "source_file": "precedence_rev6.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1649,7 +1649,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev6_batch1_vishvakarma"
    },
-   "source_file": "precedence_pass6.json",
+   "source_file": "precedence_rev6.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1680,15 +1680,15 @@
     "precedence_scope": "source_local_only",
     "limitations": "AGS-local deference to women's custom; content of the custom unstated.",
     "unresolved_target_placeholders": [],
-    "target_resolution": "no_target_clause_stated_by_source: AGS 1.14.8 defers to the instruction of aged Brahmin women without naming the clause(s) it overrides; edge kept as a source-stated custom deference with no target (not a precedence override of any record). Placeholder removed in pass7; no target guessed.",
+    "target_resolution": "no_target_clause_stated_by_source: AGS 1.14.8 defers to the instruction of aged Brahmin women without naming the clause(s) it overrides; edge kept as a source-stated custom deference with no target (not a precedence override of any record). Placeholder removed in rev7; no target guessed.",
     "batch": "ev6_batch4_grhya_simanta_return",
-    "pass7_fix": true
+    "rev7_fix": true
    },
-   "source_file": "precedence_pass7.json",
+   "source_file": "precedence_rev7.json",
    "source_section": "p6_edge_fixes",
    "superseded_versions": [
     {
-     "file": "precedence_pass6.json",
+     "file": "precedence_rev6.json",
      "section": "edges"
     }
    ],
@@ -1727,7 +1727,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev6_batch5_scans"
    },
-   "source_file": "precedence_pass6.json",
+   "source_file": "precedence_rev6.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1765,7 +1765,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev6_batch7_viramitrodaya"
    },
-   "source_file": "precedence_pass6.json",
+   "source_file": "precedence_rev6.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1800,15 +1800,15 @@
     "precedence_scope": "source_local_only",
     "limitations": "Vasishtha-Samhita-local; which factors make up kalashuddhi is not enumerated here (Interp.); other works (e.g. MC 13.1, Vishvakarma 10.11) state month rules for royal return-entry — conflict kept.",
     "unresolved_target_placeholders": [],
-    "target_resolution": "explicit pass7 target: Vasishtha 38.1 (GRIHA_PRAVESH_NEW-087, the v.1 uttarayana/Jupiter-Venus/period conditions) is the kalashuddhi that 38.2 waives for sapurva and dvandva entry; equating v.1 with \"kalashuddhi\" stays Interp. as in pass6. Same source work (Vasishtha Samhita) only. GT placeholders ayana/masa/guru_shukra_asta removed: Vasishtha has no GT records for them.",
+    "target_resolution": "explicit rev7 target: Vasishtha 38.1 (GRIHA_PRAVESH_NEW-087, the v.1 uttarayana/Jupiter-Venus/period conditions) is the kalashuddhi that 38.2 waives for sapurva and dvandva entry; equating v.1 with \"kalashuddhi\" stays Interp. as in rev6. Same source work (Vasishtha Samhita) only. GT placeholders ayana/masa/guru_shukra_asta removed: Vasishtha has no GT records for them.",
     "batch": "ev6_batch9_vasishtha",
-    "pass7_fix": true
+    "rev7_fix": true
    },
-   "source_file": "precedence_pass7.json",
+   "source_file": "precedence_rev7.json",
    "source_section": "p6_edge_fixes",
    "superseded_versions": [
     {
-     "file": "precedence_pass6.json",
+     "file": "precedence_rev6.json",
      "section": "edges"
     }
    ],
@@ -1832,79 +1832,25 @@
    "raw": {
     "id": "P7-EDGE-001",
     "winner_record_ids": [
-     "VIVAH-188",
-     "VIVAH-187"
+     "VIVAH-188"
     ],
     "target_record_ids": [
      "VIVAH-186"
     ],
-    "guard": "Grown girl (प्रौढायां कन्यकायां), the adverse event after vagdana including even the death of the parents (पित्रोर्मरणेपि: पित्रोः = मातापित्रोः, mother and father; मरणेपि = \"even on the death\", no \"only\"), AND all VIVAH-187 conditions: marriage within a month (मासमंतरात्), after performing a shanti (शान्तिंविधाय), after giving a cow (गांदत्त्वा), with the vagdana etc. performed again (वाग्दानादिचरेत्पुनः)",
+    "guard": "Grown girl (praudha) when a parent has died",
     "relation": "commentary_restriction_source_local",
     "citation_record_ids": [
-     "VIVAH-188",
-     "VIVAH-187"
+     "VIVAH-188"
     ],
     "target_clause_selector": null,
     "source_status": "Interp.",
     "precedence_scope": "source_local_only",
-    "limitations": "Martandavallabha on 4.51: \"इत्येतत्\" (this) refers back to the Jyotishprakasha allowance (VIVAH-187), which is said to apply to a grown girl, even on the death of the parents. Where the guard holds, the VIVAH-187 allowance (with all its conditions) displaces the Bhrigu prohibition (VIVAH-186); otherwise VIVAH-186 stands. The text has no \"only\" and names both parents (gloss \"मातापित्रोः\"). Source-local only.",
+    "limitations": "Martandavallabha states that the Jyotishprakasha exception (V3) applies to a praudha girl on a parent's death; Bhrigu (V1) stands otherwise. Source-local only.",
     "unresolved_target_placeholders": [],
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
-    "batch": "ev7_batch1_muhurta_martanda",
-    "guard_conditions": [
-     {
-      "term": "प्रौढायांकन्यकायां",
-      "reading": "the girl is grown (praudha)",
-      "record": "VIVAH-188"
-     },
-     {
-      "term": "पित्रोर्मरणेपि",
-      "reading": "even on the death of the parents (mother and father); \"अपि\" = even, not \"only\"",
-      "record": "VIVAH-188"
-     },
-     {
-      "term": "मासमंतरात्",
-      "reading": "within a month",
-      "record": "VIVAH-187"
-     },
-     {
-      "term": "शान्तिंविधाय",
-      "reading": "after performing a shanti",
-      "record": "VIVAH-187"
-     },
-     {
-      "term": "गांदत्त्वा",
-      "reading": "after giving a cow",
-      "record": "VIVAH-187"
-     },
-     {
-      "term": "वाग्दानादिचरेत्पुनः",
-      "reading": "the vagdana etc. performed again",
-      "record": "VIVAH-187"
-     }
-    ],
-    "guard_source_lines": [
-     "प्रतिकूलेपिकर्तव्योविवाहोमासमंतरात् शान्तिंविधायगांदत्त्वावाग्दानादिचरेत्पुनः",
-     "इत्येतत्प्रौढायांकन्यकायांपित्रोर्मरणेपिज्ञेयम्"
-    ],
-    "guard_source_local_copy": "sources/pass7/scan_checks/transcriptions_pass7.txt (lines 15–16; Muhurta Martanda 4.51 comm., printed p.144, n161)",
-    "pass7c_fix": {
-     "revision": "pass7c",
-     "timestamp": "2026-11-12 11:17 IST",
-     "previous": {
-      "winner_record_ids": [
-       "VIVAH-188"
-      ],
-      "citation_record_ids": [
-       "VIVAH-188"
-      ],
-      "guard": "Grown girl (praudha) when a parent has died",
-      "limitations": "Martandavallabha states that the Jyotishprakasha exception (V3) applies to a praudha girl on a parent's death; Bhrigu (V1) stands otherwise. Source-local only."
-     },
-     "reason": "pass7b check 2c: guard omitted VIVAH-187 conditions and over-read \"मरणेपि\" as \"only … a parent\""
-    }
+    "batch": "ev7_batch1_muhurta_martanda"
    },
-   "source_file": "precedence_pass7.json",
+   "source_file": "precedence_rev7.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -1972,7 +1918,7 @@
     "exception_record": null,
     "guard_source_record": "VIVAH-187",
     "runtime_applied": true,
-    "semantics": "PASS4B/PASS7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The \"within a month\" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. PASS4C J-8 (relayed by J): girl.is_praudha==True is an added scope conjunct because VIVAH-188 states प्रौढायां कन्यकायां (no \"only\"); no single-parent condition."
+    "semantics": "REV4B/REV7B (J via parent; answers.2c): VIVAH-186 (Bhrigu) is cancelled only when ALL VIVAH-187 (Jyotishprakasha) conjuncts hold: death after vagdana, within a month, shanti performed, cow given, vagdana redone. The \"within a month\" conjunct is NOT_STATED (no endpoint) so the guard is FALSE (186 stands) or UNKNOWN (186 -> MISSING_FACT), never TRUE. REV4C note 8 (relayed by J): girl.is_praudha==True is an added scope conjunct because VIVAH-188 states प्रौढायां कन्यकायां (no \"only\"); no single-parent condition."
    },
    "executable": false,
    "not_executable_reason": "guard conjunct मासमंतरात् NOT_STATED (no endpoint); edge applied three-state at runtime but not certifiable",
@@ -2002,7 +1948,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev7_batch2_pramitakshara"
    },
-   "source_file": "precedence_pass7.json",
+   "source_file": "precedence_rev7.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -2038,7 +1984,7 @@
     "target_resolution": "same source work as the winner only (source-local); placeholder = activity:factor",
     "batch": "ev7_batch4_hemadri_sgs"
    },
-   "source_file": "precedence_pass7.json",
+   "source_file": "precedence_rev7.json",
    "source_section": "edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -2065,9 +2011,9 @@
     "target_record_ids": [
      "TRAVEL-012"
     ],
-    "origin": "pass1-3 architecture exception edge (TRAVEL-014 explicitly scopes ordinary short journey with favourable tara)"
+    "origin": "rev1-3 architecture exception edge (TRAVEL-014 explicitly scopes ordinary short journey with favourable tara)"
    },
-   "source_file": "architecture_pass3_backup_20261112/normalized_corpus.json",
+   "source_file": "architecture_rev3_backup_20261112/normalized_corpus.json",
    "source_section": "exception_edges",
    "superseded_versions": [],
    "source_relation": "SAME_SOURCE",
@@ -2094,23 +2040,8 @@
   {
    "id": "EX-RAMAN-NEWENTRY-NAVAMSHA",
    "replaced_by": "P4-EDGE-007",
-   "reason": "pass4 split GRIHA_PRAVESH_NEW-007-C03 into -P4C01 (ban) and -P4C02 (Taurus-navamsha exception); flag apply_newentry_navamsha_exception now gates P4-EDGE-007"
+   "reason": "rev4 split GRIHA_PRAVESH_NEW-007-C03 into -P4C01 (ban) and -P4C02 (Taurus-navamsha exception); flag apply_newentry_navamsha_exception now gates P4-EDGE-007"
   }
  ],
- "overlaps": [
-  {
-   "id": "P7D-N02",
-   "title_verbatim": "GRIHA_PRAVESH_AFTER_TRAVEL-002 (now under travel) overlaps TRAVEL-019 (same MC 11.80–81); not merged, IDs kept",
-   "record_ids": [
-    "GRIHA_PRAVESH_AFTER_TRAVEL-002",
-    "TRAVEL-019"
-   ],
-   "kind": "SAME_SOURCE_OVERLAP_NO_PRECEDENCE",
-   "counted_via": "TRAVEL-019",
-   "non_gating_record": "GRIHA_PRAVESH_AFTER_TRAVEL-002",
-   "same_profile": true,
-   "basis": "J-19: the two records state the same MC 11.80-81 exception; the overlap is represented once (TRAVEL-019 gates and guards P4-EDGE-021/022); no precedence is asserted between them"
-  }
- ],
- "policy": "Edges apply only when winner and target share source work, edition family and layer (owner decision relayed by J). Raw edge objects are copied verbatim from frozen precedence_pass4-7.json; p6_edge_fixes supersede pass6 P6-EDGE-003/006."
+ "policy": "Edges apply only when winner and target share source work, edition family and layer (owner decision relayed by J). Raw edge objects are copied verbatim from frozen precedence_rev4-7.json; p6_edge_fixes supersede rev6 P6-EDGE-003/006."
 }

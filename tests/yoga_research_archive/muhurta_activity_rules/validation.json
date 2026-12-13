@@ -1,15 +1,15 @@
 {
   "activities": 59,
   "activity_records": 1886,
-  "pass6_baseline_records": 1797,
+  "rev6_baseline_records": 1797,
   "existing_ids_retained": 1797,
-  "new_evidence_records_pass7": 89,
+  "new_evidence_records_rev7": 89,
   "new_status_counts": {
     "T": 86,
     "P": 3
   },
   "changed_existing_records": 33,
-  "precedence_edges_pass7": 3,
+  "precedence_edges_rev7": 3,
   "source_activity_cells": 245,
   "scan_supported_source_activity_cells": 92,
   "full_activity_certificates": 0,
@@ -48,7 +48,7 @@
         },
         "not_found_to_partial": 2,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 6,
+        "partial_with_new_rev7_evidence": 6,
         "still_not_found": [
           "lagna_shuddhi",
           "ritu",
@@ -92,7 +92,7 @@
         },
         "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 11,
+        "partial_with_new_rev7_evidence": 11,
         "still_not_found": [
           "ayana",
           "ritu",
@@ -133,7 +133,7 @@
         },
         "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 0,
+        "partial_with_new_rev7_evidence": 0,
         "still_not_found": [
           "paksha",
           "vara",
@@ -187,7 +187,7 @@
         },
         "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 11,
+        "partial_with_new_rev7_evidence": 11,
         "still_not_found": [
           "ritu",
           "kharmas",
@@ -227,7 +227,7 @@
         },
         "not_found_to_partial": 0,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 6,
+        "partial_with_new_rev7_evidence": 6,
         "still_not_found": [
           "karana",
           "ritu",
@@ -272,7 +272,7 @@
         },
         "not_found_to_partial": 1,
         "not_found_to_partial_general_scope_only": 1,
-        "partial_with_new_pass7_evidence": 5,
+        "partial_with_new_rev7_evidence": 5,
         "still_not_found": [
           "karana",
           "ritu",
@@ -316,7 +316,7 @@
         },
         "not_found_to_partial": 1,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 2,
+        "partial_with_new_rev7_evidence": 2,
         "still_not_found": [
           "adhika_masa",
           "kharmas",
@@ -350,7 +350,7 @@
         },
         "not_found_to_partial": 3,
         "not_found_to_partial_general_scope_only": 0,
-        "partial_with_new_pass7_evidence": 2,
+        "partial_with_new_rev7_evidence": 2,
         "still_not_found": [
           "kharmas",
           "holashtak",
@@ -497,187 +497,187 @@
         "VIVAH-131": {
           "factor": "dur_muhurta",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "NP 1.56.438 lists durmuhurta among the great doshas in the marriage context (record direct_activity)."
         },
         "VIVAH-132": {
           "factor": "dur_muhurta",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "NP 1.56.469 \"vivāhādiṣu te varjyāḥ\": weekday-condemned muhurtas explicitly for marriage etc."
         },
         "VIVAH-139": {
           "factor": "varjyam",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "NP 1.56.468 \"vivāhādiṣu kāryeṣu viṣanāḍīṃ vivarjayet\": vishanadi explicitly for marriage etc. (filed under varjyam)."
         },
         "VIVAH-005": {
           "factor": "varjyam",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 6.49-51 vishanadi in the marriage chapter; no quote on record; numeric table already U."
         },
         "VIVAH-007": {
           "factor": "abhijit",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 6.52-55 (marriage chapter) weekday durmuhurtas incl. Wednesday abhijit; text-tied; factor label abhijit (mention only)."
         },
         "NEW_GRAIN_EATING-001-P3C04": {
           "factor": "varjyam",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 2.37 visha-ghati for new-grain eating (activity-named verse)."
         },
         "JEWELLERY_MANUFACTURE-001": {
           "factor": "nakshatra",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 2.19 names tri-pushkara for making ornaments (mention only; factor label nakshatra)."
         },
         "DEBT_REPAYMENT-002": {
           "factor": "gulika",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Kalaprakasika (translation-based record) ties gulika explicitly to repayment; translation-only, Sanskrit not checked."
         },
         "DEBT_REPAYMENT-002-P3C01": {
           "factor": "gulika",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Same Kalaprakasika repayment clause (translation-only)."
         },
         "DEBT_REPAYMENT-002-P3C02": {
           "factor": "bhadra",
           "audit": "text_tied_to_activity_retain",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Same Kalaprakasika: vishti + gulika adverse for repayment (translation-only; factor label bhadra)."
         },
         "SAGAI_VAGDANA-021": {
           "factor": "dur_muhurta",
           "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "NP 1.56.227-228 \"śubhakarmasu\": general auspicious-acts scope only; betrothal not named."
         },
         "SIMANTONNAYANA-077": {
           "factor": "dur_muhurta",
           "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "NP 1.56.227-228 general auspicious-acts scope only; simanta not named."
         },
         "GRIHA_PRAVESH_NEW-063": {
           "factor": "dur_muhurta",
           "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "NP 1.56.227-228 general auspicious-acts scope only; entry not named."
         },
         "GRIHA_PRAVESH_OLD-010": {
           "factor": "dur_muhurta",
           "audit": "general_scope_not_activity_named_exclude_from_activity_rules",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "NP 1.56.227-228 general auspicious-acts scope only; entry not named."
         },
         "VIVAH-152": {
           "factor": "dwi_tri_pushkara",
           "audit": "no_activity_scope_exclude_from_activity_rules",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "NP 1.56.198-200 tri/dvi-pushkara stated with no activity scope."
         },
         "VEHICLE_PURCHASE-003": {
           "factor": "rahu_kala",
           "audit": "modern_website_not_a_text_exclude",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "Drik Panchang web notes (rahu-kala); not an in-scope text."
         },
         "VEHICLE_PURCHASE-003-P3C01": {
           "factor": "rahu_kala",
           "audit": "modern_website_not_a_text_exclude",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "Drik Panchang web notes (rahu-kala); not an in-scope text."
         },
         "CONTRACTS-002": {
           "factor": "hora",
           "audit": "modern_website_not_a_text_exclude",
-          "rule_architect_exclusion": true,
+          "rule_specification_exclusion": true,
           "note": "Drik hora page; not an in-scope text."
         },
         "GARBHADHANA-002-P3C03": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 5.5-7 sandhya avoidance: time-of-day, filed under hora. Treat as time_of_day."
         },
         "GARBHADHANA-004-P3C05": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 5.5-6 daytime avoidance: time-of-day. Treat as time_of_day."
         },
         "NAMKARANA-002-P3C10": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Dharmasindhu afternoon/night prohibition: time-of-day. Treat as time_of_day."
         },
         "UPANAYANA-002-P3C03": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 5.40 not afternoon: time-of-day. Treat as time_of_day."
         },
         "UPANAYANA-003-P3C03": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 5.48 night/afternoon/pradosha: time-of-day. Treat as time_of_day."
         },
         "ROYAL_CORONATION-001-P3C07": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 10.1-4 no night: time-of-day. Treat as time_of_day."
         },
         "TRAVEL-005-P3C01": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 11.54 dawn journey except east: time-of-day/direction. Treat as time_of_day."
         },
         "TRAVEL-005-P3C02": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 11.54 godhuli journey except west: time-of-day/direction. Treat as time_of_day."
         },
         "TRAVEL-005-P3C03": {
           "factor": "hora",
           "audit": "mislabelled_classical_time_of_day_not_planetary_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "MC 11.54 midnight journey except north: time-of-day/direction. Treat as time_of_day."
         },
         "SAMAVARTANA-003": {
           "factor": "hora",
           "audit": "ambiguous_hora_term_flag",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Nirnayasindhu quoting Vasishtha \"midday auspicious hora\": whether planetary hora or time-portion is not settled; no implementation of planetary hora from this record."
         },
         "SAMAVARTANA-003-P3C01": {
           "factor": "hora",
           "audit": "ambiguous_hora_term_flag",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Same Vasishtha clause (fallback forenoon); ambiguous hora term."
         },
         "VIVAH-076": {
           "factor": "lagna",
           "audit": "hora_term_is_varga_division_not_modern_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "Vivahapatala: \"hora\" here is the half-sign varga division; no modern hora."
         },
         "VIVAH-129": {
           "factor": "apavada",
           "audit": "hora_term_is_varga_division_not_modern_hora",
-          "rule_architect_exclusion": false,
+          "rule_specification_exclusion": false,
           "note": "NP 1.56.429-432: hora as a varga in the strength series; no modern hora."
         }
       },
@@ -695,14 +695,14 @@
     }
   },
   "scope": "Research schema/link/quote integrity; not a production classifier.",
-  "pass7b": {
+  "rev7b": {
     "timestamp": "2026-11-12 10:45 IST",
-    "scope": "source_activity_pair_support backfill on active records only (active = record_type != source_bundle and rule_architect_exclusion is not true); no other field or ID changed",
+    "scope": "source_activity_pair_support backfill on active records only (active = record_type != source_bundle and rule_specification_exclusion is not true); no other field or ID changed",
     "validation_ok": true,
     "validation_errors": [],
-    "architecture_files_unchanged_during_pass7b": false,
-    "architecture_note": "architecture/ differs from the pass7b start manifest in 1 paths; pass7b scripts never write there, so this is concurrent work by another process: ['file set differs']",
-    "architecture_before_pass7b_note": "architecture/ had already been changed by the Rule Architect between the pass-7 manifest (862 files) and the pass7b start (2050 files); not by this research pass",
+    "architecture_files_unchanged_during_rev7b": false,
+    "architecture_note": "architecture/ differs from the rev7b start manifest in 1 paths; rev7b scripts never write there, so this is concurrent work by another process: ['file set differs']",
+    "architecture_before_rev7b_note": "architecture/ had already been changed by the rule specification between the rev7 manifest (862 files) and the rev7b start (2050 files); not by this research pass",
     "activity_records": 1886,
     "ids_unchanged": true,
     "records_changed": 699,
@@ -1066,9 +1066,9 @@
       }
     }
   },
-  "pass7c": {
+  "rev7c": {
     "timestamp": "2026-11-12 11:17 IST",
-    "scope": "quote re-read of the 583 pass7b-unresolved records + P7-EDGE-001 guard fix; no rule/interpretation field changed",
+    "scope": "quote re-read of the 583 rev7b-unresolved records + P7-EDGE-001 guard fix; no rule/interpretation field changed",
     "validation_ok": true,
     "validation_errors": [],
     "ids_unchanged": true,
@@ -1076,18 +1076,18 @@
     "records_changed": 583,
     "allowed_changed_fields": [
       "local_copy",
-      "pass7c_context_quote",
-      "pass7c_context_quote_kind",
-      "pass7c_existing_quote_on_cited_page",
-      "pass7c_note",
-      "pass7c_pair_evidence",
-      "pass7c_previous_pair_support_basis",
-      "pass7c_previous_pair_support_revision",
-      "pass7c_previous_quote_kind",
-      "pass7c_previous_unresolved_reason",
-      "pass7c_quote_conflict",
-      "pass7c_quote_local_copy",
-      "pass7c_quote_locator",
+      "rev7c_context_quote",
+      "rev7c_context_quote_kind",
+      "rev7c_existing_quote_on_cited_page",
+      "rev7c_note",
+      "rev7c_pair_evidence",
+      "rev7c_previous_pair_support_basis",
+      "rev7c_previous_pair_support_revision",
+      "rev7c_previous_quote_kind",
+      "rev7c_previous_unresolved_reason",
+      "rev7c_quote_conflict",
+      "rev7c_quote_local_copy",
+      "rev7c_quote_locator",
       "quote",
       "quote_kind",
       "source_activity_pair_support",
@@ -1095,15 +1095,15 @@
       "source_activity_pair_support_revision",
       "source_activity_pair_support_unresolved_reason"
     ],
-    "architecture_files_unchanged_during_pass7c": false,
-    "architecture_note": "architecture/ differs from the pass7c start manifest: ['architecture/TEST_REPORT.md', 'architecture/validate.py', 'architecture/validation_report.json'] — pass7c scripts never write there",
-    "architecture_between_pass7b_and_pass7c_start": {
+    "architecture_files_unchanged_during_rev7c": false,
+    "architecture_note": "architecture/ differs from the rev7c start manifest: ['architecture/TEST_REPORT.md', 'architecture/validate.py', 'architecture/validation_report.json'] — rev7c scripts never write there",
+    "architecture_between_rev7b_and_rev7c_start": {
       "added": 10,
       "removed": 0,
       "changed": 33,
-      "note": "concurrent Rule Architect work, not this research pass"
+      "note": "concurrent the rule specification work, not this research pass"
     },
-    "manifest_note": "pass7c start manifest was taken after decision drafting and before any write to rules.json; pass7c drafting wrote only under pass7c_work/ and sources/pass7c/",
+    "manifest_note": "rev7c start manifest was taken after decision drafting and before any write to rules.json; rev7c drafting wrote only under rev7c_work/ and sources/rev7c/",
     "counts": {
       "records_reread": 583,
       "resolved": 562,
@@ -1122,7 +1122,7 @@
       },
       "by_local_copy": {
         "MC": 254,
-        "transcriptions_pass7c.txt": 165,
+        "transcriptions_rev7c.txt": 165,
         "ashvalayana.txt": 26,
         "sankhayana.txt": 6,
         "apastamba.txt": 12,
@@ -1187,12 +1187,12 @@
         "contextual_activity_only": 1
       }
     },
-    "edge_fix": "P7-EDGE-001 winners/citations VIVAH-188+VIVAH-187, guard includes the four VIVAH-187 conditions, \"even on the death of the parents\"; guard lines verified in sources/pass7/scan_checks/transcriptions_pass7.txt"
+    "edge_fix": "P7-EDGE-001 winners/citations VIVAH-188+VIVAH-187, guard includes the four VIVAH-187 conditions, \"even on the death of the parents\"; guard lines verified in sources/rev7/scan_checks/transcriptions_rev7.txt"
   },
-  "pass7d": {
+  "rev7d": {
     "timestamp": "2026-11-13 17:47 IST",
     "apply_timestamp": "2026-11-12 11:28 IST",
-    "scope": "pass7d text-wins corrections of 19 records, Dharmasindhu jatakarma settlement, J12 decoding check; derived pages/matrix/coverage regenerated",
+    "scope": "rev7d text-wins corrections of 19 records, Dharmasindhu jatakarma settlement, J12 decoding check; derived pages/matrix/coverage regenerated",
     "validation_ok": true,
     "validation_errors": [],
     "checks": {
@@ -1204,15 +1204,15 @@
         "ok": true,
         "detail": []
       },
-      "ID set identical to the pass7c snapshot": {
+      "ID set identical to the rev7c snapshot": {
         "ok": true,
         "detail": []
       },
-      "activity set identical to the pass7c snapshot": {
+      "activity set identical to the rev7c snapshot": {
         "ok": true,
         "detail": null
       },
-      "changed records are exactly the 19 pass7d edits": {
+      "changed records are exactly the 19 rev7d edits": {
         "ok": true,
         "detail": [
           "ANNAPRASHANA-017",
@@ -1242,11 +1242,11 @@
           "GRIHA_PRAVESH_AFTER_TRAVEL-002"
         ]
       },
-      "every pass7d_history before-value equals the pass7c snapshot value": {
+      "every rev7d_history before-value equals the rev7c snapshot value": {
         "ok": true,
         "detail": []
       },
-      "every changed field is recorded in pass7d_history (or is pass7d metadata)": {
+      "every changed field is recorded in rev7d_history (or is rev7d metadata)": {
         "ok": true,
         "detail": []
       },
@@ -1257,11 +1257,11 @@
           "history_entries": 110
         }
       },
-      "all pass7d quotes string-match their local copies; quote_kind VQ/TRANSCRIBED": {
+      "all rev7d quotes string-match their local copies; quote_kind VQ/TRANSCRIBED": {
         "ok": true,
         "detail": []
       },
-      "scope 1: the 7 pass7c quote/rule/filing conflicts are corrected (status corrected_in_pass7d, history kept)": {
+      "scope 1: the 7 rev7c quote/rule/filing conflicts are corrected (status corrected_in_rev7d, history kept)": {
         "ok": true,
         "detail": [
           "VIVAH-022",
@@ -1311,11 +1311,11 @@
           "text_differences": 3
         }
       },
-      "precedence_pass7.json / conflicts_pass7.json wording changes carry pass7d_history": {
+      "precedence_rev7.json / conflicts_rev7.json wording changes carry rev7d_history": {
         "ok": true,
         "detail": null
       },
-      "conflicts_pass7d.json record_ids exist": {
+      "conflicts_rev7d.json record_ids exist": {
         "ok": true,
         "detail": null
       },
@@ -1334,7 +1334,7 @@
         "ok": true,
         "detail": null
       },
-      "J12 file read-only: unchanged since j12_verify.py read it (it is not in the pass7d start manifest: added to architecture/ later by the Rule Architect)": {
+      "J12 file read-only: unchanged since j12_verify.py read it (it is not in the rev7d start manifest: added to architecture/ later by the rule specification)": {
         "ok": true,
         "detail": {
           "in_start_manifest": false,
@@ -1359,17 +1359,17 @@
         "quote_kind": 3,
         "local_copy": 3,
         "source_activity_pair_support_unresolved_reason": 3,
-        "pass7d_sanskrit_witness_quote": 3,
-        "pass7d_sanskrit_witness_quote_kind": 3,
-        "pass7d_sanskrit_witness_locator": 3,
-        "pass7d_sanskrit_witness_local_copy": 3,
-        "pass7d_polarity": 2,
-        "pass7d_note": 2,
-        "pass7d_limit_quotes": 1,
-        "pass7d_limit_quote_kind": 1,
-        "pass7d_limit_quote_local_copy": 1,
-        "pass7d_gloss_quote": 1,
-        "pass7d_gloss_quote_kind": 1,
+        "rev7d_sanskrit_witness_quote": 3,
+        "rev7d_sanskrit_witness_quote_kind": 3,
+        "rev7d_sanskrit_witness_locator": 3,
+        "rev7d_sanskrit_witness_local_copy": 3,
+        "rev7d_polarity": 2,
+        "rev7d_note": 2,
+        "rev7d_limit_quotes": 1,
+        "rev7d_limit_quote_kind": 1,
+        "rev7d_limit_quote_local_copy": 1,
+        "rev7d_gloss_quote": 1,
+        "rev7d_gloss_quote_kind": 1,
         "factor": 1,
         "activity": 1
       },
@@ -1473,14 +1473,14 @@
         "text_differences": 3
       }
     },
-    "architecture_files_unchanged_during_pass7d": false,
-    "architecture_note": "architecture/ differs from the pass7d start manifest (0 changed/removed, 1 added): ['architecture/J12_DECODINGS_FOR_REVIEW.md'] — pass7d scripts never write there (concurrent Rule Architect work)",
-    "architecture_between_pass7c_and_pass7d_start": {
+    "architecture_files_unchanged_during_rev7d": false,
+    "architecture_note": "architecture/ differs from the rev7d start manifest (0 changed/removed, 1 added): ['architecture/J12_DECODINGS_FOR_REVIEW.md'] — rev7d scripts never write there (concurrent the rule specification work)",
+    "architecture_between_rev7c_and_rev7d_start": {
       "added": 41,
       "removed": 0,
       "changed": 26,
-      "note": "concurrent Rule Architect work, not this research pass"
+      "note": "concurrent the rule specification work, not this research pass"
     },
-    "resume_note": "pass7d stopped at 2026-11-12 11:28 IST after writing rules.json/precedence_pass7.json/conflicts_pass7.json/conflicts_pass7d.json; on resume (2026-11-13) a dry re-run of apply7d.py from the pass7c snapshot reproduced those four files byte-for-byte, so no restore was needed and nothing was reapplied"
+    "resume_note": "rev7d stopped at 2026-11-12 11:28 IST after writing rules.json/precedence_rev7.json/conflicts_rev7.json/conflicts_rev7d.json; on resume (2026-11-13) a dry re-run of apply7d.py from the rev7c snapshot reproduced those four files byte-for-byte, so no restore was needed and nothing was reapplied"
   }
 }

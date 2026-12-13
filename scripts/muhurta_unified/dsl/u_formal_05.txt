@@ -1,0 +1,92 @@
+SAMAVARTANA-012a A n=Rohini,Mrigashira,Pushya,UttaraPhalguni,Hasta,Chitra,Vishakha
+SAMAVARTANA-012b A ay=U
+SAMAVARTANA-012c A p=S
+# griha_pravesh_new
+GRIHA_PRAVESH_NEW-007-C07 X modern profile (Raman)
+GRIHA_PRAVESH_NEW-002-P3C02 A l=@fixed  # natal upachaya qualifier is personal
+GRIHA_PRAVESH_NEW-003-P3C03 F v=Sun,Tue
+GRIHA_PRAVESH_NEW-003-P3C04 F t=4,9,14|ama
+GRIHA_PRAVESH_NEW-003-P3C05 F l=@movable
+GRIHA_PRAVESH_NEW-003-P3C06 F m=Chaitra
+GRIHA_PRAVESH_NEW-004-P3C01 X door-facing input; fulla not a defined class
+GRIHA_PRAVESH_NEW-004-P3C02 X door-facing input not modelled
+GRIHA_PRAVESH_NEW-004-P3C03 X door-facing input not modelled
+GRIHA_PRAVESH_NEW-004-P3C04 X door-facing input not modelled
+GRIHA_PRAVESH_NEW-005-P3C01 A n=Pushya,Dhanishtha,Mrigashira,Shatabhisha,Rohini,@uttara3
+GRIHA_PRAVESH_NEW-005-P3C02 A n=@mridu,@dhruva
+GRIHA_PRAVESH_NEW-006-P3C01 A v=Wed,Thu,Fri
+GRIHA_PRAVESH_NEW-006-P3C02 A v=Sat  # qualified (stability with fear of theft)
+GRIHA_PRAVESH_NEW-008-P3C01 X modern profile (Drik)
+GRIHA_PRAVESH_NEW-008-P3C02 X modern profile (Drik)
+GRIHA_PRAVESH_NEW-018 A v=Sat  # qualified
+GRIHA_PRAVESH_NEW-021 F t=4,9,14|ama
+GRIHA_PRAVESH_NEW-022 F l=@movable&nav=@movable
+GRIHA_PRAVESH_NEW-033 X Jupiter/Venus setting: orb not stated in corpus
+GRIHA_PRAVESH_NEW-034 X Jupiter/Venus setting: orb not stated in corpus
+GRIHA_PRAVESH_NEW-038 X natal referent unverified
+GRIHA_PRAVESH_NEW-039 X royal conquered-city subtype
+GRIHA_PRAVESH_NEW-040 A p=S
+GRIHA_PRAVESH_NEW-041 X punya nakshatra: no classical definition
+GRIHA_PRAVESH_NEW-047 X back-reference scope is interpretive
+GRIHA_PRAVESH_NEW-048 A ay=U
+GRIHA_PRAVESH_NEW-049 X ritual instruction (previous day)
+GRIHA_PRAVESH_NEW-050 A m=Magha,Phalguna,Vaishakha,Jyeshtha,Margashirsha,Kartika
+GRIHA_PRAVESH_NEW-051 A n=Mrigashira,Revati,Shatabhisha,Chitra,Anuradha,@dhruva
+GRIHA_PRAVESH_NEW-052 X Jupiter/Venus visibility: orb not stated in corpus
+GRIHA_PRAVESH_NEW-055 A day|night
+GRIHA_PRAVESH_NEW-056 A forenoon  # Moon/tara strength part is personal
+GRIHA_PRAVESH_NEW-057 A l=@fixed&nav=@fixed
+GRIHA_PRAVESH_NEW-064 G GEN-VISHTI
+GRIHA_PRAVESH_NEW-065 G GEN-KARANA6
+GRIHA_PRAVESH_NEW-066 G GEN-YOGA-NP
+GRIHA_PRAVESH_NEW-069 F adhika  # malimluca; entry inclusion interpretive
+GRIHA_PRAVESH_NEW-070 X Venus setting: orb not stated in corpus
+GRIHA_PRAVESH_NEW-071 G GEN-YOGA-GARUDA
+GRIHA_PRAVESH_NEW-076 A m=Vaishakha,Shravana,Phalguna,Ashvina
+GRIHA_PRAVESH_NEW-077 A l=@fixed
+GRIHA_PRAVESH_NEW-078 A p=S
+GRIHA_PRAVESH_NEW-080 X eclipse star history not modelled
+GRIHA_PRAVESH_NEW-082a F sun=Aquarius
+GRIHA_PRAVESH_NEW-082b F m=Phalguna,Margashirsha,Kartika,Ashadha  # conflicts with v.1/v.2 (kept: contested)
+GRIHA_PRAVESH_NEW-085 A ay=U
+GRIHA_PRAVESH_NEW-086 A n=@construction_stars  # cross-reference to construction stars
+GRIHA_PRAVESH_NEW-087a A ay=U
+GRIHA_PRAVESH_NEW-087b A p=S
+GRIHA_PRAVESH_NEW-088a A m=Magha,Phalguna,Vaishakha
+GRIHA_PRAVESH_NEW-088b F m=Chaitra,Jyeshtha,Ashadha,Shravana,Bhadrapada,Ashvina,Kartika,Margashirsha,Pausha  # "Jyeshtha and following months: loss"
+GRIHA_PRAVESH_NEW-089 A n=@construction_stars
+GRIHA_PRAVESH_NEW-091 A day
+GRIHA_PRAVESH_NEW-092 X Sun-star count chakra not formalized
+GRIHA_PRAVESH_NEW-093 A ay=U
+GRIHA_PRAVESH_NEW-095a A n=@dhruva,@mridu
+GRIHA_PRAVESH_NEW-095b F n=@kshipra,@chara
+GRIHA_PRAVESH_NEW-096a A l=Taurus,@fixed
+GRIHA_PRAVESH_NEW-096b F l=@movable
+GRIHA_PRAVESH_NEW-098a F v=Tue,Sun
+GRIHA_PRAVESH_NEW-098b A v=Sat
+GRIHA_PRAVESH_NEW-099 A day|night
+GRIHA_PRAVESH_NEW-100 X conditional night entry (benefic rising) not formalized
+GRIHA_PRAVESH_NEW-101 X amrita-siddhi table not extracted
+GRIHA_PRAVESH_NEW-105 X departure-relative count (travel input) not applicable to new entry
+GRIHA_PRAVESH_NEW-106 F k=Vishti
+# griha_pravesh_old
+GRIHA_PRAVESH_OLD-004 A m=Magha,Phalguna,Vaishakha,Jyeshtha,Margashirsha,Kartika,Shravana  # same months (MC 13.1-2 incl. old-house additions)
+GRIHA_PRAVESH_OLD-008 A n=@construction_stars,Ashvini,Mula,Shravana,Hasta
+GRIHA_PRAVESH_OLD-009 G GEN-YOGA-NP
+GRIHA_PRAVESH_OLD-011 G GEN-VISHTI
+GRIHA_PRAVESH_OLD-013 E masa  # no month fault for dvandva/sapurvika house
+GRIHA_PRAVESH_OLD-015 A n=@mridu,@dhruva,Pushya,Swati,Dhanishtha,Shatabhisha
+GRIHA_PRAVESH_OLD-016 X exemption note (asta not computed)
+GRIHA_PRAVESH_OLD-017 X malefic-joined star not formalized
+GRIHA_PRAVESH_OLD-018 X eclipse star history not modelled
+GRIHA_PRAVESH_OLD-020 F t=4,9,14
+GRIHA_PRAVESH_OLD-021a F v=Tue,Sat
+GRIHA_PRAVESH_OLD-021b A v=Sat  # some praise (attributed)
+GRIHA_PRAVESH_OLD-022 F l=@movable|nav=@movable
+GRIHA_PRAVESH_OLD-023 X kuyoga list not given
+GRIHA_PRAVESH_OLD-028 A n=@construction_stars
+GRIHA_PRAVESH_OLD-030 A m=Margashirsha,Kartika,Shravana
+GRIHA_PRAVESH_OLD-033 F t=4,9,14|ama
+GRIHA_PRAVESH_OLD-034 F v=Sun,Tue
+GRIHA_PRAVESH_OLD-035 F l=@movable
+GRIHA_PRAVESH_OLD-039 A l=@fixed
