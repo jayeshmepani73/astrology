@@ -236,15 +236,28 @@ class RuleScanner:
     def scan_of(self, p: rc.Plan) -> PlanScan:
         ps = self._scans.get(id(p))
         if ps is None:
-            ps = self._scans[id(p)] = PlanScan(p)
+            ps = getattr(p, "_scan", None)
+            if ps is None:
+                ps = PlanScan(p)
+                p._scan = ps
+            self._scans[id(p)] = ps
         return ps
 
     def cuts(self, ps: PlanScan) -> list[float]:
-        return (
-            [self.sky.start_jd]
-            + self.sky.boundaries(ps.kinds, ps.yghat, ps.yfrac, ps.tghat, ps.frac)
-            + [self.sky.end_jd]
-        )
+        cache = getattr(self.sky, "_cuts_cache", None)
+        if cache is None:
+            cache = {}
+            self.sky._cuts_cache = cache
+        key = (frozenset(ps.kinds), ps.yghat, ps.yfrac, ps.tghat, ps.frac)
+        hit = cache.get(key)
+        if hit is None:
+            hit = (
+                [self.sky.start_jd]
+                + self.sky.boundaries(ps.kinds, ps.yghat, ps.yfrac, ps.tghat, ps.frac)
+                + [self.sky.end_jd]
+            )
+            cache[key] = hit
+        return list(hit)
 
     def windows(self, act: str, rite: str) -> list[dict]:
         p = self.plan(act, rite)

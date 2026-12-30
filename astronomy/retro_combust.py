@@ -38,7 +38,7 @@ PLANET_IDS = {k: v for k, v in JME_PLANET_IDS.items() if k != "Sun"}
 
 
 def compute_retrograde_and_combust(
-    jd_ut, use_nodes="mean", station_tol=1e-6, flags=None
+    jd_ut, use_nodes="mean", station_tol=1e-6, flags=None, only=None
 ):
     """
     Compute retrograde and combustion states for all planets.
@@ -70,6 +70,8 @@ def compute_retrograde_and_combust(
     sun_lon = normalize(sun_xx[0])
 
     for pname, pid in PLANET_IDS.items():
+        if only is not None and pname not in only:
+            continue
         xx = jme.calc_ut(jd_ut, pid, flags)[0]
         lon = normalize(xx[0])
         speed = xx[3]  # longitudinal speed in degrees/day

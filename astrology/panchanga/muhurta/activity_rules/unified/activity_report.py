@@ -22,6 +22,8 @@ import json
 import multiprocessing
 import os
 import re
+import sys
+import types
 from concurrent.futures import ProcessPoolExecutor
 from pathlib import Path
 from zoneinfo import ZoneInfo
@@ -33,7 +35,7 @@ from .pandit_scan import NEXT_WINDOWS, SCAN_MONTHS, pandit_scan
 
 ROOT = Path(__file__).resolve().parents[5]
 CACHE_DIR = ROOT / ".cache" / "muhurta_activities"
-CACHE_VERSION = 4
+CACHE_VERSION = 5
 
 _MONTH = (
     "Jan",
@@ -122,6 +124,23 @@ def _why(items: list[dict]) -> list[dict]:
     return out
 
 
+def _cancellations(items: list[dict]) -> list[dict]:
+    out = []
+    for c in items or ():
+        out.append(
+            {
+                "title": plain(c.get("title") or ""),
+                "detail": plain(c.get("detail") or ""),
+                "cancelled": [
+                    plain(f.replace("+", " and "))
+                    for f in (c.get("cancelled_factors") or ())
+                ],
+                "source": str(c.get("source") or ""),
+            }
+        )
+    return out
+
+
 def _windows(windows: list[dict], tzname: str) -> list[dict]:
     out = []
     for w in windows or ():
@@ -134,16 +153,23 @@ def _windows(windows: list[dict], tzname: str) -> list[dict]:
         pref = [plain(p) for p in (w.get("preferred") or ())]
         if pref:
             row["almanac"] = ", ".join(pref)
+        cancs = _cancellations(w.get("cancellations_applied") or [])
+        if cancs:
+            row["cancellations_applied"] = cancs
         out.append(row)
     return out
 
 
 def _verdict(v: dict, tzname: str) -> dict:
-    return {
+    row = {
         "status": _VERDICT.get(v.get("status") or "", plain(v.get("status") or "")),
         "at": display_time(v.get("ist") or "", tzname),
         "why": _why(v.get("why") or []),
     }
+    cancs = _cancellations(v.get("cancellations_applied") or [])
+    if cancs:
+        row["cancellations_applied"] = cancs
+    return row
 
 
 def _question_titles(missing: list[str]) -> list[str]:
@@ -268,6 +294,36 @@ def _entry_job(job: tuple) -> tuple[str, dict]:
     return act, activity_entry(act, place, when, **kwargs)
 
 
+def _parallel_entries(jobs: list, workers: int) -> dict:
+    """Run independent activities in fresh worker processes.
+
+    The worker function lives in this module, so workers do not need to
+    import the caller's main script. Leaving that script out also lets
+    scripts and interactive sessions call the export without a main guard.
+    """
+    ctx = multiprocessing.get_context("spawn")
+
+    def priority(job):
+        act = job[0]
+        rites = list(rc.rites(act))
+        clauses = sum(len(rc.plan(act, r, True, True).allc) for r in rites)
+        # Start the activities with several rites and many clauses first.
+        return -(len(rites) * 1000 + clauses + (1000 if act == "vivah" else 0))
+
+    ordered = sorted(jobs, key=priority)
+    main = sys.modules.get("__main__")
+    with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
+        try:
+            sys.modules["__main__"] = types.ModuleType("__main__")
+            futures = [pool.submit(_entry_job, job) for job in ordered]
+        finally:
+            if main is None:
+                sys.modules.pop("__main__", None)
+            else:
+                sys.modules["__main__"] = main
+        return dict(f.result() for f in futures)
+
+
 def _workers(n_jobs: int) -> int:
     raw = os.environ.get("MUHURTA_ACTIVITY_WORKERS")
     n = int(raw) if raw else (os.cpu_count() or 1)
@@ -318,6 +374,7 @@ def build_muhurta_activities(
         "Method": {
             "reading": "Sage-attributed texts first; later digests do not overrule them alone",
             "almanac": "Popular almanac periods (choghadiya, rahu kaal, yamaganda, gulika, dur muhurta, varjyam, abhijit, panchak and bhadra) are applied",
+            "cancellations": "Classical vivah dosha cancellations (sage-attributed texts first) are enabled by default",
             "search": f"Up to {months} months ahead; the next {NEXT_WINDOWS} good windows",
             "month_system": plain(masa_system).capitalize(),
         },
@@ -332,15 +389,15 @@ def build_muhurta_activities(
     }
     jobs = [(act, place, when, kwargs) for act in acts]
     workers = _workers(len(jobs))
+    if multiprocessing.current_process().daemon:
+        workers = 1
     if workers == 1:
         results = dict(map(_entry_job, jobs))
     else:
         # Each activity's search is independent; run them side by side. Fresh
         # worker processes ("spawn"): a forked copy of a parent that holds
         # library locks can hang.
-        ctx = multiprocessing.get_context("spawn")
-        with ProcessPoolExecutor(max_workers=workers, mp_context=ctx) as pool:
-            results = dict(pool.map(_entry_job, jobs))
+        results = _parallel_entries(jobs, workers)
     for act in acts:
         out["Activities"][act] = results[act]
     out["Summary"] = {

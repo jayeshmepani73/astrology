@@ -252,6 +252,8 @@ def default_variant_selection(artifact: dict | None = None) -> dict[str, str]:
 
 def panditji_cfg(**overrides) -> dict:
     """Default RULES config with the Arsha-first variant selection pinned."""
+    from .vivah_cancellations import DEFAULT_CANCELLATION_OPTIONS
+
     cfg = rc.default_cfg() if hasattr(rc, "default_cfg") else dict(rc.DEFAULT_CFG)
     cfg = dict(cfg)
     cfg["variant_selection"] = dict(
@@ -259,6 +261,11 @@ def panditji_cfg(**overrides) -> dict:
     )
     cfg.setdefault("year_basis", "birth")
     cfg.setdefault("reading", "A")
+    cfg.setdefault("cancellations_on", True)
+    canc_opts = dict(DEFAULT_CANCELLATION_OPTIONS)
+    if isinstance(overrides.get("cancellations"), dict):
+        canc_opts.update(overrides.pop("cancellations"))
+    cfg["cancellations"] = canc_opts
     cfg.update(overrides)
     return cfg
 
@@ -663,7 +670,23 @@ def _jd_of_birth(birth: dict) -> float:
     return float(jme.julday(utc.year, utc.month, utc.day, hour))
 
 
+_BIRTH_CHARTS: dict = {}
+
+
 def chart_from_birth(birth: dict, masa_system: str = "amanta") -> dict:
+    from config import AYANAMSA, AYANAMSA_DEG
+
+    key = (repr(birth), masa_system, str(AYANAMSA), AYANAMSA_DEG)
+    hit = _BIRTH_CHARTS.get(key)
+    if hit is None:
+        hit = _chart_from_birth(birth, masa_system)
+        if len(_BIRTH_CHARTS) >= 128:
+            _BIRTH_CHARTS.clear()
+        _BIRTH_CHARTS[key] = hit
+    return dict(hit)
+
+
+def _chart_from_birth(birth: dict, masa_system: str = "amanta") -> dict:
     """Janma rashi, nakshatra, tithi and birth date from a birth map.
 
     Never asked of the user: derived from birth date, time and place.
@@ -690,7 +713,7 @@ def chart_from_birth(birth: dict, masa_system: str = "amanta") -> dict:
             "altitude": float(birth.get("altitude") or 0),
         }
         start = datetime.date(y, m, d) - datetime.timedelta(days=1)
-        sky = Sky(place, start, 3)
+        sky = Sky(place, start, 3, need_lagna=False)
         f = facts_at(sky, jd, masa_system)
         if f.get("masa"):
             out["janma.masa"] = f["masa"]

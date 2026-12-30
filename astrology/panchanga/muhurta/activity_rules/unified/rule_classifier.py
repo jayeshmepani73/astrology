@@ -301,7 +301,25 @@ def ev(ast, facts, env: Env):
         if ast[1] == "segments":
             return any(x in v for x in ast[2])
         tv = type(v)
-        return any(type(x) is tv and v == x for x in ast[2])
+        choices = ast[2]
+        if len(choices) > 4 and (tv is str or tv is int):
+            i = id(ast)
+            indexed = _MEMBERSHIP.get(i)
+            if indexed is None:
+                try:
+                    indexed = (
+                        ast,
+                        frozenset(x for x in choices if type(x) is str),
+                        frozenset(x for x in choices if type(x) is int),
+                    )
+                except TypeError:
+                    indexed = (ast, None, None)
+                _MEMBERSHIP[i] = indexed
+            if tv is str and indexed[1] is not None:
+                return v in indexed[1]
+            if tv is int and indexed[2] is not None:
+                return v in indexed[2]
+        return any(type(x) is tv and v == x for x in choices)
     if t == "flag":
         if ast[1] == "first":
             return env.ctx.get("first")
@@ -436,6 +454,7 @@ def ev(ast, facts, env: Env):
 
 
 _DEPS: dict = {}
+_MEMBERSHIP: dict = {}
 
 
 def _cev(ast, facts, env: Env):
@@ -697,7 +716,7 @@ class _Outer:
     __slots__ = (
         "env", "presc", "efams", "etags", "suspended", "notes", "override",
         "voting", "supports", "cl", "bkey", "cached", "na", "live_notes",
-        "incl", "plan",
+        "incl", "plan", "rows",
     )  # fmt: skip
 
 
@@ -723,26 +742,48 @@ def _outer(
         v = c.get("variant")
         return not v or v["group"] in inner or combo.get(v["group"]) == v["option"]
 
-    o.cl = None  # built on demand (``_cl``)
     o.incl = incl
     o.plan = p
-    presc: dict = {}
-    for c in p.primary:
-        if incl(c):
-            env.prescribed = None
-            v = _cev(c["ast"], facts, env)
-            w = c["work"]
-            presc[w] = (
-                True
-                if (v is True or presc.get(w) is True)
-                else (
-                    None if (v is None or (w in presc and presc[w] is None)) else False
-                )
+    o.rows = None
+    selected = getattr(p, "_selected", None)
+    if selected is None:
+        selected = p._selected = {}
+    try:
+        sel_key = (tuple(combo.items()), inner)
+        sel = selected.get(sel_key)
+    except TypeError:
+        sel_key = None
+        sel = None
+    if sel is None:
+        sel = tuple(
+            [c for c in group if incl(c)]
+            for group in (
+                p.primary,
+                p.exempt,
+                p.suspend,
+                p.votable,
+                p.overriding,
+                p.allc,
             )
+        )
+        if sel_key is not None:
+            if len(selected) >= 64:
+                selected.clear()
+            selected[sel_key] = sel
+    primary, exempt, suspend, votable, overriding, included = sel
+    o.cl = included
+    presc: dict = {}
+    for c in primary:
+        env.prescribed = None
+        v = _cev(c["ast"], facts, env)
+        w = c["work"]
+        presc[w] = (
+            True
+            if (v is True or presc.get(w) is True)
+            else (None if (v is None or (w in presc and presc[w] is None)) else False)
+        )
     efams, etags = set(), set()
-    for c in p.exempt:
-        if not incl(c):
-            continue
+    for c in exempt:
         if c.get("origin") in ("dsl", "spec_model"):
             efams |= {"masa", "adhika"} if c["ast"] == ["flag", "masa"] else {"adhika"}
             continue
@@ -761,14 +802,15 @@ def _outer(
                 continue
             if v is False:
                 continue
-        toks = set(c["fams"])
-        tags = {x for x in toks if x in TAG_NAMES}
-        efams |= toks - tags
-        etags |= tags
+        split = c.get("_exemption_split")
+        if split is None:
+            toks = set(c["fams"])
+            tags = {x for x in toks if x in TAG_NAMES}
+            split = c["_exemption_split"] = (frozenset(toks - tags), frozenset(tags))
+        efams |= split[0]
+        etags |= split[1]
     suspended: set = set()
-    for c in p.suspend:
-        if not incl(c):
-            continue
+    for c in suspend:
         env.prescribed = presc.get(c["work"])
         v = _cev(c["ast"], facts, env)
         if v is True:
@@ -815,17 +857,15 @@ def _outer(
     live_notes: list = []
     o.live_notes = live_notes
     voting, supports = [], []
-    for c in p.votable:
-        if not incl(c) or not live(c):
+    for c in votable:
+        if not live(c):
             continue
         if c["effect"] == "A" and "time" in c["key"]:
             supports.append(c)
             continue
         voting.append((c, _ev_clause(c, facts, env, presc)))
     override = None
-    for c in p.overriding:
-        if not incl(c):
-            continue
+    for c in overriding:
         v = _ev_clause(c, facts, env, presc)
         if v is True:
             override = True
@@ -887,6 +927,7 @@ def _restrict(o: _Outer, assign: dict) -> _Outer:
 
     r = _Outer()
     r.env, r.presc, r.efams, r.etags = o.env, o.presc, o.efams, o.etags
+    r.rows = None
     r.suspended, r.override = o.suspended, o.override
     r.cl = [c for c in _cl(o) if keep(c)]
     r.voting = [(c, v) for c, v in o.voting if keep(c)]
@@ -903,6 +944,8 @@ def _verdict_one(p: Plan, facts, ctx, cfg, combo, reading, basis, memo=None) -> 
 
 def _rows_of(o: _Outer) -> tuple[list, set]:
     """Voting rows and the set of activity-owned factor keys."""
+    if o.rows is not None:
+        return o.rows
     factors: dict = {}
     for c, v in o.voting:
         factors.setdefault(c["key"], {}).setdefault(c["voter"], []).append((c, v))
@@ -912,7 +955,8 @@ def _rows_of(o: _Outer) -> tuple[list, set]:
         r = _row(key, sorted(factors[key].items()))
         if r is not None:
             rows.append(r)
-    return rows, own_keys
+    o.rows = (rows, own_keys)
+    return o.rows
 
 
 def _verdict_of(p: Plan, facts, o: _Outer) -> dict:
@@ -1369,7 +1413,7 @@ def unified_verdict_explained(act, rite, facts, ctx=None, cfg=None):
         d0.get("reading"),
         d0.get("year_basis"),
         frozenset(),
-        None,
+        {},
     )
     v = _verdict_of(p, facts, o)
     rows, _ = _rows_of(o)

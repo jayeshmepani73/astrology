@@ -77,6 +77,20 @@ def _nak_windows(sky: Sky, a: float, b: float) -> list[tuple[float, float, int]]
 
 
 def almanac_for_day(sky: Sky, s: float) -> dict:
+    """All popular almanac intervals on the sunrise-day holding s."""
+    day = sky.day_of(s)
+    cache = getattr(sky, "_almanac_cache", None)
+    if cache is None:
+        cache = {}
+        sky._almanac_cache = cache
+    hit = cache.get(day)
+    if hit is None:
+        hit = _almanac_for_day(sky, s)
+        cache[day] = hit
+    return hit
+
+
+def _almanac_for_day(sky: Sky, s: float) -> dict:
     """All popular almanac intervals on the sunrise-day holding ``s``."""
     rise, sset, nxt, civil = sky.day_of(s)
     if sset is None or nxt is None:
@@ -198,6 +212,7 @@ def clip_text_window(
     *,
     on: bool = True,
     min_width: float = 1.0 / 1440.0,
+    cancelled_kinds: set[str] | frozenset[str] | None = None,
 ) -> list[dict]:
     """Split a text-good window into sub-windows; mark those that are also almanac-good.
 
@@ -219,10 +234,11 @@ def clip_text_window(
             }
         ]
     intervals = day.get("intervals") or []
+    active_bad = _BAD_KINDS - set(cancelled_kinds or ())
     bad = [
         (r["start"], r["end"], r)
         for r in intervals
-        if r["kind"] in _BAD_KINDS and r["end"] > start and r["start"] < end
+        if r["kind"] in active_bad and r["end"] > start and r["start"] < end
     ]
     kept = _subtract([(start, end)], [(s, e) for s, e, _ in bad])
     preferred = [

@@ -9,6 +9,7 @@ Jupiter in Leo is ``facts['jup'] == 'Leo'``.
 from __future__ import annotations
 
 import datetime
+import math
 
 from astronomy import jme_compat as jme
 from astronomy.retro_combust import compute_retrograde_and_combust
@@ -139,6 +140,7 @@ def _sankranti_jd(sky: Sky, s: float) -> float | None:
 # Next-eclipse searches, keyed by the exact search start. Every activity scan
 # over the same days asks the same questions.
 _ECLIPSE_CACHE: dict = {}
+_ECLIPSE_SPANS: dict[str, list[tuple[float, float]]] = {}
 
 
 def _next_eclipse(kind: str, start: float) -> tuple:
@@ -164,10 +166,27 @@ def _eclipse_on_day(rise: float, nxt: float | None) -> dict:
         "day.has_solar_eclipse": False,
     }
     start = rise - 0.1
-    sol_ret, sol_tret = _next_eclipse("solar", start)
-    lun_ret, lun_tret = _next_eclipse("lunar", start)
-    solar = sol_ret >= 0 and rise <= sol_tret[0] < end
-    lunar = lun_ret >= 0 and rise <= lun_tret[0] < end
+
+    def on_day(kind: str) -> bool:
+        # An earlier search found the next eclipse. Reuse it while this day
+        # is before that eclipse or the eclipse clearly falls on this day.
+        # Ambiguous cases near a boundary search again from this day's start.
+        for s0, eclipse in reversed(_ECLIPSE_SPANS.get(kind, [])):
+            if s0 <= start:
+                if end < eclipse - 0.01:
+                    return False
+                if rise + 0.01 < eclipse < end - 0.01:
+                    return True
+        ret, tret = _next_eclipse(kind, start)
+        if ret >= 0 and math.isfinite(tret[0]) and tret[0] > start:
+            spans = _ECLIPSE_SPANS.setdefault(kind, [])
+            spans.append((start, tret[0]))
+            if len(spans) > 64:
+                del spans[0]
+        return bool(ret >= 0 and rise <= tret[0] < end)
+
+    solar = on_day("solar")
+    lunar = on_day("lunar")
     out["day.has_eclipse"] = bool(solar or lunar)
     out["day.has_solar_eclipse"] = bool(solar)
     return out

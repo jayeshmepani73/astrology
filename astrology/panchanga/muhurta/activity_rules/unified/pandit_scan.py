@@ -36,6 +36,12 @@ from astrology.panchanga.muhurta.activity_rules.unified.rule_windows import (
     rule_facts,
 )
 from astrology.panchanga.muhurta.activity_rules.unified.sky import Sky
+from astrology.panchanga.muhurta.activity_rules.unified.vivah_cancellations import (
+    apply_vivah_cancellations,
+    cancellation_cuts,
+    cancellation_options,
+    cancellations_enabled,
+)
 
 SCAN_MONTHS = 12
 NEXT_WINDOWS = 3
@@ -503,6 +509,26 @@ def why_from_verdict(
         add(True, cid, "")
     for cid in v.get("vetoes") or ():
         add(False, cid, "")
+    for canc in v.get("cancellations_applied") or ():
+        key = (
+            True,
+            False,
+            "cancellation",
+            canc.get("source") or "",
+            canc.get("detail") or "",
+        )
+        if key not in seen:
+            seen.add(key)
+            items.append(
+                {
+                    "ok": True,
+                    "caution": False,
+                    "dimension": "cancellation",
+                    "text": canc.get("source") or "",
+                    "detail": canc.get("detail") or canc.get("title") or "",
+                    "id": None,
+                }
+            )
 
     def _bundle(fac: str) -> dict:
         # Prefer the resolve record; otherwise name veto works already listed.
@@ -567,11 +593,27 @@ def why_from_verdict(
     return items
 
 
-def why_from_almanac(day: dict, jd: float) -> list[dict]:
+def _almanac_cancelled_kinds(v: dict) -> set[str]:
+    kinds: set[str] = set()
+    for canc in v.get("cancellations_applied") or ():
+        cf = set(canc.get("cancelled_factors") or ())
+        if cf & {"karana", "karana+tithi"}:
+            kinds.add("bhadra")
+        if cf & {"time", "time+vara"}:
+            kinds.add("dur_muhurta")
+    return kinds
+
+
+def why_from_almanac(
+    day: dict, jd: float, *, cancelled_kinds: set[str] | None = None
+) -> list[dict]:
     items: list[dict] = []
+    skip = set(cancelled_kinds or ())
     for r in day.get("intervals") or ():
         if r["start"] <= jd < r["end"]:
             kind = r["kind"]
+            if kind in skip:
+                continue
             if kind == "panchak":
                 ok = False
             elif kind in {
@@ -606,12 +648,32 @@ def _ctx_at(
     masa: str,
     cache: dict | None = None,
 ) -> tuple[dict, dict]:
-    f = rule_facts(sky, s, masa)
+    facts_cache = getattr(sky, "_scan_facts", None)
+    if facts_cache is None:
+        facts_cache = {}
+        sky._scan_facts = facts_cache
+    fk = (s, masa)
+    cached_f = facts_cache.get(fk)
+    if cached_f is None:
+        cached_f = rule_facts(sky, s, masa)
+        if len(facts_cache) >= 20000:
+            facts_cache.clear()
+        facts_cache[fk] = cached_f
+    f = dict(cached_f)
     rise, sset, nxt, civil = sky.day_of(s)
     cache = cache if cache is not None else {}
     auto = cache.get(civil)
     if auto is None:
-        auto = sky_auto_facts(sky, s, f)
+        auto_cache = getattr(sky, "_scan_auto", None)
+        if auto_cache is None:
+            auto_cache = {}
+            sky._scan_auto = auto_cache
+        auto = auto_cache.get(fk)
+        if auto is None:
+            auto = sky_auto_facts(sky, s, f)
+            if len(auto_cache) >= 5000:
+                auto_cache.clear()
+            auto_cache[fk] = auto
         cache[civil] = auto
     merged = dict(auto)
     if sset is not None:
@@ -796,35 +858,21 @@ class _Coarse:
     def __init__(self, place: dict, start_jd: float, end_jd: float):
         from astrology.panchanga.muhurta.activity_rules.unified.sky import (
             HOUR,
+            JUP_PADA,
+            JUP_SIGN,
+            SUN_SIGN,
+            TITHI,
             _timeline,
-            karana_num,
-            pada_of,
-            sign_of,
+            month_values,
         )
-        from astronomy import jme_compat as jme
 
         a = start_jd - 1.0
         b = end_jd + 1.0
-        self.sun_sign = _timeline(lambda j: sign_of(j, jme.SUN), a, b, 1.0)
-        self.jup_sign = _timeline(lambda j: sign_of(j, jme.JUPITER), a, b, 1.0)
-        self.jup_pada = _timeline(lambda j: pada_of(j, jme.JUPITER), a, b, 1.0)
-        karana = _timeline(karana_num, a, b, HOUR)
-        self.tithi = []
-        for jd, k in karana:
-            t = (k + 1) // 2
-            if not self.tithi or self.tithi[-1][1] != t:
-                self.tithi.append((jd, t))
-        from astrology.panchanga.panchang_service import PanchangService
-
-        svc = PanchangService(jme)
-        self.month = []
-        for i, (jd, t) in enumerate(self.tithi):
-            nxt = self.tithi[i + 1][0] if i + 1 < len(self.tithi) else b
-            mid = (jd + nxt) / 2
-            m = svc.get_true_hindu_month(mid)
-            self.month.append(
-                (jd, (m["Amanta_Index"], m["Purnimanta_Index"], bool(m["Is_Adhika"])))
-            )
+        self.sun_sign = _timeline(SUN_SIGN, a, b, 1.0)
+        self.jup_sign = _timeline(JUP_SIGN, a, b, 1.0)
+        self.jup_pada = _timeline(JUP_PADA, a, b, 1.0)
+        self.tithi = _timeline(TITHI, a, b, HOUR)
+        self.month = month_values(self.tithi, b)
 
     def next_change(
         self, jd: float, end: float, *, use_jup_pada: bool = True
@@ -902,6 +950,21 @@ def _coarse_of(place: dict, start_jd: float, end_jd: float) -> _Coarse:
     return hit
 
 
+class _LazyCoarse(_Coarse):
+    """Whole-search coarse timelines, built only when a scan needs to jump."""
+
+    def __init__(self, place: dict, start_jd: float, end_jd: float):
+        self._args = (place, start_jd, end_jd)
+        self._built: _Coarse | None = None
+
+    def next_change(
+        self, jd: float, end: float, *, use_jup_pada: bool = True
+    ) -> float | None:
+        if self._built is None:
+            self._built = _coarse_of(*self._args)
+        return self._built.next_change(jd, end, use_jup_pada=use_jup_pada)
+
+
 def _next_coarse_from_sky(
     sky, jd: float, end: float, *, use_jup_pada: bool = True
 ) -> float | None:
@@ -960,6 +1023,8 @@ def _windows_of(
         for jd, kind, _ in sky.events
         if kind in ("rise", "set") and cuts[0] < jd < cuts[-1]
     ]
+    if act == "vivah" and cancellations_enabled(cfg):
+        edges.extend(cancellation_cuts(sky, cuts[0], cuts[-1], cfg))
     cuts = sorted(set(cuts + edges))
     out: list[dict] = []
     cache = cache if cache is not None else {}
@@ -969,6 +1034,10 @@ def _windows_of(
         cautions = tuple(
             (c.get("factor"), c.get("kind")) for c in (v.get("_cautions") or ())
         )
+        cancs = tuple(
+            (c.get("title"), tuple(c.get("cancelled_factors") or ()))
+            for c in (v.get("cancellations_applied") or ())
+        )
         return (
             v["status"],
             v.get("grade"),
@@ -977,6 +1046,7 @@ def _windows_of(
             tuple(v.get("deciding_dimensions") or ()),
             tuple(v.get("fail_factors") or ()),
             cautions,
+            cancs,
         )
 
     safe_skip = (
@@ -1001,6 +1071,8 @@ def _windows_of(
             raw, rows = rc.unified_verdict_explained(act, rite, f, ctx_s, cfg)
             v = resolve_panditji_verdict(raw, rows, act=act, rite=rite, cfg=cfg)
             memo[mk] = v
+        if act == "vivah":
+            v = apply_vivah_cancellations(v, facts=f, ctx=ctx_s, sky=sky, jd=a, cfg=cfg)
         if (
             safe_skip
             and v.get("status") in {"not_now", "contested"}
@@ -1048,6 +1120,7 @@ def _windows_of(
                 "fail_factors": list(v.get("fail_factors") or ()),
                 "supports": list(v.get("supports") or ()),
                 "default_support": list(v.get("default_support") or ()),
+                "cancellations_applied": list(v.get("cancellations_applied") or ()),
                 "rite": rite,
                 "support": list(sc_pair),
                 "_key": k,
@@ -1057,6 +1130,27 @@ def _windows_of(
     for w in out:
         del w["_key"]
     return out
+
+
+def _merge_cancellations(*lists) -> list[dict]:
+    by_key: dict[tuple, dict] = {}
+    order: list[tuple] = []
+    for lst in lists:
+        for c in lst or ():
+            k = (c.get("title"), c.get("source"))
+            if k not in by_key:
+                row = dict(c)
+                row["cancelled_factors"] = list(
+                    dict.fromkeys(c.get("cancelled_factors") or ())
+                )
+                by_key[k] = row
+                order.append(k)
+            else:
+                cur = by_key[k]["cancelled_factors"]
+                for f in c.get("cancelled_factors") or ():
+                    if f not in cur:
+                        cur.append(f)
+    return [by_key[k] for k in order]
 
 
 def _intersect(groups: list[list[dict]]) -> list[dict]:
@@ -1128,6 +1222,10 @@ def _intersect(groups: list[list[dict]]) -> list[dict]:
                                 + list(b.get("default_support") or ())
                             )
                         ),
+                        "cancellations_applied": _merge_cancellations(
+                            a.get("cancellations_applied") or (),
+                            b.get("cancellations_applied") or (),
+                        ),
                         "rite": "whole",
                         "support": a.get("support") or b.get("support") or [0, 0],
                     }
@@ -1166,7 +1264,13 @@ def _decorate(skies, windows: list[dict], on: bool) -> list[dict]:
         if day is None:
             day = almanac_for_day(sky, mid)
             cache[civil] = day
-        subs = clip_text_window(w["start"], w["end"], day, on=on)
+        subs = clip_text_window(
+            w["start"],
+            w["end"],
+            day,
+            on=on,
+            cancelled_kinds=_almanac_cancelled_kinds(w),
+        )
         row = dict(w)
         row["start_ist"] = fmt_local(sky, w["start"])
         row["end_ist"] = fmt_local(_sky_for(skies, w["end"]), w["end"])
@@ -1268,6 +1372,8 @@ def _at(
     f, ctx_s = _ctx_at(ctx, sky, jd, masa, cache)
     v, rows = rc.unified_verdict_explained(act, rite, f, ctx_s, cfg)
     v = resolve_panditji_verdict(v, rows, act=act, rite=rite, cfg=cfg)
+    if act == "vivah":
+        v = apply_vivah_cancellations(v, facts=f, ctx=ctx_s, sky=sky, jd=jd, cfg=cfg)
     v["_facts"] = f
     v["_ctx"] = ctx_s
     return dict(v, rite=rite)
@@ -1295,6 +1401,7 @@ def pandit_scan(
     cfg: dict | None = None,
     sky: Sky | None = None,
     skip_coarse: bool = True,
+    cancellations_on: bool | None = None,
 ) -> dict:
     """Verdict at [when] / now, the next [limit] IST windows, and Why.
 
@@ -1306,7 +1413,9 @@ def pandit_scan(
     cut-by-cut scan.
     """
     t0 = time.perf_counter()
-    cfg = cfg or panditji_cfg()
+    cfg = dict(cfg) if cfg is not None else panditji_cfg()
+    if cancellations_on is not None:
+        cfg["cancellations_on"] = bool(cancellations_on)
     tzname = place.get("timezone") or "Asia/Kolkata"
     tz = ZoneInfo(tzname)
     if when is None:
@@ -1337,6 +1446,8 @@ def pandit_scan(
         place.get("timezone") or "Asia/Kolkata",
         repr(people or None),
         repr(genuine or None),
+        cancellations_enabled(cfg),
+        repr(sorted(cancellation_options(cfg).items())),
     )
     # A caller-supplied sky may cover only a few days; do not cache it
     # under the default 12-month key.
@@ -1378,7 +1489,7 @@ def pandit_scan(
         datetime.datetime.combine(end_date, datetime.time(), tzinfo=tz)
     )
     coarse = (
-        _coarse_of(place, now, end_jd_scan) if skip_coarse and sky is None else None
+        _LazyCoarse(place, now, end_jd_scan) if skip_coarse and sky is None else None
     )
     skip_to: list = [None]
     resume_from: float | None = None
@@ -1494,6 +1605,7 @@ def pandit_scan(
                 "grade": v.get("grade"),
                 "caution": caution,
                 "why": vwhy,
+                "cancellations_applied": list(v.get("cancellations_applied") or ()),
                 "ist": fmt_local(skies[0], now),
             },
             "windows": rite_windows,
@@ -1506,6 +1618,7 @@ def pandit_scan(
         )
         whole_status = whole_v["status"]
         whole_grade = whole_v.get("grade")
+        whole_cancs = list(whole_v.get("cancellations_applied") or ())
     else:
         # whole event at the instant: worst rite
         worst = max(
@@ -1533,6 +1646,9 @@ def pandit_scan(
                 seen.add(k)
                 why_all.append(it)
         whole_caution, whole_why = caution_any, why_all
+        whole_cancs = _merge_cancellations(
+            *(v.get("cancellations_applied") or () for v in verdicts.values())
+        )
         # if any rite is not doable, the whole event is not
         if any(v["status"] != "doable" for v in verdicts.values()):
             whole_status = next(
@@ -1557,6 +1673,7 @@ def pandit_scan(
             "grade": whole_grade,
             "caution": whole_caution,
             "why": whole_why,
+            "cancellations_applied": whole_cancs,
             "ist": fmt_local(skies[0], now),
         },
         "windows": next_whole,
@@ -1618,7 +1735,9 @@ def _caution_and_why(
         day = almanac_for_day(
             _sky_for(skies if not isinstance(skies, Sky) else [skies], jd), jd
         )
-        items.extend(why_from_almanac(day, jd))
+        items.extend(
+            why_from_almanac(day, jd, cancelled_kinds=_almanac_cancelled_kinds(v))
+        )
         # instant inside a subtracted almanac period?
         if any(
             not i["ok"]
@@ -1661,6 +1780,7 @@ def _merge_abutting(windows: list[dict]) -> list[dict]:
             prev["status"] == w["status"]
             and prev.get("grade") == w.get("grade")
             and prev.get("fail_factors") == w.get("fail_factors")
+            and prev.get("cancellations_applied") == w.get("cancellations_applied")
         )
         if same and abs(prev["end"] - w["start"]) < 1e-9:
             prev["end"] = max(prev["end"], w["end"])

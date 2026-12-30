@@ -718,9 +718,24 @@ def test_short_sky_is_not_cached_as_12_month_scan():
     when = datetime.datetime(2026, 12, 4, 10, 0, tzinfo=ZoneInfo("Asia/Kolkata"))
     short = Sky(bhuj, datetime.date(2026, 12, 4), 3)
     pandit_scan(
-        bhuj, "vivah", when=when, almanac_on=True, months=12, limit=3, sky=short
+        bhuj,
+        "vivah",
+        when=when,
+        almanac_on=True,
+        months=12,
+        limit=3,
+        sky=short,
+        cancellations_on=False,
     )
-    r = pandit_scan(bhuj, "vivah", when=when, almanac_on=True, months=12, limit=3)
+    r = pandit_scan(
+        bhuj,
+        "vivah",
+        when=when,
+        almanac_on=True,
+        months=12,
+        limit=3,
+        cancellations_on=False,
+    )
     assert len(r["windows"]) == 3
     assert abs(r["windows"][1]["start"] - 2461384.760536333) < 1e-9
 
@@ -766,7 +781,16 @@ def test_pandit_scan_vivah_bhuj():
     assert t["verdict"]["why"] is not None
     # Python / Dart window parity goldens (byte-stable JDs, Why, rites).
     gold = _load_pandit_scan_golden()
-    _assert_scan_matches_golden(r, gold["vivah"])
+    r_base = pandit_scan(
+        bhuj,
+        "vivah",
+        when=when,
+        almanac_on=True,
+        months=12,
+        limit=3,
+        cancellations_on=False,
+    )
+    _assert_scan_matches_golden(r_base, gold["vivah"])
     _assert_scan_matches_golden(t, gold["travel"])
     # Two people: age is a caution, not a veto of every date. The next
     # windows stay the same as the no-people scan.
